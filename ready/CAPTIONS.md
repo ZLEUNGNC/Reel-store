@@ -4,7 +4,7 @@ Work down each day in order. Copy the caption under each file name. "not here ye
 
 ## Day 1, 24 December (30 reels)
 
-**1. O01-the-lily-pad-yesterday.mp4** (not here yet)
+**1. O01-the-lily-pad-yesterday.mp4**
 
 ```
 most people get this wrong #simplytk.com #brainteaser #puzzle #maths #quant
@@ -76,7 +76,7 @@ which tube are you on #simplytk.com #onlineassessment #internship #london #stude
 every auntie knows by now #simplytk.com #quant #family #students #internship
 ```
 
-**13. O02-seventeen-minutes-to-the-zombies.mp4** (not here yet)
+**13. O02-seventeen-minutes-to-the-zombies.mp4**
 
 ```
 who's holding the torch #simplytk.com #brainteaser #puzzle #interviewprep #quant
@@ -142,7 +142,7 @@ She went as a Jane Street recruiter. They love brain teasers, so half the party 
 leave the onions alone #simplytk.com #trading #futures #finance #stockmarket
 ```
 
-**24. O03-the-heavy-gold-bar.mp4** (not here yet)
+**24. O03-the-heavy-gold-bar.mp4**
 
 ```
 you only get two goes #simplytk.com #brainteaser #puzzle #interviewprep #quant
@@ -186,7 +186,7 @@ wrong umbrella, right bus stop #simplytk.com #imc #quant #trading #interviewprep
 
 ## Day 2, 25 December (30 reels)
 
-**1. O04-three-ants-one-pizza.mp4** (not here yet)
+**1. O04-three-ants-one-pizza.mp4**
 
 ```
 get prepared with #simplytk.com #brainteaser #probability #puzzle #quant
@@ -222,7 +222,7 @@ worst breakfast in history #simplytk.com #trading #bubble #finance #stockmarket
 call now, no payment ever #simplytk.com #internship #students #cv #jobsearch
 ```
 
-**7. O05-a-rope-around-the-earth.mp4** (not here yet)
+**7. O05-a-rope-around-the-earth.mp4**
 
 ```
 trust the maths on this one #simplytk.com #brainteaser #maths #puzzle #quant
@@ -282,7 +282,7 @@ don't just say Apple #simplytk.com #fidelity #interviewprep #investing #internsh
 loser pays #simplytk.com #1v1 #firstdate #marketmaking #students
 ```
 
-**17. O06-a-hundred-prisoners.mp4** (not here yet)
+**17. O06-a-hundred-prisoners.mp4**
 
 ```
 the maths behind this is mad #simplytk.com #brainteaser #probability #maths #quant
@@ -530,7 +530,7 @@ She went as a Deloitte recruiter. They check everyone's sums, so somebody is goi
 even Isaac bought the top #simplytk.com #isaacnewton #stockmarket #fomo #finance
 ```
 
-**28. N08-playground-market-maker.mp4** (not here yet)
+**28. N08-playground-market-maker.mp4**
 
 ```
 he's got a bigger spread than you #simplytk.com #marketmaking #trading #quant #finance
@@ -616,7 +616,7 @@ The theme was "something scary", so everyone came as a recruiter. The ghost is t
 trust the maths, not the letters #simplytk.com #probability #maths #brainteaser #quant
 ```
 
-**12. N09-two-taxis-one-flight.mp4** (not here yet)
+**12. N09-two-taxis-one-flight.mp4**
 
 ```
 pick your taxi carefully #simplytk.com #sharperatio #quant #investing #finance
