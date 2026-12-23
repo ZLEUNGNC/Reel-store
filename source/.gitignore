@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+.venv/
+core/rast.so
+build/voice/*.wav
+build/tmp/*
+build/stills/*
+!build/**/.gitkeep
+finished/*.mp4
+.env
+env.txt

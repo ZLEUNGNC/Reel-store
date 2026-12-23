@@ -1,0 +1,404 @@
+# A01 | jane-street-empty-cv | Jane Street | EMPTY CV. GOT THE JOB.
+voices n=funny int=liz marcus=sam leo=jack
+n: Two people applied to Jane Street. The one with the *empty* CV got the job. Here's why.
+n: Marcus brings three pages. Five societies, four internships, one marathon.
+n: Leo brings one page. It has his name on it.
+n: The interviewer reads *neither*. She puts a deck of cards on the table.
+int: Ten cards are gone. *Eight* were black. If the next one's red, you win a pound. Black, you lose one. Want to play?
+marcus: I was President of the Trading Society.
+leo: Twenty-four reds left, out of forty-two. Yeah. I'll play.
+n: Marcus sold his past. Leo showed how he *thinks*. Only one of those can be practised.
+n: Comment *SimplyTK* below for the link.
+
+# A02 | optiver-drummer-beats-genius | Optiver | THE DRUMMER BEAT THE MATHS GENIUS
+voices n=roblox genius=german drum=jack
+n: Two people sat Optiver's maths test. The *drummer* beat the maths genius. Here's why.
+n: Eighty questions. Eight minutes. One answer every six seconds.
+n: The genius checks everything *twice*. Thirty-one answers. All perfect. Time's up.
+n: The drummer doesn't check. He's done ten minutes a day for six weeks. So six seconds is just... a *beat*.
+n: Sixty-four.
+genius: But I'm better at maths!
+drum: Yeah. I'm better at *six seconds*.
+n: It isn't a maths test. It's a rhythm test. And rhythm is *reps*.
+n: Comment *SimplyTK* below for the link.
+
+# A03 | goldman-knew-less-got-offer | Goldman Sachs | KNEW LESS. GOT THE OFFER.
+voices n=rp olivia=priya tom=jack banker=cock
+n: Two people interviewed at Goldman Sachs. The one who knew *less* about Goldman got the offer. Here's why.
+n: Olivia knows everything. Founded in 1869. The share price. The canteen menu.
+n: For nine solid minutes, she tells the banker about *his own bank*.
+n: His coffee goes cold. So does he.
+n: Then Tom sits down. And Tom asks one question.
+tom: What kept you here until midnight last night?
+banker: Nobody's ever *asked* me that.
+n: Forty minutes later, they're still talking about it.
+n: People don't hire the most facts. They hire whoever understood the *problem*.
+n: Practise the conversation, not the trivia. Comment *SimplyTK* below for the link.
+
+# A04 | jp-morgan-typo-got-in | J.P. Morgan | THE TYPO GOT THE INTERVIEW
+voices n=liz maya=priya
+n: Two people applied to J.P. Morgan. The CV with the *typo* got the interview. Here's why.
+n: Ethan's CV was perfect. He spent September on the font. October on the *margins*.
+n: In November, he changed "helped" to "spearheaded".
+n: Then he pressed submit.
+n: Maya's said, "attention to *detial*". She sent it on day one.
+n: J.P. Morgan reads applications as they come in. By December, there's a queue... and no *chairs*.
+n: Perfect in December loses to *good* in September.
+maya: Detail. Got it.
+n: Get your score up before the doors open. Comment *SimplyTK* below for the link.
+
+# A05 | mckinsey-nine-seconds-rejected | McKinsey | ANSWERED IN 9 SECONDS. REJECTED.
+voices n=funny partner=rp james=sam ava=germangirl
+n: Two people got the same McKinsey case. One answered in *nine seconds*, and got rejected. Here's why.
+partner: Our client is a zoo. It's losing money.
+james: Raise the ticket price!
+n: Confident. Loud. *Rejected*.
+ava: Is it fewer visitors, or higher costs?
+partner: Costs.
+ava: Staff, buildings, or animals?
+partner: Animals.
+ava: Which animal?
+n: Every penguin in the room looks at the *floor*.
+n: James gave them an answer. Ava gave them a way to *find* it.
+n: A guess with confidence is still a guess. Comment *SimplyTK* below for the link.
+
+# A06 | citadel-wrong-answer-hired | Citadel | GOT IT WRONG. GOT THE JOB.
+voices n=sam int=deep kai=jack rosa=priya
+n: Two people got the same question at Citadel. The one who got it *wrong* got the job. Here's why.
+int: How many tennis balls fit in this lift?
+kai: Fourteen thousand, two hundred and twelve.
+int: How?
+kai: I saw it in a video.
+rosa: Two metres, by two, by two and a half. That's ten cubic metres. A third is air. Call it... *forty thousand*.
+n: She was two thousand out. Nobody cared.
+n: He had an answer. She had a *method*. And you can't memorise every lift.
+n: Comment *SimplyTK* below for the link.
+
+# A07 | sig-poker-player-lost | SIG | THE POKER PLAYER LOST
+voices n=mafia int=liz ace=southern ben=jack
+n: Two people interviewed at SIG. The *poker player* lost to the guy who'd never gambled. Here's why.
+int: Coin flip. Heads, you win twelve pounds. Tails, you lose ten. How do you play it?
+ace: Everything I've got. I can *feel* heads.
+n: Tails.
+ben: Can I play it small... and a *thousand* times?
+n: Every flip is worth a pound, on average. One flip is a story. A thousand flips is a *salary*.
+ace: Can I borrow a tenner?
+n: Gamblers want to be right. Traders want to be right on *average*.
+n: Comment *SimplyTK* below for the link.
+
+# A08 | hrt-six-lines | Hudson River Trading | 200 LINES LOST TO 6
+voices n=roblox zoe=priya dev=mark
+n: Two people did the same coding interview at Hudson River Trading. One wrote two hundred lines. One wrote *six*. The six got the offer.
+n: Dev starts typing before the question ends. Classes. Factories. A factory that makes *factories*.
+n: Zoe types nothing. She asks one thing.
+zoe: What if the list is *empty*?
+n: Two hundred lines. Run.
+n: The list was empty.
+dev: It works on my machine!
+n: Six lines. Run. Nothing. *Beautiful* nothing.
+n: They weren't testing the typing. They were testing the question *before* the typing.
+n: Comment *SimplyTK* below for the link.
+
+# A09 | blackrock-blackstone | BlackRock | HE WROTE THE WRONG FIRM
+voices n=liz rec=priya
+n: Two people applied to BlackRock. One of them wrote, "I've always dreamed of working at *Blackstone*."
+n: The recruiter read it once. Then out loud. Then to the whole floor. It's on a *mug* now.
+n: A hundred and forty applications. One cover letter. Zero interviews.
+n: The other one sent three. Each had one line that only fits *that* firm.
+n: Three applications. *Two* interviews.
+n: If you can swap the name and it still works... delete it.
+rec: Could I get a refill?
+n: Comment *SimplyTK* below for the link.
+
+# A10 | flow-traders-nine-blank | Flow Traders | LEFT 9 BLANK. WON.
+voices n=scot josh=sam amara=liz
+n: Two people took a Flow Traders style sequences test. The one who left *nine blank* won. Here's why.
+n: Twenty-six questions. Right, plus one. Wrong, *minus* one. Blank, zero.
+n: They both knew fifteen. Josh guessed the rest.
+n: Eleven guesses. He got two. Seventeen, minus nine. *Eight*.
+n: Amara tried two more, missed both, and *stopped*. Thirteen.
+josh: But I answered *everything*!
+amara: I know.
+n: Five options, one's right. On average, a blind guess costs you more than half a mark.
+n: Knowing when to stop is a skill. It's also *thirteen*.
+n: Comment *SimplyTK* below for the link.
+
+# A11 | barclays-hirevue-um | Barclays | HE SAID "UM" 11 TIMES. HE GOT IN.
+voices n=funny harry=rp jas=mark
+n: Two people recorded the same Barclays HireVue. The one who said "um" *eleven times* got through. Here's why.
+n: Harry wrote a script. Word perfect. He taped it next to the camera.
+harry: I am. Passionate. About. Finance.
+n: His eyes go left to right. Left to right. Like a *typewriter*.
+n: Jas had three bullet points on a Post-it.
+jas: So, um, I ran a cake stall, and, um, we sold out by noon, because I doubled the price at *eleven*.
+n: One of them sounded perfect. The other one sounded *real*.
+n: Bullet points, not scripts. Then say it out loud ten times.
+n: Comment *SimplyTK* below for the link.
+
+# A12 | drw-i-dont-know | DRW | "I DON'T KNOW" GOT THE JOB
+voices n=sam int=rp callum=cock nina=priya
+n: Two people got a question they couldn't answer at DRW. One bluffed. One said, "I *don't know*." Guess who's got the lanyard.
+int: What's the population of Peru?
+callum: Peru? Twelve.
+int: Twelve million?
+callum: Twelve *people*.
+nina: I don't know. But it's bigger than Portugal, and smaller than Spain. So... *thirty* million?
+int: Thirty-four.
+n: "I don't know" isn't the end of an answer. It's the *start* of one.
+callum: Is it the llamas?
+n: Comment *SimplyTK* below for the link.
+
+# A13 | point72-funeral-for-200-quid | Point72 | HE LOST £200. HE GOT HIRED.
+voices n=rp seb=sam rafi=jack
+n: Two people were asked about their biggest failure at Point72. One told the *truth*. It was embarrassing. He got the job.
+seb: My biggest failure? I just... care too much.
+n: The interviewer's heard that nine times. *Today*.
+rafi: I lost two hundred pounds. On a coin with a *frog* on it. At three in the morning.
+n: Silence.
+rafi: So now I've got a rule. Nothing after midnight. And I write down why, *before* I buy.
+n: Everyone in that building has lost money. They want to know what you did *next*.
+n: Real mistake. Real fix. Thirty seconds. Comment *SimplyTK* below for the link.
+
+# A14 | morgan-stanley-spring-rolls | Morgan Stanley | MET 40 PEOPLE. GOT NOTHING.
+voices n=liz fred=sam isla=priya analyst=jack
+n: Two people went to the same Morgan Stanley networking event. One met *forty* people. One met one. She got the interview.
+n: Freddie speed-ran the room. Name. Handshake. LinkedIn. *Next*.
+fred: Love what you do! What do you do?
+n: Forty connections. One of them was a *waiter*.
+n: Isla found an analyst, hiding by the spring rolls.
+isla: You look like you've been up since Tuesday.
+analyst: *Monday*.
+n: Twenty minutes. One real conversation. He sent her CV on before the spring rolls ran out.
+n: Nobody refers a handshake. They refer a *person*.
+n: Then the test doesn't care who you know. Comment *SimplyTK* below for the link.
+
+# B01 | the-line-almost-reached | any offer | ONE INCH FROM THE OFFER
+voices n=roblox hero=deep letter=rp
+hero: Whatever the market throws at me... I will never forget these words.
+hero: "Unfortunately... on this occasion."
+n: The offer's drifting away. He throws everything he's got. CV. Cover letter. LinkedIn *Premium*.
+n: Closer. Closer. *One inch*.
+hero: No!
+n: Same guy. Six weeks of *SimplyTK*.
+n: Mental maths. Probability. Mock interviews. And this time... the line *reaches*.
+letter: We are *delighted*...
+hero: Tell my mum. I'm... an *intern*.
+n: Don't miss it by an inch. Comment *SimplyTK* below for the link.
+
+# B02 | citadel-claw-machine | Citadel | THE OFFER IS A CLAW MACHINE
+voices n=funny kid=kid you=jack
+n: Getting a Citadel offer is a *claw machine*. And you've got one pound left.
+n: CV screen. It *grabs*. Maths test. It's lifting. First interview. It's moving. Final round. It's right above the hole, and...
+n: Of *course* it does.
+kid: You didn't tighten the claw.
+you: You can *tighten* the claw?
+kid: Sequences. Probability. Twenty minutes a day. *Obviously*.
+n: Same machine. Same pound. Tighter claw.
+kid: Took you long enough.
+n: Comment *SimplyTK* below for the link, and tighten the claw.
+
+# B03 | doomsday-trailer | applications | DOOMSDAY: 9AM, 1 SEPTEMBER
+voices t=deep stu=jack mail=rp n=roblox
+t: In a world... where summer internships open the summer *before*...
+t: One student... said these words.
+stu: I'll start after Christmas.
+t: From the people who brought you... "We'll Keep Your CV on *File*"...
+t: And, "Due to the *High Volume* of Applications"...
+t: Comes the email... he never saw coming.
+mail: Unfortunately.
+stu: It's a *no-reply*!
+t: This September. Nine a.m. *Applications day*.
+t: Rated U. For... *Unfortunately*.
+n: Or, start tonight. Comment *SimplyTK* below for the link.
+
+# B04 | jane-street-four-planks | Jane Street | MOST PEOPLE FALL AT PLANK 2
+voices n=scot you=jack
+n: Four planks between you and the Jane Street offer. Most people fall at plank *two*.
+n: Plank one. CV. Creaky, but it holds.
+n: Plank two. The maths. You said you'd *wing* it.
+n: You don't *have* wings.
+n: Again. Plank two. Ten minutes a day. *Solid*.
+n: Plank three. Puzzles. Solid. Plank four. The interview. It wobbles... it *holds*.
+n: And there it is. The offer. And behind it... another bridge.
+you: Oh, come *on*.
+n: One plank at a time. Comment *SimplyTK* below for the link.
+
+# B05 | optiver-platform-80 | Optiver | THE OFFER LEAVES IN 8 MINUTES
+voices n=funny cond=cock
+n: The Optiver offer leaves in *eight minutes*. You're on platform one. It's on platform eighty.
+n: Every platform asks you a question. Seven times eight. Fifty-six, *go*. A quarter as a decimal. Point two five, *go*.
+n: Platform thirty-one. You've stopped to count on your *fingers*.
+n: The doors close on your tie. The tie got the offer. *You* didn't.
+n: Now do it again. Having run it *every morning*.
+n: Thirty-one. Fifty. Seventy-four. *Eighty*. You even get a table seat.
+cond: Tickets, please. Lovely. You're *in*.
+n: Eighty in eight. It's not luck. It's laps. Comment *SimplyTK* below for the link.
+
+# B06 | superday-final-boss | Superday | FINAL BOSS: THE SUPERDAY
+voices n=roblox boss=mafia you=jack
+n: You've reached the final boss. Level ninety-nine. The *Superday*.
+boss: I have five interviews... and *no breaks*.
+n: You check your inventory. One CV. One *spoon*.
+boss: Two dice! Chance the total's at least ten?
+you: Spoon?
+n: You died. Continue?
+n: So you go back, and grind the easy levels. Mental maths. *Shield*. Probability. *Sword*. Mock interviews. *Health*.
+boss: At least *ten*?
+you: One in six.
+n: Critical *hit*.
+n: Nobody skips to the boss. Comment *SimplyTK* below for the link.
+
+# B07 | the-goldman-that-got-away | Goldman Sachs | THE GOLDMAN THAT GOT AWAY
+voices g=grandpa kid=kid n=scot
+g: I nearly had Goldman Sachs, you know. It was *this* big.
+kid: What happened, Grandad?
+g: Hooked it with the CV. Lovely bite. Fought it right up to the boat. And then it asked me... "Why Goldman?"
+g: And I said... "Good *culture*."
+g: Gone.
+kid: Did you not *practise*?
+g: Practise? In my day, we just... *lost*.
+n: So the kid cast off with SimplyTK. Mock interviews. Every night. For a *month*.
+kid: Grandad. Get the *net*.
+n: Comment *SimplyTK* below for the link.
+
+# B08 | penalty-for-the-offer | Citadel | ONE PENALTY FROM THE OFFER
+voices c=scot d=cock you=jack n=funny
+c: He's scored the CV! He's scored the maths test! One penalty left... for the *Citadel offer*!
+c: Here comes the question. "Tell me about a time you *failed*."
+you: I'm a perfectionist!
+c: Oh, he's hit the *post*! You cannot say that at this level!
+d: To be fair, he's never practised that one.
+c: Let's see it again... after six weeks on *SimplyTK*.
+you: I missed a deadline. Here's what I changed.
+c: *Top corner*! It's coming home! With a *lanyard*!
+n: Take it in training first. Comment *SimplyTK* below for the link.
+
+# C01 | inside-goldman-the-lift | Goldman Sachs | INSIDE GOLDMAN SACHS
+voices n=funny md=rp
+n: What *actually* happens inside Goldman Sachs? Get in the lift.
+n: Floor one. A man is moving a logo two pixels left. He started in *2019*.
+n: Floor two. Forty analysts, fighting over the font size. Ten... or ten point *five*.
+n: Floor three. It's 11 p.m. Someone says "quick turn". Someone *faints*.
+n: Floor four. The printer. Nobody goes to the printer *alone*.
+n: Floor five. The managing director. He looks at three weeks of work, for one second.
+md: Love it. Can we see it in *blue*?
+n: It *was* blue. Back to floor one.
+n: And fewer than one in a hundred applicants get in. So if you *still* want the lift... comment *SimplyTK* below for the link.
+
+# C02 | inside-goldman-reply-all | Goldman Sachs | DAY 3 AT GOLDMAN. REPLY ALL.
+voices n=roblox md=mafia guy=jack
+n: It's your third day at Goldman Sachs, and you've just hit *reply all*.
+n: The email says, "This place is run by *clowns*." Eleven thousand people got it.
+n: So you say you've been hacked. Bad idea. Now IT has locked the *building*.
+n: The managing director stands on a desk.
+md: Who's calling us *clowns*?
+n: And the guy next to you goes,
+guy: Honestly? Fair.
+n: So they launch an investigation. *Project Clown*. Sixty pages. Due Monday. And they need an analyst.
+n: It's you. You've been staffed... on finding *yourself*.
+n: You work all weekend. Page forty-two. Prime suspect. It's your *face*.
+n: The managing director flicks through it. He stops at page forty-two. He looks at you.
+md: This logo's *wonky*.
+n: You fix the logo. You get *promoted*. It's day four.
+n: Get in the building first. Comment *SimplyTK* below for the link.
+
+# C03 | inside-goldman-the-missing-penny | Goldman Sachs | 3AM. ONE PENNY MISSING.
+voices n=rp cleaner=liz
+n: It's 3 a.m. at Goldman Sachs. And the spreadsheet is out... by *one penny*.
+n: Nobody goes home until they find it.
+n: They check the formulas. They check under the desks. Somebody brings a *metal detector*. Somebody brings a dog.
+n: The dog finds a banker who's been asleep since *Thursday*.
+n: 4 a.m. A partner arrives in his pyjamas. He blames the intern.
+n: 5 a.m. The cleaner leans over. She points at *one cell*.
+cleaner: Somebody's typed that in by hand, love.
+n: It was the *partner*.
+n: The cleaner runs the division now.
+n: Learn to check your own numbers. Comment *SimplyTK* below for the link.
+
+# C04 | inside-jane-street-everything-is-a-bet | Jane Street | INSIDE JANE STREET
+voices n=funny a=jack b=priya
+n: What actually happens inside *Jane Street*? You ask where the toilets are.
+a: Three to one, it's on the *left*.
+n: You ask what's for lunch. It's an *auction*.
+n: Somebody sneezes. Four people bet on the next one.
+n: Then the fire alarm goes off. Nobody moves. They're *pricing* it.
+b: Eight per cent it's real.
+a: I'll buy at nine.
+n: There's *smoke*.
+a: I'll buy at *sixty*.
+n: That's called updating on new information. And they'll test you on it. Comment *SimplyTK* below for the link.
+
+# C05 | inside-optiver-the-coffee-queue | Optiver | THE COFFEE QUEUE CRASH
+voices n=scot a=jack b=liz c=mark
+n: What actually happens inside *Optiver*? The coffee queue has a bid... and an offer.
+a: I'll sell my place. Two pounds.
+b: One eighty.
+a: *Done*.
+n: By nine, one intern owns the entire queue. Places are trading at six pounds. His *nan* wants in.
+n: Nine fifteen. Someone finds a *second coffee machine*.
+n: *Crash*.
+n: He's left holding eleven places, in a queue for *nobody*.
+c: It'll come back.
+n: Congratulations. You now understand every bubble in history.
+n: Comment *SimplyTK* below for the link.
+
+# C06 | inside-mckinsey-the-sandwich | McKinsey | A MCKINSEY SANDWICH
+voices n=rp p=german
+n: What actually happens inside McKinsey? A man has a *sandwich*. He can't eat it yet. He needs *alignment*.
+n: Day one. They interview the sandwich. Day three. Post-it notes. So many Post-it notes.
+n: There are three options. Eat the sandwich. Don't eat the sandwich. Or... a *phased bite*.
+n: Week two. Eighty slides. The recommendation is...
+p: *Eat* the sandwich.
+n: The sandwich has gone off.
+p: That's *phase two*.
+n: You can laugh. They still get about a million applications a year, and hire fewer than one in a hundred.
+n: Comment *SimplyTK* below for the link.
+
+# C07 | what-happens-to-your-cv | J.P. Morgan | WHAT HAPPENS TO YOUR CV
+voices n=roblox
+n: What actually happens to your CV after you press *submit*?
+n: It lands in a pile. At J.P. Morgan, that's six hundred and thirty thousand applications. In *one year*.
+n: Yours is near the bottom. It's *waving*.
+n: Then it meets a human. A recruiter's first look lasts about seven seconds.
+n: One. "Dear Sir or Madam." Two. "Hard-working." Three. *Comic Sans*.
+n: Bin. She didn't even need the other four.
+n: The one that survives has a *number* on every line. And no Comic Sans.
+n: Score yours before she does. Comment *SimplyTK* below for the link.
+
+# C08 | big-four-counting-sheep | Big Four | YOUR BIG FOUR INTERNSHIP
+voices n=funny m=cock you=jack
+n: You got the Big Four internship. You pictured skyscrapers. You're in a *field*.
+m: Client says there's four hundred sheep. *Count* them.
+n: This is real. Auditors actually do this. It's called a stock count.
+n: One sheep. Two sheep. Three...
+n: You wake up. There are *more* sheep. One of them's wearing your lanyard.
+m: So? How many?
+n: You look at the sheep. The sheep looks at *you*.
+you: Four hundred. Give or take... me.
+n: The *sheep* signs the accounts.
+n: Know what you're applying for. Comment *SimplyTK* below for the link.
+
+# C09 | inside-a-hedge-fund-the-dog | hedge fund | THE DOG IS UP 12%
+voices n=mafia
+n: What actually happens inside a *hedge fund*, at half six in the morning?
+n: A man says, "I feel good about copper." Another man *writes that down*.
+n: Someone's brought a dog. The dog barks at a chart. The chart goes *up*.
+n: The dog barks again. It goes up *again*.
+n: By lunch, the dog's got six screens. By Friday, the dog's got the *corner office*.
+n: The analyst with two degrees is now *walking* the dog.
+n: Then the dog sees a squirrel. And loses the *lot*.
+n: One good week isn't skill. It's a small sample. And yes, that's a real interview question.
+n: Comment *SimplyTK* below for the link.
+
+# C10 | spring-week-nature-documentary | Morgan Stanley | THE SPRING WEEK STUDENT
+voices d=rp s=jack g=priya
+d: Here, in the lobby of Morgan Stanley, we find the spring week student... in its *natural habitat*.
+d: Its plumage is brand new. The label is still on the *sleeve*.
+d: A managing director approaches the pastries. The herd... *stirs*.
+d: One young male makes his move.
+s: Hi-I'm-really-passionate-about-markets!
+d: Oh dear. *Too early*.
+d: But wait. A female. Patient. She has noticed... he can't open the *jam*.
+g: Here. So how did you end up in rates?
+d: *Extraordinary*.
+d: Only the prepared survive the winter. Comment *SimplyTK* below for the link.

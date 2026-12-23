@@ -1,0 +1,213 @@
+# M01 | the-one-yen-typo | true story | THE $225 MILLION TYPO
+voices n=rp boss=uncle
+n: In 2005, a trader in Tokyo sat down to sell *one* share. For six hundred and ten thousand yen.
+n: He typed it *backwards*.
+n: Six hundred and ten thousand shares. For one yen. *Each*.
+n: Tiny problem. The company only *had* about fourteen thousand shares.
+n: The exchange took the order anyway. And everybody on the planet pressed *buy*.
+n: By midnight, his firm was down two hundred and twenty-five million *dollars*.
+boss: Did you... check it?
+n: So when the test says "check your answer"... *check your answer*.
+n: Comment *SimplyTK* below for the link.
+
+# M02 | the-onions-that-got-banned | true story | IT'S ILLEGAL TO TRADE ONION FUTURES
+voices n=cock judge=pro onion=mafia
+n: In America, you can trade futures on corn, cows and orange juice. But *onions*? Illegal.
+judge: Onion. How do you plead?
+onion: I'm just a *vegetable*, your honour.
+n: In 1955, two traders bought up nearly every onion in Chicago. Then they bet the price would *crash*. And dumped the lot.
+n: A sack of onions was worth less than the *sack*.
+n: People were tipping them in the river. So in 1958, Congress banned it. For *good*.
+judge: Is everybody crying because of the farmers?
+n: No, your honour. It's the *onion*.
+n: Interviewers love a market story. Now you've got one. Comment *SimplyTK* below for the link.
+
+# M03 | the-sailor-who-ate-a-house | legend | HE ATE A HOUSE. FOR BREAKFAST.
+voices n=scot sailor=ibra merch=german
+n: Holland, 1637. One tulip bulb could cost more than ten years' *wages*.
+n: So, the legend goes, a hungry sailor walks into a merchant's office. And he's got a *herring*.
+sailor: Ooh. *Onion*.
+n: Crunch.
+merch: Where is my *tulip*?
+sailor: Bit bland, to be honest.
+n: Then one morning, nobody turned up to buy. And the price fell off a *cliff*.
+n: Historians say the sailor's probably made up. The *prices* weren't.
+n: It's only worth ten years' wages if somebody else is hungrier than you. Comment *SimplyTK* below for the link.
+
+# M04 | the-day-oil-was-minus-37 | true story | THEY PAID YOU TO TAKE THE OIL
+voices n=jack del=cock you=funny
+n: In April 2020, a barrel of oil cost *minus* thirty-seven dollars. They'd *pay you* to take it.
+n: Here's how. You buy oil you never want to see. You're just going to sell it on before it turns up.
+n: Then the whole world stops driving. And the doorbell *rings*.
+del: Thousand barrels. Where d'you want them?
+you: In the... *bath*?
+n: Every tank's filling up. So everybody's trying to get rid of theirs. Ten dollars. One dollar. *Zero*.
+n: And then it kept *going*.
+del: I'll give you thirty-seven dollars to stop talking and sign.
+n: So can a price be negative? Yes. When keeping it is *worse* than losing money. Comment *SimplyTK* below for the link.
+
+# M05 | the-eighth-computer | true story | $10 MILLION A MINUTE
+voices n=deep boss=mafia tech=jack
+n: This computer lost ten million dollars a *minute*. For forty-five minutes.
+n: August 2012. A trading firm updates its code. Eight servers. Seven get the new version. One gets... *forgotten*.
+n: Half past nine. The market opens. And number eight wakes up.
+n: Buy high. Sell low. Buy high. Sell low. Over a *thousand* times a second.
+boss: Make it *stop*!
+tech: I'll put the old code back on the others!
+n: The old code... was the *problem*. Now there were eight of them.
+n: Four hundred and forty million dollars. Gone by quarter past ten.
+n: "How would you test it?" is a real interview question. Now you know why. Comment *SimplyTK* below for the link.
+
+# M06 | too-rude-for-the-exchange | true story | THE STOCK EXCHANGE WAS A COFFEE SHOP
+voices n=liz tr=cock land=rp wig=mark
+n: The London Stock Exchange started in a *coffee shop*. Because traders were too rude for the real one.
+n: 1698. They get thrown out of the Royal Exchange. For *shouting*.
+tr: We weren't shouting! This is my *indoor voice*!
+n: So they pile into Jonathan's Coffee House, down an alley, round the corner.
+land: One coffee, sir. And, er... four hundred shares of the *what*?
+n: Somebody pins the prices to the wall. And that's it. That's the *stock market*.
+n: Seventy-five years later, they buy their own building. They call it "New Jonathan's".
+wig: Lads. What about... "The *Stock Exchange*"?
+tr: Too *posh*.
+n: Know where your industry came from. Then comment *SimplyTK* below for the link.
+
+# M07 | isaac-newton-had-fomo | true story | ISAAC NEWTON HAD FOMO
+voices n=funny newt=rp mate=pro
+n: Isaac Newton worked out gravity. Then he lost a fortune... because of *FOMO*.
+n: 1720. Everyone's buying shares in the South Sea Company. Newton gets in early. He sells. Massive profit. *Genius*.
+newt: Lovely. Back to the *moon*.
+n: Then it doubles. *Without* him.
+mate: Bought a second carriage. How's your... *apple*?
+n: So the cleverest man in England buys back in. Right near the *top*.
+newt: I see no reason it would come *down*.
+n: Isaac. *Isaac*.
+newt: Oh, *no*.
+n: Being clever doesn't stop you feeling left out. Having a *plan* does. Comment *SimplyTK* below for the link.
+
+# M08 | ten-thousand-angry-letters | true story | 1,000 PHDS TOLD HER SHE WAS WRONG
+voices n=priya post=scot prof=german col=liz
+n: In 1990, she answered one puzzle in a magazine. Ten thousand people wrote in to say she was *wrong*.
+post: More *letters*, love.
+n: Nearly a thousand of them had PhDs.
+prof: As a professional *mathematician*...
+n: The puzzle was three doors. One car. Two goats. You pick one. The host knows where the car is, and opens a goat. Do you *switch*?
+col: Yes. *Switch*.
+n: Your first door's right one time in three. So the other one's right the other *two*.
+n: She was right. The whole time.
+prof: I would like my *stamp* back.
+n: If a thousand PhDs can get it wrong, so can you. Until you've practised. Comment *SimplyTK* below for the link.
+
+# N01 | short-selling-an-air-fryer | short selling | HE SOLD HIS FLATMATE'S AIR FRYER
+voices n=roblox you=funny flat=ibra
+n: This is short selling. Explained with your flatmate's *air fryer*.
+n: You borrow it. You sell it, for eighty quid. You think the price is about to *drop*.
+n: Two weeks later, they're fifty. You buy one. You put it back. *Thirty quid*. He never knew.
+you: I'm a *genius*.
+n: So you do it again. Sold, for fifty. Then somebody online makes a *chicken* in one.
+n: A hundred. Two hundred. *Three hundred quid*.
+flat: Mate. Where's my air fryer?
+you: So... funny *story*.
+n: Buy something, and the most you can lose is what you paid. Short it, and there's no *ceiling*.
+n: Comment *SimplyTK* below for the link. And give him his chips.
+
+# N02 | a-call-option-on-trainers | call options | HE PAID £5 FOR £100 TRAINERS
+voices n=jack bloke=cock you=miku
+n: These trainers are a hundred quid. You've got *five*. Here's how that works.
+n: You give the man your fiver. He has to hold them for you, at a hundred, until *Friday*.
+bloke: Until Friday. Not *Saturday*.
+n: Thursday. A rapper wears them on stage. Now they're two hundred. You pay your hundred. You're ninety-five quid *up*.
+n: Or. Thursday. A rapper wears them on stage... and *falls off* it.
+n: Now they're forty. So you just... don't turn up. You've lost a *fiver*.
+bloke: Are you coming for these, or *what*?
+you: Nah, you're all right.
+n: That's a call option. The right to buy. Never the *obligation*.
+n: Comment *SimplyTK* below for the link.
+
+# N03 | grandads-pumpkin-put | put options | THE BADGER WAS INSURED
+voices n=scot g=grandpa farm=southern
+n: Grandad's growing a giant pumpkin. It's worth two hundred quid. He's *worried*.
+n: So he does a deal with the farmer. Grandad pays him a tenner today. On Sunday, the farmer has to buy it for two hundred. Whatever *happens*.
+farm: What could *happen*? It's a pumpkin.
+n: Saturday night. A *badger*.
+g: Morning. That'll be two hundred pounds.
+farm: There's a *badger* in it!
+g: Aye. He's *included*.
+n: That's a put option. The right to sell, at a price you've already agreed. Pumpkins crash. Grandad *doesn't*.
+n: Comment *SimplyTK* below for the link. Badger not included.
+
+# N04 | crisps-arbitrage | arbitrage | FREE MONEY. UNTIL LUNCH.
+voices n=funny a=miku b=liz
+n: Crisps in the library machine, sixty pence. Crisps in the gym machine, a *pound*.
+a: Hang on.
+n: So he buys them here, and sells them there. Forty pence a packet. For *walking*.
+n: By ten o'clock, he's got a trolley. By eleven, there's *nine* of him.
+n: Now the library's running out, so the price goes up. Seventy. The gym's full of them, so the price comes down. *Ninety*.
+n: Seventy-five. Eighty-five. Eighty. *Eighty*.
+n: Gap's gone. That's arbitrage. It's free money, and it dies the second anyone *notices*.
+b: So what do we do with four hundred *prawn cocktail*?
+n: Be early. Comment *SimplyTK* below for the link.
+
+# N05 | leverage-and-a-racing-pigeon | leverage | £10. £90 BORROWED. ONE PIGEON.
+voices n=cock kev=ibra you=sam
+n: You've got ten quid. You borrow ninety off Kev. And you buy a racing *pigeon*.
+n: The pigeon wins. It's worth a hundred and ten. You pay Kev back his ninety. You've got twenty. You've *doubled* your money.
+you: I'm *rich*!
+n: So you do it again. Ten of yours. Ninety of Kev's.
+n: The pigeon stops for a *chip*.
+n: Now it's worth ninety. That's down ten per cent. And you've lost a hundred per cent. Because the ninety... is *Kev's*.
+kev: That's my pigeon.
+n: That's ten times leverage. It doesn't make you right more often. It just makes everything *louder*.
+n: Comment *SimplyTK* below for the link. The pigeon's fine.
+
+# N06 | garys-iou | bond prices | NEVER LEND TO A MAN WITH A JET SKI
+voices n=liz a=priya gary=cock b=pro
+n: Gary owes you a hundred quid. He'll pay you back in a *year*. What's that IOU worth today?
+b: Gary's sensible. I'll give you *ninety-five*.
+n: Then Gary buys a *jet ski*.
+b: Eighty.
+n: Then Gary buys a helmet for his *dog*.
+b: *Fifty*.
+gary: I'm good for it!
+n: But look what just happened. If you buy it for fifty, and Gary does pay up? You've *doubled* your money.
+n: Price goes down. Yield goes *up*. That's every bond in the world. They're all just... Garys.
+n: Comment *SimplyTK* below for the link.
+
+# N07 | ice-cream-and-umbrellas | hedging | SHE SELLS ICE CREAM. HE SELLS UMBRELLAS.
+voices n=mark ice=frgirl um=scot
+n: She sells ice cream. He sells umbrellas. And they *hate* each other.
+n: Sunny day. She makes a hundred quid. He makes *nothing*.
+n: Rainy day. He makes a hundred. She's just stood there. With a *flake*.
+um: What if we went halves?
+n: Sun, fifty each. Rain, fifty each. Same money. *Every* day.
+ice: But I never get my big day!
+um: You never get your *bad* one, either.
+n: That's a hedge. You sell your best day, to get rid of your worst.
+n: Then it *snowed*.
+um: Right. Who sells *sledges*?
+n: There's always something you didn't hedge. Comment *SimplyTK* below for the link.
+
+# N08 | playground-market-maker | market making | HE'S EIGHT. HE'S A MARKET MAKER.
+voices n=rp kid=kid t=liz c=miku
+kid: I'll buy any sticker for *forty* pence. I'll sell you any sticker for fifty.
+n: He's eight. He doesn't like football. He's cleared nine *quid* since break.
+c: Which one's the best player?
+kid: Don't care. Who's *next*?
+n: That's a market maker. He doesn't guess who's good. He just stands in the middle, and keeps the *gap*.
+n: Then a boy turns up with sixty goalkeepers. All the *same* goalkeeper.
+kid: I'll buy at... *ten*.
+n: Too many of one thing, so he drops his price. Nobody *taught* him that.
+t: What is going on here?
+kid: Liquidity, Miss.
+n: Comment *SimplyTK* below for the link. Ask for the kid.
+
+# N09 | two-taxis-one-flight | Sharpe ratio | SAME AVERAGE. ONE'S ON TWO WHEELS.
+voices n=sam a=uncle b=mafia you=liz
+n: You've got a flight. There's two taxis. On average, they *both* take thirty minutes.
+a: Twenty-eight. Thirty-two. Thirty. Always about thirty.
+b: One time? *Four* minutes. Another time... we stopped for my cousin's wedding.
+n: Same average. Which one are you getting *in*?
+you: That one's on *two wheels*.
+n: So the average isn't enough. You want to know how bumpy the ride was. Divide the reward by the *bumps*.
+n: That's roughly the Sharpe ratio. It's how you compare a boring winner with a lucky *maniac*.
+b: So... airport?
+n: Comment *SimplyTK* below for the link. And wear a seat belt.

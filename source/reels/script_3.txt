@@ -1,0 +1,441 @@
+# H01 | market-on-pigeons | interview | MAKE ME A MARKET: PIGEONS
+voices n=funny int=rp a=sam b=jack c=priya
+int: Make me a market on the number of *pigeons* in Trafalgar Square.
+a: Four hundred?
+int: That's a *guess*.
+b: Between one... and a million.
+int: That's a *postcode*.
+c: Two hundred bid, three hundred offer.
+int: Why?
+c: Fifty on the steps. Five groups like that. Two fifty, give or take.
+int: I'll *buy* at three hundred.
+c: Wait. What do you *know*?
+n: A buy price. A sell price. A reason. And never trust a man holding *bread*.
+n: Comment *SimplyTK* below for the link.
+
+# H02 | market-on-tower-steps | interview | TOO WIDE OR TOO TIGHT?
+voices n=scot int=liz a=jack
+int: Make me a market on the number of *steps* in this tower.
+a: Ten bid, ten thousand offer.
+int: That's not a market. That's a *shrug*.
+a: Three hundred, at three hundred and *one*.
+int: Now you're just *lying*.
+n: Too wide, you're useless. Too tight, you're *lunch*.
+n: So work it out. Twelve floors. Twenty-five steps a floor. Three hundred. Then ask how wrong you could be.
+a: Two seventy, at three thirty.
+int: Better. Let's *check*.
+a: Three hundred... and... *twelve*.
+int: There is a lift, by the way.
+n: Comment *SimplyTK* below for the link. And take the lift.
+
+# H03 | market-on-a-bus | interview | HOW HEAVY IS THIS BUS?
+voices n=roblox int=german mia=priya drv=cock
+int: Make me a market on the weight of this *bus*.
+mia: Eight tonnes, at fourteen.
+int: That's wide.
+mia: I've got no information. Can I have some?
+int: A big elephant is about *six*.
+mia: Ten, at thirteen.
+int: Now eighty people get on.
+mia: That's another five and a half tonnes. *Fifteen and a half, at eighteen and a half*.
+n: She didn't get cleverer. She got *information*. And she moved.
+n: New fact, new price. That's the whole job.
+drv: Are you getting on, or *what*?
+n: Comment *SimplyTK* below for the link.
+
+# H04 | market-on-pies | interview | LOOK OUT OF THE WINDOW
+voices n=funny lan=liz ben=jack
+lan: Make me a market. How many *pies* will we sell tonight?
+ben: Two hundred, at two fifty.
+lan: I'll buy at two fifty.
+ben: Great! Two hundred, at two fifty.
+lan: I'll buy *again*.
+ben: Great! Two hundred, at two fifty!
+lan: And *again*.
+n: Stop. Ben. Look out of the *window*.
+n: Four coaches. It's the *rugby*.
+n: When somebody keeps buying, they know something. *Move your price*.
+ben: Four hundred, at five hundred?
+lan: *There* he is.
+n: That's adverse selection. Comment *SimplyTK* below for the link.
+
+# H05 | market-on-hairs | interview | MAKE ME A MARKET: MY HAIR
+voices n=rp int=mafia a=jack b=sam c=priya
+int: Make me a market on the number of hairs... on *my head*.
+n: Nobody breathes.
+a: I really couldn't say, sir.
+int: Out.
+b: A hundred thousand?
+int: Are you looking *at me*?
+c: Zero bid. At *one*.
+n: The plant dies.
+int: I'll buy at one.
+int: There's *two*. They've got names.
+n: Quote what you can see. Respect what they *know*.
+n: Comment *SimplyTK* below for the link. Sorry, Gary. Sorry, Steve.
+
+# H06 | market-on-this-interview | interview | HOW LONG WILL THIS INTERVIEW LAST?
+voices n=scot int=liz luca=mark
+int: Make me a market on how many *minutes* this interview will last.
+luca: Twenty, at thirty.
+int: I'll buy at thirty. So... tell me about your *childhood*.
+n: One hour. She's asking about his pets. *Individually*.
+n: Two hours. She's ordered a *curry*.
+n: Three hours. There's a *slideshow*.
+luca: Can I change my price?
+int: No.
+n: Never quote a tight market to the person holding the *stopwatch*.
+n: Comment *SimplyTK* below for the link. She's still going.
+
+# H07 | market-on-jelly-beans | interview | SHE OWNS TOO MANY JELLY BEANS
+voices n=roblox int=rp eve=priya x=sam y=jack
+int: There's a jar. Make me a market on the *jelly beans*.
+eve: Four hundred, at four fifty.
+x: I'll sell at four hundred.
+y: Same. *Sold*.
+x: Sold again!
+n: She keeps buying. She now owns *a lot* of jelly beans.
+n: Amateurs keep the same price, and *drown*.
+n: Pros lower both. They make people want to buy from *them*.
+eve: Three seventy, at four *ten*.
+y: Ooh. I'll buy at four ten.
+n: Sell one. Breathe. Sell another. *Flat*.
+n: You're not guessing the jar. You're managing the pile.
+int: It was four hundred and four.
+eve: Four hundred and *three*.
+n: Comment *SimplyTK* below for the link.
+
+# I01 | pace-treadmill-mental-maths | Optiver | CAN YOU KEEP UP WITH OPTIVER'S PACE?
+voices n=roblox
+n: Can you keep up with *Optiver's pace*? Seven questions. Six seconds each. The treadmill gets *faster*.
+n: Seventeen times four.
+n: Sixty-eight.
+n: Two hundred and six, minus eighty-eight.
+n: One eighteen.
+n: Three eighths, as a decimal.
+n: Point three seven five.
+n: Twelve per cent of fifty.
+n: Six.
+n: Fourteen squared.
+n: One ninety-six.
+n: Point nine times point eight.
+n: Point seven two.
+n: Seven hundred and two, divided by nine.
+n: Seventy-eight.
+n: Comment your score out of seven. The real pace is *eighty* in a row.
+n: Comment *SimplyTK* below for the link.
+
+# I02 | pace-sequence-sushi | Flow Traders | WHAT COMES NEXT?
+voices n=priya
+n: What comes *next*? Five sequences, on a sushi belt. Miss it, and it's *gone*.
+n: Two, six, twelve, twenty, thirty.
+n: Forty-two.
+n: Three, four, seven, eleven, eighteen.
+n: Twenty-nine.
+n: Five, eleven, twenty-three, forty-seven.
+n: Ninety-five.
+n: One, two, six, twenty-four, one twenty.
+n: Seven hundred and twenty.
+n: Last plate. Seven, ten, sixteen, twenty-eight, fifty-two.
+n: One *hundred*.
+n: Five out of five? Have a *prawn*. Comment your score.
+n: Comment *SimplyTK* below for the link.
+
+# I03 | pace-burning-pizza-fractions | IMC | FRACTIONS BEFORE THE PIZZA BURNS
+voices n=mafia
+n: Fractions to decimals. Six slices. The pizza is *burning*. Go.
+n: Three fifths.
+n: Point six.
+n: Seven twentieths.
+n: Point three five.
+n: Five eighths.
+n: Point six two five.
+n: Eleven twenty-fifths.
+n: Point four four.
+n: Three sixteenths.
+n: Point one eight seven five.
+n: Nine fortieths.
+n: Point two two *five*.
+n: Trading tests want these *instantly*. Not nearly instantly. Comment how many slices you *saved*.
+n: Comment *SimplyTK* below for the link.
+
+# I04 | pace-funfair-probability | Optiver | 5 PROBABILITY QUESTIONS. 1 TEDDY.
+voices n=cock
+n: Roll up! Five probability questions. Win a giant teddy, or lose your *dignity*.
+n: Two coins. Chance of at least one head?
+n: Three quarters.
+n: One die. Chance of a prime?
+n: One half.
+n: Two dice. Chance of a double?
+n: One in six.
+n: Three coins. All the same?
+n: One quarter.
+n: For the teddy. Two cards from a full deck. Are they *both* red?
+n: Just *under* a quarter. The first red card's already gone.
+n: Five out of five? Take the *bear*. Comment your score.
+n: Comment *SimplyTK* below for the link.
+
+# I05 | pace-race-start-reaction | reaction test | HOLD THE SCREEN WHEN IT GOES GREEN
+voices n=roblox
+n: Hold the screen the *second* it goes green. The number you freeze on is your *score*.
+n: Round one. Wait for it.
+n: Under two fifty? That's quick.
+n: Round two. Don't go *early*.
+n: That was *blue*. Blue is not green.
+n: Last one. For the *podium*.
+n: Trading tests really do time your reactions. So does your little *brother*.
+n: Comment your best number. Then comment *SimplyTK* below for the link.
+
+# I06 | pace-departure-board-memory | memory test | MOST PEOPLE BREAK AT 7
+voices n=liz
+n: Remember this number. When it disappears, say it *out loud*.
+n: Four, seven, two.
+n: Easy. Five digits.
+n: Now you're sweating. *Seven*.
+n: Most people break about here. *Nine*.
+n: Say it. *Without* scrolling back.
+n: If you got nine, the train's *yours*.
+n: Memory games turn up in trading tests, and they can be trained. Comment how far you got.
+n: Comment *SimplyTK* below for the link.
+
+# I07 | pace-sale-percentages | numerical test | THE SALE IS LYING TO YOU
+voices n=funny
+n: Boxing Day sales. Forty per cent off. Then *another* twenty per cent off. What's the real discount?
+n: Not sixty. *Fifty-two*.
+n: A price goes up fifty per cent. Then *down* fifty per cent. Where are you?
+n: Down a *quarter*.
+n: It's sixty quid, *after* twenty-five per cent off. What was it before?
+n: *Eighty*.
+n: Buy two, get one free. What's the discount?
+n: A *third*.
+n: Four out of four? You're allowed near the *tills*. Numerical tests are full of these.
+n: Comment *SimplyTK* below for the link.
+
+# J01 | hirevue-why-hire-you-interrogation | Goldman Sachs | "WHY SHOULD WE HIRE YOU?"
+voices n=liz bad=mafia good=rp you=jack
+n: Goldman Sachs might ask this in your next HireVue. Why should we *hire* you?
+bad: Start talking.
+you: I'm a hard worker!
+bad: So's my *kettle*.
+you: I'm passionate about finance!
+good: We've got four hundred people next door saying the *same thing*.
+you: Okay! *Okay*! I ran the tuck shop. It was losing forty quid a week. I cut the menu to six things. It made *ninety*.
+bad: Get this man a *coffee*.
+n: The problem. What you did. One *number*. That's a confession.
+n: Comment *SimplyTK* below for the link.
+
+# J02 | hirevue-tell-me-about-yourself-gong | Morgan Stanley | "TELL ME ABOUT YOURSELF"
+voices n=funny a=sam b=german c=priya
+n: Morgan Stanley might ask this in your next HireVue. Tell me about *yourself*. You've got thirty seconds. And there's a *gong*.
+a: So, I was born in Slough...
+b: I'd describe myself as a dynamic, results-driven...
+a: Well, my star sign is...
+c: I study engineering at Leeds. Last year I built an app that splits the gas bill. Ninety people use it. I want to do that... with *bigger* bills.
+n: What you do. One thing you built. Why *here*. Fifteen seconds. No gong.
+n: Comment *SimplyTK* below for the link.
+
+# J03 | hirevue-why-this-firm-court | J.P. Morgan | "WHY J.P. MORGAN?"
+voices n=rp j=grandpa l=liz you=mark
+j: The question before the court. Why... *J.P. Morgan*?
+you: The... culture?
+l: Objection! That's *every* bank.
+j: Sustained.
+you: The global reach?
+l: Objection! That's an *airline*.
+you: The people?
+l: *Name one*.
+you: At your markets insight day, someone on the rates desk told me she prices risk before breakfast. *That's* the job I want.
+l: No further questions.
+n: If it works for two banks, it works for *none*. Comment *SimplyTK* below for the link.
+
+# J04 | hirevue-weakness-at-the-doctors | Barclays | "WHAT'S YOUR GREATEST WEAKNESS?"
+voices n=scot doc=liz you=jack
+n: Barclays might ask this in your next HireVue. What's your greatest *weakness*?
+you: I'm a... perfectionist.
+doc: There's a lot of it going round. You're my *fortieth* today.
+you: I work too hard?
+doc: Ooh. That's *contagious*.
+you: I care too much?
+doc: *Nurse*!
+you: Okay. I used to say yes to everything. I missed a deadline in March. Now I decide what I'll drop, *before* I say yes.
+doc: Look at that. *Cured*.
+n: A real weakness. What it cost. What you changed. Comment *SimplyTK* below for the link.
+
+# J05 | hirevue-teamwork-rowing | UBS | "THERE'S NO 'WE' IN TEAM"
+voices n=rp cox=cock you=sam
+n: UBS might ask this in your next HireVue. Tell me about a time you worked in a *team*.
+you: We ran an event. We raised money. We all worked really well together.
+cox: Eight people in this boat. *One* of them's rowing. Which one are you?
+you: *We*?
+cox: There's no "we" in team, mate.
+you: I booked the venue. *I* rang forty companies. Six said yes. And that paid for it.
+cox: *There* he is!
+n: Say "we" for the result. Say "*I*" for the work.
+n: Comment *SimplyTK* below for the link.
+
+# J06 | hirevue-explain-a-share-to-a-five-year-old | HSBC | EXPLAIN A SHARE TO A 5-YEAR-OLD
+voices n=funny you=jack kid=kid
+n: HSBC might ask you to explain a *share* to a five-year-old. So we got a five-year-old.
+you: A share is a unit of equity ownership...
+kid: *Boring*.
+you: It confers a residual claim on...
+kid: I'm telling my *mum*.
+you: Okay. Your lemonade stand needs ten pounds. I give you one. Now I own a tenth of the stand.
+kid: So if I sell loads, you get some?
+you: Yeah!
+kid: And if I *drink* it all?
+you: Then I get nothing.
+n: If a five-year-old gets it, so does the interviewer. Comment *SimplyTK* below for the link.
+
+# J07 | hirevue-sell-me-this-pen-dragon | Citi | SELL A PEN TO A DRAGON
+voices n=scot dr=deep a=sam b=german c=priya
+n: Citi might ask you to *sell them this pen*. So we practised on a dragon.
+a: It's got really smooth ink...
+b: It comes in four colours...
+n: The third one doesn't talk about the *pen*.
+c: When did you last lose something, because you didn't write it down?
+dr: My *gold*. It's in cave three. Or cave *nine*.
+c: How much gold?
+dr: *All* of it.
+c: So, would you like to write down where the gold is?
+dr: I'll take *forty*.
+n: Ask first. Sell second. Comment *SimplyTK* below for the link.
+
+# J08 | hirevue-five-years-fortune-teller | Deutsche Bank | "WHERE DO YOU SEE YOURSELF IN 5 YEARS?"
+voices n=roblox t=liz you=mark
+n: Deutsche Bank might ask this in your next HireVue. Where do you see yourself in *five years*?
+you: In *your* job!
+t: I see... *security*.
+you: On a beach?
+t: The mists say... be *serious*.
+you: Really good at one market. Trusted with a small book. And the one the interns come and bother.
+t: I see... a *second round*.
+you: Really?
+t: No, love. I've got your email open.
+n: One skill. One responsibility. No beach. Comment *SimplyTK* below for the link.
+
+# K01 | goldman-handshake-line | Goldman Sachs | 360,000 HANDSHAKES
+voices n=funny
+n: Imagine shaking hands with everyone who applied for a Goldman Sachs internship last year. One a second. No *sleep*.
+n: It takes you four days... and four *hours*.
+n: Three hundred and sixty thousand people.
+n: Now shake hands with the ones who got *in*.
+n: You're done in forty-three *minutes*.
+n: Same line. Same hand. The difference is who practised before they *joined* it.
+n: Comment *SimplyTK* below for the link. And wash your hands.
+
+# K02 | citadel-elizabeth-line | Citadel | 77 TRAINS OF APPLICANTS
+voices n=liz
+n: Over a hundred and fifteen thousand people applied to intern at Citadel this year. Let's put them on the *Elizabeth line*.
+n: Fifteen hundred to a train. That's seventy-seven full trains. One every two and a half minutes, for over *three hours*.
+n: Now, the ones who got in. About three hundred and fifty.
+n: That's not seventy-seven trains. That's two *carriages*.
+n: Everybody else... mind the *gap*.
+n: Comment *SimplyTK* below for the link.
+
+# K03 | jp-morgan-queue-to-york | J.P. Morgan | THE QUEUE REACHES YORK
+voices n=rp
+n: Six hundred and thirty thousand people applied for a J.P. Morgan internship in *one year*. So let's make them queue.
+n: Start at *Big Ben*. One person every fifty centimetres.
+n: The queue goes past Watford. Past Leicester. Past *York*.
+n: And the number of places? Four thousand, one hundred.
+n: So the offers run out... at the *British Museum*.
+n: You can't choose the queue. You *can* choose how early you start.
+n: Comment *SimplyTK* below for the link. Greg from Doncaster, go home.
+
+# K04 | mckinsey-every-32-seconds | McKinsey | 1 APPLICANT EVERY 32 SECONDS
+voices n=roblox
+n: This video is thirty-two seconds long. By the end of it, one more person will have applied to *McKinsey*.
+n: Let's meet him. This is Greg.
+n: Greg's uploading his CV. Now Greg's typing in everything that was already *on* his CV.
+n: Greg's cover letter says, "Dear Sir or Madam". Greg. *No*.
+n: They get about a million applications a year. They hire fewer than one in a *hundred*.
+n: Three. Two. One.
+n: Greg's in the pile. Good luck, *Greg*.
+n: Be better than Greg. Comment *SimplyTK* below for the link.
+
+# K05 | cv-vs-fastest-man | CV | YOUR CV vs THE 100 METRES
+voices n=scot
+n: A recruiter's first look at your CV lasts seven point four seconds. Let's *race* it.
+n: On your marks. The fastest hundred metres ever, against... your *CV*.
+n: She reads your name. Your uni. Your last job. She skips the hobbies. She skips "team player". *Twice*. And... *bin*.
+n: He's still *running*. Nine point five eight.
+n: You were rejected before he hit the *tape*.
+n: So put the good stuff first. The job. What you did. How *much*.
+n: Comment *SimplyTK* below for the link, and rate yours.
+
+# K06 | jane-street-pay-in-meal-deals | Jane Street | PAID IN MEAL DEALS
+voices n=cock
+n: What if Jane Street paid its interns... in *meal deals*?
+n: The advertised rate in New York is three hundred thousand dollars a year. For an intern, that's about five thousand, seven hundred a *week*.
+n: At four quid each, that's over *eleven hundred* meal deals. Every week.
+n: That's a hundred and sixty a day. One every nine minutes. Including while you're *asleep*.
+n: They're not paying for sandwiches. They're paying for how you *think*.
+n: Comment *SimplyTK* below for the link. And take a prawn mayo.
+
+# K07 | every-optiver-intern-two-buses | Optiver | EVERY OPTIVER INTERN = 2 BUSES
+voices n=funny drv=cock you=jack
+n: Every Optiver intern in the world... fits on *two buses*.
+n: It's estimated at a hundred to a hundred and fifty a summer. Every office. Every *country*.
+n: One bus. Full. Second bus. Nearly full. *Ding ding*. That's *everyone*.
+n: And at the bus stop... everybody *else*.
+n: The ticket isn't your CV. It's eighty questions, in eight minutes.
+drv: Twelve times twelve?
+you: One four four!
+drv: On you get.
+n: Comment *SimplyTK* below for the link.
+
+# L01 | santas-online-assessment | North Pole | SANTA'S ONLINE ASSESSMENT
+voices n=rp elf=kid santa=deep b=priya
+n: Even the *elves* have an online assessment now.
+n: Eighty presents. Eight minutes. Six seconds a present. With *negative marking*.
+elf: Is this a bike, or a scooter?
+n: Wrong. Minus one. That child got a *printer*.
+santa: Why should I hire you?
+elf: I'm really passionate about Christmas!
+santa: *Everyone* here is passionate about Christmas, Keith.
+n: The elf who got it had been practising since *July*.
+b: Sixty-four parcels. No returns.
+santa: Ho, ho... *hired*.
+n: Comment *SimplyTK* below for the link. Keith did.
+
+# L02 | christmas-dinner-cousin | Goldman Sachs | YOUR COUSIN GOT A GOLDMAN OFFER
+voices n=funny aunt=liz cous=rp you=jack gran=liznan
+n: Christmas dinner. Your cousin's got a *Goldman offer*. You've got a paper hat.
+aunt: And what are *you* doing this summer?
+n: You put a whole roast potato in your mouth. You can't answer. *Genius*.
+n: Then Uncle Steve asks. Then Grandad. You're out of *potatoes*.
+n: Then someone pulls a cracker. The joke's a brainteaser.
+cous: Two ropes. Each one burns for an hour, but *unevenly*. How do you time forty-five minutes?
+n: The cousin... doesn't *know*.
+you: Light one at both ends, and the other at one end. When the first one's gone, light the other end of the second.
+gran: Give this child his cousin's *pudding*.
+n: Comment *SimplyTK* below for the link. And save me a potato.
+
+# L03 | secret-santa-at-goldman | Goldman Sachs | SECRET SANTA AT GOLDMAN
+voices n=liz md=rp
+n: Secret Santa at *Goldman Sachs*. Ten pound limit. It takes four *months*.
+n: First, a pitch book. "Project Reindeer". Sixty slides.
+n: Someone values a candle. "Assume it burns for eight *years*."
+n: Legal has questions about the *mince pie*.
+md: What's our exit strategy on the *mug*?
+n: The new intern just... bought *socks*.
+n: The whole room stops. On time? *Under budget*?
+md: Who *is* that?
+n: He's a managing director now.
+n: Comment *SimplyTK* below for the link. Not socks.
+
+# L04 | new-years-eve-countdown | New Year | "THIS YEAR I'M APPLYING EARLY"
+voices n=roblox crowd=crowd mate=sam you=jack
+crowd: Ten! Nine! Eight!
+n: New Year's Eve. And you've just made a *resolution*.
+you: This year, I'm applying *early*!
+crowd: Seven! Six!
+mate: Early for summer 2027? Mate. Loads of those opened in *July*.
+crowd: Five! Four!
+you: What's open *now*?
+crowd: Three! Two!
+mate: Off-cycles. Late spring weeks. And practice.
+crowd: *One*!
+n: Everyone else starts on Monday. You start *tonight*.
+n: Comment *SimplyTK* below for the link. Happy New Year.

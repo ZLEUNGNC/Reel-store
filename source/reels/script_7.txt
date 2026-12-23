@@ -1,0 +1,139 @@
+# 201 | costume-party-optiver-recruiter | Optiver | HE WENT AS AN OPTIVER RECRUITER
+voices n=funny rio=jack a=german b=miku girl=priya
+n: Rio went to a costume party as an *Optiver* recruiter. Their real test is eighty maths questions, in eight *minutes*.
+n: So that's how he talks to *people*.
+a: Hi! Where's the *toilet*?
+rio: Seven times eight. Six *seconds*.
+a: Er... fifty...
+rio: Too slow. Hold it *in*.
+n: You want a crisp? Maths question. You want your *coat*? Maths question.
+n: There's a leaderboard on the fridge. The dog's *third*.
+b: Do you like my costume?
+rio: What's twelve per cent of *fifty*?
+b: ...Six?
+rio: Then it's a six. Out of *ten*.
+n: By midnight, one girl's got all the *pizza*. She's on question seventy-one.
+girl: It's fifty-*six*, by the way.
+n: Ten minutes a day. That's all she *did*. Comment *SimplyTK* below for the link.
+
+# 202 | costume-party-jane-street-recruiter | Jane Street | SHE WENT AS A JANE STREET RECRUITER
+voices n=cock pri=frwoman a=sam b=scot
+n: Paz went to a costume party as a *Jane Street* recruiter. They're famous for brain teasers. So you can't just walk *in*.
+pri: There are three doors. Behind one of them... is the *party*.
+a: It's *raining*.
+pri: Pick a *door*.
+n: He picks a door. It's a *cupboard*. There are nine people in there *already*.
+n: And Jane Street write all their code in a language hardly anybody else uses. It's called *OCaml*.
+n: She made a guest book. It's written in *OCaml*. Nobody can sign it.
+a: I just want to write "happy *birthday*".
+pri: You're missing a *bracket*.
+n: Then the host brings out his cake.
+pri: Ten pounds says he can't blow them all *out*.
+b: It's my *birthday*.
+pri: *Fifteen*.
+n: He missed *one*. So she takes his fifteen quid. And his *slice*.
+n: Practise the puzzles before you *knock*. Comment *SimplyTK* below for the link.
+
+# 203 | costume-party-citadel-recruiter | Citadel | HE WENT AS A CITADEL RECRUITER
+voices n=roblox hugo=rp host=cock dj=miku mum=liz
+n: Hugo went to a costume party as a *Citadel* recruiter. The party starts at eight. He got there at five. In the *morning*.
+host: Mate. I'm in my *pyjamas*.
+hugo: I've done your washing up. And your *tax return*.
+n: They're known for paying people silly money. So he tries to hire *everyone*.
+hugo: What are they *paying* you?
+dj: Nothing. It's my sister's birthday.
+hugo: I'll *double* it.
+dj: ...*Deal*.
+n: He hires the DJ. He hires the magician. He hires the *bouncy castle*.
+mum: I start on *Monday*.
+host: You're my *mum*.
+n: By ten o'clock, everybody at the party works for Hugo. And nobody's *dancing*.
+hugo: Right. Who can stay *late*?
+n: It's a party. They were all going to stay late *anyway*.
+n: You don't need silly money to start. You need ten *minutes*. Comment *SimplyTK* below for the link.
+
+# 204 | costume-party-mckinsey-recruiter | McKinsey | SHE WENT AS A MCKINSEY RECRUITER
+voices n=scot cleo=frgirl a=jack host=mark
+n: Cleo went to a costume party as a *McKinsey* recruiter. Companies pay them to come round, and say what's *wrong*.
+a: Great *party*!
+cleo: I've made some *slides*.
+n: Slide one. The music's too loud. Slide two. Nobody can *hear* it.
+cleo: And you've got nine people, and eight *chairs*.
+a: So... get another *chair*?
+cleo: No. We lose *Gary*.
+n: Gary's on the *pavement*. He'd brought a *quiche*.
+host: Hang on. This is my *house*.
+cleo: And you've been a brilliant host. But we're going in a different *direction*.
+n: Now he's on the pavement *too*. At least there's quiche.
+n: Then she sends him the *bill*. For telling him he was one chair short.
+n: Practise saying it out loud, before somebody's *paying* you. Comment *SimplyTK* below for the link.
+
+# 205 | costume-party-jp-morgan-recruiter | J.P. Morgan | HE WENT AS A J.P. MORGAN RECRUITER
+voices n=priya dev=uncle b=scot
+n: Dev went to a costume party as a {J.P. Morgan|*JPMorgan*} recruiter. He's set up a little desk, outside the *toilet*.
+b: Is it *free*?
+dev: Have you *applied*?
+b: I just need a *wee*.
+dev: Upload your CV, please. And then type it all out *again*.
+n: Behind him, there's a queue. It goes down the stairs. It goes past the *shops*.
+dev: We've had six hundred and thirty *thousand* applications.
+b: For the *toilet*?
+b: How long's it going to *be*?
+dev: Eight to ten *weeks*.
+n: And there's one girl already in there. She applied in *September*.
+n: Go early. Comment *SimplyTK* below for the link. And wash your hands.
+
+# 206 | costume-party-sig-recruiter | SIG | HE WENT AS A SIG RECRUITER
+voices n=mafia mack=southern a=liz b=miku
+n: Mack went to a costume party as a *SIG* recruiter. They teach their new traders to play *poker*. That's actually *true*.
+n: So he's got his poker face on. And he won't take it *off*.
+a: Hi! I like your *hat*!
+mack: What do you *want*?
+a: ...To say I like your *hat*.
+b: Knock *knock*!
+mack: You're *bluffing*.
+b: It's a *joke*.
+mack: That's what a bluffer would *say*.
+n: Somebody offers him a sausage roll. He stares at it for nine *minutes*.
+n: Then his mum turns up. And she's brought the baby *photos*.
+mack: I'm *fine*.
+n: His eye *twitched*.
+a: He's *bluffing*!
+n: Everybody cracks under pressure. Unless they've *practised*. Comment *SimplyTK* below for the link.
+
+# 207 | costume-party-deloitte-recruiter | Deloitte | SHE WENT AS A DELOITTE RECRUITER
+voices n=rp nia=mark a=miku bar=ibra host=liz
+n: Nia went to a costume party as a *Deloitte* recruiter. They check other people's sums for a *living*. So she's checking the *party*.
+a: Can I have a balloon?
+nia: There are nine. If you take one, there'll be *eight*.
+a: ...*Yes*?
+nia: I'll need that in *writing*.
+n: She counted the balloons. She counted the guests. She counted the sausages on *sticks*. Twice.
+nia: There's one *missing*.
+n: The music stops. Everybody looks at *Barry*.
+bar: ...I was *hungry*.
+nia: Have you got a *receipt*?
+n: Sorry, Barry.
+n: She doesn't call the police. She does something much *worse*. She gives him a *form*.
+host: Who *invited* her?
+n: The person who notices the missing sausage gets the job. Comment *SimplyTK* below for the link.
+
+# 208 | everyone-came-as-a-recruiter | Goldman, Optiver, McKinsey, Jane Street | THE THEME WAS "SOMETHING SCARY"
+voices n=deep gs=rp op=jack mc=frwoman js=mark gh=priya
+n: The theme was "something *scary*". So everybody came as a *recruiter*.
+gs: We'll be in *touch*.
+op: Where do you see yourself in five *years*?
+mc: Tell me about a time you *failed*.
+js: And what's this gap on your *CV*?
+n: Forty recruiters. In one haunted house. And nobody to *recruit*.
+n: Then the door creaks open. It's one student. She's come as a *ghost*.
+n: Forty heads turn *round*.
+gs: What's your biggest *weakness*?
+gh: The washing *machine*.
+op: How would your friends *describe* you?
+gh: *Boo*.
+mc: And why do you want to work *here*?
+gh: I only came for the *crisps*.
+n: By the time she'd found her coat, she had four *offers*. She read every one. Twice. And she said...
+gh: *Unfortunately*.
+n: Be the one they chase. Comment *SimplyTK* below for the link.

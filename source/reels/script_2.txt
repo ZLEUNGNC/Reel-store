@@ -1,0 +1,470 @@
+# D01 | lecture-cv-founder-vs-tesco | CV rater | FOUNDER & CEO vs TESCO
+voices n=roblox m=sam you=jack
+n: You're in lecture. Your mate leans over.
+m: Let's compare CVs. Founder. And *CEO*.
+you: Of *what*?
+m: A clothing brand.
+n: It's sold one hoodie. To his *mum*.
+you: I stacked shelves at Tesco.
+n: You put both through the *CV rater*.
+n: "Passionate entrepreneur with a vision." Thirty-eight.
+n: "Restocked six aisles a shift. Trained four new starters." *Eighty-one*.
+m: But I'm a CEO!
+you: Of *one hoodie*.
+n: Numbers beat titles. Comment *SimplyTK* below for the link, and rate yours.
+
+# D02 | lab-cv-five-internships | CV rater | 5 INTERNSHIPS. ZERO NUMBERS.
+voices n=priya m=german you=liz
+n: You're in a chemistry lab. Your mate's got *five* internships on his CV. You've got one project. Let's compare.
+m: Assisted with various tasks.
+m: Assisted with *further* tasks.
+m: Assisted... *senior* tasks.
+you: I built a thing that predicts when the library's empty. Tested it for thirty days. It was right on *twenty-six*.
+n: The rater doesn't count internships. It counts what you *did*.
+n: Fifty-two. *Eighty-four*.
+m: I could have assisted with that.
+n: "Assisted" is where bullet points go to die.
+n: Comment *SimplyTK* below for the link, and rate yours.
+
+# D03 | old-hall-cv-translated | CV rater | WHAT YOUR CV REALLY MEANS
+voices n=rp a=priya b=cock
+n: Two friends swap CVs at the back of a lecture. Here's what they say... and what they *mean*.
+a: Spearheaded cross-functional logistics.
+b: He carried some *chairs*.
+b: Managed high-value client relationships.
+a: She worked in a *chicken shop*.
+a: Leveraged data-driven insights to optimise nutrition.
+b: He counted his *nuggets*.
+n: Now try it plain. What you did. How big. What changed.
+b: Served two hundred people a shift, and halved the queue.
+a: That's actually *better*.
+n: Plain beats fancy. Every time. Comment *SimplyTK* below for the link, and rate yours.
+
+# D04 | library-cv-four-stars | CV rater | 4 STARS FOR EXCEL
+voices n=liz m=mark you=jack
+n: Your mate's CV has a photo, a pie chart of his *personality*, and four out of five stars for Excel.
+you: Who gave you the stars?
+m: *Me*.
+you: What do you have to do for the fifth?
+m: Pivot tables.
+n: Two pages. Three colours. One skill. *Confidence*.
+n: Yours is one page. Black and white. Every line's got a number in it. It looks *boring*.
+n: It scores eighty-eight.
+m: What did mine get?
+n: Four. Out of a *hundred*.
+n: Boring gets read. Comment *SimplyTK* below for the link, and rate yours.
+
+# E01 | lecture-1v1-mental-maths | 1v1 | LECTURE 1V1: MENTAL MATHS
+voices n=funny m=sam you=jack p=grandpa
+n: You're in lecture. Your mate slides his laptop over. One V one. Loser asks the lecturer a question. *Out loud*.
+n: Mental maths. Same questions. One go each. Highest score wins.
+n: Fifteen per cent of eighty.
+you: Twelve!
+n: Point three times point seven.
+m: Point two one!
+n: Seventeen sixes.
+you: A hundred and two!
+n: Nineteen all. Last question. Four four six, plus three seven six.
+m: Eight...
+you: Eight *twenty-two*!
+n: He puts his hand up. Slowly.
+m: Sir? Is this the right lecture?
+p: No. This is *Norwegian*.
+n: Pick your victim. Comment *SimplyTK* below for the link.
+
+# E02 | lecture-1v1-arrow-game | 1v1 | THE LECTURER JOINED OUR 1V1
+voices n=roblox p=rp
+n: Your lecturer says no laptops. So you one V one your mate on your *phones*.
+n: The arrow game. Answer the middle arrow. Ignore the rest. If it's red, do the *opposite*.
+n: Left. Right. Right. Red... *left*! He cracks.
+n: You're four points up. Then a third player joins. Username... *Prof D*.
+n: Nobody's breathing.
+n: Forty-one. Forty-nine. *Seventy-three*.
+p: Phones away. And I want a rematch on *Thursday*.
+n: Comment *SimplyTK* below for the link, and send it to your lecturer. Don't. Do.
+
+# E03 | lecture-1v1-chimp-test | 1v1 | WE LOST A 1V1 TO A CHIMP
+voices n=scot m=mark
+n: You one V one your mate on the *Chimp Test*. In a zoology lecture. This was a mistake.
+n: Numbers flash up. They hide. You tap them in order. One more every round.
+n: You get to nine. He gets to *ten*. He's doing a little dance.
+n: Then the lecturer brings out today's *guest*.
+n: The chimp looks at his screen. The chimp *sighs*.
+n: Eleven. Twelve. *Thirteen*.
+n: The chimp shakes his hand. He's very *gracious* about it.
+m: Is he applying this year?
+n: You'd better hope not. Comment *SimplyTK* below for the link.
+
+# F01 | puzzle-cheat-detector | puzzle | 99% ACCURATE. SO IS HE GUILTY?
+voices n=funny p=rp you=jack m=mark
+n: You're in lecture. An alarm goes off. It says your mate *cheated*.
+p: The detector is ninety-nine per cent accurate.
+you: So he's ninety-nine per cent *guilty*!
+m: How many people actually cheat?
+p: One in a thousand.
+m: So test a hundred thousand essays. A hundred cheats. It catches ninety-nine. But it also flags one per cent of the honest ones. That's *nine hundred and ninety-nine*.
+you: So the chance that you cheated is...
+m: *Nine* per cent.
+p: Case dismissed.
+you: So... *did* you?
+m: Nine per cent.
+n: That's Bayes. Interviewers love it. Comment *SimplyTK* below for the link.
+
+# F02 | puzzle-average-speed | puzzle | 30MPH THERE. AVERAGE 60?
+voices n=roblox you=priya m=sam
+n: Your mate's an engineer. So you ask him this in lecture.
+you: You drive to uni at thirty miles an hour. How fast do you drive home, to average *sixty* for the whole trip?
+m: *Ninety*. Easy.
+you: Nope.
+m: Thirty and ninety. Average sixty. I'm an *engineer*.
+you: Say uni's thirty miles away. Getting there took an hour. To average sixty, over sixty miles, how long have you got?
+m: An hour.
+m: I've *used* the hour.
+you: So how fast?
+m: Two hundred? *Nine* hundred?
+you: Teleport.
+n: It's impossible. Average speed is total distance, over total *time*.
+n: Send it to an engineer. Then comment *SimplyTK* below for the link.
+
+# F03 | puzzle-heads-heads-vs-heads-tails | puzzle | HEADS-HEADS OR HEADS-TAILS?
+voices n=rp you=jack m=priya p=grandpa
+n: Roman history lecture. Your mate pulls out a coin.
+m: Which takes *longer* to show up? Heads-heads... or heads-tails?
+you: Same. It's a fair coin.
+m: Heads-tails takes four flips, on average. Heads-heads takes *six*.
+you: That's *illegal*.
+m: You've got a head. You want a tail. You miss? That's another head. You're still *halfway there*.
+m: But if you want heads again, and you miss? That's a tail. Back to the *start*.
+you: Oh, that's *horrible*.
+p: Excuse me. Caesar is *dying*.
+n: Six versus four. Same coin. Comment *SimplyTK* below for the link.
+
+# F04 | puzzle-plane-seat | puzzle | WHAT'S THE CHANCE YOU GET YOUR SEAT?
+voices n=scot you=priya m=jack
+n: A hundred people board a plane. The first one's lost his boarding pass. So he sits *anywhere*.
+n: Everyone else takes their own seat, unless it's taken. Then they pick at random. You're *last* on. What's the chance you get your seat?
+m: One in a hundred.
+you: *Half*.
+m: Half? It's *chaos* back there!
+you: Only two seats ever end the chaos. *His*, or mine. And everybody picking at random is equally likely to pick either.
+m: So it's a coin flip.
+you: It's a coin flip.
+m: There's a *baby* in my seat.
+n: Fifty-fifty. Comment *SimplyTK* below for the link.
+
+# F05 | puzzle-mustard-doughnut | puzzle | SPIN THE BOX, OR TAKE THE NEXT ONE?
+voices n=funny you=liz m=sam
+n: Six doughnuts, in a ring. Two of them, side by side, are full of *mustard*. Your mate bites one. It's jam.
+n: Your turn. Take the next one round? Or *spin* the box again?
+m: Spin it. Obviously.
+you: Spin it, and it's two in six. One in *three*.
+m: And the next one?
+you: You had one of four jams. Only *one* of them sits right before the mustard. So it's one in *four*.
+m: So don't spin.
+you: Don't spin.
+n: Good decision. Bad *doughnut*.
+you: One in four still happens.
+n: That's trading. Comment *SimplyTK* below for the link.
+
+# F06 | puzzle-potatoes | puzzle | WHERE DID MY POTATOES GO?
+voices n=scot you=priya m=cock
+n: You've got a hundred kilos of potatoes. They're ninety-nine per cent water. You leave them in the sun until they're ninety-*eight* per cent water. What do they weigh?
+m: Ninety-nine kilos.
+you: *Fifty*.
+m: One per cent! You lost *one per cent*!
+you: The dry bit weighs one kilo. That never changes. At the start, it's one per cent. Now it's *two*. So one kilo is two per cent of...
+m: *Fifty*.
+m: Where did my *potatoes* go?
+n: Watch the bit that doesn't change. That's the whole trick.
+n: Comment *SimplyTK* below for the link.
+
+# F07 | puzzle-share-a-birthday | puzzle | 23 PEOPLE OR 253?
+voices n=liz you=mark m=sam
+n: How many people do you need in this lecture, for a fifty-fifty chance that two of them *share a birthday*?
+m: Half of three six five. So... one eight three.
+you: *Twenty-three*.
+m: No chance. I've never met *anyone* with my birthday.
+you: That's a different question. For somebody to share *yours*, you need two hundred and fifty-three.
+m: Why's it so different?
+you: Because twenty-three people make two hundred and fifty-three *pairs*. And you're only in twenty-two of them.
+m: So it's not about *me*?
+you: It's never been about you.
+n: Comment *SimplyTK* below for the link.
+
+# F08 | puzzle-every-roll-was-even | puzzle | EVERY ROLL WAS EVEN
+voices n=rp m=jack you=germangirl p=grandpa
+n: Philosophy lecture. You roll a die until you get a six. Every single roll was *even*. On average, how many rolls did it take?
+m: Two, four, six. One in three. So... *three* rolls.
+you: One and a half.
+m: That's not even a *number* of rolls.
+you: Long games nearly always hit an odd number. So if you never saw one... it was probably over *fast*.
+m: So the evidence... is that nothing *happened*?
+p: Finally. Somebody's *listening*.
+n: One point five. It breaks everyone the first time. Comment *SimplyTK* below for the link.
+
+# F09 | puzzle-the-host-tripped | puzzle | THE HOST TRIPPED. DO YOU SWITCH?
+voices n=roblox m=sam you=liz
+n: Three doors. One offer. Two goats. You pick door one.
+n: Then the host *trips*. He falls through door three. It's a goat. Do you switch?
+m: Always switch! It's two thirds! Everyone *knows* this!
+you: That's if the host knows where the goats are.
+m: He's *lying* on the goat!
+you: He fell. It was luck. He could have hit the offer. So now it's *fifty-fifty*.
+m: So it doesn't matter?
+you: Nope.
+m: I've been switching my whole *life*.
+n: Same goat. Different reason. Different answer. Comment *SimplyTK* below for the link.
+
+# F10 | puzzle-25-horses | puzzle | 25 HORSES. 5 LANES. HOW MANY RACES?
+voices n=cock you=priya m=jack
+n: Twenty-five horses. Five lanes. No stopwatch. What's the fewest races to find the *three* fastest?
+m: Five heats, then a final. *Six*.
+you: What if the second fastest was in the same heat as the *fastest*?
+m: Then I've sent it home.
+you: After six, you know the winner. But second and third are still hiding. There's *five* suspects. One more race.
+m: Seven?
+you: *Seven*.
+m: Can someone say sorry to that horse?
+n: Losing once doesn't mean you're slow. Comment *SimplyTK* below for the link.
+
+# G01 | optiver-cap-ministry-of-sound | Optiver | OPTIVER CAP AT MINISTRY OF SOUND
+voices n=funny b=mafia adam=jack girl=priya
+n: Adam wore his Optiver cap to *Ministry of Sound*. The bouncer looks at the cap.
+b: Optiver?
+adam: Yeah.
+b: Make me a market. How many people inside?
+adam: *Loads*?
+b: Not tonight, mate.
+n: The girl behind him doesn't even look up.
+girl: Twelve hundred, at thirteen hundred.
+b: In you go.
+n: So for six weeks, Adam made markets on *everything*. The bus. The chips. His nan.
+adam: Eleven ninety, at twelve ten.
+b: Tight. I like it. Not in those *shoes*, though.
+n: Comment *SimplyTK* below for the link. And change your shoes.
+
+# G02 | goldman-socks-jane-street-only | Goldman Sachs | "SORRY, JANE STREET ONLY"
+voices n=liz b=cock tout=mafia girl=priya ollie=jack
+n: Ollie's in the queue for *Heaven*. New shirt. Goldman Sachs socks. The bouncer looks down.
+b: Sorry, pal. *Jane Street* only.
+n: There's a man on the corner, selling Jane Street socks. Forty quid.
+tout: Socks! Get your *socks*!
+n: He's in. For four minutes. Because the girl at the bar actually *works* there.
+girl: Nice socks. Three coins. What's the chance of exactly *two* heads?
+ollie: I'll get the drinks.
+n: It's three in eight, Ollie.
+n: He left by the fire exit. The socks get you in. The *maths* keeps you in.
+n: Comment *SimplyTK* below for the link.
+
+# G03 | citadel-gilet-at-fabric | Citadel | THE GUEST LIST IS A LEADERBOARD
+voices n=roblox door=liz zac=sam
+n: There's a guest list at *fabric* tonight. It's the OA leaderboard.
+door: Name?
+zac: I'm wearing the *Citadel gilet*.
+door: I can see that. *Name*.
+zac: Zac?
+door: Zac. Four thousand, two hundred and *eleventh*.
+n: A girl in Crocs walks straight past him.
+door: Evening, *third*.
+n: So Zac goes home. And opens *SimplyTK*. Every drill he does moves him up the *board*. One a night. Thirty nights.
+n: He's back. He's *eighty-ninth*. He's wearing Crocs.
+door: Now *that's* a look.
+n: Nobody checks the gilet. They check the *score*.
+n: The real one's got a board for players, a board for your *uni*, and a league that resets every *Monday*.
+n: OA leaderboards. Weekly leagues. 1v1s. Do your OA prep on simplytk.com. Comment *SimplyTK* below for the link.
+
+# G04 | jane-street-hoodie-in-a-cab | Jane Street | THE CAB DRIVER USED TO BE A TRADER
+voices n=funny d=cock zain=mark
+n: Zain gets in a cab, in a *Jane Street* hoodie. The driver looks in the mirror.
+d: Jane Street? I did eleven years on a trading desk. Fifteen per cent of two forty?
+zain: Is this the quickest route?
+d: *Thirty-six*. Seven eighths, as a decimal?
+zain: You can just drop me here.
+d: We're on the *motorway*, son.
+n: Forty minutes. Nineteen questions. He got *two*.
+n: He gave the driver five stars. The driver gave him... two.
+n: "Polite. Can't do *fractions*."
+n: Practise before someone else is driving. Comment *SimplyTK* below for the link.
+
+# G05 | imc-scarf-football-chant | IMC | THE WHOLE STAND FOUND OUT
+voices n=scot fan=cock cal=jack crowd=crowd
+n: Callum wore an IMC scarf to the football. Nineteen thousand people. And *one* of them works there.
+fan: Oi! Which desk are you on?
+cal: The... *brown* one?
+n: It starts with one bloke. Then a row. Then the whole *stand*.
+crowd: He's never applied! He's never applied!
+n: The away fans join in. The *referee* joins in.
+n: They put him on the big screen.
+n: Eight weeks of practice later. Same seat. Same scarf.
+crowd: He's done the O A! He's done the O A!
+n: *Earn* the scarf. Comment *SimplyTK* below for the link.
+
+# G06 | sig-beanie-on-a-chairlift | SIG | STUCK ON A CHAIRLIFT WITH A REAL TRADER
+voices n=rp man=german finn=jack
+n: Finn's in a *SIG beanie*, on a chairlift, in the Alps. And the man next to him works at SIG.
+n: The lift *stops*.
+man: Which desk are you on?
+finn: A... *standing* desk.
+n: Finn looks for the door. It's a *chairlift*.
+man: Quick one. I deal you two cards. What's the chance they're a *pair*?
+n: Finn stares at the mountain.
+finn: Three... fifty-firsts?
+man: That's one in seventeen. That is... *correct*. Are you on the quant team?
+finn: I'm in second year.
+man: Then *apply*. Then wear the hat.
+n: Comment *SimplyTK* below for the link.
+
+# G07 | goldman-tote-meets-her-dad | Goldman Sachs | HER DAD WORKS AT GOLDMAN
+voices n=liz dad=rp sam=sam
+n: Sam took a Goldman Sachs tote bag to meet his girlfriend's *dad*. Guess where her dad works.
+dad: Which desk are you on?
+sam: It's from *Ikea*.
+dad: Which *division*, Sam.
+sam: *Long* division?
+n: A fork stops. The dog leaves the room.
+dad: Walk me through a DCF.
+sam: Is that near *Croydon*?
+n: Eleven weeks of practice questions later. Same table. Same lasagne.
+sam: Project the cash flows. Discount them back. Add the terminal value.
+dad: Somebody pass this man the *garlic bread*.
+n: Comment *SimplyTK* below for the link.
+
+# G08 | jp-morgan-fleece-at-the-barber | J.P. Morgan | NEVER LIE TO YOUR BARBER
+voices n=funny b=cock you=jack bro=mark
+n: Never tell your *barber* you work at J.P. Morgan.
+b: No way! My brother's there. I'll *call* him.
+n: He's half done. You've got one sideburn. You can't *leave*.
+bro: Which floor are you on?
+you: *Carpet*?
+n: The clippers stop. The whole shop goes quiet. A kid puts down his lollipop.
+b: That'll be *double*.
+n: So you walked home with half a haircut, and a full reason to apply.
+n: Comment *SimplyTK* below for the link. Then finish the haircut.
+
+# G09 | hrt-backpack-airport-security | Hudson River Trading | "OCCUPATION?" "HIGH-FREQUENCY TRADER."
+voices n=roblox o=liz jay=mark
+n: Airport security. He's wearing a *Hudson River Trading* backpack.
+o: Occupation?
+jay: High-frequency trader.
+o: How *high*?
+jay: Six foot?
+n: She opens the bag. One banana. One library fine. *Zero* offers.
+o: This bag says you're a trader. This bag also says... *swimming kit*.
+n: He missed the flight. Six hours. One app. He did every fraction there *is*.
+o: Occupation?
+jay: *Student*. For now.
+o: Good lad.
+n: Comment *SimplyTK* below for the link. And eat the banana.
+
+# G10 | jane-street-tie-at-a-wedding | Jane Street | SPEAK NOW...
+voices n=rp vic=grandpa man=cock dan=jack bride=priya
+n: Dan wore a *Jane Street tie* to his best friend's wedding. The aunties are thrilled. The photographer's moved him to the front.
+vic: If anyone knows of any reason why these two should not be married...
+man: He doesn't *work* at Jane Street!
+n: Gasps. The cake *leans*.
+vic: That's not really the question.
+man: I interview there! I've never *seen* him!
+dan: I've got a first round. On *Tuesday*.
+bride: Then what are you doing at a *wedding*? Go and practise!
+n: Priorities. Comment *SimplyTK* below for the link.
+
+# G11 | nan-bet-a-tenner-on-you | Optiver | NAN'S GOT A TENNER ON YOU
+voices n=liz caller=cock nan=liznan
+n: You wore an Optiver jumper to your nan's. Nan told the whole *bingo hall*.
+caller: On its own, number four... and Jamie's at *Optiver*!
+n: You haven't applied. So you tell Nan. And Nan goes very *quiet*.
+nan: Jamie. I've got a *tenner* on you.
+n: They're running a book. You're eight to one. Sixty pensioners are checking your *streak*.
+nan: Have you done your *sequences*?
+n: Six weeks. No days off. The email lands in the middle of a full house.
+nan: Eighty *quid*! And well done, love.
+n: Don't let Nan down. Comment *SimplyTK* below for the link.
+
+# G12 | jane-street-hoodie-pub-quiz | Jane Street | NEVER WEAR IT TO A PUB QUIZ
+voices n=cock host=scot you=jack
+n: Never wear a Jane Street hoodie to a *pub quiz*.
+n: Everyone wants you. Table nine offers you *chips*.
+host: Maths round! For the win. What's thirteen *squared*?
+n: The whole pub turns to you. You look at the hoodie. The hoodie can't *help* you.
+you: A hundred and... fifty?
+n: A man drops his *pie*.
+host: A hundred and sixty-*nine*!
+n: Table nine takes the chips back. One. By. *One*.
+n: Buy the hoodie. But learn the squares. Comment *SimplyTK* below for the link.
+
+# G13 | eleven-optiver-caps-on-the-tube | Optiver | 11 OPTIVER CAPS. 0 EMPLOYEES.
+voices n=funny w=liz
+n: Two people in Optiver caps get on the same *Tube*. Neither of them works at Optiver.
+n: They nod. It's a nod that says, "busy day on the desk?" Both of them are *terrified*.
+n: Next stop. A third cap. Then a fourth.
+n: Eleven Optiver caps. One carriage. *Zero* employees.
+n: Then a woman in a plain coat looks up from her phone.
+w: Does anyone here actually *work* at Optiver?
+n: They all get off. It isn't even a *station*.
+n: She doesn't own the cap. She's on question seventy-eight.
+n: Comment *SimplyTK* below for the link.
+
+# G14 | fancy-dress-recruiter-ghosted-everyone | Goldman Sachs | HE WENT AS A RECRUITER
+voices n=roblox guest=priya theo=sam
+n: Theo went to a fancy dress party as a Goldman Sachs *recruiter*. He *ghosted* everyone.
+guest: Hi! I love your costume!
+theo: Thanks so much for your interest. We'll be in touch.
+n: He never spoke to her again.
+guest: Can I just get past?
+theo: Due to the *high volume* of requests...
+n: Someone asked him where the bathroom was. He replied three weeks later. "*Unfortunately*."
+n: He won best costume. Nobody got *feedback*.
+n: You can't control the ghosting. You *can* control the test. Comment *SimplyTK* below for the link.
+
+# G15 | citadel-gilet-price-tag | Citadel | THE GROUP CHAT ZOOMED IN
+voices n=funny a=mark b=liz
+n: Noah posted a mirror selfie in a *Citadel gilet*. The group chat zoomed in.
+a: Is that a *price tag*?
+b: He's wearing it on a thirty-day *return*.
+n: They zoom in again. Behind him, there's a laptop. On the laptop... "how to get a job at *Citadel*".
+n: They zoom in *again*.
+a: Bro. You're on *page one*.
+n: So Noah leaves the chat. And joins the leaderboard.
+n: Day thirty. The gilet goes back. The *score* doesn't.
+a: Proud of you, man.
+b: Wait. *Zoom in*.
+n: Comment *SimplyTK* below for the link.
+
+# G16 | optiver-shirt-at-the-gym | Optiver | "WHAT'S YOUR MAX?"
+voices n=roblox guy=mafia you=jack
+n: You wore an Optiver shirt to the gym. A man the size of a *fridge* walks over.
+guy: Optiver? What's your *max*?
+you: Sixty kilos?
+guy: No, bro. *Eighty in eight*.
+n: He's not talking about the *bench*.
+guy: Twelve squared!
+you: One four four!
+guy: Light weight! Point six times point seven!
+you: Point four two!
+guy: One more! Nine *sixteenths*!
+you: I can't feel my *brain*!
+n: That's the good pain. Never skip brain day. Comment *SimplyTK* below for the link.
+
+# G17 | excited-to-share | Optiver | HE TYPED "EXCITED TO SHARE"
+voices n=rp prof=grandpa
+n: Josh typed, "Optiver. *Excited to share*." And pressed post by accident. He hadn't finished the sentence.
+n: Four hundred likes. His old headteacher's *crying*. His dentist is proud.
+n: Then the lecturer stops the lecture.
+prof: Let's hear it for *Josh*! Optiver's newest trader!
+n: Three hundred people clap. He *bows*. Why did he bow?
+n: Then his phone buzzes. "Someone at Optiver viewed your profile."
+n: And again. And *again*.
+n: "Hi Josh. Quick question."
+n: He's got six weeks to finish that sentence. Comment *SimplyTK* below for the link.
+
+# G18 | the-dog-got-the-interview | Optiver | THE DOG GOT THE INTERVIEW
+voices n=funny w=liz you=jack
+n: You put an Optiver bandana on your *dog*. Now strangers ask the dog for stock tips.
+n: One bark, buy. Two barks, sell. He's up nine per cent.
+n: Then a woman in the park gives him her *card*.
+w: We'd love to get him in for a first round.
+you: *I'm* also applying.
+w: Can you sit?
+n: You sit. She writes something *down*.
+n: But he's done twenty minutes a day. He's got a *streak*. What have you got?
+n: Don't lose to the dog. Comment *SimplyTK* below for the link.

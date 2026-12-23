@@ -1,0 +1,223 @@
+{
+"S04": {
+"scr": "deck"
+},
+"S05": {
+"scr": "cv"
+},
+"S06": {
+"scr": "oa"
+},
+"S07": {
+"scr": "market"
+},
+"S09": {
+"scr": "oa, board@leaderboard"
+},
+"S10": {
+"scr": "puzzle",
+"stk": {
+"puzzle": {
+"q": "Interest rates go up. What happens to bond prices?",
+"a": [
+"They go down",
+"They go up",
+"Nothing"
+],
+"ok": 0,
+"at": 1.2
+}
+}
+},
+"U05": {
+"scr": "cv"
+},
+"V04": {
+"scr": "cv"
+},
+"W03": {
+"scr": "cv"
+},
+"409": {
+"scr": "daily, streak@streak"
+},
+"410": {
+"scr": "hire"
+},
+"411": {
+"scr": "hire"
+},
+"412": {
+"scr": "firms"
+},
+"413": {
+"scr": "oa"
+},
+"414": {
+"scr": "track"
+},
+"415": {
+"scr": "hire"
+},
+"416": {
+"scr": "cv"
+},
+"417": {
+"scr": "hire"
+},
+"418": {
+"scr": "hire"
+},
+"419": {
+"scr": "cv"
+},
+"420": {
+"scr": "puzzle",
+"stk": {
+"puzzle": {
+"q": "Interest rates go up. What happens to bond prices?",
+"a": [
+"They go down",
+"They go up",
+"Nothing"
+],
+"ok": 0,
+"at": 1.2
+}
+}
+},
+"421": {
+"scr": "streak",
+"stk": {
+"streak": {
+"to": 30
+}
+}
+},
+"422": {
+"scr": "prob"
+},
+"423": {
+"scr": "logic"
+},
+"424": {
+"scr": "prob"
+},
+"425": {
+"scr": "puzzle",
+"stk": {
+"puzzle": {
+"q": "There at 60. Back at 30. What was your average?",
+"a": [
+"45",
+"40",
+"50"
+],
+"ok": 1,
+"at": 1.4
+}
+}
+},
+"426": {
+"scr": "weak"
+},
+"427": {
+"scr": "puzzle",
+"stk": {
+"puzzle": {
+"q": "Two colours of sock. How many do you grab to get a pair?",
+"a": [
+"3",
+"2",
+"10"
+],
+"ok": 0,
+"at": 1.4
+}
+}
+},
+"428": {
+"scr": "oa"
+},
+"429": {
+"scr": "logic"
+},
+"430": {
+"scr": "bet"
+},
+"504": {
+"scr": "hire"
+},
+"505": {
+"scr": "daily"
+},
+"506": {
+"scr": "board"
+},
+"507": {
+"scr": "weak"
+},
+"508": {
+"scr": "firms"
+},
+"510": {
+"scr": "track"
+},
+"605": {
+"scr": "firms"
+},
+"606": {
+"scr": "league"
+},
+"607": {
+"scr": "seq"
+},
+"608": {
+"scr": "track"
+},
+"609": {
+"scr": "market"
+},
+"610": {
+"scr": "puzzle",
+"stk": {
+"puzzle": {
+"q": "Interest rates go up. What happens to bond prices?",
+"a": [
+"They go down",
+"They go up",
+"Nothing"
+],
+"ok": 0,
+"at": 1.2
+}
+}
+},
+"611": {
+"scr": "oa"
+},
+"703": {
+"scr": "board"
+},
+"704": {
+"scr": "firms, weak@page"
+},
+"705": {
+"scr": "puzzle",
+"stk": {
+"puzzle": {
+"q": "Interest rates go up. What happens to bond prices?",
+"a": [
+"They go down",
+"They go up",
+"Nothing"
+],
+"ok": 0,
+"at": 1.2
+}
+}
+},
+"706": {
+"scr": "1v1"
+}
+}

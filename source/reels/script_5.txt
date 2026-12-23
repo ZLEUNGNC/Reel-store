@@ -1,0 +1,317 @@
+# O01 | the-lily-pad-yesterday | puzzle | WHEN WAS THE POND HALF FULL?
+voices n=rp m=jack you=priya frog=deep
+n: A lily pad *doubles* in size every day. On day forty-eight, it covers the whole pond. When was the pond *half* covered?
+m: Half of forty-eight. Twenty-four.
+you: Forty-*seven*.
+m: That's *yesterday*!
+you: It doubles every day. So the day before it's full, it's half. The day before that, a quarter.
+m: So on day forty...
+you: It's not even half of one *per cent*. You wouldn't have noticed.
+frog: *I* noticed.
+n: Doubling looks like nothing. Then it looks like *everything*. Comment *SimplyTK* below for the link.
+
+# O02 | seventeen-minutes-to-the-zombies | puzzle | 17 MINUTES. 4 MATES. 1 TORCH.
+voices n=deep m=miku you=liz z=ibra
+n: Four mates. One bridge. One torch. And the zombies get here in *seventeen* minutes.
+n: Crossing takes them one minute, two, five, and *ten*. Two at a time. At the slower one's pace. And you can't cross without the torch.
+m: Easy. I'm quickest. I'll walk everybody over.
+n: Nineteen minutes. You've been *eaten*.
+you: Send one and two. That's two. One runs back. *Three*. Now five and ten go *together*. Thirteen.
+you: Two runs back. Fifteen. One and two go again. *Seventeen*.
+z: Oh, that's *clever*.
+n: Hide the slow ones behind each other. And leave someone fast on the far side.
+n: Comment *SimplyTK* below for the link. Run.
+
+# O03 | the-heavy-gold-bar | puzzle | 8 GOLD BARS. 2 WEIGHINGS.
+voices n=mafia boss=mafia nick=cock you=sam
+n: Eight gold bars. One of them's heavier. That's the *real* one. And the scales only work *twice*.
+nick: Four against four!
+you: Then two against two. Then one against one. That's *three*, Nick.
+nick: Can't we just... pick 'em *up*?
+you: Three against three. If they balance, it's one of the two we left out. *Weigh* them.
+nick: And if they don't?
+you: It's in the heavy three. Weigh one against one. If they balance... it's the one you're *holding*.
+nick: I'm *holding* it?
+n: Don't split it in half. Split it in *three*.
+n: Comment *SimplyTK* below for the link. We were never here.
+
+# O04 | three-ants-one-pizza | puzzle | 3 ANTS. 1 SLICE. NO CRASHES?
+voices n=funny a=mafia b=scot c=frman
+n: Three ants. One slice of pizza. One ant on each *corner*. They each pick a direction, and walk along the edge.
+n: What's the chance that nobody *crashes*?
+a: I'm goin' left.
+b: I'm goin' *right*.
+c: Then we have a *problem*.
+n: Each ant's got two choices. Two, times two, times two. That's *eight* ways to walk.
+n: They only miss each other if they all go the same way round. That's two of the eight. *One in four*.
+a: We could just *eat* it.
+b: Aye. That's the answer.
+n: Comment *SimplyTK* below for the link.
+
+# O05 | a-rope-around-the-earth | puzzle | ADD 1 METRE. HOW BIG IS THE GAP?
+voices n=jack m=sam you=priya
+n: Tie a rope around the middle of the Earth. *Tight*. Now make it one metre longer. How big's the gap underneath?
+m: Nothing. It's forty thousand *kilometres*. You've added a *metre*.
+you: Sixteen *centimetres*. All the way round.
+m: No. You couldn't fit a *hair* under it.
+you: You could fit a *cat* under it.
+m: Fine. What if it's a football?
+you: Add a metre? Sixteen centimetres.
+m: And a *planet*?
+you: Sixteen *centimetres*.
+n: It's one metre, over two pi. The size of the thing never comes into it. Comment *SimplyTK* below for the link.
+
+# O06 | a-hundred-prisoners | puzzle | FROM IMPOSSIBLE TO 31%
+voices n=rp g=ibra m=miku you=mark
+n: A hundred prisoners. A hundred boxes. One number in *each*. Everyone gets fifty goes to find their own number.
+g: If *one* of you fails, nobody goes home.
+m: So guess. Fifty-fifty each. A hundred times in a *row*.
+you: That's basically *zero*. Don't guess. Open the box with your own number on it.
+you: It says seventy-one. So go to box seventy-*one*. It says eight. Go to eight. Follow the chain.
+m: And that helps *how*?
+you: Now you all win together, or you all lose together. It's *thirty-one* per cent.
+g: From *nothing*?
+n: Nobody got any extra information. They just stopped guessing *separately*.
+n: Comment *SimplyTK* below for the link.
+
+# O07 | the-kings-thousand-bottles | puzzle | 1,000 BOTTLES. ONE TURNS YOU INTO A FROG.
+voices n=liz king=pro j=jack t=cock
+king: I have a thousand bottles of wine. One of them turns you into a *frog*. The party is *tomorrow*.
+n: How many tasters do you need to find it?
+king: A *thousand*?
+j: *Ten*.
+n: Number every bottle in ones and zeros. Each taster is one *digit*. If your digit's a one, you take a sip.
+n: Tomorrow, look at who's a *frog*. That's the number of the bottle.
+j: Ten tasters. Two choices each. That's a thousand and twenty-four. One night.
+t: I've had five hundred glasses of wine, your *majesty*.
+n: Ten yes-or-no answers can find one thing in a *thousand*. Comment *SimplyTK* below for the link.
+
+# O08 | the-second-roll | puzzle | IS THIS GAME WORTH A FIVER?
+voices n=southern d=southern m=ibra you=priya
+d: Roll the die. I pay you that many pounds. Don't like it? You get *one* more roll. Five pounds to play.
+m: One to six. The average's three fifty. That's a rip-off.
+you: That's *one* roll. We've got two.
+you: If the first one's a four, five or six, we keep it. That's half the time, and it averages *five*.
+you: If it's a one, two or three, we roll again. That's three fifty.
+m: So halfway between five, and three fifty...
+you: Four *twenty-five*.
+m: And he wants a *fiver*.
+d: Worth a *try*.
+n: Work out what it's worth. *Then* open your wallet. Comment *SimplyTK* below for the link.
+
+# O09 | the-seagull-and-the-coins | puzzle | GO SECOND. WIN 7 TIMES IN 8.
+voices n=cock m=miku you=scot
+n: Never pick *first*. Watch.
+you: Pick any three coin flips in a row.
+m: Heads, heads, *heads*.
+you: Fine. I'll have tails, heads, heads. We keep flipping. First one to show up *wins*.
+n: He's just lost. He doesn't *know* it yet.
+m: Same coin. Same chance!
+you: Unless the first three are all heads, there's a *tail* before yours. And a tail, then heads, heads... is *mine*.
+m: So I only win if I win *straight away*.
+you: One time in eight.
+n: Then the seagull took the *coin*.
+n: Comment *SimplyTK* below for the link.
+
+# O10 | the-missing-pound | puzzle | WHERE DID THE OTHER POUND GO?
+voices n=roblox a=jack b=liz c=german p=cock
+n: Three friends pay ten pounds each for a hotel room. Thirty quid.
+n: The manager says it's only twenty-five. So he gives the porter a fiver to take back. The porter keeps *two*. They get a pound each.
+a: So we paid nine each. That's twenty-seven.
+b: Plus the porter's two. Twenty-*nine*.
+c: Where's the other *pound*?
+n: Friendships have *ended* over this.
+b: Hang on. The two is *inside* the twenty-seven. Twenty-five in the till. Two in his *pocket*.
+a: So there's no missing pound?
+p: There's a missing *porter*.
+n: They added a number they should have taken away. Tests do that to you on *purpose*. Comment *SimplyTK* below for the link.
+
+# O11 | say-no-to-37-flats | puzzle | SAY NO TO THE FIRST 37
+voices n=liz ag=cock m=sam you=mark
+n: You're viewing a hundred flats. You've got to say yes or no on the *spot*. How do you get the best one?
+ag: This one's got a shower *in the kitchen*.
+m: We'll take it.
+you: We say no to the first *thirty-seven*.
+m: No matter *what*?
+you: No matter what. Then we take the next one that beats *all* of them.
+m: But number three had a *balcony*.
+you: And number fifty's got a balcony, and a *door*.
+n: It gets you the very best one thirty-seven times in a hundred. Nothing does better.
+ag: Number fifty's just gone, by the way.
+n: It's called the secretary problem. Comment *SimplyTK* below for the link.
+
+# O12 | two-eggs-a-hundred-floors | puzzle | 2 EGGS. 100 FLOORS.
+voices n=deep m=miku you=priya hen=liznan
+n: Two eggs. A hundred floors. Find the highest floor you can drop one from, without it *breaking*. What's the fewest drops you need?
+m: Drop it from fifty!
+you: It breaks. Now you've got one egg, and forty-nine floors, one at a *time*.
+m: So go up in tens?
+you: Better. *Nineteen*, worst case.
+you: Start at fourteen. Then up thirteen. Then *twelve*. Every time you use a drop, take a smaller step.
+m: So it's always...
+you: *Fourteen*. Whatever happens.
+hen: You're doing *what* with my eggs?
+n: Balance the worst cases. That's the whole trick. Comment *SimplyTK* below for the link.
+
+# O13 | five-pirates-98-coins | puzzle | HE KEPT 98 COINS. THEY VOTED YES.
+voices n=ibra cap=ibra a=cock b=frman c=scot
+n: Five pirates. A hundred gold coins. The captain splits it. If half the crew votes yes, it *stands*. If not, he walks the *plank*.
+cap: Ninety-eight for me.
+a: *What*?
+cap: None for you. One for you. None for you. One for *you*.
+n: And it *passed*.
+b: Why did you say yes to *one* coin?
+c: Because if he goes, the next captain gives me *nothing*.
+n: He worked it out from the end. Two pirates left. Then three. Then four. He only had to beat... *nothing*.
+n: Game theory. You don't have to be generous. You have to be one coin better than *next time*.
+n: Comment *SimplyTK* below for the link.
+
+# P01 | higher-or-lower-lift | quick test | GET IT WRONG AND THE LIFT DROPS
+voices n=funny
+n: Higher, or *lower*? Get one wrong, and the lift *drops*.
+n: Five eighths. Is that higher or lower than point six?
+n: *Higher*. Point six two five.
+n: Three sevenths. Higher or lower than point four five?
+n: *Lower*. Just under point four three.
+n: Seven ninths. Higher or lower than three quarters?
+n: *Higher*.
+n: The square root of fifty. Higher or lower than seven?
+n: *Higher*. By a whisker.
+n: Top floor. Point three, squared. Higher or lower than point one?
+n: *Lower*. Point zero nine.
+n: That's what *Optiver's* online test feels like. Eighty sums. Eight *minutes*. Practise it on *SimplyTK*.
+n: Still standing? Comment your floor. Then comment *SimplyTK* below for the link.
+
+# P02 | true-or-false-alien-buzzer | quick test | TRUE OR FALSE. NO THINKING.
+voices n=roblox
+n: True, or *false*. You've got three seconds. Say it out loud.
+n: Every prime number is odd.
+n: *False*. Two's sitting right there.
+n: Nought point nine, going on forever, equals one.
+n: *True*. Exactly one. Sorry.
+n: Double the sides of a square, and you double its area.
+n: *False*. You get four times as much.
+n: A hundred and eleven is prime.
+n: *False*. It's three times thirty-seven.
+n: Last one. Half of a third is bigger than a fifth.
+n: *False*. It's a sixth.
+n: *Optiver* give you eighty sums, in eight *minutes*. No calculator. Practise it on *SimplyTK*.
+n: How many did you get? Comment it. Then comment *SimplyTK* below for the link.
+
+# P03 | climb-the-squares | quick test | HOW HIGH CAN YOU CLIMB?
+voices n=scot
+n: Square numbers. Up a *mountain*. Miss one, and you're back with the goats.
+n: Thirteen squared.
+n: A hundred and sixty-nine.
+n: Sixteen squared.
+n: Two fifty-six.
+n: Nineteen squared.
+n: Three *sixty-one*.
+n: Air's getting thin. Twenty-five squared.
+n: Six twenty-five.
+n: The summit. *Thirty-five* squared.
+n: Twelve twenty-five. Here's the trick. Three times four is twelve. Stick twenty-five on the *end*.
+n: *Flow Traders* put you through a timed maths test, before they even *meet* you. Practise it on *SimplyTK*.
+n: Works for anything ending in five. How high did you get? Comment *SimplyTK* below for the link.
+
+# P04 | splitting-the-bill | quick test | WHO'S GOOD AT MATHS?
+voices n=liz w=frman d=cock
+w: The bill.
+n: Six of you. Nobody can do *maths*. So it's on you.
+n: Forty-eight pounds. Plus twelve and a half per cent service.
+n: Fifty-*four*.
+n: Split six ways.
+n: Nine pounds each.
+d: I only had a *starter*.
+n: Dave pays six. Split the rest between the other five.
+n: Nine pounds *sixty*.
+n: Dave's card's been *declined*. Now split the whole fifty-four between five.
+n: Ten pounds *eighty*. Each. Thanks, Dave.
+n: *Flow Traders* start with timed maths too. Dave wouldn't get past the *first page*. Practise it on *SimplyTK*.
+n: Four out of four? You never pay again. Comment *SimplyTK* below for the link.
+
+# P05 | paint-shop-colours | focus test | SAY THE COLOUR. NOT THE WORD.
+voices n=mark
+n: Say the *colour* of the paint. Not the word. Out *loud*.
+n: Easy ones first.
+n: Red. Blue. Green. Fine.
+n: Now the labels are on the *wrong tins*.
+n: That was *blue*. You said yellow, didn't you?
+n: Six in a row. *Go*.
+n: Your brain reads faster than it looks. That's called the *Stroop* effect.
+n: Last row. Twice as fast. Your whole flat's *listening*.
+n: Trading tests check this. Can you ignore what's shouting at you?
+n: *IMC's* online test has games for this. Attention. Memory. *Reactions*. Practise them on *SimplyTK*.
+n: Comment how many you got wrong. Then comment *SimplyTK* below for the link.
+
+# P06 | number-line-up | quick test | ONE OF THESE NUMBERS IS GUILTY
+voices n=mafia
+n: One of these numbers doesn't belong. *Point him out*.
+n: Three. Five. Nine. Eleven. Thirteen.
+n: It's *nine*. The rest are prime.
+n: Sixteen. Twenty-five. Thirty-six. Forty-eight. Sixty-four.
+n: *Forty-eight*. He's no square.
+n: One. Two. Three. Five. Eight. Twelve.
+n: *Twelve*. Should've been thirteen.
+n: Last line-up. Ninety-seven. A hundred and one. Ninety-one. A hundred and three.
+n: *Ninety-one*. Seven times thirteen. He's been getting away with it for *years*.
+n: *IMC* give you twenty-four number patterns, in eighteen *minutes*. Practise them on *SimplyTK*.
+n: Comment how many you caught. Then comment *SimplyTK* below for the link.
+
+# P07 | count-the-crates | spatial test | HOW MANY CRATES?
+voices n=cock
+n: How many crates? Count the ones you *can't* see.
+n: Warm-up. You've got four seconds.
+n: *Ten*. Six on the floor, three on top, one on top of that.
+n: Next pallet.
+n: *Fourteen*. Nine. Four. One.
+n: Last one. Somebody's nicked a few.
+n: *Twenty-three*. It should be twenty-seven. Four missing off the top.
+n: Did you count, or did you *subtract*? The quick ones subtract.
+n: *IMC's* online test is four quick games, against the *clock*. Practise for it on *SimplyTK*.
+n: Comment your score. Then comment *SimplyTK* below for the link. And mind the forklift.
+
+# P08 | five-oh-one-darts | mental maths | DARTS PLAYERS ARE FASTER THAN YOU
+voices n=ibra
+n: Darts players do this in *two seconds*. After a pint. Five hundred and one.
+n: He scores one hundred and *forty*. What's left?
+n: Three sixty-one.
+n: *Eighty-five*. What's left?
+n: Two seventy-six.
+n: *One hundred*!
+n: One seventy-six.
+n: One hundred and *thirty-six*!
+n: *Forty*. So what does he need to finish?
+n: Double *twenty*.
+n: *Optiver* ask for eighty sums in eight minutes. That's one every six *seconds*. Practise it on *SimplyTK*.
+n: Game shot! No calculator. No paper. Just *reps*. Comment *SimplyTK* below for the link.
+
+# P09 | the-letter-train | sequences | THESE AREN'T NUMBERS
+voices n=rp
+n: These sequences aren't *numbers*. What letter's on the last carriage?
+n: M. T. W. T. F.
+n: *S*. Saturday.
+n: J. F. M. A. M.
+n: *J*. June.
+n: O. T. T. F. F. S. S.
+n: *E*. One, two, three, four, five, six, seven... eight.
+n: Express train. S. M. H. D. W. M.
+n: *Y*. Second, minute, hour, day, week, month... *year*.
+n: You were looking for a sum. It was a *list*. Comment how many you got.
+n: *Akuna's* online test has sequences too. Numbers, and *letters*. Practise them on *SimplyTK*.
+n: Then comment *SimplyTK* below for the link.
+
+# P10 | follow-the-offer | focus test | WHICH CUP IS THE OFFER UNDER?
+voices n=mafia
+n: There's an offer letter under one of these cups. Keep your eye on it.
+n: Nice and *slow*.
+n: Which one?
+n: The *left*. That was free.
+n: A bit quicker.
+n: Which *one*?
+n: The *middle*.
+n: Now I'm not being nice.
+n: Go on, then. *Which one*?
+n: The *right*. If you got that, you were actually paying attention.
+n: *IMC's* online test checks this. How long can you really *focus*? Practise it on *SimplyTK*.
+n: Focus is a skill, and tests *measure* it. Comment your score out of three. Then comment *SimplyTK* below for the link.

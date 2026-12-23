@@ -1,0 +1,924 @@
+# Q01 | market-on-unread-emails | interview | GUESS MY UNREAD EMAILS
+voices n=funny int=pro a=miku b=liz
+int: How many *unread emails* have I got? Give me a low guess, and a *high* one.
+a: Fifty to a *hundred*.
+n: The whole table laughs. Somebody has to *sit down*.
+int: That's before my *coffee*.
+b: Can I see the phone? Just the *outside*.
+n: She looks at the little red bubble. The number doesn't *fit* in the bubble.
+b: Ten thousand, to *sixteen* thousand.
+int: Why?
+b: Five digits. And you've been here eight years.
+int: Thirteen thousand, four hundred and *two*.
+n: She didn't know the answer. She found out how *big* it was. Then she guessed. Traders call that making a *market*.
+int: Most of them are from *you*, Colin.
+n: Comment *SimplyTK* below for the link.
+
+# Q02 | market-on-the-river-thames | interview | HOW LONG IS THE THAMES?
+voices n=scot int=rp a=jack
+int: How long's the *River Thames*? In miles. A low guess, and a *high* one.
+a: Fifty to five *hundred*.
+int: You could fit *Wales* in there.
+n: So he stops rowing. And he starts *thinking*.
+a: London to the Cotswolds is about a hundred miles, in a straight line.
+int: Is this a straight line?
+n: They hit a *swan*.
+a: No. It wiggles. So, double it. A hundred and ninety, to two *thirty*.
+int: Two hundred and *fifteen*.
+n: Start with something you know. Then ask how it's *wrong*.
+int: Right. Now row us *back*.
+n: Comment *SimplyTK* below for the link.
+
+# Q03 | market-on-the-interviewers-age | interview | NEVER GUESS THIS
+voices n=mark int=liz a=sam b=german c=priya
+int: How old do you think I *am*? Low guess. And *high*.
+n: The room goes cold. The biscuits go *back in the tin*.
+a: Twenty-one... to twenty-*two*?
+int: I've got a *mortgage*.
+b: Seventy to...
+n: He was never *seen* again.
+c: What year did you start here?
+int: Two thousand and *nine*.
+c: Straight from uni? So about twenty-one then. Thirty-seven, to thirty-*nine*.
+int: Thirty-*nine*?
+c: Oh, no.
+int: I'm joking. I'm thirty-*eight*. You start on Monday.
+n: Don't guess. Ask for one fact, and *build* on it. Comment *SimplyTK* below for the link.
+
+# Q04 | eight-hundred-people-guess-an-ox | true story | 787 PEOPLE GUESSED. ALL WRONG. SPOT ON.
+voices n=grandpa farm=cock lad=miku
+n: In 1906, at a country fair, nearly eight hundred people tried to guess the weight of an *ox*.
+farm: Five hundred pounds!
+lad: Two *thousand*!
+n: Butchers. Farmers. A man who'd come for the *cider*.
+n: Then a scientist called Francis Galton asked for all the tickets. He lined them up, and looked at the one in the *middle*.
+n: It was off by less than *one per cent*.
+n: Everybody was wrong. But they were wrong in different *directions*. So it cancelled out.
+lad: So the crowd's a *genius*?
+farm: Only if they're not all copying *Derek*.
+n: That's what a market price is. Eight hundred guesses, in one number. Comment *SimplyTK* below for the link.
+
+# R01 | why-trading-on-the-couch | Optiver | "WHY TRADING?"
+voices n=liz th=german you=jack
+n: Optiver might ask you this in an interview. Why *trading*?
+you: The money.
+th: And how does the money make you *feel*?
+you: Rich?
+th: Mm. Tell me about your *father*.
+you: He's also into the money.
+n: She writes something down. She underlines it. *Twice*.
+you: Okay. I ran a sweepstake in halls. Everyone kept betting on Brazil, so I had to keep changing the odds. And I got it wrong. *Loudly*. And I couldn't stop thinking about it.
+th: *There* it is.
+n: Say what you did when no one was paying you. That's the reason.
+th: That'll be ninety pounds.
+n: Comment *SimplyTK* below for the link.
+
+# R02 | team-conflict-in-the-ring | Bank of America | "TELL ME ABOUT A CONFLICT"
+voices n=funny coach=mafia you=sam ref=cock
+n: Bank of America might ask this in your next HireVue. Tell me about a *conflict* in your team.
+you: I don't really *have* conflicts.
+ref: One! Two! Three!
+coach: Get up, kid! Nobody believes that!
+you: My teammate was lazy, and I was *right*!
+ref: Four! Five!
+coach: Now you just sound *difficult*!
+you: We both wanted to lead! So I asked him what he was worried about. It was the *deadline*. We split it in two. We finished a day early.
+n: *Ding ding ding*.
+coach: That's it! What he wanted! What you did! How it *ended*!
+n: Nobody has to lose. Comment *SimplyTK* below for the link.
+
+# R03 | what-stock-would-you-buy | Fidelity | "WHAT STOCK WOULD YOU BUY?"
+voices n=cock st=cock you=priya
+n: Fidelity might ask you this. What *stock* would you buy?
+st: Come on, darling! What's looking good today?
+you: The big AI one! It's gone up *loads*!
+st: So's my rent. Am I buying my *rent*?
+you: Everyone loves it?
+st: Everyone loved *kale*.
+you: Okay. This one. It's dropped a third, because everyone thinks it's going off. But I've counted. They're selling *more* boxes than last year.
+st: And if you're wrong?
+you: If the boxes slow down, I'm *out*.
+n: What does everyone think? What have you seen? And what would change your *mind*?
+st: Now *that's* a melon.
+n: Practise it out loud. Comment *SimplyTK* below for the link.
+
+# R04 | any-questions-for-us | Nomura | "ANY QUESTIONS FOR US?"
+voices n=southern sh=southern you=miku bar=liz
+n: Final round. High noon. And then they say it. "Any *questions* for us?"
+you: No. I think you've covered *everything*.
+n: The piano stops.
+you: How much *holiday* do I get?
+n: The piano player leaves *town*.
+you: What does the company... *do*?
+n: The *horse* leaves town.
+you: What did your best intern do in week one, that nobody asked them to?
+n: Nobody's ever heard the sheriff go *quiet* before.
+sh: Well now. Pull up a *chair*, son.
+n: And tip the piano player.
+n: Bring three. Make them about the *work*. Comment *SimplyTK* below for the link.
+
+# R05 | walk-me-through-your-cv-bus-tour | Lazard | "WALK ME THROUGH YOUR CV"
+voices n=priya you=jack p=scot dr=cock
+n: Lazard might open with this. "*Walk me through your CV*."
+you: Welcome aboard! On your left, twenty nineteen. *GCSE Geography*.
+n: Everybody looks. It's a *car park*.
+you: Coming up, my bronze Duke of Edinburgh. We got lost for *four hours*.
+p: Are we *still* lost?
+you: And just behind that bin, I was deputy form captain.
+n: They've started jumping *off*.
+dr: Three stops, mate! That's all anyone *wants*!
+you: Okay! I liked maths, so I did economics. I ran a society, so I learned to sell. And I sold it to companies... so now I want to do *that*.
+n: Where you started. What changed. Why you're here. *Ding ding*.
+n: Comment *SimplyTK* below for the link.
+
+# R06 | pressure-in-a-submarine | Jefferies | "HOW DO YOU HANDLE PRESSURE?"
+voices n=deep cap=ibra you=miku
+n: Jefferies might ask this in your next interview. How do you handle *pressure*?
+cap: Dive! One hundred metres!
+you: I thrive under pressure!
+n: A bolt pops *out*.
+cap: Two hundred!
+you: I just... stay really *calm*!
+n: The wall is now the *floor*.
+cap: He's giving me *nothing*! Three hundred!
+you: Our speaker cancelled two hours before the event! I wrote down everything that could still go wrong. I fixed the top *two*. Two hundred people came. Nobody noticed!
+cap: Up! *Up*! Take her up!
+n: Don't say you're calm. Tell them about the day you had to *be* calm.
+n: Comment *SimplyTK* below for the link.
+
+# S01 | optiver-bucket-hat-at-a-festival | Optiver | THE SINGER STOPPED THE SHOW
+voices n=roblox sing=ibra tom=sam crowd=crowd
+n: Tom wore an Optiver bucket hat to a *festival*. Forty thousand people. And the singer stopped the *song*.
+sing: You! In the *hat*! You're on the big screen, pal!
+n: Oh, no.
+sing: Quick! How long's the queue for the *toilets*? Low guess! *High* guess!
+tom: Er... five minutes?
+crowd: Boo!
+sing: That's no' a guess! That's a *wish*!
+n: Somebody threw a *noodle*.
+n: One year later. Same field. Same hat. Three hundred *practice* questions.
+tom: Thirty-five minutes, to *fifty*!
+crowd: Yes!
+n: It was forty-*one*. He got carried out on a *flamingo*.
+n: Comment *SimplyTK* below for the link.
+
+# S02 | jane-street-apron-at-a-barbecue | Jane Street | HE THOUGHT IT WAS A BUTCHER'S
+voices n=priya unc=uncle wo=liz
+n: My uncle found a *Jane Street* apron in a charity shop. He thinks it's a *butcher's*.
+n: He wore it to the barbecue. And the new neighbour actually *works* there.
+wo: No *way*. Which team?
+unc: Sausages.
+n: She thinks he's *joking*.
+wo: Is the chicken done?
+unc: Seventy per cent.
+wo: Would you *bet* on it?
+unc: On chicken? No. You lose, you're in *hospital*. You win, you get *chicken*.
+n: She put down her drink. She asked for his *CV*.
+n: Small upside. Horrible downside. Uncle Lim just explained expected value, holding a *burger*.
+n: Comment *SimplyTK* below for the link. Check the chicken.
+
+# S03 | imc-umbrella-at-the-bus-stop | IMC | HE SHARED AN UMBRELLA WITH AN INTERVIEWER
+voices n=rp wo=frwoman ed=jack
+n: It's pouring. Ed's got an *IMC umbrella*. And a woman at the bus stop goes, "Ooh. *Snap*."
+n: Hers says IMC too. Except hers came with a *salary*.
+wo: So. Thirty per cent chance of rain today. Thirty tomorrow. What's the chance it stays dry *both* days?
+ed: Is that the *night bus*?
+wo: It's two in the *afternoon*.
+n: He thinks about running. It's *very* wet.
+ed: Seventy, times seventy. Forty-*nine* per cent.
+wo: And today?
+n: They both look *up*.
+ed: Today? We're getting *soaked*.
+n: Three buses went past. Neither of them *moved*.
+n: Know your numbers before the weather does. Comment *SimplyTK* below for the link.
+
+# S04 | sig-cards-and-a-hen-do | SIG | HE BEAT A HEN DO AT CARDS. FOR 4 MINUTES.
+voices n=cock bride=liz moh=scot ben=miku
+n: Ben's on a train, with a *SIG* deck of cards. And a hen do sits *down*.
+bride: Ooh! He's a *professional*!
+n: He's not. He got them free at a careers fair.
+n: They play for crisps. Ben wins one. Ben wins two. Ben starts calling it a *system*.
+moh: Can I have a go?
+n: That's Moira. She's wearing a *sash*. She's also been a maths *teacher* for nineteen years.
+moh: Three of the four aces are gone, pet. You've got *nothing*.
+n: By Crewe, she's got his crisps. By Preston, she's got his *shoes*.
+ben: Can I at least keep the *cards*?
+moh: Can you *count* them?
+n: Learn what the deck *knows*.
+n: *SimplyTK* has a game for exactly this. It's called Deck Count. Higher, or lower? And the odds keep *changing*.
+n: Deck Count. Probability. 1v1s. More games like this on simplytk.com. Comment *SimplyTK* below for the link.
+
+# S05 | goldman-bottle-at-the-park-run | Goldman Sachs | EVERYONE RAN AFTER HIM
+voices n=funny r1=german r2=priya raj=sam
+n: Raj took a Goldman Sachs water bottle to a *park run*. He's never been *chased* before.
+r1: Hi! Quick question! How did you get the *job*?
+raj: I got this free at a careers fair!
+r2: Could you look at my CV? I've got it *with me*. I've *laminated* it.
+n: Two kilometres. Eleven people. Four kilometres. *Forty*.
+n: Raj isn't running for fun any more. Raj is *fleeing*.
+n: He finishes in seventeen minutes. It's a course *record*.
+raj: I don't even work there!
+n: The man with the stopwatch leans in. He says, "I *do*."
+n: And he's holding... a clipboard.
+n: If they catch you, at least have your *CV* ready.
+n: *SimplyTK* will score it, and tell you what to *fix*.
+n: CV rater. Interview questions. OA prep. Get your CV rated on simplytk.com. Comment *SimplyTK* below for the link. And keep running.
+
+# S06 | hrt-sticker-in-a-coffee-shop | Hudson River Trading | THE BARISTA USED TO WRITE CODE
+voices n=jack bar=frgirl leo=miku
+n: Leo put a *Hudson River Trading* sticker on his laptop. Now the whole café's watching his screen.
+n: He's on a website called "What Is a *Loop*?"
+bar: Oat flat white. What are you building?
+leo: It's sort of... *confidential*.
+n: It says "Hello World". It's got an *error*.
+bar: Your list's in alphabetical order. And you're starting at *A*. Go to the middle. Throw half away. Do it again.
+n: The coffee machine *stops*.
+bar: A million names. Twenty guesses.
+leo: How do you *know* that?
+bar: Six years in tech. I like *beans*.
+n: Never bluff in front of the person holding hot *milk*.
+n: *SimplyTK* tells you when you're wrong too. But *quietly*. And without the milk.
+n: OA prep. Weak spots. Interview questions. Do your quant prep on simplytk.com. Comment *SimplyTK* below for the link.
+
+# S07 | flow-traders-flip-flops | Flow Traders | HE CORNERED THE SUNBEDS
+voices n=roblox kai=jack la=grandpa nan=liznan
+n: Kai wore *Flow Traders* flip-flops on holiday. By six a.m., he'd bought every *sunbed*.
+kai: I'll sell at two ice creams. I'll buy back at *one*.
+n: By ten, he's running a business. By eleven, he's got a *queue*. By twelve, he's got *staff*.
+la: Three ice creams for the one by the *pool*.
+kai: Good man.
+n: He's up forty ice creams. He can't *eat* forty ice creams. They're *melting*.
+n: And that's when she turned up. With one folding *chair*.
+nan: I'll just sit here, love.
+n: New supply. Nobody needs a *sunbed*. The price hits *zero*.
+n: You can corner a market. Right up until someone brings their own *chair*.
+n: So know your *price*.
+n: On *SimplyTK*, you set a price, and somebody trades against you. Every *time*. Bring your own chair.
+n: Make a market. Mental maths. 1v1s. Learn to make a market on simplytk.com. Comment *SimplyTK* below for the link.
+
+# S08 | jane-street-tattoo | Jane Street | NEVER GET THE TATTOO BEFORE THE OFFER
+voices n=mark tat=cock dan=miku
+n: Never get a *Jane Street* tattoo before you've got the offer.
+tat: How'd you spell it?
+dan: Just... like it *sounds*.
+n: The rejection came on Thursday. So did the *scab*.
+n: And it doesn't even say Jane Street. It says "*Jane's Treat*".
+dan: Can you *change* it?
+tat: I can add a *cupcake*.
+n: So now he's got a tattoo of a bakery that doesn't exist.
+n: So he *opened* it.
+n: There's a queue round the block. Half of them are *traders*.
+dan: Two brownies, or a coin flip for four?
+n: He's doing really well, actually. You could just do the *practice*. Comment *SimplyTK* below for the link.
+
+# S09 | koko-cloakroom-gilet-swap | Citadel | HE GOT THE WRONG GILET BACK
+voices n=funny cl=scot max=jack boss=rp
+n: Four hundred people at *KOKO* last night. Four hundred navy gilets in the *cloakroom*.
+cl: Two one *two*?
+max: Yeah. That's mine.
+n: It wasn't. This one's got a pass in the pocket. A *real* one. For *Citadel*.
+n: So on Monday, Max just... *went*.
+n: Free breakfast. Three screens. Somebody called him "*mate*". It's the best morning of his life.
+boss: Right. What should we *pay* for this?
+max: For... *what*?
+n: Eleven forty-one. He's back on the pavement. With a *croissant*.
+max: I got a *croissant*.
+n: The gilet gets you to breakfast. The practice gets you to *lunch*.
+n: So do the *practice*.
+n: *SimplyTK* has games like the real tests, and a leaderboard. So you can see who's *actually* at the top.
+n: OA prep. OA leaderboards. Weekly leagues. See where you rank on simplytk.com. Comment *SimplyTK* below for the link.
+
+# S10 | kebab-man-explains-a-swap | Jane Street | THE NIGHT BUS KNOWS MORE THAN YOU
+voices n=sam ke=uncle wo=frgirl jo=mark
+n: Three a.m. The night bus. Jo's in a *Jane Street* puffer. And a man with a kebab sits down.
+ke: Jane Street? So what's a *swap*?
+jo: It's when you... *swap* something.
+n: Top deck. Total *silence*.
+ke: Look. I give you the same bag of chips. Every Friday. *Same* chips.
+ke: You give me whatever you're eating. Could be steak. Could be a *crisp*.
+jo: So you never know what you're getting?
+ke: I like *surprise*. You like *sleep*. So we swap.
+n: That's it. That's an interest rate swap. One side pays fixed, one side pays *floating*.
+wo: I'd have paid *floating*.
+n: Even the *driver* clapped.
+n: If that made sense, you'll like the interview questions on *SimplyTK*. If it didn't, you'll *need* them.
+n: Interview questions. Make a market. Probability. More quant questions on simplytk.com. Comment *SimplyTK* below for the link.
+
+# T01 | the-quiet-one-got-hired | Deloitte | TALKED THE MOST. WENT HOME.
+voices n=liz zed=mafia sam=miku ama=frwoman
+n: Two people did the same group task at *Deloitte*. One talked for twenty-two minutes. The *quiet* one got the job. Here's why.
+n: Build a bridge, out of spaghetti. It has to hold a *melon*.
+zed: Okay, I'm hearing *synergy*. I'm hearing *me*. I'm the bridge.
+n: He's standing on the *glue*.
+sam: Er, I think that bit's going to...
+zed: Love that. Parking it.
+ama: Can we go back to what Sam was going to say?
+sam: That bit's going to *snap*.
+n: They fixed it. It held the *melon*. The people with clipboards wrote down one name.
+n: They're not counting your words. They're checking whether the team gets better when you *talk*.
+n: Comment *SimplyTK* below for the link. RIP the melon.
+
+# T02 | ten-minutes-a-day-vs-eight-hours | Optiver | SAME 8 HOURS. ONE GOT IN.
+voices n=cock bru=ibra meg=priya
+n: Two people did eight hours of practice for the *Optiver* test. Exactly eight. Only *one* got through. Here's why.
+n: Bruno did his the day *before*. All eight. In one *go*.
+bru: Seven eights are... *Tuesday*.
+n: By hour six, he's crying at a *fraction*.
+n: Meg did ten minutes a day. For forty-eight *days*. Between the bus and the *kettle*.
+n: Same eight hours. Eighty questions. *Go*.
+bru: I've *done* this one. I've done this one! I can't *remember* it!
+meg: Next. Next. *Next*.
+n: You wouldn't go to the gym for eight hours the day before a *marathon*.
+n: Bruno would.
+n: Start small. Start *now*. Comment *SimplyTK* below for the link.
+
+# T03 | he-owned-up-in-five-minutes | Barclays | HE BROKE IT. HE GOT THE OFFER.
+voices n=mark ol=jack ta=priya boss=pro
+n: Two interns at *Barclays* made the same mistake. Same spreadsheet. Same day. One got asked back. Here's why.
+n: Oliver spots it at ten past nine. He goes *white*. Then he does... *nothing*.
+ol: It's *fine*. It'll be *fine*.
+n: By lunch, it's in a slide. By three, it's in *Singapore*.
+n: Tara spots hers at ten past nine. By quarter past, she's at the desk.
+ta: I got this wrong. Here's what it touched. Here's the fix. I need *ten minutes*.
+boss: Take five.
+n: Same mistake. One cost five minutes. One cost a *flight*.
+boss: Oliver? Why's *Singapore* on the phone?
+n: Everyone breaks something. They hire the one who tells them *first*.
+n: Comment *SimplyTK* below for the link.
+
+# T04 | six-hundred-words-to-a-recruiter | UBS | 600 WORDS. NO REPLY. 3 LINES. A CALL.
+voices n=rp jon=german fa=frgirl
+n: Two people messaged the same recruiter at *UBS*. One wrote six hundred words. One wrote *three lines*. Guess who got the call.
+jon: Dear esteemed professional. Since the age of *four*...
+n: It takes eleven pigeons to carry it. One of them *retires*.
+n: She opens it. She scrolls. She keeps scrolling. Her *thumb* goes to sleep.
+fa: Hi. I'm a second year at Leeds. I saw you moved from ops to sales. What made that *possible*?
+n: She answered in four *minutes*.
+n: One question. About *her*. That you couldn't send to anyone else.
+jon: Did she get to the bit about my *hamster*?
+n: Nobody's ever got to the hamster.
+n: Comment *SimplyTK* below for the link.
+
+# U01 | sliding-doors-two-timelines | with and without | SAME GUY. SAME TEST. TWO TUBES.
+voices n=priya you=sam ann=rp
+ann: Mind the *gap*, please.
+n: Same guy. Same morning. Same test, at *ten*. Watch what one door does.
+n: He misses the Tube. He goes home, and he goes back to *bed*.
+n: He catches it. There's nothing to look at. So he does ten minutes of *practice*.
+n: Tuesday. Bed. Ten minutes. Wednesday. Bed. *Ten minutes*.
+n: Ten a.m. Question one.
+you: What *is* this?
+n: And on the other line...
+you: Oh. It's *you* again.
+n: Same guy. Same question. One of them's meeting it for the *first time*.
+ann: This train is ready to *depart*.
+n: Comment *SimplyTK* below for the link. Stand clear of the doors.
+
+# U02 | silent-library-1v1-sequences | 1v1 | THE QUIETEST 1V1 EVER
+voices n=rp m=miku you=priya lib=liz
+n: The library. Silent floor. And you're having a one V one on *Sequences*. If you make a noise, you're *out*.
+n: Three, five, nine, seventeen.
+you: Thirty-three.
+n: Whispered. *Legal*.
+n: Two, six, eighteen, fifty-four.
+m: One sixty-two.
+n: Also legal. The librarian looks *up*.
+n: Nine all. Last one. One, four, nine, sixteen, twenty-five...
+m: *Thirty-six*!
+n: He *shouted* it.
+lib: Out.
+m: But I was *right*!
+lib: You were right. And you were *loud*.
+n: You win. In *total silence*. It's the best moment of your life, and you can't tell anyone.
+n: Comment *SimplyTK* below for the link. Quietly.
+
+# U03 | first-date-make-a-market | 1v1 | THE LOSER PAYS THE BILL
+voices n=mark she=frwoman he=jack wa=cock
+n: First date. It's going fine. Then she slides her phone across the table.
+she: One V one. Closest guess wins. *Loser pays*.
+he: I thought we'd talk about our *siblings*.
+she: How many people are in this restaurant? Low guess. High *guess*.
+he: Forty to sixty.
+she: Forty-eight to *fifty-four*.
+n: That's *brave*. The waiter pulls up a *chair*.
+wa: Fifty-one. I *seated* them.
+he: How did you do that?
+she: Thirteen tables. About four on each. How many *siblings* have you got?
+he: One to...
+she: *Two*?
+he: ...Yeah.
+n: He paid. He's never been so *happy*.
+n: Comment *SimplyTK* below for the link. And book a table.
+
+# U04 | nan-wins-the-memory-1v1 | 1v1 | NEVER 1V1 YOUR NAN AT MEMORY
+voices n=scot nan=liznan you=sam
+n: Never one V one your nan on the *memory game*.
+nan: Which one are you again? Kevin? Karen? The *dog*?
+you: It's Adam, Nan.
+nan: Lovely. Shall we play, *Steve*?
+n: Six digits. You both get it. Seven. *Eight*. You're sweating.
+n: Nan's *knitting*.
+n: Nine. You're gone. Nan keeps going. Ten. Eleven. *Twelve*.
+you: Nan. How are you *doing* that?
+nan: I don't remember the numbers, love. I remember them in *threes*. Like the old phone numbers.
+n: Fourteen digits.
+nan: Well played, *Brenda*.
+n: It's called chunking. It's a skill. You can train it. Ask *Nan*.
+n: *Optiver* and *IMC* both test your memory. So does *Nan*. Practise it on *SimplyTK*.
+n: Comment *SimplyTK* below for the link.
+
+# U05 | the-same-cv-twice | CV rater | TWO MATES. ONE CV.
+voices n=sam a=jack b=german
+n: Two mates in a computer room. "Let's compare CVs."
+a: Results-driven *team player*.
+b: That's... what *mine* says.
+a: With a proven track record of *delivering value*.
+b: In a fast-paced *environment*.
+n: Same words. Same font. Same *hobbies*. They both like "*exploring new challenges*".
+a: Did you get a robot to write yours?
+b: Did *you*?
+n: They put them in the *CV rater*. Thirty-one. And... thirty-*one*.
+n: So they delete the lot. And write what they actually *did*.
+b: Fixed forty bikes. Sold thirty-eight. Kept *two*.
+n: *Eighty-six*.
+n: If it could be anyone, it's no *one*.
+n: *SimplyTK* reads it like somebody who's never *met* you. Which is what's about to happen.
+n: CV rater. Interview questions. HireVue prep. Get your CV rated on simplytk.com. Comment *SimplyTK* below for the link, and rate yours.
+
+# U06 | the-kebab-shop-cv-rater | CV rater | THE CHICKEN SHOP RATED HIS CV
+voices n=cock boss=mafia you=miku mate=frgirl
+n: Two a.m. Chicken shop. And your CV falls out of your bag, onto the *counter*.
+boss: What's this? "*Passionate* about customer service."
+n: He looks at you. He looks at the *queue*.
+boss: You've been in here two years. You've never said *please*.
+mate: He's got you *there*.
+boss: "Fluent in Excel." It's not a *country*.
+you: What would *you* put?
+boss: Four hundred orders a night. One burnt in March. We don't *talk* about March.
+n: It's the best line anyone's ever written. And it's got *sauce* on it.
+n: So you rewrite yours, on a *napkin*. The napkin scores eighty-*three*.
+n: Say the number. Lose the *passion*. Comment *SimplyTK* below for the link, and rate yours.
+
+# V01 | who-killed-the-cv | CV | WHO KILLED THE CV?
+voices n=mafia cop=cock doc=german
+n: Nine oh two a.m. The rain wouldn't *stop*. And there was a CV on the floor. Face *down*.
+cop: Time of death?
+doc: Seven seconds after he *arrived*.
+n: I'd seen it before. Two columns. A photo. Margins thinner than my *patience*.
+doc: Multiple *buzzwords*. One went straight through the heart.
+cop: "Synergy".
+n: *Animals*.
+n: But one thing bothered me. No *numbers*. Not one. Anywhere.
+n: That's not a murder. That's a *CV* that never told anyone what it did.
+cop: He's *twitching*!
+n: Get this man a number. *Fast*.
+n: "Raised... four hundred... pounds."
+n: He's gonna *make* it. Comment *SimplyTK* below for the link, and rate yours.
+
+# V02 | the-cover-letter-kitchen | cover letter | "IT'S RAW!"
+voices n=liz chef=ibra a=jack b=priya
+n: Tonight, on the *cover letter* kitchen.
+a: Chef. It's a warm "Dear Sir or Madam", on a bed of... "I am writing to apply".
+n: He takes one bite.
+chef: It's *raw*! Who's it *for*?
+a: It's for... everyone?
+chef: Then it's for *nobody*! Get out!
+n: Four hundred words. No salt. Somebody's garnished it with the word "*esteemed*".
+b: One reason it's them. One thing I've done. One line on what I'd do next. That's it, Chef.
+n: He chews. The whole kitchen stops *breathing*.
+chef: Who *taught* you that?
+b: I just... left out the bits you'd *skip*.
+chef: Three *paragraphs*. Beautiful.
+n: Comment *SimplyTK* below for the link. Service!
+
+# V03 | the-application-weather-forecast | applications | WEATHER: 80% CHANCE OF "UNFORTUNATELY"
+voices n=priya farm=southern
+n: Good evening. Here's your internship *weather*.
+n: A bright start in September, with applications opening right across the *City*.
+n: But don't be fooled. By October, a thick bank of *online assessments*, moving in from the west.
+n: November. Heavy *HireVues*. Take a coat. And a *shirt*.
+n: Then in December, an eighty per cent chance of "*Unfortunately*". Some of it falling as "We'll keep you on *file*".
+farm: It's comin' down like *cows*!
+n: Thanks, Pete.
+n: And there's one dry spot on the whole map. It's over the people who started in *August*.
+n: Back to you, Pete.
+farm: I've lost my *hat*.
+n: So don't check the weather. Pack an *umbrella*. Comment *SimplyTK* below for the link.
+
+# V04 | shopping-channel-unpaid-experience | parody advert | ONLY £0.00!
+voices n=frgirl h=southern call=liz
+h: Welcome back! Have we got a deal for *you*! It's... *Unpaid Experience*!
+n: Ooh, it's *shiny*. What does it do?
+h: *Nothing*! You make tea for six weeks, and we give you... a *tote bag*!
+n: And how much would you *expect* to be paid?
+h: Don't say minimum wage! Don't say lunch! It's yours, for nought pounds, and nought *pence*!
+n: And we've got a caller! Hello, Janet!
+call: Yeah, does it come with the *train fare*?
+h: We've lost Janet.
+n: But *wait*.
+h: There's *more*! Call now, and we'll throw in... *exposure*!
+n: Or, you could build something small, for real people, and put a *number* on it.
+h: That's not on the *autocue*, Sandra.
+n: What we *do* have, is *SimplyTK*.
+n: It's got a CV rater. It tells you what's missing, before a recruiter *does*.
+h: CV rater. HireVue prep. OA prep. Get your CV rated on simplytk.com. Comment *SimplyTK* below for the link. Lines are open.
+
+# V05 | the-antique-spring-week | parody | "I FOUND IT IN MY NAN'S ATTIC"
+voices n=mark ex=rp lady=liz
+lady: I found it in my nan's *attic*. We think it might be... a *cover letter*.
+ex: Oh, my *goodness*. May I?
+ex: It's handwritten. It's nineteen eighty-*four*. "Dear Sir, I should like a job. I can start on *Monday*."
+lady: Is that all it *says*?
+ex: That's all it *needed* to say. And look at this, on the back. "*Yes. Come in.*"
+n: Grown men are *weeping*.
+lady: Did she have to do an *online assessment*?
+ex: Madam. She had to find the *building*.
+n: No video interview. No numerical test. No *portal*.
+ex: At auction? You simply couldn't *get* one of these today.
+lady: So what would it cost me *now*?
+ex: Eighty questions. Eight *minutes*.
+n: Comment *SimplyTK* below for the link. Mind the frame.
+
+# V06 | hirevue-safety-demonstration | HireVue | IN THE EVENT OF A BLANK MIND
+voices n=liz cap=pro pax=miku
+n: Welcome aboard this *HireVue*. Please give me your full attention, even if you've been rejected *before*.
+n: Your camera is here. Here. And *here*. Not down *there*. That's your notes.
+n: In the event of an unexpected question, your mind will go *blank*. This is normal.
+n: Breathe in. Say what *happened*. What you *did*. And how it *ended*.
+n: You will have thirty seconds to prepare, and two minutes to *panic*.
+pax: What if I say "*um*"?
+n: Sir, everybody says "um".
+cap: This is your captain. We are expecting some "Tell me about a *time*".
+n: Please make sure your flatmate is stowed *safely*. And not in a *towel*.
+n: The nearest exit... is *behind* you. Don't use it.
+n: Thank you for practising with SimplyTK. Comment *SimplyTK* below for the link.
+
+# V07 | museum-of-job-hunting-2126 | parody | THE YEAR IS 2126
+voices n=rp guide=frwoman kid=kid rob=german
+n: The year is twenty one twenty-*six*. A school trip visits the Museum of *Job Hunting*.
+guide: This is a cover letter. People wrote them by *hand*. For a robot to read.
+rob: I never read *one*.
+kid: What's that?
+guide: That's a "careers portal". You'd upload your CV. And then you'd type it all in *again*.
+kid: *Why*?
+guide: We've had historians on it for *forty years*.
+n: And in the last case, one lonely little *skeleton*, in a suit.
+guide: And he's still waiting to hear *back*.
+rob: We're keeping him on *file*.
+kid: Miss? Which ones got the *jobs*?
+guide: Ah. The ones who *practised*.
+n: Some things don't change. Comment *SimplyTK* below for the link. No flash photography.
+
+# V08 | cv-pit-stop | CV | 2.4 SECONDS TO FIX YOUR CV
+voices n=funny eng=scot com=cock
+com: And he's coming in! The CV is coming *in*! It's *smoking*!
+eng: Box, box, *box*!
+com: Off come the hobbies! Off comes the *photo*! Oh, they're changing the *verbs*!
+eng: Get "responsible for" *off* this car!
+com: On goes "built"! On goes "sold"! Here come the *numbers*! Twelve per cent! Two hundred *people*!
+eng: Go, go, *go*!
+com: Two point *four* seconds! I have never seen a CV leave the pits like that!
+n: He came in on forty-*three*. He's gone out on eighty-*seven*.
+com: He's past the career changer! He's past the guy with the *star ratings*!
+eng: Bring it *home*, son.
+n: Swap the verb. Add the number. Lose the *photo*. Comment *SimplyTK* below for the link, and rate yours.
+
+# V09 | the-offer-villa | parody dating show | "I'VE GOT A TEXT!"
+voices n=scot kay=frgirl mc=mafia gs=rp jo=jack
+n: Day twelve in the *villa*. The sun's out. The *offers* aren't.
+jo: I've got a *text*!
+n: He hasn't. It's his *phone contract*.
+kay: I'd like to couple up with... a firm that actually *replies*.
+n: Everyone looks at the *floor*.
+gs: I'm just being honest. I've been talking to three hundred and sixty *thousand* other people.
+kay: You said I was a *strong candidate*!
+gs: I say that to *everyone*.
+mc: I like her. I'm just not ready for a *sign-on bonus*.
+n: Kayleigh doesn't cry. Kayleigh does ten sequences, by the *pool*.
+n: And next morning, *four* of them got a text.
+kay: My *turn* to pick.
+n: Don't wait to be chosen. Comment *SimplyTK* below for the link.
+
+# V10 | the-recruiter-seance | ghosted | WE CONTACTED A RECRUITER WHO GHOSTED US
+voices n=ibra med=frwoman a=miku b=priya gh=rp
+n: They've been ghosted by a *recruiter*. So tonight, they're going to *contact* her.
+med: Is there anybody *there*?
+n: The candle goes out. The table *lifts*.
+gh: Thank you... for your *patience*.
+a: It's *her*!
+b: Did we get the *internship*?
+gh: We have had... a very *high volume*... of *spirits*.
+b: That's not a *no*!
+gh: We will be... in *touch*.
+n: The door slams. The lights come on. There's a card on the table.
+med: It says... "How would you *rate* this experience?"
+n: You can't summon a reply. So send ten more, and *practise* while you wait.
+n: Comment *SimplyTK* below for the link. Knock twice.
+
+# V11 | the-alien-hr-department | parody interview | FIVE LIGHT YEARS FROM NOW
+voices n=jack al=german hu=miku al2=uncle
+n: First contact. The ship lands. The door opens. It's *HR*.
+al: Where do you see yourself, in five *light years*?
+hu: That's a... *distance*.
+al: Interesting. Most of you say "*management*".
+al2: Tell us why you want to work on *Zorb*.
+hu: The... *culture*?
+n: Both of them sigh. Out of *nine* mouths.
+al: There are four thousand planets. They *all* have culture.
+hu: You've got two suns. So you never get a *night shift*. I've got an idea for the *curtains*.
+n: Silence. One of them *glows*.
+al2: Nobody has ever... *mentioned* the curtains.
+n: Every firm in the galaxy has "culture". Find the thing that's only true of *them*.
+n: Comment *SimplyTK* below for the link. Take me to your careers page.
+
+# W01 | three-little-pigs-one-oa | fairy tale | THE THREE LITTLE PIGS DID AN OA
+voices n=rp wolf=deep piga=miku pigb=jack pigc=scot
+n: Once upon a time, three little pigs had an *online assessment*.
+piga: I'm good at maths. I'll just *wing* it.
+n: He built his out of *straw*.
+pigb: I read a PDF. *Last night*.
+n: *Sticks*.
+pigc: Ten minutes a day. Since *September*.
+n: *Bricks*. Then came the wolf.
+wolf: I'll huff. And I'll puff. And I'll give you eighty questions, in eight *minutes*.
+n: Straw. *Gone*. Sticks. Gone by question *nine*.
+wolf: Seventeen times six!
+pigc: A hundred and two. Anything *else*?
+wolf: ...Can I come *in*?
+n: The wolf's not bad. He's just *timed*. Comment *SimplyTK* below for the link.
+
+# W02 | cinderella-and-the-11-59-deadline | fairy tale | THE PORTAL TURNS INTO A PUMPKIN
+voices n=liz fairy=cock cin=priya port=rp
+fairy: Listen, babe. The portal closes at *midnight*. Then it turns into a pumpkin.
+cin: It's fine. I've got *ages*.
+n: It's eleven *thirty*.
+n: Upload your CV. Now type out your CV. Now list every job you've had, since you were *nine*.
+port: Your session... has *expired*.
+n: Eleven *fifty-two*. It wants a reference. She rings a *mouse*.
+n: Eleven fifty-*nine*. She presses submit. It wants a *cover letter*.
+n: *Bong*.
+n: And all that's left on the steps... is half an *application*.
+fairy: I *said*, babe.
+n: They read them as they come in. The ball started in *September*.
+n: Comment *SimplyTK* below for the link. Before midnight.
+
+# W03 | goldilocks-and-the-three-cvs | fairy tale | GOLDILOCKS AND THE THREE CVS
+voices n=grandpa gold=frgirl dad=ibra baby=kid
+n: Goldilocks broke into a house. She found three *CVs*.
+gold: Four pages. This one's too *long*.
+n: He'd listed his *swimming badges*.
+gold: "Works hard. Likes people." This one's too *short*.
+n: And the third one had one page. Four bullets a job. A number on every *line*.
+gold: Ooh. This one's just *right*.
+n: She read all of it. In *seven seconds*. Then the bears came home.
+dad: Who's been reading *my* CV?
+gold: Nobody. That's the *problem*.
+baby: Did you like *mine*?
+gold: You start on *Monday*.
+n: One page. Numbers. No *badges*.
+n: Is yours too hot? Too cold? *SimplyTK* scores it, and tells you what to *fix*.
+n: CV rater. HireVue prep. Interview questions. Get your CV rated on simplytk.com. Comment *SimplyTK* below for the link, and rate yours.
+
+# W04 | the-offer-in-the-stone | legend | PULL OUT THE OFFER
+voices n=ibra kn=cock kn2=rp girl=scot
+n: Whoever pulls the *offer* from the stone... shall do the summer *internship*.
+kn: Stand *back*. I went to a very good *school*.
+n: He pulls. Something *pops*. It's not the offer.
+kn2: I know somebody whose father knows the *stone*.
+n: Nothing. The stone's not even on *LinkedIn*.
+n: Then a girl walks up. She doesn't pull. She *looks* at it.
+girl: It turns.
+kn: It *what*?
+girl: Quarter left. Lift. Quarter right. I've been practising on a *turnip*.
+n: *Shing*.
+kn2: But she's not even *posh*!
+n: It never wanted the strongest. It wanted the one who'd done it *before*.
+n: Comment *SimplyTK* below for the link. Leave the stone.
+
+# W05 | ug-invents-the-stock-market | history | 10,000 BC: THE FIRST CRASH
+voices n=deep ug=ibra og=mafia
+n: Ten thousand B C. Ug has *fish*. Og has *rock*.
+ug: One fish. One rock.
+n: And that is the first *trade*.
+n: Next day, everybody wants *rock*. Two fish. Five fish. *Ten* fish.
+ug: Rock only go *up*.
+n: Ug sells his fish. Ug sells his *cave*. Ug is all in on *rock*.
+n: Then Og looks at the *mountain*.
+og: Ug. Mountain... is *made* of rock.
+n: And that is the first *crash*.
+ug: Ug hold. Ug have *diamond hands*.
+og: Ug have *no cave*.
+n: Ten thousand years later, the only thing that's changed is the *trousers*.
+n: Before you buy, ask how easy it is to make *more*. Comment *SimplyTK* below for the link.
+
+# W06 | the-trojan-horse-into-goldman | Goldman Sachs | HE SNUCK INTO GOLDMAN IN A HORSE
+voices n=scot ga=cock gb=pro gus=jack
+n: Gus couldn't get past the front desk at *Goldman Sachs*. So he built a *horse*.
+ga: Is that horse on the *list*?
+gb: It's got a *lanyard*.
+ga: Fair *enough*.
+n: He's in. Past the lifts. Past the plants. All the way to the trading floor.
+n: Then somebody asks the horse a *question*.
+gb: Horse. Two dice. What's the chance of a *seven*?
+n: Silence. Inside the horse, someone's counting on his *fingers*.
+gus: Neigh?
+ga: It's one in *six*.
+n: They wheeled him back out. They kept the *horse*.
+n: The horse got *promoted*.
+n: Getting in the building was never the hard bit. Comment *SimplyTK* below for the link.
+
+# W07 | sisyphus-and-the-careers-portal | myth | THE PORTAL ROLLED BACK DOWN
+voices n=grandpa sis=mafia gob=liz
+n: The gods wanted to punish Sisyphus. So they gave him a *careers portal*.
+gob: Create an *account*.
+sis: I *made* an account.
+gob: That e-mail is already in *use*.
+sis: By *me*!
+n: Up the hill he goes. Page one. Page two. Page *nine*.
+gob: Please re-enter your work history. The date must be in *American*.
+n: He's at the top. He can *see* the button.
+gob: Something went *wrong*.
+n: And down it goes. All the way. To "*First Name*".
+sis: It's *Sisyphus*. It hasn't *changed*.
+n: You can't fix the portal. So save your answers somewhere else, and spend the time on the *test*.
+n: Comment *SimplyTK* below for the link. One more push.
+
+# X01 | four-wembleys-one-block | Goldman Sachs | 4 FULL WEMBLEYS. 1 CORNER.
+voices n=cock
+n: Everyone who applied to intern at Goldman Sachs last year. Let's sit them in *Wembley*.
+n: Ninety thousand seats. *Full*. Not even close to done.
+n: Second Wembley. Full. Third Wembley. *Full*.
+n: Fourth. Wembley. *Full*.
+n: Three hundred and sixty thousand people. That's a lot of *pies*.
+n: Now, if you got in, stay in your seat. Everybody else... *go home*.
+n: Look at that. That's them. One *corner*. Of *one* Wembley.
+n: You can hear one bloke *cough*.
+n: It's not about shouting louder than everyone. It's about being ready before *kick-off*.
+n: Comment *SimplyTK* below for the link. Mind the pies.
+
+# X02 | things-you-can-do-in-six-seconds | Optiver | WHAT CAN YOU DO IN 6 SECONDS?
+voices n=miku
+n: What can you actually *do*... in six seconds?
+n: You can sneeze. *Twice*.
+n: You can open a bag of crisps. If it's one of the *easy* ones.
+n: You can drop your phone, catch it, feel *amazing*, and drop it again.
+n: You can say "you're on *mute*".
+n: Or. You can do *this*. Fifteen per cent of three hundred and twenty.
+n: *Forty-eight*.
+n: That's the pace on Optiver's test. Six seconds. Then another one. Then another one. *Eighty* times.
+n: It feels impossible on day one. By day thirty, you've got time for a *sneeze*.
+n: Comment *SimplyTK* below for the link. Bless you.
+
+# X03 | the-cv-tower-and-the-sandwich | Citadel | 115,000 CVS vs ONE SANDWICH
+voices n=scot
+n: Print out the CV of everyone who applied to intern at *Citadel* this year. Now stack them *up*.
+n: That's you. That's your *dad*. That's a *giraffe*.
+n: It's still going. That's a double-decker *bus*. That's another bus, on the first *bus*.
+n: Eleven and a half metres. Over a hundred and fifteen *thousand* sheets.
+n: Now the ones who got *in*.
+n: It's a *sandwich*.
+n: It's not even a *good* sandwich. It's three and a half *centimetres*.
+n: The giraffe didn't get in, by the way. *Lovely* interview, though.
+n: Don't be taller. Be on the right *pile*. Comment *SimplyTK* below for the link.
+
+# Y01 | what-day-is-it-boxing-week | Christmas | NOBODY KNOWS WHAT DAY IT IS
+voices n=cock mum=liz you=jack dad=ibra
+n: It's that week between Christmas and New Year. Nobody knows what *day* it is.
+you: Is it Tuesday?
+mum: It's *cheese*, love.
+n: You've been in the same pyjamas since the *twenty-fourth*. The sofa's started to *know* you.
+dad: Bins went out. Or they *didn't*.
+n: And then your phone buzzes. "Applications close... on the *thirty-first*."
+you: What's today?
+mum: *Cheese*.
+n: Everybody else is asleep. Nobody's *practising*. You could get ahead of the entire country. From a *beanbag*.
+n: Ten minutes. Then cheese. That's the *deal*.
+dad: It's *Thursday*, by the way.
+n: It's not. Comment *SimplyTK* below for the link.
+
+# Y02 | the-gym-in-january | New Year | THE GYM IN JANUARY vs FEBRUARY
+voices n=funny ron=ibra newb=german
+n: The gym. First of January. There's a queue for the *water*.
+newb: This is my *year*!
+n: Four hundred people. Three *treadmills*. One man's using a cable machine as a coat *hook*.
+n: Now watch. January the ninth.
+n: The *nineteenth*.
+n: February the first.
+n: It's just *Ron*.
+ron: Morning.
+n: It's the same with practice. Everyone does it on day one. *Nobody* does it on day thirty.
+newb: How do you keep *going*, Ron?
+ron: I do ten minutes. Then I go *home*.
+n: You don't have to beat four hundred people. You just have to still be there in *February*.
+n: Comment *SimplyTK* below for the link. Wipe down the bench.
+
+# Y03 | the-snowman-interview | winter | HE WAS COOL UNDER PRESSURE
+voices n=priya int=rp sn=scot
+n: The next candidate's a *snowman*.
+int: What would you say is your greatest *strength*?
+sn: I'm very cool under *pressure*.
+n: The heating's *on*.
+int: And your greatest *weakness*?
+sn: ...Follow-up *questions*.
+n: He's lost an *arm*.
+int: Can you give me an *example*?
+sn: Aye. So. There was this one... *time*...
+n: It's mostly a *puddle* now. With a very good *hat*.
+int: Shall we say... second *round*?
+n: "Cool under pressure" is a claim. An example is *proof*. Have it ready before it gets *hot*.
+n: Comment *SimplyTK* below for the link. Mop's in the cupboard.
+
+# Y04 | rudolph-reframes-the-nose | Christmas | "WHY IS THERE A GAP IN YOUR CV?"
+voices n=liz san=grandpa rud=jack bl=german
+san: So, Rudolph. There's a gap on your CV. From nought, to... *last Christmas*.
+rud: I wasn't allowed to join in the *games*.
+bl: He's got a *nose*.
+n: The other reindeer *snigger*. Blitzen's got his feet on the *table*.
+san: And what did you do with that *time*?
+n: He could say "nothing". Everyone's *waiting* for him to say nothing.
+rud: I learned to fly in *fog*. On my own. *Forty* nights.
+n: Blitzen takes his feet *off* the table.
+san: It's quite foggy *tonight*.
+rud: I'd *noticed*.
+n: A gap isn't a hole. It's just a bit you haven't *explained* yet. Say what you did in it.
+n: Comment *SimplyTK* below for the link. Merry Christmas.
+
+# Z01 | the-quant-rumour-round-the-aunties | family | "MY SON'S A QUANT"
+voices n=mark mum=priya a=liz b=germangirl c=frwoman you=sam
+mum: My son's going to be a *quant*.
+a: A *what*?
+mum: He counts things. For a *bank*.
+n: By lunchtime, it's reached Auntie *Two*.
+a: Her son counts the *money*. All of it. In the *bank*.
+n: By dinner, Auntie *Three*.
+b: He *owns* the bank.
+n: By Sunday, it's reached *France*.
+c: Her son... is a *count*. He has a *castle*.
+n: You've got one first-round *interview*. And eleven people have asked about the *moat*.
+you: Mum. I haven't even done the *test* yet.
+mum: Well, you'd better hurry *up*. I've bought a *hat*.
+n: Comment *SimplyTK* below for the link. Do it for the hat.
+
+# Z02 | dads-1987-job-advice | family | "JUST WALK IN AND ASK"
+voices n=sam dad=cock rec=frwoman you=jack
+n: You told your dad you can't get an internship. He's put on his *good shoes*.
+dad: You just walk in. Firm *handshake*. Ask for the manager.
+you: It's *Morgan Stanley*, Dad.
+dad: Everyone's got a *manager*.
+n: So now you're in reception. He's shaking hands with a *plant*.
+dad: My lad's a grafter. When can he *start*?
+rec: Has he completed the online *assessment*?
+dad: He's completed his *swimming*.
+n: She's got eleven managers. They're all in the same *lift*.
+dad: Right. What's this assessment, then?
+n: He does it. On her computer. He gets *four*.
+dad: ...In my day, you just had to be *tall*.
+n: Bless him. Comment *SimplyTK* below for the link. Sorry, Dad.
+
+# Z03 | take-your-time-he-didnt-mean-it | interview | "TAKE YOUR TIME." HE DIDN'T MEAN IT.
+voices n=german int=rp you=miku
+int: What's the angle... Actually, no rush. Take your *time*.
+n: So you do.
+n: Five seconds. Ten seconds. He's got a *biscuit*.
+n: Thirty seconds. The plant's got a new *leaf*.
+n: You're not saying anything. You're thinking. He doesn't *know* that.
+n: One minute. He's grown a *beard*. The biscuit has a *beard*.
+int: Are you still... *there*?
+n: Here's what you do. Think *out loud*.
+you: Okay. I don't know yet. I'd start by splitting it in two. Does that sound sensible?
+int: *Yes*! Oh, thank *goodness*. Yes.
+n: They can't give you marks for what's in your *head*.
+n: Comment *SimplyTK* below for the link. And pass the man a razor.
+
+# Z04 | when-one-person-gets-an-offer | group chat | THE GROUP CHAT GOES QUIET
+voices n=frgirl a=miku b=jack c=german d=priya
+n: Seven thirty-eight. Someone in the group chat types... "*guys*".
+n: Nobody types "guys" for *no reason*.
+a: Guys... I got the *offer*.
+n: First reply. Four *seconds*.
+b: Yes! So happy for you!
+n: That man is lying *face down* on a carpet.
+c: Knew you'd do it!
+n: She's googling "is it too late to be a *vet*".
+d: What did you *do*, though?
+n: And that's the only good *question* anybody asked.
+a: Ten sequences a day. I did them on the *toilet*.
+n: Eleven minutes later, there's four people practising. In four different *toilets*.
+n: Be happy for them. Then ask *how*. Comment *SimplyTK* below for the link.
+
+# Z05 | five-people-at-every-assessment-centre | assessment centre | THERE'S ALWAYS ONE
+voices n=mafia a=ibra b=frgirl c=german d=miku e=scot
+n: There's five people at every assessment centre. You're *one* of them.
+n: Number one. The *Timekeeper*.
+a: Four minutes! Four minutes! *Three minutes fifty*!
+n: He's never had an idea. But he knows *when* it is.
+n: Number two. The *Agreer*.
+b: Just to build on that... *yes*.
+n: Number three. He brought a *briefcase*.
+c: It's just got a *sandwich* in it.
+n: Number four. He's *best friends* with the assessor.
+d: Classic *Susan*!
+n: Her name's *Helen*.
+n: And number five. She asked the quiet kid what he thought.
+e: Go on, pal. You were going to say *something*.
+n: Guess who's *Susan's* favourite. Comment *SimplyTK* below for the link.
