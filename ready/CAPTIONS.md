@@ -16,7 +16,7 @@ most people get this wrong #simplytk.com #brainteaser #puzzle #maths #quant
 everyone's a suspect #simplytk.com #cv #recruiter #internship #students
 ```
 
-**3. P01-higher-or-lower-lift.mp4** (not here yet)
+**3. P01-higher-or-lower-lift.mp4**
 
 ```
 comment your floor #simplytk.com #mentalmaths #quiz #maths #quant
@@ -100,7 +100,7 @@ we all know a talker #simplytk.com #deloitte #assessmentcentre #big4 #internship
 don't serve this to a recruiter #simplytk.com #coverletter #internship #students #springweek
 ```
 
-**17. P02-true-or-false-alien-buzzer.mp4** (not here yet)
+**17. P02-true-or-false-alien-buzzer.mp4**
 
 ```
 comment your score #simplytk.com #quiz #mentalmaths #maths #quant
@@ -160,7 +160,7 @@ don't leave it till 11:59 #simplytk.com #deadline #internship #students #springw
 pack an umbrella #simplytk.com #internship #springweek #applications #students
 ```
 
-**27. P03-climb-the-squares.mp4** (not here yet)
+**27. P03-climb-the-squares.mp4**
 
 ```
 how high did you get #simplytk.com #mentalmaths #maths #quiz #quant
@@ -228,7 +228,7 @@ call now, no payment ever #simplytk.com #internship #students #cv #jobsearch
 trust the maths on this one #simplytk.com #brainteaser #maths #puzzle #quant
 ```
 
-**8. P04-splitting-the-bill.mp4** (not here yet)
+**8. P04-splitting-the-bill.mp4**
 
 ```
 tag the mate who does the bill #simplytk.com #mentalmaths #maths #quiz #students
@@ -300,7 +300,7 @@ She went as a McKinsey recruiter. Companies pay them to find the problem. It was
 free oil, collection only #simplytk.com #oil #trading #finance #stockmarket
 ```
 
-**20. P05-paint-shop-colours.mp4** (not here yet)
+**20. P05-paint-shop-colours.mp4**
 
 ```
 harder than it looks #simplytk.com #braintest #focus #quiz #quant
@@ -318,7 +318,7 @@ bro got chased for his water bottle #simplytk.com #goldmansachs #parkrun #invest
 never borrow off Kev #simplytk.com #leverage #trading #finance #investing
 ```
 
-**23. O07-the-kings-thousand-bottles.mp4** (not here yet)
+**23. O07-the-kings-thousand-bottles.mp4**
 
 ```
 how many tasters do you need #simplytk.com #brainteaser #puzzle #maths #quant
@@ -374,7 +374,7 @@ He went as a J.P. Morgan recruiter. They got 630,000 applications last year, so 
 someone forgot one computer #simplytk.com #quant #trading #coding #finance
 ```
 
-**2. O08-the-second-roll.mp4** (not here yet)
+**2. O08-the-second-roll.mp4**
 
 ```
 would you pay a fiver to play #simplytk.com #expectedvalue #probability #quant #trading
@@ -434,7 +434,7 @@ count again #simplytk.com #braintest #spatialreasoning #quiz #onlineassessment
 bro cornered the sunbeds #simplytk.com #flowtraders #marketmaking #quant #larp
 ```
 
-**12. O09-the-seagull-and-the-coins.mp4** (not here yet)
+**12. O09-the-seagull-and-the-coins.mp4**
 
 ```
 be polite, go second #simplytk.com #probability #maths #brainteaser #quant
@@ -470,7 +470,7 @@ say congrats first #simplytk.com #groupchat #offer #springweek #students
 enemies to business partners #simplytk.com #hedging #trading #finance #investing
 ```
 
-**18. O10-the-missing-pound.mp4** (not here yet)
+**18. O10-the-missing-pound.mp4**
 
 ```
 someone find that pound #simplytk.com #riddle #maths #brainteaser #puzzle
@@ -512,7 +512,7 @@ who's getting picked tonight #simplytk.com #internship #springweek #students #of
 bro built a horse for this #simplytk.com #goldmansachs #investmentbanking #internship #students
 ```
 
-**25. O11-say-no-to-37-flats.mp4** (not here yet)
+**25. O11-say-no-to-37-flats.mp4**
 
 ```
 this works on flats and exes #simplytk.com #probability #maths #london #quant
@@ -574,7 +574,7 @@ the crowd knew #simplytk.com #statistics #maths #truestory #quant
 keep it to three lines #simplytk.com #ubs #networking #linkedin #internship
 ```
 
-**5. O12-two-eggs-a-hundred-floors.mp4** (not here yet)
+**5. O12-two-eggs-a-hundred-floors.mp4**
 
 ```
 don't waste the eggs #simplytk.com #brainteaser #interviewprep #puzzle #quant
@@ -640,7 +640,7 @@ keep your eye on it #simplytk.com #focus #braintest #quiz #onlineassessment
 even aliens have hr #simplytk.com #interview #hr #internship #students
 ```
 
-**16. O13-five-pirates-98-coins.mp4** (not here yet)
+**16. O13-five-pirates-98-coins.mp4**
 
 ```
 bro negotiated with pirates #simplytk.com #gametheory #brainteaser #puzzle #quant
