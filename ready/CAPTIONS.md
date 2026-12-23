@@ -422,7 +422,7 @@ bro invented trading #simplytk.com #stockmarket #trading #finance #history
 count again #simplytk.com #braintest #spatialreasoning #quiz #onlineassessment
 ```
 
-**10. S07-flow-traders-flip-flops.mp4** (not here yet)
+**10. S07-flow-traders-flip-flops.mp4**
 
 ```
 bro cornered the sunbeds #simplytk.com #flowtraders #marketmaking #quant #larp
@@ -482,7 +482,7 @@ bro does this after a pint #simplytk.com #darts #mentalmaths #maths #quant
 keep the tour short #simplytk.com #lazard #interviewprep #investmentbanking #cv
 ```
 
-**20. S08-jane-street-tattoo.mp4** (not here yet)
+**20. S08-jane-street-tattoo.mp4**
 
 ```
 get the offer first #simplytk.com #janestreet #tattoo #quant #larp
