@@ -13,7 +13,7 @@ most people get this wrong #simplytk.com #brainteaser #puzzle #maths #quant
 **2. P01-higher-or-lower-lift.mp4**
 
 ```
-comment your floor #simplytk.com #mentalmaths #quiz #maths #quant
+comment your floor, then try it at optiver speed #simplytk.com #optiver #onlineassessment #mentalmaths #quant
 ```
 
 **3. S01-optiver-bucket-hat-at-a-festival.mp4**
@@ -115,7 +115,7 @@ we all know a talker #simplytk.com #deloitte #assessmentcentre #big4 #internship
 **19. P02-true-or-false-alien-buzzer.mp4**
 
 ```
-comment your score #simplytk.com #quiz #mentalmaths #maths #quant
+comment your score. optiver wants 80 sums in 8 minutes #simplytk.com #optiver #onlineassessment #mentalmaths #quant
 ```
 
 **20. S02-jane-street-apron-at-a-barbecue.mp4**
@@ -189,7 +189,7 @@ you only get two goes #simplytk.com #brainteaser #puzzle #interviewprep #quant
 **1. P03-climb-the-squares.mp4**
 
 ```
-how high did you get #simplytk.com #mentalmaths #maths #quiz #quant
+how high did you get? good practice for the flow traders test #simplytk.com #flowtraders #onlineassessment #mentalmaths #quant
 ```
 
 **2. R02-team-conflict-in-the-ring.mp4**
@@ -267,7 +267,7 @@ trust the maths on this one #simplytk.com #brainteaser #maths #puzzle #quant
 **14. P04-splitting-the-bill.mp4**
 
 ```
-tag the mate who does the bill #simplytk.com #mentalmaths #maths #quiz #students
+tag the mate who'd fail the flow traders maths test #simplytk.com #flowtraders #onlineassessment #mentalmaths #students
 ```
 
 **15. S04-sig-cards-and-a-hen-do.mp4**
@@ -339,7 +339,7 @@ free oil, collection only #simplytk.com #oil #trading #finance #stockmarket
 **26. P05-paint-shop-colours.mp4**
 
 ```
-harder than it looks #simplytk.com #braintest #focus #quiz #quant
+harder than it looks. imc's online test checks this #simplytk.com #imc #onlineassessment #braintest #quant
 ```
 
 **27. S05-goldman-bottle-at-the-park-run.mp4**
@@ -407,7 +407,7 @@ he did mind #simplytk.com #interviewprep #mentalmaths #quant #internship
 **7. P06-number-line-up.mp4**
 
 ```
-spot the odd one out #simplytk.com #numbers #quiz #maths #quant
+spot the odd one out before you sit the imc test #simplytk.com #imc #onlineassessment #sequences #quant
 ```
 
 **8. S06-hrt-sticker-in-a-coffee-shop.mp4**
@@ -479,7 +479,7 @@ own up early #simplytk.com #barclays #internship #investmentbanking #students
 **19. P07-count-the-crates.mp4**
 
 ```
-count again #simplytk.com #braintest #spatialreasoning #quiz #onlineassessment
+count again. good warm up for the imc games #simplytk.com #imc #onlineassessment #spatialreasoning #quiz
 ```
 
 **20. S07-flow-traders-flip-flops.mp4**
@@ -521,7 +521,7 @@ barred for shouting #simplytk.com #stockmarket #london #trading #finance
 **26. U04-nan-wins-the-memory-1v1.mp4**
 
 ```
-nan's been practising #simplytk.com #1v1 #memory #nan #students
+nan's ready for the optiver test #simplytk.com #optiver #memory #onlineassessment #nan
 ```
 
 **27. Z04-when-one-person-gets-an-offer.mp4**
@@ -545,7 +545,7 @@ someone find that pound #simplytk.com #riddle #maths #brainteaser #puzzle
 **30. P08-five-oh-one-darts.mp4**
 
 ```
-bro does this after a pint #simplytk.com #darts #mentalmaths #maths #quant
+bro does this after a pint. optiver wants it in 6 seconds #simplytk.com #optiver #darts #mentalmaths #onlineassessment
 ```
 
 ## Day 4, 27 December (31 reels)
@@ -625,7 +625,7 @@ that's a lot of paper #simplytk.com #citadel #hedgefund #internship #quant
 **13. P09-the-letter-train.mp4**
 
 ```
-say it before the train leaves #simplytk.com #sequences #brainteaser #quiz #onlineassessment
+say it before the train leaves. akuna's test has these #simplytk.com #akunacapital #sequences #onlineassessment #quant
 ```
 
 **14. S09-koko-cloakroom-gilet-swap.mp4**
@@ -709,7 +709,7 @@ pick your taxi carefully #simplytk.com #sharperatio #quant #investing #finance
 **27. P10-follow-the-offer.mp4**
 
 ```
-keep your eye on it #simplytk.com #focus #braintest #quiz #onlineassessment
+keep your eye on it. imc's online test does this to you #simplytk.com #imc #onlineassessment #focus #braintest
 ```
 
 **28. S10-kebab-man-explains-a-swap.mp4**
