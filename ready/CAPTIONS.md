@@ -246,7 +246,7 @@ one of these is just right #simplytk.com #cv #internship #students #springweek
 no googling #simplytk.com #marketmaking #interviewprep #london #quant
 ```
 
-**11. T02-ten-minutes-a-day-vs-eight-hours.mp4** (not here yet)
+**11. T02-ten-minutes-a-day-vs-eight-hours.mp4**
 
 ```
 get prepared with #simplytk.com #optiver #quant #onlineassessment #internship
@@ -404,7 +404,7 @@ do not lend to Gary #simplytk.com #bonds #trading #finance #investing
 there is no safe answer #simplytk.com #marketmaking #interviewprep #quant #trading
 ```
 
-**7. T03-he-owned-up-in-five-minutes.mp4** (not here yet)
+**7. T03-he-owned-up-in-five-minutes.mp4**
 
 ```
 own up early #simplytk.com #barclays #internship #investmentbanking #students
@@ -562,7 +562,7 @@ is anybody there #simplytk.com #ghosted #recruiter #internship #students
 the crowd knew #simplytk.com #statistics #maths #truestory #quant
 ```
 
-**3. T04-six-hundred-words-to-a-recruiter.mp4** (not here yet)
+**3. T04-six-hundred-words-to-a-recruiter.mp4**
 
 ```
 keep it to three lines #simplytk.com #ubs #networking #linkedin #internship
