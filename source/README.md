@@ -7,18 +7,26 @@ No text-to-speech is needed: the voice clips and their word timings are already 
 - `READY.txt`: the 173 codes that are in `ready/`, separated by commas
 - `INDEX.md`: every code with its file name, firm, scene line, script line, on-screen label, and whether its merch has been blanked
 
+## Get it
+
+This branch only has the source in it, so it downloads quickly (about 200 MB). The videos are on `main`.
+
+```
+git clone --depth 1 --single-branch --branch reel-source https://github.com/ZLEUNGNC/Reel-store
+```
+
 ## Set up (once)
 
 Made with Node 22.24.0, npm 10.9.9, Python 3.13.18, ffmpeg 6.1.1 (with libx264 and rubberband) and g++ 13.3.0, on Ubuntu 24.04.
 
 ```
-cd source
+cd Reel-store/source
 npm ci
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-(cd core && bash build.sh)     # optional: builds the fast renderer, rast.so
+(cd core && bash build.sh)     # builds the fast renderer, rast.so (needs g++)
 ```
 
-Without `build.sh` it uses `core/rast.wasm`, which draws the same picture but slower. `core/rast.dll` is the fast one for Windows.
+**Do run `build.sh`.** Without it, `core/rast.wasm` draws the same picture but a reel takes about 14 minutes instead of 3. `core/rast.dll` is the fast one for Windows. `make.py` says which one it's using on its first line: "native renderer" is the fast one.
 
 ## Render
 
