@@ -22,7 +22,7 @@ everyone's a suspect #simplytk.com #cv #recruiter #internship #students
 comment your floor #simplytk.com #mentalmaths #quiz #maths #quant
 ```
 
-**4. S01-optiver-bucket-hat-at-a-festival.mp4** (not here yet)
+**4. S01-optiver-bucket-hat-at-a-festival.mp4**
 
 ```
 bro wore optiver to a festival #simplytk.com #optiver #quant #festival #larp
@@ -106,7 +106,7 @@ don't serve this to a recruiter #simplytk.com #coverletter #internship #students
 comment your score #simplytk.com #quiz #mentalmaths #maths #quant
 ```
 
-**18. S02-jane-street-apron-at-a-barbecue.mp4** (not here yet)
+**18. S02-jane-street-apron-at-a-barbecue.mp4**
 
 ```
 bro thinks jane street is a butcher's #simplytk.com #janestreet #quant #bbq #larp
@@ -580,7 +580,7 @@ don't waste the eggs #simplytk.com #brainteaser #interviewprep #puzzle #quant
 which one are you #simplytk.com #assessmentcentre #internship #students #springweek
 ```
 
-**6. R06-pressure-in-a-submarine.mp4** (not here yet)
+**6. R06-pressure-in-a-submarine.mp4**
 
 ```
 stay calm, it's only an interview #simplytk.com #jefferies #interviewprep #investmentbanking #internship
