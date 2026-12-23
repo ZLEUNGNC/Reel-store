@@ -28,13 +28,13 @@ everyone's a suspect #simplytk.com #cv #recruiter #internship #students
 He went as an Amazon recruiter. They never say what time it's coming, so he turned up at the neighbour's. #simplytk.com #amazon #recruiter #internship #students
 ```
 
-**5. 602-de-shaw-at-passport-control.mp4** (not here yet)
+**5. 602-de-shaw-at-passport-control.mp4**
 
 ```
 are you sure though #simplytk.com #deshaw #hedgefund #quant #larp
 ```
 
-**6. 601-qrt-hoodie-at-nans.mp4** (not here yet)
+**6. 601-qrt-hoodie-at-nans.mp4**
 
 ```
 nan's told the whole street #simplytk.com #qrt #quant #larp #internship
@@ -88,7 +88,7 @@ always check your answer #simplytk.com #trading #stockmarket #finance #quant
 build it out of bricks #simplytk.com #onlineassessment #internship #students #springweek
 ```
 
-**15. 403-costume-party-google-recruiter.mp4** (not here yet)
+**15. 403-costume-party-google-recruiter.mp4**
 
 ```
 She went as a Google recruiter. They're known for endless interviews, so it took four rounds to get in the door. #simplytk.com #google #techinterview #internship #students
@@ -124,7 +124,7 @@ every auntie knows by now #simplytk.com #quant #family #students #internship
 who's holding the torch #simplytk.com #brainteaser #puzzle #interviewprep #quant
 ```
 
-**21. 404-costume-party-bcg-recruiter.mp4** (not here yet)
+**21. 404-costume-party-bcg-recruiter.mp4**
 
 ```
 He went as a BCG recruiter. They sort everything into four boxes, so the dog got promoted before you did. #simplytk.com #bcg #consulting #internship #students
@@ -142,7 +142,7 @@ how bad is your inbox #simplytk.com #marketmaking #interviewprep #quant #trading
 we all know a talker #simplytk.com #deloitte #assessmentcentre #big4 #internship
 ```
 
-**24. 612-jane-street-hoodie-gets-the-parcels.mp4** (not here yet)
+**24. 612-jane-street-hoodie-gets-the-parcels.mp4**
 
 ```
 he should've just said no #simplytk.com #janestreet #quant #interviewprep #larp
@@ -154,13 +154,13 @@ he should've just said no #simplytk.com #janestreet #quant #interviewprep #larp
 don't serve this to a recruiter #simplytk.com #coverletter #internship #students #springweek
 ```
 
-**26. 405-costume-party-blackrock-recruiter.mp4** (not here yet)
+**26. 405-costume-party-blackrock-recruiter.mp4**
 
 ```
 She went as a BlackRock recruiter. They own a little bit of everything, so she took home five per cent of Gary. #simplytk.com #blackrock #assetmanagement #finance #internship
 ```
 
-**27. 603-two-sigma-at-the-school-gates.mp4** (not here yet)
+**27. 603-two-sigma-at-the-school-gates.mp4**
 
 ```
 wrong crowd for that hoodie #simplytk.com #twosigma #quant #hedgefund #larp
