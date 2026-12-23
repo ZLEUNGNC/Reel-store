@@ -4,7 +4,7 @@ Work down each day in order. Copy the caption under each file name. "not here ye
 
 ## Day 1, 24 December (30 reels)
 
-**1. 401-costume-party-gchq-recruiter.mp4** (not here yet)
+**1. 401-costume-party-gchq-recruiter.mp4**
 
 ```
 She went as a GCHQ recruiter. They're Britain's listening spies, so she already knew what was in the presents. #simplytk.com #gchq #recruiter #internship #students
@@ -46,7 +46,7 @@ bro wore optiver to a festival #simplytk.com #optiver #quant #festival #larp
 Recruiters can't switch off. This one went to a wedding and told the groom they'd had a lot of strong applicants. #simplytk.com #recruiter #internship #springweek #students
 ```
 
-**8. 509-recruiter-does-the-school-nativity.mp4** (not here yet)
+**8. 509-recruiter-does-the-school-nativity.mp4**
 
 ```
 Recruiters always say try again next year. This one's running the nativity. #simplytk.com #recruiter #nativity #christmas #internship
