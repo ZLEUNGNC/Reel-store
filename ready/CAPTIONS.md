@@ -10,7 +10,7 @@ Work down each day in order. Copy the caption under each file name. "not here ye
 most people get this wrong #simplytk.com #brainteaser #puzzle #maths #quant
 ```
 
-**2. V01-who-killed-the-cv.mp4** (not here yet)
+**2. V01-who-killed-the-cv.mp4**
 
 ```
 everyone's a suspect #simplytk.com #cv #recruiter #internship #students
@@ -94,7 +94,7 @@ how bad is your inbox #simplytk.com #marketmaking #interviewprep #quant #trading
 we all know a talker #simplytk.com #deloitte #assessmentcentre #big4 #internship
 ```
 
-**16. V02-the-cover-letter-kitchen.mp4** (not here yet)
+**16. V02-the-cover-letter-kitchen.mp4**
 
 ```
 don't serve this to a recruiter #simplytk.com #coverletter #internship #students #springweek
@@ -258,7 +258,7 @@ get prepared with #simplytk.com #optiver #quant #onlineassessment #internship
 bro found free money at uni #simplytk.com #arbitrage #trading #students #finance
 ```
 
-**13. V05-the-antique-spring-week.mp4** (not here yet)
+**13. V05-the-antique-spring-week.mp4**
 
 ```
 what's it worth #simplytk.com #coverletter #internship #students #jobsearch
@@ -318,7 +318,7 @@ never borrow off Kev #simplytk.com #leverage #trading #finance #investing
 how many tasters do you need #simplytk.com #brainteaser #puzzle #maths #quant
 ```
 
-**23. V06-hirevue-safety-demonstration.mp4** (not here yet)
+**23. V06-hirevue-safety-demonstration.mp4**
 
 ```
 brace for the question #simplytk.com #hirevue #interviewprep #internship #students
@@ -386,7 +386,7 @@ always have one ready #simplytk.com #nomura #interviewprep #investmentbanking #i
 nan's been practising #simplytk.com #1v1 #memory #nan #students
 ```
 
-**4. V07-museum-of-job-hunting-2126.mp4** (not here yet)
+**4. V07-museum-of-job-hunting-2126.mp4**
 
 ```
 look what they used to do #simplytk.com #internship #jobsearch #students #recruiter
