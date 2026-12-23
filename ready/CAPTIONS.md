@@ -46,7 +46,7 @@ He went as an Optiver recruiter. Their test is 80 maths questions in 8 minutes, 
 always check your answer #simplytk.com #trading #stockmarket #finance #quant
 ```
 
-**8. W01-three-little-pigs-one-oa.mp4** (not here yet)
+**8. W01-three-little-pigs-one-oa.mp4**
 
 ```
 build it out of bricks #simplytk.com #onlineassessment #internship #students #springweek
@@ -118,7 +118,7 @@ bro thinks jane street is a butcher's #simplytk.com #janestreet #quant #bbq #lar
 learn options before Friday #simplytk.com #options #trading #sneakers #finance
 ```
 
-**20. X01-four-wembleys-one-block.mp4** (not here yet)
+**20. X01-four-wembleys-one-block.mp4**
 
 ```
 find your seat #simplytk.com #goldmansachs #investmentbanking #internship #springweek
@@ -142,7 +142,7 @@ leave the onions alone #simplytk.com #trading #futures #finance #stockmarket
 you only get two goes #simplytk.com #brainteaser #puzzle #interviewprep #quant
 ```
 
-**24. W02-cinderella-and-the-11-59-deadline.mp4** (not here yet)
+**24. W02-cinderella-and-the-11-59-deadline.mp4**
 
 ```
 don't leave it till 11:59 #simplytk.com #deadline #internship #students #springweek
@@ -324,13 +324,13 @@ how many tasters do you need #simplytk.com #brainteaser #puzzle #maths #quant
 brace for the question #simplytk.com #hirevue #interviewprep #internship #students
 ```
 
-**24. W04-the-offer-in-the-stone.mp4** (not here yet)
+**24. W04-the-offer-in-the-stone.mp4**
 
 ```
 everyone's had a go #simplytk.com #internship #offer #students #springweek
 ```
 
-**25. X02-things-you-can-do-in-six-seconds.mp4** (not here yet)
+**25. X02-things-you-can-do-in-six-seconds.mp4**
 
 ```
 six seconds is loads #simplytk.com #optiver #mentalmaths #quant #onlineassessment
@@ -410,7 +410,7 @@ there is no safe answer #simplytk.com #marketmaking #interviewprep #quant #tradi
 own up early #simplytk.com #barclays #internship #investmentbanking #students
 ```
 
-**8. W05-ug-invents-the-stock-market.mp4** (not here yet)
+**8. W05-ug-invents-the-stock-market.mp4**
 
 ```
 bro invented trading #simplytk.com #stockmarket #trading #finance #history
@@ -434,7 +434,7 @@ bro cornered the sunbeds #simplytk.com #flowtraders #marketmaking #quant #larp
 be polite, go second #simplytk.com #probability #maths #brainteaser #quant
 ```
 
-**12. V08-cv-pit-stop.mp4** (not here yet)
+**12. V08-cv-pit-stop.mp4**
 
 ```
 box, box #simplytk.com #cv #internship #students #springweek
@@ -494,13 +494,13 @@ get the offer first #simplytk.com #janestreet #tattoo #quant #larp
 rate yours before they do #simplytk.com #cv #internship #students #springweek
 ```
 
-**22. V09-the-offer-villa.mp4** (not here yet)
+**22. V09-the-offer-villa.mp4**
 
 ```
 who's getting picked tonight #simplytk.com #internship #springweek #students #offer
 ```
 
-**23. W06-the-trojan-horse-into-goldman.mp4** (not here yet)
+**23. W06-the-trojan-horse-into-goldman.mp4**
 
 ```
 bro built a horse for this #simplytk.com #goldmansachs #investmentbanking #internship #students
@@ -550,7 +550,7 @@ check the pockets #simplytk.com #citadel #clubbing #london #larp
 
 ## Day 4, 27 December (16 reels)
 
-**1. V10-the-recruiter-seance.mp4** (not here yet)
+**1. V10-the-recruiter-seance.mp4**
 
 ```
 is anybody there #simplytk.com #ghosted #recruiter #internship #students
@@ -592,7 +592,7 @@ stay calm, it's only an interview #simplytk.com #jefferies #interviewprep #inves
 2am cv feedback #simplytk.com #cv #students #chickenshop #internship
 ```
 
-**8. W07-sisyphus-and-the-careers-portal.mp4** (not here yet)
+**8. W07-sisyphus-and-the-careers-portal.mp4**
 
 ```
 upload your cv again #simplytk.com #applications #internship #students #jobsearch
@@ -628,7 +628,7 @@ keep your eye on it #simplytk.com #focus #braintest #quiz #onlineassessment
 3am career advice #simplytk.com #janestreet #nightbus #london #quant
 ```
 
-**14. V11-the-alien-hr-department.mp4** (not here yet)
+**14. V11-the-alien-hr-department.mp4**
 
 ```
 even aliens have hr #simplytk.com #interview #hr #internship #students
