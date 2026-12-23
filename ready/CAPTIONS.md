@@ -88,7 +88,7 @@ who's holding the torch #simplytk.com #brainteaser #puzzle #interviewprep #quant
 how bad is your inbox #simplytk.com #marketmaking #interviewprep #quant #trading
 ```
 
-**15. T01-the-quiet-one-got-hired.mp4** (not here yet)
+**15. T01-the-quiet-one-got-hired.mp4**
 
 ```
 we all know a talker #simplytk.com #deloitte #assessmentcentre #big4 #internship
@@ -542,7 +542,7 @@ that's a lot of paper #simplytk.com #citadel #hedgefund #internship #quant
 say it before the train leaves #simplytk.com #sequences #brainteaser #quiz #onlineassessment
 ```
 
-**30. S09-koko-cloakroom-gilet-swap.mp4** (not here yet)
+**30. S09-koko-cloakroom-gilet-swap.mp4**
 
 ```
 check the pockets #simplytk.com #citadel #clubbing #london #larp
@@ -622,7 +622,7 @@ pick your taxi carefully #simplytk.com #sharperatio #quant #investing #finance
 keep your eye on it #simplytk.com #focus #braintest #quiz #onlineassessment
 ```
 
-**13. S10-kebab-man-explains-a-swap.mp4** (not here yet)
+**13. S10-kebab-man-explains-a-swap.mp4**
 
 ```
 3am career advice #simplytk.com #janestreet #nightbus #london #quant
