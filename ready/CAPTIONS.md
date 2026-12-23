@@ -300,7 +300,7 @@ free oil, collection only #simplytk.com #oil #trading #finance #stockmarket
 harder than it looks #simplytk.com #braintest #focus #quiz #quant
 ```
 
-**20. S05-goldman-bottle-at-the-park-run.mp4** (not here yet)
+**20. S05-goldman-bottle-at-the-park-run.mp4**
 
 ```
 bro got chased for his water bottle #simplytk.com #goldmansachs #parkrun #investmentbanking #larp
@@ -348,7 +348,7 @@ he did mind #simplytk.com #interviewprep #mentalmaths #quant #internship
 spot the odd one out #simplytk.com #numbers #quiz #maths #quant
 ```
 
-**28. S06-hrt-sticker-in-a-coffee-shop.mp4** (not here yet)
+**28. S06-hrt-sticker-in-a-coffee-shop.mp4**
 
 ```
 careful who makes your coffee #simplytk.com #hudsonrivertrading #quant #coding #larp
