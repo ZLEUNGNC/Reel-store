@@ -270,7 +270,7 @@ what's it worth #simplytk.com #coverletter #internship #students #jobsearch
 don't just say Apple #simplytk.com #fidelity #interviewprep #investing #internship
 ```
 
-**15. U03-first-date-make-a-market.mp4** (not here yet)
+**15. U03-first-date-make-a-market.mp4**
 
 ```
 loser pays #simplytk.com #1v1 #firstdate #marketmaking #students
@@ -380,7 +380,7 @@ would you pay a fiver to play #simplytk.com #expectedvalue #probability #quant #
 always have one ready #simplytk.com #nomura #interviewprep #investmentbanking #internship
 ```
 
-**3. U04-nan-wins-the-memory-1v1.mp4** (not here yet)
+**3. U04-nan-wins-the-memory-1v1.mp4**
 
 ```
 nan's been practising #simplytk.com #1v1 #memory #nan #students
@@ -488,7 +488,7 @@ keep the tour short #simplytk.com #lazard #interviewprep #investmentbanking #cv
 get the offer first #simplytk.com #janestreet #tattoo #quant #larp
 ```
 
-**21. U05-the-same-cv-twice.mp4** (not here yet)
+**21. U05-the-same-cv-twice.mp4**
 
 ```
 rate yours before they do #simplytk.com #cv #internship #students #springweek
@@ -586,7 +586,7 @@ which one are you #simplytk.com #assessmentcentre #internship #students #springw
 stay calm, it's only an interview #simplytk.com #jefferies #interviewprep #investmentbanking #internship
 ```
 
-**7. U06-the-kebab-shop-cv-rater.mp4** (not here yet)
+**7. U06-the-kebab-shop-cv-rater.mp4**
 
 ```
 2am cv feedback #simplytk.com #cv #students #chickenshop #internship
