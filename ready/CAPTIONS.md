@@ -58,7 +58,7 @@ build it out of bricks #simplytk.com #onlineassessment #internship #students #sp
 do not say "money" #simplytk.com #optiver #interviewprep #quant #trading
 ```
 
-**10. U01-sliding-doors-two-timelines.mp4** (not here yet)
+**10. U01-sliding-doors-two-timelines.mp4**
 
 ```
 which tube are you on #simplytk.com #onlineassessment #internship #london #students
@@ -172,7 +172,7 @@ everyone's got one of these stories #simplytk.com #bankofamerica #hirevue #inter
 wrong umbrella, right bus stop #simplytk.com #imc #quant #trading #interviewprep
 ```
 
-**29. U02-silent-library-1v1-sequences.mp4** (not here yet)
+**29. U02-silent-library-1v1-sequences.mp4**
 
 ```
 1v1 your mates, quietly #simplytk.com #1v1 #library #students #quant
