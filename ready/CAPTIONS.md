@@ -52,7 +52,7 @@ always check your answer #simplytk.com #trading #stockmarket #finance #quant
 build it out of bricks #simplytk.com #onlineassessment #internship #students #springweek
 ```
 
-**9. R01-why-trading-on-the-couch.mp4** (not here yet)
+**9. R01-why-trading-on-the-couch.mp4**
 
 ```
 do not say "money" #simplytk.com #optiver #interviewprep #quant #trading
@@ -160,7 +160,7 @@ pack an umbrella #simplytk.com #internship #springweek #applications #students
 how high did you get #simplytk.com #mentalmaths #maths #quiz #quant
 ```
 
-**27. R02-team-conflict-in-the-ring.mp4** (not here yet)
+**27. R02-team-conflict-in-the-ring.mp4**
 
 ```
 everyone's got one of these stories #simplytk.com #bankofamerica #hirevue #interviewprep #internship
@@ -264,7 +264,7 @@ bro found free money at uni #simplytk.com #arbitrage #trading #students #finance
 what's it worth #simplytk.com #coverletter #internship #students #jobsearch
 ```
 
-**14. R03-what-stock-would-you-buy.mp4** (not here yet)
+**14. R03-what-stock-would-you-buy.mp4**
 
 ```
 don't just say Apple #simplytk.com #fidelity #interviewprep #investing #internship
@@ -374,7 +374,7 @@ someone forgot one computer #simplytk.com #quant #trading #coding #finance
 would you pay a fiver to play #simplytk.com #expectedvalue #probability #quant #trading
 ```
 
-**2. R04-any-questions-for-us.mp4** (not here yet)
+**2. R04-any-questions-for-us.mp4**
 
 ```
 always have one ready #simplytk.com #nomura #interviewprep #investmentbanking #internship
@@ -476,7 +476,7 @@ someone find that pound #simplytk.com #riddle #maths #brainteaser #puzzle
 bro does this after a pint #simplytk.com #darts #mentalmaths #maths #quant
 ```
 
-**19. R05-walk-me-through-your-cv-bus-tour.mp4** (not here yet)
+**19. R05-walk-me-through-your-cv-bus-tour.mp4**
 
 ```
 keep the tour short #simplytk.com #lazard #interviewprep #investmentbanking #cv
@@ -556,7 +556,7 @@ check the pockets #simplytk.com #citadel #clubbing #london #larp
 is anybody there #simplytk.com #ghosted #recruiter #internship #students
 ```
 
-**2. Q04-eight-hundred-people-guess-an-ox.mp4** (not here yet)
+**2. Q04-eight-hundred-people-guess-an-ox.mp4**
 
 ```
 the crowd knew #simplytk.com #statistics #maths #truestory #quant
