@@ -166,7 +166,7 @@ how high did you get #simplytk.com #mentalmaths #maths #quiz #quant
 everyone's got one of these stories #simplytk.com #bankofamerica #hirevue #interviewprep #internship
 ```
 
-**28. S03-imc-umbrella-at-the-bus-stop.mp4** (not here yet)
+**28. S03-imc-umbrella-at-the-bus-stop.mp4**
 
 ```
 wrong umbrella, right bus stop #simplytk.com #imc #quant #trading #interviewprep
@@ -228,7 +228,7 @@ trust the maths on this one #simplytk.com #brainteaser #maths #puzzle #quant
 tag the mate who does the bill #simplytk.com #mentalmaths #maths #quiz #students
 ```
 
-**8. S04-sig-cards-and-a-hen-do.mp4** (not here yet)
+**8. S04-sig-cards-and-a-hen-do.mp4**
 
 ```
 never play cards with a hen do #simplytk.com #sig #poker #quant #trading
