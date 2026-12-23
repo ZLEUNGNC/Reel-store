@@ -58,10 +58,10 @@ bro wore optiver to a festival #simplytk.com #optiver #quant #festival #larp
 Recruiters can't switch off. This one went to a wedding and told the groom they'd had a lot of strong applicants. #simplytk.com #recruiter #internship #springweek #students
 ```
 
-**10. N01-short-selling-an-air-fryer.mp4**
+**10. 801-mog-battle-imperial-vs-lse.mp4**
 
 ```
-do not try this on your flatmate #simplytk.com #shortselling #trading #finance #students
+bro brought a jawline to a maths fight #simplytk.com #mogbattle #imperial #lse #mogging
 ```
 
 **11. 509-recruiter-does-the-school-nativity.mp4**
@@ -70,16 +70,16 @@ do not try this on your flatmate #simplytk.com #shortselling #trading #finance #
 Recruiters always say try again next year. This one's running the nativity. #simplytk.com #recruiter #nativity #christmas #internship
 ```
 
-**12. 201-costume-party-optiver-recruiter.mp4**
+**12. N01-short-selling-an-air-fryer.mp4**
+
+```
+do not try this on your flatmate #simplytk.com #shortselling #trading #finance #students
+```
+
+**13. 201-costume-party-optiver-recruiter.mp4**
 
 ```
 He went as an Optiver recruiter. Their test is 80 maths questions in 8 minutes, so nobody's been to the toilet. #simplytk.com #optiver #quant #trading #internship
-```
-
-**13. 801-mog-battle-imperial-vs-lse.mp4**
-
-```
-bro brought a jawline to a maths fight #simplytk.com #mogbattle #imperial #lse #mogging
 ```
 
 **14. M01-the-one-yen-typo.mp4**
@@ -198,34 +198,34 @@ bro thinks jane street is a butcher's #simplytk.com #janestreet #quant #bbq #lar
 Recruiters score everything. This one brought a scorecard to dinner. #simplytk.com #recruiter #firstdate #internship #students
 ```
 
-**3. N02-a-call-option-on-trainers.mp4**
+**3. 802-mog-battle-ucl-vs-kings.mp4**
+
+```
+he hasn't blinked since 1832 #simplytk.com #mogbattle #ucl #kingscollegelondon #mogging
+```
+
+**4. N02-a-call-option-on-trainers.mp4**
 
 ```
 learn options before Friday #simplytk.com #options #trading #sneakers #finance
 ```
 
-**4. X01-four-wembleys-one-block.mp4**
+**5. X01-four-wembleys-one-block.mp4**
 
 ```
 find your seat #simplytk.com #goldmansachs #investmentbanking #internship #springweek
 ```
 
-**5. 406-costume-party-goldman-recruiter.mp4**
+**6. 406-costume-party-goldman-recruiter.mp4**
 
 ```
 He went as a Goldman recruiter. They work long hours, so he got there on Tuesday. #simplytk.com #goldmansachs #investmentbanking #internship #finance
 ```
 
-**6. 202-costume-party-jane-street-recruiter.mp4**
+**7. 202-costume-party-jane-street-recruiter.mp4**
 
 ```
 She went as a Jane Street recruiter. They love brain teasers, so half the party is still outside. #simplytk.com #janestreet #quant #trading #internship
-```
-
-**7. 802-mog-battle-ucl-vs-kings.mp4**
-
-```
-he hasn't blinked since 1832 #simplytk.com #mogbattle #ucl #kingscollegelondon #mogging
 ```
 
 **8. M02-the-onions-that-got-banned.mp4**
@@ -306,40 +306,40 @@ get prepared with #simplytk.com #brainteaser #probability #puzzle #quant
 Recruiters love someone who dresses smart and stands in line. So he tried to hire the penguins. #simplytk.com #recruiter #internship #zoo #students
 ```
 
-**21. N03-grandads-pumpkin-put.mp4**
+**21. 803-mog-battle-lse-goes-to-warwick.mp4**
+
+```
+read the poster next time #simplytk.com #mogbattle #warwick #lse #mogging
+```
+
+**22. N03-grandads-pumpkin-put.mp4**
 
 ```
 grandad knew what he was doing #simplytk.com #options #trading #finance #investing
 ```
 
-**22. 409-costume-party-monzo-recruiter.mp4**
+**23. 409-costume-party-monzo-recruiter.mp4**
 
 ```
 He went as a Monzo recruiter. Their app splits every bill, so he charged her for the hug. #simplytk.com #monzo #fintech #internship #students
 ```
 
-**23. 703-inside-citadel-the-chair.mp4**
+**24. 703-inside-citadel-the-chair.mp4**
 
 ```
 office chairs got out of hand #simplytk.com #citadel #hedgefund #quant #internship
 ```
 
-**24. Z02-dads-1987-job-advice.mp4**
+**25. Z02-dads-1987-job-advice.mp4**
 
 ```
 sorry, dad #simplytk.com #dad #jobsearch #internship #students
 ```
 
-**25. 203-costume-party-citadel-recruiter.mp4**
+**26. 203-costume-party-citadel-recruiter.mp4**
 
 ```
 He went as a Citadel recruiter. They pay silly money, so now the host's mum works for him. #simplytk.com #citadel #hedgefund #quant #internship
-```
-
-**26. 803-mog-battle-lse-goes-to-warwick.mp4**
-
-```
-read the poster next time #simplytk.com #mogbattle #warwick #lse #mogging
 ```
 
 **27. M03-the-sailor-who-ate-a-house.mp4**
@@ -422,52 +422,52 @@ turn around when possible #simplytk.com #interviewprep #internship #springweek #
 Recruiters always want an example. So nobody's allowed in the tent until they've given one. #simplytk.com #recruiter #camping #internship #students
 ```
 
-**10. N04-crisps-arbitrage.mp4**
+**10. 804-mog-battle-durham-vs-st-andrews.mp4**
+
+```
+the horse was not invited #simplytk.com #mogbattle #durham #standrews #mogging
+```
+
+**11. N04-crisps-arbitrage.mp4**
 
 ```
 bro found free money at uni #simplytk.com #arbitrage #trading #students #finance
 ```
 
-**11. V05-the-antique-spring-week.mp4**
+**12. V05-the-antique-spring-week.mp4**
 
 ```
 what's it worth #simplytk.com #coverletter #internship #students #jobsearch
 ```
 
-**12. 413-if-a-driving-examiner-interviewed-you.mp4**
+**13. 413-if-a-driving-examiner-interviewed-you.mp4**
 
 ```
 he's already writing something down #simplytk.com #interviewprep #internship #drivingtest #students
 ```
 
-**13. R03-what-stock-would-you-buy.mp4**
+**14. R03-what-stock-would-you-buy.mp4**
 
 ```
 don't just say Apple #simplytk.com #fidelity #interviewprep #investing #internship
 ```
 
-**14. U03-first-date-make-a-market.mp4**
+**15. U03-first-date-make-a-market.mp4**
 
 ```
 loser pays #simplytk.com #1v1 #firstdate #marketmaking #students
 ```
 
-**15. O06-a-hundred-prisoners.mp4**
+**16. O06-a-hundred-prisoners.mp4**
 
 ```
 the maths behind this is mad #simplytk.com #brainteaser #probability #maths #quant
 ```
 
-**16. 204-costume-party-mckinsey-recruiter.mp4**
+**17. 204-costume-party-mckinsey-recruiter.mp4**
 
 ```
 She went as a McKinsey recruiter. Companies pay them to find the problem. It was Gary. #simplytk.com #mckinsey #consulting #internship #students
-```
-
-**17. 804-mog-battle-durham-vs-st-andrews.mp4**
-
-```
-the horse was not invited #simplytk.com #mogbattle #durham #standrews #mogging
 ```
 
 **18. M04-the-day-oil-was-minus-37.mp4**
@@ -518,84 +518,84 @@ Recruiters take six weeks to reply. That's fine, unless they're the lifeguard. #
 nobody pressed the button #simplytk.com #deshaw #quant #hedgefund #internship
 ```
 
-**26. N05-leverage-and-a-racing-pigeon.mp4**
+**26. 811-f-students-the-bouncy-apple.mp4**
+
+```
+kev's getting a first in this #simplytk.com #bouncyapple #fstudents #applefork #students
+```
+
+**27. N05-leverage-and-a-racing-pigeon.mp4**
 
 ```
 never borrow off Kev #simplytk.com #leverage #trading #finance #investing
 ```
 
-**27. O07-the-kings-thousand-bottles.mp4**
+**28. O07-the-kings-thousand-bottles.mp4**
 
 ```
 how many tasters do you need #simplytk.com #brainteaser #puzzle #maths #quant
 ```
 
-**28. V06-hirevue-safety-demonstration.mp4**
+**29. V06-hirevue-safety-demonstration.mp4**
 
 ```
 brace for the question #simplytk.com #hirevue #interviewprep #internship #students
 ```
 
-**29. W04-the-offer-in-the-stone.mp4**
+**30. W04-the-offer-in-the-stone.mp4**
 
 ```
 everyone's had a go #simplytk.com #internship #offer #students #springweek
 ```
 
-**30. X02-things-you-can-do-in-six-seconds.mp4**
+## Day 4, 27 December (31 reels)
+
+**1. X02-things-you-can-do-in-six-seconds.mp4**
 
 ```
 six seconds is loads #simplytk.com #optiver #mentalmaths #quant #onlineassessment
 ```
 
-## Day 4, 27 December (31 reels)
-
-**1. Z03-take-your-time-he-didnt-mean-it.mp4**
+**2. Z03-take-your-time-he-didnt-mean-it.mp4**
 
 ```
 he did mind #simplytk.com #interviewprep #mentalmaths #quant #internship
 ```
 
-**2. 416-if-a-self-checkout-interviewed-you.mp4**
+**3. 416-if-a-self-checkout-interviewed-you.mp4**
 
 ```
 please wait for assistance #simplytk.com #cv #cvtips #internship #students
 ```
 
-**3. 417-the-post-match-interview-interview.mp4**
+**4. 417-the-post-match-interview-interview.mp4**
 
 ```
 the gaffer's had a word #simplytk.com #interviewprep #football #internship #students
 ```
 
-**4. 607-g-research-cap-and-the-haunted-house.mp4**
+**5. 607-g-research-cap-and-the-haunted-house.mp4**
 
 ```
 there is something in the attic #simplytk.com #gresearch #quant #larp #interviewprep
 ```
 
-**5. P06-number-line-up.mp4**
+**6. P06-number-line-up.mp4**
 
 ```
 spot the odd one out before you sit the imc test #simplytk.com #imc #onlineassessment #sequences #quant
 ```
 
-**6. S06-hrt-sticker-in-a-coffee-shop.mp4**
+**7. S06-hrt-sticker-in-a-coffee-shop.mp4**
 
 ```
 careful who makes your coffee #simplytk.com #hudsonrivertrading #quant #coding #larp
 ```
 
-**7. 205-costume-party-jp-morgan-recruiter.mp4**
+**8. 205-costume-party-jp-morgan-recruiter.mp4**
 
 ```
 He went as a J.P. Morgan recruiter. They got 630,000 applications last year, so now you apply for the toilet. #simplytk.com #jpmorgan #investmentbanking #springweek #internship
-```
-
-**8. 811-f-students-the-bouncy-apple.mp4**
-
-```
-kev's getting a first in this #simplytk.com #bouncyapple #fstudents #applefork #students
 ```
 
 **9. M05-the-eighth-computer.mp4**
@@ -640,88 +640,88 @@ look what they used to do #simplytk.com #internship #jobsearch #students #recrui
 Recruiters can turn anything into a competition. 400 people applied for one sausage roll. #simplytk.com #recruiter #internship #applications #students
 ```
 
-**16. N06-garys-iou.mp4**
+**16. 812-f-students-the-apple-pitch.mp4**
+
+```
+i'm out #simplytk.com #bouncyapple #fstudents #interviewprep #brainteaser
+```
+
+**17. N06-garys-iou.mp4**
 
 ```
 do not lend to Gary #simplytk.com #bonds #trading #finance #investing
 ```
 
-**17. 419-if-airport-security-interviewed-you.mp4**
+**18. 419-if-airport-security-interviewed-you.mp4**
 
 ```
 take your buzzwords out of the bag #simplytk.com #cv #cvtips #internship #students
 ```
 
-**18. Q03-market-on-the-interviewers-age.mp4**
+**19. Q03-market-on-the-interviewers-age.mp4**
 
 ```
 there is no safe answer #simplytk.com #marketmaking #interviewprep #quant #trading
 ```
 
-**19. T03-he-owned-up-in-five-minutes.mp4**
+**20. T03-he-owned-up-in-five-minutes.mp4**
 
 ```
 own up early #simplytk.com #barclays #internship #investmentbanking #students
 ```
 
-**20. W05-ug-invents-the-stock-market.mp4**
+**21. W05-ug-invents-the-stock-market.mp4**
 
 ```
 bro invented trading #simplytk.com #stockmarket #trading #finance #history
 ```
 
-**21. 420-if-a-hairdresser-interviewed-you.mp4**
+**22. 420-if-a-hairdresser-interviewed-you.mp4**
 
 ```
 going anywhere nice with your degree #simplytk.com #interviewprep #internship #students #springweek
 ```
 
-**22. 608-xtx-jumper-on-a-first-date.mp4**
+**23. 608-xtx-jumper-on-a-first-date.mp4**
 
 ```
 he had some explaining to do #simplytk.com #xtxmarkets #firstdate #quant #larp
 ```
 
-**23. P07-count-the-crates.mp4**
+**24. P07-count-the-crates.mp4**
 
 ```
 count again. good warm up for the imc games #simplytk.com #imc #onlineassessment #spatialreasoning #quiz
 ```
 
-**24. S07-flow-traders-flip-flops.mp4**
+**25. S07-flow-traders-flip-flops.mp4**
 
 ```
 bro cornered the sunbeds #simplytk.com #flowtraders #marketmaking #quant #larp
 ```
 
-**25. O09-the-seagull-and-the-coins.mp4**
+**26. O09-the-seagull-and-the-coins.mp4**
 
 ```
 be polite, go second #simplytk.com #probability #maths #brainteaser #quant
 ```
 
-**26. V08-cv-pit-stop.mp4**
+**27. V08-cv-pit-stop.mp4**
 
 ```
 box, box #simplytk.com #cv #internship #students #springweek
 ```
 
-**27. 421-a-million-or-a-penny.mp4**
+**28. 421-a-million-or-a-penny.mp4**
 
 ```
 pick one before he does the maths #simplytk.com #brainteaser #quant #maths #interviewprep
 ```
 
-**28. 206-costume-party-sig-recruiter.mp4**
+**29. 206-costume-party-sig-recruiter.mp4**
 
 ```
 He went as a SIG recruiter. They train their traders with poker, so he hasn't smiled since Tuesday. #simplytk.com #sig #quant #poker #trading
-```
-
-**29. 812-f-students-the-apple-pitch.mp4**
-
-```
-i'm out #simplytk.com #bouncyapple #fstudents #interviewprep #brainteaser
 ```
 
 **30. M06-too-rude-for-the-exchange.mp4**
@@ -762,88 +762,88 @@ guess first, then watch #simplytk.com #probability #brainteaser #quant #intervie
 Recruiters are always screening. So he's at the gym, and he's not there for the weights. #simplytk.com #recruiter #gym #internship #students
 ```
 
-**5. N07-ice-cream-and-umbrellas.mp4**
+**5. 813-a-student-vs-f-student-the-tower.mp4**
+
+```
+every group project ever #simplytk.com #bouncyapple #fstudents #applefork #assessmentcentre
+```
+
+**6. N07-ice-cream-and-umbrellas.mp4**
 
 ```
 enemies to business partners #simplytk.com #hedging #trading #finance #investing
 ```
 
-**6. O10-the-missing-pound.mp4**
+**7. O10-the-missing-pound.mp4**
 
 ```
 someone find that pound #simplytk.com #riddle #maths #brainteaser #puzzle
 ```
 
-**7. 423-three-switches-one-bulb.mp4**
+**8. 423-three-switches-one-bulb.mp4**
 
 ```
 you only get one trip #simplytk.com #brainteaser #quant #interviewprep #puzzle
 ```
 
-**8. 609-mako-shirt-at-the-beach.mp4**
+**9. 609-mako-shirt-at-the-beach.mp4**
 
 ```
 worst shirt to wear to the beach #simplytk.com #makotrading #optionstrading #quant #larp
 ```
 
-**9. P08-five-oh-one-darts.mp4**
+**10. P08-five-oh-one-darts.mp4**
 
 ```
 bro does this after a pint. optiver wants it in 6 seconds #simplytk.com #optiver #darts #mentalmaths #onlineassessment
 ```
 
-**10. R05-walk-me-through-your-cv-bus-tour.mp4**
+**11. R05-walk-me-through-your-cv-bus-tour.mp4**
 
 ```
 keep the tour short #simplytk.com #lazard #interviewprep #investmentbanking #cv
 ```
 
-**11. S08-jane-street-tattoo.mp4**
+**12. S08-jane-street-tattoo.mp4**
 
 ```
 get the offer first #simplytk.com #janestreet #tattoo #quant #larp
 ```
 
-**12. U05-the-same-cv-twice.mp4**
+**13. U05-the-same-cv-twice.mp4**
 
 ```
 rate yours before they do #simplytk.com #cv #internship #students #springweek
 ```
 
-**13. V09-the-offer-villa.mp4**
+**14. V09-the-offer-villa.mp4**
 
 ```
 who's getting picked tonight #simplytk.com #internship #springweek #students #offer
 ```
 
-**14. 424-the-vampire-detector.mp4**
+**15. 424-the-vampire-detector.mp4**
 
 ```
 poor keith #simplytk.com #probability #brainteaser #quant #interviewprep
 ```
 
-**15. W06-the-trojan-horse-into-goldman.mp4**
+**16. W06-the-trojan-horse-into-goldman.mp4**
 
 ```
 bro built a horse for this #simplytk.com #goldmansachs #investmentbanking #internship #students
 ```
 
-**16. O11-say-no-to-37-flats.mp4**
+**17. O11-say-no-to-37-flats.mp4**
 
 ```
 this works on flats and exes #simplytk.com #probability #maths #london #quant
 ```
 
-**17. 207-costume-party-deloitte-recruiter.mp4**
+**18. 207-costume-party-deloitte-recruiter.mp4**
 
 ```
 She went as a Deloitte recruiter. They check everyone's sums, so somebody is going down for that sausage. #simplytk.com #deloitte #big4 #accounting #internship
-```
-
-**18. 814-f-students-the-fork-ban.mp4**
-
-```
-supply and demand but it's forks #simplytk.com #applefork #fstudents #trading #marketmaking
 ```
 
 **19. M07-isaac-newton-had-fomo.mp4**
@@ -864,120 +864,120 @@ say your answer out loud, go on #simplytk.com #brainteaser #quant #maths #interv
 Recruiters only want strong candidates. That's a problem when they drive the taxi. #simplytk.com #recruiter #internship #taxi #students
 ```
 
-**22. N08-playground-market-maker.mp4**
+**22. 814-f-students-the-fork-ban.mp4**
+
+```
+supply and demand but it's forks #simplytk.com #applefork #fstudents #trading #marketmaking
+```
+
+**23. N08-playground-market-maker.mp4**
 
 ```
 he's got a bigger spread than you #simplytk.com #marketmaking #trading #quant #finance
 ```
 
-**23. X03-the-cv-tower-and-the-sandwich.mp4**
+**24. X03-the-cv-tower-and-the-sandwich.mp4**
 
 ```
 that's a lot of paper #simplytk.com #citadel #hedgefund #internship #quant
 ```
 
-**24. 426-a-dog-a-toddler-and-a-cake.mp4**
+**25. 426-a-dog-a-toddler-and-a-cake.mp4**
 
 ```
 don't leave the cake with the toddler #simplytk.com #brainteaser #quant #interviewprep #puzzle
 ```
 
-**25. 610-citadel-fleece-at-a-castle.mp4**
+**26. 610-citadel-fleece-at-a-castle.mp4**
 
 ```
 bro gave a tour by accident #simplytk.com #citadel #quant #internship #larp
 ```
 
-**26. P09-the-letter-train.mp4**
+**27. P09-the-letter-train.mp4**
 
 ```
 say it before the train leaves. akuna's test has these #simplytk.com #akunacapital #sequences #onlineassessment #quant
 ```
 
-**27. S09-koko-cloakroom-gilet-swap.mp4**
+**28. S09-koko-cloakroom-gilet-swap.mp4**
 
 ```
 check the pockets #simplytk.com #citadel #clubbing #london #larp
 ```
 
-**28. V10-the-recruiter-seance.mp4**
+**29. V10-the-recruiter-seance.mp4**
 
 ```
 is anybody there #simplytk.com #ghosted #recruiter #internship #students
 ```
 
-**29. Q04-eight-hundred-people-guess-an-ox.mp4**
+**30. Q04-eight-hundred-people-guess-an-ox.mp4**
 
 ```
 the crowd knew #simplytk.com #statistics #maths #truestory #quant
 ```
 
-**30. T04-six-hundred-words-to-a-recruiter.mp4**
+## Day 6, 29 December (21 reels)
+
+**1. T04-six-hundred-words-to-a-recruiter.mp4**
 
 ```
 keep it to three lines #simplytk.com #ubs #networking #linkedin #internship
 ```
 
-## Day 6, 29 December (20 reels)
-
-**1. 427-socks-in-the-dark.mp4**
+**2. 427-socks-in-the-dark.mp4**
 
 ```
 fewer than you think #simplytk.com #brainteaser #quant #interviewprep #puzzle
 ```
 
-**2. O12-two-eggs-a-hundred-floors.mp4**
+**3. O12-two-eggs-a-hundred-floors.mp4**
 
 ```
 don't waste the eggs #simplytk.com #brainteaser #interviewprep #puzzle #quant
 ```
 
-**3. 706-inside-imc-the-fire-drill.mp4**
+**4. 706-inside-imc-the-fire-drill.mp4**
 
 ```
 worst day for a fire drill #simplytk.com #imc #quant #trading #internship
 ```
 
-**4. Z05-five-people-at-every-assessment-centre.mp4**
+**5. Z05-five-people-at-every-assessment-centre.mp4**
 
 ```
 which one are you #simplytk.com #assessmentcentre #internship #students #springweek
 ```
 
-**5. 428-the-seagull-between-two-vans.mp4**
+**6. 428-the-seagull-between-two-vans.mp4**
 
 ```
 there's a long way and a quick way #simplytk.com #brainteaser #quant #maths #interviewprep
 ```
 
-**6. R06-pressure-in-a-submarine.mp4**
+**7. R06-pressure-in-a-submarine.mp4**
 
 ```
 stay calm, it's only an interview #simplytk.com #jefferies #interviewprep #investmentbanking #internship
 ```
 
-**7. U06-the-kebab-shop-cv-rater.mp4**
+**8. U06-the-kebab-shop-cv-rater.mp4**
 
 ```
 2am cv feedback #simplytk.com #cv #students #chickenshop #internship
 ```
 
-**8. W07-sisyphus-and-the-careers-portal.mp4**
+**9. W07-sisyphus-and-the-careers-portal.mp4**
 
 ```
 upload your cv again #simplytk.com #applications #internship #students #jobsearch
 ```
 
-**9. 208-everyone-came-as-a-recruiter.mp4**
+**10. 208-everyone-came-as-a-recruiter.mp4**
 
 ```
 The theme was "something scary", so everyone came as a recruiter. The ghost is the normal one. #simplytk.com #recruiter #internship #springweek #students
-```
-
-**10. 815-f-students-the-inventor-cv.mp4**
-
-```
-put the apple on your cv #simplytk.com #applefork #fstudents #cv #cvtips
 ```
 
 **11. M08-ten-thousand-angry-letters.mp4**
@@ -992,49 +992,55 @@ trust the maths, not the letters #simplytk.com #probability #maths #brainteaser 
 Recruiters are the best in the world at hide and seek. You'll know why. #simplytk.com #recruiter #internship #springweek #students
 ```
 
-**13. N09-two-taxis-one-flight.mp4**
+**13. 815-f-students-the-inventor-cv.mp4**
+
+```
+put the apple on your cv #simplytk.com #applefork #fstudents #cv #cvtips
+```
+
+**14. N09-two-taxis-one-flight.mp4**
 
 ```
 pick your taxi carefully #simplytk.com #sharperatio #quant #investing #finance
 ```
 
-**14. 429-three-lunchboxes-all-wrong.mp4**
+**15. 429-three-lunchboxes-all-wrong.mp4**
 
 ```
 open one lunchbox only #simplytk.com #brainteaser #quant #interviewprep #puzzle
 ```
 
-**15. 611-flow-traders-and-the-flooded-kitchen.mp4**
+**16. 611-flow-traders-and-the-flooded-kitchen.mp4**
 
 ```
 she wanted a plumber #simplytk.com #flowtraders #marketmaking #quant #larp
 ```
 
-**16. P10-follow-the-offer.mp4**
+**17. P10-follow-the-offer.mp4**
 
 ```
 keep your eye on it. imc's online test does this to you #simplytk.com #imc #onlineassessment #focus #braintest
 ```
 
-**17. S10-kebab-man-explains-a-swap.mp4**
+**18. S10-kebab-man-explains-a-swap.mp4**
 
 ```
 3am career advice #simplytk.com #janestreet #nightbus #london #quant
 ```
 
-**18. V11-the-alien-hr-department.mp4**
+**19. V11-the-alien-hr-department.mp4**
 
 ```
 even aliens have hr #simplytk.com #interview #hr #internship #students
 ```
 
-**19. O13-five-pirates-98-coins.mp4**
+**20. O13-five-pirates-98-coins.mp4**
 
 ```
 bro negotiated with pirates #simplytk.com #gametheory #brainteaser #puzzle #quant
 ```
 
-**20. 430-the-extended-warranty.mp4**
+**21. 430-the-extended-warranty.mp4**
 
 ```
 would you have bought it #simplytk.com #expectedvalue #quant #maths #interviewprep
