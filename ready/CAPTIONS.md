@@ -52,7 +52,7 @@ comment your floor #simplytk.com #mentalmaths #quiz #maths #quant
 bro wore optiver to a festival #simplytk.com #optiver #quant #festival #larp
 ```
 
-**9. 501-recruiter-at-a-wedding.mp4** (not here yet)
+**9. 501-recruiter-at-a-wedding.mp4**
 
 ```
 Recruiters can't switch off. This one went to a wedding and told the groom they'd had a lot of strong applicants. #simplytk.com #recruiter #internship #springweek #students
@@ -631,7 +631,7 @@ going anywhere nice with your degree #simplytk.com #interviewprep #internship #s
 **14. 608-xtx-jumper-on-a-first-date.mp4** (not here yet)
 
 ```
-there's always a tina #simplytk.com #xtxmarkets #firstdate #quant #larp
+he had some explaining to do #simplytk.com #xtxmarkets #firstdate #quant #larp
 ```
 
 **15. P07-count-the-crates.mp4**
