@@ -1,7 +1,7 @@
 // 411 · fake gold · film noir: black, white, rain, and gold as the only colour
 import { flat, W, H, N, cl, lerp, eio, eo, back, sin, cos, PI, TAU, hs, once, layer, stroke, fill, dot, box, text, row, board, floor, abs, ring, arc3, speck, trace } from '../../core/flat.mjs';
 const BK = '#08080a', WH = '#f1efe8', GD = '#f2b632', G2 = '#8d8c88';
-const noise_ = i => speck('nz' + i, 540, 960, (x, y, r) => { const v = r(); return v > .5 ? [255, 255, 255, (v - .5) * 70] : [0, 0, 0, (.5 - v) * 90]; });
+const noise_ = i => speck('nz' + i, 540, 960, (x, y, r) => { const v = r(); return v > .5 ? [255, 255, 255, (v - .5) * 26] : [0, 0, 0, (.5 - v) * 34]; });
 const room = () => once('nroom', 1200, 2040, g => { const q = g.createLinearGradient(0, 0, 0, 2040); q.addColorStop(0, '#17171b'); q.addColorStop(.55, '#0d0d10'); q.addColorStop(1, '#050506'); g.fillStyle = q; g.fillRect(0, 0, 1200, 2040); g.save(); g.translate(60, 60); g.save(); g.transform(1, .28, 0, 1, 0, 0); for (let i = 0; i < 11; i++) { g.fillStyle = `rgba(241,239,232,${.13 - i * .006})`; g.fillRect(-60, 150 + i * 74, 420, 36); } g.restore(); g.fillStyle = '#050506'; g.fillRect(-60, 1330, 1200, 800); g.fillStyle = 'rgba(241,239,232,.85)'; g.fillRect(-60, 1328, 1200, 5); g.restore(); });
 // the office door with the firm's name on the glass
 const door = (g, s, t) => { box(g, 200, 90, 680, 1260, 6, '#0e0e11', { sc: '#3a3a40', sw: 6 }); const f = 1 - .06 * (hs(floor(t * 8)) > .8); const q = g.createLinearGradient(230, 120, 850, 660); q.addColorStop(0, `rgba(250,247,236,${f})`); q.addColorStop(1, `rgba(196,192,180,${f})`); box(g, 240, 130, 600, 560, 4, q, { sc: '#000', sw: 8 }); g.save(); g.beginPath(); g.rect(244, 134, 592, 552); g.clip(); for (let i = 0; i < 26; i++) { const x = 250 + abs(hs(i)) * 590, y = (abs(hs(i, 2)) * 560 + t * (30 + 40 * abs(hs(i, 3)))) % 620 + 110; stroke(g, [[x, y], [x + 2 * hs(i, 4), y + 40 + 26 * abs(hs(i, 5))]], 'rgba(20,20,24,.12)', 5); } g.restore(); board(g, s, 262, 170, 556, 470, '#0a0a0c', { font: 'Serif', fz: .115, lh: .42, lw: .84, ly: .38, ty: .82, c2: '#0a0a0c' }); box(g, 240, 760, 600, 520, 4, null, { sc: '#2b2b30', sw: 6 }); dot(g, 820, 745, 22, '#b9b7b0', { sc: '#000', sw: 5 }); };
@@ -36,7 +36,7 @@ export default flat({
     // rain in front of the lens
     g.save(); for (let i = 0; i < 60; i++) { const sp = 1500 + 900 * abs(hs(i, 7)), y = (abs(hs(i)) * 2400 + t * sp) % 2300 - 200, x = abs(hs(i, 3)) * 1300 - y * .16; g.globalAlpha = .08 + .1 * abs(hs(i, 9)); stroke(g, [[x, y], [x - 14, y + 90]], WH, 2.5); } g.restore();
     const q = g.createRadialGradient(540, 860, 420, 540, 900, 1180); q.addColorStop(0, 'rgba(0,0,0,0)'); q.addColorStop(1, 'rgba(0,0,0,.82)'); g.fillStyle = q; g.fillRect(0, 0, W, H); const q2 = g.createLinearGradient(0, 1400, 0, 1560); q2.addColorStop(0, 'rgba(5,5,6,0)'); q2.addColorStop(.5, 'rgba(5,5,6,.75)'); q2.addColorStop(1, 'rgba(5,5,6,.9)'); g.fillStyle = q2; g.fillRect(0, 1400, W, 520); if (said(1) && t < 6) { const f = Math.max(0, 1 - abs(t - 2.95) * 7) * .5; if (f) { g.fillStyle = `rgba(255,255,255,${f})`; g.fillRect(0, 0, W, H); } } },
-  over({ g, t }) { g.drawImage(noise_(floor(t * 14) % 4), 0, 0, W, H); },
+  over({ g, t }) { g.drawImage(noise_(floor(t * 10) % 4), 0, 0, W, H); },
   shots: `
 1 cam path long static | | #rain ; #rain@+1.7 ; #thunder:.7@+2.8
 2 cam path long static | | #door:.8 ; #coin:.6@10
