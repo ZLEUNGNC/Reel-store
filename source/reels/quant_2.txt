@@ -1,0 +1,219 @@
+# QQ53 | ants-on-a-ruler-53 | IMC TRADING | Ants on a ruler #53
+voices n=jack a=funny
+n: Could you pass an IMC interview? Try this one.
+n: You've got 1 ruler, and 100 ants.
+n: Each ant picks a direction, and walks 1 centimetre a second.
+n: When two ants bump, they both turn round. And when they get to the end, they fall off.
+a: Not again.
+n: So what's the longest it could take until every ant is gone?
+n: Try it first, and put your answer in the comments.
+n: Most people try to follow the bumps. With 100 ants, good luck.
+n: So give every ant a hat. And every time two ants bump, they swap hats.
+n: Now just watch the hats. A hat never turns round. It goes straight across.
+n: So the worst a hat can do is walk the whole ruler. 100 centimetres. 100 seconds.
+a: I really liked that hat.
+n: And that's about it. Now lock in, and practise more questions like this at simplytk.com. Comment SimplyTK for the link.
+# QQ424 | ghost-pepper-424 | CITADEL | Ghost pepper #424
+voices n=deep g=funny
+n: Welcome to level 1. The Citadel interview.
+n: In front of you are 1,000 cans of fizzy drink. One of them is full of ghost pepper.
+n: You also have goblins. They'll drink anything.
+g: It's true. We will.
+n: If a goblin drinks the pepper, he turns red. But not until tomorrow. So you only get one go.
+n: What's the fewest goblins you need to find the bad can?
+g: Please say one.
+n: Give every can a number, and write it in binary. 10 digits, just ones and zeros.
+n: Now give each goblin 1 digit. If his digit is a one, he takes a sip.
+g: That is a lot of sips.
+n: Tomorrow, line them up. Red is one. Green is zero. And they spell out the exact can.
+n: 10 goblins can spell 1,024 different numbers. So 10 is enough.
+g: I'm fine. I'm fine. I'm not fine.
+n: And that's about it. Now lock in, and level up at simplytk.com. Comment SimplyTK for the link.
+# QQ109 | last-slice-109 | JANE STREET | Last slice #109
+voices n=mafia c=cock
+n: This pizza is lying to you.
+n: Put 2 dots on the crust, and cut between them. 2 slices.
+n: 3 dots, join them all up. 4 slices.
+n: 4 dots, 8. 5 dots, 16.
+n: So how many do you get with 6 dots?
+c: 32. Easy.
+n: Everybody says 32. Count them.
+n: 31.
+c: You ate one.
+n: I did not eat one. Here's why.
+n: You start with 1 pizza. Every cut adds a slice. And every place two cuts cross adds one more.
+n: 6 dots make 15 cuts, and 15 crossings. 1, plus 15, plus 15. 31.
+n: The doubling was a coincidence. So never trust a pattern. Prove it.
+n: And that's about it. Now lock in, and get another slice at simplytk.com. Comment SimplyTK for the link.
+# QQ224 | crack-the-code-224 | HUDSON RIVER TRADING | Crack the code #224
+voices n=mark c=miku
+n: Want to break into Hudson River Trading? Start with this lock.
+c: Access denied.
+n: It's a 3 digit code. So there are 1,000 codes. Try them all, and that's 3,000 key presses.
+n: But this lock has a weakness. There's no enter button. It only checks the last 3 digits you typed.
+n: So what's the fewest key presses that's sure to open it?
+n: Watch this. Type 0, 0, 1, 2. That's 4 presses, but it's already two codes. 0 0 1, and 0 1 2.
+n: Every new digit finishes a new code, using the 2 before it.
+n: So if you never repeat a code, every press tries a new one. And it turns out there's always a way to do it.
+n: 1,000 codes, plus 2 presses to get started. 1,002.
+c: Access granted.
+n: It's called a {de Brown|de Bruijn} sequence. Say that in an interview and look very pleased with yourself.
+n: And that's about it. Now lock in, and crack the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ97 | camel-and-bananas-97 | MILLENNIUM | Camel and bananas #97
+voices n=calm c=ibra
+n: This camel is about to do some very good trading.
+n: She has 3,000 bananas. And the market is 1,000 kilometres away.
+n: She can carry 1,000 at a time. And she eats 1 banana for every kilometre she walks.
+c: It's a snack tax.
+n: If she just loads up and goes, she gets there with nothing. So what's the most she can bring?
+n: The trick is to move the whole pile, one kilometre at a time.
+n: 3,000 bananas is 3 loads. That's 3 walks forward and 2 walks back. So every kilometre costs 5 bananas.
+n: After 200 kilometres, she's down to 2,000. Now it's 2 loads, so every kilometre costs 3.
+n: 333 kilometres later, she's down to 1,000. That's 1 load. No more going back.
+n: There's 467 kilometres left. She eats 467, and sells the other 533.
+c: Next time, we get a van.
+n: And that's about it. Now lock in, and find your next one at simplytk.com. Comment SimplyTK for the link.
+# QQ392 | ten-coins-392 | SIG | Ten coins #392
+voices n=cock
+n: I bet you a packet of crisps you can't do this.
+n: 10 coins, in a triangle, pointing up. Make it point down. You get 3 moves.
+n: You've got 5 seconds. Go.
+n: Right. Leave the 7 in the middle alone. They're a flower. They look the same either way up.
+n: Now just move the corners. 1. 2. 3.
+n: Cheese and onion, please.
+n: And that's about it. Now lock in, and win some more crisps at simplytk.com. Comment SimplyTK for the link.
+# QQ411 | fake-gold-411 | GOLDMAN SACHS | Fake gold #411
+voices n=deep d=frwoman
+n: It was raining. It's always raining in this town.
+d: Detective, I have 10 sacks of gold. And one of them is fake.
+n: A real coin weighs 10 grams. A fake one weighs 9. And you can't tell by looking.
+d: There's a scale. But it only works once.
+n: 10 sacks. 1 weighing. I needed a coffee.
+n: Some people would weigh one sack, and hope. I don't do hope.
+n: I took 1 coin from the first sack. 2 from the second. 3 from the third. All the way up to 10.
+n: That's 55 coins. If they were all real, the scale would say 550.
+n: It said 543.
+n: 7 grams missing. So 7 fake coins. So it was sack number 7.
+d: You're good.
+n: Every sack leaves a different number. That's the whole job.
+n: And that's about it. Now lock in, and take the next case at simplytk.com. Comment SimplyTK for the link.
+# QQ19 | cold-plunge-19 | DE SHAW | Cold plunge #19
+voices n=scot v=funny
+n: Ancient Greece. 100 philosophers, and 1 very cold pool.
+n: This lad's standing on the edge. Any of them could push him in.
+n: But if you push him, you have to stand on the edge next.
+n: They all love pushing. But they love staying dry even more. And every one of them is perfectly logical.
+n: So, does anybody push him?
+v: Please don't work it out.
+n: Start small. 1 philosopher. If he pushes, there's nobody left to push him. So he pushes.
+n: 2 philosophers. If one of them pushes, he's on the edge with 1 left. And we know what 1 does. So nobody moves.
+n: 3. If one pushes, there's 2 left. And 2 never push. So he's safe, and in you go.
+n: Odd, they push. Even, they don't.
+n: 100 is even. So nobody pushes him.
+v: Nobody go home. Please. Nobody go home.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ82 | hot-rail-82 | FIVE RINGS | Hot rail #82
+voices n=german
+n: Do you trust your gut? Let's test it.
+n: Here is a railway line. It's 1 kilometre long, and it's fixed at both ends.
+n: It's a hot day, so the steel grows by 1 metre. Just 1.
+n: It has nowhere to go, so it bends up in the middle. How high?
+n: Could you slide a coin under it? Could you crawl under it?
+n: You could park a bus under it. Then 3 more, on top.
+n: It's 19 metres.
+n: Here's a quick check. Pretend it's two straight lines. Now it's just Pythagoras.
+n: The rail is 500.5. The ground is 500. So the height is about 22.
+n: The real rail is a smooth curve, so it's a little lower. 19.
+n: 1 metre longer. 19 metres higher. Your gut is fired.
+n: And that's about it. Now lock in, and train your gut at simplytk.com. Comment SimplyTK for the link.
+# QQ41 | burnt-toast-41 | POINT72 | Burnt toast #41
+voices n=liz a=kid b=roblox
+n: It's 7:58. Your interview is at 8. And you need toast.
+n: You've got 3 slices of bread, and a pan that only fits 2.
+n: Each side takes 30 seconds. And all 3 slices need both sides done.
+n: So what's the fastest you can do it?
+a: No rush.
+n: The obvious way is to do 2, then do the last one. That's 2 minutes. And you're late.
+n: But look. For the whole last minute, half the pan is empty.
+n: So don't leave a gap. Start with these two.
+n: Now flip him. Take her out. And put the new guy in.
+n: He's finished. So she goes back in, and the new guy flips over.
+n: 90 seconds. That's 6 sides, 2 at a time, in 3 rounds. You can't beat it.
+b: I have never felt so alive.
+n: And that's about it. Now lock in, and warm up at simplytk.com. Comment SimplyTK for the link.
+# QQ196 | two-thirds-196 | DRW | Two thirds #196
+voices m=priya s=sam j=jack l=frgirl
+m: Quiz tiebreak. Everyone picks a number from 0 to 100.
+m: Closest to two thirds of the average wins.
+j: 50. Done.
+s: If people just guess, the average is 50. Two thirds of that is 33. So I'm saying 33.
+l: But if everyone thinks that, you want 22.
+j: Fine. 22.
+s: Then I want 15.
+l: Then I want 10.
+m: Ok, but what if everyone is perfectly logical? What do you write?
+l: It just keeps shrinking. Whatever we all say, you want to go lower.
+s: So it only stops at 0. Two thirds of 0 is 0.
+m: Yep. The answer is 0.
+j: I put 50.
+m: And that's why you never play 0 in real life. There's always a Jack.
+m: And that's about it. Now lock in, and don't be a Jack. Practise at simplytk.com. Comment SimplyTK for the link.
+# QQ496 | ice-cream-war-496 | BCG | Ice cream war #496
+voices n=rp r=southern v=mafia w=scot
+n: Breaking news. Two ice cream vans have gone to war.
+r: The beach is packed. And everybody just walks to the nearest van.
+r: They started at opposite ends. So right now, they get half each.
+v: I'm just going to move in a little.
+r: He's moved in a little. And he's stealing customers.
+w: Right. Two can play at that.
+n: So where do they end up?
+r: They've stopped. They're both in the exact middle. Side by side.
+n: Couldn't one of them just drive away?
+r: If he does, he loses customers. So nobody moves. That's called a Nash equilibrium.
+n: And how much of the beach do they get now?
+r: Half each. Same as when they started.
+w: I've made a new friend, though.
+n: And that's about it. Now lock in, and get the full story at simplytk.com. Comment SimplyTK for the link.
+# QQ127 | snowed-in-127 | MCKINSEY COMPANY | Snowed in #127
+voices n=priya v=uncle
+n: A consultant would charge you a lot of money for this. You get it for free.
+n: 3 villages, all snowed in. Each one is 10 kilometres from the other two.
+n: You've got 1 snowplough. What's the least road you can clear, so all 3 are connected?
+n: Two sides of the triangle works. That's 20 kilometres. But you can do better.
+n: You're allowed to make a junction. So put one right in the middle.
+n: Now it's 3 short roads. Each one is 5.77 kilometres. That's 17.3 in total.
+n: And nothing beats it. The best junction always has the roads meeting at 120 degrees.
+v: Who put a roundabout there?
+n: And that's about it. Now lock in, and practise a few more at simplytk.com. Comment SimplyTK for the link.
+# QQ423 | empty-bottles-423 | FLOW TRADERS | Empty bottles #423
+voices n=kid s=southern
+n: This is me. This is the man from the shop. I'm going to ruin his day.
+n: I've got 16 bottles of lemonade. If I bring him 3 empty ones, he gives me 1 full one.
+s: That's the deal, kid.
+n: So how many bottles can I drink?
+n: I drink all 16. Now I've got 16 empties. I swap 15 of them, and get 5 more.
+n: I drink those. Now I've got 6 empties. So that's 2 more.
+n: I drink those too. Now I've got 2 empties. And that's 23 bottles.
+s: And that's you finished.
+n: Can I borrow an empty one?
+s: Why?
+n: 2 plus 1 is 3. So I swap them for a full one. I drink it. And here's your empty one back.
+n: 24.
+s: Get out of my shop.
+n: And that's about it. Now lock in, and ruin somebody's day at simplytk.com. Comment SimplyTK for the link.
+# QQ13 | the-bear-13 | GOOGLE | The bear #13
+voices n=grandpa k=kid
+n: Once upon a time, there was a hiker who got very, very lost.
+n: She walked 1 kilometre south. Then 1 kilometre east. Then 1 kilometre north.
+n: And she was right back where she started. Next to a bear.
+k: What colour was the bear?
+n: That depends. Where on Earth is she?
+n: On a flat map, it doesn't work. But the Earth isn't flat.
+n: So start at the North Pole. Walk south. Walk round a bit. Walk north. And you're back.
+k: So it's a white bear!
+n: It is. But there's another answer. Near the South Pole, there's a circle exactly 1 kilometre round.
+n: Start 1 kilometre above it. Walk down. Walk all the way round. Walk back up. Same spot.
+n: Or pick a smaller circle, and go round it 2 times. Or 3 times. So there are endless answers.
+k: But there are no bears at the South Pole.
+n: Then the bear is lost as well. Go to sleep.
+n: And that's about it. Now lock in, and read the next one at simplytk.com. Comment SimplyTK for the link.

@@ -28934,5 +28934,1511 @@
 ]
 }
 ]
+},
+{
+"id": "QQ53",
+"slug": "ants-on-a-ruler-53",
+"firm": "IMC TRADING",
+"title": "Ants on a ruler #53",
+"voices": {
+"n": "jack",
+"a": "funny"
+},
+"lines": [
+{
+"who": "n",
+"text": "Could you pass an IMC interview? Try this one.",
+"files": [
+"jack_472a0d85cff6"
+]
+},
+{
+"who": "n",
+"text": "You've got 1 ruler, and 100 ants.",
+"files": [
+"jack_20af3853dd43"
+]
+},
+{
+"who": "n",
+"text": "Each ant picks a direction, and walks 1 centimetre a second.",
+"files": [
+"jack_875d73dda295"
+]
+},
+{
+"who": "n",
+"text": "When two ants bump, they both turn round. And when they get to the end, they fall off.",
+"files": [
+"jack_4e5be13ea043"
+]
+},
+{
+"who": "a",
+"text": "Not again.",
+"files": [
+"funny_484465b9bb11"
+]
+},
+{
+"who": "n",
+"text": "So what's the longest it could take until every ant is gone?",
+"files": [
+"jack_e57749ee9777"
+]
+},
+{
+"who": "n",
+"text": "Try it first, and put your answer in the comments.",
+"files": [
+"jack_31de8d0a7f04"
+]
+},
+{
+"who": "n",
+"text": "Most people try to follow the bumps. With 100 ants, good luck.",
+"files": [
+"jack_10da81c31639"
+]
+},
+{
+"who": "n",
+"text": "So give every ant a hat. And every time two ants bump, they swap hats.",
+"files": [
+"jack_6a0a63ef7474"
+]
+},
+{
+"who": "n",
+"text": "Now just watch the hats. A hat never turns round. It goes straight across.",
+"files": [
+"jack_84499110be8e"
+]
+},
+{
+"who": "n",
+"text": "So the worst a hat can do is walk the whole ruler. 100 centimetres. 100 seconds.",
+"files": [
+"jack_978bb1ec5c8a"
+]
+},
+{
+"who": "a",
+"text": "I really liked that hat.",
+"files": [
+"funny_a878ce99fc49"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise more questions like this at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"jack_113eec24ecae"
+]
+}
+]
+},
+{
+"id": "QQ424",
+"slug": "ghost-pepper-424",
+"firm": "CITADEL",
+"title": "Ghost pepper #424",
+"voices": {
+"n": "deep",
+"g": "funny"
+},
+"lines": [
+{
+"who": "n",
+"text": "Welcome to level 1. The Citadel interview.",
+"files": [
+"deep_80d017bd2fb3"
+]
+},
+{
+"who": "n",
+"text": "In front of you are 1,000 cans of fizzy drink. One of them is full of ghost pepper.",
+"files": [
+"deep_daa2930c76d5"
+]
+},
+{
+"who": "n",
+"text": "You also have goblins. They'll drink anything.",
+"files": [
+"deep_8a2a7c788c81"
+]
+},
+{
+"who": "g",
+"text": "It's true. We will.",
+"files": [
+"funny_c853349b6d7a"
+]
+},
+{
+"who": "n",
+"text": "If a goblin drinks the pepper, he turns red. But not until tomorrow. So you only get one go.",
+"files": [
+"deep_abd06ce810a6"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest goblins you need to find the bad can?",
+"files": [
+"deep_f924a8f8a6fe"
+]
+},
+{
+"who": "g",
+"text": "Please say one.",
+"files": [
+"funny_9c2030f70109"
+]
+},
+{
+"who": "n",
+"text": "Give every can a number, and write it in binary. 10 digits, just ones and zeros.",
+"files": [
+"deep_398769b58434"
+]
+},
+{
+"who": "n",
+"text": "Now give each goblin 1 digit. If his digit is a one, he takes a sip.",
+"files": [
+"deep_f412b0cb893f"
+]
+},
+{
+"who": "g",
+"text": "That is a lot of sips.",
+"files": [
+"funny_374c0aaf919e"
+]
+},
+{
+"who": "n",
+"text": "Tomorrow, line them up. Red is one. Green is zero. And they spell out the exact can.",
+"files": [
+"deep_e2c2e92b799a"
+]
+},
+{
+"who": "n",
+"text": "10 goblins can spell 1,024 different numbers. So 10 is enough.",
+"files": [
+"deep_c47f54812059"
+]
+},
+{
+"who": "g",
+"text": "I'm fine. I'm fine. I'm not fine.",
+"files": [
+"funny_74cbe7afeb93"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and level up at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"deep_804c06537c4f"
+]
+}
+]
+},
+{
+"id": "QQ109",
+"slug": "last-slice-109",
+"firm": "JANE STREET",
+"title": "Last slice #109",
+"voices": {
+"n": "mafia",
+"c": "cock"
+},
+"lines": [
+{
+"who": "n",
+"text": "This pizza is lying to you.",
+"files": [
+"mafia_06b75ff2b1a7"
+]
+},
+{
+"who": "n",
+"text": "Put 2 dots on the crust, and cut between them. 2 slices.",
+"files": [
+"mafia_1a4a7760b1fe"
+]
+},
+{
+"who": "n",
+"text": "3 dots, join them all up. 4 slices.",
+"files": [
+"mafia_e65a2e287a4f"
+]
+},
+{
+"who": "n",
+"text": "4 dots, 8. 5 dots, 16.",
+"files": [
+"mafia_1e43f4e059a3"
+]
+},
+{
+"who": "n",
+"text": "So how many do you get with 6 dots?",
+"files": [
+"mafia_6698df6cae7c"
+]
+},
+{
+"who": "c",
+"text": "32. Easy.",
+"files": [
+"cock_501e90b4c767"
+]
+},
+{
+"who": "n",
+"text": "Everybody says 32. Count them.",
+"files": [
+"mafia_c468b92abfa8"
+]
+},
+{
+"who": "n",
+"text": "31.",
+"files": [
+"mafia_e675e8f9e42b"
+]
+},
+{
+"who": "c",
+"text": "You ate one.",
+"files": [
+"cock_bd54f2080ded"
+]
+},
+{
+"who": "n",
+"text": "I did not eat one. Here's why.",
+"files": [
+"mafia_23e55c98a7e4"
+]
+},
+{
+"who": "n",
+"text": "You start with 1 pizza. Every cut adds a slice. And every place two cuts cross adds one more.",
+"files": [
+"mafia_2f43462f6f81"
+]
+},
+{
+"who": "n",
+"text": "6 dots make 15 cuts, and 15 crossings. 1, plus 15, plus 15. 31.",
+"files": [
+"mafia_cc3e1f555990"
+]
+},
+{
+"who": "n",
+"text": "The doubling was a coincidence. So never trust a pattern. Prove it.",
+"files": [
+"mafia_3db02d84a44d"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and get another slice at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"mafia_6df6d0b3d5a8"
+]
+}
+]
+},
+{
+"id": "QQ224",
+"slug": "crack-the-code-224",
+"firm": "HUDSON RIVER TRADING",
+"title": "Crack the code #224",
+"voices": {
+"n": "mark",
+"c": "miku"
+},
+"lines": [
+{
+"who": "n",
+"text": "Want to break into Hudson River Trading? Start with this lock.",
+"files": [
+"mark_9218e8093595"
+]
+},
+{
+"who": "c",
+"text": "Access denied.",
+"files": [
+"miku_35f6748a840b"
+]
+},
+{
+"who": "n",
+"text": "It's a 3 digit code. So there are 1,000 codes. Try them all, and that's 3,000 key presses.",
+"files": [
+"mark_10b180f3c0b7"
+]
+},
+{
+"who": "n",
+"text": "But this lock has a weakness. There's no enter button. It only checks the last 3 digits you typed.",
+"files": [
+"mark_d1eb987fbda5"
+]
+},
+{
+"who": "n",
+"text": "So what's the fewest key presses that's sure to open it?",
+"files": [
+"mark_5786d3b9dd3a"
+]
+},
+{
+"who": "n",
+"text": "Watch this. Type 0, 0, 1, 2. That's 4 presses, but it's already two codes. 0 0 1, and 0 1 2.",
+"files": [
+"mark_e98e3eae02ac"
+]
+},
+{
+"who": "n",
+"text": "Every new digit finishes a new code, using the 2 before it.",
+"files": [
+"mark_93a92c3623ba"
+]
+},
+{
+"who": "n",
+"text": "So if you never repeat a code, every press tries a new one. And it turns out there's always a way to do it.",
+"files": [
+"mark_0d3a881df009"
+]
+},
+{
+"who": "n",
+"text": "1,000 codes, plus 2 presses to get started. 1,002.",
+"files": [
+"mark_059161d08368"
+]
+},
+{
+"who": "c",
+"text": "Access granted.",
+"files": [
+"miku_f7d5e9d4ca81"
+]
+},
+{
+"who": "n",
+"text": "It's called a {de Brown|de Bruijn} sequence. Say that in an interview and look very pleased with yourself.",
+"files": [
+"mark_cd2b1a2f02cf"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and crack the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"mark_466a5394a6ac"
+]
+}
+]
+},
+{
+"id": "QQ97",
+"slug": "camel-and-bananas-97",
+"firm": "MILLENNIUM",
+"title": "Camel and bananas #97",
+"voices": {
+"n": "calm",
+"c": "ibra"
+},
+"lines": [
+{
+"who": "n",
+"text": "This camel is about to do some very good trading.",
+"files": [
+"rp_d73acb234d15"
+]
+},
+{
+"who": "n",
+"text": "She has 3,000 bananas. And the market is 1,000 kilometres away.",
+"files": [
+"rp_4279d7c6b854"
+]
+},
+{
+"who": "n",
+"text": "She can carry 1,000 at a time. And she eats 1 banana for every kilometre she walks.",
+"files": [
+"rp_ea6b8c1ef5ec"
+]
+},
+{
+"who": "c",
+"text": "It's a snack tax.",
+"files": [
+"ibra_7e980b0e0bee"
+]
+},
+{
+"who": "n",
+"text": "If she just loads up and goes, she gets there with nothing. So what's the most she can bring?",
+"files": [
+"rp_3838eceabc5d"
+]
+},
+{
+"who": "n",
+"text": "The trick is to move the whole pile, one kilometre at a time.",
+"files": [
+"rp_3b22e8d2a299"
+]
+},
+{
+"who": "n",
+"text": "3,000 bananas is 3 loads. That's 3 walks forward and 2 walks back. So every kilometre costs 5 bananas.",
+"files": [
+"rp_5659c7dff6d9"
+]
+},
+{
+"who": "n",
+"text": "After 200 kilometres, she's down to 2,000. Now it's 2 loads, so every kilometre costs 3.",
+"files": [
+"rp_dc69927d05e5"
+]
+},
+{
+"who": "n",
+"text": "333 kilometres later, she's down to 1,000. That's 1 load. No more going back.",
+"files": [
+"rp_079473bf8aaf"
+]
+},
+{
+"who": "n",
+"text": "There's 467 kilometres left. She eats 467, and sells the other 533.",
+"files": [
+"rp_68b54ffb778c"
+]
+},
+{
+"who": "c",
+"text": "Next time, we get a van.",
+"files": [
+"ibra_3c6d1511de26"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and find your next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_95dad7695121"
+]
+}
+]
+},
+{
+"id": "QQ392",
+"slug": "ten-coins-392",
+"firm": "SIG",
+"title": "Ten coins #392",
+"voices": {
+"n": "cock"
+},
+"lines": [
+{
+"who": "n",
+"text": "I bet you a packet of crisps you can't do this.",
+"files": [
+"cock_68e4049ef99e"
+]
+},
+{
+"who": "n",
+"text": "10 coins, in a triangle, pointing up. Make it point down. You get 3 moves.",
+"files": [
+"cock_97bccf72c653"
+]
+},
+{
+"who": "n",
+"text": "You've got 5 seconds. Go.",
+"files": [
+"cock_a818e366ea40"
+]
+},
+{
+"who": "n",
+"text": "Right. Leave the 7 in the middle alone. They're a flower. They look the same either way up.",
+"files": [
+"cock_16b22cc1c6dd"
+]
+},
+{
+"who": "n",
+"text": "Now just move the corners. 1. 2. 3.",
+"files": [
+"cock_63247254c096"
+]
+},
+{
+"who": "n",
+"text": "Cheese and onion, please.",
+"files": [
+"cock_a62d83d216de"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and win some more crisps at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"cock_2c0e4d57936c"
+]
+}
+]
+},
+{
+"id": "QQ411",
+"slug": "fake-gold-411",
+"firm": "GOLDMAN SACHS",
+"title": "Fake gold #411",
+"voices": {
+"n": "deep",
+"d": "frwoman"
+},
+"lines": [
+{
+"who": "n",
+"text": "It was raining. It's always raining in this town.",
+"files": [
+"deep_6b7776637d2d"
+]
+},
+{
+"who": "d",
+"text": "Detective, I have 10 sacks of gold. And one of them is fake.",
+"files": [
+"frwoman_678d72f95a6d"
+]
+},
+{
+"who": "n",
+"text": "A real coin weighs 10 grams. A fake one weighs 9. And you can't tell by looking.",
+"files": [
+"deep_67323573b418"
+]
+},
+{
+"who": "d",
+"text": "There's a scale. But it only works once.",
+"files": [
+"frwoman_373647728f69"
+]
+},
+{
+"who": "n",
+"text": "10 sacks. 1 weighing. I needed a coffee.",
+"files": [
+"deep_40dbf10d68c4"
+]
+},
+{
+"who": "n",
+"text": "Some people would weigh one sack, and hope. I don't do hope.",
+"files": [
+"deep_de00732b378b"
+]
+},
+{
+"who": "n",
+"text": "I took 1 coin from the first sack. 2 from the second. 3 from the third. All the way up to 10.",
+"files": [
+"deep_720314547d3c"
+]
+},
+{
+"who": "n",
+"text": "That's 55 coins. If they were all real, the scale would say 550.",
+"files": [
+"deep_a6b2ead3aed0"
+]
+},
+{
+"who": "n",
+"text": "It said 543.",
+"files": [
+"deep_b620654d22d1"
+]
+},
+{
+"who": "n",
+"text": "7 grams missing. So 7 fake coins. So it was sack number 7.",
+"files": [
+"deep_2a87ed2fe5a8"
+]
+},
+{
+"who": "d",
+"text": "You're good.",
+"files": [
+"frwoman_0f1602bae685"
+]
+},
+{
+"who": "n",
+"text": "Every sack leaves a different number. That's the whole job.",
+"files": [
+"deep_58146bf4623d"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and take the next case at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"deep_e1ffc1359ab7"
+]
+}
+]
+},
+{
+"id": "QQ19",
+"slug": "cold-plunge-19",
+"firm": "DE SHAW",
+"title": "Cold plunge #19",
+"voices": {
+"n": "scot",
+"v": "funny"
+},
+"lines": [
+{
+"who": "n",
+"text": "Ancient Greece. 100 philosophers, and 1 very cold pool.",
+"files": [
+"scot_7fb132b23f35"
+]
+},
+{
+"who": "n",
+"text": "This lad's standing on the edge. Any of them could push him in.",
+"files": [
+"scot_24e3b5cd533f"
+]
+},
+{
+"who": "n",
+"text": "But if you push him, you have to stand on the edge next.",
+"files": [
+"scot_496bbd99003e"
+]
+},
+{
+"who": "n",
+"text": "They all love pushing. But they love staying dry even more. And every one of them is perfectly logical.",
+"files": [
+"scot_f451500e24a5"
+]
+},
+{
+"who": "n",
+"text": "So, does anybody push him?",
+"files": [
+"scot_1cb4a3304f2f"
+]
+},
+{
+"who": "v",
+"text": "Please don't work it out.",
+"files": [
+"funny_58cda4c33a44"
+]
+},
+{
+"who": "n",
+"text": "Start small. 1 philosopher. If he pushes, there's nobody left to push him. So he pushes.",
+"files": [
+"scot_84882e57180b"
+]
+},
+{
+"who": "n",
+"text": "2 philosophers. If one of them pushes, he's on the edge with 1 left. And we know what 1 does. So nobody moves.",
+"files": [
+"scot_10d5c1816b29"
+]
+},
+{
+"who": "n",
+"text": "3. If one pushes, there's 2 left. And 2 never push. So he's safe, and in you go.",
+"files": [
+"scot_62328bf9cbd4"
+]
+},
+{
+"who": "n",
+"text": "Odd, they push. Even, they don't.",
+"files": [
+"scot_664cbcae2337"
+]
+},
+{
+"who": "n",
+"text": "100 is even. So nobody pushes him.",
+"files": [
+"scot_6c577e7d92f6"
+]
+},
+{
+"who": "v",
+"text": "Nobody go home. Please. Nobody go home.",
+"files": [
+"funny_640ff0cb3059"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"scot_3f13cdfa37fc"
+]
+}
+]
+},
+{
+"id": "QQ82",
+"slug": "hot-rail-82",
+"firm": "FIVE RINGS",
+"title": "Hot rail #82",
+"voices": {
+"n": "german"
+},
+"lines": [
+{
+"who": "n",
+"text": "Do you trust your gut? Let's test it.",
+"files": [
+"german_64edafb3fb97"
+]
+},
+{
+"who": "n",
+"text": "Here is a railway line. It's 1 kilometre long, and it's fixed at both ends.",
+"files": [
+"german_50387525aceb"
+]
+},
+{
+"who": "n",
+"text": "It's a hot day, so the steel grows by 1 metre. Just 1.",
+"files": [
+"german_a4b074afe1c6"
+]
+},
+{
+"who": "n",
+"text": "It has nowhere to go, so it bends up in the middle. How high?",
+"files": [
+"german_43716c8edb56"
+]
+},
+{
+"who": "n",
+"text": "Could you slide a coin under it? Could you crawl under it?",
+"files": [
+"german_f9396d00de8c"
+]
+},
+{
+"who": "n",
+"text": "You could park a bus under it. Then 3 more, on top.",
+"files": [
+"german_375171768d04"
+]
+},
+{
+"who": "n",
+"text": "It's 19 metres.",
+"files": [
+"german_ba8f36c76aa3"
+]
+},
+{
+"who": "n",
+"text": "Here's a quick check. Pretend it's two straight lines. Now it's just Pythagoras.",
+"files": [
+"german_fc9b6a77e92a"
+]
+},
+{
+"who": "n",
+"text": "The rail is 500.5. The ground is 500. So the height is about 22.",
+"files": [
+"german_187b6fdcbba9"
+]
+},
+{
+"who": "n",
+"text": "The real rail is a smooth curve, so it's a little lower. 19.",
+"files": [
+"german_abf3eb1125e3"
+]
+},
+{
+"who": "n",
+"text": "1 metre longer. 19 metres higher. Your gut is fired.",
+"files": [
+"german_4323f9c87317"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and train your gut at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"german_f1c358cdb34d"
+]
+}
+]
+},
+{
+"id": "QQ41",
+"slug": "burnt-toast-41",
+"firm": "POINT72",
+"title": "Burnt toast #41",
+"voices": {
+"n": "liz",
+"a": "kid",
+"b": "roblox"
+},
+"lines": [
+{
+"who": "n",
+"text": "It's 7:58. Your interview is at 8. And you need toast.",
+"files": [
+"liz_f1ee6c485e4e"
+]
+},
+{
+"who": "n",
+"text": "You've got 3 slices of bread, and a pan that only fits 2.",
+"files": [
+"liz_2414eac54ea1"
+]
+},
+{
+"who": "n",
+"text": "Each side takes 30 seconds. And all 3 slices need both sides done.",
+"files": [
+"liz_ffb68ba7694c"
+]
+},
+{
+"who": "n",
+"text": "So what's the fastest you can do it?",
+"files": [
+"liz_6621a2e38ba6"
+]
+},
+{
+"who": "a",
+"text": "No rush.",
+"files": [
+"priya_3ce1bfa74dfb"
+]
+},
+{
+"who": "n",
+"text": "The obvious way is to do 2, then do the last one. That's 2 minutes. And you're late.",
+"files": [
+"liz_d708dac2123b"
+]
+},
+{
+"who": "n",
+"text": "But look. For the whole last minute, half the pan is empty.",
+"files": [
+"liz_7ad9c2b2654c"
+]
+},
+{
+"who": "n",
+"text": "So don't leave a gap. Start with these two.",
+"files": [
+"liz_d2c29b7fae07"
+]
+},
+{
+"who": "n",
+"text": "Now flip him. Take her out. And put the new guy in.",
+"files": [
+"liz_e45dafe04f93"
+]
+},
+{
+"who": "n",
+"text": "He's finished. So she goes back in, and the new guy flips over.",
+"files": [
+"liz_405e8a945d6b"
+]
+},
+{
+"who": "n",
+"text": "90 seconds. That's 6 sides, 2 at a time, in 3 rounds. You can't beat it.",
+"files": [
+"liz_5d74d2b453ca"
+]
+},
+{
+"who": "b",
+"text": "I have never felt so alive.",
+"files": [
+"roblox_5acbe241a17b"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and warm up at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"liz_fdfe3b940b26"
+]
+}
+]
+},
+{
+"id": "QQ196",
+"slug": "two-thirds-196",
+"firm": "DRW",
+"title": "Two thirds #196",
+"voices": {
+"m": "priya",
+"s": "sam",
+"j": "jack",
+"l": "frgirl"
+},
+"lines": [
+{
+"who": "m",
+"text": "Quiz tiebreak. Everyone picks a number from 0 to 100.",
+"files": [
+"priya_038caf6f2571"
+]
+},
+{
+"who": "m",
+"text": "Closest to two thirds of the average wins.",
+"files": [
+"priya_a787efda9444"
+]
+},
+{
+"who": "j",
+"text": "50. Done.",
+"files": [
+"jack_296f1577fb03"
+]
+},
+{
+"who": "s",
+"text": "If people just guess, the average is 50. Two thirds of that is 33. So I'm saying 33.",
+"files": [
+"sam_690d6758c077"
+]
+},
+{
+"who": "l",
+"text": "But if everyone thinks that, you want 22.",
+"files": [
+"frgirl_0a9ee484ff9c"
+]
+},
+{
+"who": "j",
+"text": "Fine. 22.",
+"files": [
+"jack_20d240d99d63"
+]
+},
+{
+"who": "s",
+"text": "Then I want 15.",
+"files": [
+"sam_edb74af43ac1"
+]
+},
+{
+"who": "l",
+"text": "Then I want 10.",
+"files": [
+"frgirl_2bf9d2c45bcf"
+]
+},
+{
+"who": "m",
+"text": "Ok, but what if everyone is perfectly logical? What do you write?",
+"files": [
+"priya_61f1ce3c0fa5"
+]
+},
+{
+"who": "l",
+"text": "It just keeps shrinking. Whatever we all say, you want to go lower.",
+"files": [
+"frgirl_e3bd0c607594"
+]
+},
+{
+"who": "s",
+"text": "So it only stops at 0. Two thirds of 0 is 0.",
+"files": [
+"sam_2fe767047f1c"
+]
+},
+{
+"who": "m",
+"text": "Yep. The answer is 0.",
+"files": [
+"priya_7698688b3323"
+]
+},
+{
+"who": "j",
+"text": "I put 50.",
+"files": [
+"jack_fe6dec62a8ba"
+]
+},
+{
+"who": "m",
+"text": "And that's why you never play 0 in real life. There's always a Jack.",
+"files": [
+"priya_194cff5bd443"
+]
+},
+{
+"who": "m",
+"text": "And that's about it. Now lock in, and don't be a Jack. Practise at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"priya_c0e36b94b8b8"
+]
+}
+]
+},
+{
+"id": "QQ496",
+"slug": "ice-cream-war-496",
+"firm": "BCG",
+"title": "Ice cream war #496",
+"voices": {
+"n": "rp",
+"r": "southern",
+"v": "mafia",
+"w": "scot"
+},
+"lines": [
+{
+"who": "n",
+"text": "Breaking news. Two ice cream vans have gone to war.",
+"files": [
+"rp_6fb645d3da45"
+]
+},
+{
+"who": "r",
+"text": "The beach is packed. And everybody just walks to the nearest van.",
+"files": [
+"southern_768edd4218de"
+]
+},
+{
+"who": "r",
+"text": "They started at opposite ends. So right now, they get half each.",
+"files": [
+"southern_9024167f0181"
+]
+},
+{
+"who": "v",
+"text": "I'm just going to move in a little.",
+"files": [
+"mafia_3a06f7a446b2"
+]
+},
+{
+"who": "r",
+"text": "He's moved in a little. And he's stealing customers.",
+"files": [
+"southern_eb283c89238a"
+]
+},
+{
+"who": "w",
+"text": "Right. Two can play at that.",
+"files": [
+"scot_a52dcee6b0b2"
+]
+},
+{
+"who": "n",
+"text": "So where do they end up?",
+"files": [
+"rp_a0647f93cb15"
+]
+},
+{
+"who": "r",
+"text": "They've stopped. They're both in the exact middle. Side by side.",
+"files": [
+"southern_e0b985b40ca7"
+]
+},
+{
+"who": "n",
+"text": "Couldn't one of them just drive away?",
+"files": [
+"rp_514179783b35"
+]
+},
+{
+"who": "r",
+"text": "If he does, he loses customers. So nobody moves. That's called a Nash equilibrium.",
+"files": [
+"southern_d5553997f4e8"
+]
+},
+{
+"who": "n",
+"text": "And how much of the beach do they get now?",
+"files": [
+"rp_754cf93926ae"
+]
+},
+{
+"who": "r",
+"text": "Half each. Same as when they started.",
+"files": [
+"southern_cf21efa174b9"
+]
+},
+{
+"who": "w",
+"text": "I've made a new friend, though.",
+"files": [
+"scot_1aa42f8ed2a1"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and get the full story at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_5b2964ad033c"
+]
+}
+]
+},
+{
+"id": "QQ127",
+"slug": "snowed-in-127",
+"firm": "MCKINSEY COMPANY",
+"title": "Snowed in #127",
+"voices": {
+"n": "priya",
+"v": "uncle"
+},
+"lines": [
+{
+"who": "n",
+"text": "A consultant would charge you a lot of money for this. You get it for free.",
+"files": [
+"priya_015e68b1bbc4"
+]
+},
+{
+"who": "n",
+"text": "3 villages, all snowed in. Each one is 10 kilometres from the other two.",
+"files": [
+"priya_51e6b5483eb1"
+]
+},
+{
+"who": "n",
+"text": "You've got 1 snowplough. What's the least road you can clear, so all 3 are connected?",
+"files": [
+"priya_04e215b8fdfa"
+]
+},
+{
+"who": "n",
+"text": "Two sides of the triangle works. That's 20 kilometres. But you can do better.",
+"files": [
+"priya_25c4027a338a"
+]
+},
+{
+"who": "n",
+"text": "You're allowed to make a junction. So put one right in the middle.",
+"files": [
+"priya_6eeefd10641a"
+]
+},
+{
+"who": "n",
+"text": "Now it's 3 short roads. Each one is 5.77 kilometres. That's 17.3 in total.",
+"files": [
+"priya_48dfdab62b31"
+]
+},
+{
+"who": "n",
+"text": "And nothing beats it. The best junction always has the roads meeting at 120 degrees.",
+"files": [
+"priya_30feacd5d762"
+]
+},
+{
+"who": "v",
+"text": "Who put a roundabout there?",
+"files": [
+"uncle_df19c3c27035"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise a few more at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"priya_4fb50410da8f"
+]
+}
+]
+},
+{
+"id": "QQ423",
+"slug": "empty-bottles-423",
+"firm": "FLOW TRADERS",
+"title": "Empty bottles #423",
+"voices": {
+"n": "kid",
+"s": "southern"
+},
+"lines": [
+{
+"who": "n",
+"text": "This is me. This is the man from the shop. I'm going to ruin his day.",
+"files": [
+"priya_5880305f06a2"
+]
+},
+{
+"who": "n",
+"text": "I've got 16 bottles of lemonade. If I bring him 3 empty ones, he gives me 1 full one.",
+"files": [
+"priya_7e4a83323327"
+]
+},
+{
+"who": "s",
+"text": "That's the deal, kid.",
+"files": [
+"southern_7931d6aab9ef"
+]
+},
+{
+"who": "n",
+"text": "So how many bottles can I drink?",
+"files": [
+"priya_8493b6aeb11d"
+]
+},
+{
+"who": "n",
+"text": "I drink all 16. Now I've got 16 empties. I swap 15 of them, and get 5 more.",
+"files": [
+"priya_3c14873daf3c"
+]
+},
+{
+"who": "n",
+"text": "I drink those. Now I've got 6 empties. So that's 2 more.",
+"files": [
+"priya_3379dde0080c"
+]
+},
+{
+"who": "n",
+"text": "I drink those too. Now I've got 2 empties. And that's 23 bottles.",
+"files": [
+"priya_6aac46e78ac7"
+]
+},
+{
+"who": "s",
+"text": "And that's you finished.",
+"files": [
+"southern_30e82c331bf5"
+]
+},
+{
+"who": "n",
+"text": "Can I borrow an empty one?",
+"files": [
+"priya_da34960afdb3"
+]
+},
+{
+"who": "s",
+"text": "Why?",
+"files": [
+"southern_9e83427590b3"
+]
+},
+{
+"who": "n",
+"text": "2 plus 1 is 3. So I swap them for a full one. I drink it. And here's your empty one back.",
+"files": [
+"priya_2e26f861f0c1"
+]
+},
+{
+"who": "n",
+"text": "24.",
+"files": [
+"priya_0d8e93c21479"
+]
+},
+{
+"who": "s",
+"text": "Get out of my shop.",
+"files": [
+"southern_7917b44d7df6"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and ruin somebody's day at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"priya_2d40db3932dd"
+]
+}
+]
+},
+{
+"id": "QQ13",
+"slug": "the-bear-13",
+"firm": "GOOGLE",
+"title": "The bear #13",
+"voices": {
+"n": "grandpa",
+"k": "kid"
+},
+"lines": [
+{
+"who": "n",
+"text": "Once upon a time, there was a hiker who got very, very lost.",
+"files": [
+"grandpa_771e3d43c5bc"
+]
+},
+{
+"who": "n",
+"text": "She walked 1 kilometre south. Then 1 kilometre east. Then 1 kilometre north.",
+"files": [
+"grandpa_df0e52140412"
+]
+},
+{
+"who": "n",
+"text": "And she was right back where she started. Next to a bear.",
+"files": [
+"grandpa_b0b9e1375178"
+]
+},
+{
+"who": "k",
+"text": "What colour was the bear?",
+"files": [
+"priya_9a31b7fb41b1"
+]
+},
+{
+"who": "n",
+"text": "That depends. Where on Earth is she?",
+"files": [
+"grandpa_9cfd62cdb199"
+]
+},
+{
+"who": "n",
+"text": "On a flat map, it doesn't work. But the Earth isn't flat.",
+"files": [
+"grandpa_9c6bf676e7c6"
+]
+},
+{
+"who": "n",
+"text": "So start at the North Pole. Walk south. Walk round a bit. Walk north. And you're back.",
+"files": [
+"grandpa_8ec1c9f86b87"
+]
+},
+{
+"who": "k",
+"text": "So it's a white bear!",
+"files": [
+"priya_e2f482df7a18"
+]
+},
+{
+"who": "n",
+"text": "It is. But there's another answer. Near the South Pole, there's a circle exactly 1 kilometre round.",
+"files": [
+"grandpa_bdcc4b7d8a3d"
+]
+},
+{
+"who": "n",
+"text": "Start 1 kilometre above it. Walk down. Walk all the way round. Walk back up. Same spot.",
+"files": [
+"grandpa_2079f3e5d6f4"
+]
+},
+{
+"who": "n",
+"text": "Or pick a smaller circle, and go round it 2 times. Or 3 times. So there are endless answers.",
+"files": [
+"grandpa_59b7c7bea137"
+]
+},
+{
+"who": "k",
+"text": "But there are no bears at the South Pole.",
+"files": [
+"priya_8cc2de857619"
+]
+},
+{
+"who": "n",
+"text": "Then the bear is lost as well. Go to sleep.",
+"files": [
+"grandpa_d417ba05c429"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and read the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"grandpa_ac9e6f9082c7"
+]
+}
+]
 }
 ]
