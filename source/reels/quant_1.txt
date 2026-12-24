@@ -13,7 +13,7 @@ n: A {forty|40} metre wire can only drop {forty|40} metres if it hangs straight 
 n: Both halves do. So the towers have to be touching.
 n: The answer is {zero|0} metres.
 g: Yeah, I did think it was getting a bit cosy.
-n: And that's about it. Now lock in, and practise more questions like this at simplytk.com. Comment SimplyTK for the link.
+n: And that's about it. Now lock in, and practise the next question at simplytk.com. Comment SimplyTK for the link.
 # QQ440 | pirate-gold-440 | JANE STREET | Pirate gold #440
 voices n=calm c=scot p=jack
 n: Jane Street asked this question in a real interview.
@@ -45,7 +45,7 @@ n: Now the two slow ones cross together. {Thirteen|13}.
 n: The analyst was waiting on the far side, so she brings the torch back. {Fifteen|15}.
 n: And the two fast ones cross again. The answer is {seventeen|17} minutes.
 m: Sorry everyone. I was on mute.
-n: And that's about it. Now lock in, and practise more questions like this at simplytk.com. Comment SimplyTK for the link.
+n: And that's about it. Now lock in, and practise the next question at simplytk.com. Comment SimplyTK for the link.
 # QQ35 | fastest-riders-35 | OPTIVER | Fastest riders #35
 voices n=calm l=liz
 n: Optiver asked this question in a real interview.

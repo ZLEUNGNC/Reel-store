@@ -1,6 +1,6 @@
 # QQ53 | ants-on-a-ruler-53 | CITADEL | Ants on a ruler #53
 voices n=jack a=funny
-n: Citadel asked this in a real interview. Could you pass?
+n: Citadel asked this question in a real interview.
 n: You've got 1 ruler, and 100 ants.
 n: Each ant picks a direction, and walks 1 centimetre a second.
 n: When two ants bump, they both turn round. And when they get to the end, they fall off.
@@ -12,10 +12,10 @@ n: So give every ant a hat. And every time two ants bump, they swap hats.
 n: Now just watch the hats. A hat never turns round. It goes straight across.
 n: So the worst a hat can do is walk the whole ruler. 100 centimetres. 100 seconds.
 a: I really liked that hat.
-n: And that's about it. Now lock in, and practise more questions like this at simplytk.com. Comment SimplyTK for the link.
+n: And that's about it. Now lock in, and practise the next question at simplytk.com. Comment SimplyTK for the link.
 # QQ424 | ghost-pepper-424 | SIG | Ghost pepper #424
 voices n=deep g=funny
-n: Welcome to level 1. SIG asked this in a real interview.
+n: SIG asked this question in a real interview.
 n: In front of you are 1,000 cans of fizzy drink. One of them is full of ghost pepper.
 n: You also have goblins. They'll drink anything.
 g: It's true. We will.
@@ -31,7 +31,7 @@ g: I'm fine. I'm fine. I'm not fine.
 n: And that's about it. Now lock in, and level up at simplytk.com. Comment SimplyTK for the link.
 # QQ109 | last-slice-109 | JANE STREET | Last slice #109
 voices n=mafia c=cock
-n: Jane Street asked this in an interview. And this pizza is lying to you.
+n: Jane Street asked this question in a real interview. This pizza is lying to you.
 n: Put 2 dots on the crust, and cut between them. 2 slices.
 n: 3 dots, join them all up. 4 slices.
 n: 4 dots, 8. 5 dots, 16.
@@ -47,7 +47,7 @@ n: The doubling was a coincidence. So never trust a pattern. Prove it.
 n: And that's about it. Now lock in, and get another slice at simplytk.com. Comment SimplyTK for the link.
 # QQ224 | crack-the-code-224 | GOOGLE | Crack the code #224
 voices n=mark c=miku
-n: Google asked this in a real interview. Start with this lock.
+n: Google asked this question in a real interview. Start with this lock.
 c: Access denied.
 n: It's a 3 digit code. So there are 1,000 codes. Try them all, and that's 3,000 key presses.
 n: But this lock has a weakness. There's no enter button. It only checks the last 3 digits you typed.
@@ -61,7 +61,7 @@ n: It's called a {de Brown|de Bruijn} sequence. Say that in an interview and loo
 n: And that's about it. Now lock in, and crack the next one at simplytk.com. Comment SimplyTK for the link.
 # QQ97 | camel-and-bananas-97 | OPTIVER | Camel and bananas #97
 voices n=calm c=ibra
-n: Optiver asked this in a real interview. And yes, that is a camel.
+n: Optiver asked this question in a real interview.
 n: She has 3,000 bananas. And the market is 1,000 kilometres away.
 n: She can carry 1,000 at a time. And she eats 1 banana for every kilometre she walks.
 c: It's a snack tax.
@@ -75,7 +75,7 @@ c: Next time, we get a van.
 n: And that's about it. Now lock in, and find your next one at simplytk.com. Comment SimplyTK for the link.
 # QQ392 | ten-coins-392 | SIG | Ten coins #392
 voices n=cock
-n: SIG asks puzzles like this in interviews. I bet you a packet of crisps you can't do it.
+n: SIG asked this question in a real interview. I bet you a packet of crisps you can't do it.
 n: 10 coins, in a triangle, pointing up. Make it point down. You get 3 moves.
 n: You've got 5 seconds. Go.
 n: Right. Leave the 7 in the middle alone. They're a flower. They look the same either way up.
@@ -84,7 +84,7 @@ n: Cheese and onion, please.
 n: And that's about it. Now lock in, and win some more crisps at simplytk.com. Comment SimplyTK for the link.
 # QQ411 | fake-gold-411 | GOLDMAN SACHS | Fake gold #411
 voices n=deep d=frwoman
-n: Goldman Sachs asked this in a real interview. It was raining.
+n: Goldman Sachs asked this question in a real interview. It was raining.
 d: Detective, I have 10 sacks of gold. And one of them is fake.
 n: A real coin weighs 10 grams. A fake one weighs 9. And you can't tell by looking.
 d: There's a scale. But it only works once.
@@ -99,7 +99,7 @@ n: Every sack leaves a different number. That's the whole job.
 n: And that's about it. Now lock in, and take the next case at simplytk.com. Comment SimplyTK for the link.
 # QQ19 | cold-plunge-19 | JANE STREET | Cold plunge #19
 voices n=scot v=funny
-n: Jane Street asked this in a real interview. 100 philosophers, and 1 very cold pool.
+n: Jane Street asked this question in a real interview. 100 philosophers, and 1 very cold pool.
 n: This lad's standing on the edge. Any of them could push him in.
 n: But if you push him, you have to stand on the edge next.
 n: They all love pushing. But they love staying dry even more. And every one of them is perfectly logical.
@@ -114,7 +114,7 @@ v: Nobody go home. Please. Nobody go home.
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
 # QQ82 | hot-rail-82 | FIVE RINGS | Hot rail #82
 voices n=german
-n: Five Rings asks questions like this in interviews. Do you trust your gut?
+n: Five Rings asked this question in a real interview. Do you trust your gut?
 n: Here is a railway line. It's 1 kilometre long, and it's fixed at both ends.
 n: It's a hot day, so the steel grows by 1 metre. Just 1.
 n: It has nowhere to go, so it bends up in the middle. How high?
@@ -128,7 +128,7 @@ n: 1 metre longer. 19 metres higher. Your gut is fired.
 n: And that's about it. Now lock in, and train your gut at simplytk.com. Comment SimplyTK for the link.
 # QQ41 | burnt-toast-41 | TWO SIGMA | Burnt toast #41
 voices n=liz a=kid b=roblox
-n: Two Sigma asked this in an interview. Yours is at 8. It's 7:58, and you need toast.
+n: Two Sigma asked this question in a real interview. Yours is at 8. It's 7:58, and you need toast.
 n: You've got 3 slices of bread, and a pan that only fits 2.
 n: Each side takes 30 seconds. And all 3 slices need both sides done.
 n: So what's the fastest you can do it?
@@ -143,7 +143,7 @@ b: I have never felt so alive.
 n: And that's about it. Now lock in, and warm up at simplytk.com. Comment SimplyTK for the link.
 # QQ196 | two-thirds-196 | DRW | Two thirds #196
 voices m=priya s=sam j=jack l=frgirl
-m: DRW asked this in an interview. Everyone picks a number from 0 to 100.
+m: DRW asked this question in a real interview. Everyone picks a number from 0 to 100.
 m: Closest to two thirds of the average wins.
 j: 50. Done.
 s: If people just guess, the average is 50. Two thirds of that is 33. So I'm saying 33.
@@ -160,7 +160,7 @@ m: And that's why you never play 0 in real life. There's always a Jack.
 m: And that's about it. Now lock in, and don't be a Jack. Practise at simplytk.com. Comment SimplyTK for the link.
 # QQ496 | ice-cream-war-496 | BCG | Ice cream war #496
 voices n=rp r=southern v=mafia w=scot
-n: BCG asks questions like this in interviews. Tonight, two ice cream vans have gone to war.
+n: BCG asked this question in a real interview. Tonight, two ice cream vans have gone to war.
 r: The beach is packed. And everybody just walks to the nearest van.
 r: They started at opposite ends. So right now, they get half each.
 v: I'm just going to move in a little.
@@ -176,7 +176,7 @@ w: I've made a new friend, though.
 n: And that's about it. Now lock in, and get the full story at simplytk.com. Comment SimplyTK for the link.
 # QQ127 | snowed-in-127 | MCKINSEY COMPANY | Snowed in #127
 voices n=priya v=uncle
-n: McKinsey asks questions like this in interviews. You get this one for free.
+n: McKinsey asked this question in a real interview.
 n: 3 villages, all snowed in. Each one is 10 kilometres from the other two.
 n: You've got 1 snowplough. What's the least road you can clear, so all 3 are connected?
 n: Two sides of the triangle works. That's 20 kilometres. But you can do better.
@@ -187,7 +187,7 @@ v: Who put a roundabout there?
 n: And that's about it. Now lock in, and practise a few more at simplytk.com. Comment SimplyTK for the link.
 # QQ423 | empty-bottles-423 | GOOGLE | Empty bottles #423
 voices n=kid s=southern
-n: Google asked this in an interview. This is me. That's the man from the shop. I'm going to ruin his day.
+n: Google asked this question in a real interview. This is me. That's the man from the shop. I'm going to ruin his day.
 n: I've got 16 bottles of lemonade. If I bring him 3 empty ones, he gives me 1 full one.
 s: That's the deal, kid.
 n: So how many bottles can I drink?
@@ -203,7 +203,7 @@ s: Get out of my shop.
 n: And that's about it. Now lock in, and ruin somebody's day at simplytk.com. Comment SimplyTK for the link.
 # QQ13 | the-bear-13 | GOOGLE | The bear #13
 voices n=grandpa k=kid
-n: Google asked this in an interview. Once upon a time, a hiker got very, very lost.
+n: Google asked this question in a real interview. Once upon a time, a hiker got very, very lost.
 n: She walked 1 kilometre south. Then 1 kilometre east. Then 1 kilometre north.
 n: And she was right back where she started. Next to a bear.
 k: What colour was the bear?
