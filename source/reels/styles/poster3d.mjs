@@ -30,13 +30,13 @@ export default flat({
     if (said(2, 'train') && !said(3)) big('TRAIN', 540, 330, 300, K_, back(on(2, 'train')), { max: 980 });
     if (said(3) && !said(4)) { const bk = !said(3, 'Run#2'); big(bk ? '← BACK' : 'FORWARD →', 540, 760, 150, K_, back((t - (bk ? L(3) : L(3, 'Run#2'))) / .25), { max: 900 }); }
     if (said(4) && !said(6)) { big('? ×', 540, 770, 300, RR, back(on(4, 'fast', .3, -.2))); }
-    if (said(5) && !said(6)) { const a = back(on(5)); for (const q of [-1, 1]) { g.fillStyle = K_; g.fillRect(540 + q * 80 - 48 * a, 960, 96 * a, 230); } }
+    if (said(5) && !said(6)) { const a = back(on(5)); for (const q of [-1, 1]) { g.fillStyle = RR; g.fillRect(740 + q * 74 - 44 * a, 975, 88 * a, 210); } }
     if (said(7) && !said(8, 'run', -.15)) { big('3 pieces', 540, 750, 190, K_, back(on(7, '3', .3, -.1)), { max: 940 }); }
     if (said(8, 'run') && !said(9)) { big('3 pieces', 540, 750, 190, K_, back(on(8, '3', .3, -.1)), { max: 940 }); }
     // two bars side by side: you and the train, over the last stretch
     if (said(9) && !said(10)) { const q = cl((s.run(t).tau - 3) / 2), a = eo(on(9)); g.fillStyle = K_; g.fillRect(70, 640, 235 * a * Math.max(.02, q), 92); X(g, 'you 2', 330 + 0, 690, 84, K_, { al: 'left', a: on(9, '2') }); g.fillStyle = RR; g.fillRect(70, 770, 940 * a * Math.max(.005, q), 92); if (said(9, '8', -.1)) X(g, 'train 8', 100, 818, 84, q > .45 ? P_ : K_, { al: 'left', a: on(9, '8') }); }
     if (said(10) && !said(11)) { big('8 ÷ 2', 540, 700, 230, K_, back(on(10, '8', .3, -.1)) * (said(10, 'So') ? 0 : 1)); if (said(10, 'So')) big('4 ×', 540, 760, 470, RR, back(on(10, '4', .3, -.35))); }
-    if (said(11, null, -.3) && !e) { g.fillStyle = P_; g.fillRect(0, 1478, W, 170); }
+    if (said(11, null, -.3) && t < k.tE + .5) { g.fillStyle = P_; g.fillRect(0, 1478, W, 170); }
     if (!e) for (const w of s.wipes) { const q = (t - w) / .44; if (q > 0 && q < 1) { g.fillStyle = RR; const x = q < .5 ? 0 : W * eo((q - .5) * 2), wd = q < .5 ? W * eo(q * 2) : W - x; g.fillRect(x, 0, wd, H); } } },
   shots: `
 1 cam path long static | y:neutral+rest | #punch:.5

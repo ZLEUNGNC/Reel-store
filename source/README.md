@@ -229,3 +229,7 @@ The pauses (`gaps`) are read by `node core/render.mjs meta`. Run that before `co
 ## Recording voices without a laptop
 
 `.github/workflows/record-voices.yml` runs on GitHub whenever `voices/todo*.txt` changes on this branch. It records those lines with Fish and commits the clips to `voices/fish/`. The key is the repository secret `FISH_API_KEY`; it is not in any file. If the key is replaced, update the secret too.
+
+## Christmas scripts
+
+`reels/xmas_a.txt` is the ranked top 30, `reels/xmas_b.txt` the other 60. Header line: id, firm, title, best posting dates, funny /10, views /10. `look:` is the picture, `end:` the last line before the three feature bubbles and "Comment SimplyTK below for the link." None are recorded or drawn yet.

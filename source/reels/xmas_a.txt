@@ -1,0 +1,454 @@
+# workday | Workday | SANTA'S MOVED TO WORKDAY | 24–26 Dec | 9 | 10
+look: A kid at a huge old laptop in his pyjamas. The form on screen gets longer and longer.
+n: Santa's stopped taking letters. He's moved to *Workday*.
+n: Step one. Upload your letter. Great! Step two. Type *out* your letter.
+Kid: It's *in* the letter!
+n: Create an account. Your password needs a capital, a number, and the name of a *reindeer*.
+Kid: Blitzen1.
+n: Too similar to your previous *Blitzen*.
+n: Please list every present you've had in the last five years. Explain any *gaps*.
+Kid: I was *two*.
+n: Do you have a relative who works at the North Pole?
+n: It's taken four hours. He presses submit.
+n: Your session has *expired*.
+Santa: Thank you for your interest in Christmas. This position has now been *filled*.
+end: Keep every application in one place. Application tracker on simplytk.com.
+
+# auntie | Barclays | AUNTIE ASKED IF YOU'RE SEEING ANYONE | 25–31 Dec | 10 | 9
+look: Christmas dinner, paper hats. Every head turns at once. Nan turns her hearing aid up.
+Auntie: So! Have you got anyone *special* yet?
+You: There is someone, actually. It's early days.
+n: The whole table goes quiet. Nan turns her hearing aid *up*.
+Nan: What's their name?
+You: *Barclays*.
+Auntie: Ooh! And how did you meet?
+You: At a networking event. We spoke for four minutes. I think about it every *day*.
+Auntie: And do they feel the same?
+You: They said they'll let me know. In six to eight *weeks*.
+n: Nan puts her hand on yours.
+Nan: Love. They're seeing four *thousand* other people.
+end: Give them a reason to call you back. HireVue prep on simplytk.com.
+
+# grandad | Morgan Stanley | GRANDAD FOUND YOUR HIREVUE OPEN | 25–31 Dec | 10 | 9
+look: Grandad in a paper hat, far too close to a laptop. One of his eyebrows fills the webcam.
+n: It's Christmas Day. You left your *HireVue* open. Grandad thought it was a video call.
+HireVue: Tell me about a time you worked under pressure.
+Grandad: Nineteen sixty-eight. The ferry was on *fire*.
+HireVue: What did you do?
+Grandad: Put it *out*.
+HireVue: What is your greatest weakness?
+Grandad: Left *knee*.
+HireVue: Where do you see yourself in five years?
+Grandad: I'm eighty-six, love. Let's not *push* it.
+n: No waffle. No "passionate". Every answer, under ten seconds.
+n: On Boxing Day, *Morgan Stanley* rings.
+You: Grandad. They want you in on Monday.
+Grandad: Will there be *biscuits*?
+end: What happened, what you did, how it ended. HireVue prep on simplytk.com.
+
+# wrapped | Everyone | YOUR APPLICATIONS, WRAPPED | 26 Dec – 2 Jan | 8 | 10
+look: Giant colourful end-of-year stat cards, one per line. You slowly sink behind the sofa.
+n: Your year in applications. *Wrapped*.
+n: You applied to eighty-four firms. You wrote "I have always been passionate about" eighty-four *times*.
+n: You have *not*.
+n: You made sixty-one *Workday* accounts. You remember none of the passwords.
+n: You uploaded your CV, and then typed out your CV, for a total of nineteen *hours*.
+n: Your most played email was from... *no-reply*.
+n: Your longest relationship was with "under review". A hundred and forty days. You're still *together*.
+n: And you were in the top one per cent, of people who told *J.P. Morgan* how much they love *Morgan Stanley*.
+You: Can I skip this one?
+n: No. But you can change *next* year's.
+end: Make next year's better. OA prep on simplytk.com.
+
+# family | 8 firms | IF FINANCE FIRMS WERE YOUR FAMILY AT CHRISTMAS | 24–28 Dec | 8 | 10
+look: One long dinner table. The camera slides along it, with a logo over each head.
+n: If finance firms were your family at Christmas.
+n: *Goldman Sachs*. The cousin who can only stay an hour. He's told you four times.
+n: *McKinsey*. The uncle who's never cooked a turkey. He's got three thoughts on the turkey.
+n: The *Big Four*. Mum. She's been up since five. She's done everything. Nobody's said thank you.
+n: *Jane Street*. Your sister. She's ruined the board game, because she's worked it *out*.
+n: *Citadel*. Dad. It's "just a game". He hasn't blinked since *two o'clock*.
+n: *BlackRock*. Grandad. He doesn't say much. He owns the *chair*.
+n: *J.P. Morgan*. Your auntie with the massive house. You've been knocking since September.
+n: *Hudson River Trading*. The dog. Somebody dropped a sausage? What *sausage*?
+n: And you? You're on the kids' table. For *now*.
+end: Get yourself a proper chair. Interview questions on simplytk.com.
+
+# pe | Private equity | A PRIVATE EQUITY GUY COOKS CHRISTMAS DINNER | 24–28 Dec | 10 | 8
+look: A man in a gilet and an apron. The turkey gets a price tag, then a bank statement, then a "closed" sign.
+n: Never let a *private equity* guy cook Christmas dinner.
+n: The turkey was forty quid. He put in *four*. He borrowed the rest off your nan.
+Gilet guy: Oh, I don't owe her. The *turkey* owes her.
+n: Then he cut costs. There's no stuffing. He's let the *parsnips* go.
+Mum: They'd been with us for *years*!
+n: He's sold the gravy boat. Now you're renting it back. It's two pounds a *pour*.
+n: By three o'clock, the turkey's gone *bust*.
+Dad: So who's made any money out of this?
+Gilet guy: Me. I took my fee at the *sprouts*.
+end: That's a leveraged buyout, and they will ask you to explain one. Interview questions on simplytk.com.
+
+# hedge | Hedge fund | NAN THINKS A HEDGE FUND IS HEDGES | 25–31 Dec | 10 | 8
+look: You in a suit, holding garden shears with a bow on. Behind you, a nine-foot hedge. Then a hedge shaped like a swan.
+n: You got a job at a *hedge fund*. You told your nan. She's bought you some *shears*.
+Nan: I've told everyone at church!
+You: Nan, it's not...
+Nan: Doris has got a *nine-footer*.
+n: It's Boxing Day. You've got eleven clients.
+Vicar: I hear you're very good with *risk*.
+You: Er. A bit?
+Vicar: There's a *wasps' nest*.
+n: You don't know how to tell her. So you do Doris's. You do the church. You do a swan. Somebody *cries*.
+n: In January, the real one rings.
+Boss: So. When can you start?
+You: Sorry. I'm already running a *hedge fund*.
+end: Learn what they actually do before you start. Interview questions on simplytk.com.
+
+# withgod | Goldman Sachs | HE HASN'T SLEPT SINCE OCTOBER | 24–26 Dec | 9 | 9
+look: Candlelit church. One man asleep bolt upright, in a suit and lanyard. Four hundred people tiptoe out past him.
+n: It's Midnight Mass. The guy next to you is an analyst at *Goldman Sachs*. He closed his eyes for the prayer. He hasn't *opened* them.
+n: It's the first time he's sat somewhere quiet since *October*.
+Vicar: Let us pray.
+n: He's snoring. It's nearly in *tune*.
+Vicar: ...Let us pray *quietly*.
+n: Nobody's got the heart. They sing Silent Night, and they really *mean* it.
+n: Then four hundred people pick up their coats, and *tiptoe* out. An old lady tucks him in.
+n: And his phone rings. The vicar picks it up.
+Boss: Is he there?
+Vicar: He's with *God*.
+Boss: Great. Can they both hop on a *call*?
+end: Get in first. Sleep later. OA prep on simplytk.com.
+
+# gravy | Bank of England | THERE'S BEEN A RUN ON THE GRAVY | 25–28 Dec | 9 | 9
+look: A long table and one gravy boat, lit like a crime scene. Panic spreads chair by chair. Nan in the doorway, backlit, with a second jug.
+n: There was enough gravy. *Remember* that.
+n: It's Christmas dinner. And then Uncle Steve says it.
+Steve: I'm not being funny. Is that *all* the gravy?
+n: Silence. Dad takes a bit extra. Just in case. So Auntie Jean takes a *lot* extra. Just in case. Somebody's filling a *mug*.
+Mum: There's *plenty*!
+n: Never say "there's plenty".
+n: Ninety seconds. It's gone. The far end of the table's got dry *potatoes*.
+n: And that's a bank run. There was enough. Until everybody thought there *wasn't*.
+n: Then the kitchen door opens. It's Nan. She's got a second *jug*.
+Nan: Sit. *Down*.
+n: And that... is the *Bank of England*.
+end: Now you can explain a bank run. More interview questions on simplytk.com.
+
+# gifts | 8 firms | WHAT EVERY FIRM GETS YOU FOR CHRISTMAS | 24–26 Dec | 8 | 10
+look: Eight presents under one tree, each in the firm's colours. They open one by one.
+n: What every firm gets you for *Christmas*.
+n: *Goldman Sachs*. A gilet. You're already wearing it.
+n: *McKinsey*. One slide. It says you don't *need* a present.
+n: *Deloitte*. A lanyard. And a slice of pizza. It's for the whole *team*.
+n: *Jane Street*. Three boxes. All the labels are *wrong*. Good luck.
+n: *Citadel*. Exactly what you wanted. Your brother wants it too. *Go*.
+n: *J.P. Morgan*. An email, to say your present's under *review*.
+n: *BlackRock*. Nothing. But it turns out they own the *tree*.
+n: And *Hudson River Trading*. You opened it... *yesterday*.
+end: Pick your firm and see its test. OA prep on simplytk.com.
+
+# gary | Futures | DAD BOUGHT THE TURKEY IN JULY | 24–28 Dec | 10 | 8
+look: Dad with a "£31" mug. A man with a clipboard at the door. A live turkey in a paper hat at the head of the table.
+n: Your dad bought the Christmas turkey in *July*. At the July price. He's told *everyone*.
+Dad: Thirty-one quid! They're *eighty* now!
+n: Traders do this. You fix the price today, you get the thing later. It's called a *forward*.
+n: He's a genius. He's had a mug made. There's just one bit he didn't *read*.
+n: The doorbell goes. It's a man with a clipboard.
+Delivery man: Physical delivery. Sign *here*.
+n: It's *alive*.
+Kid: Can we call him Gary?
+Dad: No! Do *not* name the...
+Kid: *Gary*!
+n: It's Christmas Day. Gary's at the table. He's got a paper hat on. You're all having *pizza*.
+Dad: ...Thirty-one quid, though.
+end: Always read what gets delivered. Interview questions on simplytk.com.
+
+# jpm | J.P. Morgan | THERE'S A J.P. MORGAN INTERNSHIP UNDER THE TREE | 24–26 Dec | 8 | 9
+look: The biggest present under the tree, with the logo on the paper and a bow. Your little sister in a tiara, legs swinging off an interview chair.
+n: There's a *J.P. Morgan* internship under your tree. It's wrapped. It's got your *name* on it.
+You: No *way*.
+Mum: Read the card first, love.
+n: "To open this present, please complete the following seven *stages*."
+n: There's a maths test in the kitchen. There's a group exercise. It's you, your dad, and a *jigsaw*.
+Dad: I think we should hear from *everyone*.
+n: You make the final round. It's you, against your sister. She's *four*.
+Mum: Tell me about a time you *shared*.
+Sister: *No*.
+Mum: ...Very direct. And why do you want it?
+Sister: It's *shiny*.
+n: She starts in June. She's got a bigger desk than *Dad*.
+end: Don't lose to a four-year-old. OA prep on simplytk.com.
+
+# kyc | HSBC | SANTA TRIED TO OPEN A BANK ACCOUNT | 24–27 Dec | 10 | 7
+look: Santa in a very small chair in a very beige office. Susan's typing. One hand drifts towards the button under the desk.
+n: Santa's gone to *HSBC*. He wants to open a bank account.
+Susan: Name?
+Santa: Santa Claus.
+Susan: Any *other* names?
+Santa: Father Christmas. Saint Nicholas. Kris *Kringle*.
+n: She writes down, "four *aliases*".
+Susan: And what do you do for work?
+Santa: I go into people's houses. At *night*.
+Susan: ...Through the *door*?
+Santa: Rarely.
+n: Her hand's moving, very slowly, to the button under the *desk*.
+Santa: You wanted a pony, Susan. Nineteen ninety-four.
+n: Susan looks at him. Susan looks at the *form*.
+Susan: ...Would you like a *debit card* with that?
+end: They'll check your story too. HireVue prep on simplytk.com.
+
+# peace | Morgan Stanley | YOUR INTERVIEWER'S SITTING NEXT TO YOU IN CHURCH | 24–26 Dec | 9 | 8
+look: A packed pew. You and a man in a smart coat, both hiding behind the same hymn book. Nan leans in.
+n: You go to church on Christmas Day. And the guy next to you... rejected you from *Morgan Stanley*. On *Tuesday*.
+n: He's seen you. You've seen him. You're sharing a *hymn book*.
+Vicar: Let us offer...
+You: *YES*!
+Vicar: ...each other a sign of *peace*.
+n: You turn. He turns. It's the longest handshake in the history of the *Church of England*.
+You: Peace be with you.
+Interviewer: ...We'll be in *touch*.
+Nan: Is this *him*? Is this the one who didn't want you?
+n: And then he shakes hands with your nan. She was a *farmer*. He's on one *knee*.
+Interviewer: A place has just... opened *up*.
+end: Your nan can't come to all of them. HireVue prep on simplytk.com.
+
+# steve | Citadel | THE WORST STOCK PICKER IN YOUR FAMILY IS WORTH MILLIONS | 25–31 Dec | 9 | 8
+look: Uncle Steve, mouth full, pointing with a fork. The quant opposite has stopped eating and started writing.
+n: Your Uncle Steve gives you a stock tip every Christmas. He's never been right. Not *once*. In eleven years.
+Steve: Trust me. DVDs are coming *back*.
+n: But this year, there's a quant from *Citadel* at the table. And she's just put her fork down.
+Quant: ...*Never*?
+n: Because somebody who's wrong every time is as good as somebody who's *right* every time. You just do the *opposite*.
+n: The useless one is the one who's right *half* the time.
+Quant: Steve. What do you think about oil?
+Steve: Up.
+n: She *sells* it.
+n: By Boxing Day, they've offered him a job. A million a year. He's just not allowed to *learn* anything.
+Steve: Nah. That place is *finished*.
+n: It went up four per *cent*.
+end: Being wrong on purpose is harder than it looks. Probability drills on simplytk.com.
+
+# tree | Goldman Sachs | YOU CAME TO GOLDMAN DRESSED AS THE TREE | 24–27 Dec | 10 | 7
+look: A glass boardroom. Four suits, one human Christmas tree in the corner, eyes moving but nothing else.
+n: It's Christmas Jumper Day at *Goldman Sachs*. You've come as the *tree*.
+n: It's not Christmas Jumper Day. Your mate made it *up*. And there's a client in reception.
+n: So you do the only thing you can. You stand in the corner. And you don't *blink*.
+Client: Lovely tree.
+Boss: Thanks. It's *new*.
+n: They do the whole deal in front of you.
+Client: Our final price is nine hundred *million*.
+n: The tree *coughs*.
+Boss: ...Sorry?
+n: Very slowly... the tree shakes its *head*.
+Boss: We'd... need to see a bit more than that.
+n: They got another two hundred *million*.
+n: It's February now. They've kept the tree. He's in every meeting. They *water* him.
+end: Know a good number when you hear one. Interview questions on simplytk.com.
+
+# ooo | J.P. Morgan | THE BANKER'S CHRISTMAS OUT-OF-OFFICE | 24–31 Dec | 8 | 9
+look: An email typing itself out over a family kitchen. Then Mum, oven glove on one hand, phone under her chin, fixing a spreadsheet.
+n: An analyst at *J.P. Morgan* has set his out-of-office for Christmas.
+Analyst: I am out of the office from nine a.m. on the twenty-fifth... until *ten* a.m. on the twenty-fifth.
+Analyst: If it's urgent, please call my mobile. If it's not urgent, please call my *mobile*.
+Analyst: If I don't pick up, I'm having my dinner. Please call my *mum*.
+n: At four minutes past nine, Mum's phone rings.
+Boss: I need the *model*.
+Mum: Which one, love? The one with all the *tabs*?
+n: She's fixed it before the *sprouts* are on.
+Boss: Who *is* this?
+Mum: It's his mother. And you can do your *own* page numbers.
+n: She's a vice president now. He's on *potatoes*.
+end: See what they really get paid for this. Salary predictor on simplytk.com.
+
+# film | Goldman Sachs | EVERY CHRISTMAS FILM, BUT SHE'S ACTUALLY GOOD AT HER JOB | 24–28 Dec | 9 | 8
+look: Snow globe village, warm lights, a man in a checked shirt with an axe. She's holding his accounts, not his hand.
+n: Every Christmas film's the same. She's a banker at *Goldman Sachs*. Her car breaks down in a tiny village.
+n: He owns a Christmas tree farm. It's losing *money*.
+Him: You've forgotten the true meaning of *Christmas*.
+Her: You've forgotten to claim back the *VAT*.
+n: It starts to snow. He takes her hand. She takes his *accounts*.
+Him: Stay.
+Her: On these *margins*?
+n: By New Year's Eve, she's bought the farm. And the four *next* to it.
+Him: But... what about *us*?
+Her: You're Head of *Trees*.
+n: And in the end, she found what she was looking for. It was eleven per *cent*.
+end: Learn to read the accounts. Interview questions on simplytk.com.
+
+# twelve | J.P. Morgan and friends | THE 12 DAYS OF REJECTION | 25 Dec – 5 Jan | 8 | 9
+look: A choir of students in scarves and lanyards, sheet music made of printed emails. A partridge in a tiny suit.
+n: On the first day of Christmas, *J.P. Morgan* sent to me...
+You: An email from *no-reply*.
+n: On the second day of Christmas...
+You: Two HireVues. And an email from *no-reply*.
+n: Let's skip to the end.
+Choir: Twelve tabs open! Eleven logins locked! Ten "quick" tests! Nine hours of Workday!
+Choir: Eight-minute maths! Seven stages! Six weeks' silence!
+Choir: FIVE! ROUND! *SUPERDAYS*!
+Choir: Four cover letters! Three broken links! Two HireVues!
+You: And an email from *no-reply*.
+n: And what about the *partridge*?
+You: Oh, he got the job. His dad owns the *tree*.
+end: No tree? You'd better practise. OA prep on simplytk.com.
+
+# linkedin | LinkedIn | YOUR COUSIN POSTED CHRISTMAS ON LINKEDIN | 25–28 Dec | 8 | 9
+look: Your cousin filming himself with a sprout on a fork. Like counters pop out of the walls. Nan squinting at a phone.
+n: It's Christmas Day. And your cousin's on *LinkedIn*.
+Cousin: I'm humbled and honoured to announce... that I've had a second *helping*.
+n: Four hundred likes.
+Cousin: Today, my nan gave me socks. Most people would've said "thank you". I said, "What *problem* are we solving?"
+Mum: Your dinner's going *cold*.
+Cousin: Here's what a turkey taught me about leadership. One. Preparation. Two. It gets *hot* in there. Three. *Agree*?
+n: Then Nan makes an account. It's her very first post.
+Nan: He still can't tie his own *laces*. Agree?
+n: Forty *thousand* likes.
+n: *Goldman's* asked for her CV.
+end: Say one real thing instead. CV rater on simplytk.com.
+
+# lights | J.P. Morgan | WHY SANTA ALWAYS SKIPS J.P. MORGAN | 24–26 Dec | 8 | 9
+look: One tower with every light on at 3am, sleigh circling. Inside, hundreds of people frozen mid-stretch. Click. Dark, floor by floor.
+n: Santa only comes when you're asleep. Which is why nobody at *J.P. Morgan*'s had a present since two thousand and *four*.
+n: He does try. It's three in the morning. He's going round and round. Every single light is *on*.
+Santa: Do these people not have *beds*?
+n: But those lights are on sensors. If nobody moves for ten minutes, they go *off*.
+n: So an intern climbs up on a chair.
+Intern: Nobody. *Move*.
+n: Nine minutes. A phone's ringing. A managing director's holding in a *sneeze*.
+n: Ten. *Click*. Forty floors go dark. And for the first time in twenty years... everyone's *asleep*.
+n: In the morning, there's a present on every desk.
+n: It's a *pillow*.
+end: Get there first, then get some sleep. OA prep on simplytk.com.
+
+# grotto | HireVue | SANTA'S GROTTO IS A HIREVUE NOW | 24–26 Dec | 9 | 8
+look: A shopping-centre grotto. No Santa, just a webcam on a stick with a beard on it. A tiny boy adjusts his tie.
+n: You take your little brother to see Santa. There's no Santa. There's a *webcam*. With a beard on it.
+Webcam: What would you like for Christmas? You have thirty seconds to *prepare*.
+n: The last nine kids cried. Not this one. This one's been *practising*.
+Brother: Last year, I asked for a hamster. People said I wasn't *ready*.
+Brother: So I made a plan. I fed him every day, at six o'clock.
+Brother: The hamster... is *alive*.
+n: Situation. Action. Result. *Rodent*.
+Brother: This year, I'd like to build on that. With a *dog*.
+n: Thirty seconds. Bang *on*. The beard's gone soggy. The webcam's *crying*.
+Webcam: ...We'd like to invite you to the next *stage*.
+n: It's a *rabbit*.
+end: Get your thirty seconds ready. HireVue prep on simplytk.com.
+
+# framed | Goldman Sachs | MUM FRAMED YOUR REJECTION EMAIL | 25–31 Dec | 8 | 9
+look: A gold frame over the fireplace with a printed email in it. A cake shaped like a bank. You, dying inside.
+n: You got an email from *Goldman Sachs*. Your mum didn't read past "Dear *Tom*". She's had it *framed*.
+Mum: They wrote to him! *Personally*!
+n: She's told the whole street. There's fourteen people here for Christmas dinner. There's a cake, shaped like a *bank*.
+You: Mum. It says "*unfortunately*".
+Mum: He's so *modest*.
+n: Then Grandad stands up. He hasn't stood up since the *summer*.
+Grandad: First one in the family... to hear *back*.
+n: And you look at the frame. And you look at the cake. And you've got two choices.
+n: You can tell them the truth. Or you've got nine months, to make it *true*.
+You: ...I start in *June*.
+end: Get her one worth framing. OA prep on simplytk.com.
+
+# bedroom | Bank of America | YOU DID YOUR HIREVUE ON CHRISTMAS DAY | 25–28 Dec | 8 | 8
+look: Suit jacket on top, pyjamas below, tractor duvet behind you. The door opens and there's a pudding on fire.
+n: Your *Bank of America* HireVue closes at midnight. It's Christmas Day. You're in your childhood bedroom. There's a tractor on the *duvet*.
+HireVue: Tell me about a time you stayed calm under pressure.
+n: Behind you, the door opens. It's Dad. He's in a paper hat. He's got the pudding. It's on *fire*.
+Dad: Where d'you want this?
+You: So. In my second year...
+n: Now the *curtain's* on fire.
+You: ...I was working in a small team...
+Nan: Is this the *Zoom*? Hello, love!
+You: ...and I *delegated*.
+n: You point. Dad gets the window. Nan gets the squash. The dog gets the *pudding*.
+You: And in the end, nobody got *hurt*.
+n: Thirty seconds. You smile. It's snowing on your *head*.
+n: They said it was the best live example they'd ever *seen*.
+end: Practise it before the pudding arrives. HireVue prep on simplytk.com.
+
+# gilet | Goldman Sachs | DAD GOT A GILET FOR CHRISTMAS | 25–31 Dec | 8 | 8
+look: Dad zips it up in slow motion. His hair moves by itself. Mum watching from the kitchen door.
+n: Never buy your dad a *gilet*. He put it on at nine. By quarter past, he was a managing director at *Goldman Sachs*.
+Dad: Morning, team. Where are we on the *turkey*?
+Mum: It's in the oven, Ian.
+Dad: Let's take that *offline*.
+n: He's never cooked in his life. But he'd like to see some other *options* on the potatoes.
+Dad: I'm hearing "socks". What's the *upside*?
+Mum: Ian. Take it *off*.
+Dad: I've got a hard stop at *three*.
+n: He does. By two fifty-eight, he's asleep in the *chair*.
+n: So Mum unzips it. Very. Very. *Slowly*.
+n: And then she tries it *on*.
+Mum: Right. Who wants to keep their *job*?
+end: Get your own gilet. Interview questions on simplytk.com.
+
+# pascal | Jane Street | THE GUY NEXT TO YOU IN CHURCH WORKS AT JANE STREET | 24–26 Dec | 8 | 8
+look: The collection plate stops. He's writing equations on the hymn sheet. Then the watch goes in. Then the car keys.
+n: You go to church on Christmas Day. And the guy next to you works at *Jane Street*. You find out when the collection plate comes round.
+Trader: What's the *payout*?
+Vicar: ...Eternal *life*?
+Trader: So it's *infinite*.
+Vicar: Well. Yes.
+n: He's got a pen out. He's writing on the *hymn sheet*.
+Trader: And what's the probability?
+Vicar: That's rather up to *you*.
+Trader: It doesn't matter. Anything times *infinity*...
+n: He goes white. In goes his wallet. In goes his watch. In go his *car keys*.
+n: A mathematician called *Pascal* worked this out in the sixteen hundreds. It's the most famous bet there *is*.
+Vicar: Sir. That's not *your* coat.
+end: Payout times probability. Expected value drills on simplytk.com.
+
+# santander | Santander | THE BANK THAT GAVE AWAY £130 MILLION ON CHRISTMAS DAY | 25–30 Dec | 7 | 9
+look: Notes falling like snow. A phone buzzes twice on the breakfast table. End on the name splitting in two.
+n: This really happened. On Christmas Day, twenty twenty-one, a bank gave away a hundred and thirty *million* pounds. By *accident*.
+n: Seventy-five thousand payments. Wages. Bills. Everybody who got paid that morning... got paid *twice*.
+Man: Merry Christmas to *me*!
+n: It was a scheduling glitch. So then the bank had to go and ask for it *back*.
+Bank: Hi! Do you still... *have* it?
+Man: I've got a *hot tub*.
+n: And the money was sitting in loads of other banks. Who had to ask *their* customers. After the *sales*.
+n: And the name of the bank that gave everybody a present, on Christmas Day?
+n: *Santa*. Nder.
+end: You can't make it up. More true finance stories, and interview questions, on simplytk.com.
+
+# herdad | J.P. Morgan | HER DAD'S AN MD. IT'S CHRISTMAS DINNER. | 25–31 Dec | 8 | 8
+look: A dining table laid out like an interview panel. Name cards. A jug of water. The ex at the door with a cheeseboard.
+n: You're meeting your girlfriend's parents for Christmas. Her dad runs a team at *J.P. Morgan*. He's printed an *agenda*.
+Dad: So. Why *our* family?
+You: I love your values.
+Dad: Everybody says that. *Which* ones?
+You: ...The *roast* ones?
+n: There's a numerical test with the starter. There's a group exercise. It's the *washing-up*.
+Dad: I should mention. There's one other *candidate*.
+n: The doorbell goes. It's her *ex*. He's brought a *cheeseboard*.
+Girlfriend: Dad. *Stop* it.
+n: Six to eight weeks later, you get an email.
+Dad: We are delighted to invite you... to *Easter*.
+end: "Why us" needs a real answer. HireVue prep on simplytk.com.
+
+# candle | 2008 | HOW ONE BAD CANDLE CAUSED THE FINANCIAL CRISIS | 26–31 Dec | 8 | 8
+look: One ugly candle passed hand to hand down the years. Then baskets, bows, a gold "AAA" sticker, and hundreds of hampers falling over.
+n: Nobody wants this *candle*. You gave it to Auntie Jean. Jean gave it to Carol. Carol gave it to Steve. Steve thought it was *cheese*.
+n: It's been round the whole family. Nobody's ever *lit* it.
+n: But your Uncle Mark works at a bank. And he's had an idea. He takes the candle, some bath salts, and a very old chutney. And he puts a *bow* on it.
+Mark: It's a *hamper*.
+n: Now everybody wants one. People are borrowing money to buy *hampers*. There are hampers full of other *hampers*.
+n: Until one Christmas, somebody actually looks *inside*.
+Jean: ...It's the *candle*.
+n: So everybody opens theirs. It's *all* the candle.
+n: That's two thousand and eight. With *mortgages*.
+end: Now you can explain 2008. More interview questions on simplytk.com.
+
+# plsfix | Morgan Stanley | YOUR FAMILY RUNS CHRISTMAS DINNER LIKE MORGAN STANLEY | 24–28 Dec | 8 | 8
+look: Kitchen at 3am, strip light, a mountain of potatoes. Mum walks in like a boss fight. "Turkey_FINAL_final_v19".
+n: It's three in the morning. You're peeling potatoes. In your family, *you're* the analyst.
+n: Your sister's the associate. She hasn't peeled anything. She's checking how *you* peel.
+Sister: These aren't *aligned*.
+You: They're *potatoes*.
+Sister: Please *fix*.
+n: Dad's the vice president. He said he'd do the gravy. He said it in *October*.
+n: Then Mum walks in. She's the managing director. She looks at your turkey for four *seconds*.
+Mum: Can we see it as a *chicken*?
+n: Six hours. Version nineteen. "Turkey. Final. Final. Use *this* one."
+n: And you carry it out. And you put it in front of Nan.
+Nan: Ooh, no. I only wanted the *soup*.
+n: The client... only ever wanted the *soup*.
+end: Ask what they want first. Interview questions on simplytk.com.
