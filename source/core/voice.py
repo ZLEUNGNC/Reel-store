@@ -48,7 +48,7 @@ def align_all():
         json.dump({'dur': dur, 'w': W, 'n': len(l['text'].split()), 'heard': heard}, open(f, 'w')); n += 1
         if n % 10 == 0 or n == len(L): print(f'\r{n} of {len(L)} clips timed', end='', flush=True)
     print()
-WPS = {'bro': 4.6, 'toff': 3.7, 'father': 3.0, 'cool': 3.3, 'deep': 2.7, 'grandpa': 2.9, 'rp': 3.55, 'mafia': 3.4, 'german': 3.35, 'germangirl': 3.4, 'southern': 3.4, 'priya': 3.55, 'liz': 3.6, 'cock': 3.6, 'jack': 3.6, 'mark': 3.5, 'pro': 3.5, 'ibra': 3.4, 'uncle': 3.4, 'frwoman': 3.5, 'frman': 3.5, 'frgirl': 3.6, 'miku': 3.7}
+WPS = {'calm': 3.15, 'bro': 4.6, 'toff': 3.7, 'father': 3.0, 'cool': 3.3, 'deep': 2.7, 'grandpa': 2.9, 'rp': 3.55, 'mafia': 3.4, 'german': 3.35, 'germangirl': 3.4, 'southern': 3.4, 'priya': 3.55, 'liz': 3.6, 'cock': 3.6, 'jack': 3.6, 'mark': 3.5, 'pro': 3.5, 'ibra': 3.4, 'uncle': 3.4, 'frwoman': 3.5, 'frman': 3.5, 'frgirl': 3.6, 'miku': 3.7}
 def stretch(x, rate, pitch):   # faster or slower without changing pitch; second filter is for ffmpeg builds without rubberband
     for af in (f'rubberband=tempo={rate:.4f}:pitch={pitch:.4f}:formant={"shifted" if pitch != 1 else "preserved"}', f'asetrate={SR * pitch:.0f},aresample={SR},atempo={rate / pitch:.4f}'):
         r = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', af, '-f', 'f32le', '-ar', str(SR), '-'], input=x.astype(np.float32).tobytes(), capture_output=True).stdout
@@ -67,6 +67,7 @@ def process(name, role, keep=.17):
             while j < s1 and not loud[j]: j += 1
             L = (j - k) * h / SR; txt = al['w']; mid = (k + j) / 2 * h / SR; prev = next((w[0] for w in reversed(txt) if w[1] < mid), ''); mx = .34 if '...' in prev else .21 if re.search(r'[.?!]"?$', prev) else .13 if re.search(r'[,;:]$', prev) else .1
             if role in ('deep', 'grandpa'): mx *= 1.35
+            if role == 'calm': mx = .5 if re.search(r'[.?!]"?$', prev) else .24 if re.search(r'[,;:]$', prev) else .12   # question reels: room to think
             if role == 'bro': mx = .55 if '...' in prev else .05   # one long breathless sentence, then a dead stop
             if L > mx + .03 and j < s1: half = int(mx / 2 * SR / h); segs.append((q, k + half)); q = j - (int(mx * SR / h) - half)
             k = j
@@ -74,7 +75,7 @@ def process(name, role, keep=.17):
     segs.append((q, s1)); out = []; mp = []; T = 0
     for a0, a1 in segs:
         c = a[a0 * h:a1 * h].copy(); f = min(96, len(c) // 4); c[:f] *= np.linspace(0, 1, f); c[-f:] *= np.linspace(1, 0, f); out.append(c); mp.append((a0 * h / SR, a1 * h / SR, T)); T += len(c) / SR
-    x = np.concatenate(out); wps = al['n'] / T; tgt = WPS.get(role, 3.8); rate = float(np.clip(tgt / wps, .94, 1.32 if role == 'bro' else 1.2)) if al['n'] > 3 else float(np.clip(tgt / wps, .97, 1.08))
+    x = np.concatenate(out); wps = al['n'] / T; tgt = WPS.get(role, 3.8); rate = float(np.clip(tgt / wps, .88 if role == 'calm' else .94, 1.32 if role == 'bro' else 1.2)) if al['n'] > 3 else float(np.clip(tgt / wps, .97, 1.08))
     pitch = 1.0
     if role == 'kid': pitch = 1.30
     if role == 'toff': pitch = 1.17   # the same RP voice, a boarding school size smaller

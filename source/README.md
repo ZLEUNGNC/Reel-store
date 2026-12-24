@@ -181,3 +181,16 @@ Changing a scene, sign or piece of merch doesn't touch the voices or the timing.
 ## Firm logos
 
 Firm names on merch, signs, lanyards, chests and the INSIDE / INTERVIEW / OA PRACTICE labels are drawn as the real logos from `assets/logos/` (white masks, tinted at draw time). This is on by default; `LOGOS=0` turns it off. New firms: add `assets/logos/<NAME>.png` (name in capitals, letters and digits only) or an alias in `core/logos.mjs`.
+
+## Quant question reels (QQ...)
+
+Slower reels that solve one interview question. The number is the problem's row in ZL's sheet of 500, so QQ204 is problem 204.
+
+- `reels/quant_1.txt`: the scripts. `python voices/add_quant.py` adds them to `scripts.json` and `lines.json` without touching any other reel, and lists the lines that still need a voice in `voices/todo_quant.txt`.
+- `reels/quant.mjs`: the scenes. `core/quant.mjs`: everything the series shares (opening banner, header, captions, coloured numbers, answer box, ending).
+- `voices` role `calm` is the narrator: the same voice as `rp`, slower and with longer pauses.
+- Render: `core/make.py QQ204,QQ440 --force`
+
+## Recording voices without a laptop
+
+`.github/workflows/record-voices.yml` runs on GitHub whenever `voices/todo*.txt` changes on this branch. It records those lines with Fish and commits the clips to `voices/fish/`. The key is the repository secret `FISH_API_KEY`; it is not in any file. If the key is replaced, update the secret too.

@@ -106,4 +106,5 @@ D2.Q04 = {
 .@number ins ox p6 d1.0 | - | #badum
 `,
 };
+import DQ from "./quant.mjs"; Object.assign(D2, DQ);
 export default D2;
