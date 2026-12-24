@@ -28397,5 +28397,542 @@
 ]
 }
 ]
+},
+{
+"id": "QQ204",
+"slug": "tightrope-204",
+"firm": "AMAZON",
+"title": "Tightrope #204",
+"voices": {
+"n": "calm",
+"g": "cock"
+},
+"lines": [
+{
+"who": "n",
+"text": "Amazon asked this question in a real interview.",
+"files": [
+"rp_af0c74717138"
+]
+},
+{
+"who": "n",
+"text": "This is Gary. Gary walks on wires for a living.",
+"files": [
+"rp_4fe39fcca2bb"
+]
+},
+{
+"who": "n",
+"text": "His wire is {eighty|80} metres long, tied between two towers. Each tower is {fifty|50} metres tall.",
+"files": [
+"rp_d2da9f06bd10"
+]
+},
+{
+"who": "n",
+"text": "Right now he's in the middle, just {ten|10} metres off the ground.",
+"files": [
+"rp_5c12a41ed9c2"
+]
+},
+{
+"who": "n",
+"text": "So how far apart are the towers?",
+"files": [
+"rp_b62ac7c09dd9"
+]
+},
+{
+"who": "n",
+"text": "Try it yourself first, and put your answer in the comments.",
+"files": [
+"rp_b1485653c595"
+]
+},
+{
+"who": "n",
+"text": "Most people reach for a curve, and a page of nasty algebra. You don't need any of it.",
+"files": [
+"rp_5c7d73b7edf1"
+]
+},
+{
+"who": "n",
+"text": "Gary is in the middle, so each half of the wire is {forty|40} metres long.",
+"files": [
+"rp_d633826011ab"
+]
+},
+{
+"who": "n",
+"text": "Now look at the drop. {Fifty|50} minus {ten|10}. That's also {forty|40}.",
+"files": [
+"rp_178aed8de824"
+]
+},
+{
+"who": "n",
+"text": "A {forty|40} metre wire can only drop {forty|40} metres if it hangs straight down.",
+"files": [
+"rp_819597cd97c4"
+]
+},
+{
+"who": "n",
+"text": "Both halves do. So the towers have to be touching.",
+"files": [
+"rp_5c9a449956be"
+]
+},
+{
+"who": "n",
+"text": "The answer is {zero|0} metres.",
+"files": [
+"rp_acca957ea421"
+]
+},
+{
+"who": "g",
+"text": "Yeah, I did think it was getting a bit cosy.",
+"files": [
+"cock_47eaea5a19fd"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise more questions like this at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_be08bb28c46d"
+]
+}
+]
+},
+{
+"id": "QQ440",
+"slug": "pirate-gold-440",
+"firm": "JANE STREET",
+"title": "Pirate gold #440",
+"voices": {
+"n": "calm",
+"c": "scot",
+"p": "jack"
+},
+"lines": [
+{
+"who": "n",
+"text": "Jane Street asked this question in a real interview.",
+"files": [
+"rp_a27741786252"
+]
+},
+{
+"who": "n",
+"text": "Five pirates have found {a hundred|100} gold coins.",
+"files": [
+"rp_5f5e233187c0"
+]
+},
+{
+"who": "n",
+"text": "The captain suggests how to split them, and all five vote. If at least half say yes, that's the deal.",
+"files": [
+"rp_0176b616ec75"
+]
+},
+{
+"who": "n",
+"text": "If not, the captain walks the plank, and the next pirate takes over.",
+"files": [
+"rp_1dbca96f9c55"
+]
+},
+{
+"who": "n",
+"text": "Every pirate wants to live, then to get rich. And if it makes no difference, they'd quite like to see a splash.",
+"files": [
+"rp_ffc3e1114ad0"
+]
+},
+{
+"who": "n",
+"text": "You're the captain. What do you offer?",
+"files": [
+"rp_d5f49c948ddb"
+]
+},
+{
+"who": "n",
+"text": "Try it yourself first, and put your answer in the comments.",
+"files": [
+"rp_b1485653c595"
+]
+},
+{
+"who": "n",
+"text": "Start from the end. With two pirates left, the captain's own vote is already half. He keeps all {a hundred|100}.",
+"files": [
+"rp_632a6eba40ce"
+]
+},
+{
+"who": "n",
+"text": "So with three left, the last pirate knows he's about to get nothing. {One|1} coin buys his vote.",
+"files": [
+"rp_1bb8f34934ba"
+]
+},
+{
+"who": "n",
+"text": "With four left, it's the third pirate who's about to get nothing. {One|1} coin buys him instead.",
+"files": [
+"rp_04952ed5ecb8"
+]
+},
+{
+"who": "n",
+"text": "Back to all five. The two who'd get nothing next are the third and the fifth. {One|1} coin each.",
+"files": [
+"rp_b3b1941ac38e"
+]
+},
+{
+"who": "n",
+"text": "That's three votes out of five. So the captain keeps {ninety eight|98}.",
+"files": [
+"rp_27df9d23bdfa"
+]
+},
+{
+"who": "c",
+"text": "Lovely thing, democracy.",
+"files": [
+"scot_ed11a87de069"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and go and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_0c83a7a8fd31"
+]
+}
+]
+},
+{
+"id": "QQ395",
+"slug": "bridge-at-night-395",
+"firm": "GOLDMAN SACHS",
+"title": "Bridge at night #395",
+"voices": {
+"n": "calm",
+"m": "grandpa"
+},
+"lines": [
+{
+"who": "n",
+"text": "Goldman Sachs asked this question in a real interview.",
+"files": [
+"rp_7cf283579f3d"
+]
+},
+{
+"who": "n",
+"text": "Four bankers have to cross a broken bridge at night, with only one torch.",
+"files": [
+"rp_7d84ad7deb30"
+]
+},
+{
+"who": "n",
+"text": "The intern takes {one|1} minute. The analyst takes {two|2}. The VP takes {five|5}. The MD takes {ten|10}, because he's on a call.",
+"files": [
+"rp_062b7db64b2a"
+]
+},
+{
+"who": "n",
+"text": "The bridge holds two at a time, and a pair walks at the slower one's speed. Then someone has to bring the torch back.",
+"files": [
+"rp_4d2371d52bfa"
+]
+},
+{
+"who": "n",
+"text": "What's the fastest all four can get across?",
+"files": [
+"rp_7eb753091d10"
+]
+},
+{
+"who": "n",
+"text": "Try it yourself first, and put your answer in the comments.",
+"files": [
+"rp_b1485653c595"
+]
+},
+{
+"who": "n",
+"text": "Most people make the intern walk everybody over. That takes {nineteen|19}.",
+"files": [
+"rp_897df5f0ce81"
+]
+},
+{
+"who": "n",
+"text": "Here's the trick. Hide the {five|5} inside the {ten|10}, by sending the two slowest together.",
+"files": [
+"rp_55b739ec335a"
+]
+},
+{
+"who": "n",
+"text": "The intern and the analyst go first. {Two|2} minutes. The intern runs back. {Three|3}.",
+"files": [
+"rp_3e1cc4c6f1dd"
+]
+},
+{
+"who": "n",
+"text": "Now the two slow ones cross together. {Thirteen|13}.",
+"files": [
+"rp_bb3c96724ae0"
+]
+},
+{
+"who": "n",
+"text": "The analyst was waiting on the far side, so she brings the torch back. {Fifteen|15}.",
+"files": [
+"rp_0e19f88f08e9"
+]
+},
+{
+"who": "n",
+"text": "And the two fast ones cross again. The answer is {seventeen|17} minutes.",
+"files": [
+"rp_d1bb95e1fa26"
+]
+},
+{
+"who": "m",
+"text": "Sorry everyone. I was on mute.",
+"files": [
+"grandpa_cffd553e2d7a"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise more questions like this at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_be08bb28c46d"
+]
+}
+]
+},
+{
+"id": "QQ35",
+"slug": "fastest-riders-35",
+"firm": "OPTIVER",
+"title": "Fastest riders #35",
+"voices": {
+"n": "calm",
+"l": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "Optiver asked this question in a real interview.",
+"files": [
+"rp_cf11f9c963db"
+]
+},
+{
+"who": "n",
+"text": "You run a takeaway with {twenty five|25} delivery riders, and you want to find the fastest {three|3}.",
+"files": [
+"rp_687645b3705b"
+]
+},
+{
+"who": "n",
+"text": "Only {five|5} can race at once. And nobody has a stopwatch, so all you see is who beat who.",
+"files": [
+"rp_da997ccae35b"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest races you need?",
+"files": [
+"rp_0d930d9ad60d"
+]
+},
+{
+"who": "n",
+"text": "Try it yourself first, and put your answer in the comments.",
+"files": [
+"rp_b1485653c595"
+]
+},
+{
+"who": "n",
+"text": "Start with {five|5} races, so everyone rides once. Then line up each group in the order they finished.",
+"files": [
+"rp_da61e549755a"
+]
+},
+{
+"who": "n",
+"text": "Race {six|6} is just the {five|5} winners. Whoever wins that is the fastest rider of all.",
+"files": [
+"rp_9e60ded0d5ca"
+]
+},
+{
+"who": "n",
+"text": "Now cross people out. If {three|3} riders are already faster than you, you're going home.",
+"files": [
+"rp_1a6b7e5dd33f"
+]
+},
+{
+"who": "n",
+"text": "The two slowest winners are out, and so is everyone behind them.",
+"files": [
+"rp_1856b5c6a24f"
+]
+},
+{
+"who": "n",
+"text": "Keep going, and only {five|5} riders are left who could still come second or third.",
+"files": [
+"rp_b75846002233"
+]
+},
+{
+"who": "n",
+"text": "So give them one last race, and take the top two. The answer is {seven|7} races.",
+"files": [
+"rp_f597a5993c99"
+]
+},
+{
+"who": "l",
+"text": "Lovely. Where's my pad thai?",
+"files": [
+"liz_39d33b642715"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and get your reps in at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_8e4431cbdc65"
+]
+}
+]
+},
+{
+"id": "QQ47",
+"slug": "three-phones-47",
+"firm": "BLOOMBERG",
+"title": "Three phones #47",
+"voices": {
+"n": "calm",
+"j": "jack"
+},
+"lines": [
+{
+"who": "n",
+"text": "Bloomberg asked this question in a real interview.",
+"files": [
+"rp_59ba3a87462a"
+]
+},
+{
+"who": "n",
+"text": "You've got {three|3} identical phones, and a building with {a hundred|100} floors.",
+"files": [
+"rp_1a9a563b4c33"
+]
+},
+{
+"who": "n",
+"text": "Find the highest floor a phone can survive a fall from. But once a phone breaks, it's gone.",
+"files": [
+"rp_51ea6696ed19"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest drops that always works?",
+"files": [
+"rp_e123e1f5cf7b"
+]
+},
+{
+"who": "n",
+"text": "Try it yourself first, and put your answer in the comments.",
+"files": [
+"rp_b1485653c595"
+]
+},
+{
+"who": "n",
+"text": "Flip the question round. If you had {nine|9} drops, how many floors could you check?",
+"files": [
+"rp_895195b87e81"
+]
+},
+{
+"who": "n",
+"text": "Drop the first phone from floor {thirty seven|37}.",
+"files": [
+"rp_00cddbe2cc2b"
+]
+},
+{
+"who": "n",
+"text": "If it breaks, you've got two phones and {eight|8} drops for the {thirty six|36} floors below. That's exactly enough.",
+"files": [
+"rp_c95b85fd565f"
+]
+},
+{
+"who": "n",
+"text": "If it survives, go up {twenty nine|29} floors, and do the same again.",
+"files": [
+"rp_6ab39697d90b"
+]
+},
+{
+"who": "n",
+"text": "Add it all up, and {nine|9} drops can cover {a hundred and twenty nine|129} floors. {Eight|8} drops only cover {ninety two|92}.",
+"files": [
+"rp_77da3cd1307a"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {nine|9}.",
+"files": [
+"rp_410c7cc617ef"
+]
+},
+{
+"who": "j",
+"text": "Is it still under warranty?",
+"files": [
+"jack_baa37381ba2e"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and find your next problem at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_d54e7bfd213c"
+]
+}
+]
 }
 ]

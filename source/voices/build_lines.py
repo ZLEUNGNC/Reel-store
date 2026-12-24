@@ -13,7 +13,7 @@ FISH = {  # library voices already listed in 06-voices, by role name
  'ibra': '93e73be5bcb64e9bad4f249062472c48', 'frman': '064ff800f88048c29da4ad3d335ecbb7', 'frwoman': 'a9bd89d93bd24c91aa18fe2be835d07d',
  'frgirl': 'c2a6e8045a634648addb761baf6b3857', 'pro': '73770ea2927d46c19e461e7e812b2f95', 'miku': '75cea27272464f8e8a529c9105d40297', 'uncle': '8c220d312c914148aa00ce1f9f780c44',
 }
-ALIAS = {'kid': 'priya', 'liznan': 'liz', 'bro': 'mark', 'cool': 'deep', 'toff': 'rp', 'father': 'rp'}           # same voice, re-pitched when mixed
+ALIAS = {'calm': 'rp', 'kid': 'priya', 'liznan': 'liz', 'bro': 'mark', 'cool': 'deep', 'toff': 'rp', 'father': 'rp'}           # same voice, re-pitched when mixed
 CROWD = ['cock', 'funny', 'jack', 'sam', 'liz']     # shouted lines are layered
 SAY = [(r'(?i)\bsimplytk\.com\b', 'Simply T K dot com'), (r'\b1v1s\b', 'one V ones'), (r'\b1v1\b', 'one V one'), (r'\bOAs\b', 'O ayes'), (r'\bSimplyTK\b', 'Simply T K'), (r'\bHireVue\b', 'Hire View'), (r'\bO ?A\b', 'O A'), (r'\bDCF\b', 'D C F'), (r'\bQRT\b', 'Q R T'), (r'\bXTX\b', 'X T X'), (r'\bD\. E\. (?=\*?Shaw)', 'D E '), (r'\bG-Research\b', 'G Research'),
        (r'\bIMC\b', 'I M C'), (r'\bDRW\b', 'D R W'), (r'\bSIG\b', 'Sig'), (r'\bUBS\b', 'U B S'), (r'\bHSBC\b', 'H S B C'),
