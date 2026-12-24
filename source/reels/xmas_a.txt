@@ -162,21 +162,23 @@ n: It's Christmas Day. Gary's at the table. He's got a paper hat on. You're all 
 Dad: ...Thirty-one quid, though.
 end: Always read what gets delivered. Interview questions on simplytk.com.
 
-# jpm | J.P. Morgan | THERE'S A J.P. MORGAN INTERNSHIP UNDER THE TREE | 24–26 Dec | 8 | 9
-look: The biggest present under the tree, with the logo on the paper and a bow. Your little sister in a tiara, legs swinging off an interview chair.
-n: There's a *J.P. Morgan* internship under your tree. It's wrapped. It's got your *name* on it.
-You: No *way*.
-Mum: Read the card first, love.
-n: "To open this present, please complete the following seven *stages*."
-n: There's a maths test in the kitchen. There's a group exercise. It's you, your dad, and a *jigsaw*.
-Dad: I think we should hear from *everyone*.
-n: You make the final round. It's you, against your sister. She's *four*.
-Mum: Tell me about a time you *shared*.
-Sister: *No*.
-Mum: ...Very direct. And why do you want it?
-Sister: It's *shiny*.
-n: She starts in June. She's got a bigger desk than *Dad*.
-end: Don't lose to a four-year-old. OA prep on simplytk.com.
+# jpm | J.P. Morgan | A COMPLETELY NORMAL CHRISTMAS | 24–26 Dec | 8 | 9
+look: A cosy living room, shot like an old home video. No logo anywhere until the reveal. Then the telly cuts out, everyone freezes, slow push in on the J.P. Morgan offer letter. On a rewatch, the wrapping paper had tiny J.P. Morgan logos on it all along.
+n: It's a completely normal *Christmas* morning.
+n: Dad opens his first. It's *socks*.
+Dad: Ooh! *Socks*.
+n: He gets socks every year. He does that voice every *year*.
+n: Nan gets slippers. They're the same slippers she's got *on*.
+Nan: You can never have too *many*.
+n: Your sister gets a scooter. She's already hit the *telly*.
+n: And then there's one left, right at the back. It's got your name on it. It's flat. It *bends* a bit.
+You: Is it a *calendar*?
+Mum: Just *open* it, love.
+n: It's a *J.P. Morgan* internship.
+You: ...*Mum*?
+Mum: I've kept the receipt. In case you wanted *Goldman*.
+Dad: ...I got *socks*.
+end: Nobody's going to wrap yours. OA prep on simplytk.com.
 
 # kyc | HSBC | SANTA TRIED TO OPEN A BANK ACCOUNT | 24–27 Dec | 10 | 7
 look: Santa in a very small chair in a very beige office. Susan's typing. One hand drifts towards the button under the desk.
