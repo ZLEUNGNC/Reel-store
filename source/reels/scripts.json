@@ -30543,5 +30543,625 @@
 ]
 }
 ]
+},
+{
+"id": "QQ42",
+"slug": "shark-tank-42",
+"firm": "GOOGLE",
+"title": "Shark tank #42",
+"voices": {
+"n": "calm",
+"c": "cock"
+},
+"lines": [
+{
+"who": "n",
+"text": "Google asked this question in a real interview.",
+"files": [
+"rp_324e89ff71b0"
+]
+},
+{
+"who": "n",
+"text": "{A hundred|100} people are standing in a line, over a tank full of sharks.",
+"files": [
+"rp_b1ba02096aef"
+]
+},
+{
+"who": "n",
+"text": "Each one gets a red hat or a blue hat. You can see every hat in front of you, but not your own.",
+"files": [
+"rp_edea35a69916"
+]
+},
+{
+"who": "n",
+"text": "Starting from the back, everybody says one word. Red, or blue. Get your own hat wrong, and the floor opens.",
+"files": [
+"rp_97e4c5e484cc"
+]
+},
+{
+"who": "n",
+"text": "They can agree on a plan first. So how many can you save for certain?",
+"files": [
+"rp_22c975155727"
+]
+},
+{
+"who": "n",
+"text": "Pause here, and have a go.",
+"files": [
+"rp_cf47b1e71f68"
+]
+},
+{
+"who": "n",
+"text": "The answer is {ninety nine|99}.",
+"files": [
+"rp_0fdd6fedcc70"
+]
+},
+{
+"who": "n",
+"text": "The one at the back counts all the red hats. If it's an odd number, he says red. If it's even, he says blue.",
+"files": [
+"rp_462274176b45"
+]
+},
+{
+"who": "n",
+"text": "Now the next one counts too. If her count doesn't match, the missing red hat is on her head.",
+"files": [
+"rp_c1189d8c38a5"
+]
+},
+{
+"who": "n",
+"text": "Everybody listens, keeps count, and gets it right. All the way to the front.",
+"files": [
+"rp_a3bafee4a552"
+]
+},
+{
+"who": "n",
+"text": "And the one at the back? He's got a {fifty fifty|50-50} chance.",
+"files": [
+"rp_5bbd9e43a13b"
+]
+},
+{
+"who": "c",
+"text": "Can I go second?",
+"files": [
+"cock_bf3471c67a26"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ96",
+"slug": "five-switches-96",
+"firm": "AMAZON",
+"title": "Five switches #96",
+"voices": {
+"n": "calm",
+"c": "miku"
+},
+"lines": [
+{
+"who": "n",
+"text": "Amazon asked this question in a real interview.",
+"files": [
+"rp_af0c74717138"
+]
+},
+{
+"who": "n",
+"text": "This vault has {five|5} switches. Each one is up, or down.",
+"files": [
+"rp_4203a6e59445"
+]
+},
+{
+"who": "n",
+"text": "Only one setting opens it, and you don't know which.",
+"files": [
+"rp_050e6dc89a9b"
+]
+},
+{
+"who": "n",
+"text": "Every time you flip a switch, the vault checks. So what's the fewest flips that's sure to open it?",
+"files": [
+"rp_c5e63ee18930"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, and try it first.",
+"files": [
+"rp_3c389b433562"
+]
+},
+{
+"who": "n",
+"text": "{Five|5} switches, with {two|2} ways each. That's {thirty two|32} settings.",
+"files": [
+"rp_d1a1fa890412"
+]
+},
+{
+"who": "n",
+"text": "You've got the first one for free when you walk in. So you need at least {thirty one|31} flips.",
+"files": [
+"rp_bb5c730a6066"
+]
+},
+{
+"who": "n",
+"text": "And here's how you never waste one. Every other go, flip switch {one|1}.",
+"files": [
+"rp_03b947db8c71"
+]
+},
+{
+"who": "n",
+"text": "In between, find the first switch that's up, and flip the one after it.",
+"files": [
+"rp_8cbb56f43358"
+]
+},
+{
+"who": "n",
+"text": "The same setting never comes up twice. So after {thirty one|31} flips, you've tried them all.",
+"files": [
+"rp_e57fe8cf8141"
+]
+},
+{
+"who": "c",
+"text": "Access granted.",
+"files": [
+"miku_f7d5e9d4ca81"
+]
+},
+{
+"who": "c",
+"text": "Please put my lunch back.",
+"files": [
+"miku_fc263c962c92"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ218",
+"slug": "bear-on-the-lake-218",
+"firm": "GOLDMAN SACHS",
+"title": "Bear on the lake #218",
+"voices": {
+"n": "calm",
+"b": "ibra"
+},
+"lines": [
+{
+"who": "n",
+"text": "Goldman Sachs asked this question in a real interview.",
+"files": [
+"rp_7cf283579f3d"
+]
+},
+{
+"who": "n",
+"text": "You're in a rowing boat, in the middle of a round lake. And there's a bear on the shore.",
+"files": [
+"rp_b16a3a8156f2"
+]
+},
+{
+"who": "n",
+"text": "He can't swim. But he runs {four|4} times as fast as you row.",
+"files": [
+"rp_bce7b79f7e69"
+]
+},
+{
+"who": "n",
+"text": "If you reach the shore before he does, you live. Can you get away?",
+"files": [
+"rp_3764165bf29f"
+]
+},
+{
+"who": "n",
+"text": "Have a think before I tell you. Pause it now.",
+"files": [
+"rp_eb8918a8d72b"
+]
+},
+{
+"who": "n",
+"text": "Row straight for the shore, and he wins. He runs {three point one|3.1} times as far, but he's {four|4} times as fast.",
+"files": [
+"rp_9ecf232fac62"
+]
+},
+{
+"who": "n",
+"text": "So don't run yet. Row in a small circle, near the middle.",
+"files": [
+"rp_9c6c5eeb803c"
+]
+},
+{
+"who": "n",
+"text": "If the circle's small enough, you go round faster than he can.",
+"files": [
+"rp_c1baf822cacb"
+]
+},
+{
+"who": "n",
+"text": "Keep going until he's on the opposite side. Then row for your life.",
+"files": [
+"rp_31cb3eb06f73"
+]
+},
+{
+"who": "n",
+"text": "You've got three quarters of the way left. While you do that, he can run {three|3}. And he needs {three point one|3.1}.",
+"files": [
+"rp_97b50db181ef"
+]
+},
+{
+"who": "n",
+"text": "So yes, you make it. Just.",
+"files": [
+"rp_a38cf221c6b3"
+]
+},
+{
+"who": "b",
+"text": "I only wanted to say hello.",
+"files": [
+"ibra_97e3207cbc3c"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ201",
+"slug": "round-table-201",
+"firm": "BARCLAYS",
+"title": "Round table #201",
+"voices": {
+"n": "deep",
+"g": "mafia"
+},
+"lines": [
+{
+"who": "n",
+"text": "Barclays asked this question in a real interview.",
+"files": [
+"deep_b191300fb321"
+]
+},
+{
+"who": "n",
+"text": "Two gangsters. One round table. And a big bag of gold coins.",
+"files": [
+"deep_1e968e43f431"
+]
+},
+{
+"who": "n",
+"text": "They take turns to put a coin down flat. No overlapping, and nothing hanging off the edge.",
+"files": [
+"deep_81de39bd3a93"
+]
+},
+{
+"who": "n",
+"text": "The first one who can't fit a coin on the table, loses.",
+"files": [
+"deep_c96a68b33499"
+]
+},
+{
+"who": "n",
+"text": "You're one of them. Do you go first, or second? And how do you make sure you win?",
+"files": [
+"deep_c207b5d2bf5a"
+]
+},
+{
+"who": "n",
+"text": "Pause it, and think it over.",
+"files": [
+"deep_7fa160e8d46d"
+]
+},
+{
+"who": "n",
+"text": "Go first. And put your coin in the exact middle.",
+"files": [
+"deep_e88b4ae16213"
+]
+},
+{
+"who": "n",
+"text": "Now, wherever he puts a coin, you put yours straight across from it. Same distance, other side.",
+"files": [
+"deep_c96759a925ea"
+]
+},
+{
+"who": "n",
+"text": "If there's room for his, there's always room for yours.",
+"files": [
+"deep_8c06eb2f0720"
+]
+},
+{
+"who": "n",
+"text": "So he's the one who runs out of table. Every time.",
+"files": [
+"deep_7d2872ac81e6"
+]
+},
+{
+"who": "g",
+"text": "Next time, we use a square table.",
+"files": [
+"mafia_993fff817db1"
+]
+},
+{
+"who": "n",
+"text": "Works on that too.",
+"files": [
+"deep_3564bd2fcd97"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"deep_b025d1afc6d7"
+]
+}
+]
+},
+{
+"id": "QQ9",
+"slug": "runaway-train-9",
+"firm": "JANE STREET",
+"title": "Runaway train #9",
+"voices": {
+"n": "calm",
+"v": "german"
+},
+"lines": [
+{
+"who": "n",
+"text": "Jane Street asked this question in a real interview.",
+"files": [
+"rp_a27741786252"
+]
+},
+{
+"who": "n",
+"text": "You're {three eighths|3/8} of the way across a railway bridge. And there's a train coming up behind you.",
+"files": [
+"rp_3f3f98201fc5"
+]
+},
+{
+"who": "n",
+"text": "Run back, and you just make it. Run forwards, and you just make it.",
+"files": [
+"rp_fd412da7b017"
+]
+},
+{
+"who": "n",
+"text": "So how fast is the train, compared to you?",
+"files": [
+"rp_9485a775358f"
+]
+},
+{
+"who": "n",
+"text": "Pause now, and work it out.",
+"files": [
+"rp_8ab2eed6bd69"
+]
+},
+{
+"who": "n",
+"text": "Cut the bridge into {eight|8} pieces. You're at {three|3}.",
+"files": [
+"rp_39fdf9c868f8"
+]
+},
+{
+"who": "n",
+"text": "Run back, and that's {three|3} pieces. The train gets to the bridge at the same moment.",
+"files": [
+"rp_e3f08f2b349a"
+]
+},
+{
+"who": "n",
+"text": "So run forwards instead. {Three|3} pieces later, you're at {six|6}, and the train is only just reaching the bridge.",
+"files": [
+"rp_1231ab2c545b"
+]
+},
+{
+"who": "n",
+"text": "You've got {two|2} pieces left. The train has all {eight|8}. And you both get to the end together.",
+"files": [
+"rp_39cce992b5f8"
+]
+},
+{
+"who": "n",
+"text": "{Eight|8} against {two|2}. So the train is {four|4} times as fast as you.",
+"files": [
+"rp_ac89f58307a3"
+]
+},
+{
+"who": "v",
+"text": "There is a footpath.",
+"files": [
+"german_9bc8f604b62f"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ168",
+"slug": "power-cut-168",
+"firm": "CITADEL",
+"title": "Power cut #168",
+"voices": {
+"m": "priya",
+"s": "sam",
+"j": "jack",
+"l": "frgirl"
+},
+"lines": [
+{
+"who": "m",
+"text": "Citadel asked this question in a real interview.",
+"files": [
+"priya_878b9e2c8e08"
+]
+},
+{
+"who": "m",
+"text": "The power's out, my phone's on {one percent|1%}, and there's a pizza in the gas oven. It needs exactly {forty five|45} minutes.",
+"files": [
+"priya_daaa9ad4ab77"
+]
+},
+{
+"who": "s",
+"text": "Have you got a timer?",
+"files": [
+"sam_654e3285382e"
+]
+},
+{
+"who": "m",
+"text": "I've got {two|2} candles. Each one burns for exactly an hour. But not evenly, so half a candle isn't half an hour.",
+"files": [
+"priya_69dfd7aec3d8"
+]
+},
+{
+"who": "j",
+"text": "Just guess.",
+"files": [
+"jack_5811c59dd4ea"
+]
+},
+{
+"who": "m",
+"text": "Pause the video and try it, before Jack burns my house down.",
+"files": [
+"priya_04d350a92636"
+]
+},
+{
+"who": "l",
+"text": "Light the first candle at both ends.",
+"files": [
+"frgirl_b1aafc66a0ad"
+]
+},
+{
+"who": "l",
+"text": "It'll be gone in {thirty|30} minutes, however it burns.",
+"files": [
+"frgirl_900c049c15e3"
+]
+},
+{
+"who": "s",
+"text": "And light the second one at the same time. But only at one end.",
+"files": [
+"sam_83489c41cedf"
+]
+},
+{
+"who": "l",
+"text": "Yes. Then when the first one's gone, light the other end of the second.",
+"files": [
+"frgirl_6244702817f0"
+]
+},
+{
+"who": "l",
+"text": "It had {thirty|30} minutes left. Now it's {fifteen|15}.",
+"files": [
+"frgirl_22d10aef8e91"
+]
+},
+{
+"who": "s",
+"text": "{Thirty|30} plus {fifteen|15}. That's {forty five|45}.",
+"files": [
+"sam_55139d61c5c9"
+]
+},
+{
+"who": "j",
+"text": "I would have ordered one.",
+"files": [
+"jack_7f9388dc81e2"
+]
+},
+{
+"who": "m",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"priya_a493138d9adb"
+]
+}
+]
 }
 ]
