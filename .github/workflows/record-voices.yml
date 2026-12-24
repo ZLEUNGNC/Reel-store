@@ -1,0 +1,29 @@
+# Records new voice lines whenever the list on this branch changes, and saves the clips back to the branch.
+name: Record voices
+on:
+  push:
+    branches: [reel-source]
+    paths: ['source/voices/todo*.txt']
+permissions:
+  contents: write
+concurrency: { group: record-voices, cancel-in-progress: false }
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Record
+        env:
+          FISH_API_KEY: ${{ secrets.FISH_API_KEY }}
+        run: python3 source/voices/record.py
+      - name: Save the clips
+        if: always()
+        run: |
+          git config user.name "voice recorder"
+          git config user.email "actions@users.noreply.github.com"
+          git add source/voices/fish
+          git diff --cached --quiet && exit 0
+          git commit -qm "New voice clips"
+          for i in 1 2 3; do git pull -q --rebase origin reel-source && git push -q origin HEAD:reel-source && exit 0; sleep 5; done
+          exit 1
