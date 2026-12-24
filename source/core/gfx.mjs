@@ -1,6 +1,7 @@
 // Bridges three.js scene graphs (used for geometry and transforms only) to the software renderer.
 import * as THREE from 'three';
 import fs from 'node:fs';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
@@ -18,6 +19,24 @@ function wasm() {
 let F; if (process.env.RAST === 'wasm') F = wasm(); else if (process.env.RAST === 'native') F = native(); else { try { F = native(); } catch (e) { F = wasm(); } }
 export const backend = F.kind;
 export const FL = { CAST: 1, RECV: 2, UNLIT: 4, DS: 8, BLEND: 16, ADD: 32, CUT: 64, NOFOG: 128 };
+// Fingerprints. With KEY.on, KEY.last is a hash of everything the renderer uses for a frame, so two frames with the same hash look the same.
+// With KEY.skip the drawing itself is left out. Used by render.mjs to redraw only the shots that changed, and by the dry run.
+export const KEY = { on: false, skip: false, last: '' }; const gk = [], tk = [];
+const sha = (...a) => { const h = createHash('sha1'); for (const x of a) x == null ? h.update('-') : h.update(typeof x === 'string' ? x : new Uint8Array(x.buffer, x.byteOffset, x.byteLength)); return h.digest(); };
+const ball = p => { let lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9]; for (let i = 0; i < p.length; i++) { const k = i % 3; if (p[i] < lo[k]) lo[k] = p[i]; if (p[i] > hi[k]) hi[k] = p[i]; } const c = lo.map((x, k) => (x + hi[k]) / 2); let r = 0; for (let i = 0; i < p.length; i += 3) r = Math.max(r, Math.hypot(p[i] - c[0], p[i + 1] - c[1], p[i + 2] - c[2])); return [...c, r]; };
+function print(fr, dr, n) {   // things outside both the picture and the shadow area are left out, as the renderer skips them too
+  const v3 = i => [fr[i], fr[i + 1], fr[i + 2]], dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2], eye = v3(0), R = v3(3), U = v3(6), Fw = v3(9), tan = fr[12], asp = W / H, sx = 1 / Math.hypot(1, tan * asp), sy = 1 / Math.hypot(1, tan);
+  const D = v3(13).map(x => -x); let up = Math.abs(D[1]) > .95 ? [0, 0, 1] : [0, 1, 0]; let X = [up[1] * D[2] - up[2] * D[1], up[2] * D[0] - up[0] * D[2], up[0] * D[1] - up[1] * D[0]]; const l = 1 / Math.hypot(...X); X = X.map(x => x * l); const Y = [D[1] * X[2] - D[2] * X[1], D[2] * X[0] - D[0] * X[2], D[0] * X[1] - D[1] * X[0]], sc = v3(43), sr = fr[46], sh = fr[47] > 0;
+  const h = createHash('sha1'); h.update(new Uint8Array(fr.buffer, fr.byteOffset, fr.byteLength));
+  for (let i = 0; i < n; i++) {
+    const o = i * 26, g = gk[dr[o]], f = dr[o + 1], M = o + 8, b = g.b, c = [0, 1, 2].map(k => dr[M + k] * b[0] + dr[M + k + 3] * b[1] + dr[M + k + 6] * b[2] + dr[M + k + 9]);
+    const br = b[3] * Math.max(Math.hypot(dr[M], dr[M + 1], dr[M + 2]), Math.hypot(dr[M + 3], dr[M + 4], dr[M + 5]), Math.hypot(dr[M + 6], dr[M + 7], dr[M + 8])) * 1.75 + .05;   // a bit more than the renderer's own sphere
+    const q = [c[0] - eye[0], c[1] - eye[1], c[2] - eye[2]], x = Math.abs(dot(q, R)), y = Math.abs(dot(q, U)), z = dot(q, Fw); const vis = z > -br && x * sx - z * sx * tan * asp < br && y * sy - z * sy * tan < br;
+    if (!vis) { if (!sh || !(f & FL.CAST) || f & (FL.BLEND | FL.ADD)) continue; const p = [c[0] - sc[0], c[1] - sc[1], c[2] - sc[2]]; if (Math.abs(dot(p, X)) > sr + br || Math.abs(dot(p, Y)) > sr + br) continue; }
+    h.update(g.h); h.update(dr[o + 2] >= 0 ? tk[dr[o + 2]] : '-'); h.update(new Uint8Array(dr.buffer, dr.byteOffset + (o + 1) * 4, 4)); h.update(new Uint8Array(dr.buffer, dr.byteOffset + (o + 3) * 4, 92));
+  }
+  return h.digest('hex');
+}
 let W, H, epoch = 0;
 export function init(w, h, sm = 1024) { W = w; H = h; F.init(w, h, sm); }
 // ---- colours: '#rgb' '#rrggbb' plus suffixes: ! glow, @.5 opacity, + additive
@@ -46,7 +65,7 @@ function upTex(t, time) {
   if (!t.cv) { t.cv = Tex.canvas(t.w, t.h); t.g = t.cv.getContext('2d'); }
   if (t.key) { const k = t.key(time); if (t.id >= 0 && k === t.last && !t.dirty) return t.id; t.last = k; }
   t.g.setTransform(1, 0, 0, 1, 0, 0); t.g.clearRect(0, 0, t.w, t.h); t.draw(t.g, t.w, t.h, time);
-  const d = t.cv.data(); t.id = F.tex(d, t.w, t.h, t.id); t.dirty = false; return t.id;
+  const d = t.cv.data(); t.id = F.tex(d, t.w, t.h, t.id); if (KEY.on) tk[t.id] = sha(d, t.w + 'x' + t.h); t.dirty = false; return t.id;
 }
 Tex.up = upTex;
 // ---- geometry
@@ -56,7 +75,7 @@ function regGeom(g, smooth) {
   const p = n.attributes.position.array, nt = p.length / 9; const u = n.attributes.uv ? n.attributes.uv.array : null; let c = null;
   if (n.attributes.color) { const a = n.attributes.color.array; c = new Uint8Array(nt * 3); for (let i = 0; i < nt; i++) for (let k = 0; k < 3; k++) c[i * 3 + k] = Math.round(a[i * 9 + k] * 255); }
   let uv = null; if (u) { uv = new Float32Array(u.length); for (let i = 0; i < u.length; i += 2) { uv[i] = u[i]; uv[i + 1] = 1 - u[i + 1]; } }
-  g[key] = F.geom(Float32Array.from(p), smooth ? Float32Array.from(n.attributes.normal.array) : null, uv, c, nt); if (g[key] < 0) throw new Error('too many geometries');
+  const P_ = Float32Array.from(p), N_ = smooth ? Float32Array.from(n.attributes.normal.array) : null; g[key] = F.geom(P_, N_, uv, c, nt); if (KEY.on) gk[g[key]] = { h: sha(P_, N_, uv, c), b: ball(P_) }; if (g[key] < 0) throw new Error('too many geometries');
   return g[key];
 }
 let draws = new Float32Array(26 * 20000);
@@ -84,7 +103,7 @@ export function frame(scene, cam, look, time, out) {
   const fr = new Float32Array(96); const S = (i, a) => { for (let k = 0; k < a.length; k++) fr[i + k] = a[k]; };
   S(0, cam.eye); S(3, cam.r); S(6, cam.u); S(9, cam.f); fr[12] = Math.tan(cam.fov * Math.PI / 360); const L = look;
   S(13, nrm(L.sun)); S(16, L.key); S(19, L.sky); S(22, L.ground); S(25, nrm(L.back)); S(28, L.backc); S(31, L.fog.map(x => x * x)); fr[34] = L.fogn; fr[35] = L.fogf; fr[36] = L.fogm; S(37, L.bgt); S(40, L.bgb); S(43, L.shc); fr[46] = L.shr; fr[47] = L.sh; fr[48] = L.ao; fr[49] = L.focus; fr[50] = L.range; fr[51] = L.blur; fr[52] = L.bloom; fr[53] = L.vig; fr[54] = L.exp; fr[55] = L.sat; fr[56] = L.con; S(57, L.tint); fr[60] = L.aor; fr[62] = L.bias;
-  F.frame(fr, draws, n, out); return n;
+  if (KEY.on) KEY.last = print(fr, draws, n); if (!KEY.skip) F.frame(fr, draws, n, out); return n;
 }
 function setCam(c) {   // eye, look, fov, roll -> basis
   const f = nrm([c.look[0] - c.eye[0], c.look[1] - c.eye[1], c.look[2] - c.eye[2]]); let r = nrm([-f[2], 0, f[0]]); if (Math.abs(f[1]) > .999) r = [1, 0, 0];

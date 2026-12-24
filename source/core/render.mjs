@@ -1,8 +1,9 @@
 // node core/render.mjs sheet A01[,A02..] [out.jpg]   one tile per shot
 // node core/render.mjs still A01 3.2,5.1             full-size frames
 // node core/render.mjs video A01 out.mp4             silent video (audio is added by make.py)
+// node core/render.mjs dry A01[,A02..]               runs every scene without drawing, to catch mistakes (see precheck.py)
 // node core/render.mjs cues A01                      sound cue list for the audio mix
-import { Show, scripts, timing, K, X, ROOT, W, H, FPS, LOW } from './player.mjs'; import { createCanvas, ImageData } from '@napi-rs/canvas'; import fs from 'node:fs'; import path from 'node:path'; import { spawn } from 'node:child_process'; import { pathToFileURL } from 'node:url'; const load_ = f => import(pathToFileURL(path.join(ROOT, 'reels', f)).href);
+import { Show, scripts, timing, K, X, ROOT, W, H, FPS, LOW } from './player.mjs'; import { createCanvas, ImageData } from '@napi-rs/canvas'; import fs from 'node:fs'; import path from 'node:path'; import { spawn } from 'node:child_process'; import { pathToFileURL, fileURLToPath } from 'node:url'; import { createHash } from 'node:crypto'; import { KEY, backend } from './gfx.mjs'; const load_ = f => import(pathToFileURL(path.join(ROOT, 'reels', f)).href);
 const [, , mode, ids, a3, a4] = process.argv; const SC = scripts(); const defs = {}; const load = async id => { const k = id[0]; if (!defs[k]) defs[k] = (await load_('def_' + k + '.mjs')).default; if (!defs[k][id]) throw new Error('no definition for ' + id); return new Show(id, defs[k][id], SC[id], timing(id)); };
 const TMP = process.platform === 'win32' ? path.join(ROOT, 'build', 'stills') : '/tmp/s'; const SFXN = new Set(); const buf = new Uint8ClampedArray(W * H * 4); const cv = createCanvas(W, H), g = cv.getContext('2d'); const u8 = new Uint8Array(buf.buffer);
 const ov = createCanvas(W, H), og = ov.getContext('2d');
@@ -17,7 +18,31 @@ else if (mode === 'sheet') { fs.mkdirSync(TMP, { recursive: true });
   for (let i = 0; i < n; i++) { og.setTransform(1, 0, 0, 1, 0, 0); og.globalAlpha = 1; og.clearRect(0, 0, W, H); s.frame(a + (i + .5) / fps, l8, og); lg.putImageData(new ImageData(lb, w, h), 0, 0); const x = (i % cols) * TW, y = Math.floor(i / cols) * TH; c.drawImage(lo, x, y, TW, TH); c.drawImage(ov, x, y, TW, TH); } fs.writeFileSync(a3, sh.toBuffer('image/jpeg', 86)); console.log(ids, n, 'frames'); }
 else if (mode === 'still') { const s = await load(ids); for (const t of a3.split(',')) { shot(s, +t); fs.mkdirSync(TMP, { recursive: true }); fs.writeFileSync(path.join(TMP, `${ids}_${t}.jpg`), cv.toBuffer('image/jpeg', 90)); } }
 else if (mode === 'cues') { const s = await load(ids); console.log(JSON.stringify({ id: ids, dur: s.dur, tEnd: s.tEnd, sfx: s.sfx, music: s.def.music || null, cuts: s.cuts.map(c => +c.t.toFixed(3)), whoosh: s.cuts.filter(c => /whip|crash/.test(c.cam) && !c.alt).map(c => c.t) })); }
-else if (mode === 'video') {
-  const s = await load(ids); const n = Math.round(s.dur * FPS); const [a, b] = a4 ? a4.split('-').map(x => Math.round(+x * FPS)) : [0, n]; const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', String(FPS), '-i', '-', '-an', '-c:v', 'libx264', '-preset', process.env.PRESET || 'veryfast', '-crf', process.env.CRF || '20', '-pix_fmt', 'yuv420p', '-threads', process.env.TH || '1', '-movflags', '+faststart', a3], { stdio: ['pipe', 'inherit', 'inherit'] }); const t0 = performance.now();
-  for (let i = a; i < b; i++) { shot(s, (i + .5) / FPS); const d = Buffer.from(cv.data()); if (!ff.stdin.write(d)) await new Promise(r => ff.stdin.once('drain', r)); } ff.stdin.end(); await new Promise(r => ff.on('close', r)); console.log(ids, b - a, 'frames', ((performance.now() - t0) / (b - a)).toFixed(1), 'ms/frame');
+else if (mode === 'dry') {
+  KEY.skip = true; const o = {};
+  for (const id of ids.split(',')) { let at = 0; try { X.reset(0, 0); K.resetCaches(); const s = await load(id); const ts = s.cuts.flatMap(c => [c.t + .02, c.e - .02]); for (let t = .1; t < s.dur; t += .4) ts.push(t); for (at of ts.sort((a, b) => a - b)) { shot(s, at); await new Promise(r => setImmediate(r)); } o[id] = { ok: 1, dur: s.dur, sfx: [...new Set(s.sfx.map(q => q.n))], music: s.def.music || 'quirky' }; } catch (e) { o[id] = { err: `${e.message.split('\n')[0]} (at ${at.toFixed(1)}s)` }; } }
+  console.log(JSON.stringify(o));
+} else if (mode === 'video') {
+  // Each shot is saved on its own in build/shots/ID. Next time, only shots whose picture would be different are drawn again. FRESH=1 draws everything.
+  const here = fileURLToPath(import.meta.url), ENC = ['-c:v', 'libx264', '-preset', process.env.PRESET || 'veryfast', '-crf', process.env.CRF || '20', '-pix_fmt', 'yuv420p', '-threads', process.env.TH || '1'];
+  const base = createHash('sha1').update(fs.readFileSync(path.join(path.dirname(here), 'rast.cpp'))).update(shot.toString()).update([W, H, FPS, backend, ENC, process.env.TAG || ''].join('|')).digest('hex');
+  const dir = path.join(ROOT, 'build', 'shots', ids); if (process.env.FRESH) fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true }); const old = fs.readdirSync(dir).some(f => /^[0-9a-f]{40}\.mp4$/.test(f)), file = k => path.join(dir, k + '.mp4'), t0 = performance.now();
+  const open = async () => { X.reset(0, 0); K.resetCaches(); return load(ids); };
+  const print = (s, t) => { const b = s.fx.find(f => f.n === 'bw' && t >= f.t && t < f.e); return KEY.last + createHash('sha1').update(ov.data()).digest('hex') + (b ? (t - b.t).toFixed(4) : ''); };
+  KEY.on = true; let s = await open(); const n = Math.round(s.dur * FPS), [a, b] = a4 ? a4.split('-').map(x => Math.round(+x * FPS)) : [0, n], T = i => (i + .5) / FPS;
+  const segs = []; { const st = [...s.cuts.map(c => c.t), s.tEnd]; let k = -1; for (let i = a; i < b; i++) { let j = 0; while (j < st.length && st[j] <= T(i)) j++; if (j !== k) { segs.push({ a: i, b: i + 1 }); k = j; } else segs[segs.length - 1].b = i + 1; } }
+  const rest = () => new Promise(r => setImmediate(r));   // lets finished frame buffers be freed
+  const over = (s, t) => { og.setTransform(1, 0, 0, 1, 0, 0); og.globalAlpha = 1; og.clearRect(0, 0, W, H); s.frame(t, u8, og); };
+  if (old) { KEY.skip = true; for (const q of segs) { const h = createHash('sha1').update(base); for (let i = q.a; i < q.b; i++) { over(s, T(i)); h.update(print(s, T(i))); await rest(); } q.key = h.digest('hex'); q.hit = fs.existsSync(file(q.key)); } s = await open(); }
+  let drawn = 0, dn = 0;
+  for (const q of segs) {
+    if (q.hit) { KEY.on = false; KEY.skip = true; for (let i = q.a; i < q.b; i++) { over(s, T(i)); if (i % 8 === 0) await rest(); } continue; }
+    KEY.skip = false; KEY.on = true; drawn += q.b - q.a; dn++; const h = createHash('sha1').update(base), part = path.join(dir, 'part.mp4');
+    const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', String(FPS), '-i', '-', '-an', ...ENC, part], { stdio: ['pipe', 'inherit', 'inherit'] }), end = new Promise(r => ff.on('close', r));
+    for (let i = q.a; i < q.b; i++) { shot(s, T(i)); h.update(print(s, T(i))); const d = Buffer.from(cv.data()); if (!ff.stdin.write(d)) await new Promise(r => ff.stdin.once('drain', r)); } ff.stdin.end(); if (await end) throw new Error('ffmpeg could not save a shot'); q.key = h.digest('hex'); fs.renameSync(part, file(q.key));
+  }
+  const list = path.join(dir, 'list.txt'); fs.writeFileSync(list, segs.map(q => `file '${q.key}.mp4'`).join('\n') + '\n');
+  const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-i', list, '-c', 'copy', '-movflags', '+faststart', a3], { stdio: ['ignore', 'inherit', 'inherit'] }); if (await new Promise(r => ff.on('close', r))) throw new Error('ffmpeg could not join the shots');
+  if (!a4) { const keep = new Set(segs.map(q => q.key + '.mp4')); for (const f of fs.readdirSync(dir)) if (!keep.has(f)) fs.rmSync(path.join(dir, f)); }
+  console.log(JSON.stringify({ id: ids, shots: segs.length, drawn: dn, frames: b - a, framesDrawn: drawn, s: +((performance.now() - t0) / 1000).toFixed(1) }));
 }

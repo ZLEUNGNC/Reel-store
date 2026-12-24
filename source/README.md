@@ -48,6 +48,20 @@ They come out in `finished/` with the same file names as in `ready/`. On 2 CPU c
 
 `core/make.py all` also renders about 100 older reels that aren't in `ready/`.
 
+## Two things `make.py` does by itself
+
+**Checks first.** Before drawing, it looks at every reel for missing voice clips or word timings, mistakes in a scene, and sounds or music that don't exist. A reel with a problem is named at the start and skipped, and the rest carry on. To run only the check:
+
+```
+.venv/bin/python core/precheck.py 801,703        # or: all
+```
+
+**Only redraws shots that changed.** Each finished shot is kept in `build/shots/<ID>/` at full quality. On the next `--force`, shots that would come out the same are reused and the rest are drawn. Nothing needs to be said about what changed: it works it out from everything that goes into each picture. Reused shots are the same files, not encoded again.
+
+- Changing the length of a line moves everything after it, so later shots are usually drawn again.
+- `FRESH=1` in front draws the whole reel again. Deleting `build/shots` does the same.
+- It takes roughly 15 to 25 MB a reel. It isn't in git.
+
 ## Check a change without a full render
 
 ```
