@@ -30013,9 +30013,9 @@
 },
 {
 "who": "j",
-"text": "I put 50.",
+"text": "I put down {fifty|50}.",
 "files": [
-"jack_fe6dec62a8ba"
+"jack_b020c840156f"
 ]
 },
 {

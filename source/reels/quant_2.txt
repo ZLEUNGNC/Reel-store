@@ -155,7 +155,7 @@ m: Ok, but what if everyone is perfectly logical? What do you write?
 l: It just keeps shrinking. Whatever we all say, you want to go lower.
 s: So it only stops at 0. Two thirds of 0 is 0.
 m: Yep. The answer is 0.
-j: I put 50.
+j: I put down {fifty|50}.
 m: And that's why you never play 0 in real life. There's always a Jack.
 m: And that's about it. Now lock in, and don't be a Jack. Practise at simplytk.com. Comment SimplyTK for the link.
 # QQ496 | ice-cream-war-496 | BCG | Ice cream war #496
