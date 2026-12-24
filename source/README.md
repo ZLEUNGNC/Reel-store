@@ -217,6 +217,9 @@ The second set (scripts in `reels/quant_2.txt`) has one drawing style per reel. 
 | `snow.mjs` | tiny model village (3D) | QQ127 |
 | `crayon.mjs` | child's crayon drawing | QQ423 |
 | `storybook.mjs` | watercolour picture book | QQ13 |
+| `vase3d.mjs` | the first 3D look with the Greek vase filter over it | QQ229 |
+
+**Filters** (`core/filters.mjs`) go over a finished 3D frame, under the captions. Add `post: vase(clay)` to a 3D reel to get the vase look: black, orange clay and cream, ink round every shape, cracks. It works from brightness, so pick set colours by how light they are: near white = cream, mid grey = clay, near black = black.
 
 `core/flat.mjs` is what they share: hand-drawn lines, paper and grain, seven kinds of caption, the moving view, and the SimplyTK ending in each reel's own colours. `k.L(5, 'coin')` is the moment "coin" is said in line 5, so drawings follow the voice even after a line is recorded again.
 The pauses (`gaps`) are read by `node core/render.mjs meta`. Run that before `core/voice.py build` if you change them; `make.py` does it for you.
