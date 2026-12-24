@@ -25,7 +25,7 @@ n: You're the captain. What do you offer?
 n: Try it yourself first, and put your answer in the comments.
 n: Start from the end. With two pirates left, the captain's own vote is already half. He keeps all {a hundred|100}.
 n: So with three left, the last pirate knows he's about to get nothing. {One|1} coin buys his vote.
-n: With four left, it's the third pirate who's about to get nothing. {One|1} coin buys him instead.
+n: With four left, it's pirate four who's about to get nothing. So {one|1} coin buys him instead.
 n: Back to all five. The two who'd get nothing next are the third and the fifth. {One|1} coin each.
 n: That's three votes out of five. So the captain keeps {ninety eight|98}.
 c: Lovely thing, democracy.

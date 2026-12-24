@@ -14,4 +14,4 @@ for f in sorted(glob.glob(os.path.join(R, 'reels', 'quant_*.txt'))):
             if n not in have: have.add(n); L.append({'file': n, 'voice': FISH[v], 'text': text})
 ids = {r['id'] for r in new}; S = [s for s in S if s['id'] not in ids] + new; save('reels/scripts.json', S); save('voices/lines.json', L)
 miss = [f for r in new for l in r['lines'] for f in l['files'] if not os.path.exists(os.path.join(R, 'voices', 'fish', f + '.mp3'))]
-print(len(new), 'quant reels,', len(miss), 'clips still to record'); open(os.path.join(R, 'voices', 'todo_quant.txt'), 'w').write('\n'.join(dict.fromkeys(miss)) + '\n')
+print(len(new), 'quant reels,', len(miss), 'clips still to record'); (open(os.path.join(R, 'voices', 'todo_quant.txt'), 'w').write('\n'.join(dict.fromkeys(miss)) + '\n') if miss else None)
