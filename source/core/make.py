@@ -8,7 +8,7 @@ import precheck
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R); PY = sys.executable; no = precheck.tools()
 if no: sys.exit('\n'.join(no))
 CPU = os.cpu_count() or 2
-S = {s['id']: s for s in json.load(open('reels/scripts.json', encoding='utf-8'))}; subprocess.run(['node', 'core/render.mjs', 'meta'], check=True); M = json.load(open('build/meta.json')); ids = [i for i in S if i in M] if sys.argv[1] == 'all' else sys.argv[1].split(','); OUT = os.environ.get('OUTDIR', 'finished'); os.makedirs(OUT, exist_ok=True); os.makedirs('build/tmp', exist_ok=True); W = int(os.environ.get('W') or (2 if CPU <= 4 else min(10, CPU // 2)))
+S = {s['id']: s for s in json.load(open('reels/scripts.json', encoding='utf-8'))}; subprocess.run(['node', 'core/render.mjs', 'meta'], check=True); M = json.load(open('build/meta.json')); ids = [i for i in S if i in M] if sys.argv[1] == 'all' else sys.argv[1].split(','); OUT = os.environ.get('OUTDIR', 'finished'); os.makedirs(OUT, exist_ok=True); os.makedirs('build/tmp', exist_ok=True); W = int(os.environ.get('W') or (2 if CPU <= 4 else min(16, CPU // 2)))
 def renderer():   # the native renderer must run and draw the same picture as the portable one, else use the portable one
     import numpy as np
     got = {}
