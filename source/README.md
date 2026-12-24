@@ -177,3 +177,7 @@ const pic = (w, h, bg = '#ffffff') => texq(w, h, (g, W, H) => {
 | `sfx/`, `sfx-kit/` | Recorded sound effects. The music and the other effects are made in `core/sound.py`, so there are no music files |
 
 Changing a scene, sign or piece of merch doesn't touch the voices or the timing. Changing the words in a script does, because the new line needs its own clip.
+
+## Firm logos
+
+Firm names on merch, signs, lanyards, chests and the INSIDE / INTERVIEW / OA PRACTICE labels are drawn as the real logos from `assets/logos/` (white masks, tinted at draw time). This is on by default; `LOGOS=0` turns it off. New firms: add `assets/logos/<NAME>.png` (name in capitals, letters and digits only) or an alias in `core/logos.mjs`.

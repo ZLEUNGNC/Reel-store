@@ -15,7 +15,7 @@ const ALIAS = {
   VIRTU: 'VIRTUFINANCIAL', MAVEN: 'MAVENSECURITIES',
   JANEST: 'JANESTREET', CIVIL: 'CIVILSERVICE', HUDSONRIVER: 'HUDSONRIVERTRADING', FLOW: 'FLOWTRADERS', SHAW: 'DESHAW',
 };
-const ON = !!process.env.LOGOS;
+const ON = process.env.LOGOS !== '0';   // logos on by default; LOGOS=0 turns them off
 const LOGOS = {};
 if (ON && fs.existsSync(DIR)) {
   for (const f of fs.readdirSync(DIR)) if (f.endsWith('.png')) LOGOS[f.slice(0, -4)] = await loadImage(DIR + f);
