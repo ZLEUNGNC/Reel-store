@@ -191,6 +191,12 @@ Slower reels that solve one interview question. The number is the problem's row 
 - `voices` role `calm` is the narrator: the same voice as `rp`, slower and with longer pauses.
 - Render: `core/make.py QQ204,QQ440 --force`
 
+### Rules for new scripts
+- **First line names the firm:** "Citadel asked this in a real interview." If the question has been reported at a different firm, use that firm. If it hasn't been reported anywhere, say "SIG asks puzzles like this in interviews."
+- **No countdown, no long thinking gap.** Say "Pause the video and try it yourself" and carry on after a very short pause (about 0.4 s). Word it differently in each reel: "Pause it here and have a go", "Pause now if you want to try it", "Have a go first. I'll wait."
+- **Show something during the first line.** It runs 4 to 5 seconds, so don't leave the space under the banner empty.
+- Ending: "And that's about it. Now lock in and ... at simplytk.com. Comment SimplyTK for the link." The middle changes, the website and the comment line don't.
+
 ### Drawing styles
 The second set (scripts in `reels/quant_2.txt`) has one drawing style per reel. Each style is one file in `reels/styles/`, and `reels/quant2.mjs` says which reel uses which.
 
