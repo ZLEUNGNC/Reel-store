@@ -191,6 +191,30 @@ Slower reels that solve one interview question. The number is the problem's row 
 - `voices` role `calm` is the narrator: the same voice as `rp`, slower and with longer pauses.
 - Render: `core/make.py QQ204,QQ440 --force`
 
+### Drawing styles
+The second set (scripts in `reels/quant_2.txt`) has one drawing style per reel. Each style is one file in `reels/styles/`, and `reels/quant2.mjs` says which reel uses which.
+
+| File | Look | Reel |
+|---|---|---|
+| `notebook.mjs` | blue biro in a school notebook | QQ53 |
+| `pixel.mjs` | 8-bit fantasy game | QQ424 |
+| `comic.mjs` | comic book | QQ109 |
+| `terminal.mjs` | green hacker terminal | QQ224 |
+| `papercut.mjs` | cut-out paper | QQ97 |
+| `neon.mjs` | neon signs | QQ392 |
+| `noir.mjs` | black and white detective film, only the gold in colour | QQ411 |
+| `vase.mjs` | Greek vase | QQ19 |
+| `poster.mjs` | Swiss poster, huge type | QQ82 |
+| `clay.mjs` | plasticine stop motion (3D) | QQ41 |
+| `chat.mjs` | group chat, the messages are the captions | QQ196 |
+| `news.mjs` | rolling news | QQ496 |
+| `snow.mjs` | tiny model village (3D) | QQ127 |
+| `crayon.mjs` | child's crayon drawing | QQ423 |
+| `storybook.mjs` | watercolour picture book | QQ13 |
+
+`core/flat.mjs` is what they share: hand-drawn lines, paper and grain, seven kinds of caption, the moving view, and the SimplyTK ending in each reel's own colours. `k.L(5, 'coin')` is the moment "coin" is said in line 5, so drawings follow the voice even after a line is recorded again.
+The pauses (`gaps`) are read by `node core/render.mjs meta`. Run that before `core/voice.py build` if you change them; `make.py` does it for you.
+
 ## Recording voices without a laptop
 
 `.github/workflows/record-voices.yml` runs on GitHub whenever `voices/todo*.txt` changes on this branch. It records those lines with Fish and commits the clips to `voices/fish/`. The key is the repository secret `FISH_API_KEY`; it is not in any file. If the key is replaced, update the secret too.

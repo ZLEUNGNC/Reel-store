@@ -7,7 +7,7 @@ const D = 176, S3 = .866, pos = (r, c) => [(c - r / 2) * D, r * D * S3]; const U
 export default flat({
   music: 'funk*.85', drift: .6, gaps: [[4, 5.0], [6, .25]], num: { 10: YE, 3: YE, 5: YE, 7: PK, 1: CY, 2: CY }, capt: { font: 'Retro', z: 78, c: '#ffffff', mode: 'pop', y: 1510, mw: 4, mc: 19, sh: ['rgba(255,63,164,.95)', 26, 0, 1], link: CY },
   fin: { bg: 'rgba(10,7,14,.93)', w1: '#fff', w2: CY, w3: '#a79bb8', bell: PK, glow: PK, chip: 'rgba(20,14,28,.9)', chipS: CY, chipT: '#eafcff', chipI: PK, box: '#140e1c', boxS: YE, boxT: '#fff8dc', go: PK, font: 'Retro', way: 1, rows: ['quant questions', 'OA prep', 'interview prep'] },
-  draw(k) { const { g, t, L, on, off, said, s } = k; const Qc = layer('ncore'), Qg = layer('nglow', 270, 480), Qb = layer('nblur', 270, 480); const flick = t < .9 ? (hs(floor(t * 22)) > -.1 || t > .55 ? 1 : .15) : 1; const buzz = i => hs(floor(t * 9), i) > .93 ? .55 : 1;
+  draw(k) { const { g, t, L, on, off, said, s } = k; const Qc = layer('ncore'), Qg = layer('nglow', 270, 480), Qb = layer('nblur', 270, 480); const flick = t > .1 && t < .5 && hs(floor(t * 20)) < -.35 ? .5 : 1; const buzz = i => hs(floor(t * 9), i) > .93 ? .55 : 1;
     let V; const go = L(3, 'Go'), left = 5 - (t - go - .35), cd = said(3, 'Go') && left > 0 && !said(4);
     const paint = (G, core) => { const T = (p, c, w = 13, { close, smooth = 1, a = 1 } = {}) => { if (core) { stroke(G, p, c, w, { close, smooth, a }); stroke(G, p, lite(c), w * .45, { close, smooth, a }); } else stroke(G, p, c, w * 1.7, { close, smooth, a }); }; const X = (q, x, y, z, c, o = {}) => { if (core) { text(G, q, x, y, z, lite(c), { font: 'Retro', ...o }); } else text(G, q, x, y, z, c, { font: 'Retro', sc: c, sw: 12, ...o }); };
       // the sign
