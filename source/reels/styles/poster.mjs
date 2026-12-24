@@ -1,6 +1,6 @@
 // 82 · hot rail · Swiss poster: huge type, three colours, hard edges
 import { flat, W, H, N, cl, lerp, eio, eo, ei, back, sin, cos, PI, TAU, stroke, fill, dot, box, text, row, board, small, floor, abs, ring, arc3 } from '../../core/flat.mjs';
-const R = '#e8261c', K_ = '#111111', P = '#f4f1ea', Y = '#ffc400'; const X = (g, s, x, y, z, c, o = {}) => text(g, s, x, y, z, c, { font: 'InterX', sp: -z * .045, ...o });
+const R = '#e8261c', K_ = '#111111', P = '#f4f1ea', Y = '#ffc400'; export const X = (g, s, x, y, z, c, o = {}) => text(g, s, x, y, z, c, { font: 'InterX', sp: -z * .045, ...o });
 const bus = (g, x, y, w, c = R) => { const h = w * .4; box(g, x - w / 2, y - h, w, h * .9, w * .03, c); for (let r = 0; r < 2; r++) for (let i = 0; i < 6; i++) box(g, x - w / 2 + w * (.04 + i * .155), y - h + h * (.09 + r * .4), w * .13, h * .22, 4, P); [-.3, .28].forEach(q => { dot(g, x + q * w, y - h * .07, h * .13, K_); dot(g, x + q * w, y - h * .07, h * .05, P); }); };
 const hump = (x0, x1, y, h, n = 40) => N(n + 1, i => { const u = i / n * 2 - 1; return [lerp(x0, x1, i / n), y - h * (1 - u * u)]; });
 const rail = (g, p, c, w = 26) => { stroke(g, p, c, w, { cap: 'butt' }); };
