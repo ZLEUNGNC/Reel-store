@@ -2,9 +2,9 @@
 // Masks live in assets/logos/<KEY>.png (white artwork, alpha = ink) and are printed in the
 // lettering colour of whatever they sit on, so they behave like the firm names they replace.
 import { loadImage, createCanvas } from '@napi-rs/canvas';
-import fs from 'node:fs';
+import fs from 'node:fs'; import { fileURLToPath } from 'node:url';
 
-const DIR = new URL('../assets/logos/', import.meta.url).pathname;
+const DIR = fileURLToPath(new URL('../assets/logos/', import.meta.url));
 export const norm = t => String(t || '').replace(/[^A-Z0-9]/gi, '').toUpperCase();
 const ALIAS = {
   IMC: 'IMCTRADING', SUSQUEHANNA: 'SIG', SIGSUSQUEHANNA: 'SIG', HRT: 'HUDSONRIVERTRADING', GOLDMAN: 'GOLDMANSACHS',
