@@ -1,0 +1,378 @@
+[
+{
+"who": "jack",
+"text": "On the *first* day of Christmas, J.P. *Morgan* sent to me"
+},
+{
+"who": "jack",
+"text": "An email from *no reply.*"
+},
+{
+"who": "liz",
+"text": "On the *second* day of Christmas, *Goldman Sachs* just sent to me"
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*"
+},
+{
+"who": "jack",
+"text": "And an email from *no reply.*"
+},
+{
+"who": "sam",
+"text": "On the *third* day of Christmas, *McKinsey* sent to me"
+},
+{
+"who": "sam",
+"text": "Three *broken* links!"
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*"
+},
+{
+"who": "jack",
+"text": "And an email from *no reply.*"
+},
+{
+"who": "priya",
+"text": "On the *fourth* day of Christmas, *Deloitte* just sent to me"
+},
+{
+"who": "priya",
+"text": "Four *cover* letters!"
+},
+{
+"who": "sam",
+"text": "Three *broken* links!"
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*"
+},
+{
+"who": "jack",
+"text": "And an email from *no reply.*"
+},
+{
+"who": "frwoman",
+"text": "On the *fifth* day of Christmas, then *Barclays* sent to me"
+},
+{
+"who": "*",
+"text": "*Five!* *Super-* *days!*"
+},
+{
+"who": "priya",
+"text": "Four *cover* letters!"
+},
+{
+"who": "sam",
+"text": "Three *broken* links!"
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*"
+},
+{
+"who": "jack",
+"text": "And an email from *no reply.*"
+},
+{
+"who": "grandpa",
+"text": "On the *sixth* day of Christmas, *Jane Street* just sent to me"
+},
+{
+"who": "grandpa",
+"text": "Six *weeks* a-waiting!"
+},
+{
+"who": "*",
+"text": "*Five!* *Super-* *days!*"
+},
+{
+"who": "priya",
+"text": "Four *cover* letters!"
+},
+{
+"who": "sam",
+"text": "Three *broken* links!"
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*"
+},
+{
+"who": "jack",
+"text": "And an email from *no reply.*"
+},
+{
+"who": "funny",
+"text": "On the *seventh* day of Christmas, *Citadel* just sent to me"
+},
+{
+"who": "funny",
+"text": "Seven *Zooms* a-freezing!"
+},
+{
+"who": "grandpa",
+"text": "Six *weeks* a-waiting!"
+},
+{
+"who": "*",
+"text": "*Five!* *Super-* *days!*"
+},
+{
+"who": "priya",
+"text": "Four *cover* letters!"
+},
+{
+"who": "sam",
+"text": "Three *broken* links!"
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*"
+},
+{
+"who": "jack",
+"text": "And an email from *no reply.*"
+},
+{
+"who": "scot",
+"text": "On the *eighth* day of Christmas, *Optiver* just sent to me"
+},
+{
+"who": "scot",
+"text": "Eight *minutes* ticking!"
+},
+{
+"who": "funny",
+"text": "Seven *Zooms* a-freezing!"
+},
+{
+"who": "grandpa",
+"text": "Six *weeks* a-waiting!"
+},
+{
+"who": "*",
+"text": "*Five!* *Super-* *days!*"
+},
+{
+"who": "priya",
+"text": "Four *cover* letters!"
+},
+{
+"who": "sam",
+"text": "Three *broken* links!"
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*"
+},
+{
+"who": "jack",
+"text": "And an email from *no reply.*"
+},
+{
+"who": "cock",
+"text": "On the *ninth* day of Christmas, *Morgan Stanley* sent to me"
+},
+{
+"who": "cock",
+"text": "Nine hours of *Workday!*"
+},
+{
+"who": "scot",
+"text": "Eight *minutes* ticking!"
+},
+{
+"who": "funny",
+"text": "Seven *Zooms* a-freezing!"
+},
+{
+"who": "grandpa",
+"text": "Six *weeks* a-waiting!"
+},
+{
+"who": "*",
+"text": "*Five!* *Super-* *days!*"
+},
+{
+"who": "priya",
+"text": "Four *cover* letters!"
+},
+{
+"who": "sam",
+"text": "Three *broken* links!"
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*"
+},
+{
+"who": "jack",
+"text": "And an email from *no reply.*"
+},
+{
+"who": "mafia",
+"text": "On the *tenth* day of Christmas, *UBS* just sent to me"
+},
+{
+"who": "mafia",
+"text": "Ten *passwords* failing!"
+},
+{
+"who": "cock",
+"text": "Nine hours of *Workday!*"
+},
+{
+"who": "scot",
+"text": "Eight *minutes* ticking!"
+},
+{
+"who": "funny",
+"text": "Seven *Zooms* a-freezing!"
+},
+{
+"who": "grandpa",
+"text": "Six *weeks* a-waiting!"
+},
+{
+"who": "*",
+"text": "*Five!* *Super-* *days!*"
+},
+{
+"who": "priya",
+"text": "Four *cover* letters!"
+},
+{
+"who": "sam",
+"text": "Three *broken* links!"
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*"
+},
+{
+"who": "jack",
+"text": "And an email from *no reply.*"
+},
+{
+"who": "german",
+"text": "On the *eleventh* day of Christmas, *BlackRock* just sent to me"
+},
+{
+"who": "german",
+"text": "Eleven *tabs* all crashing!"
+},
+{
+"who": "mafia",
+"text": "Ten *passwords* failing!"
+},
+{
+"who": "cock",
+"text": "Nine hours of *Workday!*"
+},
+{
+"who": "scot",
+"text": "Eight *minutes* ticking!"
+},
+{
+"who": "funny",
+"text": "Seven *Zooms* a-freezing!"
+},
+{
+"who": "grandpa",
+"text": "Six *weeks* a-waiting!"
+},
+{
+"who": "*",
+"text": "*Five!* *Super-* *days!*"
+},
+{
+"who": "priya",
+"text": "Four *cover* letters!"
+},
+{
+"who": "sam",
+"text": "Three *broken* links!"
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*"
+},
+{
+"who": "jack",
+"text": "And an email from *no reply.*"
+},
+{
+"who": "pro",
+"text": "On the *twelfth* day of Christmas, *everyone* just sent to me"
+},
+{
+"who": "pro",
+"text": "Twelve friends on *LinkedIn!*"
+},
+{
+"who": "german",
+"text": "Eleven *tabs* all crashing!"
+},
+{
+"who": "mafia",
+"text": "Ten *passwords* failing!"
+},
+{
+"who": "cock",
+"text": "Nine hours of *Workday!*"
+},
+{
+"who": "scot",
+"text": "Eight *minutes* ticking!"
+},
+{
+"who": "funny",
+"text": "Seven *Zooms* a-freezing!"
+},
+{
+"who": "grandpa",
+"text": "Six *weeks* a-waiting!"
+},
+{
+"who": "*",
+"text": "*Five!* *Super-* *days!*"
+},
+{
+"who": "priya",
+"text": "Four *cover* letters!"
+},
+{
+"who": "sam",
+"text": "Three *broken* links!"
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*"
+},
+{
+"who": "*",
+"text": "And an email from *no reply.*"
+},
+{
+"who": "jack",
+"text": "That's {three hundred and sixty four|*364*} presents."
+},
+{
+"who": "jack",
+"text": "And not one *offer*."
+},
+{
+"who": "n",
+"text": "*SimplyTK* has the tests, the HireVues, and a tracker for all *twelve*."
+},
+{
+"who": "n",
+"text": "OA prep. HireVue prep. Application tracker. Have a better new year on simplytk.com. Comment *SimplyTK* below for the link."
+}
+]

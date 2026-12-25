@@ -1,4 +1,5 @@
 // Christmas reels
+import song333 from './song333.mjs';
 import { U, PR, randSpec, chalk, STK, card, txt, OUT, YEL, wpos, scrn, lab, live, stall, barrel, crate, candle, hill, lamp, bunting, tomb, house, pillar, bridge, flag, held, GP, mob, vis, stkLogo, stkPoster, headOn, critter, scatter, G, B, R, C, S, T, Q, D, poly, sign, texq, block, N, sin, cos, abs, PI, TAU, cl, lerp, eio, eo, ei, back, bounce, rng, shade, mix, tube, rod, setRod, bake, noise, wedge, lathe, fuse, THREE, fit, wrap, rr } from '../core/base2.mjs';
 
 // ---- things that turn up at Christmas
@@ -1368,4 +1369,5 @@ D3[332] = {
 .@soup ins sp p18 d.95 crash | - | #splash ; #sad
 `.replace('#cluck', '#quack'),
 };
+D3[333] = song333;   // the twelve days, sung all the way through
 export default D3;

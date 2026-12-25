@@ -1,6 +1,6 @@
 // node core/render.mjs sheet A01[,A02..] [out.jpg]   one tile per shot
 // node core/render.mjs still A01 3.2,5.1             full-size frames
-// node core/render.mjs video A01 out.mp4             silent video (audio is added by make.py)
+// node core/render.mjs video A01 out.mp4 [3/16]      silent video (audio is added by make.py), or only the 3rd of 16 pieces of it
 // node core/render.mjs dry A01[,A02..]               runs every scene without drawing, to catch mistakes (see precheck.py)
 // node core/render.mjs cues A01                      sound cue list for the audio mix
 import { Show, scripts, timing, K, X, ROOT, W, H, FPS, LOW } from './player.mjs'; import { createCanvas, ImageData } from '@napi-rs/canvas'; import fs from 'node:fs'; import path from 'node:path'; import { spawn } from 'node:child_process'; import { pathToFileURL, fileURLToPath } from 'node:url'; import { createHash } from 'node:crypto'; import { KEY, backend } from './gfx.mjs'; const load_ = f => import(pathToFileURL(path.join(ROOT, 'reels', f)).href);
@@ -24,25 +24,29 @@ else if (mode === 'dry') {
   console.log(JSON.stringify(o));
 } else if (mode === 'video') {
   // Each shot is saved on its own in build/shots/ID. Next time, only shots whose picture would be different are drawn again. FRESH=1 draws everything.
-  const here = fileURLToPath(import.meta.url), ENC = ['-c:v', 'libx264', '-preset', process.env.PRESET || 'veryfast', '-crf', process.env.CRF || '20', '-pix_fmt', 'yuv420p', '-threads', process.env.TH || '1'];
+  const here = fileURLToPath(import.meta.url), ENC = ['-c:v', 'libx264', '-preset', process.env.PRESET || 'medium', '-crf', process.env.CRF || '18', '-pix_fmt', 'yuv420p', '-threads', process.env.TH || '1'];
   const base = createHash('sha1').update(fs.readFileSync(path.join(path.dirname(here), 'rast.cpp'))).update(shot.toString()).update([W, H, FPS, backend, ENC, process.env.TAG || ''].join('|')).digest('hex');
   const dir = path.join(ROOT, 'build', 'shots', ids); if (process.env.FRESH) fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true }); const old = fs.readdirSync(dir).some(f => /^[0-9a-f]{40}\.mp4$/.test(f)), file = k => path.join(dir, k + '.mp4'), t0 = performance.now();
   const open = async () => { X.reset(0, 0); K.resetCaches(); return load(ids); };
   const print = (s, t) => { const b = s.fx.find(f => f.n === 'bw' && t >= f.t && t < f.e); return KEY.last + createHash('sha1').update(ov.data()).digest('hex') + (b ? (t - b.t).toFixed(4) : ''); };
-  KEY.on = true; let s = await open(); const n = Math.round(s.dur * FPS), [a, b] = a4 ? a4.split('-').map(x => Math.round(+x * FPS)) : [0, n], T = i => (i + .5) / FPS;
-  const segs = []; { const st = [...s.cuts.map(c => c.t), s.tEnd]; let k = -1; for (let i = a; i < b; i++) { let j = 0; while (j < st.length && st[j] <= T(i)) j++; if (j !== k) { segs.push({ a: i, b: i + 1 }); k = j; } else segs[segs.length - 1].b = i + 1; } }
+  KEY.on = true; let s = await open(); const n = Math.round(s.dur * FPS), [pk, pn] = /^\d+\/\d+$/.test(a4 || '') ? a4.split('/').map(Number) : [0, 0], T = i => (i + .5) / FPS;
+  let segs = []; { const st = [...s.cuts.map(c => c.t), s.tEnd]; let k = -1; for (let i = 0; i < n; i++) { let j = 0; while (j < st.length && st[j] <= T(i)) j++; if (j !== k) { segs.push({ a: i, b: i + 1 }); k = j; } else segs[segs.length - 1].b = i + 1; } }
+  // one piece of the reel: the same number of frames each, moved to the nearest cut when there is one within a second. Every process works out the same pieces
+  let a = 0, b = n; if (pn) { const at = [0]; for (let j = 1; j < pn; j++) { const x = j * n / pn, c = segs.map(q => q.a).reduce((m, y) => Math.abs(y - x) < Math.abs(m - x) ? y : m, 1e9); at.push(Math.max(at[j - 1], Math.abs(c - x) <= Math.min(30, n / pn / 3) ? c : Math.round(x))); } at.push(n); a = at[pk - 1]; b = at[pk]; segs = segs.filter(q => q.b > a && q.a < b).map(q => ({ a: Math.max(q.a, a), b: Math.min(q.b, b) })); }
+  else if (a4) { [a, b] = a4.split('-').map(x => Math.round(+x * FPS)); segs = segs.filter(q => q.b > a && q.a < b).map(q => ({ a: Math.max(q.a, a), b: Math.min(q.b, b) })); }
+  const tag = a4 ? '_' + a4.replace(/\W/g, '_') : '', lead = () => { if (!a) return; KEY.skip = true; for (let i = Math.max(0, a - 45); i < a; i++) over(s, T(i)); };   // a second and a half of run-up, so a piece starts exactly as it would in one go
   const rest = () => new Promise(r => setImmediate(r));   // lets finished frame buffers be freed
   const over = (s, t) => { og.setTransform(1, 0, 0, 1, 0, 0); og.globalAlpha = 1; og.clearRect(0, 0, W, H); s.frame(t, u8, og); };
-  if (old) { KEY.skip = true; for (const q of segs) { const h = createHash('sha1').update(base); for (let i = q.a; i < q.b; i++) { over(s, T(i)); h.update(print(s, T(i))); await rest(); } q.key = h.digest('hex'); q.hit = fs.existsSync(file(q.key)); } s = await open(); }
-  let drawn = 0, dn = 0;
+  if (old) { lead(); KEY.skip = true; for (const q of segs) { const h = createHash('sha1').update(base); for (let i = q.a; i < q.b; i++) { over(s, T(i)); h.update(print(s, T(i))); await rest(); } q.key = h.digest('hex'); q.hit = fs.existsSync(file(q.key)); } s = await open(); }
+  lead(); let drawn = 0, dn = 0;
   for (const q of segs) {
     if (q.hit) { KEY.on = false; KEY.skip = true; for (let i = q.a; i < q.b; i++) { over(s, T(i)); if (i % 8 === 0) await rest(); } continue; }
-    KEY.skip = false; KEY.on = true; drawn += q.b - q.a; dn++; const h = createHash('sha1').update(base), part = path.join(dir, 'part.mp4');
+    KEY.skip = false; KEY.on = true; drawn += q.b - q.a; dn++; const h = createHash('sha1').update(base), part = path.join(dir, `part${tag}.mp4`);
     const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', String(FPS), '-i', '-', '-an', ...ENC, part], { stdio: ['pipe', 'inherit', 'inherit'] }), end = new Promise(r => ff.on('close', r));
     for (let i = q.a; i < q.b; i++) { shot(s, T(i)); h.update(print(s, T(i))); const d = Buffer.from(cv.data()); if (!ff.stdin.write(d)) await new Promise(r => ff.stdin.once('drain', r)); } ff.stdin.end(); if (await end) throw new Error('ffmpeg could not save a shot'); q.key = h.digest('hex'); fs.renameSync(part, file(q.key));
   }
-  const list = path.join(dir, 'list.txt'); fs.writeFileSync(list, segs.map(q => `file '${q.key}.mp4'`).join('\n') + '\n');
+  const list = path.join(dir, `list${tag}.txt`); fs.writeFileSync(list, segs.map(q => `file '${q.key}.mp4'`).join('\n') + '\n');
   const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-i', list, '-c', 'copy', '-movflags', '+faststart', a3], { stdio: ['ignore', 'inherit', 'inherit'] }); if (await new Promise(r => ff.on('close', r))) throw new Error('ffmpeg could not join the shots');
   if (!a4) { const keep = new Set(segs.map(q => q.key + '.mp4')); for (const f of fs.readdirSync(dir)) if (!keep.has(f)) fs.rmSync(path.join(dir, f)); }
-  console.log(JSON.stringify({ id: ids, shots: segs.length, drawn: dn, frames: b - a, framesDrawn: drawn, s: +((performance.now() - t0) / 1000).toFixed(1) }));
+  console.log(JSON.stringify({ id: ids, keys: segs.map(q => q.key), shots: segs.length, drawn: dn, frames: b - a, framesDrawn: drawn, s: +((performance.now() - t0) / 1000).toFixed(1) }));
 }
