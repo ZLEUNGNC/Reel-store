@@ -18,7 +18,7 @@ def renderer():   # the native renderer must run and draw the same picture as th
         got[k] = np.fromfile(p, np.uint8).astype(int) if r.returncode == 0 and os.path.exists(p) else None
     ok = got['native'] is not None and (got['wasm'] is None or abs(got['native'] - got['wasm']).mean() < .5); return 'native' if ok else 'wasm'
 def missing(i): return sum(not any(os.path.exists(p) for p in (f'voices/fish/{f}.mp3', f'../voices/out/{f}.mp3')) for l in S[i]['lines'] for f in l['files'])
-BUSY = threading.BoundedSemaphore(W); PIECE = [60.0]
+BUSY = threading.BoundedSemaphore(W); PIECE = [60.0]; LIMIT = 95e6
 def run(cmd, **k):   # never more than W programs at once, however many reels are open
     with BUSY: return subprocess.run(cmd, check=True, capture_output=True, **k)
 def draw(i, out):    # the picture: drawn in pieces side by side, then joined
@@ -44,6 +44,9 @@ def one(i):
             a = run([PY, 'core/sound.py', 'mix', i, f'build/tmp/{i}.json', wav], text=True).stdout.strip()
         if '--sound' not in sys.argv or not os.path.exists(f'build/tmp/{i}.v.mp4'): a = draw(i, f'build/tmp/{i}.v.mp4') + a
         run(['ffmpeg', '-v', 'error', '-y', '-i', f'build/tmp/{i}.v.mp4', '-i', wav, '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-shortest', '-movflags', '+faststart', '-metadata', f"title={S[i]['title'].replace('*', '')}", out + '.part.mp4']); os.replace(out + '.part.mp4', out)
+        if os.path.getsize(out) > LIMIT:   # GitHub takes files up to 100 MB. A long reel is saved again in two slow passes that use all of that
+            d = json.load(open(f'build/timing/{i}.json'))['dur']; two = ['ffmpeg', '-v', 'error', '-y', '-i', out, '-c:v', 'libx264', '-preset', 'slow', '-b:v', str(int(LIMIT * 8 / d - 270e3)), '-pix_fmt', 'yuv420p', '-passlogfile', f'build/tmp/{i}']
+            run([*two, '-pass', '1', '-an', '-f', 'null', os.devnull]); run([*two, '-pass', '2', '-c:a', 'copy', '-movflags', '+faststart', '-map_metadata', '0', out + '.part.mp4']); os.replace(out + '.part.mp4', out)
         if not os.environ.get('KEEP'): os.remove(f'build/tmp/{i}.v.mp4')   # KEEP=1 then --sound --force remixes the sound without drawing again
         return i, f'{a} {os.path.getsize(out) / 1e6:.1f}MB {time.time() - t:.0f}s'
     except subprocess.CalledProcessError as e: return i, 'FAILED ' + ((e.stderr or b'') if isinstance(e.stderr, (bytes, type(None))) else e.stderr.encode()).decode(errors='replace')[-600:]
