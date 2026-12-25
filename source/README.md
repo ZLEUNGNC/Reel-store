@@ -50,7 +50,16 @@ They come out in `finished/` with the same file names as in `ready/`. Every reel
 
 ## Leave it running (Windows)
 
-`queue.txt` is a list of reel numbers. The PowerShell loop that watches it pulls this branch every 20 seconds and renders whatever is new. `333#2` means render 333 again. `END` stops the loop.
+`queue.txt` is a list of reel numbers. `watch.ps1` pulls this branch every 20 seconds and renders whatever is new. Paste this into PowerShell to start it:
+
+```
+cd C:\Users\sleun\reel-factory; git stash -q; git pull -q --ff-only; powershell -ExecutionPolicy Bypass -File source\watch.ps1
+```
+
+- `QQ35` means draw it. `QQ35#2`, then `QQ35#3`, means draw it again. `END` stops the loop once everything is drawn.
+- It uses 16 pieces at a time, draws up to 20 reels in one go, and keeps the laptop awake while the window is open.
+- It remembers what it has drawn in `build/tmp/done.txt`, so stopping and starting it again doesn't redraw anything.
+- Everything it prints is also saved in `finished/_log.txt`.
 
 ## Three things `make.py` does by itself
 
