@@ -10,8 +10,8 @@ if '--loop' in sys.argv:
 from faster_whisper import WhisperModel
 m = WhisperModel('base.en', device='cpu', compute_type='int8', cpu_threads=min(8, os.cpu_count() or 2))
 for f in sys.argv[1:]:
-    i = os.path.basename(f).split('-')[0]; U = json.load(open(f'{R}/build/timing/{i}.json'))['u']; d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout); ims = []
-    for u in U: r = raw('-ss', f"{min(d - .2, (u['s'] + u['e']) / 2):.2f}", '-i', f, '-frames:v', '1', '-vf', 'scale=216:384', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'); ims.append(Image.frombytes('RGB', (216, 384), r))
+    i = os.path.basename(f).split('-')[0]; T = json.load(open(f'{R}/build/timing/{i}.json')); U = T['u']; d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout); ims = []
+    for u in U: r = raw('-ss', f"{min(d - .2, d - T['dur'] + (u['s'] + u['e']) / 2 if u is U[-1] or u is U[-2] else d / T['dur'] * (u['s'] + u['e']) / 2):.2f}", '-i', f, '-frames:v', '1', '-vf', 'scale=216:384', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'); ims.append(Image.frombytes('RGB', (216, 384), r))
     c = 9; o = Image.new('RGB', (216 * c, 384 * -(-len(ims) // c))); [o.paste(x, (216 * (k % c), 384 * (k // c))) for k, x in enumerate(ims)]; o.save(f'{R}/build/tmp/look-{i}.jpg', quality=88)
     l = subprocess.run(['ffmpeg', '-nostats', '-i', f, '-af', 'loudnorm=print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr; l = json.loads(l[l.rindex('{'):]); a = np.frombuffer(raw('-sseof', '-19', '-i', f, '-ar', '16000', '-ac', '1', '-f', 'f32le', '-'), np.float32)
     s, _ = m.transcribe(a, beam_size=1); print(i, round(d, 1), 's', l['input_i'], 'LUFS |', ' '.join(x.text.strip() for x in s), flush=True)
