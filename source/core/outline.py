@@ -1,0 +1,4 @@
+"""python core/outline.py mask.png assets/pause/334.png   turns the white silhouette from outline.mjs into the red outline"""
+import sys, numpy as np; from PIL import Image; from scipy.ndimage import distance_transform_edt as edt, gaussian_filter as gf, binary_fill_holes, binary_closing, label
+m=np.array(Image.open(sys.argv[1]).convert('L'))>128; m=binary_closing(m,iterations=5); m=binary_fill_holes(m); m=gf(m.astype(float),4)>.5; L,n=label(m); sz=np.bincount(L.ravel()); sz[0]=0; m=L==sz.argmax()
+d=np.where(m,edt(m)-.5,-(edt(~m)-.5)); band=lambda w: np.clip(w/2-np.abs(d)+.5,0,1); a1,a2=band(21),band(11); rgb=np.stack([np.full(m.shape,255.),255-a2*212,255-a2*212],-1); out=np.dstack([rgb,a1*255]).clip(0,255).astype(np.uint8); Image.fromarray(out,'RGBA').save(sys.argv[2],optimize=False); ys,xs=np.where(m); print('silhouette',xs.min(),xs.max(),ys.min(),ys.max())

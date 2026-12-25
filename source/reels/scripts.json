@@ -36271,5 +36271,23 @@
 ]
 }
 ]
+},
+{
+"id": "334",
+"slug": "only-1-percent-can-pause",
+"firm": "",
+"title": "ONLY 1% CAN PAUSE AT THE RIGHT TIME",
+"voices": {
+"n": "rp"
+},
+"lines": [
+{
+"who": "n",
+"text": "",
+"files": [
+"s333_t1_jack"
+]
+}
+]
 }
 ]
