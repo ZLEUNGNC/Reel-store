@@ -199,6 +199,8 @@ Firm names on merch, signs, lanyards, chests and the INSIDE / INTERVIEW / OA PRA
 
 ## Quant question reels (QQ...)
 
+**The 500 questions are in `reels/questions_500.tsv`** (tab separated, one row each). Row 204 is reel QQ204. The `used` column is not kept up to date: a question has been done if its QQ number is in `reels/scripts.json`. Work out the answer again before using one (`reels/quant_check.py`).
+
 Slower reels that solve one interview question. The number is the problem's row in ZL's sheet of 500, so QQ204 is problem 204. **3D only** (ZL, 25 Dec).
 
 ### The eleven formats
