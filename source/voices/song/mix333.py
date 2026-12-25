@@ -7,7 +7,7 @@ raw=json.load(open(f'{T}/333_raw.json')); LEAD=np.load(f'{T}/lead.npy').astype(f
 import make333_clock as K; from band333 import build
 W=build(K.tm,K.POS,K.END) if 'noband' not in sys.argv else {k:f'{T}/{k}.wav' for k in ('lo','me','hi','pe')}
 from sound import fx, loudest, LV
-END=K.tm(K.END); n=int((END+17)*SR); fit=lambda x: np.pad(x,((0,0),(0,max(0,n-x.shape[1]))))[:,:n]
+END=K.tm(K.END); n=int((END+24)*SR); fit=lambda x: np.pad(x,((0,0),(0,max(0,n-x.shape[1]))))[:,:n]
 LEAD,CH=fit(LEAD),fit(CH); SEND=fit(SEND[None])[0]; B={}
 for k in W: x,_=sf.read(W[k]); B[k]=fit(x.T)
 met=pl.Meter(SR); lu=lambda x: met.integrated_loudness(x.T)
