@@ -21528,5 +21528,65 @@
 "file": "funny_63567c52cfde",
 "voice": "ebcba4f5ad5c41008c214302a512f005",
 "text": "Dad opens his first. He's got socks."
+},
+{
+"file": "songt1_jack",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "[singing] And an email from no reply."
+},
+{
+"file": "songt2_jack",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "[singing slowly like a Christmas carol, holding every note] And an email from no reply."
+},
+{
+"file": "songt3_jack",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "[singing] On the first day of Christmas, J P Morgan sent to me,"
+},
+{
+"file": "songt4_jack",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "♪ On the first day of Christmas, J P Morgan sent to me ♪"
+},
+{
+"file": "songt1_liz",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "[singing] Two high er views!"
+},
+{
+"file": "songt2_liz",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "[singing slowly like a Christmas carol, holding every note] Five super days!"
+},
+{
+"file": "songt3_liz",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "[singing like an opera star, very long notes] Five super days!"
+},
+{
+"file": "songt3_rp",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "[singing] On the first day of Christmas, J P Morgan sent to me,"
+},
+{
+"file": "songt5_rp",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "[singing slowly like a Christmas carol, holding every note] On the first day of Christmas, J P Morgan sent to me,"
+},
+{
+"file": "songt1_cock",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "[singing] Nine hours of Workday!"
+},
+{
+"file": "songt1_scot",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "[singing] Eight minutes ticking!"
+},
+{
+"file": "songt1_priya",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "[singing] Four cover letters!"
 }
 ]
