@@ -1,9 +1,10 @@
 // Reel 334: "Only 1% can pause at the right time". A loop of exactly 100 frames with one winning frame in it, so 1% is true.
-// He rolls through the office on a chair. On frame WIN he fills the outline and the discount code shows. The outline is made from that frame by core/outline.mjs.
+// He rolls through the office on a chair. On frame WIN he fills the outline and the offer shows: DM us a screenshot. The outline is made from that frame by core/outline.mjs.
 import { U, PR, card, OUT, YEL, G, B, R, C, S, T, Q, sign, texq, block, N, sin, cos, abs, PI, TAU, cl, lerp, rng, shade, rod, fuse, rr, stkLogo } from '../core/base2.mjs';
 import { loadImage, createCanvas } from '@napi-rs/canvas'; import fs from 'node:fs'; import { fileURLToPath } from 'node:url';
 const OL = fileURLToPath(new URL('../assets/pause/334.png', import.meta.url)), IMG = fs.existsSync(OL) ? await loadImage(OL) : null;
-export const LOOP = 100, WIN = 62, CODE = 'TOP1', OFF = '20% OFF';
+const PR_ = fileURLToPath(new URL('../assets/pause/pray.png', import.meta.url)), PRAY = fs.existsSync(PR_) ? await loadImage(PR_) : null;   // Noto Emoji, free to use
+export const LOOP = 100, WIN = 62;
 const P_ = u => { const k = u < -22 ? -22 + (u + 22) * .82 : u; return [-.47 - .083 * k, .95 + .315 * k]; };   // where he is, u frames before or after the winning one
 let green = null; const tint = () => { if (!green && IMG) { green = createCanvas(IMG.width, IMG.height); const g = green.getContext('2d'); g.drawImage(IMG, 0, 0); g.globalCompositeOperation = 'source-in'; g.fillStyle = '#22c55e'; g.fillRect(0, 0, IMG.width, IMG.height); } return green; };
 
@@ -42,7 +43,7 @@ export default {
     // the title, one line lit up
     g.font = '104px Lilita'; const a = g.measureText('ONLY ').width, b = g.measureText('1%').width, c = g.measureText(' CAN PAUSE').width, x0 = 540 - (a + b + c) / 2; txt('ONLY ', x0, 262, 104, '#ffffff', { al: 'left' }); txt(' CAN PAUSE', x0 + a + b, 262, 104, '#ffffff', { al: 'left' }); txt('1%', x0 + a, 262, 104, YEL, { al: 'left' }); txt('AT THE RIGHT TIME', 540, 378, 104);
     if (win) {
-      txt('YOU DID IT!', 540, 520, 150, YEL); g.save(); g.translate(780, 905); g.rotate(.03); card(g, -225, -240, 450, 480, { r: 40, bg: '#ffffff', bc: OUT, bw: 9, sh: 16, sc: OUT }); txt('YOUR CODE', 0, -176, 54, '#5a6072', { o: 0, f: 'InterX' }); g.setLineDash([22, 14]); g.lineWidth = 8; g.strokeStyle = '#2f5bff'; rr(g, -190, -130, 380, 160, 26); g.fillStyle = '#e8eeff'; g.fill(); g.stroke(); g.setLineDash([]); txt(CODE, 0, -46, 138, '#2f5bff', { o: 0 }); txt(OFF, 0, 98, 98, '#22a34d', { o: 0 }); txt('simplytk.com', 0, 186, 50, OUT, { o: 0, f: 'Bricolage' }); g.restore();
+      txt('YOU DID IT!', 540, 520, 150, YEL); g.save(); g.translate(785, 905); g.rotate(.03); card(g, -225, -245, 450, 490, { r: 40, bg: '#ffffff', bc: OUT, bw: 9, sh: 16, sc: OUT }); txt('DM US', 0, -158, 118, '#2f5bff', { o: 0 }); txt('SCREENSHOT', 0, -54, 67, OUT, { o: 0 }); txt('FOR DISCOUNT', 0, 24, 58, OUT, { o: 0 }); if (PRAY) g.drawImage(PRAY, -72, 66, 144, 167); g.restore();
     } else if (abs(u) <= 4) { const n = abs(u), L = u < 0 ? (n === 1 ? 'SO CLOSE!' : 'ALMOST!') : (n === 1 ? 'JUST MISSED!' : 'TOO LATE!'); g.save(); g.translate(u > 0 ? 770 : 740, 880); g.rotate(-.05); txt(L, 0, 0, u > 0 && n === 1 ? 82 : 108, u < 0 ? '#ffffff' : '#ff6b6b'); txt(`${n} frame${n > 1 ? 's' : ''} off`, 0, 96, 66, '#ffffff'); g.restore(); }
   },
 };
