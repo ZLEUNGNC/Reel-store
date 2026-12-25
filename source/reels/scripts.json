@@ -31274,5 +31274,3282 @@
 ]
 }
 ]
+},
+{
+"id": "302",
+"slug": "a-completely-normal-christmas",
+"firm": "Jane Street",
+"title": "A COMPLETELY\\nNORMAL CHRISTMAS",
+"voices": {
+"n": "funny",
+"dad": "mark",
+"nan": "liznan",
+"you": "jack",
+"mum": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "It's a completely normal *Christmas* morning.",
+"files": [
+"funny_884a7136b961"
+]
+},
+{
+"who": "n",
+"text": "Dad opens his first. It's *socks*.",
+"files": [
+"funny_77c6d7b9c9a2"
+]
+},
+{
+"who": "dad",
+"text": "Ooh! *Socks*.",
+"files": [
+"mark_f4ccb6fd76f8"
+]
+},
+{
+"who": "n",
+"text": "He gets socks every year. He does that voice every *year*.",
+"files": [
+"funny_695831990460"
+]
+},
+{
+"who": "n",
+"text": "Nan gets slippers. They're the same slippers she's got *on*.",
+"files": [
+"funny_1cc0fa648d44"
+]
+},
+{
+"who": "nan",
+"text": "You can never have too *many*.",
+"files": [
+"liz_5cde22f5dcb8"
+]
+},
+{
+"who": "n",
+"text": "Your sister gets a scooter. She's already hit the *telly*.",
+"files": [
+"funny_9180ac79da1c"
+]
+},
+{
+"who": "n",
+"text": "And then there's one left, right at the back. It's got your name on it. It's flat. It *bends* a bit.",
+"files": [
+"funny_81f7c2c376c1"
+]
+},
+{
+"who": "you",
+"text": "Is it a *calendar*?",
+"files": [
+"jack_85999afffbcb"
+]
+},
+{
+"who": "mum",
+"text": "Just *open* it, love.",
+"files": [
+"liz_a0f36ed76649"
+]
+},
+{
+"who": "n",
+"text": "It's a *Jane Street* internship.",
+"files": [
+"funny_b6664ef37777"
+]
+},
+{
+"who": "you",
+"text": "...*Mum*?",
+"files": [
+"jack_5f0934070847"
+]
+},
+{
+"who": "mum",
+"text": "I've kept the receipt. In case you wanted *Optiver*.",
+"files": [
+"liz_c9ef760d6e8b"
+]
+},
+{
+"who": "dad",
+"text": "...I got *socks*.",
+"files": [
+"mark_2b04ba628a58"
+]
+},
+{
+"who": "n",
+"text": "Nobody's going to wrap yours. But *SimplyTK* has the maths, the logic and the *puzzles*, so you can go and get it yourself.",
+"files": [
+"funny_c9691c693c93"
+]
+},
+{
+"who": "n",
+"text": "OA prep. Brainteasers. Interview questions. Get yours on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"funny_1a42d5cf3a71"
+]
+}
+]
+},
+{
+"id": "303",
+"slug": "jp-morgan-internship-under-the-tree",
+"firm": "J.P. Morgan",
+"title": "A J.P. MORGAN\\nINTERNSHIP",
+"voices": {
+"n": "cock",
+"you": "sam",
+"mum": "liz",
+"dad": "mark",
+"sis": "kid"
+},
+"lines": [
+{
+"who": "n",
+"text": "There's a *J.P. Morgan* internship under your tree. It's wrapped. It's got your *name* on it.",
+"files": [
+"cock_dfe219fcd145"
+]
+},
+{
+"who": "you",
+"text": "No *way*.",
+"files": [
+"sam_d9eec07f2afa"
+]
+},
+{
+"who": "mum",
+"text": "Read the card first, love.",
+"files": [
+"liz_204cdfcb811b"
+]
+},
+{
+"who": "n",
+"text": "To open this present, please complete the following seven *stages*.",
+"files": [
+"cock_ee94e887d376"
+]
+},
+{
+"who": "n",
+"text": "There's a maths test in the kitchen. There's a group exercise. It's you, your dad, and a *jigsaw*.",
+"files": [
+"cock_60bd303ba3bb"
+]
+},
+{
+"who": "dad",
+"text": "I think we should hear from *everyone*.",
+"files": [
+"mark_71286e9e9e08"
+]
+},
+{
+"who": "n",
+"text": "You make the final round. It's you, against your sister. She's *four*.",
+"files": [
+"cock_022100001954"
+]
+},
+{
+"who": "mum",
+"text": "Tell me about a time you *shared*.",
+"files": [
+"liz_edd3ece9c40f"
+]
+},
+{
+"who": "sis",
+"text": "*No*.",
+"files": [
+"priya_bbabaac816d0"
+]
+},
+{
+"who": "mum",
+"text": "Very *direct*. And why do you want it?",
+"files": [
+"liz_55f0b285c1aa"
+]
+},
+{
+"who": "sis",
+"text": "It's *shiny*.",
+"files": [
+"priya_8fab62fbba83"
+]
+},
+{
+"who": "n",
+"text": "She starts in June. She's got a bigger desk than *Dad*.",
+"files": [
+"cock_2559408365c4"
+]
+},
+{
+"who": "n",
+"text": "Don't lose to a four year old. *SimplyTK* has every stage, so you've already done them *once*.",
+"files": [
+"cock_a3ddbbdb3f26"
+]
+},
+{
+"who": "n",
+"text": "OA prep. HireVue prep. Interview questions. Do all seven stages on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"cock_6e5f6d819940"
+]
+}
+]
+},
+{
+"id": "304",
+"slug": "santas-moved-to-workday",
+"firm": "Workday",
+"title": "SANTA'S MOVED\\nTO WORKDAY",
+"voices": {
+"n": "rp",
+"kid": "kid",
+"santa": "deep"
+},
+"lines": [
+{
+"who": "n",
+"text": "Santa's stopped taking letters. He's moved to *Workday*.",
+"files": [
+"rp_9f675aa935a6"
+]
+},
+{
+"who": "n",
+"text": "Step one. Upload your letter. Great! Step two. Type *out* your letter.",
+"files": [
+"rp_69a46d66ffaa"
+]
+},
+{
+"who": "kid",
+"text": "It's *in* the letter!",
+"files": [
+"priya_91382470c5e7"
+]
+},
+{
+"who": "n",
+"text": "Create an account. Your password needs a capital, a number, and the name of a *reindeer*.",
+"files": [
+"rp_05f8b033cfc0"
+]
+},
+{
+"who": "kid",
+"text": "Blitzen {one|1}.",
+"files": [
+"priya_fe6df22c718a"
+]
+},
+{
+"who": "n",
+"text": "Too similar to your previous *Blitzen*.",
+"files": [
+"rp_0b4cabe66974"
+]
+},
+{
+"who": "n",
+"text": "Please list every present you've had in the last five years. Explain any *gaps*.",
+"files": [
+"rp_ff83ac93ba13"
+]
+},
+{
+"who": "kid",
+"text": "I was *two*.",
+"files": [
+"priya_c370a87021fd"
+]
+},
+{
+"who": "n",
+"text": "Do you have a relative who works at the *North Pole*?",
+"files": [
+"rp_a2296ee1c9eb"
+]
+},
+{
+"who": "n",
+"text": "It's taken four hours. He presses submit. Your session has *expired*.",
+"files": [
+"rp_99bbb9af3bfa"
+]
+},
+{
+"who": "santa",
+"text": "Thank you for your interest in Christmas. This position has now been *filled*.",
+"files": [
+"deep_84769d869da6"
+]
+},
+{
+"who": "n",
+"text": "You can't fix *Workday*. But *SimplyTK* keeps every application in one place, so you know which ones are still *open*.",
+"files": [
+"rp_d0412aceff62"
+]
+},
+{
+"who": "n",
+"text": "Application tracker. CV rater. OA prep. Track them all on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_38ca9443a025"
+]
+}
+]
+},
+{
+"id": "305",
+"slug": "he-hasnt-slept-since-october",
+"firm": "Goldman Sachs",
+"title": "HE HASN'T SLEPT\\nSINCE OCTOBER",
+"voices": {
+"n": "scot",
+"vic": "grandpa",
+"boss": "mafia"
+},
+"lines": [
+{
+"who": "n",
+"text": "It's Midnight Mass. The guy next to you is an analyst at *Goldman Sachs*. He closed his eyes for the prayer. He hasn't *opened* them.",
+"files": [
+"scot_ec627f312498"
+]
+},
+{
+"who": "n",
+"text": "It's the first time he's sat somewhere quiet since *October*.",
+"files": [
+"scot_3f6b8434f1b1"
+]
+},
+{
+"who": "vic",
+"text": "Let us *pray*.",
+"files": [
+"grandpa_a10338e51d90"
+]
+},
+{
+"who": "n",
+"text": "He's snoring. It's nearly in *tune*.",
+"files": [
+"scot_ad3b48f6f31a"
+]
+},
+{
+"who": "vic",
+"text": "Let us pray... *quietly*.",
+"files": [
+"grandpa_baa27f5c99bc"
+]
+},
+{
+"who": "n",
+"text": "Nobody's got the heart. They sing Silent Night, and they really *mean* it.",
+"files": [
+"scot_daeb52ecd583"
+]
+},
+{
+"who": "n",
+"text": "Then four hundred people pick up their coats, and *tiptoe* out. An old lady tucks him in.",
+"files": [
+"scot_d64a4f3bea5d"
+]
+},
+{
+"who": "n",
+"text": "And his phone rings. The vicar picks it *up*.",
+"files": [
+"scot_cd4ce6ec3277"
+]
+},
+{
+"who": "boss",
+"text": "Is he there?",
+"files": [
+"mafia_071cdd087c8e"
+]
+},
+{
+"who": "vic",
+"text": "He's with *God*.",
+"files": [
+"grandpa_7d2c71f5ed2d"
+]
+},
+{
+"who": "boss",
+"text": "Great. Can they both hop on a *call*?",
+"files": [
+"mafia_ba154d173c6b"
+]
+},
+{
+"who": "n",
+"text": "You've got to get in before you can fall asleep. *SimplyTK* takes ten minutes a day. Then go to *bed*.",
+"files": [
+"scot_6c3e6fa64998"
+]
+},
+{
+"who": "n",
+"text": "OA prep. Daily challenges. HireVue prep. Get in first on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"scot_1357e204c664"
+]
+}
+]
+},
+{
+"id": "306",
+"slug": "what-every-firm-gets-you",
+"firm": "Every firm",
+"title": "WHAT EVERY FIRM\\nGETS YOU",
+"voices": {
+"n": "cock"
+},
+"lines": [
+{
+"who": "n",
+"text": "What every firm gets you for *Christmas*.",
+"files": [
+"cock_ae5aed17ce17"
+]
+},
+{
+"who": "n",
+"text": "*Goldman Sachs*. A gilet. You're already wearing it.",
+"files": [
+"cock_5ebdcb2b08e0"
+]
+},
+{
+"who": "n",
+"text": "*McKinsey*. One slide. It says you don't *need* a present.",
+"files": [
+"cock_c826ea912f79"
+]
+},
+{
+"who": "n",
+"text": "*Deloitte*. A lanyard. And a slice of pizza. It's for the whole *team*.",
+"files": [
+"cock_735d7d1fadb3"
+]
+},
+{
+"who": "n",
+"text": "*Jane Street*. Three boxes. All the labels are *wrong*. Good luck.",
+"files": [
+"cock_d915f798f093"
+]
+},
+{
+"who": "n",
+"text": "*Citadel*. Exactly what you wanted. Your brother wants it too. *Go*.",
+"files": [
+"cock_e774f0b18a4f"
+]
+},
+{
+"who": "n",
+"text": "*J.P. Morgan*. An email, to say your present's under *review*.",
+"files": [
+"cock_f6c03f39b0c7"
+]
+},
+{
+"who": "n",
+"text": "*BlackRock*. Nothing. But it turns out they own the *tree*.",
+"files": [
+"cock_ddb806b8efc4"
+]
+},
+{
+"who": "n",
+"text": "And *Hudson River Trading*. You opened it... *yesterday*.",
+"files": [
+"cock_0c0479488f70"
+]
+},
+{
+"who": "n",
+"text": "They've all got a different test, too. On *SimplyTK*, you pick the firm, and you practise *that* one.",
+"files": [
+"cock_8884b384dd9e"
+]
+},
+{
+"who": "n",
+"text": "OA prep by firm. HireVue prep. Interview questions. Pick yours on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"cock_44ca517a6180"
+]
+}
+]
+},
+{
+"id": "307",
+"slug": "santa-opens-a-bank-account",
+"firm": "HSBC",
+"title": "SANTA OPENS A\\nBANK ACCOUNT",
+"voices": {
+"n": "funny",
+"sus": "priya",
+"santa": "deep"
+},
+"lines": [
+{
+"who": "n",
+"text": "Santa's gone to *HSBC*. He wants to open a bank account.",
+"files": [
+"funny_a5c64cdabd86"
+]
+},
+{
+"who": "sus",
+"text": "Name?",
+"files": [
+"priya_a55962f0bb0e"
+]
+},
+{
+"who": "santa",
+"text": "Santa *Claus*.",
+"files": [
+"deep_c0755dca68a7"
+]
+},
+{
+"who": "sus",
+"text": "Any *other* names?",
+"files": [
+"priya_d893a9694d0a"
+]
+},
+{
+"who": "santa",
+"text": "Father Christmas. Saint Nicholas. Kris *Kringle*.",
+"files": [
+"deep_711169a8d131"
+]
+},
+{
+"who": "n",
+"text": "She writes down: four *aliases*.",
+"files": [
+"funny_46130453593c"
+]
+},
+{
+"who": "sus",
+"text": "And what do you do for work?",
+"files": [
+"priya_360c73f62f5d"
+]
+},
+{
+"who": "santa",
+"text": "I go into people's houses. At *night*.",
+"files": [
+"deep_511bff30a499"
+]
+},
+{
+"who": "sus",
+"text": "Through the *door*?",
+"files": [
+"priya_151a2ad1ddca"
+]
+},
+{
+"who": "santa",
+"text": "*Rarely*.",
+"files": [
+"deep_c070ea095bbb"
+]
+},
+{
+"who": "n",
+"text": "Her hand's moving, very slowly, to the button under the *desk*.",
+"files": [
+"funny_4513d76b981c"
+]
+},
+{
+"who": "santa",
+"text": "You wanted a pony, Susan. Nineteen ninety *four*.",
+"files": [
+"deep_e0eed9e750bf"
+]
+},
+{
+"who": "n",
+"text": "Susan looks at him. Susan looks at the *form*.",
+"files": [
+"funny_803123923616"
+]
+},
+{
+"who": "sus",
+"text": "Would you like a *debit card* with that?",
+"files": [
+"priya_a047c86047cf"
+]
+},
+{
+"who": "n",
+"text": "They'll ask about your story too. On *SimplyTK* you can practise it on camera, before anyone's got a *button*.",
+"files": [
+"funny_6273c75c10a6"
+]
+},
+{
+"who": "n",
+"text": "HireVue prep. Interview questions. CV rater. Get your story straight on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"funny_bd3fd36d833f"
+]
+}
+]
+},
+{
+"id": "308",
+"slug": "your-interviewer-is-in-church",
+"firm": "Morgan Stanley",
+"title": "YOUR INTERVIEWER'S\\nIN CHURCH",
+"voices": {
+"n": "mark",
+"vic": "grandpa",
+"you": "jack",
+"int": "rp",
+"nan": "liznan"
+},
+"lines": [
+{
+"who": "n",
+"text": "You go to church on Christmas Day. And the guy next to you... rejected you from *Morgan Stanley*. On *Tuesday*.",
+"files": [
+"mark_3d54d0d869a5"
+]
+},
+{
+"who": "n",
+"text": "He's seen you. You've seen him. You're sharing a *hymn book*.",
+"files": [
+"mark_99b251b2c03a"
+]
+},
+{
+"who": "vic",
+"text": "Let us offer...",
+"files": [
+"grandpa_c5677b29e967"
+]
+},
+{
+"who": "you",
+"text": "*YES*!",
+"files": [
+"jack_8036d3105cd4"
+]
+},
+{
+"who": "vic",
+"text": "...each other a sign of *peace*.",
+"files": [
+"grandpa_95fd6a39a18b"
+]
+},
+{
+"who": "n",
+"text": "You turn. He turns. It's the longest handshake in the history of the *Church of England*.",
+"files": [
+"mark_21c70cf2fac9"
+]
+},
+{
+"who": "you",
+"text": "Peace be with you.",
+"files": [
+"jack_b22c1a75d83f"
+]
+},
+{
+"who": "int",
+"text": "We'll be in *touch*.",
+"files": [
+"rp_df6b1ed0a711"
+]
+},
+{
+"who": "nan",
+"text": "Is this *him*? Is this the one who didn't want you?",
+"files": [
+"liz_c82d599f6085"
+]
+},
+{
+"who": "n",
+"text": "And then he shakes hands with your nan. She was a *farmer*. He's on one *knee*.",
+"files": [
+"mark_878d20977002"
+]
+},
+{
+"who": "int",
+"text": "A place has just... opened *up*.",
+"files": [
+"rp_7fd57c124d2a"
+]
+},
+{
+"who": "n",
+"text": "Your nan can't come to all of them. So practise on *SimplyTK*, on camera, with the questions they really *ask*.",
+"files": [
+"mark_7923e0df0793"
+]
+},
+{
+"who": "n",
+"text": "HireVue prep. Interview questions. OA prep. Go without your nan on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"mark_91a8ced77277"
+]
+}
+]
+},
+{
+"id": "309",
+"slug": "you-came-as-the-tree",
+"firm": "Goldman Sachs",
+"title": "YOU CAME AS\\nTHE TREE",
+"voices": {
+"n": "scot",
+"cl": "german",
+"boss": "rp"
+},
+"lines": [
+{
+"who": "n",
+"text": "It's Christmas Jumper Day at *Goldman Sachs*. You've come as the *tree*.",
+"files": [
+"scot_56683f8dd07c"
+]
+},
+{
+"who": "n",
+"text": "It's not Christmas Jumper Day. Your mate made it *up*. And there's a client in reception.",
+"files": [
+"scot_93709f928e68"
+]
+},
+{
+"who": "n",
+"text": "So you do the only thing you can. You stand in the corner. And you don't *blink*.",
+"files": [
+"scot_c5a6005433eb"
+]
+},
+{
+"who": "cl",
+"text": "Lovely tree.",
+"files": [
+"german_be3ff8183485"
+]
+},
+{
+"who": "boss",
+"text": "Thanks. It's *new*.",
+"files": [
+"rp_8b0e40bec3b4"
+]
+},
+{
+"who": "n",
+"text": "They do the whole deal in front of you.",
+"files": [
+"scot_cc94ab9961ce"
+]
+},
+{
+"who": "cl",
+"text": "Our final price is nine hundred *million*.",
+"files": [
+"german_bedfc2530c57"
+]
+},
+{
+"who": "n",
+"text": "The tree *coughs*.",
+"files": [
+"scot_85abff466d02"
+]
+},
+{
+"who": "boss",
+"text": "*Sorry*?",
+"files": [
+"rp_abfce189a50d"
+]
+},
+{
+"who": "n",
+"text": "Very slowly, the tree shakes its *head*.",
+"files": [
+"scot_b562832cb7cb"
+]
+},
+{
+"who": "boss",
+"text": "We'd need to see... a bit *more* than that.",
+"files": [
+"rp_666a9ceefd68"
+]
+},
+{
+"who": "n",
+"text": "They got another two hundred *million*.",
+"files": [
+"scot_2b51cda2aba5"
+]
+},
+{
+"who": "n",
+"text": "It's February now. They've kept the tree. He's in every meeting. They *water* him.",
+"files": [
+"scot_0b1097678ef1"
+]
+},
+{
+"who": "n",
+"text": "You don't have to dress up. *SimplyTK* has the interview questions, so you'll know a good number when you *hear* one.",
+"files": [
+"scot_4b2b646c6367"
+]
+},
+{
+"who": "n",
+"text": "Interview questions. OA prep. CV rater. Get in the room on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"scot_1a5b62804ad2"
+]
+}
+]
+},
+{
+"id": "310",
+"slug": "why-santa-skips-jp-morgan",
+"firm": "J.P. Morgan",
+"title": "WHY SANTA SKIPS\\nJ.P. MORGAN",
+"voices": {
+"n": "funny",
+"santa": "deep",
+"int": "jack"
+},
+"lines": [
+{
+"who": "n",
+"text": "Santa only comes when you're asleep. Which is why nobody at *J.P. Morgan* has had a present since two thousand and *four*.",
+"files": [
+"funny_7c2dc0006486"
+]
+},
+{
+"who": "n",
+"text": "He does try. It's three in the morning. He's going round and round. Every single light is *on*.",
+"files": [
+"funny_2473e96dbb58"
+]
+},
+{
+"who": "santa",
+"text": "Do these people not have *beds*?",
+"files": [
+"deep_a43aa389a3e7"
+]
+},
+{
+"who": "n",
+"text": "But those lights are on sensors. If nobody moves for ten minutes, they go *off*.",
+"files": [
+"funny_e266152ac3b5"
+]
+},
+{
+"who": "n",
+"text": "So an intern climbs up on a chair.",
+"files": [
+"funny_44e1412badce"
+]
+},
+{
+"who": "int",
+"text": "*Nobody*. *Move*.",
+"files": [
+"jack_73e44a6501be"
+]
+},
+{
+"who": "n",
+"text": "Nine minutes. A phone's ringing. A managing director's holding in a *sneeze*.",
+"files": [
+"funny_0eb17d0057d4"
+]
+},
+{
+"who": "n",
+"text": "Ten. *Click*. Forty floors go dark. And for the first time in twenty years, everyone's *asleep*.",
+"files": [
+"funny_2f4d9c83ca68"
+]
+},
+{
+"who": "n",
+"text": "In the morning, there's a present on every desk. It's a *pillow*.",
+"files": [
+"funny_c9be89c77da3"
+]
+},
+{
+"who": "n",
+"text": "Get there first, then get some sleep. *SimplyTK* only needs ten *minutes*.",
+"files": [
+"funny_a3e1bf01fd0f"
+]
+},
+{
+"who": "n",
+"text": "OA prep. Daily challenges. Streaks. Ten minutes, then bed, on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"funny_eb49d2f5ff3d"
+]
+}
+]
+},
+{
+"id": "311",
+"slug": "santas-grotto-is-a-hirevue",
+"firm": "HireVue",
+"title": "SANTA'S GROTTO\\nIS A HIREVUE",
+"voices": {
+"n": "liz",
+"web": "miku",
+"bro": "kid"
+},
+"lines": [
+{
+"who": "n",
+"text": "You take your little brother to see Santa. There's no Santa. There's a *webcam*. With a beard on it.",
+"files": [
+"liz_af197c564af0"
+]
+},
+{
+"who": "web",
+"text": "What would you like for Christmas? You have thirty seconds to *prepare*.",
+"files": [
+"miku_7e83a0014432"
+]
+},
+{
+"who": "n",
+"text": "The last nine kids cried. Not this one. This one's been *practising*.",
+"files": [
+"liz_cb84d978ce58"
+]
+},
+{
+"who": "bro",
+"text": "Last year, I asked for a hamster. People said I wasn't *ready*.",
+"files": [
+"priya_5e0257739ade"
+]
+},
+{
+"who": "bro",
+"text": "So I made a plan. I fed him every day, at six o'clock.",
+"files": [
+"priya_50acf8ab9d1f"
+]
+},
+{
+"who": "bro",
+"text": "The hamster... is *alive*.",
+"files": [
+"priya_ab8a081afcbf"
+]
+},
+{
+"who": "n",
+"text": "Situation. Action. Result. *Rodent*.",
+"files": [
+"liz_ad322591b33c"
+]
+},
+{
+"who": "bro",
+"text": "This year, I'd like to build on that. With a *dog*.",
+"files": [
+"priya_0f9fe290934b"
+]
+},
+{
+"who": "n",
+"text": "Thirty seconds. Bang *on*. The beard's gone soggy. The webcam's *crying*.",
+"files": [
+"liz_7b0c12f2bafa"
+]
+},
+{
+"who": "web",
+"text": "We'd like to invite you to the next *stage*.",
+"files": [
+"miku_44f17881c990"
+]
+},
+{
+"who": "n",
+"text": "It's a *rabbit*.",
+"files": [
+"liz_afc977ffbd17"
+]
+},
+{
+"who": "n",
+"text": "He did it the same way you can. On *SimplyTK* you answer on camera, against the clock, as many times as you *like*.",
+"files": [
+"liz_ab61dc457e36"
+]
+},
+{
+"who": "n",
+"text": "HireVue prep. Interview questions. CV rater. Get your thirty seconds ready on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"liz_4750ea90c951"
+]
+}
+]
+},
+{
+"id": "312",
+"slug": "the-jane-street-guy-in-church",
+"firm": "Jane Street",
+"title": "THE GUY NEXT TO\\nYOU IN CHURCH",
+"voices": {
+"n": "sam",
+"tr": "jack",
+"vic": "grandpa"
+},
+"lines": [
+{
+"who": "n",
+"text": "You go to church on Christmas Day. And the guy next to you works at *Jane Street*. You find out when the collection plate comes round.",
+"files": [
+"sam_353e1b765a8c"
+]
+},
+{
+"who": "tr",
+"text": "What's the *payout*?",
+"files": [
+"jack_1daa5040f157"
+]
+},
+{
+"who": "vic",
+"text": "Eternal *life*?",
+"files": [
+"grandpa_2e9f28c8e0bf"
+]
+},
+{
+"who": "tr",
+"text": "So it's *infinite*.",
+"files": [
+"jack_5ec71c4666e5"
+]
+},
+{
+"who": "vic",
+"text": "Well. Yes.",
+"files": [
+"grandpa_aeb588f3dd0a"
+]
+},
+{
+"who": "n",
+"text": "He's got a pen out. He's writing on the *hymn sheet*.",
+"files": [
+"sam_ec2e7d4b6e5d"
+]
+},
+{
+"who": "tr",
+"text": "And what's the *probability*?",
+"files": [
+"jack_57d51eb444d8"
+]
+},
+{
+"who": "vic",
+"text": "That's rather up to *you*.",
+"files": [
+"grandpa_adba25d79e4c"
+]
+},
+{
+"who": "tr",
+"text": "It doesn't matter. Anything times *infinity*...",
+"files": [
+"jack_15a1b7c315dd"
+]
+},
+{
+"who": "n",
+"text": "He goes white. In goes his wallet. In goes his watch. In go his *car keys*.",
+"files": [
+"sam_eab59a299171"
+]
+},
+{
+"who": "n",
+"text": "A mathematician called *Pascal* worked this out in the sixteen hundreds. It's the most famous bet there *is*.",
+"files": [
+"sam_f0a6ba467946"
+]
+},
+{
+"who": "vic",
+"text": "Sir. That's not *your* coat.",
+"files": [
+"grandpa_062309dacdbb"
+]
+},
+{
+"who": "n",
+"text": "Payout, times probability. That's expected value. *SimplyTK* has hundreds of those, and none of them take your *coat*.",
+"files": [
+"sam_e76db511f124"
+]
+},
+{
+"who": "n",
+"text": "Probability. Brainteasers. Interview questions. Practise your odds on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"sam_1b8cec3753f0"
+]
+}
+]
+},
+{
+"id": "313",
+"slug": "are-you-seeing-anyone",
+"firm": "Barclays",
+"title": "ARE YOU SEEING\\nANYONE?",
+"voices": {
+"n": "mark",
+"aunt": "liz",
+"you": "sam",
+"nan": "liznan"
+},
+"lines": [
+{
+"who": "aunt",
+"text": "So! Have you got anyone *special* yet?",
+"files": [
+"liz_8061102f4a07"
+]
+},
+{
+"who": "you",
+"text": "There is someone, actually. It's early days.",
+"files": [
+"sam_e2350811ef51"
+]
+},
+{
+"who": "n",
+"text": "The whole table goes quiet. Nan turns her hearing aid *up*.",
+"files": [
+"mark_830a2cfa275f"
+]
+},
+{
+"who": "nan",
+"text": "What's their *name*?",
+"files": [
+"liz_1b55778f5646"
+]
+},
+{
+"who": "you",
+"text": "*Barclays*.",
+"files": [
+"sam_8c6a2a963ae9"
+]
+},
+{
+"who": "aunt",
+"text": "Ooh! And how did you *meet*?",
+"files": [
+"liz_480e7299462a"
+]
+},
+{
+"who": "you",
+"text": "At a networking event. We spoke for four minutes. I think about it every *day*.",
+"files": [
+"sam_68bab4d17bc6"
+]
+},
+{
+"who": "aunt",
+"text": "And do they feel the *same*?",
+"files": [
+"liz_29e495710c07"
+]
+},
+{
+"who": "you",
+"text": "They said they'll let me know. In six to eight *weeks*.",
+"files": [
+"sam_408476099020"
+]
+},
+{
+"who": "n",
+"text": "Nan puts her hand on yours.",
+"files": [
+"mark_2597fda76c7a"
+]
+},
+{
+"who": "nan",
+"text": "Love. They're seeing four *thousand* other people.",
+"files": [
+"liz_36bc27dc78d3"
+]
+},
+{
+"who": "n",
+"text": "So give them a reason to call you back. *SimplyTK* has the HireVue questions, so you're ready for the second *date*.",
+"files": [
+"mark_30c06b2dffff"
+]
+},
+{
+"who": "n",
+"text": "HireVue prep. OA prep. Interview questions. Get a second date on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"mark_940e916ecc53"
+]
+}
+]
+},
+{
+"id": "314",
+"slug": "grandad-found-your-hirevue",
+"firm": "Morgan Stanley",
+"title": "GRANDAD FOUND\\nYOUR HIREVUE",
+"voices": {
+"n": "scot",
+"hv": "pro",
+"gd": "grandpa",
+"you": "jack"
+},
+"lines": [
+{
+"who": "n",
+"text": "It's Christmas Day. You left your *HireVue* open. Grandad thought it was a video call.",
+"files": [
+"scot_cd356e83865d"
+]
+},
+{
+"who": "hv",
+"text": "Tell me about a time you worked under pressure.",
+"files": [
+"pro_35893bf5c3f8"
+]
+},
+{
+"who": "gd",
+"text": "Nineteen sixty eight. The ferry was on *fire*.",
+"files": [
+"grandpa_823da66e5cae"
+]
+},
+{
+"who": "hv",
+"text": "What did you do?",
+"files": [
+"pro_6efd2f7ccc9a"
+]
+},
+{
+"who": "gd",
+"text": "Put it *out*.",
+"files": [
+"grandpa_b0d6b17f275c"
+]
+},
+{
+"who": "hv",
+"text": "What is your greatest weakness?",
+"files": [
+"pro_a261c532ef4e"
+]
+},
+{
+"who": "gd",
+"text": "Left *knee*.",
+"files": [
+"grandpa_3302d43f78ba"
+]
+},
+{
+"who": "hv",
+"text": "Where do you see yourself in five years?",
+"files": [
+"pro_01821ab51ec8"
+]
+},
+{
+"who": "gd",
+"text": "I'm eighty six, love. Let's not *push* it.",
+"files": [
+"grandpa_aaea7539acc9"
+]
+},
+{
+"who": "n",
+"text": "No waffle. No passionate. Every answer, under ten *seconds*.",
+"files": [
+"scot_68976964b34e"
+]
+},
+{
+"who": "n",
+"text": "On Boxing Day, *Morgan Stanley* rings.",
+"files": [
+"scot_3e7459fc49fd"
+]
+},
+{
+"who": "you",
+"text": "Grandad. They want you in on *Monday*.",
+"files": [
+"jack_aced6484bbfc"
+]
+},
+{
+"who": "gd",
+"text": "Will there be *biscuits*?",
+"files": [
+"grandpa_0166c1a998c8"
+]
+},
+{
+"who": "n",
+"text": "What happened, what you did, how it ended. That's the whole trick, and you can practise it on *SimplyTK*.",
+"files": [
+"scot_98d7c67bc2c9"
+]
+},
+{
+"who": "n",
+"text": "HireVue prep. Interview questions. CV rater. Answer it properly on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"scot_3f4be66cddb6"
+]
+}
+]
+},
+{
+"id": "315",
+"slug": "your-applications-wrapped",
+"firm": "Everyone",
+"title": "YOUR APPLICATIONS\\nWRAPPED",
+"voices": {
+"n": "priya",
+"you": "jack"
+},
+"lines": [
+{
+"who": "n",
+"text": "Your year in applications. *Wrapped*.",
+"files": [
+"priya_a5e33c664590"
+]
+},
+{
+"who": "n",
+"text": "You applied to {eighty four|84} firms. You wrote \"I have always been passionate about\" {eighty four|84} *times*. You have *not*.",
+"files": [
+"priya_525794c0638e"
+]
+},
+{
+"who": "n",
+"text": "You made {sixty one|61} *Workday* accounts. You remember none of the passwords.",
+"files": [
+"priya_b37fefbfeb20"
+]
+},
+{
+"who": "n",
+"text": "You uploaded your CV, and then typed out your CV, for a total of nineteen *hours*.",
+"files": [
+"priya_f8dac6bc5a44"
+]
+},
+{
+"who": "n",
+"text": "Your most played email was from *no reply*.",
+"files": [
+"priya_0358be341567"
+]
+},
+{
+"who": "n",
+"text": "Your longest relationship was with \"under review\". A hundred and forty days. You're still *together*.",
+"files": [
+"priya_484fdef1aa81"
+]
+},
+{
+"who": "n",
+"text": "And you were in the top one per cent, of people who told *J.P. Morgan* how much they love *Morgan Stanley*.",
+"files": [
+"priya_7a3904a3d735"
+]
+},
+{
+"who": "you",
+"text": "Can I *skip* this one?",
+"files": [
+"jack_10495e7a1501"
+]
+},
+{
+"who": "n",
+"text": "*No*. But you can change next year's.",
+"files": [
+"priya_beb3cb4c950c"
+]
+},
+{
+"who": "n",
+"text": "*SimplyTK* tracks every application, rates your CV, and has the test for the next *one*.",
+"files": [
+"priya_43b76112f50a"
+]
+},
+{
+"who": "n",
+"text": "Application tracker. CV rater. OA prep. Make next year's better on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"priya_d2114ce4eb7d"
+]
+}
+]
+},
+{
+"id": "316",
+"slug": "firms-as-your-family",
+"firm": "Every firm",
+"title": "FIRMS AS YOUR\\nFAMILY",
+"voices": {
+"n": "rp"
+},
+"lines": [
+{
+"who": "n",
+"text": "If finance firms were your family at *Christmas*.",
+"files": [
+"rp_1dcd95416e47"
+]
+},
+{
+"who": "n",
+"text": "*Goldman Sachs*. The cousin who can only stay an hour. He's told you four *times*.",
+"files": [
+"rp_81fdf42eb8e5"
+]
+},
+{
+"who": "n",
+"text": "*McKinsey*. The uncle who's never cooked a turkey. He's got three thoughts on the *turkey*.",
+"files": [
+"rp_9ef6abe159b3"
+]
+},
+{
+"who": "n",
+"text": "The *Big Four*. Mum. She's been up since five. She's done everything. Nobody's said *thank you*.",
+"files": [
+"rp_7dc6245f325c"
+]
+},
+{
+"who": "n",
+"text": "*Jane Street*. Your sister. She's ruined the board game, because she's worked it *out*.",
+"files": [
+"rp_f54358c11b3a"
+]
+},
+{
+"who": "n",
+"text": "*Citadel*. Dad. It's just a game. He hasn't blinked since *two o'clock*.",
+"files": [
+"rp_347e8d37dbf9"
+]
+},
+{
+"who": "n",
+"text": "*BlackRock*. Grandad. He doesn't say much. He owns the *chair*.",
+"files": [
+"rp_b87a490fc53a"
+]
+},
+{
+"who": "n",
+"text": "*J.P. Morgan*. Your auntie with the massive house. You've been knocking since *September*.",
+"files": [
+"rp_0953c635dbeb"
+]
+},
+{
+"who": "n",
+"text": "*Hudson River Trading*. The dog. Somebody dropped a sausage? What *sausage*?",
+"files": [
+"rp_9dfdb130f2c3"
+]
+},
+{
+"who": "n",
+"text": "And you? You're on the kids' table. For *now*.",
+"files": [
+"rp_5f27bff92cdd"
+]
+},
+{
+"who": "n",
+"text": "Pick the seat you want. *SimplyTK* has the test for every one of *them*.",
+"files": [
+"rp_eab121f62e16"
+]
+},
+{
+"who": "n",
+"text": "OA prep by firm. HireVue prep. Interview questions. Get a proper chair on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_2440064b6486"
+]
+}
+]
+},
+{
+"id": "317",
+"slug": "private-equity-cooks-christmas",
+"firm": "Private equity",
+"title": "PRIVATE EQUITY\\nCOOKS CHRISTMAS",
+"voices": {
+"n": "scot",
+"pe": "rp",
+"mum": "liz",
+"dad": "mark"
+},
+"lines": [
+{
+"who": "n",
+"text": "Never let a *private equity* guy cook Christmas dinner.",
+"files": [
+"scot_a3b91586cfb9"
+]
+},
+{
+"who": "n",
+"text": "The turkey was forty quid. He put in *four*. He borrowed the rest off your nan.",
+"files": [
+"scot_9856658a1615"
+]
+},
+{
+"who": "pe",
+"text": "Oh, I don't owe her. The *turkey* owes her.",
+"files": [
+"rp_d39323f663b8"
+]
+},
+{
+"who": "n",
+"text": "Then he cut costs. There's no stuffing. He's let the *parsnips* go.",
+"files": [
+"scot_445566754063"
+]
+},
+{
+"who": "mum",
+"text": "They'd been with us for *years*!",
+"files": [
+"liz_336fae303cb8"
+]
+},
+{
+"who": "n",
+"text": "He's sold the gravy boat. Now you're renting it back. It's two pounds a *pour*.",
+"files": [
+"scot_4a7c672e1388"
+]
+},
+{
+"who": "n",
+"text": "By three o'clock, the turkey's gone *bust*.",
+"files": [
+"scot_0c3e445cc00e"
+]
+},
+{
+"who": "dad",
+"text": "So who's made any *money* out of this?",
+"files": [
+"mark_b7cdd8f05c42"
+]
+},
+{
+"who": "pe",
+"text": "Me. I took my fee at the *sprouts*.",
+"files": [
+"rp_8676ba278ae7"
+]
+},
+{
+"who": "n",
+"text": "That's a leveraged buyout. They will ask you to explain one, and *SimplyTK* has the *question*.",
+"files": [
+"scot_f97ebff08b46"
+]
+},
+{
+"who": "n",
+"text": "Interview questions. HireVue prep. CV rater. Learn it before they ask on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"scot_4121cc918195"
+]
+}
+]
+},
+{
+"id": "318",
+"slug": "nan-thinks-its-hedges",
+"firm": "Hedge fund",
+"title": "NAN THINKS IT'S\\nHEDGES",
+"voices": {
+"n": "funny",
+"nan": "liznan",
+"you": "jack",
+"vic": "grandpa",
+"boss": "mafia"
+},
+"lines": [
+{
+"who": "n",
+"text": "You got a job at a *hedge fund*. You told your nan. She's bought you some *shears*.",
+"files": [
+"funny_b1996ffc6cac"
+]
+},
+{
+"who": "nan",
+"text": "I've told everyone at *church*!",
+"files": [
+"liz_5f070e6f955c"
+]
+},
+{
+"who": "you",
+"text": "Nan, it's not...",
+"files": [
+"jack_22d9be451d7a"
+]
+},
+{
+"who": "nan",
+"text": "Doris has got a *nine footer*.",
+"files": [
+"liz_bb66e4e057aa"
+]
+},
+{
+"who": "n",
+"text": "It's Boxing Day. You've got eleven clients.",
+"files": [
+"funny_5647ca35a8af"
+]
+},
+{
+"who": "vic",
+"text": "I hear you're very good with *risk*.",
+"files": [
+"grandpa_be4dc3001874"
+]
+},
+{
+"who": "you",
+"text": "Er. A bit?",
+"files": [
+"jack_2bc96fcab06e"
+]
+},
+{
+"who": "vic",
+"text": "There's a *wasps' nest*.",
+"files": [
+"grandpa_1e4eb34d35b9"
+]
+},
+{
+"who": "n",
+"text": "You don't know how to tell her. So you do Doris's. You do the church. You do a swan. Somebody *cries*.",
+"files": [
+"funny_5237f7fdddb4"
+]
+},
+{
+"who": "n",
+"text": "In January, the real one rings.",
+"files": [
+"funny_462704ca0634"
+]
+},
+{
+"who": "boss",
+"text": "So. When can you *start*?",
+"files": [
+"mafia_4908687837fe"
+]
+},
+{
+"who": "you",
+"text": "Sorry. I'm already running a *hedge fund*.",
+"files": [
+"jack_d4718297f709"
+]
+},
+{
+"who": "n",
+"text": "At least find out what they do. *SimplyTK* has the interview questions, and none of them are about *Doris*.",
+"files": [
+"funny_ee271d0c0c98"
+]
+},
+{
+"who": "n",
+"text": "Interview questions. Probability. OA prep. Trim the competition on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"funny_d3367591d9e0"
+]
+}
+]
+},
+{
+"id": "319",
+"slug": "a-run-on-the-gravy",
+"firm": "Bank of England",
+"title": "THERE'S A RUN ON\\nTHE GRAVY",
+"voices": {
+"n": "deep",
+"st": "cock",
+"mum": "liz",
+"nan": "liznan"
+},
+"lines": [
+{
+"who": "n",
+"text": "There was enough gravy. *Remember* that.",
+"files": [
+"deep_7e78fa309156"
+]
+},
+{
+"who": "n",
+"text": "It's Christmas dinner. And then Uncle Steve *says* it.",
+"files": [
+"deep_839d14fab90f"
+]
+},
+{
+"who": "st",
+"text": "I'm not being funny. Is that *all* the gravy?",
+"files": [
+"cock_8f1fa2a9e23d"
+]
+},
+{
+"who": "n",
+"text": "Silence. Dad takes a bit extra. Just in case. So Auntie Jean takes a *lot* extra. Just in case. Somebody's filling a *mug*.",
+"files": [
+"deep_013aa2781bc3"
+]
+},
+{
+"who": "mum",
+"text": "There's *plenty*!",
+"files": [
+"liz_56fbbcf54ac7"
+]
+},
+{
+"who": "n",
+"text": "Never say there's *plenty*.",
+"files": [
+"deep_cdf0f0fc9932"
+]
+},
+{
+"who": "n",
+"text": "Ninety seconds. It's gone. The far end of the table's got dry *potatoes*.",
+"files": [
+"deep_50e31c15695c"
+]
+},
+{
+"who": "n",
+"text": "And that's a *bank run*. There was enough. Until everybody thought there *wasn't*.",
+"files": [
+"deep_bfd6f5764d40"
+]
+},
+{
+"who": "n",
+"text": "Then the kitchen door opens. It's Nan. She's got a second *jug*.",
+"files": [
+"deep_087d81dd0d6d"
+]
+},
+{
+"who": "nan",
+"text": "*Sit*. *Down*.",
+"files": [
+"liz_128eccf42d44"
+]
+},
+{
+"who": "n",
+"text": "And that... is the *Bank of England*.",
+"files": [
+"deep_a3e6ecf5e36b"
+]
+},
+{
+"who": "n",
+"text": "Now you can explain a bank run. *SimplyTK* has the rest of the questions they *ask*.",
+"files": [
+"deep_cc89ad965eaf"
+]
+},
+{
+"who": "n",
+"text": "Interview questions. HireVue prep. OA prep. Get the second jug on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"deep_eabc3fae3cc7"
+]
+}
+]
+},
+{
+"id": "320",
+"slug": "dad-bought-the-turkey-in-july",
+"firm": "Futures",
+"title": "DAD BOUGHT THE\\nTURKEY IN JULY",
+"voices": {
+"n": "liz",
+"dad": "mark",
+"man": "scot",
+"kid": "kid"
+},
+"lines": [
+{
+"who": "n",
+"text": "Your dad bought the Christmas turkey in *July*. At the July price. He's told *everyone*.",
+"files": [
+"liz_421a92c62cd6"
+]
+},
+{
+"who": "dad",
+"text": "Thirty one quid! They're *eighty* now!",
+"files": [
+"mark_d8df69a2cfdc"
+]
+},
+{
+"who": "n",
+"text": "Traders do this. You fix the price today, and you get the thing later. It's called a *forward*.",
+"files": [
+"liz_ef089613a8e3"
+]
+},
+{
+"who": "n",
+"text": "He's a genius. He's had a mug made. There's just one bit he didn't *read*.",
+"files": [
+"liz_63f6afd0cf33"
+]
+},
+{
+"who": "n",
+"text": "The doorbell goes. It's a man with a clipboard.",
+"files": [
+"liz_8b90f9184282"
+]
+},
+{
+"who": "man",
+"text": "Physical delivery. Sign *here*.",
+"files": [
+"scot_e7d67428e90b"
+]
+},
+{
+"who": "n",
+"text": "It's *alive*.",
+"files": [
+"liz_070d01c7d761"
+]
+},
+{
+"who": "kid",
+"text": "Can we call him *Gary*?",
+"files": [
+"priya_15a893334192"
+]
+},
+{
+"who": "dad",
+"text": "No! Do *not* name the...",
+"files": [
+"mark_c7aad688b085"
+]
+},
+{
+"who": "kid",
+"text": "*Gary*!",
+"files": [
+"priya_9c4092ecc4f2"
+]
+},
+{
+"who": "n",
+"text": "It's Christmas Day. Gary's at the table. He's got a paper hat on. You're all having *pizza*.",
+"files": [
+"liz_af1e9fe2ec9f"
+]
+},
+{
+"who": "dad",
+"text": "Thirty one *quid*, though.",
+"files": [
+"mark_da5f16ecebfc"
+]
+},
+{
+"who": "n",
+"text": "Forwards, futures, options. They will ask. *SimplyTK* has the questions, and nothing gets *delivered*.",
+"files": [
+"liz_8d4b3b06f1a7"
+]
+},
+{
+"who": "n",
+"text": "Interview questions. Make a market. OA prep. Read the small print on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"liz_ba998dac66b3"
+]
+}
+]
+},
+{
+"id": "321",
+"slug": "uncle-steves-stock-tip",
+"firm": "Citadel",
+"title": "UNCLE STEVE'S\\nSTOCK TIP",
+"voices": {
+"n": "rp",
+"st": "cock",
+"q": "priya"
+},
+"lines": [
+{
+"who": "n",
+"text": "Your Uncle Steve gives you a stock tip every Christmas. He's never been right. Not *once*. In eleven years.",
+"files": [
+"rp_5c710e67e4e3"
+]
+},
+{
+"who": "st",
+"text": "Trust me. {D V Ds|DVDs} are coming *back*.",
+"files": [
+"cock_df088d0015b2"
+]
+},
+{
+"who": "n",
+"text": "But this year, there's a quant from *Citadel* at the table. And she's just put her fork down.",
+"files": [
+"rp_c425e9e9e1dc"
+]
+},
+{
+"who": "q",
+"text": "*Never*?",
+"files": [
+"priya_838a09bc9df4"
+]
+},
+{
+"who": "n",
+"text": "Because somebody who's wrong every time is as good as somebody who's *right* every time. You just do the *opposite*.",
+"files": [
+"rp_8a1a15417da3"
+]
+},
+{
+"who": "n",
+"text": "The useless one is the one who's right *half* the time.",
+"files": [
+"rp_9a1b82c6f7be"
+]
+},
+{
+"who": "q",
+"text": "Steve. What do you think about *oil*?",
+"files": [
+"priya_4be7b901adf2"
+]
+},
+{
+"who": "st",
+"text": "*Up*.",
+"files": [
+"cock_cddd60cb4fda"
+]
+},
+{
+"who": "n",
+"text": "She *sells* it.",
+"files": [
+"rp_12d0c997636d"
+]
+},
+{
+"who": "n",
+"text": "By Boxing Day, they've offered him a job. A million a year. He's just not allowed to *learn* anything.",
+"files": [
+"rp_1c0379a5efc4"
+]
+},
+{
+"who": "st",
+"text": "Nah. That place is *finished*.",
+"files": [
+"cock_ee1266be6043"
+]
+},
+{
+"who": "n",
+"text": "It went up four per *cent*.",
+"files": [
+"rp_40641c921b54"
+]
+},
+{
+"who": "n",
+"text": "You can't be that wrong on purpose. But *SimplyTK* can make you right a bit more *often*.",
+"files": [
+"rp_e867ec787079"
+]
+},
+{
+"who": "n",
+"text": "Probability. Make a market. Interview questions. Beat Uncle Steve on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_49a7be267d92"
+]
+}
+]
+},
+{
+"id": "322",
+"slug": "the-bankers-out-of-office",
+"firm": "J.P. Morgan",
+"title": "THE BANKER'S\\nOUT OF OFFICE",
+"voices": {
+"n": "scot",
+"an": "sam",
+"boss": "mafia",
+"mum": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "An analyst at *J.P. Morgan* has set his out of office for Christmas.",
+"files": [
+"scot_0e8f88b3ee7e"
+]
+},
+{
+"who": "an",
+"text": "I am out of the office from nine a.m. on the twenty fifth... until *ten* a.m. on the twenty fifth.",
+"files": [
+"sam_90b645feab58"
+]
+},
+{
+"who": "an",
+"text": "If it's urgent, please call my mobile. If it's not urgent, please call my *mobile*.",
+"files": [
+"sam_1005b25aae9e"
+]
+},
+{
+"who": "an",
+"text": "If I don't pick up, I'm having my dinner. Please call my *mum*.",
+"files": [
+"sam_9be9b543f4b1"
+]
+},
+{
+"who": "n",
+"text": "At four minutes past nine, Mum's phone rings.",
+"files": [
+"scot_e8c4b5a4108d"
+]
+},
+{
+"who": "boss",
+"text": "I need the *model*.",
+"files": [
+"mafia_88da262e8fe7"
+]
+},
+{
+"who": "mum",
+"text": "Which one, love? The one with all the *tabs*?",
+"files": [
+"liz_f6dac59888b9"
+]
+},
+{
+"who": "n",
+"text": "She's fixed it before the *sprouts* are on.",
+"files": [
+"scot_e611d9917a6a"
+]
+},
+{
+"who": "boss",
+"text": "Who *is* this?",
+"files": [
+"mafia_095d82e59e46"
+]
+},
+{
+"who": "mum",
+"text": "It's his mother. And you can do your *own* page numbers.",
+"files": [
+"liz_e53e8851dc88"
+]
+},
+{
+"who": "n",
+"text": "She's a vice president now. He's on *potatoes*.",
+"files": [
+"scot_b333105737f2"
+]
+},
+{
+"who": "n",
+"text": "See what they get paid for it on *SimplyTK*. Then decide if your mum's *interested*.",
+"files": [
+"scot_f80f23a69349"
+]
+},
+{
+"who": "n",
+"text": "Salary predictor. Interview questions. OA prep. See the number on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"scot_a31678bc1572"
+]
+}
+]
+},
+{
+"id": "323",
+"slug": "every-christmas-film",
+"firm": "Goldman Sachs",
+"title": "EVERY CHRISTMAS\\nFILM",
+"voices": {
+"n": "liz",
+"him": "southern",
+"her": "priya"
+},
+"lines": [
+{
+"who": "n",
+"text": "Every Christmas film's the same. She's a banker at *Goldman Sachs*. Her car breaks down in a tiny village.",
+"files": [
+"liz_c1ad6b79bee8"
+]
+},
+{
+"who": "n",
+"text": "He owns a Christmas tree farm. It's losing *money*.",
+"files": [
+"liz_cf2e2f94c6eb"
+]
+},
+{
+"who": "him",
+"text": "You've forgotten the true meaning of *Christmas*.",
+"files": [
+"southern_6b5fac91f6b5"
+]
+},
+{
+"who": "her",
+"text": "You've forgotten to claim back the {V A T|*VAT*}.",
+"files": [
+"priya_a331d5a2c1f6"
+]
+},
+{
+"who": "n",
+"text": "It starts to snow. He takes her hand. She takes his *accounts*.",
+"files": [
+"liz_a14657e2f00e"
+]
+},
+{
+"who": "him",
+"text": "*Stay*.",
+"files": [
+"southern_d13dc0b8563c"
+]
+},
+{
+"who": "her",
+"text": "On these *margins*?",
+"files": [
+"priya_87a5a021a99f"
+]
+},
+{
+"who": "n",
+"text": "By New Year's Eve, she's bought the farm. And the four *next* to it.",
+"files": [
+"liz_14906cd287b1"
+]
+},
+{
+"who": "him",
+"text": "But what about *us*?",
+"files": [
+"southern_591994d06948"
+]
+},
+{
+"who": "her",
+"text": "You're Head of *Trees*.",
+"files": [
+"priya_fae8923ca3fd"
+]
+},
+{
+"who": "n",
+"text": "And in the end, she found what she was looking for. It was eleven per *cent*.",
+"files": [
+"liz_8f6dbff6086e"
+]
+},
+{
+"who": "n",
+"text": "She could read the accounts. *SimplyTK* has the interview questions, so you can read them *too*.",
+"files": [
+"liz_a0ea27eebc0f"
+]
+},
+{
+"who": "n",
+"text": "Interview questions. HireVue prep. CV rater. Find your eleven per cent on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"liz_a6aa70a7b1fe"
+]
+}
+]
+},
+{
+"id": "324",
+"slug": "the-twelve-days-of-rejection",
+"firm": "J.P. Morgan",
+"title": "THE 12 DAYS\\nOF REJECTION",
+"voices": {
+"n": "rp",
+"you": "jack",
+"ch": "crowd"
+},
+"lines": [
+{
+"who": "n",
+"text": "On the first day of Christmas, *J.P. Morgan* sent to me...",
+"files": [
+"rp_2d47fdb18e04"
+]
+},
+{
+"who": "you",
+"text": "An email from *no reply*.",
+"files": [
+"jack_ddda5f0ff5a5"
+]
+},
+{
+"who": "n",
+"text": "On the second day of Christmas...",
+"files": [
+"rp_ace6515496d0"
+]
+},
+{
+"who": "you",
+"text": "Two *HireVues*. And an email from *no reply*.",
+"files": [
+"jack_bf68be6d6831"
+]
+},
+{
+"who": "n",
+"text": "Let's skip to the *end*.",
+"files": [
+"rp_55d0ac537a3e"
+]
+},
+{
+"who": "ch",
+"text": "Twelve tabs open! Eleven logins locked! Ten quick tests! Nine hours of *Workday*!",
+"files": [
+"cock_0ed45ee48a0d",
+"funny_5f830be52fd6",
+"jack_b2f24e839038",
+"sam_1d04b76b3c66",
+"liz_edaa771ef22d"
+]
+},
+{
+"who": "ch",
+"text": "Eight minute maths! Seven stages! Six weeks' *silence*!",
+"files": [
+"cock_c80fcf937ab5",
+"funny_ef419ac72b90",
+"jack_037c20cd3008",
+"sam_7b9f95b3e272",
+"liz_b0553e44e518"
+]
+},
+{
+"who": "ch",
+"text": "Five! Round! *Super days*!",
+"files": [
+"cock_06e20f987960",
+"funny_493719c679c3",
+"jack_22f80c68677c",
+"sam_b1ae1fad4b2c",
+"liz_c935f932baed"
+]
+},
+{
+"who": "ch",
+"text": "Four cover letters! Three broken links! Two *HireVues*!",
+"files": [
+"cock_fb5f0e4016c1",
+"funny_10f784e37d8c",
+"jack_8721c1b79bb9",
+"sam_60ddb7fc961b",
+"liz_b324c3240e12"
+]
+},
+{
+"who": "you",
+"text": "And an email from *no reply*.",
+"files": [
+"jack_bfcd140b3ad4"
+]
+},
+{
+"who": "n",
+"text": "And what about the *partridge*?",
+"files": [
+"rp_ba336cda2456"
+]
+},
+{
+"who": "you",
+"text": "Oh, he got the job. His dad owns the *tree*.",
+"files": [
+"jack_1ad4480b0004"
+]
+},
+{
+"who": "n",
+"text": "If your dad doesn't own a tree, there's *SimplyTK*. The tests, the HireVues, and a tracker for all *twelve*.",
+"files": [
+"rp_fbeb8f9a9ff6"
+]
+},
+{
+"who": "n",
+"text": "OA prep. HireVue prep. Application tracker. Get past day one on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_3280bea8d08a"
+]
+}
+]
+},
+{
+"id": "325",
+"slug": "christmas-on-linkedin",
+"firm": "LinkedIn",
+"title": "CHRISTMAS ON\\nLINKEDIN",
+"voices": {
+"n": "funny",
+"cous": "mark",
+"mum": "liz",
+"nan": "liznan"
+},
+"lines": [
+{
+"who": "n",
+"text": "It's Christmas Day. And your cousin's on *LinkedIn*.",
+"files": [
+"funny_c9f999d2ca66"
+]
+},
+{
+"who": "cous",
+"text": "I'm humbled and honoured to announce, that I've had a second *helping*.",
+"files": [
+"mark_390ca4f8d8f6"
+]
+},
+{
+"who": "n",
+"text": "Four hundred *likes*.",
+"files": [
+"funny_7595caf93752"
+]
+},
+{
+"who": "cous",
+"text": "Today, my nan gave me socks. Most people would've said thank you. I said, what *problem* are we solving?",
+"files": [
+"mark_0326b2ff5d5b"
+]
+},
+{
+"who": "mum",
+"text": "Your dinner's going *cold*.",
+"files": [
+"liz_23a2aca71f7d"
+]
+},
+{
+"who": "cous",
+"text": "Here's what a turkey taught me about leadership. One. Preparation. Two. It gets *hot* in there. Three. *Agree*?",
+"files": [
+"mark_2c3628a5616b"
+]
+},
+{
+"who": "n",
+"text": "Then Nan makes an account. It's her very first post.",
+"files": [
+"funny_fb8708a7d020"
+]
+},
+{
+"who": "nan",
+"text": "He still can't tie his own *laces*. Agree?",
+"files": [
+"liz_c9ecae1123a3"
+]
+},
+{
+"who": "n",
+"text": "Forty *thousand* likes. *Goldman's* asked for her CV.",
+"files": [
+"funny_8624973ff364"
+]
+},
+{
+"who": "n",
+"text": "She said one real thing. That's all a good CV *is*. *SimplyTK* will rate yours and tell you which line to *cut*.",
+"files": [
+"funny_234db4eaadc5"
+]
+},
+{
+"who": "n",
+"text": "CV rater. Interview questions. HireVue prep. Say something real on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"funny_11ed40664715"
+]
+}
+]
+},
+{
+"id": "326",
+"slug": "mum-framed-your-rejection",
+"firm": "Goldman Sachs",
+"title": "MUM FRAMED YOUR\\nREJECTION",
+"voices": {
+"n": "scot",
+"mum": "liz",
+"you": "sam",
+"gd": "grandpa"
+},
+"lines": [
+{
+"who": "n",
+"text": "You got an email from *Goldman Sachs*. Your mum didn't read past \"Dear Tom\". She's had it *framed*.",
+"files": [
+"scot_185ac34f5430"
+]
+},
+{
+"who": "mum",
+"text": "They wrote to him! *Personally*!",
+"files": [
+"liz_a7362498ec28"
+]
+},
+{
+"who": "n",
+"text": "She's told the whole street. There's fourteen people here for Christmas dinner. There's a cake, shaped like a *bank*.",
+"files": [
+"scot_75c998e955df"
+]
+},
+{
+"who": "you",
+"text": "Mum. It says *unfortunately*.",
+"files": [
+"sam_9062c1d80279"
+]
+},
+{
+"who": "mum",
+"text": "He's so *modest*.",
+"files": [
+"liz_1afe3399434b"
+]
+},
+{
+"who": "n",
+"text": "Then Grandad stands up. He hasn't stood up since the *summer*.",
+"files": [
+"scot_05fb8e4234d0"
+]
+},
+{
+"who": "gd",
+"text": "First one in the family... to hear *back*.",
+"files": [
+"grandpa_e503f1977220"
+]
+},
+{
+"who": "n",
+"text": "And you look at the frame. And you look at the cake. And you've got two choices.",
+"files": [
+"scot_73e4b75c75e3"
+]
+},
+{
+"who": "n",
+"text": "You can tell them the truth. Or you've got nine months, to make it *true*.",
+"files": [
+"scot_ad405ada4937"
+]
+},
+{
+"who": "you",
+"text": "I start in *June*.",
+"files": [
+"sam_80af04c85921"
+]
+},
+{
+"who": "n",
+"text": "So get her one worth framing. *SimplyTK* has the test, the HireVue, and nine months of *practice*.",
+"files": [
+"scot_c87430faef7c"
+]
+},
+{
+"who": "n",
+"text": "OA prep. HireVue prep. Streaks. Make it true on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"scot_964137f835a2"
+]
+}
+]
+},
+{
+"id": "327",
+"slug": "hirevue-on-christmas-day",
+"firm": "Bank of America",
+"title": "A HIREVUE ON\\nCHRISTMAS DAY",
+"voices": {
+"n": "cock",
+"hv": "pro",
+"dad": "mark",
+"you": "jack",
+"nan": "liznan"
+},
+"lines": [
+{
+"who": "n",
+"text": "Your *Bank of America* HireVue closes at midnight. It's Christmas Day. You're in your childhood bedroom. There's a tractor on the *duvet*.",
+"files": [
+"cock_5fe4aef6ef0f"
+]
+},
+{
+"who": "hv",
+"text": "Tell me about a time you stayed calm under pressure.",
+"files": [
+"pro_d99221eee2f4"
+]
+},
+{
+"who": "n",
+"text": "Behind you, the door opens. It's Dad. He's in a paper hat. He's got the pudding. It's on *fire*.",
+"files": [
+"cock_6f345df5c874"
+]
+},
+{
+"who": "dad",
+"text": "Where d'you want *this*?",
+"files": [
+"mark_f9421697bc01"
+]
+},
+{
+"who": "you",
+"text": "So. In my second year...",
+"files": [
+"jack_3486f5a2450e"
+]
+},
+{
+"who": "n",
+"text": "Now the *curtain's* on fire.",
+"files": [
+"cock_605047fcf31c"
+]
+},
+{
+"who": "you",
+"text": "I was working in a small team...",
+"files": [
+"jack_ff27b6f6a87c"
+]
+},
+{
+"who": "nan",
+"text": "Is this the *Zoom*? Hello, love!",
+"files": [
+"liz_24402c607279"
+]
+},
+{
+"who": "you",
+"text": "And I *delegated*.",
+"files": [
+"jack_98661091a061"
+]
+},
+{
+"who": "n",
+"text": "You point. Dad gets the window. Nan gets the squash. The dog gets the *pudding*.",
+"files": [
+"cock_d3271aeffbef"
+]
+},
+{
+"who": "you",
+"text": "And in the end, nobody got *hurt*.",
+"files": [
+"jack_ece3960c0bc9"
+]
+},
+{
+"who": "n",
+"text": "Thirty seconds. You smile. It's snowing on your *head*.",
+"files": [
+"cock_bac098f75dff"
+]
+},
+{
+"who": "n",
+"text": "They said it was the best live example they'd ever *seen*.",
+"files": [
+"cock_720b750b0dbc"
+]
+},
+{
+"who": "n",
+"text": "Practise it before the pudding arrives. On *SimplyTK*, you can stop, and go *again*.",
+"files": [
+"cock_7d4aba5b8779"
+]
+},
+{
+"who": "n",
+"text": "HireVue prep. Interview questions. CV rater. Stay calm on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"cock_89b158edda20"
+]
+}
+]
+},
+{
+"id": "328",
+"slug": "dad-got-a-gilet",
+"firm": "Goldman Sachs",
+"title": "DAD GOT\\nA GILET",
+"voices": {
+"n": "funny",
+"dad": "rp",
+"mum": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "Never buy your dad a *gilet*. He put it on at nine. By quarter past, he was a managing director at *Goldman Sachs*.",
+"files": [
+"funny_210d8a99ec24"
+]
+},
+{
+"who": "dad",
+"text": "Morning, team. Where are we on the *turkey*?",
+"files": [
+"rp_5d763dff513d"
+]
+},
+{
+"who": "mum",
+"text": "It's in the oven, Ian.",
+"files": [
+"liz_18e9b5cca628"
+]
+},
+{
+"who": "dad",
+"text": "Let's take that *offline*.",
+"files": [
+"rp_903f3ab91af5"
+]
+},
+{
+"who": "n",
+"text": "He's never cooked in his life. But he'd like to see some other *options* on the potatoes.",
+"files": [
+"funny_8727e977728b"
+]
+},
+{
+"who": "dad",
+"text": "I'm hearing socks. What's the *upside*?",
+"files": [
+"rp_311ed21227e0"
+]
+},
+{
+"who": "mum",
+"text": "Ian. Take it *off*.",
+"files": [
+"liz_2cf71da20372"
+]
+},
+{
+"who": "dad",
+"text": "I've got a hard stop at *three*.",
+"files": [
+"rp_76e97c6095a1"
+]
+},
+{
+"who": "n",
+"text": "He does. By two fifty eight, he's asleep in the *chair*.",
+"files": [
+"funny_4ab34cd57f37"
+]
+},
+{
+"who": "n",
+"text": "So Mum unzips it. Very. Very. *Slowly*. And then she tries it *on*.",
+"files": [
+"funny_cc2bf7282b41"
+]
+},
+{
+"who": "mum",
+"text": "Right. Who wants to keep their *job*?",
+"files": [
+"liz_a1b952684bc3"
+]
+},
+{
+"who": "n",
+"text": "Get your own gilet. *SimplyTK* has the test you've got to pass before they give you *one*.",
+"files": [
+"funny_2fa9dacbad19"
+]
+},
+{
+"who": "n",
+"text": "OA prep. HireVue prep. Interview questions. Earn the gilet on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"funny_0b5393089980"
+]
+}
+]
+},
+{
+"id": "329",
+"slug": "the-bank-that-paid-twice",
+"firm": "Santander",
+"title": "£130 MILLION\\nBY ACCIDENT",
+"voices": {
+"n": "mafia",
+"man": "cock",
+"bank": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "This really happened. On Christmas Day, twenty twenty one, a bank gave away a hundred and thirty *million* pounds. By *accident*.",
+"files": [
+"mafia_5c8e4ef1c3b6"
+]
+},
+{
+"who": "n",
+"text": "Seventy five thousand payments. Wages. Bills. Everybody who got paid that morning, got paid *twice*.",
+"files": [
+"mafia_2318621b6205"
+]
+},
+{
+"who": "man",
+"text": "Merry Christmas to *me*!",
+"files": [
+"cock_0cb23b1c8bd4"
+]
+},
+{
+"who": "n",
+"text": "It was a scheduling glitch. So then the bank had to go and ask for it *back*.",
+"files": [
+"mafia_31887195f49c"
+]
+},
+{
+"who": "bank",
+"text": "Hi! Do you still... *have* it?",
+"files": [
+"liz_4afcef350033"
+]
+},
+{
+"who": "man",
+"text": "I've got a *hot tub*.",
+"files": [
+"cock_bf7629ab7dd1"
+]
+},
+{
+"who": "n",
+"text": "And the money was sitting in loads of other banks. Who had to ask *their* customers. After the *sales*.",
+"files": [
+"mafia_678a7825b9c9"
+]
+},
+{
+"who": "n",
+"text": "And the name of the bank, that gave everybody a present, on Christmas Day?",
+"files": [
+"mafia_c4c658d8442c"
+]
+},
+{
+"who": "n",
+"text": "*Santa*. {Nder|*nder*}.",
+"files": [
+"mafia_74e9142dc39c"
+]
+},
+{
+"who": "n",
+"text": "You can't make it up. But you can bring it up in your interview. *SimplyTK* has the questions where it *fits*.",
+"files": [
+"mafia_e0821873d841"
+]
+},
+{
+"who": "n",
+"text": "Interview questions. HireVue prep. OA prep. Check it twice on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"mafia_a750923b0ecd"
+]
+}
+]
+},
+{
+"id": "330",
+"slug": "her-dads-an-md",
+"firm": "J.P. Morgan",
+"title": "HER DAD'S\\nAN MD",
+"voices": {
+"n": "sam",
+"dad": "rp",
+"you": "jack",
+"gf": "priya"
+},
+"lines": [
+{
+"who": "n",
+"text": "You're meeting your girlfriend's parents for Christmas. Her dad runs a team at *J.P. Morgan*. He's printed an *agenda*.",
+"files": [
+"sam_208aee73e34b"
+]
+},
+{
+"who": "dad",
+"text": "So. Why *our* family?",
+"files": [
+"rp_6cd749f626d9"
+]
+},
+{
+"who": "you",
+"text": "I love your values.",
+"files": [
+"jack_7bf1d275411d"
+]
+},
+{
+"who": "dad",
+"text": "Everybody says that. *Which* ones?",
+"files": [
+"rp_0a8b868f8385"
+]
+},
+{
+"who": "you",
+"text": "The *roast* ones?",
+"files": [
+"jack_0aefe4ee09b5"
+]
+},
+{
+"who": "n",
+"text": "There's a numerical test with the starter. There's a group exercise. It's the *washing up*.",
+"files": [
+"sam_4f21b626c9f0"
+]
+},
+{
+"who": "dad",
+"text": "I should mention. There's one other *candidate*.",
+"files": [
+"rp_24c75a3f1492"
+]
+},
+{
+"who": "n",
+"text": "The doorbell goes. It's her *ex*. He's brought a *cheeseboard*.",
+"files": [
+"sam_23ed22156874"
+]
+},
+{
+"who": "gf",
+"text": "Dad. *Stop* it.",
+"files": [
+"priya_280fdc7684e5"
+]
+},
+{
+"who": "n",
+"text": "Six to eight weeks later, you get an email.",
+"files": [
+"sam_edbb10779dd8"
+]
+},
+{
+"who": "dad",
+"text": "We are delighted to invite you... to *Easter*.",
+"files": [
+"rp_3f16c45ac711"
+]
+},
+{
+"who": "n",
+"text": "\"Why us\" needs a real answer. *SimplyTK* asks you on camera, so you've got one *ready*.",
+"files": [
+"sam_ebb9b0944452"
+]
+},
+{
+"who": "n",
+"text": "HireVue prep. Interview questions. OA prep. Get invited back on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"sam_a06609e5eb21"
+]
+}
+]
+},
+{
+"id": "331",
+"slug": "the-candle-that-broke-the-economy",
+"firm": "2008",
+"title": "THE CANDLE THAT\\nBROKE THE ECONOMY",
+"voices": {
+"n": "rp",
+"mark": "mark",
+"jean": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "Nobody wants this *candle*. You gave it to Auntie Jean. Jean gave it to Carol. Carol gave it to Steve. Steve thought it was *cheese*.",
+"files": [
+"rp_6f1e76785727"
+]
+},
+{
+"who": "n",
+"text": "It's been round the whole family. Nobody's ever *lit* it.",
+"files": [
+"rp_6e2bdc3edfac"
+]
+},
+{
+"who": "n",
+"text": "But your Uncle Mark works at a bank. And he's had an *idea*. He takes the candle, some bath salts, and a very old chutney. And he puts a *bow* on it.",
+"files": [
+"rp_c17597ed5f7b"
+]
+},
+{
+"who": "mark",
+"text": "It's a *hamper*.",
+"files": [
+"mark_428ae36dcaad"
+]
+},
+{
+"who": "n",
+"text": "Now everybody wants one. People are borrowing money to buy *hampers*. There are hampers full of other *hampers*.",
+"files": [
+"rp_9566eaa9cdec"
+]
+},
+{
+"who": "n",
+"text": "Until one Christmas, somebody actually looks *inside*.",
+"files": [
+"rp_3e3f060d0e07"
+]
+},
+{
+"who": "jean",
+"text": "It's the *candle*.",
+"files": [
+"liz_2c599fc4571d"
+]
+},
+{
+"who": "n",
+"text": "So everybody opens theirs. It's *all* the candle.",
+"files": [
+"rp_20a44734f948"
+]
+},
+{
+"who": "n",
+"text": "That's two thousand and eight. With *mortgages*.",
+"files": [
+"rp_c582645dfe11"
+]
+},
+{
+"who": "n",
+"text": "Now you can explain two thousand and eight. *SimplyTK* has the other questions they'll ask you about *banks*.",
+"files": [
+"rp_6e2f8c48d8f2"
+]
+},
+{
+"who": "n",
+"text": "Interview questions. HireVue prep. CV rater. Look inside the hamper on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_1e71bf560356"
+]
+}
+]
+},
+{
+"id": "332",
+"slug": "christmas-dinner-at-morgan-stanley",
+"firm": "Morgan Stanley",
+"title": "CHRISTMAS DINNER,\\nPLEASE FIX",
+"voices": {
+"n": "mark",
+"sis": "priya",
+"you": "jack",
+"mum": "liz",
+"nan": "liznan"
+},
+"lines": [
+{
+"who": "n",
+"text": "It's three in the morning. You're peeling potatoes. Your family runs Christmas dinner like *Morgan Stanley*, and *you're* the analyst.",
+"files": [
+"mark_5c403f61ee72"
+]
+},
+{
+"who": "n",
+"text": "Your sister's the associate. She hasn't peeled anything. She's checking how *you* peel.",
+"files": [
+"mark_721f9f3ff171"
+]
+},
+{
+"who": "sis",
+"text": "These aren't *aligned*.",
+"files": [
+"priya_37e47a6befe6"
+]
+},
+{
+"who": "you",
+"text": "They're *potatoes*.",
+"files": [
+"jack_24e77eb20f6e"
+]
+},
+{
+"who": "sis",
+"text": "Please *fix*.",
+"files": [
+"priya_48eae9306ca9"
+]
+},
+{
+"who": "n",
+"text": "Dad's the vice president. He said he'd do the gravy. He said it in *October*.",
+"files": [
+"mark_57b76b81528f"
+]
+},
+{
+"who": "n",
+"text": "Then Mum walks in. She's the managing director. She looks at your turkey for four *seconds*.",
+"files": [
+"mark_dd45bbffde37"
+]
+},
+{
+"who": "mum",
+"text": "Can we see it as a *chicken*?",
+"files": [
+"liz_bb148adc39ed"
+]
+},
+{
+"who": "n",
+"text": "Six hours. Version nineteen. Turkey. Final. Final. Use *this* one.",
+"files": [
+"mark_560238e6d9e1"
+]
+},
+{
+"who": "n",
+"text": "And you carry it out. And you put it in front of Nan.",
+"files": [
+"mark_bf5fea40942e"
+]
+},
+{
+"who": "nan",
+"text": "Ooh, no. I only wanted the *soup*.",
+"files": [
+"liz_0ee1168fff29"
+]
+},
+{
+"who": "n",
+"text": "The client... only ever wanted the *soup*.",
+"files": [
+"mark_94171832c5de"
+]
+},
+{
+"who": "n",
+"text": "Ask what they want first. *SimplyTK* shows you what each firm *asks*, before you peel *anything*.",
+"files": [
+"mark_374ee857a33d"
+]
+},
+{
+"who": "n",
+"text": "Interview questions. OA prep by firm. HireVue prep. Find out what they want on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"mark_0302ce056476"
+]
+}
+]
 }
 ]
