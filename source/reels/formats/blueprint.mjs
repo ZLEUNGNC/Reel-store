@@ -1,6 +1,6 @@
 // Blueprint: white and cyan lines on blue, everything measured. Runs on core/lesson.mjs
 import { U, PR, G, B, R, C, S, T, Q, D, poly, texq, N, sin, cos, abs, PI, TAU, cl, lerp, eio, eo, ei, back, rng, shade, tube, rod, setRod, THREE } from '../../core/base2.mjs';
-import { lesson, view, intro, plate } from '../../core/lesson.mjs'; import * as SK from '../../core/skins.mjs';
+import { lesson, view, guest, place, mouth, intro, plate } from '../../core/lesson.mjs'; import * as SK from '../../core/skins.mjs';
 const LN = '#cfeaff!', LOOK = { sun: [-.5, .9, .8], key: [1.05, 1.1, 1.2], sky: [.55, .64, .86], ground: [.34, .4, .58], bgt: [.035, .14, .34], bgb: [.05, .19, .42], bloom: .05, vig: .16, exp: 1 };
 const grid = (g, W, H) => { g.fillStyle = '#0c3474'; g.fillRect(0, 0, W, H); for (let i = 0; i <= 60; i++) { g.strokeStyle = i % 5 ? 'rgba(160,210,255,.10)' : 'rgba(160,210,255,.26)'; g.lineWidth = i % 5 ? 1.5 : 2.5; g.beginPath(); g.moveTo(i * W / 60, 0); g.lineTo(i * W / 60, H); g.moveTo(0, i * H / 60); g.lineTo(W, i * H / 60); g.stroke(); } };
 const sheet = s => s.add(texq(44, 44, grid, 0, 6, -6, 0, { glow: 1, res: 48 })); const edge = (a, b, r = .02, c = LN) => rod(a, b, r, c, 5); const frame = (x0, y0, z0, x1, y1, z1, r) => { const X = [x0, x1], Y = [y0, y1], Z = [z0, z1], o = []; for (const y of Y) for (const z of Z) o.push(edge([x0, y, z], [x1, y, z], r)); for (const x of X) for (const z of Z) o.push(edge([x, y0, z], [x, y1, z], r)); for (const x of X) for (const y of Y) o.push(edge([x, y, z0], [x, y, z1], r)); return G(...o); };
@@ -9,8 +9,9 @@ const F = {};
 // ------------------------------------------------------------------ 47 · three phones. One floor is .06 high
 const TAB = (() => { const o = [Array(10).fill(0)]; for (let k = 1; k <= 3; k++) { o[k] = [0]; for (let d = 1; d <= 9; d++) o[k][d] = o[k][d - 1] + o[k - 1][d - 1] + 1; } return o; })();
 F.QQ47 = lesson({
-  skin: SK.blueprint, n: 13, ask: 5, feats: ['Quant puzzles', 'Sequences', 'Interview questions'], mood: 'night', look: LOOK, music: 'doc*.65', cy: [820, 930, 610], y0: 944,
+  skin: SK.blueprint, n: 14, ask: 5, feats: ['Quant puzzles', 'Sequences', 'Interview questions'], mood: 'night', look: LOOK, music: 'doc*.65', cy: [820, 930, 610], y0: 944,
   facts: [['2@3', 'phones', '3', 'g'], ['2@100', 'floors', '100', 'b'], ['4@gone', 'broken', 'gone', 'r']],
+  cast: { o: ['s2 h:curtain/brown t:hoodie/white/royal l:navy', 0, 0, 0, { to: 'cam', arm: 'rest' }] }, acts: { 13: 'o:pout+offer', 14: 'o:sad+offer' },
   work: [['10@box', 'box = left + above left + 1', { b: '+' }]], answer: ['12@9#2', '9 drops'],
   set(s) {
     const F_ = s.F_ = .06, H = 6, bw = 2.5, bd = 1.2, bx = -.75; s.bx = bx; s.bw = bw; sheet(s); s.add(B(60, .04, 12, '#0f3f8a', 0, -.05, 0), edge([-12, 0, .7], [12, 0, .7], .022));
@@ -19,8 +20,8 @@ F.QQ47 = lesson({
     const phone = () => G(R(.34, .66, .06, '#0a1020', 0, -.33, 0, .03), Q(.28, .56, '#a9dcff!', 0, 0, .034)); const ph = N(3, () => { const o = phone(); s.add(o); return o; }); const dr = phone(); s.add(dr); const sh = N(14, i => { const m = B(.09, .02, .09, i % 2 ? '#a9dcff' : '#0a1020'); s.add(m); const r = rng('sh' + i); m.v = [(r() - .5) * 2.2, 1.2 + r() * 1.6]; return m; });
     const k0 = intro(s, plate('BLOOMBERG', 'Three phones #47', 3.6, 1.7, { bg: '#05070c', c: '#ffffff', ly: .35, lw: .84, fz: .1, res: 560 }), 0, 7.4, 2);
     const w = (n, q, o = 0) => s.wt(n, q) + o; s.X = bx + bw / 2 + .55; s.D = [[w(4, 'survives') - .45, 18, 0], [w(4, 'breaks') - .45, 70, 1]]; for (const [a, , b] of s.D) s.sfx.push({ n: 'slidedown', t: a, g: .3 }, { n: b ? 'crash' : 'boing', t: a + .5, g: .5 });
-    view(s, [k0, [{ t: .95 }, [.1, 3.4, 23], [.1, 2.95, 0], 34, 1.8], [5, [.1, 3.4, 27.5], [.1, 2.95, 0], 34, 1], ['7+-.8', [1.05, 4.1, 41.5], [1.05, 4.1, 0], 34, 1.1]], .25);
-    return t => {
+    view(s, [k0, [{ t: .95 }, [.1, 3.4, 23], [.1, 2.95, 0], 34, 1.8], [5, [.1, 3.4, 27.5], [.1, 2.95, 0], 34, 1], ['7+-.8', [1.05, 4.1, 41.5], [1.05, 4.1, 0], 34, 1.1]], .25); const own = guest(s, 'o', { x: 700, y: 585, h: 215, roll: .04 });
+    return t => { own(t);
       ph.forEach((o, i) => { const k = cl((t - w(2, '3') - i * .15) / .3); o.visible = k > 0; o.position.set(lerp(s.X + .62, 4.95, s.pin(t)) + i * .52, 3.2, .3); o.scale.setScalar(Math.max(.01, k < 1 ? back(k) : 1)); o.rotation.y = .3 * sin(t * 1.3 + i); });
       dr.visible = false; sh.forEach(m => m.visible = false); for (const [a, f, brk] of s.D) { const q = t - a; if (q < 0 || t > s.M.q + (brk ? 0 : -.4)) continue; const y0 = f * F_ + .33, x = s.X; if (q < .5) { dr.visible = true; dr.position.set(x, lerp(y0, .33, (q / .5) ** 2), .5); dr.rotation.z = q * 5 * (brk ? 1 : 0); } else if (!brk) { if (t < s.D[1][0]) { dr.visible = true; const e = q - .5; dr.position.set(x, .33 + abs(sin(e * 7)) * .4 * Math.exp(-e * 2.6), .5); dr.rotation.z = 0; } } else sh.forEach(m => { const e = Math.min(q - .5, .7); m.visible = true; m.position.set(x + m.v[0] * e, Math.max(.01, m.v[1] * e - 2.6 * e * e), .5); m.rotation.set(e * 5, m.v[0] * 3, e * 4); }); }
     };
@@ -49,8 +50,9 @@ F.QQ47 = lesson({
 // ------------------------------------------------------------------ 420 · round the corner. Plan of two corridors, 1 m = 1 unit. The sofa's ends run along the two outside walls
 const LS = 2 * Math.SQRT2;
 F.QQ420 = lesson({
-  skin: SK.blueprint, n: 12, ask: 4, feats: ['Quant puzzles', 'Brainteasers', 'Interview questions'], mood: 'night', look: LOOK, music: 'doc*.65', cy: [820, 940, 628], y0: 976,
+  skin: SK.blueprint, n: 13, ask: 4, feats: ['Quant puzzles', 'Brainteasers', 'Interview questions'], mood: 'night', look: LOOK, music: 'doc*.65', cy: [820, 940, 628], y0: 976,
   facts: [['2@1', 'corridors', '1 m wide', 'b'], ['3@thin', 'sofa', 'long, thin', 'g'], ['3@flat', '', 'flat on the floor', 'n']],
+  cast: { m: ['s3 h:buzz/ginger t:overall/royal/white l:navy f:brown beard:ginger hat:cap/orange', 0, 0, 0, { to: 'cam', arm: 'hips' }] }, acts: { 12: 'm:tired+hips', 13: 'm:tired+wipe' },
   work: [['6@inside', 'the inside corner stops it'], ['7@tightest', 'tightest half way, at {r|45°}'], ['8@half', 'half = diagonal of a 1 m square'], ['9@root', 'diagonal = √2 = {g|1.41 m}']], answer: ['11@2.83', '1.41 + 1.41 = 2.83 m'],
   set(s) {
     const E = 3.7, H = .5, W1 = '#1b5fc0', p3 = (x, y) => [x, 0, -y]; const fl = texq(E, E, (g, w, h) => { g.fillStyle = '#0a2c66'; g.fillRect(0, 0, w, h); g.fillStyle = '#3f8ff0'; g.fillRect(0, h * (1 - 1 / E), w, h / E); g.fillRect(0, 0, w / E, h); g.strokeStyle = 'rgba(255,255,255,.4)'; g.lineWidth = 3; for (let i = 1; i < E * 2; i++) { const q = i * w / E / 2; g.beginPath(); g.moveTo(q, h * (1 - 1 / E)); g.lineTo(q, h); g.moveTo(0, h - q); g.lineTo(w / E, h - q); g.stroke(); } }, E / 2, .002, -E / 2, 0, { res: 220, glow: 1 }).rx(-PI / 2); s.add(texq(44, 44, grid, 0, -.02, 0, 0, { glow: 1, res: 48 }).rx(-PI / 2), fl);
@@ -58,8 +60,8 @@ F.QQ420 = lesson({
     const sofa = G(R(1, .26, .13, '#ffd45e', 0, .05, 0, .02)); s.add(sofa); const k0 = intro(s, plate('SIG', 'Round the corner #420', 3.4, 1.7, { bg: '#ffffff', c: '#0a2f68', c2: '#0a2f68', ly: .38, lw: .8, fz: .1, res: 560 }), 1.4, 6.5, 5, { rx: -.7, up: 9 });
     // the sofa's angle: slides in from the right, turns, leaves at the top. Stops half way when he says so
     const w = (n, q, o = 0) => s.wt(n, q) + o, D45 = PI / 4; const K_ = [[w(3, 'get') - .2, .12], [w(3, 'flat') + .6, 1.42], [w(4) - .1, 1.42], [w(4) + .6, .5], [w(6) + .1, .28], [w(6, 'stops') + .2, 1.2], [w(7), 1.2], [w(7, 'half') + .1, D45]]; s.th = t => { let v = K_[0][1]; for (let i = 1; i < K_.length; i++) { const [a, x] = K_[i - 1], [b, y] = K_[i]; if (t >= a) v = lerp(x, y, eio(cl((t - a) / (b - a)))); } return v; }; s.sfx.push({ n: 'slide', t: K_[0][0], g: .3 }, { n: 'slide', t: K_[4][0], g: .3 });
-    view(s, [k0, [{ t: .95 }, [1.72, 13.2, 3.3], [1.72, 0, -1.72], 34, 1.9], [4, [1.72, 13.8, 3.4], [1.72, 0, -1.7], 34, 1], ['6+-.8', [1.72, 15.6, 3.6], [1.72, 0, -1.68], 34, 1.1]], .1);
-    return t => { const a = s.th(t), x = LS * cos(a), y = LS * sin(a); sofa.visible = t > w(3) - .1; sofa.position.set(x / 2, 0, -y / 2); sofa.rotation.y = PI - a; sofa.rotation.y = -(PI - a); sofa.rotation.y = a * -1 * -1; sofa.rotation.y = -a; sofa.scale.set(LS, 1, 1); };
+    view(s, [k0, [{ t: .95 }, [1.72, 13.2, 3.3], [1.72, 0, -1.72], 34, 1.9], [4, [1.72, 13.8, 3.4], [1.72, 0, -1.7], 34, 1], ['6+-.8', [1.72, 15.6, 3.6], [1.72, 0, -1.68], 34, 1.1]], .1); const mover = guest(s, 'm', { x: 330, y: 600, h: 225, roll: -.05 });
+    return t => { mover(t); const a = s.th(t), x = LS * cos(a), y = LS * sin(a); sofa.visible = t > w(3) - .1; sofa.position.set(x / 2, 0, -y / 2); sofa.rotation.y = PI - a; sofa.rotation.y = -(PI - a); sofa.rotation.y = a * -1 * -1; sofa.rotation.y = -a; sofa.scale.set(LS, 1, 1); };
   },
   draw(k) {
     const { t, s, on, past, P, at } = k, y = .52, a = s.th(t), p3 = (x, v, h = .34) => [x, h, -v]; const ex = LS * cos(a), ey = LS * sin(a);

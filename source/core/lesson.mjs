@@ -1,4 +1,4 @@
-// The 3D quant reels. Every one runs the same way, whatever it looks like:
+// The 3D quant reels. Every one runs the same way, whatever it looks like, and every one has a quip from somebody in the scene just before the ending:
 //   banner -> facts (each number stays) -> the final question, big -> "pause the video" -> the question shrinks and stays pinned -> working, one line under another, nothing removed -> ending.
 // lesson({ skin, n, ask, facts, work, answer, feats, set(s), draw(k) }) makes the reel. The looks are in skins.mjs.
 import * as X from './gfx.mjs'; import * as K from './kit.mjs'; import { when, plate } from './quant.mjs'; import { say, fin, small, hs } from './flat.mjs';
@@ -36,6 +36,13 @@ export const orbit = (s, keys, drift = .25) => { const L = keys.map(([w, o, d = 
 // the firm's sign: fills the first second, then lifts out of the way
 // gives the camera key for the very start
 export const intro = (s, bn, x, y, z, { up: h = 7, t0 = 1.5, fill = 960, rx = 0 } = {}) => { const b = new THREE.Box3().setFromObject(bn), w = b.max.x - b.min.x; bn.position.set(x, y, z); if (rx) bn.rotation.x = rx; s.add(bn); s.bnr = t => { const k = ei((t - t0) / 1.1); bn.position.y = y + h * k; bn.visible = k < 1; }; const D = 960 / Math.tan(17 * PI / 180) * w / fill; return [{ t: 0 }, [x, y - sin(rx) * D, z + cos(rx) * D], [x, y, z], 34, 0]; };
+// ---- somebody who turns up for the quip at the end
+// place(s, t, obj, o): puts obj in front of the camera, whatever angle the camera is at. o: x, y = where the point `up` above its origin lands on the screen, h = how many pixels `unit` scene units become, roll and yaw in radians, near = how far towards the scene it stands (0..1)
+export const place = (s, t, obj, { x, y, h, unit = .56, up = 1.45, roll = 0, yaw = 0, near = .55 }) => { const c = s.cams.path(t), d = [0, 1, 2].map(i => c.look[i] - c.eye[i]), D = Math.hypot(...d), f = nrm(d), r = nrm([-f[2], 0, f[0]]), u = [r[1] * f[2] - r[2] * f[1], r[2] * f[0] - r[0] * f[2], r[0] * f[1] - r[1] * f[0]]; const e = D * near, k = e / (960 / Math.tan(c.fov * PI / 360)), S = h * k / unit, q = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(new THREE.Vector3(...r), new THREE.Vector3(...u), new THREE.Vector3(...f.map(v => -v)))); q.multiply(new THREE.Quaternion().setFromEuler(new THREE.Euler(0, yaw, roll, 'ZYX'))); obj.quaternion.copy(q); obj.scale.setScalar(S); const o = new THREE.Vector3(0, up * S, 0).applyQuaternion(q); obj.position.set(...[0, 1, 2].map(i => c.eye[i] + f[i] * e + r[i] * (x - 540) * k + u[i] * (960 - y) * k)).sub(o); };
+// guest(s, who, o): who is in the cast and says the line before the last one. They come in from = 'below' (behind the working), 'left', 'right' or 'above', and stay. The labels on the scene fade out behind them unless keep is set. Returns the function to call every frame
+export const guest = (s, who, { from = 'below', x = 540, y = 560, h = 215, roll = 0, early = .45, keep, sfx = 'swish', obj, ...o } = {}) => { const root = obj || s.P[who].root, u = s.u[s.u.length - 2], t0 = u.s - early, off = { below: [0, 760], above: [0, -900], left: [-760, 0], right: [760, 0] }[from]; s.gst = t0; s.sfx.push({ n: sfx, t: t0, g: .4 }); if (!keep) s.labA = t => 1 - cl((t - t0) / .3); return t => { root.visible = t >= t0; if (t < t0) return 0; const k = t - t0 > .5 ? 1 : 1 - Math.pow(1 - (t - t0) / .5, 3) * Math.cos((t - t0) * 7); place(s, t, root, { x: x + off[0] * (1 - k), y: y + off[1] * (1 - k), h, roll: roll + .012 * sin(t * 2.1), ...o }); return cl(k); }; };
+// how wide a mouth should be open right now, for heads that aren't people (a snowman, a pigeon)
+export const mouth = (s, who, t) => { const u = s.speaker(t); return u && u.who === who ? Math.pow(cl(s.env(u, t)), .7) : 0; };
 // ---- the reel
 const BX = 46, BW = 988;
 export const lesson = d => {
@@ -52,7 +59,7 @@ export const lesson = d => {
     },
     under(g, t, c, Q_) {
       const s = Q_.show, M = s.M, k = tools(g, s, t, S), out = 1 - cl((t - M.e) / .35), pin = s.pin(t), at = k.at; g.save(); g.globalAlpha = out;
-      if (d.draw && out > 0) { g.save(); d.draw(k); g.restore(); }
+      if (d.draw && out > 0) { g.save(); if (s.labA) g.globalAlpha *= s.labA(t); d.draw(k); g.restore(); }
       if (S.scrim && out > 0) S.scrim(g, pin);
       if (out > 0) {
         // ---- facts: small plates near the bottom at first, then the top of the working area
