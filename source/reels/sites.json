@@ -231,5 +231,14 @@
 },
 "304": {
 "scr": "track"
+},
+"305": {
+"scr": "daily, streak@minutes"
+},
+"306": {
+"scr": "firms"
+},
+"307": {
+"scr": "hire"
 }
 }
