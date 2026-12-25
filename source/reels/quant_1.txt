@@ -31,7 +31,7 @@ n: That's three votes out of five. And pirate {one|1} keeps {ninety eight|98}.
 c: Lovely thing, democracy.
 n: And that's about it. Now lock in, and go and practise the next one at simplytk.com. Comment SimplyTK for the link.
 # QQ395 | bridge-at-night-395 | GOLDMAN SACHS | Bridge at night #395
-voices n=calm
+voices n=calm m=grandpa
 n: Goldman Sachs asked this question in a real interview.
 n: Four people have to cross a bridge at night.
 n: On their own, they'd take {one|1} minute, {two|2} minutes, {five|5} minutes and {ten|10} minutes.
@@ -45,9 +45,10 @@ n: So {one|1} and {two|2} go first. That's {two|2} minutes. Then {one|1} brings 
 n: Now {five|5} and {ten|10} cross together. That makes {thirteen|13}.
 n: {Two|2} was waiting there, so she brings the torch back. {Fifteen|15}.
 n: Then {one|1} and {two|2} cross again. The answer is {seventeen|17} minutes.
+m: Sorry everyone. I was on mute.
 n: And that's about it. Now lock in, and practise the next question at simplytk.com. Comment SimplyTK for the link.
 # QQ35 | fastest-riders-35 | OPTIVER | Fastest riders #35
-voices n=calm
+voices n=calm r=jack
 n: Optiver asked this question in a real interview.
 n: You've got {twenty five|25} riders, and you need to find the fastest {three|3}.
 n: Only {five|5} can race at a time. There's no stopwatch, so all you see is the order they finish in.
@@ -58,9 +59,10 @@ n: Race {six|6} is just the {five|5} winners. Whoever wins that is the fastest o
 n: Now cross out anyone who already has {three|3} faster riders ahead of them. They can't be in the top {three|3}.
 n: That leaves {five|5} riders who could still come second or third.
 n: Give them one last race, and take the top two. So the answer is {seven|7} races.
+r: Is there a prize for {twenty fifth|25th}?
 n: And that's about it. Now lock in, and get your reps in at simplytk.com. Comment SimplyTK for the link.
 # QQ47 | three-phones-47 | BLOOMBERG | Three phones #47
-voices n=calm
+voices n=calm o=sam
 n: Bloomberg asked this question in a real interview.
 n: You have {three|3} identical phones, and a building with {a hundred|100} floors.
 n: You want to find the highest floor a phone can fall from without breaking.
@@ -73,4 +75,5 @@ n: With more phones, every drop splits the building. If it breaks, you check the
 n: So each box is the one on its left, plus the one above that, plus {one|1} for the floor you're on.
 n: With three phones, {eight|8} drops check {ninety two|92} floors. That's not quite enough.
 n: {Nine|9} drops check {a hundred and twenty nine|129}. So the answer is {nine|9}.
+o: Can I have my phone back now?
 n: And that's about it. Now lock in, and find your next problem at simplytk.com. Comment SimplyTK for the link.

@@ -1,5 +1,5 @@
 # QQ229 | blindfolded-229 | JPMORGAN CHASE | Blindfolded #229
-voices n=calm
+voices n=calm b=german
 n: {J P Morgan|JPMorgan} asked this question in a real interview.
 n: There are {twenty|20} coins on a table. Exactly {seven|7} of them are heads up.
 n: You're blindfolded, and you can't feel which side is up.
@@ -11,4 +11,5 @@ n: Say {three|3} of yours are heads. There are {seven|7} heads in total, so the 
 n: Now count your tails. {Seven|7} coins, and {three|3} are heads. So {four|4} are tails.
 n: That's the same number. So flip your whole pile over, and your {four|4} tails turn into {four|4} heads.
 n: Now both piles have {four|4} heads. And it works however many you picked up.
+b: Can I take this off now?
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

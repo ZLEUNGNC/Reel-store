@@ -88,4 +88,5 @@ l: At the same moment, light the second candle. But only at one end.
 s: So when the first one is gone, the second one still has {thirty|30} minutes left in it.
 l: Now light its other end as well. Two flames, so {thirty|30} minutes becomes {fifteen|15}.
 s: {Thirty|30} plus {fifteen|15}. That's {forty five|45} minutes.
+s: Isn't there a clock on this call?
 m: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

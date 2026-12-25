@@ -127,7 +127,7 @@ n: The real rail is a smooth curve, so it's a little lower. 19.
 n: 1 metre longer. 19 metres higher. Your gut is fired.
 n: And that's about it. Now lock in, and train your gut at simplytk.com. Comment SimplyTK for the link.
 # QQ41 | burnt-toast-41 | TWO SIGMA | Burnt toast #41
-voices n=liz
+voices n=liz t=cock
 n: Two Sigma asked this question in a real interview.
 n: You need to toast {three|3} slices of bread, on both sides.
 n: The pan only holds {two|2} slices. And each side takes {thirty|30} seconds.
@@ -141,6 +141,7 @@ n: Round one. A and B.
 n: Round two. Flip A, take B out, and put C in.
 n: Round three. A is done. So B goes back in, and C gets flipped.
 n: {Three|3} rounds of {thirty|30} seconds. The answer is {ninety|90} seconds.
+t: I'd have been fine with cereal.
 n: And that's about it. Now lock in, and warm up at simplytk.com. Comment SimplyTK for the link.
 # QQ196 | two-thirds-196 | DRW | Two thirds #196
 voices m=priya s=sam j=jack l=frgirl
@@ -176,7 +177,7 @@ r: Half each. Same as when they started.
 w: I've made a new friend, though.
 n: And that's about it. Now lock in, and get the full story at simplytk.com. Comment SimplyTK for the link.
 # QQ127 | snowed-in-127 | MCKINSEY COMPANY | Snowed in #127
-voices n=priya
+voices n=priya s=grandpa
 n: McKinsey asked this question in a real interview.
 n: Three villages are cut off by snow. Each one is {ten|10} kilometres from the other two.
 n: You have to clear enough road to join all three of them up.
@@ -187,6 +188,7 @@ n: Nobody said the roads have to start at a village. So put a junction right in 
 n: Now each village only needs one short road. From the middle to a corner is {ten|10} divided by root {three|3}. That's {five point seven seven|5.77} kilometres.
 n: {Three|3} of those add up to {seventeen point three|17.3} kilometres.
 n: And you can't beat it. Move the junction any way you like, and the total only goes up.
+s: I was standing there, you know.
 n: And that's about it. Now lock in, and practise a few more at simplytk.com. Comment SimplyTK for the link.
 # QQ423 | empty-bottles-423 | GOOGLE | Empty bottles #423
 voices n=kid s=southern

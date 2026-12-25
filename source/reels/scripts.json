@@ -28399,6 +28399,706 @@
 ]
 },
 {
+"id": "333",
+"slug": "the-twelve-days-of-rejection-the-full-song",
+"firm": "any firm shown",
+"title": "THE TWELVE DAYS\nOF REJECTION",
+"voices": {
+"jack": "jack",
+"liz": "liz",
+"sam": "sam",
+"priya": "priya",
+"frwoman": "frwoman",
+"grandpa": "grandpa",
+"funny": "funny",
+"scot": "scot",
+"cock": "cock",
+"mafia": "mafia",
+"german": "german",
+"pro": "pro",
+"all": "crowd",
+"n": "rp"
+},
+"lines": [
+{
+"who": "jack",
+"text": "On the *first* day of Christmas, J.P. *Morgan* sent to me",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "jack",
+"text": "An email from *no reply.*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "liz",
+"text": "On the *second* day of Christmas, *Goldman Sachs* just sent to me",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "jack",
+"text": "And an email from *no reply.*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "sam",
+"text": "On the *third* day of Christmas, *McKinsey* sent to me",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "sam",
+"text": "Three *broken* links!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "jack",
+"text": "And an email from *no reply.*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "priya",
+"text": "On the *fourth* day of Christmas, *Deloitte* just sent to me",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "priya",
+"text": "Four *cover* letters!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "sam",
+"text": "Three *broken* links!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "jack",
+"text": "And an email from *no reply.*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "frwoman",
+"text": "On the *fifth* day of Christmas, then *Barclays* sent to me",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "all",
+"text": "*Five!* *Super-* *days!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "priya",
+"text": "Four *cover* letters!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "sam",
+"text": "Three *broken* links!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "jack",
+"text": "And an email from *no reply.*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "grandpa",
+"text": "On the *sixth* day of Christmas, *Jane Street* just sent to me",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "grandpa",
+"text": "Six *weeks* a-waiting!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "all",
+"text": "*Five!* *Super-* *days!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "priya",
+"text": "Four *cover* letters!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "sam",
+"text": "Three *broken* links!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "jack",
+"text": "And an email from *no reply.*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "funny",
+"text": "On the *seventh* day of Christmas, *Citadel* just sent to me",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "funny",
+"text": "Seven *Zooms* a-freezing!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "grandpa",
+"text": "Six *weeks* a-waiting!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "all",
+"text": "*Five!* *Super-* *days!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "priya",
+"text": "Four *cover* letters!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "sam",
+"text": "Three *broken* links!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "jack",
+"text": "And an email from *no reply.*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "scot",
+"text": "On the *eighth* day of Christmas, *Optiver* just sent to me",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "scot",
+"text": "Eight *minutes* ticking!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "funny",
+"text": "Seven *Zooms* a-freezing!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "grandpa",
+"text": "Six *weeks* a-waiting!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "all",
+"text": "*Five!* *Super-* *days!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "priya",
+"text": "Four *cover* letters!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "sam",
+"text": "Three *broken* links!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "jack",
+"text": "And an email from *no reply.*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "cock",
+"text": "On the *ninth* day of Christmas, *Morgan Stanley* sent to me",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "cock",
+"text": "Nine hours of *Workday!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "scot",
+"text": "Eight *minutes* ticking!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "funny",
+"text": "Seven *Zooms* a-freezing!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "grandpa",
+"text": "Six *weeks* a-waiting!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "all",
+"text": "*Five!* *Super-* *days!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "priya",
+"text": "Four *cover* letters!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "sam",
+"text": "Three *broken* links!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "jack",
+"text": "And an email from *no reply.*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "mafia",
+"text": "On the *tenth* day of Christmas, *UBS* just sent to me",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "mafia",
+"text": "Ten *passwords* failing!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "cock",
+"text": "Nine hours of *Workday!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "scot",
+"text": "Eight *minutes* ticking!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "funny",
+"text": "Seven *Zooms* a-freezing!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "grandpa",
+"text": "Six *weeks* a-waiting!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "all",
+"text": "*Five!* *Super-* *days!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "priya",
+"text": "Four *cover* letters!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "sam",
+"text": "Three *broken* links!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "jack",
+"text": "And an email from *no reply.*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "german",
+"text": "On the *eleventh* day of Christmas, *BlackRock* just sent to me",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "german",
+"text": "Eleven *tabs* all crashing!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "mafia",
+"text": "Ten *passwords* failing!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "cock",
+"text": "Nine hours of *Workday!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "scot",
+"text": "Eight *minutes* ticking!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "funny",
+"text": "Seven *Zooms* a-freezing!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "grandpa",
+"text": "Six *weeks* a-waiting!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "all",
+"text": "*Five!* *Super-* *days!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "priya",
+"text": "Four *cover* letters!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "sam",
+"text": "Three *broken* links!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "jack",
+"text": "And an email from *no reply.*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "pro",
+"text": "On the *twelfth* day of Christmas, *everyone* just sent to me",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "pro",
+"text": "Twelve friends on *LinkedIn!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "german",
+"text": "Eleven *tabs* all crashing!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "mafia",
+"text": "Ten *passwords* failing!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "cock",
+"text": "Nine hours of *Workday!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "scot",
+"text": "Eight *minutes* ticking!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "funny",
+"text": "Seven *Zooms* a-freezing!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "grandpa",
+"text": "Six *weeks* a-waiting!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "all",
+"text": "*Five!* *Super-* *days!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "priya",
+"text": "Four *cover* letters!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "sam",
+"text": "Three *broken* links!",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "liz",
+"text": "Two *HireVues!*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "all",
+"text": "And an email from *no reply.*",
+"files": [
+"s333_i01_jack"
+]
+},
+{
+"who": "jack",
+"text": "That's {three hundred and sixty four|*364*} presents.",
+"files": [
+"s333_t1_jack"
+]
+},
+{
+"who": "jack",
+"text": "And not one *offer*.",
+"files": [
+"s333_t2_jack"
+]
+},
+{
+"who": "n",
+"text": "*SimplyTK* has the tests, the HireVues, and a tracker for all *twelve*.",
+"files": [
+"s333_t5_rp"
+]
+},
+{
+"who": "n",
+"text": "OA prep. HireVue prep. Application tracker. Have a better new year on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"s333_t6_rp"
+]
+}
+]
+},
+{
+"id": "334",
+"slug": "only-1-percent-can-pause",
+"firm": "",
+"title": "ONLY 1% CAN PAUSE AT THE RIGHT TIME",
+"voices": {
+"n": "rp"
+},
+"lines": [
+{
+"who": "n",
+"text": "",
+"files": [
+"s333_t1_jack"
+]
+}
+]
+},
+{
 "id": "QQ204",
 "slug": "tightrope-204",
 "firm": "AMAZON",
@@ -28624,7 +29324,8 @@
 "firm": "GOLDMAN SACHS",
 "title": "Bridge at night #395",
 "voices": {
-"n": "calm"
+"n": "calm",
+"m": "grandpa"
 },
 "lines": [
 {
@@ -28719,6 +29420,13 @@
 ]
 },
 {
+"who": "m",
+"text": "Sorry everyone. I was on mute.",
+"files": [
+"grandpa_cffd553e2d7a"
+]
+},
+{
 "who": "n",
 "text": "And that's about it. Now lock in, and practise the next question at simplytk.com. Comment SimplyTK for the link.",
 "files": [
@@ -28733,7 +29441,8 @@
 "firm": "OPTIVER",
 "title": "Fastest riders #35",
 "voices": {
-"n": "calm"
+"n": "calm",
+"r": "jack"
 },
 "lines": [
 {
@@ -28807,6 +29516,13 @@
 ]
 },
 {
+"who": "r",
+"text": "Is there a prize for {twenty fifth|25th}?",
+"files": [
+"jack_a691a209f7c1"
+]
+},
+{
 "who": "n",
 "text": "And that's about it. Now lock in, and get your reps in at simplytk.com. Comment SimplyTK for the link.",
 "files": [
@@ -28821,7 +29537,8 @@
 "firm": "BLOOMBERG",
 "title": "Three phones #47",
 "voices": {
-"n": "calm"
+"n": "calm",
+"o": "sam"
 },
 "lines": [
 {
@@ -28906,6 +29623,13 @@
 "text": "{Nine|9} drops check {a hundred and twenty nine|129}. So the answer is {nine|9}.",
 "files": [
 "rp_38ca3cd9b93d"
+]
+},
+{
+"who": "o",
+"text": "Can I have my phone back now?",
+"files": [
+"sam_2f5558a5c0b8"
 ]
 },
 {
@@ -29799,7 +30523,8 @@
 "firm": "TWO SIGMA",
 "title": "Burnt toast #41",
 "voices": {
-"n": "liz"
+"n": "liz",
+"t": "cock"
 },
 "lines": [
 {
@@ -29891,6 +30616,13 @@
 "text": "{Three|3} rounds of {thirty|30} seconds. The answer is {ninety|90} seconds.",
 "files": [
 "liz_c1caa4f1e815"
+]
+},
+{
+"who": "t",
+"text": "I'd have been fine with cereal.",
+"files": [
+"cock_5bb11550aec4"
 ]
 },
 {
@@ -30139,7 +30871,8 @@
 "firm": "MCKINSEY COMPANY",
 "title": "Snowed in #127",
 "voices": {
-"n": "priya"
+"n": "priya",
+"s": "grandpa"
 },
 "lines": [
 {
@@ -30210,6 +30943,13 @@
 "text": "And you can't beat it. Move the junction any way you like, and the total only goes up.",
 "files": [
 "priya_9e0637943483"
+]
+},
+{
+"who": "s",
+"text": "I was standing there, you know.",
+"files": [
+"grandpa_31a9b55c2dea"
 ]
 },
 {
@@ -30447,7 +31187,8 @@
 "firm": "JPMORGAN CHASE",
 "title": "Blindfolded #229",
 "voices": {
-"n": "calm"
+"n": "calm",
+"b": "german"
 },
 "lines": [
 {
@@ -30525,6 +31266,13 @@
 "text": "Now both piles have {four|4} heads. And it works however many you picked up.",
 "files": [
 "rp_7b62b07f4f7d"
+]
+},
+{
+"who": "b",
+"text": "Can I take this off now?",
+"files": [
+"german_930fff9da720"
 ]
 },
 {
@@ -31154,6 +31902,13 @@
 ]
 },
 {
+"who": "s",
+"text": "Isn't there a clock on this call?",
+"files": [
+"sam_edb14dcfb1de"
+]
+},
+{
 "who": "m",
 "text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
 "files": [
@@ -31168,7 +31923,8 @@
 "firm": "DRW",
 "title": "Lifejacket #254",
 "voices": {
-"n": "calm"
+"n": "calm",
+"r": "southern"
 },
 "lines": [
 {
@@ -31256,6 +32012,13 @@
 ]
 },
 {
+"who": "r",
+"text": "I probably should've been wearing it.",
+"files": [
+"southern_40302c2f54bd"
+]
+},
+{
 "who": "n",
 "text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
 "files": [
@@ -31270,7 +32033,8 @@
 "firm": "SIG",
 "title": "Round the corner #420",
 "voices": {
-"n": "calm"
+"n": "calm",
+"m": "scot"
 },
 "lines": [
 {
@@ -31351,6 +32115,13 @@
 ]
 },
 {
+"who": "m",
+"text": "We could have just bought a smaller sofa.",
+"files": [
+"scot_c818a99b78bf"
+]
+},
+{
 "who": "n",
 "text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
 "files": [
@@ -31365,7 +32136,8 @@
 "firm": "MORGAN STANLEY",
 "title": "Chocolate bar #227",
 "voices": {
-"n": "liz"
+"n": "liz",
+"k": "frgirl"
 },
 "lines": [
 {
@@ -31439,6 +32211,13 @@
 ]
 },
 {
+"who": "k",
+"text": "So can I eat it now?",
+"files": [
+"frgirl_432489e5b564"
+]
+},
+{
 "who": "n",
 "text": "And that's about it. Now lock in, and warm up at simplytk.com. Comment SimplyTK for the link.",
 "files": [
@@ -31453,7 +32232,8 @@
 "firm": "BCG",
 "title": "Hourly trains #156",
 "voices": {
-"n": "priya"
+"n": "priya",
+"p": "scot"
 },
 "lines": [
 {
@@ -31527,6 +32307,13 @@
 ]
 },
 {
+"who": "p",
+"text": "Mine's been cancelled.",
+"files": [
+"scot_a7edf6b69546"
+]
+},
+{
 "who": "n",
 "text": "And that's about it. Now lock in, and practise a few more at simplytk.com. Comment SimplyTK for the link.",
 "files": [
@@ -31541,7 +32328,8 @@
 "firm": "IMC TRADING",
 "title": "Pigeon run #228",
 "voices": {
-"n": "calm"
+"n": "calm",
+"p": "cock"
 },
 "lines": [
 {
@@ -31629,6 +32417,13 @@
 ]
 },
 {
+"who": "p",
+"text": "I was only looking for chips.",
+"files": [
+"cock_1eba817e5d05"
+]
+},
+{
 "who": "n",
 "text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
 "files": [
@@ -31643,7 +32438,8 @@
 "firm": "HUDSON RIVER TRADING",
 "title": "Ten alarms #385",
 "voices": {
-"n": "calm"
+"n": "calm",
+"w": "uncle"
 },
 "lines": [
 {
@@ -31724,6 +32520,13 @@
 ]
 },
 {
+"who": "w",
+"text": "Some of us are trying to sleep.",
+"files": [
+"uncle_329441a0f30a"
+]
+},
+{
 "who": "n",
 "text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
 "files": [
@@ -31738,7 +32541,8 @@
 "firm": "G-RESEARCH",
 "title": "Spider and fly #444",
 "voices": {
-"n": "calm"
+"n": "calm",
+"f": "miku"
 },
 "lines": [
 {
@@ -31826,6 +32630,13 @@
 ]
 },
 {
+"who": "f",
+"text": "You know I can fly, right?",
+"files": [
+"miku_a7e1ba1279c1"
+]
+},
+{
 "who": "n",
 "text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
 "files": [
@@ -31840,7 +32651,8 @@
 "firm": "UBS",
 "title": "Five partners #409",
 "voices": {
-"n": "deep"
+"n": "deep",
+"g": "mafia"
 },
 "lines": [
 {
@@ -31921,6 +32733,13 @@
 ]
 },
 {
+"who": "g",
+"text": "I think I've lost my keys.",
+"files": [
+"mafia_a914cdb98b7e"
+]
+},
+{
 "who": "n",
 "text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
 "files": [
@@ -31935,7 +32754,8 @@
 "firm": "NOMURA",
 "title": "Last one standing #434",
 "voices": {
-"n": "calm"
+"n": "calm",
+"w": "ibra"
 },
 "lines": [
 {
@@ -32016,6 +32836,13 @@
 ]
 },
 {
+"who": "w",
+"text": "So where did everybody go?",
+"files": [
+"ibra_6373c044d43d"
+]
+},
+{
 "who": "n",
 "text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
 "files": [
@@ -32030,7 +32857,8 @@
 "firm": "GOOGLE",
 "title": "One cut #356",
 "voices": {
-"n": "calm"
+"n": "calm",
+"c": "frwoman"
 },
 "lines": [
 {
@@ -32101,6 +32929,13 @@
 "text": "And there's exactly one line through any two points. So that's your cut.",
 "files": [
 "rp_dc3f2a283e71"
+]
+},
+{
+"who": "c",
+"text": "I'll have the bigger half.",
+"files": [
+"frwoman_f34da6590139"
 ]
 },
 {
@@ -32191,6 +33026,13 @@
 "text": "Turn it over again, and that sand runs out at {nine|9} minutes.",
 "files": [
 "frgirl_add8278d172c"
+]
+},
+{
+"who": "s",
+"text": "My egg was ready at {four|4}.",
+"files": [
+"sam_8c3136d82a6d"
 ]
 },
 {
@@ -35586,706 +36428,6 @@
 "text": "Interview questions. OA prep by firm. HireVue prep. Find out what they want on simplytk.com. Comment *SimplyTK* below for the link.",
 "files": [
 "mark_0302ce056476"
-]
-}
-]
-},
-{
-"id": "333",
-"slug": "the-twelve-days-of-rejection-the-full-song",
-"firm": "any firm shown",
-"title": "THE TWELVE DAYS\nOF REJECTION",
-"voices": {
-"jack": "jack",
-"liz": "liz",
-"sam": "sam",
-"priya": "priya",
-"frwoman": "frwoman",
-"grandpa": "grandpa",
-"funny": "funny",
-"scot": "scot",
-"cock": "cock",
-"mafia": "mafia",
-"german": "german",
-"pro": "pro",
-"all": "crowd",
-"n": "rp"
-},
-"lines": [
-{
-"who": "jack",
-"text": "On the *first* day of Christmas, J.P. *Morgan* sent to me",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "jack",
-"text": "An email from *no reply.*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "liz",
-"text": "On the *second* day of Christmas, *Goldman Sachs* just sent to me",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "liz",
-"text": "Two *HireVues!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "jack",
-"text": "And an email from *no reply.*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "sam",
-"text": "On the *third* day of Christmas, *McKinsey* sent to me",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "sam",
-"text": "Three *broken* links!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "liz",
-"text": "Two *HireVues!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "jack",
-"text": "And an email from *no reply.*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "priya",
-"text": "On the *fourth* day of Christmas, *Deloitte* just sent to me",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "priya",
-"text": "Four *cover* letters!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "sam",
-"text": "Three *broken* links!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "liz",
-"text": "Two *HireVues!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "jack",
-"text": "And an email from *no reply.*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "frwoman",
-"text": "On the *fifth* day of Christmas, then *Barclays* sent to me",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "all",
-"text": "*Five!* *Super-* *days!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "priya",
-"text": "Four *cover* letters!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "sam",
-"text": "Three *broken* links!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "liz",
-"text": "Two *HireVues!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "jack",
-"text": "And an email from *no reply.*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "grandpa",
-"text": "On the *sixth* day of Christmas, *Jane Street* just sent to me",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "grandpa",
-"text": "Six *weeks* a-waiting!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "all",
-"text": "*Five!* *Super-* *days!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "priya",
-"text": "Four *cover* letters!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "sam",
-"text": "Three *broken* links!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "liz",
-"text": "Two *HireVues!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "jack",
-"text": "And an email from *no reply.*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "funny",
-"text": "On the *seventh* day of Christmas, *Citadel* just sent to me",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "funny",
-"text": "Seven *Zooms* a-freezing!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "grandpa",
-"text": "Six *weeks* a-waiting!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "all",
-"text": "*Five!* *Super-* *days!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "priya",
-"text": "Four *cover* letters!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "sam",
-"text": "Three *broken* links!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "liz",
-"text": "Two *HireVues!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "jack",
-"text": "And an email from *no reply.*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "scot",
-"text": "On the *eighth* day of Christmas, *Optiver* just sent to me",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "scot",
-"text": "Eight *minutes* ticking!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "funny",
-"text": "Seven *Zooms* a-freezing!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "grandpa",
-"text": "Six *weeks* a-waiting!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "all",
-"text": "*Five!* *Super-* *days!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "priya",
-"text": "Four *cover* letters!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "sam",
-"text": "Three *broken* links!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "liz",
-"text": "Two *HireVues!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "jack",
-"text": "And an email from *no reply.*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "cock",
-"text": "On the *ninth* day of Christmas, *Morgan Stanley* sent to me",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "cock",
-"text": "Nine hours of *Workday!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "scot",
-"text": "Eight *minutes* ticking!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "funny",
-"text": "Seven *Zooms* a-freezing!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "grandpa",
-"text": "Six *weeks* a-waiting!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "all",
-"text": "*Five!* *Super-* *days!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "priya",
-"text": "Four *cover* letters!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "sam",
-"text": "Three *broken* links!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "liz",
-"text": "Two *HireVues!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "jack",
-"text": "And an email from *no reply.*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "mafia",
-"text": "On the *tenth* day of Christmas, *UBS* just sent to me",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "mafia",
-"text": "Ten *passwords* failing!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "cock",
-"text": "Nine hours of *Workday!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "scot",
-"text": "Eight *minutes* ticking!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "funny",
-"text": "Seven *Zooms* a-freezing!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "grandpa",
-"text": "Six *weeks* a-waiting!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "all",
-"text": "*Five!* *Super-* *days!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "priya",
-"text": "Four *cover* letters!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "sam",
-"text": "Three *broken* links!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "liz",
-"text": "Two *HireVues!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "jack",
-"text": "And an email from *no reply.*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "german",
-"text": "On the *eleventh* day of Christmas, *BlackRock* just sent to me",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "german",
-"text": "Eleven *tabs* all crashing!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "mafia",
-"text": "Ten *passwords* failing!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "cock",
-"text": "Nine hours of *Workday!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "scot",
-"text": "Eight *minutes* ticking!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "funny",
-"text": "Seven *Zooms* a-freezing!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "grandpa",
-"text": "Six *weeks* a-waiting!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "all",
-"text": "*Five!* *Super-* *days!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "priya",
-"text": "Four *cover* letters!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "sam",
-"text": "Three *broken* links!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "liz",
-"text": "Two *HireVues!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "jack",
-"text": "And an email from *no reply.*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "pro",
-"text": "On the *twelfth* day of Christmas, *everyone* just sent to me",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "pro",
-"text": "Twelve friends on *LinkedIn!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "german",
-"text": "Eleven *tabs* all crashing!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "mafia",
-"text": "Ten *passwords* failing!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "cock",
-"text": "Nine hours of *Workday!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "scot",
-"text": "Eight *minutes* ticking!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "funny",
-"text": "Seven *Zooms* a-freezing!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "grandpa",
-"text": "Six *weeks* a-waiting!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "all",
-"text": "*Five!* *Super-* *days!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "priya",
-"text": "Four *cover* letters!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "sam",
-"text": "Three *broken* links!",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "liz",
-"text": "Two *HireVues!*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "all",
-"text": "And an email from *no reply.*",
-"files": [
-"s333_i01_jack"
-]
-},
-{
-"who": "jack",
-"text": "That's {three hundred and sixty four|*364*} presents.",
-"files": [
-"s333_t1_jack"
-]
-},
-{
-"who": "jack",
-"text": "And not one *offer*.",
-"files": [
-"s333_t2_jack"
-]
-},
-{
-"who": "n",
-"text": "*SimplyTK* has the tests, the HireVues, and a tracker for all *twelve*.",
-"files": [
-"s333_t5_rp"
-]
-},
-{
-"who": "n",
-"text": "OA prep. HireVue prep. Application tracker. Have a better new year on simplytk.com. Comment *SimplyTK* below for the link.",
-"files": [
-"s333_t6_rp"
-]
-}
-]
-},
-{
-"id": "334",
-"slug": "only-1-percent-can-pause",
-"firm": "",
-"title": "ONLY 1% CAN PAUSE AT THE RIGHT TIME",
-"voices": {
-"n": "rp"
-},
-"lines": [
-{
-"who": "n",
-"text": "",
-"files": [
-"s333_t1_jack"
 ]
 }
 ]
