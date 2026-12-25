@@ -1,90 +1,91 @@
 # QQ42 | shark-tank-42 | GOOGLE | Shark tank #42
 voices n=calm c=cock
 n: Google asked this question in a real interview.
-n: {A hundred|100} people are standing in a line, over a tank full of sharks.
-n: Each one gets a red hat or a blue hat. You can see every hat in front of you, but not your own.
-n: Starting from the back, everybody says one word. Red, or blue. Get your own hat wrong, and the floor opens.
-n: They can agree on a plan first. So how many can you save for certain?
-n: Pause here, and have a go.
-n: The answer is {ninety nine|99}.
-n: The one at the back counts all the red hats. If it's an odd number, he says red. If it's even, he says blue.
-n: Now the next one counts too. If her count doesn't match, the missing red hat is on her head.
-n: Everybody listens, keeps count, and gets it right. All the way to the front.
-n: And the one at the back? He's got a {fifty fifty|50-50} chance.
+n: {A hundred|100} people stand in a line. Each one gets a red hat or a blue hat.
+n: You can see all the hats in front of you. But not your own, and not the ones behind you.
+n: Starting from the back, everybody says a colour. If it isn't the colour of your own hat, you're in with the sharks.
+n: You can all agree on a plan first.
+n: How many people can you save for certain?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: The one at the back can see every other hat. So he can use his turn to send a message.
+n: The plan is, he says red if he can see an odd number of red hats. If it's an even number, he says blue.
+n: Here he can see {three|3}. That's odd, so he says red.
+n: The next one heard that. But she can only see {two|2} red hats. So the third one must be her own.
+n: Everybody in front keeps count, and works theirs out the same way.
+n: So the one at the back is the only one guessing. The answer is {ninety nine|99}.
 c: Can I go second?
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
 # QQ96 | five-switches-96 | AMAZON | Five switches #96
 voices n=calm c=miku
 n: Amazon asked this question in a real interview.
-n: This vault has {five|5} switches. Each one is up, or down.
+n: A vault has {five|5} switches. Each one is either up or down.
 n: Only one setting opens it, and you don't know which.
-n: Every time you flip a switch, the vault checks. So what's the fewest flips that's sure to open it?
-n: Pause the video, and try it first.
-n: {Five|5} switches, with {two|2} ways each. That's {thirty two|32} settings.
-n: You've got the first one for free when you walk in. So you need at least {thirty one|31} flips.
-n: And here's how you never waste one. Every other go, flip switch {one|1}.
-n: In between, find the first switch that's up, and flip the one after it.
-n: The same setting never comes up twice. So after {thirty one|31} flips, you've tried them all.
+n: Every time you flip a switch, the vault checks the new setting.
+n: What's the fewest flips that's sure to open it?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Start by counting the settings. {Five|5} switches, with {two|2} positions each. That makes {thirty two|32}.
+n: You get the first one for free, before you touch anything. So if you never repeat a setting, that's {thirty one|31} flips.
+n: So can you do it without repeating one? With {one|1} switch, you can. It's just {one|1} flip.
+n: Now add a second switch. Do what you did before, flip the new one, then do it again. That's {three|3} flips, and no repeats.
+n: Every new switch works the same way. {Seven|7}. {Fifteen|15}. {Thirty one|31}.
+n: So the answer is {thirty one|31} flips.
 c: Access granted.
-c: Please put my lunch back.
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
 # QQ218 | bear-on-the-lake-218 | GOLDMAN SACHS | Bear on the lake #218
 voices n=calm b=ibra
 n: Goldman Sachs asked this question in a real interview.
-n: You're in a rowing boat, in the middle of a round lake. And there's a bear on the shore.
-n: He can't swim. But he runs {four|4} times as fast as you row.
-n: If you reach the shore before he does, you live. Can you get away?
-n: Have a think before I tell you. Pause it now.
-n: Row straight for the shore, and he wins. He runs {three point one|3.1} times as far, but he's {four|4} times as fast.
-n: So don't run yet. Row in a small circle, near the middle.
-n: If the circle's small enough, you go round faster than he can.
-n: Keep going until he's on the opposite side. Then row for your life.
-n: You've got three quarters of the way left. While you do that, he can run {three|3}. And he needs {three point one|3.1}.
-n: So yes, you make it. Just.
+n: You're in a rowing boat, in the middle of a round lake. There's a bear on the shore.
+n: The bear can't swim. But it runs {four|4} times as fast as you can row.
+n: Can you reach the shore before the bear does?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Say you go straight for the shore. You row a distance of {one|1}. The bear has to run half way round, which is {three point one|3.1}.
+n: But in that time, it can run {four|4}. So the bear gets there first.
+n: You need a head start. So row round in a small circle, near the middle.
+n: Your circle is tiny, and the bear's is huge. So you can go round faster than it can.
+n: Keep going until the bear is on the opposite side. Then row straight out.
+n: Now you only have {three quarters|3/4} of the way left. In that time, the bear can run {three|3}. But it needs {three point one|3.1}.
+n: So yes, you can. But only just.
 b: I only wanted to say hello.
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
 # QQ201 | round-table-201 | BARCLAYS | Round table #201
 voices n=deep g=mafia
 n: Barclays asked this question in a real interview.
-n: Two gangsters. One round table. And a big bag of gold coins.
-n: They take turns to put a coin down flat. No overlapping, and nothing hanging off the edge.
-n: The first one who can't fit a coin on the table, loses.
-n: You're one of them. Do you go first, or second? And how do you make sure you win?
-n: Pause it, and think it over.
+n: Two players take turns to put a coin on a round table.
+n: The coins lie flat. They can't overlap, and they can't hang off the edge.
+n: The first player with no room for a coin loses.
+n: How do you make sure you win?
+n: Pause the video, try it yourself, and follow for more puzzles.
 n: Go first. And put your coin in the exact middle.
-n: Now, wherever he puts a coin, you put yours straight across from it. Same distance, other side.
-n: If there's room for his, there's always room for yours.
-n: So he's the one who runs out of table. Every time.
+n: After that, copy him. Wherever he puts a coin, put yours directly opposite, the same distance from the middle.
+n: It works because the table is the same on both sides. If there was room for his coin, there's room for yours.
+n: So he always runs out of room before you do.
 g: Next time, we use a square table.
 n: Works on that too.
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
 # QQ9 | runaway-train-9 | JANE STREET | Runaway train #9
 voices n=calm v=german
 n: Jane Street asked this question in a real interview.
-n: You're {three eighths|3/8} of the way across a railway bridge. And there's a train coming up behind you.
-n: Run back, and you just make it. Run forwards, and you just make it.
-n: So how fast is the train, compared to you?
-n: Pause now, and work it out.
-n: Cut the bridge into {eight|8} pieces. You're at {three|3}.
-n: Run back, and that's {three|3} pieces. The train gets to the bridge at the same moment.
-n: So run forwards instead. {Three|3} pieces later, you're at {six|6}, and the train is only just reaching the bridge.
-n: You've got {two|2} pieces left. The train has all {eight|8}. And you both get to the end together.
-n: {Eight|8} against {two|2}. So the train is {four|4} times as fast as you.
-v: There is a footpath.
+n: You're {three eighths|3/8} of the way across a railway bridge, and a train is coming up behind you.
+n: If you run back, you just make it. And if you run forward, you just make it.
+n: How fast is the train, compared to you?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Split the bridge into {eight|8} equal parts. You've already done {three|3}.
+n: Say you run back. That's {three|3} parts. In that time, the train gets to the start of the bridge.
+n: Now run forward instead, for the same time. You get to {six|6}. And the train is at the start of the bridge again.
+n: You have {two|2} parts left. The train has all {eight|8}. And you both reach the end at the same moment.
+n: So while you run {two|2}, the train does {eight|8}. It's {four|4} times as fast as you.
+v: You couldn't have just stepped aside?
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
 # QQ168 | power-cut-168 | CITADEL | Power cut #168
-voices m=priya s=sam j=jack l=frgirl
+voices m=priya s=sam l=frgirl
 m: Citadel asked this question in a real interview.
-m: The power's out, my phone's on {one percent|1%}, and there's a pizza in the gas oven. It needs exactly {forty five|45} minutes.
-s: Have you got a timer?
-m: I've got {two|2} candles. Each one burns for exactly an hour. But not evenly, so half a candle isn't half an hour.
-j: Just guess.
-m: Pause the video and try it, before Jack burns my house down.
-l: Light the first candle at both ends.
-l: It'll be gone in {thirty|30} minutes, however it burns.
-s: And light the second one at the same time. But only at one end.
-l: Yes. Then when the first one's gone, light the other end of the second.
-l: It had {thirty|30} minutes left. Now it's {fifteen|15}.
-s: {Thirty|30} plus {fifteen|15}. That's {forty five|45}.
-j: I would have ordered one.
+m: The power's out. You've got {two|2} candles, a lighter, and no clock.
+s: Each candle lasts exactly one hour. But they burn unevenly, so half a candle isn't half an hour.
+m: How do you time exactly {forty five|45} minutes?
+m: Pause the video, try it yourself, and follow for more problems.
+l: Light the first candle at both ends. With two flames, it's gone in half the time. That's {thirty|30} minutes.
+l: At the same moment, light the second candle. But only at one end.
+s: So when the first one is gone, the second one still has {thirty|30} minutes left in it.
+l: Now light its other end as well. Two flames, so {thirty|30} minutes becomes {fifteen|15}.
+s: {Thirty|30} plus {fifteen|15}. That's {forty five|45} minutes.
 m: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

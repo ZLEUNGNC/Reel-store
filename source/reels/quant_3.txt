@@ -1,15 +1,14 @@
 # QQ229 | blindfolded-229 | JPMORGAN CHASE | Blindfolded #229
-voices n=calm v=scot
+voices n=calm
 n: {J P Morgan|JPMorgan} asked this question in a real interview.
-n: Here are {twenty|20} coins. Exactly {seven|7} of them are heads up.
-n: Split them into two piles, with the same number of heads in each. You can flip any coin you like.
-n: But you're blindfolded, and you can't feel which side is up.
-n: And the loser goes in the cold plunge.
-n: Pause the video and try it yourself.
-n: Take any {seven|7} coins. It doesn't matter which.
-n: Say {three|3} of them are heads. Then the other {four|4} heads are still in the big pile.
-n: Now flip over all {seven|7}.
-n: The {three|3} heads become tails. The {four|4} tails become heads.
-n: So that's {four|4} heads in each pile. And it works every single time.
-v: But this is my good toga.
+n: There are {twenty|20} coins on a table. Exactly {seven|7} of them are heads up.
+n: You're blindfolded, and you can't feel which side is up.
+n: You can move the coins around, and flip any of them.
+n: How do you make two piles with the same number of heads?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Take any {seven|7} coins, and slide them to one side. It doesn't matter which ones.
+n: Say {three|3} of yours are heads. There are {seven|7} heads in total, so the other pile has {four|4}.
+n: Now count your tails. {Seven|7} coins, and {three|3} are heads. So {four|4} are tails.
+n: That's the same number. So flip your whole pile over, and your {four|4} tails turn into {four|4} heads.
+n: Now both piles have {four|4} heads. And it works however many you picked up.
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

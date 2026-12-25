@@ -28417,79 +28417,72 @@
 },
 {
 "who": "n",
-"text": "This is Gary. Gary walks on wires for a living.",
+"text": "A tightrope hangs between two towers. The rope is {eighty|80} metres long.",
 "files": [
-"rp_4fe39fcca2bb"
+"rp_9afd75796592"
 ]
 },
 {
 "who": "n",
-"text": "His wire is {eighty|80} metres long, tied between two towers. Each tower is {fifty|50} metres tall.",
+"text": "Each tower is {fifty|50} metres tall.",
 "files": [
-"rp_d2da9f06bd10"
+"rp_51e2c7e101b4"
 ]
 },
 {
 "who": "n",
-"text": "Right now he's in the middle, just {ten|10} metres off the ground.",
+"text": "And the lowest point of the rope is {ten|10} metres off the ground.",
 "files": [
-"rp_5c12a41ed9c2"
+"rp_7bc8b02cf1bf"
 ]
 },
 {
 "who": "n",
-"text": "So how far apart are the towers?",
+"text": "How far apart are the towers?",
 "files": [
-"rp_b62ac7c09dd9"
+"rp_36f3ed1036dd"
 ]
 },
 {
 "who": "n",
-"text": "Try it yourself first, and put your answer in the comments.",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
 "files": [
-"rp_b1485653c595"
+"rp_77b6b0f8ccdd"
 ]
 },
 {
 "who": "n",
-"text": "Most people reach for a curve, and a page of nasty algebra. You don't need any of it.",
+"text": "Cut the rope in half, at its lowest point. Each half is {forty|40} metres long.",
 "files": [
-"rp_5c7d73b7edf1"
+"rp_9899bf8f885f"
 ]
 },
 {
 "who": "n",
-"text": "Gary is in the middle, so each half of the wire is {forty|40} metres long.",
+"text": "Now see how far each half drops. It starts at {fifty|50} metres, and ends at {ten|10}. So it drops {forty|40} metres.",
 "files": [
-"rp_d633826011ab"
+"rp_056847706839"
 ]
 },
 {
 "who": "n",
-"text": "Now look at the drop. {Fifty|50} minus {ten|10}. That's also {forty|40}.",
+"text": "That's {forty|40} metres of rope, dropping {forty|40} metres. The only way to do that is to hang straight down.",
 "files": [
-"rp_178aed8de824"
+"rp_784738aeeeac"
 ]
 },
 {
 "who": "n",
-"text": "A {forty|40} metre wire can only drop {forty|40} metres if it hangs straight down.",
+"text": "And if both halves hang straight down, there's no gap left between the towers.",
 "files": [
-"rp_819597cd97c4"
+"rp_c4b50fb0c97a"
 ]
 },
 {
 "who": "n",
-"text": "Both halves do. So the towers have to be touching.",
+"text": "So the answer is {zero|0} metres. They're touching.",
 "files": [
-"rp_5c9a449956be"
-]
-},
-{
-"who": "n",
-"text": "The answer is {zero|0} metres.",
-"files": [
-"rp_acca957ea421"
+"rp_aac6b1b46f65"
 ]
 },
 {
@@ -28515,8 +28508,7 @@
 "title": "Pirate gold #440",
 "voices": {
 "n": "calm",
-"c": "scot",
-"p": "jack"
+"c": "scot"
 },
 "lines": [
 {
@@ -28528,79 +28520,86 @@
 },
 {
 "who": "n",
-"text": "Five pirates have found {a hundred|100} gold coins.",
+"text": "Five pirates have to split {a hundred|100} gold coins.",
 "files": [
-"rp_5f5e233187c0"
+"rp_83a45e3d300b"
 ]
 },
 {
 "who": "n",
-"text": "The captain suggests how to split them, and all five vote. If at least half say yes, that's the deal.",
+"text": "Pirate {one|1} suggests a split, and everyone votes. If at least half say yes, that's the deal.",
 "files": [
-"rp_0176b616ec75"
+"rp_4f5b25d93ee8"
 ]
 },
 {
 "who": "n",
-"text": "If not, the captain walks the plank, and the next pirate takes over.",
+"text": "If not, he's thrown overboard, and the next pirate suggests a split.",
 "files": [
-"rp_1dbca96f9c55"
+"rp_9da5b446d519"
 ]
 },
 {
 "who": "n",
-"text": "Every pirate wants to live, then to get rich. And if it makes no difference, they'd quite like to see a splash.",
+"text": "Each pirate wants as much gold as he can get. If it's the same either way, he votes no.",
 "files": [
-"rp_ffc3e1114ad0"
+"rp_0a087339067d"
 ]
 },
 {
 "who": "n",
-"text": "You're the captain. What do you offer?",
+"text": "How many coins can pirate {one|1} keep?",
 "files": [
-"rp_d5f49c948ddb"
+"rp_d97e98bbb578"
 ]
 },
 {
 "who": "n",
-"text": "Try it yourself first, and put your answer in the comments.",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
 "files": [
-"rp_b1485653c595"
+"rp_c5600b347dd7"
 ]
 },
 {
 "who": "n",
-"text": "Start from the end. With two pirates left, the captain's own vote is already half. He keeps all {a hundred|100}.",
+"text": "Work backwards. Start with only the last two pirates left.",
 "files": [
-"rp_632a6eba40ce"
+"rp_6719a709ca80"
 ]
 },
 {
 "who": "n",
-"text": "So with three left, the last pirate knows he's about to get nothing. {One|1} coin buys his vote.",
+"text": "Pirate {four|4} votes for himself, and that's already half. So he keeps all {a hundred|100}.",
 "files": [
-"rp_1bb8f34934ba"
+"rp_e19aed7c37db"
 ]
 },
 {
 "who": "n",
-"text": "With four left, it's pirate four who's about to get nothing. So {one|1} coin buys him instead.",
+"text": "Now put pirate {three|3} back. He needs one more vote. Pirate {five|5} was about to get nothing, so {one|1} coin wins him over.",
 "files": [
-"rp_ee6786308762"
+"rp_8acb0553967d"
 ]
 },
 {
 "who": "n",
-"text": "Back to all five. The two who'd get nothing next are the third and the fifth. {One|1} coin each.",
+"text": "Put pirate {two|2} back. This time, pirate {four|4} was about to get nothing. So he gets the {one|1} coin.",
 "files": [
-"rp_b3b1941ac38e"
+"rp_8a2ab9ca1353"
 ]
 },
 {
 "who": "n",
-"text": "That's three votes out of five. So the captain keeps {ninety eight|98}.",
+"text": "Now all five. Pirate {one|1} needs two more votes. {Three|3} and {five|5} were about to get nothing, so they get {one|1} coin each.",
 "files": [
-"rp_27df9d23bdfa"
+"rp_8138042f09c1"
+]
+},
+{
+"who": "n",
+"text": "That's three votes out of five. And pirate {one|1} keeps {ninety eight|98}.",
+"files": [
+"rp_9663925b0cdc"
 ]
 },
 {
@@ -28625,8 +28624,7 @@
 "firm": "GOLDMAN SACHS",
 "title": "Bridge at night #395",
 "voices": {
-"n": "calm",
-"m": "grandpa"
+"n": "calm"
 },
 "lines": [
 {
@@ -28638,23 +28636,23 @@
 },
 {
 "who": "n",
-"text": "Four bankers have to cross a broken bridge at night, with only one torch.",
+"text": "Four people have to cross a bridge at night.",
 "files": [
-"rp_7d84ad7deb30"
+"rp_3dad83c7d7cb"
 ]
 },
 {
 "who": "n",
-"text": "The intern takes {one|1} minute. The analyst takes {two|2}. The VP takes {five|5}. The MD takes {ten|10}, because he's on a call.",
+"text": "On their own, they'd take {one|1} minute, {two|2} minutes, {five|5} minutes and {ten|10} minutes.",
 "files": [
-"rp_062b7db64b2a"
+"rp_db30f69e648d"
 ]
 },
 {
 "who": "n",
-"text": "The bridge holds two at a time, and a pair walks at the slower one's speed. Then someone has to bring the torch back.",
+"text": "Only two can cross at once, and they go at the slower one's speed. They share one torch, so somebody has to bring it back.",
 "files": [
-"rp_4d2371d52bfa"
+"rp_a1d06c7fa4f9"
 ]
 },
 {
@@ -28666,58 +28664,58 @@
 },
 {
 "who": "n",
-"text": "Try it yourself first, and put your answer in the comments.",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
 "files": [
-"rp_b1485653c595"
+"rp_2dc5223adaf7"
 ]
 },
 {
 "who": "n",
-"text": "Most people make the intern walk everybody over. That takes {nineteen|19}.",
+"text": "The obvious plan is to let the fastest one walk everybody over. That takes {nineteen|19} minutes.",
 "files": [
-"rp_897df5f0ce81"
+"rp_0cb16a008218"
 ]
 },
 {
 "who": "n",
-"text": "Here's the trick. Hide the {five|5} inside the {ten|10}, by sending the two slowest together.",
+"text": "It's slow because the {five|5} and the {ten|10} cross separately. If they cross together, the {five|5} costs you nothing.",
 "files": [
-"rp_55b739ec335a"
+"rp_5c484e51e2d7"
 ]
 },
 {
 "who": "n",
-"text": "The intern and the analyst go first. {Two|2} minutes. The intern runs back. {Three|3}.",
+"text": "But then you need somebody fast already on the other side, to bring the torch back.",
 "files": [
-"rp_3e1cc4c6f1dd"
+"rp_482243e9edc5"
 ]
 },
 {
 "who": "n",
-"text": "Now the two slow ones cross together. {Thirteen|13}.",
+"text": "So {one|1} and {two|2} go first. That's {two|2} minutes. Then {one|1} brings the torch back. That makes {three|3}.",
 "files": [
-"rp_bb3c96724ae0"
+"rp_80cf4b463a90"
 ]
 },
 {
 "who": "n",
-"text": "The analyst was waiting on the far side, so she brings the torch back. {Fifteen|15}.",
+"text": "Now {five|5} and {ten|10} cross together. That makes {thirteen|13}.",
 "files": [
-"rp_0e19f88f08e9"
+"rp_c096b8e36095"
 ]
 },
 {
 "who": "n",
-"text": "And the two fast ones cross again. The answer is {seventeen|17} minutes.",
+"text": "{Two|2} was waiting there, so she brings the torch back. {Fifteen|15}.",
 "files": [
-"rp_d1bb95e1fa26"
+"rp_828b49c4d4d8"
 ]
 },
 {
-"who": "m",
-"text": "Sorry everyone. I was on mute.",
+"who": "n",
+"text": "Then {one|1} and {two|2} cross again. The answer is {seventeen|17} minutes.",
 "files": [
-"grandpa_cffd553e2d7a"
+"rp_6d23bce88849"
 ]
 },
 {
@@ -28735,8 +28733,7 @@
 "firm": "OPTIVER",
 "title": "Fastest riders #35",
 "voices": {
-"n": "calm",
-"l": "liz"
+"n": "calm"
 },
 "lines": [
 {
@@ -28748,16 +28745,16 @@
 },
 {
 "who": "n",
-"text": "You run a takeaway with {twenty five|25} delivery riders, and you want to find the fastest {three|3}.",
+"text": "You've got {twenty five|25} riders, and you need to find the fastest {three|3}.",
 "files": [
-"rp_687645b3705b"
+"rp_3c982a8ea158"
 ]
 },
 {
 "who": "n",
-"text": "Only {five|5} can race at once. And nobody has a stopwatch, so all you see is who beat who.",
+"text": "Only {five|5} can race at a time. There's no stopwatch, so all you see is the order they finish in.",
 "files": [
-"rp_da997ccae35b"
+"rp_a4170c75a532"
 ]
 },
 {
@@ -28769,58 +28766,44 @@
 },
 {
 "who": "n",
-"text": "Try it yourself first, and put your answer in the comments.",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
 "files": [
-"rp_b1485653c595"
+"rp_c5600b347dd7"
 ]
 },
 {
 "who": "n",
-"text": "Start with {five|5} races, so everyone rides once. Then line up each group in the order they finished.",
+"text": "Everyone has to race at least once. That's {five|5} races. Put each group in the order they finished.",
 "files": [
-"rp_da61e549755a"
+"rp_d4ec6948ec12"
 ]
 },
 {
 "who": "n",
-"text": "Race {six|6} is just the {five|5} winners. Whoever wins that is the fastest rider of all.",
+"text": "Race {six|6} is just the {five|5} winners. Whoever wins that is the fastest of all.",
 "files": [
-"rp_9e60ded0d5ca"
+"rp_d55b00030da2"
 ]
 },
 {
 "who": "n",
-"text": "Now cross people out. If {three|3} riders are already faster than you, you're going home.",
+"text": "Now cross out anyone who already has {three|3} faster riders ahead of them. They can't be in the top {three|3}.",
 "files": [
-"rp_1a6b7e5dd33f"
+"rp_55cd8f6f935f"
 ]
 },
 {
 "who": "n",
-"text": "The two slowest winners are out, and so is everyone behind them.",
+"text": "That leaves {five|5} riders who could still come second or third.",
 "files": [
-"rp_1856b5c6a24f"
+"rp_f3048d7ebaa1"
 ]
 },
 {
 "who": "n",
-"text": "Keep going, and only {five|5} riders are left who could still come second or third.",
+"text": "Give them one last race, and take the top two. So the answer is {seven|7} races.",
 "files": [
-"rp_b75846002233"
-]
-},
-{
-"who": "n",
-"text": "So give them one last race, and take the top two. The answer is {seven|7} races.",
-"files": [
-"rp_f597a5993c99"
-]
-},
-{
-"who": "l",
-"text": "Lovely. Where's my pad thai?",
-"files": [
-"liz_39d33b642715"
+"rp_73571cb75893"
 ]
 },
 {
@@ -28838,8 +28821,7 @@
 "firm": "BLOOMBERG",
 "title": "Three phones #47",
 "voices": {
-"n": "calm",
-"j": "jack"
+"n": "calm"
 },
 "lines": [
 {
@@ -28851,16 +28833,23 @@
 },
 {
 "who": "n",
-"text": "You've got {three|3} identical phones, and a building with {a hundred|100} floors.",
+"text": "You have {three|3} identical phones, and a building with {a hundred|100} floors.",
 "files": [
-"rp_1a9a563b4c33"
+"rp_540a9d2e3fa6"
 ]
 },
 {
 "who": "n",
-"text": "Find the highest floor a phone can survive a fall from. But once a phone breaks, it's gone.",
+"text": "You want to find the highest floor a phone can fall from without breaking.",
 "files": [
-"rp_51ea6696ed19"
+"rp_41446cdc4304"
+]
+},
+{
+"who": "n",
+"text": "If a phone survives, you can use it again. If it breaks, it's gone.",
+"files": [
+"rp_d5d7d970a63b"
 ]
 },
 {
@@ -28872,58 +28861,51 @@
 },
 {
 "who": "n",
-"text": "Try it yourself first, and put your answer in the comments.",
+"text": "Pause the video, try it yourself, and follow for more problems.",
 "files": [
-"rp_b1485653c595"
+"rp_b240a2ac86b4"
 ]
 },
 {
 "who": "n",
-"text": "Flip the question round. If you had {nine|9} drops, how many floors could you check?",
+"text": "Turn the question round. Ask how many floors you can check with a certain number of drops.",
 "files": [
-"rp_895195b87e81"
+"rp_5b17f24cc875"
 ]
 },
 {
 "who": "n",
-"text": "Drop the first phone from floor {thirty seven|37}.",
+"text": "With {one|1} phone, you have to go up one floor at a time. So {eight|8} drops only check {eight|8} floors.",
 "files": [
-"rp_00cddbe2cc2b"
+"rp_4b56ba9d0f8e"
 ]
 },
 {
 "who": "n",
-"text": "If it breaks, you've got two phones and {eight|8} drops for the {thirty six|36} floors below. That's exactly enough.",
+"text": "With more phones, every drop splits the building. If it breaks, you check the floors below. If it survives, you check the floors above.",
 "files": [
-"rp_c95b85fd565f"
+"rp_7153dfd1eb76"
 ]
 },
 {
 "who": "n",
-"text": "If it survives, go up {twenty nine|29} floors, and do the same again.",
+"text": "So each box is the one on its left, plus the one above that, plus {one|1} for the floor you're on.",
 "files": [
-"rp_6ab39697d90b"
+"rp_1f49c82dcf8d"
 ]
 },
 {
 "who": "n",
-"text": "Add it all up, and {nine|9} drops can cover {a hundred and twenty nine|129} floors. {Eight|8} drops only cover {ninety two|92}.",
+"text": "With three phones, {eight|8} drops check {ninety two|92} floors. That's not quite enough.",
 "files": [
-"rp_77da3cd1307a"
+"rp_ff236fb8cfb8"
 ]
 },
 {
 "who": "n",
-"text": "So the answer is {nine|9}.",
+"text": "{Nine|9} drops check {a hundred and twenty nine|129}. So the answer is {nine|9}.",
 "files": [
-"rp_410c7cc617ef"
-]
-},
-{
-"who": "j",
-"text": "Is it still under warranty?",
-"files": [
-"jack_baa37381ba2e"
+"rp_38ca3cd9b93d"
 ]
 },
 {
@@ -29817,93 +29799,98 @@
 "firm": "TWO SIGMA",
 "title": "Burnt toast #41",
 "voices": {
-"n": "liz",
-"a": "kid",
-"b": "roblox"
+"n": "liz"
 },
 "lines": [
 {
 "who": "n",
-"text": "Two Sigma asked this question in a real interview. Yours is at 8. It's 7:58, and you need toast.",
+"text": "Two Sigma asked this question in a real interview.",
 "files": [
-"liz_ea14c080c766"
+"liz_da39ab955aa2"
 ]
 },
 {
 "who": "n",
-"text": "You've got 3 slices of bread, and a pan that only fits 2.",
+"text": "You need to toast {three|3} slices of bread, on both sides.",
 "files": [
-"liz_2414eac54ea1"
+"liz_d390eccf7221"
 ]
 },
 {
 "who": "n",
-"text": "Each side takes 30 seconds. And all 3 slices need both sides done.",
+"text": "The pan only holds {two|2} slices. And each side takes {thirty|30} seconds.",
 "files": [
-"liz_ffb68ba7694c"
+"liz_00ef1d921d52"
 ]
 },
 {
 "who": "n",
-"text": "So what's the fastest you can do it?",
+"text": "What's the fastest you can toast all three?",
 "files": [
-"liz_6621a2e38ba6"
-]
-},
-{
-"who": "a",
-"text": "No rush.",
-"files": [
-"priya_3ce1bfa74dfb"
+"liz_0773bf909557"
 ]
 },
 {
 "who": "n",
-"text": "The obvious way is to do 2, then do the last one. That's 2 minutes. And you're late.",
+"text": "Pause the video, try it yourself, and follow for more problems.",
 "files": [
-"liz_d708dac2123b"
+"liz_70da4fa7d7f6"
 ]
 },
 {
 "who": "n",
-"text": "But look. For the whole last minute, half the pan is empty.",
+"text": "The obvious way is two slices, then the last one on its own. That takes {two|2} minutes.",
 "files": [
-"liz_7ad9c2b2654c"
+"liz_7a2362cde8e8"
 ]
 },
 {
 "who": "n",
-"text": "So don't leave a gap. Start with these two.",
+"text": "But look at the last minute. Half the pan is empty.",
 "files": [
-"liz_d2c29b7fae07"
+"liz_84ef480f7d88"
 ]
 },
 {
 "who": "n",
-"text": "Now flip him. Take her out. And put the new guy in.",
+"text": "So don't count slices. Count sides. {Three|3} slices with two sides each. That's {six|6} sides.",
 "files": [
-"liz_e45dafe04f93"
+"liz_eaa0afc0d765"
 ]
 },
 {
 "who": "n",
-"text": "He's finished. So she goes back in, and the new guy flips over.",
+"text": "The pan does {two|2} sides at a time. So if it's always full, you only need {three|3} rounds.",
 "files": [
-"liz_405e8a945d6b"
+"liz_01198b3423e1"
 ]
 },
 {
 "who": "n",
-"text": "90 seconds. That's 6 sides, 2 at a time, in 3 rounds. You can't beat it.",
+"text": "Round one. A and B.",
 "files": [
-"liz_5d74d2b453ca"
+"liz_37f66cb022ef"
 ]
 },
 {
-"who": "b",
-"text": "I have never felt so alive.",
+"who": "n",
+"text": "Round two. Flip A, take B out, and put C in.",
 "files": [
-"roblox_5acbe241a17b"
+"liz_dce4d72539d7"
+]
+},
+{
+"who": "n",
+"text": "Round three. A is done. So B goes back in, and C gets flipped.",
+"files": [
+"liz_3b5f48e7e802"
+]
+},
+{
+"who": "n",
+"text": "{Three|3} rounds of {thirty|30} seconds. The answer is {ninety|90} seconds.",
+"files": [
+"liz_c1caa4f1e815"
 ]
 },
 {
@@ -30152,8 +30139,7 @@
 "firm": "MCKINSEY COMPANY",
 "title": "Snowed in #127",
 "voices": {
-"n": "priya",
-"v": "uncle"
+"n": "priya"
 },
 "lines": [
 {
@@ -30165,51 +30151,65 @@
 },
 {
 "who": "n",
-"text": "3 villages, all snowed in. Each one is 10 kilometres from the other two.",
+"text": "Three villages are cut off by snow. Each one is {ten|10} kilometres from the other two.",
 "files": [
-"priya_51e6b5483eb1"
+"priya_94c80fd8e457"
 ]
 },
 {
 "who": "n",
-"text": "You've got 1 snowplough. What's the least road you can clear, so all 3 are connected?",
+"text": "You have to clear enough road to join all three of them up.",
 "files": [
-"priya_04e215b8fdfa"
+"priya_35bf48705d95"
 ]
 },
 {
 "who": "n",
-"text": "Two sides of the triangle works. That's 20 kilometres. But you can do better.",
+"text": "What's the shortest length of road you can clear?",
 "files": [
-"priya_25c4027a338a"
+"priya_fb87c0b84940"
 ]
 },
 {
 "who": "n",
-"text": "You're allowed to make a junction. So put one right in the middle.",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
 "files": [
-"priya_6eeefd10641a"
+"priya_330b8d4e72e3"
 ]
 },
 {
 "who": "n",
-"text": "Now it's 3 short roads. Each one is 5.77 kilometres. That's 17.3 in total.",
+"text": "You could clear two sides of the triangle. That's {twenty|20} kilometres. But you can do better.",
 "files": [
-"priya_48dfdab62b31"
+"priya_5eccc52f5afb"
 ]
 },
 {
 "who": "n",
-"text": "And nothing beats it. The best junction always has the roads meeting at 120 degrees.",
+"text": "Nobody said the roads have to start at a village. So put a junction right in the middle.",
 "files": [
-"priya_30feacd5d762"
+"priya_9dfbaa5e48c0"
 ]
 },
 {
-"who": "v",
-"text": "Who put a roundabout there?",
+"who": "n",
+"text": "Now each village only needs one short road. From the middle to a corner is {ten|10} divided by root {three|3}. That's {five point seven seven|5.77} kilometres.",
 "files": [
-"uncle_df19c3c27035"
+"priya_1f52d3d2599f"
+]
+},
+{
+"who": "n",
+"text": "{Three|3} of those add up to {seventeen point three|17.3} kilometres.",
+"files": [
+"priya_5c451d28f661"
+]
+},
+{
+"who": "n",
+"text": "And you can't beat it. Move the junction any way you like, and the total only goes up.",
+"files": [
+"priya_9e0637943483"
 ]
 },
 {
@@ -30447,8 +30447,7 @@
 "firm": "JPMORGAN CHASE",
 "title": "Blindfolded #229",
 "voices": {
-"n": "calm",
-"v": "scot"
+"n": "calm"
 },
 "lines": [
 {
@@ -30460,79 +30459,72 @@
 },
 {
 "who": "n",
-"text": "Here are {twenty|20} coins. Exactly {seven|7} of them are heads up.",
+"text": "There are {twenty|20} coins on a table. Exactly {seven|7} of them are heads up.",
 "files": [
-"rp_5a370faf0d8b"
+"rp_72bb2ae7cb83"
 ]
 },
 {
 "who": "n",
-"text": "Split them into two piles, with the same number of heads in each. You can flip any coin you like.",
+"text": "You're blindfolded, and you can't feel which side is up.",
 "files": [
-"rp_00fb7a8a2bb6"
+"rp_9ec2f4579eb1"
 ]
 },
 {
 "who": "n",
-"text": "But you're blindfolded, and you can't feel which side is up.",
+"text": "You can move the coins around, and flip any of them.",
 "files": [
-"rp_f5d81145fd1f"
+"rp_756af70750a2"
 ]
 },
 {
 "who": "n",
-"text": "And the loser goes in the cold plunge.",
+"text": "How do you make two piles with the same number of heads?",
 "files": [
-"rp_64651e7e7cdd"
+"rp_4ed770f537fa"
 ]
 },
 {
 "who": "n",
-"text": "Pause the video and try it yourself.",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
 "files": [
-"rp_7bd518eb7a79"
+"rp_2dc5223adaf7"
 ]
 },
 {
 "who": "n",
-"text": "Take any {seven|7} coins. It doesn't matter which.",
+"text": "Take any {seven|7} coins, and slide them to one side. It doesn't matter which ones.",
 "files": [
-"rp_ea1d9634aec6"
+"rp_c9e648d59a36"
 ]
 },
 {
 "who": "n",
-"text": "Say {three|3} of them are heads. Then the other {four|4} heads are still in the big pile.",
+"text": "Say {three|3} of yours are heads. There are {seven|7} heads in total, so the other pile has {four|4}.",
 "files": [
-"rp_d8fe5ff4099c"
+"rp_a7da044f3800"
 ]
 },
 {
 "who": "n",
-"text": "Now flip over all {seven|7}.",
+"text": "Now count your tails. {Seven|7} coins, and {three|3} are heads. So {four|4} are tails.",
 "files": [
-"rp_0482e3f73e0d"
+"rp_e1fc1eaa7ee8"
 ]
 },
 {
 "who": "n",
-"text": "The {three|3} heads become tails. The {four|4} tails become heads.",
+"text": "That's the same number. So flip your whole pile over, and your {four|4} tails turn into {four|4} heads.",
 "files": [
-"rp_632c616783ce"
+"rp_d8d0f0b46b7a"
 ]
 },
 {
 "who": "n",
-"text": "So that's {four|4} heads in each pile. And it works every single time.",
+"text": "Now both piles have {four|4} heads. And it works however many you picked up.",
 "files": [
-"rp_f603c3dd07e9"
-]
-},
-{
-"who": "v",
-"text": "But this is my good toga.",
-"files": [
-"scot_584cc6e9a012"
+"rp_7b62b07f4f7d"
 ]
 },
 {
@@ -30563,72 +30555,86 @@
 },
 {
 "who": "n",
-"text": "{A hundred|100} people are standing in a line, over a tank full of sharks.",
+"text": "{A hundred|100} people stand in a line. Each one gets a red hat or a blue hat.",
 "files": [
-"rp_b1ba02096aef"
+"rp_0c0e0388be7f"
 ]
 },
 {
 "who": "n",
-"text": "Each one gets a red hat or a blue hat. You can see every hat in front of you, but not your own.",
+"text": "You can see all the hats in front of you. But not your own, and not the ones behind you.",
 "files": [
-"rp_edea35a69916"
+"rp_816be855be0d"
 ]
 },
 {
 "who": "n",
-"text": "Starting from the back, everybody says one word. Red, or blue. Get your own hat wrong, and the floor opens.",
+"text": "Starting from the back, everybody says a colour. If it isn't the colour of your own hat, you're in with the sharks.",
 "files": [
-"rp_97e4c5e484cc"
+"rp_4b6ac7a3ace2"
 ]
 },
 {
 "who": "n",
-"text": "They can agree on a plan first. So how many can you save for certain?",
+"text": "You can all agree on a plan first.",
 "files": [
-"rp_22c975155727"
+"rp_1641418c757b"
 ]
 },
 {
 "who": "n",
-"text": "Pause here, and have a go.",
+"text": "How many people can you save for certain?",
 "files": [
-"rp_cf47b1e71f68"
+"rp_93643b47a1ce"
 ]
 },
 {
 "who": "n",
-"text": "The answer is {ninety nine|99}.",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
 "files": [
-"rp_0fdd6fedcc70"
+"rp_77b6b0f8ccdd"
 ]
 },
 {
 "who": "n",
-"text": "The one at the back counts all the red hats. If it's an odd number, he says red. If it's even, he says blue.",
+"text": "The one at the back can see every other hat. So he can use his turn to send a message.",
 "files": [
-"rp_462274176b45"
+"rp_ac5ef491ef6a"
 ]
 },
 {
 "who": "n",
-"text": "Now the next one counts too. If her count doesn't match, the missing red hat is on her head.",
+"text": "The plan is, he says red if he can see an odd number of red hats. If it's an even number, he says blue.",
 "files": [
-"rp_c1189d8c38a5"
+"rp_d09ac3a9c858"
 ]
 },
 {
 "who": "n",
-"text": "Everybody listens, keeps count, and gets it right. All the way to the front.",
+"text": "Here he can see {three|3}. That's odd, so he says red.",
 "files": [
-"rp_a3bafee4a552"
+"rp_83840273edf7"
 ]
 },
 {
 "who": "n",
-"text": "And the one at the back? He's got a {fifty fifty|50-50} chance.",
+"text": "The next one heard that. But she can only see {two|2} red hats. So the third one must be her own.",
 "files": [
-"rp_5bbd9e43a13b"
+"rp_10552be52cf1"
+]
+},
+{
+"who": "n",
+"text": "Everybody in front keeps count, and works theirs out the same way.",
+"files": [
+"rp_4139fd794902"
+]
+},
+{
+"who": "n",
+"text": "So the one at the back is the only one guessing. The answer is {ninety nine|99}.",
+"files": [
+"rp_2dc3c3295fff"
 ]
 },
 {
@@ -30666,9 +30672,9 @@
 },
 {
 "who": "n",
-"text": "This vault has {five|5} switches. Each one is up, or down.",
+"text": "A vault has {five|5} switches. Each one is either up or down.",
 "files": [
-"rp_4203a6e59445"
+"rp_f21c152ed07d"
 ]
 },
 {
@@ -30680,51 +30686,65 @@
 },
 {
 "who": "n",
-"text": "Every time you flip a switch, the vault checks. So what's the fewest flips that's sure to open it?",
+"text": "Every time you flip a switch, the vault checks the new setting.",
 "files": [
-"rp_c5e63ee18930"
+"rp_817fd1e8a23d"
 ]
 },
 {
 "who": "n",
-"text": "Pause the video, and try it first.",
+"text": "What's the fewest flips that's sure to open it?",
 "files": [
-"rp_3c389b433562"
+"rp_0def562df371"
 ]
 },
 {
 "who": "n",
-"text": "{Five|5} switches, with {two|2} ways each. That's {thirty two|32} settings.",
+"text": "Pause the video, try it yourself, and follow for more problems.",
 "files": [
-"rp_d1a1fa890412"
+"rp_b240a2ac86b4"
 ]
 },
 {
 "who": "n",
-"text": "You've got the first one for free when you walk in. So you need at least {thirty one|31} flips.",
+"text": "Start by counting the settings. {Five|5} switches, with {two|2} positions each. That makes {thirty two|32}.",
 "files": [
-"rp_bb5c730a6066"
+"rp_dda7a6bf9cd5"
 ]
 },
 {
 "who": "n",
-"text": "And here's how you never waste one. Every other go, flip switch {one|1}.",
+"text": "You get the first one for free, before you touch anything. So if you never repeat a setting, that's {thirty one|31} flips.",
 "files": [
-"rp_03b947db8c71"
+"rp_3c0cc4331ce3"
 ]
 },
 {
 "who": "n",
-"text": "In between, find the first switch that's up, and flip the one after it.",
+"text": "So can you do it without repeating one? With {one|1} switch, you can. It's just {one|1} flip.",
 "files": [
-"rp_8cbb56f43358"
+"rp_1dcfd1de2ca6"
 ]
 },
 {
 "who": "n",
-"text": "The same setting never comes up twice. So after {thirty one|31} flips, you've tried them all.",
+"text": "Now add a second switch. Do what you did before, flip the new one, then do it again. That's {three|3} flips, and no repeats.",
 "files": [
-"rp_e57fe8cf8141"
+"rp_73604aad0bb7"
+]
+},
+{
+"who": "n",
+"text": "Every new switch works the same way. {Seven|7}. {Fifteen|15}. {Thirty one|31}.",
+"files": [
+"rp_bba42558126b"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {thirty one|31} flips.",
+"files": [
+"rp_91529ce67ae7"
 ]
 },
 {
@@ -30732,13 +30752,6 @@
 "text": "Access granted.",
 "files": [
 "miku_f7d5e9d4ca81"
-]
-},
-{
-"who": "c",
-"text": "Please put my lunch back.",
-"files": [
-"miku_fc263c962c92"
 ]
 },
 {
@@ -30769,72 +30782,79 @@
 },
 {
 "who": "n",
-"text": "You're in a rowing boat, in the middle of a round lake. And there's a bear on the shore.",
+"text": "You're in a rowing boat, in the middle of a round lake. There's a bear on the shore.",
 "files": [
-"rp_b16a3a8156f2"
+"rp_fd57c49ca96e"
 ]
 },
 {
 "who": "n",
-"text": "He can't swim. But he runs {four|4} times as fast as you row.",
+"text": "The bear can't swim. But it runs {four|4} times as fast as you can row.",
 "files": [
-"rp_bce7b79f7e69"
+"rp_49a39f7ee3d7"
 ]
 },
 {
 "who": "n",
-"text": "If you reach the shore before he does, you live. Can you get away?",
+"text": "Can you reach the shore before the bear does?",
 "files": [
-"rp_3764165bf29f"
+"rp_2714ceb9ecc0"
 ]
 },
 {
 "who": "n",
-"text": "Have a think before I tell you. Pause it now.",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
 "files": [
-"rp_eb8918a8d72b"
+"rp_c5600b347dd7"
 ]
 },
 {
 "who": "n",
-"text": "Row straight for the shore, and he wins. He runs {three point one|3.1} times as far, but he's {four|4} times as fast.",
+"text": "Say you go straight for the shore. You row a distance of {one|1}. The bear has to run half way round, which is {three point one|3.1}.",
 "files": [
-"rp_9ecf232fac62"
+"rp_3aeb4f2112fb"
 ]
 },
 {
 "who": "n",
-"text": "So don't run yet. Row in a small circle, near the middle.",
+"text": "But in that time, it can run {four|4}. So the bear gets there first.",
 "files": [
-"rp_9c6c5eeb803c"
+"rp_b6dd24386cb2"
 ]
 },
 {
 "who": "n",
-"text": "If the circle's small enough, you go round faster than he can.",
+"text": "You need a head start. So row round in a small circle, near the middle.",
 "files": [
-"rp_c1baf822cacb"
+"rp_ed35477b97f9"
 ]
 },
 {
 "who": "n",
-"text": "Keep going until he's on the opposite side. Then row for your life.",
+"text": "Your circle is tiny, and the bear's is huge. So you can go round faster than it can.",
 "files": [
-"rp_31cb3eb06f73"
+"rp_017264e3dc99"
 ]
 },
 {
 "who": "n",
-"text": "You've got three quarters of the way left. While you do that, he can run {three|3}. And he needs {three point one|3.1}.",
+"text": "Keep going until the bear is on the opposite side. Then row straight out.",
 "files": [
-"rp_97b50db181ef"
+"rp_73cd92a9b4b4"
 ]
 },
 {
 "who": "n",
-"text": "So yes, you make it. Just.",
+"text": "Now you only have {three quarters|3/4} of the way left. In that time, the bear can run {three|3}. But it needs {three point one|3.1}.",
 "files": [
-"rp_a38cf221c6b3"
+"rp_a414a6094a11"
+]
+},
+{
+"who": "n",
+"text": "So yes, you can. But only just.",
+"files": [
+"rp_4fe24c3fc6bb"
 ]
 },
 {
@@ -30872,37 +30892,37 @@
 },
 {
 "who": "n",
-"text": "Two gangsters. One round table. And a big bag of gold coins.",
+"text": "Two players take turns to put a coin on a round table.",
 "files": [
-"deep_1e968e43f431"
+"deep_2c915b277a0c"
 ]
 },
 {
 "who": "n",
-"text": "They take turns to put a coin down flat. No overlapping, and nothing hanging off the edge.",
+"text": "The coins lie flat. They can't overlap, and they can't hang off the edge.",
 "files": [
-"deep_81de39bd3a93"
+"deep_9f1eda136082"
 ]
 },
 {
 "who": "n",
-"text": "The first one who can't fit a coin on the table, loses.",
+"text": "The first player with no room for a coin loses.",
 "files": [
-"deep_c96a68b33499"
+"deep_904fe7ca0e70"
 ]
 },
 {
 "who": "n",
-"text": "You're one of them. Do you go first, or second? And how do you make sure you win?",
+"text": "How do you make sure you win?",
 "files": [
-"deep_c207b5d2bf5a"
+"deep_e56ee2c06507"
 ]
 },
 {
 "who": "n",
-"text": "Pause it, and think it over.",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
 "files": [
-"deep_7fa160e8d46d"
+"deep_4da06e997cb3"
 ]
 },
 {
@@ -30914,23 +30934,23 @@
 },
 {
 "who": "n",
-"text": "Now, wherever he puts a coin, you put yours straight across from it. Same distance, other side.",
+"text": "After that, copy him. Wherever he puts a coin, put yours directly opposite, the same distance from the middle.",
 "files": [
-"deep_c96759a925ea"
+"deep_de27c79ba970"
 ]
 },
 {
 "who": "n",
-"text": "If there's room for his, there's always room for yours.",
+"text": "It works because the table is the same on both sides. If there was room for his coin, there's room for yours.",
 "files": [
-"deep_8c06eb2f0720"
+"deep_379812bc8a34"
 ]
 },
 {
 "who": "n",
-"text": "So he's the one who runs out of table. Every time.",
+"text": "So he always runs out of room before you do.",
 "files": [
-"deep_7d2872ac81e6"
+"deep_97a8f300f1b4"
 ]
 },
 {
@@ -30975,72 +30995,72 @@
 },
 {
 "who": "n",
-"text": "You're {three eighths|3/8} of the way across a railway bridge. And there's a train coming up behind you.",
+"text": "You're {three eighths|3/8} of the way across a railway bridge, and a train is coming up behind you.",
 "files": [
-"rp_3f3f98201fc5"
+"rp_3446d5279e5d"
 ]
 },
 {
 "who": "n",
-"text": "Run back, and you just make it. Run forwards, and you just make it.",
+"text": "If you run back, you just make it. And if you run forward, you just make it.",
 "files": [
-"rp_fd412da7b017"
+"rp_dae8286fe9cc"
 ]
 },
 {
 "who": "n",
-"text": "So how fast is the train, compared to you?",
+"text": "How fast is the train, compared to you?",
 "files": [
-"rp_9485a775358f"
+"rp_c82b57d6d8f4"
 ]
 },
 {
 "who": "n",
-"text": "Pause now, and work it out.",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
 "files": [
-"rp_8ab2eed6bd69"
+"rp_77b6b0f8ccdd"
 ]
 },
 {
 "who": "n",
-"text": "Cut the bridge into {eight|8} pieces. You're at {three|3}.",
+"text": "Split the bridge into {eight|8} equal parts. You've already done {three|3}.",
 "files": [
-"rp_39fdf9c868f8"
+"rp_8838b1c70b77"
 ]
 },
 {
 "who": "n",
-"text": "Run back, and that's {three|3} pieces. The train gets to the bridge at the same moment.",
+"text": "Say you run back. That's {three|3} parts. In that time, the train gets to the start of the bridge.",
 "files": [
-"rp_e3f08f2b349a"
+"rp_d2dc7db9b18e"
 ]
 },
 {
 "who": "n",
-"text": "So run forwards instead. {Three|3} pieces later, you're at {six|6}, and the train is only just reaching the bridge.",
+"text": "Now run forward instead, for the same time. You get to {six|6}. And the train is at the start of the bridge again.",
 "files": [
-"rp_1231ab2c545b"
+"rp_3335457ccb91"
 ]
 },
 {
 "who": "n",
-"text": "You've got {two|2} pieces left. The train has all {eight|8}. And you both get to the end together.",
+"text": "You have {two|2} parts left. The train has all {eight|8}. And you both reach the end at the same moment.",
 "files": [
-"rp_39cce992b5f8"
+"rp_1288485a3dfe"
 ]
 },
 {
 "who": "n",
-"text": "{Eight|8} against {two|2}. So the train is {four|4} times as fast as you.",
+"text": "So while you run {two|2}, the train does {eight|8}. It's {four|4} times as fast as you.",
 "files": [
-"rp_ac89f58307a3"
+"rp_889df5861ad6"
 ]
 },
 {
 "who": "v",
-"text": "There is a footpath.",
+"text": "You couldn't have just stepped aside?",
 "files": [
-"german_9bc8f604b62f"
+"german_ece06f4f7824"
 ]
 },
 {
@@ -31060,7 +31080,6 @@
 "voices": {
 "m": "priya",
 "s": "sam",
-"j": "jack",
 "l": "frgirl"
 },
 "lines": [
@@ -31073,86 +31092,65 @@
 },
 {
 "who": "m",
-"text": "The power's out, my phone's on {one percent|1%}, and there's a pizza in the gas oven. It needs exactly {forty five|45} minutes.",
+"text": "The power's out. You've got {two|2} candles, a lighter, and no clock.",
 "files": [
-"priya_daaa9ad4ab77"
+"priya_6e9160ccd53c"
 ]
 },
 {
 "who": "s",
-"text": "Have you got a timer?",
+"text": "Each candle lasts exactly one hour. But they burn unevenly, so half a candle isn't half an hour.",
 "files": [
-"sam_654e3285382e"
+"sam_41b6cc94603b"
 ]
 },
 {
 "who": "m",
-"text": "I've got {two|2} candles. Each one burns for exactly an hour. But not evenly, so half a candle isn't half an hour.",
+"text": "How do you time exactly {forty five|45} minutes?",
 "files": [
-"priya_69dfd7aec3d8"
-]
-},
-{
-"who": "j",
-"text": "Just guess.",
-"files": [
-"jack_5811c59dd4ea"
+"priya_572931280901"
 ]
 },
 {
 "who": "m",
-"text": "Pause the video and try it, before Jack burns my house down.",
+"text": "Pause the video, try it yourself, and follow for more problems.",
 "files": [
-"priya_04d350a92636"
+"priya_d3ff904f68ad"
 ]
 },
 {
 "who": "l",
-"text": "Light the first candle at both ends.",
+"text": "Light the first candle at both ends. With two flames, it's gone in half the time. That's {thirty|30} minutes.",
 "files": [
-"frgirl_b1aafc66a0ad"
+"frgirl_631b64b6046a"
 ]
 },
 {
 "who": "l",
-"text": "It'll be gone in {thirty|30} minutes, however it burns.",
+"text": "At the same moment, light the second candle. But only at one end.",
 "files": [
-"frgirl_900c049c15e3"
+"frgirl_ecce6a21b1e7"
 ]
 },
 {
 "who": "s",
-"text": "And light the second one at the same time. But only at one end.",
+"text": "So when the first one is gone, the second one still has {thirty|30} minutes left in it.",
 "files": [
-"sam_83489c41cedf"
+"sam_9c8b6820735d"
 ]
 },
 {
 "who": "l",
-"text": "Yes. Then when the first one's gone, light the other end of the second.",
+"text": "Now light its other end as well. Two flames, so {thirty|30} minutes becomes {fifteen|15}.",
 "files": [
-"frgirl_6244702817f0"
-]
-},
-{
-"who": "l",
-"text": "It had {thirty|30} minutes left. Now it's {fifteen|15}.",
-"files": [
-"frgirl_22d10aef8e91"
+"frgirl_c3d715f795a0"
 ]
 },
 {
 "who": "s",
-"text": "{Thirty|30} plus {fifteen|15}. That's {forty five|45}.",
+"text": "{Thirty|30} plus {fifteen|15}. That's {forty five|45} minutes.",
 "files": [
-"sam_55139d61c5c9"
-]
-},
-{
-"who": "j",
-"text": "I would have ordered one.",
-"files": [
-"jack_7f9388dc81e2"
+"sam_223b098edd3f"
 ]
 },
 {

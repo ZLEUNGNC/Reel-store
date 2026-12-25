@@ -1,78 +1,76 @@
 # QQ204 | tightrope-204 | AMAZON | Tightrope #204
 voices n=calm g=cock
 n: Amazon asked this question in a real interview.
-n: This is Gary. Gary walks on wires for a living.
-n: His wire is {eighty|80} metres long, tied between two towers. Each tower is {fifty|50} metres tall.
-n: Right now he's in the middle, just {ten|10} metres off the ground.
-n: So how far apart are the towers?
-n: Try it yourself first, and put your answer in the comments.
-n: Most people reach for a curve, and a page of nasty algebra. You don't need any of it.
-n: Gary is in the middle, so each half of the wire is {forty|40} metres long.
-n: Now look at the drop. {Fifty|50} minus {ten|10}. That's also {forty|40}.
-n: A {forty|40} metre wire can only drop {forty|40} metres if it hangs straight down.
-n: Both halves do. So the towers have to be touching.
-n: The answer is {zero|0} metres.
+n: A tightrope hangs between two towers. The rope is {eighty|80} metres long.
+n: Each tower is {fifty|50} metres tall.
+n: And the lowest point of the rope is {ten|10} metres off the ground.
+n: How far apart are the towers?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Cut the rope in half, at its lowest point. Each half is {forty|40} metres long.
+n: Now see how far each half drops. It starts at {fifty|50} metres, and ends at {ten|10}. So it drops {forty|40} metres.
+n: That's {forty|40} metres of rope, dropping {forty|40} metres. The only way to do that is to hang straight down.
+n: And if both halves hang straight down, there's no gap left between the towers.
+n: So the answer is {zero|0} metres. They're touching.
 g: Yeah, I did think it was getting a bit cosy.
 n: And that's about it. Now lock in, and practise the next question at simplytk.com. Comment SimplyTK for the link.
 # QQ440 | pirate-gold-440 | JANE STREET | Pirate gold #440
-voices n=calm c=scot p=jack
+voices n=calm c=scot
 n: Jane Street asked this question in a real interview.
-n: Five pirates have found {a hundred|100} gold coins.
-n: The captain suggests how to split them, and all five vote. If at least half say yes, that's the deal.
-n: If not, the captain walks the plank, and the next pirate takes over.
-n: Every pirate wants to live, then to get rich. And if it makes no difference, they'd quite like to see a splash.
-n: You're the captain. What do you offer?
-n: Try it yourself first, and put your answer in the comments.
-n: Start from the end. With two pirates left, the captain's own vote is already half. He keeps all {a hundred|100}.
-n: So with three left, the last pirate knows he's about to get nothing. {One|1} coin buys his vote.
-n: With four left, it's pirate four who's about to get nothing. So {one|1} coin buys him instead.
-n: Back to all five. The two who'd get nothing next are the third and the fifth. {One|1} coin each.
-n: That's three votes out of five. So the captain keeps {ninety eight|98}.
+n: Five pirates have to split {a hundred|100} gold coins.
+n: Pirate {one|1} suggests a split, and everyone votes. If at least half say yes, that's the deal.
+n: If not, he's thrown overboard, and the next pirate suggests a split.
+n: Each pirate wants as much gold as he can get. If it's the same either way, he votes no.
+n: How many coins can pirate {one|1} keep?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Work backwards. Start with only the last two pirates left.
+n: Pirate {four|4} votes for himself, and that's already half. So he keeps all {a hundred|100}.
+n: Now put pirate {three|3} back. He needs one more vote. Pirate {five|5} was about to get nothing, so {one|1} coin wins him over.
+n: Put pirate {two|2} back. This time, pirate {four|4} was about to get nothing. So he gets the {one|1} coin.
+n: Now all five. Pirate {one|1} needs two more votes. {Three|3} and {five|5} were about to get nothing, so they get {one|1} coin each.
+n: That's three votes out of five. And pirate {one|1} keeps {ninety eight|98}.
 c: Lovely thing, democracy.
 n: And that's about it. Now lock in, and go and practise the next one at simplytk.com. Comment SimplyTK for the link.
 # QQ395 | bridge-at-night-395 | GOLDMAN SACHS | Bridge at night #395
-voices n=calm m=grandpa
+voices n=calm
 n: Goldman Sachs asked this question in a real interview.
-n: Four bankers have to cross a broken bridge at night, with only one torch.
-n: The intern takes {one|1} minute. The analyst takes {two|2}. The VP takes {five|5}. The MD takes {ten|10}, because he's on a call.
-n: The bridge holds two at a time, and a pair walks at the slower one's speed. Then someone has to bring the torch back.
+n: Four people have to cross a bridge at night.
+n: On their own, they'd take {one|1} minute, {two|2} minutes, {five|5} minutes and {ten|10} minutes.
+n: Only two can cross at once, and they go at the slower one's speed. They share one torch, so somebody has to bring it back.
 n: What's the fastest all four can get across?
-n: Try it yourself first, and put your answer in the comments.
-n: Most people make the intern walk everybody over. That takes {nineteen|19}.
-n: Here's the trick. Hide the {five|5} inside the {ten|10}, by sending the two slowest together.
-n: The intern and the analyst go first. {Two|2} minutes. The intern runs back. {Three|3}.
-n: Now the two slow ones cross together. {Thirteen|13}.
-n: The analyst was waiting on the far side, so she brings the torch back. {Fifteen|15}.
-n: And the two fast ones cross again. The answer is {seventeen|17} minutes.
-m: Sorry everyone. I was on mute.
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: The obvious plan is to let the fastest one walk everybody over. That takes {nineteen|19} minutes.
+n: It's slow because the {five|5} and the {ten|10} cross separately. If they cross together, the {five|5} costs you nothing.
+n: But then you need somebody fast already on the other side, to bring the torch back.
+n: So {one|1} and {two|2} go first. That's {two|2} minutes. Then {one|1} brings the torch back. That makes {three|3}.
+n: Now {five|5} and {ten|10} cross together. That makes {thirteen|13}.
+n: {Two|2} was waiting there, so she brings the torch back. {Fifteen|15}.
+n: Then {one|1} and {two|2} cross again. The answer is {seventeen|17} minutes.
 n: And that's about it. Now lock in, and practise the next question at simplytk.com. Comment SimplyTK for the link.
 # QQ35 | fastest-riders-35 | OPTIVER | Fastest riders #35
-voices n=calm l=liz
+voices n=calm
 n: Optiver asked this question in a real interview.
-n: You run a takeaway with {twenty five|25} delivery riders, and you want to find the fastest {three|3}.
-n: Only {five|5} can race at once. And nobody has a stopwatch, so all you see is who beat who.
+n: You've got {twenty five|25} riders, and you need to find the fastest {three|3}.
+n: Only {five|5} can race at a time. There's no stopwatch, so all you see is the order they finish in.
 n: What's the fewest races you need?
-n: Try it yourself first, and put your answer in the comments.
-n: Start with {five|5} races, so everyone rides once. Then line up each group in the order they finished.
-n: Race {six|6} is just the {five|5} winners. Whoever wins that is the fastest rider of all.
-n: Now cross people out. If {three|3} riders are already faster than you, you're going home.
-n: The two slowest winners are out, and so is everyone behind them.
-n: Keep going, and only {five|5} riders are left who could still come second or third.
-n: So give them one last race, and take the top two. The answer is {seven|7} races.
-l: Lovely. Where's my pad thai?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Everyone has to race at least once. That's {five|5} races. Put each group in the order they finished.
+n: Race {six|6} is just the {five|5} winners. Whoever wins that is the fastest of all.
+n: Now cross out anyone who already has {three|3} faster riders ahead of them. They can't be in the top {three|3}.
+n: That leaves {five|5} riders who could still come second or third.
+n: Give them one last race, and take the top two. So the answer is {seven|7} races.
 n: And that's about it. Now lock in, and get your reps in at simplytk.com. Comment SimplyTK for the link.
 # QQ47 | three-phones-47 | BLOOMBERG | Three phones #47
-voices n=calm j=jack
+voices n=calm
 n: Bloomberg asked this question in a real interview.
-n: You've got {three|3} identical phones, and a building with {a hundred|100} floors.
-n: Find the highest floor a phone can survive a fall from. But once a phone breaks, it's gone.
+n: You have {three|3} identical phones, and a building with {a hundred|100} floors.
+n: You want to find the highest floor a phone can fall from without breaking.
+n: If a phone survives, you can use it again. If it breaks, it's gone.
 n: What's the fewest drops that always works?
-n: Try it yourself first, and put your answer in the comments.
-n: Flip the question round. If you had {nine|9} drops, how many floors could you check?
-n: Drop the first phone from floor {thirty seven|37}.
-n: If it breaks, you've got two phones and {eight|8} drops for the {thirty six|36} floors below. That's exactly enough.
-n: If it survives, go up {twenty nine|29} floors, and do the same again.
-n: Add it all up, and {nine|9} drops can cover {a hundred and twenty nine|129} floors. {Eight|8} drops only cover {ninety two|92}.
-n: So the answer is {nine|9}.
-j: Is it still under warranty?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Turn the question round. Ask how many floors you can check with a certain number of drops.
+n: With {one|1} phone, you have to go up one floor at a time. So {eight|8} drops only check {eight|8} floors.
+n: With more phones, every drop splits the building. If it breaks, you check the floors below. If it survives, you check the floors above.
+n: So each box is the one on its left, plus the one above that, plus {one|1} for the floor you're on.
+n: With three phones, {eight|8} drops check {ninety two|92} floors. That's not quite enough.
+n: {Nine|9} drops check {a hundred and twenty nine|129}. So the answer is {nine|9}.
 n: And that's about it. Now lock in, and find your next problem at simplytk.com. Comment SimplyTK for the link.
