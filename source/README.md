@@ -44,11 +44,15 @@ Every reel in `ready/`:
 .venv/bin/python core/make.py $(cat READY.txt) --force
 ```
 
-They come out in `finished/` with the same file names as in `ready/`. On 2 CPU cores a reel takes about 3 to 4 minutes, two at a time, so all 173 take 5 to 6 hours. `W=4` renders four at a time. Without `--force`, reels already in `finished/` are skipped, so a stopped run can carry on.
+They come out in `finished/` with the same file names as in `ready/`. Every reel is cut into pieces that render side by side, so the whole machine is busy even for one reel. `W=4` uses four cores at a time (16 on a big machine by default). On a 13900HX a one-minute reel takes about half a minute when the machine is full. Without `--force`, reels already in `finished/` are skipped, so a stopped run can carry on.
 
 `core/make.py all` also renders about 100 older reels that aren't in `ready/`.
 
-## Two things `make.py` does by itself
+## Leave it running (Windows)
+
+`queue.txt` is a list of reel numbers. The PowerShell loop that watches it pulls this branch every 20 seconds and renders whatever is new. `333#2` means render 333 again. `END` stops the loop.
+
+## Three things `make.py` does by itself
 
 **Checks first.** Before drawing, it looks at every reel for missing voice clips or word timings, mistakes in a scene, and sounds or music that don't exist. A reel with a problem is named at the start and skipped, and the rest carry on. To run only the check:
 
@@ -61,6 +65,8 @@ They come out in `finished/` with the same file names as in `ready/`. On 2 CPU c
 - Changing the length of a line moves everything after it, so later shots are usually drawn again.
 - `FRESH=1` in front draws the whole reel again. Deleting `build/shots` does the same.
 - It takes roughly 15 to 25 MB a reel. It isn't in git.
+
+**Keeps files under 95 MB.** GitHub takes 100 MB at most, so a long reel is saved again in two slow passes that use all of that.
 
 ## Check a change without a full render
 
@@ -246,6 +252,20 @@ Voices: `calm` is the usual narrator (the same voice as `rp`, slower and with lo
 ## Recording voices without a laptop
 
 `.github/workflows/record-voices.yml` runs on GitHub whenever `voices/todo*.txt` changes on this branch. It records those lines with Fish and commits the clips to `voices/fish/`. The key is the repository secret `FISH_API_KEY`; it is not in any file. If the key is replaced, update the secret too.
+
+## Sung reels (333)
+
+`voices/song/` holds the finished sound (`333.flac`) and the time of every word and beat (`333.json`). `make.py` uses those as they are. To change the song, edit `score333.py` (tune, words, speed), then run `prep333.py`, `make333.py` (about 4 minutes) and `mix333.py` in that folder. Those three need `fluidsynth`, `fluid-soundfont-gm`, `pocketsphinx`, `praat-parselmouth` and `mido`; rendering doesn't. The scene is `reels/song333.mjs`: one entry in `ROOM` for each day. The tune is public domain, the words are ours.
+
+## "Only 1% can pause" reels (334)
+
+`reels/pause334.mjs` is a loop of exactly 100 frames with one winning frame, so 1% is true. The offer is the text in `hud`. If the pose, the camera or `WIN` changes, make the outline again:
+
+```
+node core/outline.mjs 334 mask.png && python core/outline.py mask.png assets/pause/334.png
+```
+
+The sound is one loop of 8 beats from `voices/song/mix334.py`.
 
 ## Christmas scripts
 

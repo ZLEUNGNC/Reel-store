@@ -24,7 +24,10 @@ def check(ids, S, M, W=2):   # {id: [problems]}, empty list = ready to render
         if i not in M: return ['it has a script but no scene in reels/def_*.mjs']
         gone = [f for l in S[i]['lines'] for f in l['files'] if not any(os.path.exists(p) for p in (f'voices/fish/{f}.mp3', f'../voices/out/{f}.mp3'))]
         if gone: return [f'{len(gone)} voice clips not recorded: {", ".join(gone[:4])}{" ..." if len(gone) > 4 else ""}']
-        if os.path.exists(f'voices/song/{i}.flac'): os.makedirs('build/timing', exist_ok=True); shutil.copy(f'voices/song/{i}.json', f'build/timing/{i}.json')   # sung reels come with their sound finished
+        if os.path.exists(f'voices/song/{i}.flac'):   # sung reels come with their sound finished
+            os.makedirs('build/timing', exist_ok=True); shutil.copy(f'voices/song/{i}.json', f'build/timing/{i}.json'); import soundfile
+            a, b = soundfile.info(f'voices/song/{i}.flac').duration, json.load(open(f'voices/song/{i}.json', encoding='utf-8'))['dur']
+            if abs(a - b) > .1: return [f'the sound is {a:.1f} s long but the picture is {b:.1f} s, so one of them would be cut off']
         else:
             v = subprocess.run([PY, 'core/voice.py', 'build', i], capture_output=True)
             if v.returncode: return ['voice: ' + last(v.stderr)]
