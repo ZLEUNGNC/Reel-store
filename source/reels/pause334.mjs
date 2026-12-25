@@ -3,7 +3,7 @@
 import { U, PR, card, OUT, YEL, G, B, R, C, S, T, Q, sign, texq, block, N, sin, cos, abs, PI, TAU, cl, lerp, rng, shade, rod, fuse, rr, stkLogo } from '../core/base2.mjs';
 import { loadImage, createCanvas } from '@napi-rs/canvas'; import fs from 'node:fs'; import { fileURLToPath } from 'node:url';
 const OL = fileURLToPath(new URL('../assets/pause/334.png', import.meta.url)), IMG = fs.existsSync(OL) ? await loadImage(OL) : null;
-const PR_ = fileURLToPath(new URL('../assets/pause/pray.png', import.meta.url)), PRAY = fs.existsSync(PR_) ? await loadImage(PR_) : null;   // Noto Emoji, free to use
+const PAID = ['Every firm\'s questions', 'Mock interviews', 'Unlimited CV reviews'];   // in simplytk+ and not in the free plan (simplytk.com/pricing, 25 December)
 export const LOOP = 100, WIN = 62;
 const P_ = u => { const k = u < -22 ? -22 + (u + 22) * .82 : u; return [-.47 - .083 * k, .95 + .315 * k]; };   // where he is, u frames before or after the winning one
 let green = null; const tint = () => { if (!green && IMG) { green = createCanvas(IMG.width, IMG.height); const g = green.getContext('2d'); g.drawImage(IMG, 0, 0); g.globalCompositeOperation = 'source-in'; g.fillStyle = '#22c55e'; g.fillRect(0, 0, IMG.width, IMG.height); } return green; };
@@ -43,7 +43,9 @@ export default {
     // the title, one line lit up
     g.font = '104px Lilita'; const a = g.measureText('ONLY ').width, b = g.measureText('1%').width, c = g.measureText(' CAN PAUSE').width, x0 = 540 - (a + b + c) / 2; txt('ONLY ', x0, 262, 104, '#ffffff', { al: 'left' }); txt(' CAN PAUSE', x0 + a + b, 262, 104, '#ffffff', { al: 'left' }); txt('1%', x0 + a, 262, 104, YEL, { al: 'left' }); txt('AT THE RIGHT TIME', 540, 378, 104);
     if (win) {
-      txt('YOU DID IT!', 540, 520, 150, YEL); g.save(); g.translate(785, 850); g.rotate(.03); card(g, -225, -170, 450, 340, { r: 40, bg: '#ffffff', bc: OUT, bw: 9, sh: 16, sc: OUT }); txt('DM US', 0, -86, 118, '#2f5bff', { o: 0 }); txt('SCREENSHOT', 0, 18, 67, OUT, { o: 0 }); g.font = '50px Lilita'; const dw = g.measureText('FOR DISCOUNT').width, x1 = -(dw + 52) / 2; txt('FOR DISCOUNT', x1, 100, 50, OUT, { o: 0, al: 'left' }); if (PRAY) g.drawImage(PRAY, x1 + dw + 9, 74, 43, 50); g.restore();
+      txt('YOU DID IT!', 540, 520, 150, YEL); g.save(); g.translate(785, 935); g.rotate(.03); card(g, -228, -275, 456, 550, { r: 40, bg: '#ffffff', bc: OUT, bw: 9, sh: 16, sc: OUT }); txt('DM US', 0, -205, 104, '#2f5bff', { o: 0 }); txt('SCREENSHOT FOR', 0, -124, 49, OUT, { o: 0 });
+      g.font = '88px Bricolage'; const wa = g.measureText('simply').width, wb = g.measureText('tk+').width, sx = -(wa + wb) / 2; txt('simply', sx, -52, 88, OUT, { o: 0, f: 'Bricolage', al: 'left' }); txt('tk+', sx + wa, -52, 88, '#2f5bff', { o: 0, f: 'Bricolage', al: 'left' }); txt('DISCOUNT', 0, 36, 80, OUT, { o: 0 });
+      g.fillStyle = '#d9e2f5'; g.fillRect(-190, 90, 380, 5); PAID.forEach((q, k) => { const y = 132 + k * 49; g.fillStyle = '#2f5bff'; g.beginPath(); g.arc(-176, y, 17, 0, TAU); g.fill(); g.strokeStyle = '#ffffff'; g.lineWidth = 5; g.lineCap = g.lineJoin = 'round'; g.beginPath(); g.moveTo(-183, y + 1); g.lineTo(-178, y + 6); g.lineTo(-168, y - 6); g.stroke(); txt(q, -148, y + 1, 30, OUT, { o: 0, f: 'InterX', al: 'left' }); }); g.restore();
     } else if (abs(u) <= 4) { const n = abs(u), L = u < 0 ? (n === 1 ? 'SO CLOSE!' : 'ALMOST!') : (n === 1 ? 'JUST MISSED!' : 'TOO LATE!'); g.save(); g.translate(u > 0 ? 770 : 740, 880); g.rotate(-.05); txt(L, 0, 0, u > 0 && n === 1 ? 82 : 108, u < 0 ? '#ffffff' : '#ff6b6b'); txt(`${n} frame${n > 1 ? 's' : ''} off`, 0, 96, 66, '#ffffff'); g.restore(); }
   },
 };
