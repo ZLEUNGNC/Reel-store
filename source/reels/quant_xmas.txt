@@ -18,7 +18,7 @@ n: OA prep. HireVue prep. Interview questions. Get ready on simplytk.com. Commen
 # 302 | a-completely-normal-christmas | Jane Street | A COMPLETELY\nNORMAL CHRISTMAS
 voices n=funny dad=mark nan=liznan you=jack mum=liz
 n: It's a completely normal *Christmas* morning.
-n: Dad opens his first. It's *socks*.
+n: Dad opens his first. He's got *socks*.
 dad: Ooh! *Socks*.
 n: He gets socks every year. He does that voice every *year*.
 n: Nan gets slippers. They're the same slippers she's got *on*.
