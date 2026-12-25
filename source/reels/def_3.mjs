@@ -72,7 +72,7 @@ D3[302] = {
     const ha = hearth(-3.05, -2.3, { ry: .5 }); s.add(PR.room(8.4, 6.2, 4.2, { f: '#b9805a', w1: '#8fb8b0', skirt: '#f4ead8', rail: '#f4ead8' }), PR.win(-.1, 1.75, -3.02, 0, { w: 1.7, h: 1.4, sky: ['#cfe0ee', '#f4f8ff'] }), PR.sofa(-.05, -1.6, { w: 2.5, c: '#c86a4a' }), PR.armchair(-2.05, -.7, { c: '#5a7a4a', ry: .7 }), PR.xmas(2.55, -2.2, { h: 2.9, seed: 7 }), Q(4.6, 2.4, '#d8b89a', 0, .006, .3).rx(-PI / 2), ha, ...N(5, i => PR.gift([2.0, 2.5, 2.95, 2.25, 2.75][i], 0, [-1.35, -1.25, -1.4, -1.75, -1.8][i], { w: .36, h: .26 + .06 * (i % 3), d: .34, c: ['#c8202f', '#2f5bff', '#ffb02f', '#2f9d55', '#7a4fd0'][i], r: '#fff', ry: i * .5 })), ...N(9, i => { const m = R(.16 + .1 * (i % 3), .03, .14, ['#c8202f', '#ffd23f', '#2f9d55', '#fff'][i % 4], 0, 0, 0, .01); return m.at(-1.8 + i * .42, .02, .5 + .3 * sin(i * 2.1)).ry(i); }));
     const tv = s.prop('tv', G(B(1.1, .45, .4, '#7a4a2f', 0, 0, 0))); tv.at(3.35, 0, .2).ry(-.9); const scr_ = PR.monitor((g, w, h, t) => { const c = s.ctl(t); if (c.on('off')) { g.fillStyle = '#0a0a10'; g.fillRect(0, 0, w, h); return; } g.fillStyle = '#c8202f'; g.fillRect(0, 0, w, h); block(g, 'CAROLS\nLIVE', w * .1, h * .15, w * .8, h * .7, { font: 'Lilita', c: '#fff' }); if (c.on('telly')) { g.strokeStyle = '#0a0a10'; g.lineWidth = h * .02; for (let i = 0; i < 7; i++) { g.beginPath(); g.moveTo(w * .4, h * .5); g.lineTo(w * (.4 + .7 * cos(i * .9)), h * (.5 + .8 * sin(i * .9))); g.stroke(); } } }, 0, .47, 0, 0, { w: 1.15, h: .68, stand: 0 }); tv.add(scr_); s.add(tv);
     const sc = s.prop('sco', G(R(.16, .04, .62, '#ff5a9a', 0, .1, 0, .01), ...[-1, 1].map(q => C(.07, .07, .04, '#1b1626', 0, 0, 0, 12).rz(PI / 2).at(.02, .07, q * .3)), rod([0, .1, .28], [0, .82, .22], .02, '#c9ccd4'), rod([-.2, .82, .22], [.2, .82, .22], .022, '#1b1626'))); s.add(sc);
-    const js = (w, h, o = {}) => sign('JANE STREET', w, h, { bg: '#c8202f', c: '#ff8a8a', font: 'InterB', d: .001, ...o }); const pres = s.prop('pr', G(B(.36, .5, .025, '#c8202f', 0, -.25, 0), ...N(8, i => js(.15, .045).at(-.085 + (i % 2) * .17, -.2 + Math.floor(i / 2) * .125, .0145)), B(.05, .5, .03, '#ffd23f', 0, -.25, 0), B(.365, .05, .03, '#ffd23f', 0, -.03, 0), ...[-1, 1].map(q => T(.05, .014, '#ffd23f', q * .045, 0, .03, 10)), sign('YOU', .12, .07, { bg: '#ffffff', c: '#1b1626', font: 'Lilita', d: .004 }, -.09, -.2, .02)), [0, .06, .1, .1, 0, 0, 1]); pres.at(2.0, .5, -1.0).ry(-.3).rx(-.18); s.add(pres);
+    const js = (w, h, o = {}) => sign('JANE STREET', w, h, { bg: '#c8202f', c: '#d02d3b', font: 'InterB', d: .001, ...o }); const pres = s.prop('pr', G(B(.36, .5, .025, '#c8202f', 0, -.25, 0), ...N(8, i => js(.15, .045).at(-.085 + (i % 2) * .17, -.2 + Math.floor(i / 2) * .125, .0145)), B(.05, .5, .03, '#ffd23f', 0, -.25, 0), B(.365, .05, .03, '#ffd23f', 0, -.03, 0), ...[-1, 1].map(q => T(.05, .014, '#ffd23f', q * .045, 0, .03, 10)), sign('YOU', .12, .07, { bg: '#ffffff', c: '#1b1626', font: 'Lilita', d: .004 }, -.09, -.2, .02)), [0, .06, .1, .1, 0, 0, 1]); pres.at(2.0, .5, -1.0).ry(-.3).rx(-.18); s.add(pres);
     s.prop('sk', G(sock('#2f5bff', '#ffd23f').at(-.07, 0, 0), sock('#2f5bff', '#ffd23f').at(.06, 0, .05)), [0, .1, .1, 0, 0, 0, 1]); s.p.sk.at(0, -9, 0);
     // nan's feet
     const slp = c => G(R(.15, .09, .28, c, 0, 0, 0, .04), S(.05, '#ffffff', 0, .09, .07, 1)); s.add(PR.floor(4, 3, '#b9805a').at(14, 0, 0), PR.wall(4, 3, '#8fb8b0', 14, -.9), R(2.6, .42, .5, '#c86a4a', 14, .12, -.42, .05), R(2.4, .2, .6, '#d87a58', 14, .5, -.4, .07), Q(3, 1.8, '#d8b89a', 14, .006, 0).rx(-PI / 2), ...[-1, 1].flatMap(q => [C(.065, .075, .52, '#d9a98a', 14.0 + q * .13, .06, -.06, 10), R(.17, .2, .4, '#a892d8', 14.0 + q * .13, .52, -.12, .05), slp('#ff8fc0').at(14.0 + q * .13, 0, .03)]), G(R(.5, .12, .36, '#fffdf7', 0, 0, 0, .01), ...[-1, 1].map(q => slp('#ff8fc0').at(q * .11, .1, 0)), B(.52, .1, .02, '#2f9d55', 0, .02, .19)).at(14.62, 0, .2).ry(-.25)); s.prop('ft', G(B(1.2, .7, .4, '#000000@0'))).at(14.25, 0, .1); s.p.ft.visible = false;
@@ -94,8 +94,8 @@ D3[302] = {
 6 cu nan push | nan:proud+heart | #heart
 7 wide d.82 crash | sis:at>-2.9/.75/90+happy+steer, you:shock, mum:shock+headhold | #whoosh ; #engine:.5
 .@scooter - | sis:slide>2.65/.75/90~1.25 | -
-.@telly cam tv crash shake | sis:nerv+steer, dad:shock+headhold | !telly ; #crash ; #glass
-8 cam tr push | mum:at>9/-9 | #tiptoe
+.@telly cam tv crash shake | sis:nerv+steer, dad:shock+headhold | !telly ; #crash ; #clink
+8 cam tr push | mum:at>9/-9 | #squeak
 .@name ins pr d1.4 crash | - | #ding
 .@flat ms you crash | you:at>box/-1.0+stand+sus+read+hold=pr | #paper
 .@bends cu you | you:think+tilt | #boing
@@ -108,7 +108,7 @@ D3[302] = {
 .@case ins rec p2 d1.15 crash | mum:hold=rec+show | #stamp
 14 two dad,nan push | dad:sad+hold=sk+droop, nan:flat | #wah
 .@socks cu dad push | dad:cry+hold=sk+show | #flatline:.5
-`.replace(' ; #glass', '').replace('you:at>box/-1.0+stand', 'you:at>box+stand'),
+`.replace(' ; #clink', '').replace('you:at>box/-1.0+stand', 'you:at>box+stand'),
 };
 D3[303] = {
   mood: 'nightin', title: 'A J.P. MORGAN\n*INTERNSHIP*', ho: { size: 112 }, end: { mode: 'oa', who: 'you,sis', arm: ['headhold', 'hips'] }, stk: { per: .8 }, music: 'show*.85', look: { key: [1.25, 1.02, .78], sky: [.46, .42, .5], exp: 1.1 },
@@ -215,19 +215,19 @@ D3[305] = {
 3 cam pul push | vic:proud+bothup | #church:.7
 4 cu an crash | an:sleep+droop+tilt | #snore ; #snore@tune
 .@tune two an,you | you:cringe+ears, an:sleep+droop+tilt | #boing
-5 cu vic crash | vic:smile+hush | #tiptoe
+5 cu vic crash | vic:smile+hush | #squeak
 6 cam bk push | you:proud+rest, an:sleep+droop+tilt | #church
 .@mean cu you | you:love+heart | #heart
-7 cam bk | an:sleep+droop+tilt, you:at>9/9 | !tip ; #tiptoe ; #squeak
+7 cam bk | an:sleep+droop+tilt, you:at>9/9 | !tip ; #squeak
 .@old cu old crash | old:at>od+smile+give | #heart
 .@tucks ms an crash | old:smile+reach, an:sleep+rest+tilt | !tuck ; #whoosh:.5
 8 ins ph p20 d1.5 crash | old:at>9/9 | !ring ; #buzz ; #buzz@rings
 .@vicar two vic,an crash | vic:at>pw+call+think, an:sleep+rest+tilt | !pick ; #click
-9 cu vic crash | vic:think+call | #radio:.4
+9 cu vic crash | vic:think+call | #beep2:.4
 10 cu vic push | vic:proud+call+up | #church
 11 cu vic crash | vic:flat+call | #sting
 .@call cu an push | an:shock+rest | #gasp
-`.replace('vic:smile+hush', 'vic:smile+stop').replace(' | #radio:.4', ' | #tick'), vfx: { boss: 'phone' },
+`.replace('vic:smile+hush', 'vic:smile+stop').replace(' | #beep2:.4', ' | #tick'), vfx: { boss: 'phone' },
 };
 D3[306] = {
   mood: 'warm', title: 'WHAT EVERY FIRM\n*GETS YOU*', ho: { size: 116 }, end: { mode: 'firms', who: 'kid,sis', arm: ['cheer', 'bothup'] }, music: 'xmas*.9', foot: false, look: { key: [1.25, 1.02, .82], exp: 1.1 },
@@ -370,14 +370,14 @@ D3[309] = {
 .@mate cu mate crash | mate:laugh+point | #laugh
 .@client cu tr crash | tr:scared+headhold | #sting
 3 cu tr | tr:nerv+look>left | #tick
-.@corner cam co crash | tr:at>cor+neutral+rest, mate:at>50/0 | #tiptoe ; #boing
+.@corner cam co crash | tr:at>cor+neutral+rest, mate:at>50/0 | #squeak ; #boing
 .@blink cu tr push | tr:wow+rest | #clock
 4 cu cl crash | cl:smile+present | #ding
 5 cu boss crash | boss:smug+shrug | #tick
 6 wide push | tr:nerv+look>right, boss:focus+deskfold, cl:focus+typefast | #paper
 7 cu cl crash | cl:smug+steeple | #slot
 .@nine ins pc p0 d1.0 crash | - | #cash
-8 cu tr crash shake | tr:cringe+gasp | #cough ; #boing
+8 cu tr crash shake | tr:cringe+gasp | #shush ; #boing
 9 cu boss crash | boss:sus+look>tr | #scratch
 .@Sorry cu cl crash | cl:sus+look>tr | #squeak
 10 cu tr push | tr:focus+no | #creak ; #tick
@@ -404,7 +404,7 @@ D3[310] = {
     const ph = s.prop('ph', G(R(.44, .1, .3, '#1b1626', 0, 0, 0, .03), R(.4, .08, .1, '#2a2d36', 0, .11, -.06, .03), B(.12, .02, .1, '#ff3a2a!', .1, .1, .07))); ph.at(100, .8, 0); s.add(PR.floor(4, 3, '#8a8f9c').at(100, 0, 0), PR.wall(4, 4, '#e4e0d4', 100, -1), PR.table(1.4, .8, .8, '#c8a57a', { x: 100, z: 0 }), ph); const ck = s.prop('ck', G(R(1.3, .6, .1, '#1b1626', 0, -.3, -.05, .05), PR.digi(t => { const a = s.wt(7), b = s.wt(8, 'Click'); const v = t < a ? 0 : Math.min(600, 540 + 60 * (t - a) / (b - a)); return `${String(Math.floor(v / 60)).padStart(2, '0')}:${String(Math.floor(v % 60)).padStart(2, '0')}`; }, 1.2, .5, 0, 0, .01, 0, { c: '#ffd23f' }))); ck.at(100, 2.1, -.85); s.add(ck);
     // the morning
     const pil = x => G(R(.6, .2, .4, '#ffffff', 0, 0, 0, .09), B(.09, .205, .41, '#c8202f', 0, 0, 0), ...[-1, 1].map(q => T(.07, .02, '#c8202f', q * .06, .24, 0, 10))).at(x, .74, 0); s.add(PR.room(8, 6, 3.6, { f: '#a8b0c0', w1: '#ffe9c8', skirt: '#d8c8a8' }).at(120, 0, 0), PR.win(120, 1.3, -2.92, 0, { w: 3.4, h: 1.6, sky: ['#ffd0a0', '#fff2d8'] }), ...N(6, i => { const x = 118.5 + (i % 3) * 1.5, z = i < 3 ? .5 : -1.0; return G(PR.desk(x, z, { w: 1.2, d: .6, c: '#c8a57a' }), pil(x).at(x, .74, z)); })); s.prop('pil', G(B(.8, .5, .5, '#000000@0'))).at(120, .9, .5); s.p.pil.visible = false;
-    s.mark('sl1', 80, .35, 0, 0); s.mark('sl2', 78.9, .3, 20, 0); s.mark('sl3', 81.1, .25, -20, 0); s.cam('tw', [40, 3.2, 18.5], [40, 8.0, -3], 46); s.cam('tw2', [40, 5.5, 11.5], [40, 7.6, -3], 46); s.cams.wide = { eye: [.0, 1.85, 5.2], look: [0, 1.6, -.5], fov: 44 }; s.cam('dk', [80, 1.25, 4.4], [80, .95, 0], 44); s.cam('mo', [120, 2.0, 4.8], [120, 1.05, -.2], 42);
+    s.mark('sl1', 80, .35, 0, 0); s.mark('sl2', 78.9, .3, 20, 0); s.mark('sl3', 81.1, .25, -20, 0); s.cam('tw', [40, 3.2, 18.5], [40, 9.1, -3], 46); s.cam('tw2', [40, 5.5, 11.5], [40, 7.6, -3], 46); s.cams.wide = { eye: [.0, 1.85, 5.2], look: [0, 1.6, -.5], fov: 44 }; s.cam('dk', [80, 1.25, 4.4], [80, .95, 0], 44); s.cam('mo', [120, 2.0, 4.8], [120, 1.05, -.2], 42);
     return (t, c) => { sn(t); const a = t * .9; sl.position.set(40 + cos(a) * 3.3, 6.4 + .5 * sin(t * 1.7), -.4 + sin(a) * 2.2 + 1.2); sl.rotation.y = -a - PI / 2; ph.rotation.z = c.on('ring') ? .06 * sin(t * 55) : 0; zs.forEach((m, i) => { const q = (t * .45 + i / 6) % 1; m.position.set(78.7 + (i % 3) * 1.2 + q * .3, c.on('dark') ? 1.3 + q * 1.3 : -9, .6); m.scale.setScalar(.4 + q * .8); }); };
   },
   shots: `
@@ -425,7 +425,7 @@ D3[310] = {
 8 ins ck p0 d.72 crash | - | #tick
 .@Click cam tw2 crash | - | #click ; #thud ; #lift
 .@first cam dk push | int:at>sl1+sit=.02+sleep+droop+tilt, md:at>sl3+sit=.02+sleep+droop, an:at>sl2+sit=.02+sleep+droop | !dark ; #snore ; #heart
-9 cam mo push | md:at>9/-9, int:at>9/-9, an:at>9/-9 | #sleigh ; #spark
+9 cam mo push | int:at>.1/-.2/0/.46+happy+rest+up | #sleigh ; #spark
 .@pillow ins pil p10 d1.0 crash | - | #boing ; #fanfare
 `.replace('md:cringe+hush', 'md:cringe+gasp2').replace('pop:SINCE 2004', 'pop:LAST: 2004'),
 };
@@ -451,7 +451,7 @@ D3[311] = {
 .@beard cam wcm d.85 | - | #boing
 2 cam wcm push | - | #beep
 .@thirty wide | bro:focus+rest, big:shock | #clock
-3 cam qu crash | k1:cry+rub, k2:cry+headhold, k3:cry+droop | #wah ; #cry
+3 cam qu crash | k1:cry+rub, k2:cry+headhold, k3:cry+droop | #wah ; #sad
 .@Not cu bro crash | bro:smug+tie | #ding
 .@practising cu bro | bro:mogsmirk+fist | #spark
 4 cu bro crash | bro:focus+present | #type
@@ -468,7 +468,7 @@ D3[311] = {
 .@crying cam wcm d.8 shake | - | #wah
 10 cam wcm push | - | #sleigh ; #fanfare
 11 cu bro crash | bro:shock+hold=rb+show | #boing
-`.replace(' ; #cry', ''),
+`.replace(' ; #sad', ''),
 };
 D3[312] = {
   mood: 'gold', title: 'THE GUY NEXT TO\n*YOU IN CHURCH*', ho: { size: 112 }, end: { mode: 'prob', who: 'tr,vic', arm: ['headhold', 'present'] }, music: 'waltz*.8', look: { key: [1.35, 1.08, .74], sky: [.5, .42, .42], exp: 1.08, bloom: .6 },
@@ -479,7 +479,7 @@ D3[312] = {
     const sheet = s.prop('sh', G(B(1.3, 1.6, .02, '#fffdf2', 0, -.8, 0), PR.monitor((g, w, h, t) => { g.fillStyle = '#fffdf2'; g.fillRect(0, 0, w, h); block(g, 'Hymn 41', w * .08, h * .03, w * .84, h * .1, { font: 'Serif', c: '#8a6a4a' }); g.fillStyle = '#d8ccb0'; for (let i = 0; i < 6; i++) g.fillRect(w * .1, h * (.17 + i * .045), w * (i % 2 ? .6 : .78), h * .014); const A = (n, q) => t > s.wt(n, q); const c = '#1f3fae'; if (A(6)) block(g, 'E = p × payout', w * .06, h * .46, w * .88, h * .11, { font: 'Pacifico', c }); if (A(7, 'probability')) block(g, 'p = ?', w * .06, h * .59, w * .5, h * .11, { font: 'Pacifico', c, al: 'left' }); if (A(9, 'Anything')) block(g, '? × ∞ = ∞', w * .06, h * .73, w * .88, h * .17, { font: 'Serif', c: '#c8202f' }); }, 0, -.75, .012, 0, { w: 1.2, h: 1.5, stand: 0, res: 560 }))); sheet.at(20, 1.35, 0); s.add(PR.floor(5, 4, '#5a3420').at(20, 0, 0), PR.wall(5, 6, '#6a4228', 20, -1), sheet);
     s.add(PR.room(7, 6, 4.4, { f: '#5a3a28', w1: '#3a4a3a', skirt: '#2a1d15' }).at(40, 0, 0), PR.table(1.6, .7, .8, '#6b4028', { x: 40, z: .65 }), PR.stack(40.55, .8, .6, .3, { c: '#d8c8a0', seed: 5 }), ...[-1, 1].map(q => { const c = candle(.3); return c.at(40 + q * .62, .8, .75); }), PR.board((g, w, h) => { block(g, 'p × ∞ = ∞', w * .08, h * .3, w * .84, h * .4, { font: 'Serif', c: '#f4f1ea' }); }, 2.0, 1.0, 40, 2.9, -2.9, 0), ...[0, 1].map(i => PR.die ? PR.die(.13).at(39.75 + i * .2, .87, .85).ry(i) : G()));
     s.mark('yc', -.62, 0, 14); s.cams.wide = { eye: [.2, 1.85, 5.4], look: [.2, 1.55, -.6], fov: 44 }; s.cam('ps', [40, 1.6, 4.0], [40, 1.45, -.1], 40);
-    return (t, c) => { const g = ['wallet', 'watch', 'keys']; it.forEach((m, i) => { m.visible = c.on(g[i]); m.position.y = .07 + .5 * Math.max(0, 1 - c.cue(g[i]) / .18); }); };
+    return (t, c) => { coat.visible = t < s.wt(13); const g = ['wallet', 'watch', 'keys']; it.forEach((m, i) => { m.visible = c.on(g[i]); m.position.y = .07 + .5 * Math.max(0, 1 - c.cue(g[i]) / .18); }); };
   },
   shots: `
 1 wide push | tr:smile+rest, you:smile+rest, vic:smile | #church:.7
@@ -503,7 +503,7 @@ D3[312] = {
 11 cam ps push | pas:smug+hips | tag:pas~PASCAL, 1623 TO 1662 ; #paper
 .@famous cu pas crash | pas:smug+pointup | #spark
 12 two tr,vic crash | tr:love+hold=coat+show, vic:sus | #scratch
-.@your cu you crash | you:rage+hips | #sting
+.@your cu you crash | you:rage+hips, tr:rest+up | #sting
 `,
 };
 D3[313] = {
@@ -525,7 +525,7 @@ D3[313] = {
 2 cu you crash | you:blush+scratch | #heart
 .@early cu you | you:blush+look>down | #tick
 3 wide crash | *:shock, you:blush | #scratch
-.@Nan cu nan crash | nan:focus+ears | #radio ; #beep
+.@Nan cu nan crash | nan:focus+ears | #beep2 ; #beep
 4 cu nan push | nan:sus+chin | #clock
 5 cu you crash | you:love+heart | pop:BARCLAYS~blue~380~190 ; #boom ; #heart
 6 cu aunt crash | aunt:star+clap | #spark
@@ -539,7 +539,7 @@ D3[313] = {
 11 cu nan | nan:sad+tilt | #tick
 .@four cam q crash | - | pop:4,000~red~360~240 ; #crowd
 .@people cu you crash | you:cry+droop | #flatline:.5
-`.replace('aunt:smug+lean2', 'aunt:smug+chin').replace('#radio ; ', '').replace(' ; #crowd', ' ; #boom'),
+`.replace('aunt:smug+lean2', 'aunt:smug+chin').replace('#beep2 ; ', '').replace(' ; #crowd', ' ; #boom'),
 };
 D3[314] = {
   mood: 'warm', title: 'GRANDAD FOUND\n*YOUR HIREVUE*', ho: { size: 120 }, end: { mode: 'hire', who: 'gd,you', arm: ['thumbs', 'headhold'] }, stk: { per: .8 }, music: 'folk*.8', look: { key: [1.28, 1.05, .8] },
@@ -588,14 +588,14 @@ D3[315] = {
     const CS = [['#ff4632', '#ffd23f'], ['#1ed7a0', '#1b1626'], ['#ffd23f', '#c8202f'], ['#7a3af0', '#ff9ad0'], ['#ff8ad0', '#24145a'], ['#2f5bff', '#c8ff4a'], ['#ff7a2a', '#24145a'], ['#1b1626', '#ff4632']]; s.add(PR.floor(12, 10, '#2a1a4a'), PR.wall(14, 9, '#3a1f6a', 0, -3.4)); const blobs = N(7, i => { const m = S(.5 + .2 * (i % 3), CS[i % 7][0], 0, 0, 0, 2); s.add(m); return m; });
     const card_ = (g, w, h, t) => { const n = Math.max(1, s.u.findIndex(u => t < u.e + .08) + 1 || 9); const k = n <= 7 ? n : 7; const [bg, fg] = CS[k - 1]; const T0 = s.u[k - 1].s; const lt = t - T0; const p = back(cl(lt / .35)); g.fillStyle = bg; g.fillRect(0, 0, w, h); g.save(); g.globalAlpha = .22; g.fillStyle = fg; for (let i = 0; i < 6; i++) { g.beginPath(); g.arc(w * (.5 + .55 * cos(t * .5 + i * 1.05)), h * (.5 + .5 * sin(t * .4 + i * 1.7)), w * (.12 + .05 * (i % 3)), 0, TAU); g.fill(); } g.restore(); const wh = bg === '#ffd23f' || bg === '#1ed7a0' || bg === '#ff8ad0' ? '#1b1626' : '#ffffff'; const S_ = (x, y, z, c = wh, f = 'InterB') => block(g, x, w * .07, h * y, w * .86, h * z, { font: f, c }); const at_ = q => { try { return t >= s.wt(k, q) - .04; } catch { return true; } };
       const num = (q, to, d = .9) => Math.round(to * eo(cl((t - s.wt(k, q)) / d))); g.save(); g.translate(w / 2, h / 2); g.scale(p, p); g.translate(-w / 2, -h / 2);
-      if (k === 1) { S_('YOUR YEAR IN', .22, .12); S_('APPLI-\nCATIONS', .36, .36, fg, 'Anton'); if (at_('Wrapped')) S_('WRAPPED', .76, .13); }
-      if (k === 2) { S_('You applied to', .08, .08); S_(String(num('84', 84)), .17, .34, fg, 'Anton'); S_('firms', .52, .08); if (at_('wrote')) S_('"always been passionate"  x84', .66, .08, '#ffffff'); if (at_('have#2') ) { S_('YOU HAVE NOT', .78, .15, '#c8202f', 'Anton'); } }
-      if (k === 3) { S_('Workday accounts', .1, .09); S_(String(num('61', 61)), .2, .4, fg, 'Anton'); if (at_('remember')) { S_('Passwords remembered', .66, .08); S_('0', .76, .18, fg, 'Anton'); } }
-      if (k === 4) { S_('You typed out your CV\nafter uploading your CV', .1, .18); if (at_('total')) { S_(num('nineteen', 19, .5) + 'h', .34, .4, fg, 'Anton'); S_('That is 41 films', .8, .08); } }
-      if (k === 5) { S_('Most played email', .1, .09); rr(g, w * .12, h * .27, w * .76, h * .34, w * .04); g.fillStyle = fg; g.fill(); S_('✉', .29, .3, '#ffffff', 'DejaVu Sans'); if (at_('no')) S_('NO-REPLY', .68, .18, fg, 'Anton'); }
-      if (k === 6) { S_('Longest relationship', .08, .09); if (at_('under')) S_('"Under review"', .2, .13, fg, 'InterX'); if (at_('hundred')) { S_(String(num('hundred', 140)), .36, .32, fg, 'Anton'); S_('days', .68, .08); } if (at_('still')) S_('Still together', .82, .1); }
-      if (k === 7) { S_('You are in the', .06, .08); S_('TOP 1%', .16, .24, fg, 'Anton'); S_('of people who told', .43, .07); if (at_('J.P')) S_('J.P. Morgan', .53, .13, '#ffffff', 'Serif'); if (at_('love')) S_('how much they love', .69, .07); if (at_('Morgan#2')) S_('Morgan Stanley', .79, .13, '#ffffff', 'Serif'); } g.restore(); }; const cd = s.prop('cd', G(R(2.5, 3.1, .1, '#0e0a1a', 0, -1.55, -.06, .12), PR.monitor(card_, 0, -1.46, 0, 0, { w: 2.34, h: 2.92, stand: 0, res: 320 }))); cd.at(0, 2.35, -1.2); s.add(cd); s.add(PR.sofa(20, -.2, { w: 1.8, c: '#ff5a9a' }), PR.room(7, 6, 4.4, { f: '#3a2a6a', w1: '#5a3ac8', skirt: '#24145a' }).at(20, 0, 0), PR.xmas(21.9, -1.9, { h: 2.4, seed: 71 }), PR.lampF(18.4, -1.2, { c: '#ff9ad0' })); s.mark('sf', 20, .0, 0); s.mark('bh', 20, -.75, 0);
-    s.cams.wide = { eye: [0, 1.85, 5.6], look: [0, 1.85, -.8], fov: 46 }; s.cam('cl', [0, 2.35, 3.0], [0, 2.35, -1.2], 44); s.cam('so', [20, 1.5, 4.2], [20, 1.15, -.2], 42);
+      if (k === 1) S_('2026', .36, .36, fg, 'Anton');
+      if (k === 2) { S_('You applied to', .08, .08); S_(String(num('84', 84)), .17, .34, fg, 'Anton'); S_('firms', .5, .08); if (at_('wrote')) S_('"always been passionate"  x84', .6, .07, wh); if (at_('have#2') ) { S_('YOU HAVE NOT', .78, .15, '#c8202f', 'Anton'); } }
+      if (k === 3) { S_('Workday accounts', .06, .08); S_(String(num('61', 61)), .15, .28, fg, 'Anton'); if (at_('remember')) { S_('Passwords remembered', .46, .07); S_('0', .54, .22, fg, 'Anton'); } }
+      if (k === 4) { S_('You typed out your CV\nafter uploading your CV', .1, .18); if (at_('total')) { S_(num('nineteen', 19, .5) + 'h', .34, .4, fg, 'Anton');  } }
+      if (k === 5) { S_('Most played email', .06, .08); rr(g, w * .12, h * .18, w * .76, h * .32, w * .04); g.fillStyle = fg; g.fill(); S_('✉', .2, .28, '#ffffff', 'DejaVu Sans'); if (at_('no')) S_('NO-REPLY', .54, .2, fg, 'Anton'); }
+      if (k === 6) { S_('Longest relationship', .08, .09); if (at_('under')) S_('"Under review"', .2, .13, fg, 'InterX'); if (at_('hundred')) { S_(String(num('hundred', 140)), .34, .26, fg, 'Anton'); S_('days', .61, .07); } if (at_('still')) S_('Still together', .82, .1); }
+      if (k === 7) { S_('You are in the', .06, .08); S_('TOP 1%', .16, .24, fg, 'Anton'); S_('of people who told', .43, .07); if (at_('J.P')) S_('J.P. Morgan', .53, .13, '#ffffff', 'Serif'); if (at_('love')) S_('how much they love', .69, .07); if (at_('Morgan#2')) S_('Morgan Stanley', .79, .13, '#ffffff', 'Serif'); } g.restore(); }; const cd = s.prop('cd', G(R(2.5, 3.1, .1, '#0e0a1a', 0, -1.55, -.06, .12), PR.monitor(card_, 0, -1.46, 0, 0, { w: 2.34, h: 2.92, stand: 0, res: 320 }))); cd.at(0, 2.9, -1.2); s.add(cd); s.add(PR.sofa(20, -.2, { w: 1.8, c: '#ff5a9a' }), PR.room(7, 6, 4.4, { f: '#3a2a6a', w1: '#5a3ac8', skirt: '#24145a' }).at(20, 0, 0), PR.xmas(21.9, -1.9, { h: 2.4, seed: 71 }), PR.lampF(18.4, -1.2, { c: '#ff9ad0' })); s.mark('sf', 20, .0, 0); s.mark('bh', 20, -.75, 0);
+    s.cams.wide = { eye: [0, 1.85, 5.6], look: [0, 1.85, -.8], fov: 46 }; s.cam('cl', [0, 2.95, 4.3], [0, 2.75, -1.2], 44); s.cam('so', [20, 1.5, 4.2], [20, 1.15, -.2], 42);
     return t => { const n = s.u.findIndex(u => t < u.e + .08); const lt = n >= 0 ? t - s.u[n].s : 9; cd.rotation.y = (lt < .3 && n > 0 && n < 7 ? (1 - lt / .3) * 1.4 : 0) + .05 * sin(t * 1.1); blobs.forEach((m, i) => m.position.set(-3 + i * 1.0 + .3 * sin(t + i), 1.2 + 2.6 * ((t * .12 + i * .31) % 1), -2.6)); };
   },
   shots: `
@@ -633,7 +633,7 @@ D3[316] = {
     const D_ = PR.dog({ c: '#e8502a', c2: '#ffd9c0' }); D_.scale.setScalar(1.5); D_.at(20, 0, .2); s.add(PR.floor(6, 5, '#6b4030').at(20, 0, 0), PR.wall(6, 4, '#8a2f3a', 20, -1.6), sign('HUDSON RIVER TRADING', 1.4, .4, { bg: '#e8502a', c: '#fff', d: .03 }, 20, 2.3, -1.5), D_); const saus = s.prop('sau', G(C(.05, .05, .26, '#c8643c', 0, 0, 0, 10).rz(PI / 2).at(.13, 0, 0), S(.05, '#c8643c', -.13, 0, 0, 1), S(.05, '#c8643c', .13, 0, 0, 1))); s.add(saus); s.prop('dg', G(B(1.4, 1.4, .6, '#000000@0'))).at(20, .7, .1); s.p.dg.visible = false; s.add(PR.floor(6, 5, '#e8d8c0').at(32, 0, 0), house(32, -2.2, { w: 4.4, h: 3.0, c: '#e8d5b0', roof: '#6b3f26', door: '#6b3f26' }), sign('JPMORGAN CHASE', 1.7, .3, { bg: '#e8d5b0', c: '#6b3f26', font: 'Serif' }, 32, 2.6, -1.36), ...N(3, i => PR.xmas(30.2 + i * 1.8 + (i === 1 ? 9 : 0), -.9, { h: 1.6, seed: 90 + i }))); s.mark('dr', 32.0, -.85, 180);
     const bg = s.prop('bg', G(R(1.1, .03, .8, '#2f9d55', 0, 0, 0, .02), ...N(7, i => B(.1, .012, .1, ['#ffd23f', '#c8202f', '#ffffff'][i % 3], -.42 + i * .14, .02, .3)), sign('SOLVED', .6, .2, { bg: '#c8202f', c: '#fff', font: 'Anton', d: .01 }, 0, 0, 0).rx(-PI / 2).at(0, .035, -.05))); bg.at(0, .77, .35); s.add(bg);
     s.cams.wide = { eye: [0, 2.0, 7.4], look: [0, 1.35, 0], fov: 46 }; s.cam('pan', (t, lt, k) => ({ eye: [lerp(-2.6, 2.6, k), 1.85, 4.2], look: [lerp(-2.6, 2.6, k), 1.35, -.3], fov: 42 })); s.cams.pan = (t, lt, k) => ({ eye: [lerp(-2.7, 2.7, eio(k)), 1.85, 4.4], look: [lerp(-2.7, 2.7, eio(k)), 1.45, -.3], fov: 42 }); s.cam('ki', [6.2, 1.35, 4.0], [6.2, .95, .2], 42); s.cam('hs', [32.3, 1.7, 4.6], [32.1, 1.5, -1.2], 44);
-    return (t, c) => { sg.forEach((g, i) => { const u = s.u[i + 1]; const q = t - u.s; g.visible = t < u.s || q >= 0; }); const q = c.on('drop') ? c.cue('drop') : -1; saus.visible = q >= 0 && q < .42; saus.position.set(20.5, 1.6 - Math.max(0, q) * 2.6, .5); D_.position.set(20 + (q > .3 && q < .7 ? .35 : 0), q > .3 && q < .6 ? .15 : 0, .2); D_.rotation.y = q > .2 && q < .8 ? .5 : -.1 + .1 * sin(t * 2); };
+    return (t, c) => { sg.forEach((g, i) => { const u = s.u[i + 1]; const q = t - u.s; g.visible = q >= 0; }); const q = c.on('drop') ? c.cue('drop') : -1; saus.visible = q >= 0 && q < .42; saus.position.set(20.5, 1.6 - Math.max(0, q) * 2.6, .5); D_.position.set(20 + (q > .3 && q < .7 ? .35 : 0), q > .3 && q < .6 ? .15 : 0, .2); D_.rotation.y = q > .2 && q < .8 ? .5 : -.1 + .1 * sin(t * 2); };
   },
   shots: `
 1 cam pan long | gs:smug+phone2, mck:think+chin, mum:tired+rest, js:smug+cross, cit:focus+fist, blk:flat+rest, jp:proud+hips | #sleigh ; #ding
@@ -656,25 +656,25 @@ D3[316] = {
 .@knocking cam hs crash | you:at>dr+stand+tired+fist, jp:at>50/0 | #knock ; #door:.6
 9 ins dg p6 d1.1 crash | - | #bark
 .@dropped ins dg p6 d1.0 | - | !drop ; #whoosh
-.@What ins dg p2 d.85 crash | - | #gulp ; #zap
+.@What ins dg p2 d.85 crash | - | #bubble ; #zap
 10 cam ki crash | you:at>6.2/.1/0+sit=.26+sad+desk | #wah
 .@now cu you push | you:focus+fist | #riser
-`.replace('#knock ; ', '').replace('#gulp ; ', ''),
+`.replace('#knock ; ', '').replace('#bubble ; ', ''),
 };
 D3[317] = {
   mood: 'warm', title: 'PRIVATE EQUITY\n*COOKS CHRISTMAS*', ho: { size: 112 }, end: { mode: 'market', who: 'pe,nan', arm: ['steeple', 'fist'] }, stk: { per: .8 }, music: 'heist*.85', foot: false, look: { key: [1.2, 1.02, .84] },
   cast: { pe: ['s2 h:slick/brown t:vest/navy/white/sky l:tan f:brown g:black', .15, -.55, -4, { to: 'cam' }], mum: ['s2 h:bob/ginger t:sweater/cream l:navy lash hat:crown/green', -1.45, .1, 40, { to: 'pe' }], dad: ['s2 h:bald/brown t:sweater/wine l:tan mo:brown hat:crown/yellow w:1.1', 1.6, .1, -40, { to: 'pe' }], nan: ['s1 h:bun/white t:dress/sky lash wr g:gold b:.92', 14.1, .1, -10, { to: 'cam' }] },
   set(s) {
     s.add(PR.room(7.6, 6, 4.1, { f: '#c8a878', w1: '#4a7a8a', skirt: '#f4ead8' }), ...N(4, i => PR.cabinet(-2.7 + i * 1.25, -2.4, { w: 1.2, h: .92, d: .6, c: '#f4ead8', n: 2 })), B(5.2, .06, .66, '#8a5a3a', -.8, .92, -2.4), PR.win(-1.0, 1.5, -2.92, 0, { w: 1.5, h: 1.2, sky: ['#cfe0ee', '#ffffff'] }), R(1.1, 1.1, .7, '#2a2d36', 2.6, 0, -2.35, .03), B(.8, .5, .02, '#ff8a3a!', 2.6, .3, -1.99), PR.table(1.9, .95, .8, '#a5714a', { z: .25 }), PR.pend(0, 3.8, .2, { c: '#c8202f', r: .3 }), PR.xmas(-3.1, -1.3, { h: 2.0, seed: 101 }));
-    const tk = s.prop('tk', G(turkey(1.35))); tk.at(0, .81, .3); s.add(tk); const tags = [['£40', '#ffffff', '#1b1626'], ['OWES NAN £36', '#c8202f', '#ffffff'], ['CLOSED', '#1b1626', '#ff5a4a']].map(([x, bg, c], i) => { const g = G(sign(x, i ? .78 : .42, .24, { bg, c, font: 'InterX', d: .02 }, 0, 0, 0)); g.at(0, 1.42, .72); s.add(g); return g; });
-    const bar = s.prop('bar', G(...[['#1f9d55', 4], ['#c8202f', 36]].map(([c, v], i) => G(B(.6, v * .038, .4, c, -.5 + i * 1.0, 0, 0), sign(i ? "NAN'S £36" : 'HIS £4', .82, .24, { bg: '#ffffff', c, font: 'InterX', d: .02 }, -.5 + i * 1.0, v * .038 + .2, .1))))); bar.at(24, .5, 0); s.add(PR.floor(5, 4, '#4a7a8a').at(24, 0, 0), PR.wall(5, 5, '#f4ead8', 24, -1), bar);
+    const tk = s.prop('tk', G(turkey(1.35))); tk.at(0, .81, .3); s.add(tk); const tags = [['£40', '#ffffff', '#1b1626'], ['OWES NAN £36', '#c8202f', '#ffffff'], ['CLOSED', '#1b1626', '#ff5a4a']].map(([x, bg, c], i) => { const g = G(sign(x, i ? .78 : .42, .24, { bg, c, font: 'InterX', d: .02 }, 0, 0, 0)); g.at(0, .2, .58); tk.add(g); return g; });
+    const bar = s.prop('bar', G(...[['#1f9d55', 4], ['#c8202f', 36]].map(([c, v], i) => G(B(.6, v * .038, .4, c, -.5 + i * 1.0, 0, 0), sign(i ? "NAN'S £36" : 'HIS £4', .82, .24, { bg: '#ffffff', c, font: 'InterX', d: .02 }, -.5 + i * 1.0, v * .038 + .2, .1))))); bar.at(24, .95, 0); s.add(B(2.1, .95, .6, '#a5714a', 24, 0, 0), PR.floor(5, 4, '#4a7a8a').at(24, 0, 0), PR.wall(5, 5, '#f4ead8', 24, -1), bar);
     s.add(PR.room(5, 5, 4, { f: '#a5714a', w1: '#e8b8c8', skirt: '#f4ead8' }).at(14, 0, 0), PR.armchair(14.9, -1.2, { c: '#7a5a8a', ry: -.4 }), PR.win(13.0, 1.5, -2.42, 0, { w: 1.1, h: 1.2 })); const pur = s.prop('pur', G(R(.34, .24, .12, '#7a3a8a', 0, -.12, 0, .05), T(.06, .014, '#d9a92f', 0, .13, 0, 12), R(.2, .02, .12, '#4fc06a', 0, .12, .02, .005)), [0, .02, .12, 0, 0, 0, 1]); pur.at(0, -9, 0);
     // parsnips leaving with their boxes
     const psn = N(4, i => { const g = G(C(.13, .02, .62, '#efe0b0', 0, .02, 0, 9), C(.14, .13, .07, '#e0cf98', 0, .62, 0, 9), ...N(3, k => C(.012, .012, .2, '#5fa53a', -.04 + k * .04, .68, 0, 5)), ...[-1, 1].map(q => S(.024, '#1b1626', q * .045, .46, .1, 0)), T(.03, .008, '#1b1626', 0, .36, .095, 10), R(.26, .17, .2, '#c8a06a', 0, .12, .16, .01), C(.012, .012, .14, '#3f8f4a', .04, .28, .16, 5)); s.add(g); return g; }); s.add(PR.floor(9, 6, '#dfe8f6').at(36, 0, 0), PR.wall(9, 5, '#8a9ac0', 36, -2.4), PR.door(37.7, 0, -2.3, 0, { c: '#4a7a8a', open: .8 }), PR.xmas(33.4, -1.4, { h: 2, seed: 102 })); const psnow = snowf(s, 60, 8, 4.4, 4, 36, 0);
     const gb = s.prop('gb', G(gravyB('#ffffff'), sign('£2 A POUR', .5, .15, { bg: '#ffd23f', c: '#1b1626', font: 'InterX', d: .01 }, 0, .28, 0), R(.2, .26, .14, '#8a8d96', .42, 0, 0, .02), B(.08, .012, .02, '#1b1626', .42, .2, .075))); gb.scale.setScalar(1.6); gb.at(46, .82, .1); s.add(PR.floor(5, 4, '#c8a878').at(46, 0, 0), PR.wall(5, 5, '#4a7a8a', 46, -1.2), PR.table(1.8, .9, .8, '#a5714a', { x: 46, z: 0 }), gb); const coins = N(6, i => { const m = C(.05, .05, .016, '#ffd23f', 0, -9, 0, 12); s.add(m); return m; });
     const spr = s.prop('spr', G(sprouts(14, .14), ...N(5, i => R(.16, .01, .08, '#4fc06a', -.1 + i * .05, .2 + i * .012, .02 * i, .003).ry(i))), [0, .02, .12, 0, 0, 0, 1]); spr.at(0, -9, 0);
     s.mark('md', -1.3, .35, 40); s.cams.wide = { eye: [.1, 1.8, 5.1], look: [.05, 1.35, -.2], fov: 42 }; s.cam('psn', [36, 1.3, 4.2], [36, .85, 0], 42); s.cam('bs', [24, 1.6, 4.2], [24, 1.3, 0], 42);
-    return (t, c) => { const st = t > s.wt(7, 'bust') ? 2 : t > s.wt(3, 'turkey') ? 1 : 0; tags.forEach((g, i) => { g.visible = i === st && t > s.wt(2); g.rotation.z = .05 * sin(t * 3); }); if (st === 2) { tk.rotation.z = lerp(tk.rotation.z, .0, 1); } psnow(t); const p = c.on('psn') ? c.cue('psn') : 0; psn.forEach((g, i) => { g.position.set(34.6 + i * .62 + p * .28, .04 * abs(sin(t * 6 + i)), .3 - (i % 2) * .25); g.rotation.z = .08 * sin(t * 6 + i); g.rotation.y = .45; }); coins.forEach((m, i) => { const q = ((t * 1.3 + i / 6) % 1); m.position.set(46.67, 1.9 - q * .75, .1); m.visible = c.on('gb'); m.rotation.x = q * 9; }); const k = c.on('bars') ? eo(cl(c.cue('bars') / .5)) : 0; bar.children.forEach((g, i) => g.scale.y = Math.max(.02, i ? eo(cl((t - s.wt(2, 'borrowed')) / .4)) : k)); };
+    return (t, c) => { if (t > s.wt(10)) spr.visible = false; const st = t > s.wt(7, 'bust') ? 2 : t > s.wt(3, 'turkey') ? 1 : 0; tags.forEach((g, i) => { g.visible = i === st && t > s.wt(2); g.rotation.z = .05 * sin(t * 3); }); if (st === 2) { tk.rotation.z = lerp(tk.rotation.z, .0, 1); } psnow(t); const p = c.on('psn') ? c.cue('psn') : 0; psn.forEach((g, i) => { g.position.set(34.6 + i * .62 + p * .28, .04 * abs(sin(t * 6 + i)), .3 - (i % 2) * .25); g.rotation.z = .08 * sin(t * 6 + i); g.rotation.y = .45; }); coins.forEach((m, i) => { const q = ((t * 1.3 + i / 6) % 1); m.position.set(46.67, 1.9 - q * .75, .1); m.visible = c.on('gb'); m.rotation.x = q * 9; }); const k = c.on('bars') ? eo(cl(c.cue('bars') / .5)) : 0; bar.children.forEach((g, i) => g.scale.y = Math.max(.02, i ? eo(cl((t - s.wt(2, 'borrowed')) / .4)) : k)); };
   },
   shots: `
 1 wide push | pe:smug+steeple, mum:worry+rest, dad:sus+cross | #sting ; #tick
