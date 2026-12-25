@@ -30,4 +30,39 @@ F.QQ96 = lesson({
     if (past(13)) k.tag('ACCESS GRANTED', P([0, 2.45, -1.6]), 'n', { k: on(13, .3), z: 74 });
   },
 });
+// ------------------------------------------------------------------ 385 · ten alarms. Every trip gives each switch an on or an off, so every trip splits each group in two
+const CODE = ['0001', '0010', '0011', '0100', '0110', '1000', '1001', '1010', '1100', '1110'], WIRE = [6, 2, 9, 0, 5, 8, 1, 4, 7, 3], SX = i => (i - 4.5) * .54 + .5, UPY = 1.42, RUN = N(4, r => { const o = []; CODE.forEach((c, i) => { const p = c.slice(0, r + 1), l = o[o.length - 1]; if (l && l.p === p) l.n++; else o.push({ p, i, n: 1, on: c[r] === '1' }); }); return o; });   // WIRE[j] = the switch that works alarm j
+F.QQ385 = lesson({
+  skin: SK.hacker, n: 12, ask: 4, feats: ['quant_puzzles', 'logic_games', 'interview_questions'], mood: 'nightin', look: LOOK, post: hacker, music: 'spy*.55', cy: [810, 940, 604], y0: 1006, gaps: [[7, .5], [10, 1.1], [11, 1.4]],
+  facts: [['2@10', 'basement:', '10 switches', 'g'], ['2@10#2', 'upstairs:', '10 alarms', 'n'], ['3@walk', 'see the alarms =', '1 trip', 'b']],
+  work: [['6@one', 'one switch each trip: too slow', { b: 'x', c: '#ff7272' }], ['7@1', 'trips   1', '8@2', '   2', '8@3', '   3', '9@4', '    4'], ['7@2', 'groups  {g|2}', '8@4', '   {g|4}', '8@8', '   {r|8}', '9@16', '   {n|16}', { r: ['8@enough', '{s|need 10}'], rz: 36 }]], answer: ['11@4', '4 trips'],
+  set(s) {
+    const w = (n, q, o = 0) => s.wt(n, q) + o; s.add(B(8.2, .2, 2.2, '#4c4c4c', 0, -.2, -.5), B(8.2, .2, 2.2, '#4c4c4c', 0, UPY - .2, -.5), B(8.2, .03, .04, '#bdbdbd', 0, -.02, .6), B(8.2, .03, .04, '#bdbdbd', 0, UPY - .02, .6), B(9, 6, .1, '#101010', 0, -.6, -1.6));
+    // the ladder, and somebody to climb it
+    s.add(...[-1, 1].map(q => B(.05, UPY + .42, .05, '#8a8a8a', -2.72 + q * .19, 0, .7)), ...N(6, i => B(.38, .045, .045, '#8a8a8a', -2.72, .12 + i * .22, .7))); const me = G(C(.05, .17, .36, '#e8e8e8', 0, 0, 0, 18), S(.125, '#ffffff', 0, .45, 0, 3)); s.add(me);
+    const knob = [], dome = []; N(10, i => { s.add(R(.36, .52, .1, '#1c1c1c', SX(i), .2, .42, .04), R(.13, .36, .04, '#5a5a5a', SX(i), .28, .48, .02)); const a = S(.1, '#ff9a10', SX(i), 0, .55, 3), b = S(.1, '#b8b8b8', SX(i), 0, .55, 3); s.add(a, b); knob.push([a, b]); s.add(C(.17, .2, .1, '#8a8a8a', SX(i), UPY, .3, 22)); const u = S(.155, '#ff9a10!', SX(i), UPY + .1, .3, 3).sc(1, 1.35, 1), d = S(.155, '#3c3c3c', SX(i), UPY + .1, .3, 3).sc(1, 1.35, 1); s.add(u, d); dome.push([u, d]); });
+    const k0 = intro(s, plate('HUDSON RIVER TRADING', 'Ten alarms #385', 3.4, 1.9, { bg: '#0a0a0a', c: '#ffffff', c2: '#ffffff', frame: '#9a9a9a', res: 560, fz: .11, lw: .86, ly: .38 }), 0, 3.4, 4, { up: 6 });
+    // which switches are on. A few while the rules are read, a pattern each while it is explained, then the four real trips
+    const T0 = w(10) - .85, T1 = w(10, 'match') - .1, dt = (T1 - T0) / 4; s.X = { T0, T1, dt, m: j => w(10, 'match') + .2 + j * .3 }; const demo = [2, 5, 8], row = t => t >= T0 ? Math.min(3, Math.floor((t - T0) / dt)) : t >= w(9, '4') ? 3 : t >= w(8, '3') ? 2 : t >= w(8, '2') ? 1 : t >= w(7, 'On') + .1 ? 0 : -1; s.row = row;
+    s.sw = t => { if (t < w(4)) return N(10, i => demo.includes(i) && t > w(3, 'many') + demo.indexOf(i) * .16); if (t >= T1) return N(10, () => false); const r = row(t); return N(10, i => r >= 0 && CODE[i][r] === '1'); };
+    const cl_ = (t, a, b) => eio((t - a) / b), climb = t => { let u = 0; const go = (a, b) => { if (t >= a && t < b + .5) u = Math.max(u, cl_(t, a, .55) * (1 - cl_(t, b, .4))); }; go(w(3, 'walk'), w(4) - .3); go(w(7) + .3, w(8) - .35); N(4, r => go(T0 + r * dt + .12, T0 + (r + 1) * dt - .28)); return u; };
+    s.sfx.push(...demo.map((_, i) => ({ n: 'click', t: w(3, 'many') + i * .16, g: .5 })), { n: 'beep', t: w(3, 'walk') + .5, g: .3 }, ...N(4, r => ({ n: 'click', t: T0 + r * dt, g: .5 })), ...N(4, r => ({ n: 'beep', t: T0 + (r + .55) * dt, g: .3 })), ...N(10, j => ({ n: 'tick', t: s.X.m(j), g: .4 })));
+    view(s, [k0, [{ t: .95 }, [0, 5.4, 18.4], [0, .86, 0], 34, 1.8], [4, [0, 5.6, 18.7], [0, .86, 0], 34, 1], ['6+-.8', [0, 2.6, 19.4], [0, .86, 0], 34, 1.1]], .12);
+    return t => { const on = s.sw(t), u = climb(t); knob.forEach(([a, b], i) => { a.visible = on[i]; b.visible = !on[i]; a.position.y = .57; b.position.y = .35; }); dome.forEach(([a, b], j) => { a.visible = on[WIRE[j]]; b.visible = !on[WIRE[j]]; }); const up_ = cl(u * 1.25), side = cl(u * 5 - 4); me.position.set(-2.72 + .02 * sin(t * 9) * (u > 0 && u < 1 ? 1 : 0), up_ * UPY + .0, lerp(.95, .5, side)); };
+  },
+  draw(k) {
+    const { g, t, s, on, past, P, at } = k, X = s.X, cw = 86, px = i => P([SX(i), 0, .6])[0], yT = P([0, UPY - .1, .6])[1], yB = P([0, -.1, .6])[1], rh = 38, y0 = yB + 58; const cell = (x, y, w, h, up, z = 27) => { g.fillStyle = up ? AM : '#0b3a24'; g.fillRect(x, y, w, h); mono(g, up ? 'on' : 'off', x + w / 2, y + h / 2, z, up ? BG : '#7dffb2'); }; const ring = (x, y, w, h, c, lw = 5) => { g.strokeStyle = c; g.lineWidth = lw; g.strokeRect(x, y, w, h); };
+    mono(g, 'UPSTAIRS', px(0) - 30, yT, 30, '#e6fff0', 'left', on('2@upstairs', .3) * (past('10@match') ? 0 : 1)); mono(g, 'BASEMENT', px(0) - 30, yB, 30, '#e6fff0', 'left', on('2@basement', .3));
+    N(10, i => { const q = cl((t - at('2@10') - i * .06) / .2); if (q > 0) mono(g, String(i + 1), px(i), yB + 36, 32, '#ffffff', 'center', q); });
+    // nobody knows which switch works which alarm
+    if (past('2@controls') && !past('10@match')) k.tag('?   ?   ?', P([.5, .97, .6]), 'g', { k: on('2@controls', .3), z: 46 });
+    // the patterns: one row for each trip. Switches that have been treated the same so far share a box
+    const TR = [at('7@2'), at('8@2'), at('8@3'), at('9@4')]; TR.forEach((T_, r) => { if (t < T_) return; const y = y0 + r * rh, e = cl((t - T_) / .3); mono(g, 'trip ' + (r + 1), 20, y + rh / 2, 30, '#e6fff0', 'left', e); for (const q of RUN[r]) { const a = cl((t - T_ - q.i * .04) / .2); if (a <= 0) continue; g.save(); g.globalAlpha *= a; cell(px(q.i) - cw / 2 + 3, y + 2, px(q.i + q.n - 1) - px(q.i) + cw - 6, rh - 4, q.on); g.restore(); if (r === 2 && q.n > 1 && past('8@enough') && t < TR[3] + .3) ring(px(q.i) - cw / 2 + 1, y, px(q.i + q.n - 1) - px(q.i) + cw - 2, rh, '#ff7272', 7); } });
+    if (past('8@enough') && t < TR[3] - .1) k.tag('still the same', [540, y0 + 3.6 * rh], 'r', { k: on('8@enough', .3), z: 36 });
+    if (past('9@pattern') && t < X.T0) { const c = Math.floor((t - at('9@pattern')) / .13); if (c < 10) ring(px(c) - cw / 2, y0 - 2, cw, rh * 4 + 4, '#ffffff', 6); }
+    // the real trips: what is seen upstairs is written above each alarm
+    const oy = P([0, UPY + .36, .3])[1] - 10 - rh * 4; if (t > X.T0 - .2) { N(4, r => { const T_ = X.T0 + (r + .5) * X.dt, y = oy + r * rh, e = cl((t - X.T0 - r * X.dt) / .2); if (e <= 0) return; mono(g, 'trip ' + (r + 1), 20, y + rh / 2, 30, '#e6fff0', 'left', e); if (t < X.T1 && s.row(t) === r) ring(16, y0 + r * rh, px(9) + cw / 2 - 16, rh, '#ffffff', 5); N(10, j => { const a = cl((t - T_ - j * .02) / .15); if (a <= 0) return; g.save(); g.globalAlpha *= a; cell(px(j) - cw / 2 + 3, y + 2, cw - 6, rh - 4, CODE[WIRE[j]][r] === '1'); g.restore(); }); }); }
+    if (past('10@match')) { N(10, j => { const a = X.m(j), q = cl((t - a) / .25), i = WIRE[j]; if (q <= 0) return; const now = t < a + .3 && j < 10; k.seg(px(j), yT + 22, lerp(px(j), px(i), q), lerp(yT + 22, P([0, .78, .5])[1], q), now ? 'g' : 'n', now ? 11 : 6); if (now) { ring(px(j) - cw / 2, oy - 2, cw, rh * 4 + 4, '#ffffff', 6); ring(px(i) - cw / 2, y0 - 2, cw, rh * 4 + 4, '#ffffff', 6); } }); N(10, j => mono(g, String(WIRE[j] + 1), px(j), yT, 32, AM, 'center', cl((t - X.m(j)) / .2))); }
+  },
+});
 export default F;

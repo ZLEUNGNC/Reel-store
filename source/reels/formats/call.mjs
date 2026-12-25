@@ -35,4 +35,37 @@ F.QQ168 = lesson({
     if (past('4')) clock(k, L, past(8) ? Math.round(m) : 0, m > 44.9 ? 'n' : 'w', on('4', .3)); slide(k, L, '#ffffff', '#0b2a55');
   },
 });
+// ------------------------------------------------------------------ 368 · nine minutes. Two hourglasses, 4 and 7 minutes. Each half holds the sand twice: resting on the neck (when it is on top) or on its flat end (when it is underneath)
+const NG = 46, GH = 1.0, rad = h => .045 + .47 * Math.pow(sin(PI / 2 * Math.min(1, h / .92)), .8), VOL = (() => { const v = N(NG, i => rad((i + .5) / NG) ** 2), T_ = v.reduce((a, b) => a + b, 0); return v.map(x => x / T_); })();
+// how high the sand stands for a share f of a full glass, from the neck up or from the flat end up
+const lev = (f, end) => { let a = 0; for (let i = 0; i < NG; i++) { const j = end ? NG - 1 - i : i; if (a + VOL[j] >= f - 1e-9) return (i + (f - a) / VOL[j]) / NG; a += VOL[j]; } return 1; };
+function glass(col, FULL) { const o = G(), c2 = shade(col, .86); const bulbs = [1, -1].map(q => { const g = G(); const mk = end => N(NG, i => { const h = end ? 1 - (i + 1) / NG : i / NG, r = Math.max(.01, rad(h + .5 / NG) * .9), m = C(r, r, GH / NG * 1.04, i % 2 ? col : c2, 0, 0, 0, 26); m.y0 = h * GH; m.position.y = m.y0; g.add(m); return m; }); g.neck = mk(0); g.end = mk(1); if (q < 0) g.rotation.z = PI; o.add(g); return g; });
+  o.add(...[1, -1].flatMap(q => [R(1.28, .11, .5, '#5b6684', 0, q * GH - (q < 0 ? .11 : 0), 0, .04), ...[-1, 1].map(p => C(.03, .03, GH, '#7d8bb0', p * .56, q < 0 ? -GH : 0, -.05, 10))]));
+  // a = share of the sand in each half, up = which half is on top, mix 0..1 = falling to the other end just after a turn
+  o.fill = (a, up, mix) => bulbs.forEach((g, i) => { const top = i === up; const set = (S_, f, end) => { const n = f <= .0005 ? 0 : lev(Math.min(1, f), end) * NG; S_.forEach((m, j) => { const v = cl(n - j); m.visible = v > .02; if (m.visible) { m.scale.y = v; m.position.y = end ? m.y0 + GH / NG * (1 - v) : m.y0; } }); }; set(g.neck, top ? a[i] * mix : a[i] * (1 - mix), 0); set(g.end, top ? a[i] * (1 - mix) : a[i] * mix, 1); }); return o; }
+const outline = N(25, i => { const h = i / 24; return [rad(h), h * GH]; });
+F.QQ368 = lesson({
+  skin: SK.call, n: 11, ask: 4, feats: ['Brainteasers', 'Interview questions', 'Mental maths'], mood: 'office', look: LOOK, music: 'lofi*.7', cy: [960, 960, 960], y0: 968,
+  facts: [['2@4', 'small', '4 min', 'g'], ['2@7', 'big', '7 min', 'b'], ['3@clock', 'no clock,', 'no guessing', 'r']],
+  work: [['6@4', '{g|4 min}: small one empty, turn it'], ['7@7', '{b|7 min}: big one empty, turn it'], ['8@8', '{g|8 min}: small one empty again'], ['9@1', '{b|1 min} of sand has come through'], ], answer: ['10@9', '8 + 1 = 9 minutes'], cast,
+  acts: { 1: 'm:smile+rest', 3: 's:sus', 4: 'm:think+chin', 6: 'l:happy+rest', 8: 's:happy', 9: 'l:happy', 10: 'm:happy' },
+  set(s) {
+    people(s); const w = (n, q, o = 0) => s.wt(n, q) + o; const A = glass('#ffc64d', 4), B_ = glass('#7f9bff', 7); s.tb = G(A, B_); s.add(s.tb, Q(12, 14, '#26345c!', 0, 0, -2.5)); s.A = A; s.B = B_;
+    // minutes on the clock. It stops while a glass is being turned
+    const K_ = [[w(6, 'Start') + .2, 0], [w(6, '4') + .1, 4], [w(7) - .35, 4], [w(7, '7') + .1, 7], [w(8) - .1, 7], [w(8, '8') + .2, 8], [w(10, 'sand') - .2, 8], [w(10, '9') + .1, 9]]; s.min = t => { let v = 0; for (let i = 1; i < K_.length; i++) { const [a, x] = K_[i - 1], [b, y] = K_[i]; if (t >= a) v = lerp(x, y, cl((t - a) / (b - a))); } return v; }; const TA = [w(6, 'Turn') - .1], TB = [w(7, 'Turn') - .1, w(10, 'Turn') - .1]; s.X = { TA, TB, t0: K_[0][0] }; s.sfx.push({ n: 'pop', t: K_[0][0], g: .4 }, ...[...TA, ...TB].map(t => ({ n: 'whoosh', t, g: .35 })), { n: 'ding', t: K_[7][0], g: .4 });
+    // sand in the half that started on top and the half that started underneath
+    s.sa = t => { const m = s.min(t); return m <= 4 && t < TA[0] ? [1 - Math.min(m, 4) / 4, Math.min(m, 4) / 4] : [Math.min(1, (m - 4) / 4), 1 - Math.min(1, (m - 4) / 4)]; }; s.sb = t => { const m = s.min(t); if (t < TB[0]) return [1 - Math.min(m, 7) / 7, Math.min(m, 7) / 7]; if (t < TB[1]) return [(m - 7) / 7, 1 - (m - 7) / 7]; const x = Math.max(0, 1 - (m - 8)) / 7; return [x, 1 - x]; };
+    const spin = (L, t) => { let a = 0, up = 0, mix = 1; for (const q of L) if (t >= q) { const u = cl((t - q) / .7); a += PI * eio(u); up = 1 - up; mix = eio((u - .45) / .55); } return [a, up, mix]; }; s.spin = spin; view(s, [[{ t: 0 }, [0, 0, DZ], [0, 0, 0], 34, 0]], 0);
+    return t => { const L = layout(s, t, 968), sc = Math.min(1.55, L.h / PU / 3.15); pose(s, t, L); const c = wp(L.cx, L.cy - 14); s.tb.position.set(c[0], c[1], 0); s.tb.scale.setScalar(sc); const q = cl((t - 1.7) / .3), e = Math.max(.01, back(q)); const put = (o, x, z, L_, S_) => { const [a, up, mix] = spin(L_, t); o.position.set(x, 0, 0); o.rotation.z = -a; o.scale.setScalar(z * e); o.fill(S_, up, mix); }; put(A, -.88, .8, TA, s.sa(t)); put(B_, .62, 1.08, TB, s.sb(t)); s.tb.visible = q > 0; };
+  },
+  draw(k) {
+    const { g, t, s, on, past, P, at } = k, L = layout(s, t, 968), m = s.min(t), X = s.X; app(k, L); const at3 = (o, x, y) => { const v = new THREE.Vector3(x, y, .3); o.updateWorldMatrix(true, false); o.localToWorld(v); return P([v.x, v.y, v.z]); };
+    // the glass itself, and the sand running through it
+    if (t > 1.85) for (const [o, c, L_, S_] of [[s.A, '#ffc64d', X.TA, s.sa(t)], [s.B, '#7f9bff', X.TB, s.sb(t)]]) { const run = [1, -1].map(q => [...outline.map(([r, h]) => at3(o, -r, q * h)).reverse(), ...outline.map(([r, h]) => at3(o, r, q * h))]); const [a, up, mix] = s.spin(L_, t); if (t > X.t0 && mix >= 1 && S_[up] > .002 && s.min(t + .05) > m) { const p = at3(o, 0, 0), q = at3(o, 0, (up ? 1 : -1) * (GH - lev(Math.max(.001, S_[1 - up]), 1) * GH)); k.seg(p[0], p[1], q[0], q[1], c, 7, { casing: null }); } run.forEach(R_ => { g.save(); g.fillStyle = 'rgba(214,232,255,.10)'; g.strokeStyle = '#e4eeff'; g.lineWidth = 6; g.lineJoin = 'round'; g.beginPath(); R_.forEach((p, i) => i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); g.closePath(); g.fill(); g.stroke(); g.restore(); }); }
+    const under = (o, str, c, q) => { const v = new THREE.Vector3(0, 0, 0); o.getWorldPosition(v); const p = P([v.x, v.y - 1.3 * o.scale.y * s.tb.scale.y, .3]); k.tag(str, p, c, { k: q, z: 44 }); }; under(s.A, '4 min', 'g', on('2@4', .3)); under(s.B, '7 min', 'b', on('2@7', .3));
+    // the minute that has come through the big one
+    if (past('9@1')) { const v = new THREE.Vector3(); s.B.getWorldPosition(v); const p = P([v.x + .0, v.y + (t > X.TB[1] + .35 ? .64 : -.66) * s.B.scale.y * s.tb.scale.y, .4]); k.tag(m > 8.98 ? 'empty' : '1 min', p, 'n', { k: on('9@1', .3), z: 44 }); }
+    if (past(4)) clock(k, L, Math.floor(m + .02), m > 8.98 ? 'n' : 'w', on(4, .3)); slide(k, L, '#ffffff', '#8c1a2b');
+  },
+});
 export default F;

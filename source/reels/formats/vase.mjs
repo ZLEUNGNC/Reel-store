@@ -24,4 +24,36 @@ F.QQ229 = lesson({
     if (past('8@3') && t < s.tF) PICK.filter(i => HEADS.has(i)).forEach((i, n) => circ(i, cl((t - at('8@3') - n * .1) / .3))); if (past('8@4')) [2, 9, 14, 6].forEach((i, n) => circ(i, cl((t - at('8@4') - n * .1) / .3))); if (t > s.FL[6] + .5) PICK.filter(i => !HEADS.has(i)).forEach((i, n) => circ(i, cl((t - s.FL[6] - .5 - n * .1) / .3)));
   },
 });
+// ------------------------------------------------------------------ 434 · last one standing. Cream = still in, black = out. The small ring in the middle is the easy case with 8
+const outs = n => { const q = N(n, i => i + 1), o = []; while (q.length > 1) { q.push(q.shift()); o.push(q.shift()); } return [o, q[0]]; }, [O41, W41] = outs(41), [O8] = outs(8); const RG = 1.72, RS = .62, spot = (i, n, r) => { const a = -PI / 2 + (i - 1) * TAU / n; return [r * cos(a), r * sin(a)]; };
+const token = (r, h) => G(C(r, r, h, '#fff8e8', 0, 0, 0, 28), C(r, r, h, '#211713', 0, -h, 0, 28));
+F.QQ434 = lesson({
+  skin, n: 12, ask: 4, feats: ['Quant puzzles', 'Logic games', 'Sequences'], mood: 'day', look: LOOK, post: vase(clay), music: 'epic*.5', cy: [800, 945, 626], y0: 994, rowH: 64,
+  facts: [['2@41', 'people', '41', 'r'], ['3@stays', '1', 'stays'], ['3@goes', '2', 'goes out'], ['3@keeps', '', 'round and round', 's']],
+  work: [['6@8', '8 people: one lap takes out half'], ['7@works', 'so number 1 wins with 2, 4, 8, 16, {r|32}'], ['9@41', '41 − 32 = ', '9@9', '{r|9} have to go out'], ['10@18', 'that uses up the first {r|18}']], answer: ['11@stand', 'stand at number 19'],
+  set(s) {
+    const w = (n, q, o = 0) => s.wt(n, q) + o; s.add(B(40, .2, 40, '#7d746a', 0, -.5, 0), C(2.02, 2.02, .1, '#a39a8f', 0, -.14, 0, 90), T(2.0, .035, BK, 0, -.045, 0, 100).rx(PI / 2), T(1.46, .014, BK, 0, -.036, 0, 90).rx(PI / 2));
+    const big = N(41, i => { const o = token(.113, .035), [x, z] = spot(i + 1, 41, RG); o.position.set(x, 0, z); s.add(o); return o; }), small_ = N(8, i => { const o = token(.165, .04), [x, z] = spot(i + 1, 8, RS); o.position.set(x, 0, z); s.add(o); return o; });
+    const k0 = intro(s, plate('NOMURA', 'Last one standing #434', 2.9, 1.7, { bg: '#fff8ea', c: BK, c2: BK, frame: BK, res: 640, fz: .11, lw: .84 }), 0, 4.2, 4, { rx: -.5, up: 8 });
+    // when each person goes out (or comes back in for the next try)
+    const EV = N(41, () => []), put = (n, t, v) => EV[n - 1].push([t, v]); const a0 = w(3, 'keeps'), a1 = w(4) - .5; put(2, w(3, '2'), 1); put(4, w(3, '4'), 1); O41.slice(2, 20).forEach((n, i) => put(n, lerp(a0, a1, i / 18), 1)); O41.slice(0, 20).forEach(n => put(n, w(4) + .15 + n * .012, 0)); const b0 = w(10) + .1, b1 = w(10, '18') + .1; O41.slice(0, 9).forEach((n, i) => put(n, lerp(b0, b1, (i + .5) / 9), 1)); const c0 = w(11, 'stand') + .1, c1 = c0 + 2.3; O41.slice(9).forEach((n, i) => put(n, lerp(c0, c1, i / 30), 1));
+    const E8 = N(8, () => []), T8 = [...N(4, i => lerp(w(6, 'trip'), w(6, 'half') + .1, i / 3)), lerp(w(7, '4'), w(7, '2'), .3), lerp(w(7, '4'), w(7, '2'), .75), w(7, '2') + .35]; O8.forEach((n, i) => E8[n - 1].push([T8[i], 1])); const val = (ev, t) => { let v = 0, p = 0, q = 1; for (const [a, b] of ev) if (t >= a) { p = v; v = b; q = cl((t - a) / .28); } return [lerp(p, v, eio(q)), q < 1 ? sin(PI * q) : 0, v]; };
+    s.J = { EV, E8, val, a0, a1, b0, b1, c0, c1, T8, sm: w(6, '8') - .25, se: w(8) - .1 }; s.left = t => 41 - EV.reduce((a, e) => a + val(e, t)[2], 0); s.left8 = t => 8 - E8.reduce((a, e) => a + val(e, t)[2], 0); s.sfx.push(...EV.flat().filter(e => e[1]).map(e => ({ n: 'click', t: e[0], g: .22 })), ...T8.map(t => ({ n: 'click', t, g: .5 })));
+    view(s, [k0, [{ t: .95 }, [0, 9.2, 8.6], [0, 0, 0], 34, 1.9], [4, [0, 9.3, 8.8], [0, 0, 0], 34, 1], ['6+-.8', [0, 9.2, 9.2], [0, 0, 0], 34, 1.1]], .1);
+    return t => { big.forEach((o, i) => { const q = cl((t - w(2, '41') + .1 - i * .028) / .25), [v, hop] = val(EV[i], t); o.visible = t < w(2) - .2 || q > 0; o.position.y = .3 * hop + (t > w(2) - .2 ? .5 * (1 - eo(q)) : 0); o.rotation.x = PI * v; }); small_.forEach((o, i) => { const q = cl((t - s.J.sm - i * .05) / .25) * (1 - cl((t - s.J.se) / .25)), [v, hop] = val(E8[i], t); o.visible = q > 0; o.scale.setScalar(Math.max(.01, back(q))); o.position.y = .3 * hop; o.rotation.x = PI * v; }); };
+  },
+  draw(k) {
+    const { g, t, s, on, past, P, at } = k, J = s.J; const num = (str, p, z, c, a) => { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.font = `${z}px Serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = c; g.fillText(str, p[0], p[1] + z * .02); g.restore(); };
+    const loop = (n, all, r, rad, c, q, lw = 9) => { if (q <= 0) return; const [x, z] = spot(n, all, r); k.pts(N(33, i => P([x + rad * cos(-PI / 2 + TAU * q * i / 32), .05, z + rad * sin(-PI / 2 + TAU * q * i / 32)])), c, lw, { casing: null }); };
+    // whose turn it is
+    if (past('3@1') && !past(4)) { const seq = [['3@1', 1], ['3@2', 2], ['3@3', 3], ['3@4', 4]]; let n = 1; for (const [w, q] of seq) if (past(w)) n = q; if (t > J.a0) n = Math.min(40, 4 + Math.floor(36 * (t - J.a0) / (J.a1 - J.a0))); loop(n, 41, RG, .16, 'r', 1); }
+    if (t > J.b0 && !past(11)) loop(Math.min(18, 1 + Math.floor(18 * cl((t - J.b0) / (J.b1 - J.b0)))), 41, RG, .16, 'r', 1); if (past(11)) loop(19, 41, RG, .165, 'r', on(11, .3), 13);
+    // the numbers on the tokens
+    s.J.EV.forEach((e, i) => { const [x, z] = spot(i + 1, 41, RG), [v, hop] = J.val(e, t); if (hop > .5) return; const p = P([x, .045 + .3 * hop, z]); num(String(i + 1), p, 27 + 4 * (z / RG), v > .5 ? '#c98d5c' : BK, cl((t - at('2@numbered') - i * .02) / .2)); });
+    if (t > J.sm && t < J.se + .2) { J.E8.forEach((e, i) => { const [x, z] = spot(i + 1, 8, RS), [v, hop] = J.val(e, t); if (hop > .5) return; num(String(i + 1), P([x, .05 + .3 * hop, z]), 44, v > .5 ? '#c98d5c' : BK, cl((t - J.sm - .2 - i * .05) / .2) * (1 - cl((t - J.se) / .2))); }); if (past('6@turn') && !past('7@4')) loop(1, 8, RS, .225, 'r', on('6@turn', .3)); if (past('7@wins')) loop(1, 8, RS, .225, 'r', on('7@wins', .3), 13); k.tag(`${s.left8(t)} left`, P([0, .05, 0]), 'w', { k: cl((t - J.sm - .3) / .3) * (1 - cl((t - J.se) / .2)), z: 42 }); }
+    else if (past('2@41')) { const n = s.left(t); k.tag(`${n} left`, P([0, .05, past(8) ? -.12 : 0]), 'w', { k: past(8) ? cl((t - J.se - .2) / .3) : on('2@41', .3), z: 64 }); if (past(8)) k.tag(past('11@stand') ? '19 wins' : past(11) ? "19's turn" : 'wait for 32', P([0, .05, .42]), 'r', { k: past('11@stand') ? on('11@stand', .3) : past(11) ? on(11, .3) : on('8@32', .3), z: 48 }); }
+    // the first 18
+    if (past('10@18')) { const q = on('10@18', .6), R2 = RG - .27, a = i => -PI / 2 + (i - 1) * TAU / 41; k.pts(N(40, i => { const v = lerp(a(.7), a(18.3), q * i / 39); return P([R2 * cos(v), .03, R2 * sin(v)]); }), 'r', 9, { casing: null }); k.tag('18', P([(R2 - .16) * cos(a(9.5)), .03, (R2 - .16) * sin(a(9.5))]), 'r', { k: q, z: 44 }); }
+  },
+});
 export default F;

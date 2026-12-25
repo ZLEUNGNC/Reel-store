@@ -35,4 +35,35 @@ F.QQ9 = lesson({
     if (past('6@8') && t < M.t7) k.tag('you: 3', [0, 1.62, Z(3)], 'r', { k: on('6@3', .3), z: 46 }); if (past('8@6') && t < M.t9) k.tag('you: 6', [0, 1.62, Z(6)], 'r', { k: on('8@6', .3), z: 46 });
   },
 });
+// ------------------------------------------------------------------ 356 · one cut. Two rectangles seen from above. Any line through the middle of a rectangle halves it, so the cut joins the two middles
+const CK = [{ c: [-.72, -.6], w: 1.75, d: 1.15, a: 0, col: RED }, { c: [.86, .78], w: 1.3, d: .86, a: .62, col: YEL }], DIR = (() => { const x = CK[1].c[0] - CK[0].c[0], z = CK[1].c[1] - CK[0].c[1], l = Math.hypot(x, z); return [x / l, z / l]; })(), DA = Math.atan2(DIR[1], DIR[0]), HT = .3;
+const corners = (q, turn = 0) => [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([i, j]) => { const x = i * q.w / 2, z = j * q.d / 2, a = q.a + turn; return [q.c[0] + x * cos(a) - z * sin(a), q.c[1] + x * sin(a) + z * cos(a)]; });
+// the part of a shape on one side of the line through c at angle a
+const side = (P_, c, a, sg) => { const n = [-sin(a) * sg, cos(a) * sg], f = p => (p[0] - c[0]) * n[0] + (p[1] - c[1]) * n[1], o = []; P_.forEach((p, i) => { const q = P_[(i + 1) % P_.length], u = f(p), v = f(q); if (u >= 0) o.push(p); if (u * v < 0) { const k = u / (u - v); o.push([lerp(p[0], q[0], k), lerp(p[1], q[1], k)]); } }); return o; };
+const mid2 = P_ => { let A = 0, x = 0, z = 0; P_.forEach((p, i) => { const q = P_[(i + 1) % P_.length], c = p[0] * q[1] - q[0] * p[1]; A += c; x += (p[0] + q[0]) * c; z += (p[1] + q[1]) * c; }); return [x / (3 * A), z / (3 * A)]; };
+const lay = (P_, h, c, y) => poly(P_.map(p => [p[0], -p[1]]), h, c).rx(-PI / 2).at(0, y + h / 2, 0), slab_ = (P_, c) => G(lay(P_, HT - .05, BLK, 0), lay(P_, .05, c, HT - .05));
+F.QQ356 = lesson({
+  skin, n: 11, ask: 4, feats: ['Brainteasers', 'Quant puzzles', 'Interview questions'], mood: 'day', look: LOOK, post: swiss, music: 'techno*.5', cy: [820, 930, 632], y0: 980, rowZ: 47, rowH: 65,
+  facts: [['2@two', '', '2 rectangles'], ['3@one', '', 'one straight cut'], ['3@half', '', 'both in half']],
+  work: [['6@middle', 'a cut through the middle = {r|half}'], ['7@turn', 'half a turn: the pieces swap places'], ['8@angle', 'so {r|any angle} works'], ['9@both', '2 cakes: go through {r|both} middles']], answer: ['10@your', 'cut through both middles'],
+  set(s) {
+    const w = (n, q, o = 0) => s.wt(n, q) + o; s.add(B(40, .1, 40, '#ffffff', 0, -.1, 0)); const whole = CK.map(q => { const o = G(slab_(corners({ ...q, c: [0, 0] }), q.col)); o.position.set(q.c[0], 0, q.c[1]); s.add(o); return o; }); const parts = CK.flatMap(q => [1, -1].map(sg => { const o = slab_(side(corners(q), q.c, PI + DA, sg), sg > 0 ? q.col : WHT); s.add(o); o.sg = sg; return o; }));
+    const k0 = intro(s, plate('GOOGLE', 'One cut #356', 3.4, 1.8, { bg: '#ffffff', c: BLK, c2: BLK, frame: BLK, res: 560, fz: .125, lw: .62, ly: .4 }), 0, 4.6, 3.6, { rx: -.5, up: 8 });
+    // the angle of the cut on the first cake, and how far that cake has been turned
+    const a0 = -.42, t6 = w(6, 'Any'), t7 = w(7, 'turn') - .1, t8 = w(8) - .1, t9 = w(9) - .15, kc = w(10, 'cut') + .1; s.C = { a0, t6, t7, t8, t9, kc, k1: kc }; s.turn = t => PI * eio((t - t7) / 1.7); s.ang = t => t < t8 ? a0 : t < t9 ? a0 + (PI + DA - a0) * eio((t - t8) / (t9 - t8 - .5)) : PI + DA; s.sfx.push({ n: 'swish', t: t6 + .1, g: .5 }, { n: 'whoosh', t: t7, g: .35 }, { n: 'slide', t: t8, g: .3 }, { n: 'swish', t: kc, g: .5 });
+    const c1 = CK[0].c; view(s, [k0, [{ t: .95 }, [.06, 9.6, 6.2], [.06, 0, .1], 34, 1.9], [4, [.06, 9.9, 6.4], [.06, 0, .1], 34, 1], ['6+-.8', [c1[0], 7.7, 4.4], [c1[0], .1, c1[1]], 34, 1.3], [{ t: t9 }, [.06, 10.7, 6.5], [.06, 0, .1], 34, 1.4]], .12);
+    return t => { const cut = t >= s.C.kc, q = eo((t - s.C.k1) / .5) * .1, n = [sin(DA), -cos(DA)]; whole.forEach((o, i) => { o.visible = !cut; o.rotation.y = i ? 0 : -s.turn(t) * (t < t8 ? 1 : 0); }); parts.forEach(o => { o.visible = cut; o.position.set(n[0] * q * o.sg, 0, n[1] * q * o.sg); }); };
+  },
+  draw(k) {
+    const { g, t, s, on, past, P, at } = k, Cc = s.C, Y = HT + .004, top = p => P([p[0], Y, p[1]]), PW = CK[0].c; const cen = i => [CK[i].c[0], Y, CK[i].c[1]], fill = (Q_, c) => { g.fillStyle = c; g.beginPath(); Q_.map(top).forEach((p, i) => i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); g.closePath(); g.fill(); g.strokeStyle = '#111111'; g.lineWidth = 5; g.lineJoin = 'round'; g.stroke(); };
+    const halves = (i, a, q, turn = 0) => { const R_ = CK[i], C_ = corners(R_, turn); fill(side(C_, R_.c, a, 1), i ? '#ffc400' : '#e8261c'); g.save(); g.globalAlpha *= q; fill(side(C_, R_.c, a, -1), '#ffffff'); g.restore(); }, half = (i, a, q) => { if (q > 0) for (const sg of [1, -1]) { const m = mid2(side(corners(CK[i]), CK[i].c, a, sg)); k.tag('½', [m[0], Y, m[1]], 'w', { k: q, z: 62, plain: 1 }); } };
+    const cutLine = (i, a, q, L = 1.22, lw = 9) => { const [x, z] = CK[i].c; k.line([x - L * cos(a), Y, z - L * sin(a)], [x + L * cos(a), Y, z + L * sin(a)], 'w', lw, { k: q, casing: null }); };
+    const cross = (i, q) => { if (q <= 0) return; const C_ = corners(CK[i]).map(p => [p[0], Y, p[1]]); k.line(C_[0], C_[2], 'w', 4, { k: q, dash: [4, 12], casing: null }); k.line(C_[1], C_[3], 'w', 4, { k: q, dash: [4, 12], casing: null }); }, dot = (i, q, lab) => { if (q <= 0) return; const p = P(cen(i)); k.disc('', p[0], p[1], 17, 'w', { k: q }); if (lab) k.tag('middle', p, 'w', { k: q, z: 40, dx: 0, dy: -62 }); };
+    // one cake on its own: cut it, turn it, try every angle
+    if (t < Cc.kc) { const a = s.ang(t), q = cl((t - Cc.t6 - .3) / .3), tr = t < Cc.t8 ? s.turn(t) : 0; if (past('6@Any')) { const sw = t >= Cc.t8; halves(0, sw ? a - PI * 0 : a + tr, q, tr); if (sw || tr === 0 || tr > PI - .01) { cutLine(0, a, on('6@Any', .5)); half(0, a, on('6@half', .3) * (tr > 0 && tr < PI - .01 || t > Cc.t9 + .2 ? 0 : 1)); } } else cross(0, past(6) ? on(6, .5) : 0); if (past(6)) dot(0, on(6, .3), t < Cc.t6 + 1.2); }
+    // then one line for both
+    if (past(9) && t < Cc.kc) { if (past('10@one')) halves(1, PI + DA, on('10@one', .3)); else cross(1, on(9, .5)); const q = on('9@line', .8); if (q > 0) k.line([-1.5 * DIR[0] + PW[0], Y, -1.5 * DIR[1] + PW[1]], [CK[1].c[0] + 1.3 * DIR[0], Y, CK[1].c[1] + 1.3 * DIR[1]], 'w', 11, { k: q, casing: null }); dot(0, 1); dot(1, on(9, .3)); if (past('9@both') && !past('10@one')) for (const i of [0, 1]) k.tag('middle', P(cen(i)), 'w', { k: on('9@both', .3), z: 38, dx: i ? 118 : -122, dy: i ? -40 : 52 }); if (past('10@one')) { half(0, PI + DA, on('10@one', .3)); half(1, PI + DA, on('10@one', .3)); } }
+    if (t >= Cc.kc) { const o = .1 * eo((t - Cc.k1) / .5), n = [sin(DA), -cos(DA)]; for (const i of [0, 1]) for (const sg of [1, -1]) { const Q_ = side(corners(CK[i]), CK[i].c, PI + DA, sg).map(p => [p[0] + n[0] * o * sg, p[1] + n[1] * o * sg]); fill(Q_, sg > 0 ? (i ? '#ffc400' : '#e8261c') : '#ffffff'); const m = mid2(Q_); k.tag('½', [m[0], Y, m[1]], 'w', { z: 62, plain: 1 }); } }
+  },
+});
 export default F;
