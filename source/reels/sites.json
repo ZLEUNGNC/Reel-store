@@ -270,5 +270,50 @@
 },
 "317": {
 "scr": "deck"
+},
+"318": {
+"scr": "puzzle@interview"
+},
+"319": {
+"scr": "puzzle@questions"
+},
+"320": {
+"scr": "market"
+},
+"321": {
+"scr": "prob@SimplyTK"
+},
+"322": {
+"scr": "salary@SimplyTK"
+},
+"323": {
+"scr": "puzzle@questions"
+},
+"324": {
+"scr": "oa@tests,hire@HireVues,track@tracker"
+},
+"325": {
+"scr": "cv@rate"
+},
+"326": {
+"scr": "oa@test,hire@HireVue,streak@nine"
+},
+"327": {
+"scr": "hire"
+},
+"328": {
+"scr": "oa@test"
+},
+"329": {
+"scr": "puzzle@questions"
+},
+"330": {
+"scr": "hire@camera"
+},
+"331": {
+"scr": "puzzle@questions"
+},
+"332": {
+"scr": "firms@firm"
 }
 }
