@@ -226,7 +226,7 @@ Slower reels that solve one interview question. The number is the problem's row 
 ### Making a new one
 
 1. Write the script in `reels/quant_5.txt` (or the next number) and run `python voices/add_quant.py`. It adds the script and its lines without touching any other reel, and lists what still needs a voice in `voices/todo_quant.txt`. Push, and GitHub records it (see the next section).
-2. Add the answer to `reels/quant_check.py`, worked out by brute force or simulation. The sheet's own answers are not always right. `python reels/quant_check.py` runs all of them.
+2. Add the answer to `reels/quant_check.py`, worked out by brute force or simulation, not copied from the sheet. `python reels/quant_check.py` runs all of them.
 3. Add the reel to its format's file with `lesson({...})`:
    - `n` lines, `ask` = the line with the question, `feats` = the three features, `cy` = where the middle of the scene sits on screen during the facts, the question and the working, `y0` = top of the panel.
    - `facts: [['3@10', 'row on', '10 min', 'b']]`: when, label, value, colour.
