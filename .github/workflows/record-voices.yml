@@ -12,7 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4   # the newest state of the branch, not the commit that asked: a list that waited its turn must not record again what the one before it just did
+        with: { ref: reel-source }
       - name: Record
         env:
           FISH_API_KEY: ${{ secrets.FISH_API_KEY }}
