@@ -1,4 +1,4 @@
-// The normal 3D quant reels: clean shapes, one idea, every length drawn on and left there. core/lesson.mjs runs the banner, facts, question, pause and working.
+// The normal 3D quant reels (440 and 395 are in formats/scenes.mjs): clean shapes, one idea, every length drawn on and left there. core/lesson.mjs runs the banner, facts, question, pause and working.
 import { U, PR, randSpec, wpos, G, B, R, C, S, T, Q, D, poly, sign, texq, block, N, sin, cos, abs, PI, TAU, cl, lerp, eio, eo, ei, back, bounce, rng, shade, mix, tube, rod, setRod, THREE, rr } from '../core/base2.mjs';
 import { lesson, view, intro, plate, hs } from '../core/lesson.mjs'; import * as SK from '../core/skins.mjs';
 const L3 = {};
@@ -35,69 +35,6 @@ L3.QQ204 = lesson({
     if (past('7@half')) { for (const d of [-1, 1]) k.tag('40 m', [d * W * .8, f(W * .8), z], 'g', { k: on('7@40', .3), dx: d * lerp(-90, 96, eio(q * 1.4 - .4)), a: d > 0 ? 1 : 1 - cl((q - .5) / .3) }); }
     if (past('8@starts')) { const xd = -W + .0; k.line([xd, H, z + .1], [xd, 1, z + .1], 'b', 13, { k: eio(on('8@starts', 1.4)), a: 1 }); k.line([xd, 1, z + .1], [0, 1, z + .1], 'b', 5, { dash: [4, 15], casing: null, k: on('8@ends', .5), a: 1 - cl(q * 4) }); k.tag('40 m', [xd, 3, z + .1], 'b', { k: on('8@40', .3), dx: 0, a: 1 - cl((q - .75) / .2) }); }
     if (past('9@straight') && q < .2) { const u = eio(on('9@straight', .9)), th = lerp(.52, 0, u); k.line([-W, H, z + .2], [-W + sin(th) * 4, H - cos(th) * 4, z + .2], 'g', 13, { a: cl(on('9@straight', .2)) }); }
-  },
-});
-// ------------------------------------------------------------------ 440 · pirate gold. Five pirates, and a table that fills up from the bottom of the ranking
-const tricorne = (c = '#15161d', tr = '#d9a92f') => G(C(.2, .235, .17, c, 0, .02, 0, 12), poly([[-.4, -.2], [.4, -.2], [0, .42]], .05, c).rx(-PI / 2).at(0, .03, .02), ...[[-.25, .02, .62], [.25, .02, -.62]].map(([x, z, a]) => R(.5, .15, .035, c, 0, 0, 0, .015).ry(PI / 2 + a).at(x, .03, z - .02)), R(.74, .15, .035, c, 0, .03, .22, .015), R(.76, .025, .04, tr, 0, .17, .22, .01));
-L3.QQ440 = lesson({
-  skin: SK.dark, n: 15, ask: 6, feats: ['Logic games', 'Make a market', 'Interview questions'], mood: 'stage', look: { sun: [.15, 1, .7], key: [1.55, 1.42, 1.2], sky: [.34, .36, .5], ground: [.14, .13, .16], backc: [.5, .45, .4], bgt: [.05, .07, .15], bgb: [.09, .12, .24], bloom: .12, vig: .2 }, music: 'heist*.65', cy: [830, 900, 660], y0: 972,
-  facts: [['2@100', 'gold', '100', 'g'], ['3@half', 'to pass', 'half the votes', 'n'], ['5@same', 'if equal', 'no', 'r']],
-  answer: ['13@98', 'pirate 1 keeps 98'],
-  cast: { c: ['s3 h:long/black t:suit/red/white/black l:black f:black bigbeard:black nomark', -1.6, 0, 6, { to: 'cam', arm: 'hips' }], p2: ['s2 h:buzz/ginger t:stripe/navy/white l:brown f:black beard:ginger nomark', -.8, 0, 3, { to: 'cam', arm: 'rest' }], p3: ['s6 h:buzz/black t:vest/brown/white l:char f:brown nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }], p4: ['s1 h:long/blond t:stripe/forest/white l:tan f:brown lash nomark', .8, 0, -3, { to: 'cam', arm: 'rest' }], p5: ['s4 h:buzz/black t:shirt/white l:navy f:black nomark', 1.6, 0, -6, { to: 'cam', arm: 'rest' }] },
-  acts: { 1: 'c:proud+hips', 3: 'c:smug+present', 4: 'c:shock+surrender', 5: 'c:smile+rest', 6: 'c:think+chin', 9: 'p4:proud+hips, p5:sad+droop', 10: 'p3:proud+hips, p5:happy+thumbs@1, p4:sad+droop@1', 11: 'p2:proud+hips, p4:happy+thumbs@1, p3:sad+droop@1, p5:sad+droop@1', 12: 'c:proud+hips, p3:happy+thumbs@1, p5:happy+thumbs@1, p2:sad+droop@1, p4:sad+droop@1', 14: 'c:smug+hips' },
-  set(s) {
-    const K_ = ['c', 'p2', 'p3', 'p4', 'p5'], Z = .8, xs = i => -1.6 + .8 * i; const band_ = (k, c) => G(R(.5, .16, .45, c, 0, .115, -.012, .06), ...[-1, 1].map(q => R(.05, .2, .02, shade(c, .85), q * .035, -.06, -.24, .01).rz(q * .3))).in(s.P[k].head); band_('p2', '#d8343a'); band_('p3', '#e9b22e'); band_('p4', '#2b4fb0'); band_('p5', '#8a4fd0');
-    const post = K_.map(() => { const o = G(C(.36, .36, .09, '#5b7be0', 0, -.09, 0, 24), C(.33, .33, 5, '#2b3c78', 0, -5.09, 0, 20)); s.add(o); return o; });
-    const k0 = intro(s, plate('JANE STREET', 'Pirate gold #440', 3.3, 2.1, { bg: '#efe4cc', c: '#15171d', c2: '#2c2a2a', rule: '#b5283a', res: 520, d: .04 }), 0, 4.2, 1.5);
-    const hat = tricorne(); s.add(hat); const coins = N(3, () => { const o = G(C(.1, .1, .03, '#f5c23c', 0, -.015, 0, 22).rx(PI / 2), C(.07, .07, .036, '#ffe08a', 0, -.018, 0, 20).rx(PI / 2)); s.add(o); return o; });
-    const w = (n, q, o = 0) => s.wt(n, q) + o; const t8 = w(8, 'last'), t10 = w(10, 'put'), t11 = w(11, 'Put'), t12 = w(12, 'all');
-    const EV = { c: [[w(4, 'thrown'), 1], [w(5) - .1, 0], [t8, 1], [t12, 0]], p2: [[t8 + .15, 1], [t11, 0]], p3: [[t8 + .3, 1], [t10, 0]] }; for (const k in EV) for (const [a, g_] of EV[k]) s.sfx.push(g_ ? { n: 'slidedown', t: a, g: .4 } : { n: 'slideup', t: a, g: .4 });
-    s.drop = (k, t) => { let v = 0; for (const [a, g_] of EV[k] || []) if (t > a) v = g_ ? ei(cl((t - a) / .6)) : 1 - eo((t - a) / .7); return v; };
-    const CAP = [[-9, 'c'], [w(4, 'next'), 'p2'], [w(5) + .1, 'c'], [t8 + .1, 'p4'], [t10 + .4, 'p3'], [t11 + .4, 'p2'], [t12 + .4, 'c']];
-    // rows of the table: [label, when it opens, [[pirate, coins, when]]], and the zeros in it that decide the next row
-    s.V = [['2 left', w(9), [[3, 100, w(9, '100') - .05], [4, 0, w(9, '100') + .35]]], ['3 left', t10, [[2, 99, w(10, '1') + .55], [3, 0, w(10, '1') + .85], [4, 1, w(10, '1') + .1]]], ['4 left', t11, [[1, 99, w(11, '1') + .55], [2, 0, w(11, '1') + .85], [3, 1, w(11, '1') + .1], [4, 0, w(11, '1') + .85]]], ['all 5', t12, [[0, 98, w(13, '98') - .05], [1, 0, w(12, '1#2') + .8], [2, 1, w(12, '1#2') + .1], [3, 0, w(12, '1#2') + .8], [4, 1, w(12, '1#2') + .25]]]];
-    s.Z0 = [[w(10, 'nothing') - .3, 0, 4], [w(11, 'nothing') - .3, 1, 3], [w(12, 'nothing') - .5, 2, 2], [w(12, 'nothing') - .3, 2, 4]];   // [when, row, pirate]
-    const FLY = [[w(10, '1') - .4, 2, 4], [w(11, '1') - .4, 1, 3], [w(12, '1#2') - .4, 0, 2], [w(12, '1#2') - .25, 0, 4]]; FLY.forEach(f => s.sfx.push({ n: 'coin', t: f[0] + .6, g: .8 }));
-    view(s, [k0, [{ t: .95 }, [-.24, 1.15, 13.4], [-.24, .5, 0], 34, 1.7], [6, [-.24, 1.15, 15.2], [-.24, .62, 0], 34, 1], ['8+-.8', [-.24, 1.2, 14.9], [-.24, .62, 0], 34, 1]], .25);
-    return t => {
-      K_.forEach((k, i) => { const y = -6.5 * s.drop(k, t); s.P[k].root.position.y = y; s.P[k].root.scale.setScalar(Z); post[i].position.set(xs(i), y, 0); post[i].visible = s.P[k].root.visible = s.drop(k, t) < .98; });
-      let a = CAP[0], b = CAP[0]; for (const q of CAP) if (t >= q[0]) { a = b; b = q; } const at_ = k => { const p = s.P[k]; p.root.updateMatrixWorld(true); const v = new THREE.Vector3(0, .15, -.01); p.head.localToWorld(v); return [v, p.head]; }; const [v1, h1] = at_(b[1]), [v0] = at_(a[1]); const k = eio((t - b[0]) / .55); if (s.drop(a[1], t) > .5) v0.y = 3.4; hat.position.set(lerp(v0.x, v1.x, k), lerp(v0.y, v1.y, k) + .55 * sin(PI * k), lerp(v0.z, v1.z, k)); h1.getWorldQuaternion(hat.quaternion); hat.scale.setScalar(Z);
-      coins.forEach(o => o.visible = false); FLY.forEach(([a_, i, j], n) => { const q = (t - a_) / .65; if (q < 0 || q > 1) return; const o = coins[n % 3]; o.visible = true; o.position.set(lerp(xs(i), xs(j), q), 1.0 + .9 * sin(PI * q), .45); o.rotation.y = q * 12; });
-    };
-  },
-  table: { h: k => 62 + k.s.V.reduce((a, v) => a + 57 * eio((k.t - v[1] + .15) / .34), 0) + 4,
-    draw(k, x, y) { const { g, t, s, S } = k; const px = i => k.P([-1.6 + .8 * i, 0, 0])[0]; k.g.save(); for (let i = 0; i < 5; i++) k.disc(String(i + 1), px(i), y + 30, 26, '#3a4770', { tc: '#ffffff' }); k.g.restore(); let yy = y + 62; const Y = []; s.V.forEach((v, r) => { const e = eio((t - v[1] + .15) / .34); Y[r] = yy + 28; yy += 57 * e; });
-      const cur = s.V.filter(v => t >= v[1] - .1).length - 1; s.V.forEach((v, r) => { const e = cl((t - v[1]) / .3); if (e <= 0) return; if (r === cur) { g.fillStyle = 'rgba(255,202,69,.13)'; g.fillRect(x + 10, Y[r] - 28, 968, 56); } T_(k, v[0], x + 84, Y[r], 34, r === cur ? '#ffffff' : '#a9b4cc', e); v[2].forEach(([i, c, w]) => { const q = cl((t - w) / .3); if (q > 0) T_(k, String(c), px(i), Y[r], 50 * (q < 1 ? back(q) : 1), c > 9 ? S.col.g : c ? S.col.n : '#7f8bab', 1); }); });
-      // whoever was about to get nothing is the cheapest vote in the next round
-      s.Z0.forEach(([w, r, i]) => { const q = cl((t - w) / .35); if (q <= 0) return; g.save(); g.strokeStyle = S.col.r; g.lineWidth = 5; g.beginPath(); g.arc(px(i), Y[r], 27, -PI / 2, -PI / 2 + TAU * q); g.stroke(); g.restore(); const nx = s.V[r + 1][2].find(z => z[0] === i), e = cl((t - nx[2] + .1) / .25); if (e > 0) k.arrow(px(i) + 40, Y[r] + 4, px(i) + 40, Y[r + 1] + 2, 'n', 5, { k: e, h: 17 }); }); } },
-  draw(k) {
-    const { t, s, on, past, P } = k; const hy = P([0, 1.98, 0])[1], px = i => P([-1.6 + .8 * i, 0, 0])[0]; const keys = ['c', 'p2', 'p3', 'p4', 'p5'];
-    keys.forEach((n, i) => { if (s.drop(n, t) < .4 && s.pin(t) < 1) k.disc(String(i + 1), px(i), P([0, -.05, .4])[1] + 52, 30, 'b', { k: on('2@pirates', .3), a: 1 - s.pin(t) }); });
-    // the vote, once, while it is explained
-    if (past('3@votes') && !past(4)) ['✓', '✓', '✓', '✗', '✗'].forEach((m, i) => k.disc(m, px(i), hy, 34, m === '✓' ? 'n' : 'r', { k: cl((t - k.at('3@votes') - i * .12) / .3) }));
-    // what each one gets this time
-    const n = s.V.filter(v => t >= Math.min(...v[2].map(q => q[2])) - .02).length - 1; if (n >= 0) s.V[n][2].forEach(([i, c, w]) => { const q = cl((t - w) / .3); if (q > 0) k.tag(String(c), [px(i), hy], c > 9 ? 'g' : c ? 'n' : 's', { k: q, z: 52 }); });
-  },
-});
-const T_ = (k, s, x, y, z, c, a = 1, font = 'LMB') => { const g = k.g; if (a <= 0 || z <= 0) return; g.save(); g.globalAlpha *= a; g.font = `${z}px ${font}`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = c; g.fillText(s, x, y + z * .04); g.restore(); };
-// ------------------------------------------------------------------ 395 · bridge at night. Every crossing adds a line, with the running total on the right
-L3.QQ395 = lesson({
-  skin: SK.dark, n: 14, ask: 5, feats: ['Logic games', 'Timed OA prep', 'Interview questions'], mood: 'night', look: { sun: [-.4, .9, .75], key: [.95, 1.0, 1.25], sky: [.36, .42, .66], ground: [.18, .18, .3], bgt: [.04, .06, .17], bgb: [.13, .17, .36], bloom: .25, vig: .2, exp: 1.12 }, music: 'spy*.65', cy: [800, 900, 600], y0: 884, rowZ: 47, rowH: 63,
-  facts: [['3@1', '', '1 min', 'n'], ['3@2', '', '2 min', 'b'], ['3@5', '', '5 min', 'p'], ['3@10', '', '10 min', 'g']],
-  work: [['7@obvious', '1 walks everyone over', { b: '✗', c: '#ff8080', r: ['7@19', '{r|19}'] }], ['8@together', '{p|5} and {g|10} should go together'], ['10@1', '{n|1} and {b|2} cross', { r: ['10@2#2', '2'] }], ['10@1#2', '{n|1} brings the torch back', { r: ['10@3', '3'] }], ['11@5', '{p|5} and {g|10} cross together', { r: ['11@13', '13'] }], ['12@2', '{b|2} brings the torch back', { r: ['12@15', '15'] }], ['13@1', '{n|1} and {b|2} cross again', { r: ['13@17', '{g|17 min}'], rz: 56 }]],
-  cast: { a: ['s2 h:quiff/brown t:tee/green l:navy f:black nomark', -1.2, .1, 20, { to: 'cam', arm: 'rest' }], b: ['s4 h:bun/black t:tee/royal l:char f:white lash nomark', -1.62, .1, 16, { to: 'cam', arm: 'rest' }], v: ['s6 h:crop/black t:tee/purple l:navy f:black nomark', -2.04, .1, 12, { to: 'cam', arm: 'rest' }], m: ['s1 h:side/white t:tee/gold l:char f:black mo:white nomark', -2.46, .1, 8, { to: 'cam', arm: 'rest' }] },
-  acts: { 1: 'a&b&v&m:neutral+rest', 5: 'a&b&v&m:think+rest', 7: 'a:run>1.2/.1/90~.62+happy@walk, a:run>-1.2/.1/-90~.62@everybody, a:run>1.2/.1/90~.62@over, a:run>-1.2/.1/20~.62+tired@takes', 8: 'v:smile+pointL>m@together, a&b:neutral', 9: 'a:smile+wave@fast', 10: 'a:walk>1.62/.1/-16~1.6+happy+show@1, b:walk>1.2/.1/-20~1.7+happy@1, a:run>-1.62/.1/20~.95+focus+show@1#2', 11: 'v:walk>2.04/.1/-12~2.3+neutral+show@5, m:walk>2.46/.1/-8~2.7+neutral@5', 12: 'b:walk>-1.2/.1/20~1.4+smile+show@brings', 13: 'a:walk>1.2/.1/-20~1.7+happy+show@1, b:walk>1.62/.1/-16~1.7+happy@1' },
-  set(s) {
-    const Z = .74, K_ = ['a', 'b', 'v', 'm']; K_.forEach(k => s.P[k].root.scale.setScalar(Z)); s.add(...[-1, 1].map(q => G(B(5, 7, 1.9, '#4a5ba0', q * 3.46, -7.12, 0), B(5.06, .14, 1.96, '#7f93dc', q * 3.46, -.14, 0))), ...N(10, i => B(.165, .06, 1.0, i % 2 ? '#c08a4e' : '#a87440', -.87 + i * .193, -.07, 0)), ...[-.5, .5].flatMap(z => [rod([-.98, .55, z], [.98, .55, z], .022, '#e6c79a'), ...N(6, i => rod([-.95 + i * .38, -.04, z], [-.95 + i * .38, .55, z], .014, '#c9a878', 5))]));
-    const k0 = intro(s, plate('GOLDMAN SACHS', 'Bridge at night #395', 3.1, 1.95, { bg: '#7399c6', c: '#ffffff', frame: '#1b2a4a', ly: .4, lw: .7, res: 560 }), 0, 4.2, 1.2);
-    const tor = G(C(.022, .03, .2, '#20242f', 0, -.05, 0, 8), C(.05, .03, .06, '#ffcf5a', 0, .14, 0, 8), S(.055, '#fff3c0!', 0, .21, 0, 1)); s.add(tor); s.tor = tor; tor.scale.setScalar(Z * 1.25);
-    const w = (n, q, o = 0) => s.wt(n, q) + o; s.car = [[-9, 'a'], [w(11, '5') + .02, 'v'], [w(11, '5') + 2.4, 'b'], [w(13, '1') - .02, 'a']]; s.sfx.push(...[w(10, '1'), w(10, '1#2'), w(11, '5'), w(12, 'brings'), w(13, '1')].map(t => ({ n: 'creak', t, g: .35 })));
-    view(s, [k0, [{ t: .95 }, [0, .95, 17], [0, .38, 0], 34, 1.7], ['3', [-1.62, 1.05, 8.4], [-1.6, .6, 0], 34, 1.3], [4, [0, .95, 17], [0, .4, 0], 34, 1.4], [5, [0, 1.0, 17], [0, .46, 0], 34, 1], ["7+-.8", [0, 1.0, 16.8], [0, .5, 0], 34, 1]], .25);
-    return t => { let q = s.car[0]; for (const z of s.car) if (t >= z[0]) q = z; const grip = k => { const p = s.P[k]; p.root.scale.setScalar(Z); p.root.updateMatrixWorld(true); const v = new THREE.Vector3(); p.arms[1].grip.getWorldPosition(v); return v; }; const v = grip(q[1]), prev = s.car[Math.max(0, s.car.indexOf(q) - 1)], k = eio((t - q[0]) / .3); if (k < 1 && prev !== q) v.lerpVectors(grip(prev[1]), v.clone(), k); tor.position.copy(v); };
-  },
-  draw(k) {
-    const { t, s, on, past, P } = k; const COLS = { a: 'n', b: 'b', v: 'p', m: 'g' }, MIN = { a: '1', b: '2', v: '5', m: '10' }, said = { a: '3@1', b: '3@2', v: '3@5', m: '3@10' }; const near = eio(on('3', 1.3)) * (1 - eio(on('4', 1.4)));
-    for (const q of ['m', 'v', 'b', 'a']) { const v = s.headW(s.P[q]), p = P([v.x, v.y + .44, v.z]); k.disc(MIN[q], p[0], p[1], lerp(38, 60, near), COLS[q], { k: on(said[q], .3) }); }
   },
 });
 // ------------------------------------------------------------------ 35 · fastest riders. A 5 by 5 board: one colour is one group, front row = fastest
