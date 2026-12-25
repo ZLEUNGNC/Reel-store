@@ -1,6 +1,6 @@
 // Reel 334: "Only 1% can pause at the right time". A loop of exactly 100 frames with one winning frame in it, so 1% is true.
 // He rolls through the office on a chair. On frame WIN he fills the outline and the offer shows: comment SIMPLYTK and DM us the screenshot. The outline is made from that frame by core/outline.mjs.
-// The loop has no join: he bursts through the doors just after he has rolled past the camera, and everything that moves (him, the doors, the papers, the people, the sound) depends only on how far round the loop we are. The file is three loops long.
+// The loop has no join: he bursts through the doors just after he has rolled past the camera, and everything that moves (him, the doors, the papers, the people, the sound) depends only on how far round the loop we are. The file is exactly one loop.
 import { U, PR, card, OUT, YEL, G, B, R, C, S, T, Q, sign, texq, block, N, sin, cos, abs, PI, TAU, cl, lerp, rng, shade, rod, fuse, rr, stkLogo } from '../core/base2.mjs';
 import { loadImage, createCanvas } from '@napi-rs/canvas'; import fs from 'node:fs'; import { fileURLToPath } from 'node:url';
 const OL = fileURLToPath(new URL('../assets/pause/334.png', import.meta.url)), IMG = fs.existsSync(OL) ? await loadImage(OL) : null;
