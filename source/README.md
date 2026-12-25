@@ -196,7 +196,8 @@ Slower reels that solve one interview question. The number is the problem's row 
 
 | Format | File | Reels |
 |---|---|---|
-| Normal | `reels/quant3.mjs` | QQ204, QQ440, QQ395, QQ35, QQ254 |
+| Normal | `reels/quant3.mjs` | QQ204, QQ35, QQ254 |
+| Normal, on a film set | `reels/formats/scenes.mjs` | QQ440 (ship), QQ395 (bridge at night) |
 | Blueprint | `reels/formats/blueprint.mjs` | QQ47, QQ420 |
 | Clay | `reels/formats/clay.mjs` | QQ41, QQ227 |
 | Model village | `reels/formats/village.mjs` | QQ127, QQ156 |
@@ -217,7 +218,13 @@ Slower reels that solve one interview question. The number is the problem's row 
 3. The question, big. Only the last bit, the thing being asked ("What's the fewest flips that's sure to open it?"), not the whole problem again.
 4. The pause line, with two bars on the question. Then the question shrinks and stays at the top until the end card.
 5. The working. A panel under the scene fills up one line at a time, and nothing in it is ever taken away.
-6. The answer in a box, then the ending with three real site features that suit the problem.
+6. The answer in a box.
+7. **A quip.** Somebody in the scene says one short, dry line about the problem, in a second voice, and you see them say it. Every quant reel has one (ZL, 25 Dec).
+8. The ending with three real site features that suit the problem.
+
+**Look (ZL, 25 Dec):** he likes a proper place with the firm's sign built into it (the sail on QQ440, the sign over the bridge on QQ395) more than plain blocks on a plain colour. QQ9 starts as a flat 2D poster and the camera swings round to show it is 3D: that is `orbit()` in `core/lesson.mjs`.
+
+For the quip, `guest(s, who, {...})` brings a person in front of the camera from any side, whatever angle the scene is seen from. `mouth(s, who, t)` opens the mouth of anything that isn't a person (the snowman in QQ127, the pigeon in QQ228). If the speaker is already in the scene, move the camera to them instead (QQ254, QQ440, QQ395).
 
 `core/lesson.mjs` does all of that, and `core/skins.mjs` holds the plates, fonts, colours and captions of each format. A reel only says what is in the scene and what goes on each line, so a new one is about 30 lines.
 
@@ -226,7 +233,8 @@ Slower reels that solve one interview question. The number is the problem's row 
 - **The first line is always, word for word: "[Firm] asked this question in a real interview."** Nothing before it. Never say "like this" anywhere.
 - **The question is a line of its own**, straight before the pause line.
 - **The pause line is one of these:** "Pause the video, put your answer in the comments, and follow for more puzzles." or "Pause the video, try it yourself, and follow for more problems." (puzzles and problems can swap). No countdown, no long gap.
-- One idea a line, and say why. Plain English. No joke or prop that doesn't help with the problem.
+- One idea a line, and say why. Plain English. Keep jokes out of the explanation: there's one, and it's the quip.
+- **The quip is the line just before "And that's about it."** Add its voice to the `voices` line (`voices n=calm r=jack`) and give it its own letter (`r: Is there a prize for {twenty fifth|25th}?`). Eight words or so, no swearing, and it only works for this problem.
 - Ending: "And that's about it. Now lock in, and ... at simplytk.com. Comment SimplyTK for the link." The middle changes, the website and the comment line don't.
 
 ### Making a new one
