@@ -43,7 +43,7 @@ export default {
     // the title, one line lit up
     g.font = '104px Lilita'; const a = g.measureText('ONLY ').width, b = g.measureText('1%').width, c = g.measureText(' CAN PAUSE').width, x0 = 540 - (a + b + c) / 2; txt('ONLY ', x0, 262, 104, '#ffffff', { al: 'left' }); txt(' CAN PAUSE', x0 + a + b, 262, 104, '#ffffff', { al: 'left' }); txt('1%', x0 + a, 262, 104, YEL, { al: 'left' }); txt('AT THE RIGHT TIME', 540, 378, 104);
     if (win) {
-      txt('YOU DID IT!', 540, 520, 150, YEL); g.save(); g.translate(785, 905); g.rotate(.03); card(g, -225, -245, 450, 490, { r: 40, bg: '#ffffff', bc: OUT, bw: 9, sh: 16, sc: OUT }); txt('DM US', 0, -158, 118, '#2f5bff', { o: 0 }); txt('SCREENSHOT', 0, -54, 67, OUT, { o: 0 }); txt('FOR DISCOUNT', 0, 24, 58, OUT, { o: 0 }); if (PRAY) g.drawImage(PRAY, -72, 66, 144, 167); g.restore();
+      txt('YOU DID IT!', 540, 520, 150, YEL); g.save(); g.translate(785, 850); g.rotate(.03); card(g, -225, -170, 450, 340, { r: 40, bg: '#ffffff', bc: OUT, bw: 9, sh: 16, sc: OUT }); txt('DM US', 0, -86, 118, '#2f5bff', { o: 0 }); txt('SCREENSHOT', 0, 18, 67, OUT, { o: 0 }); g.font = '50px Lilita'; const dw = g.measureText('FOR DISCOUNT').width, x1 = -(dw + 52) / 2; txt('FOR DISCOUNT', x1, 100, 50, OUT, { o: 0, al: 'left' }); if (PRAY) g.drawImage(PRAY, x1 + dw + 9, 74, 43, 50); g.restore();
     } else if (abs(u) <= 4) { const n = abs(u), L = u < 0 ? (n === 1 ? 'SO CLOSE!' : 'ALMOST!') : (n === 1 ? 'JUST MISSED!' : 'TOO LATE!'); g.save(); g.translate(u > 0 ? 770 : 740, 880); g.rotate(-.05); txt(L, 0, 0, u > 0 && n === 1 ? 82 : 108, u < 0 ? '#ffffff' : '#ff6b6b'); txt(`${n} frame${n > 1 ? 's' : ''} off`, 0, 96, 66, '#ffffff'); g.restore(); }
   },
 };
