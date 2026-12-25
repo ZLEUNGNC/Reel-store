@@ -34,4 +34,30 @@ F.QQ127 = lesson({
     if (past('9@17.3')) { const tot = s.total(t), up = tot > 17.36; k.tag(`${tot.toFixed(1)} km`, [540, P([0, 0, -2.1])[1]], up ? 'r' : 'n', { k: on('9@17.3', .3), z: 60, a: 0 }); if (mv) k.tag(`total ${tot.toFixed(1)} km`, [850, ctr[1] - 175], up ? 'r' : 'n', { k: on('10@Move', .3), z: 46 }); }
   },
 });
+// ------------------------------------------------------------------ 156 · hourly trains. The line is 5 hours long, one hour = HR units. You go left to right, everybody else the other way
+const HR = 1.5, XL = -HR * 2.5, XR = HR * 2.5;
+F.QQ156 = lesson({
+  skin: SK.village, n: 11, ask: 5, feats: ['Brainteasers', 'Quant puzzles', 'HireVue prep'], mood: 'snow', look: { ...LOOK, bgt: [.52, .74, .96], bgb: [.74, .88, .99] }, music: 'funk*.55', cy: [790, 930, 640], y0: 996,
+  facts: [['2@every', 'trains', 'every hour', 'b'], ['3@5', 'trip', '5 hours', 'n'], ['4@12', 'you leave', '12:00', 'r']],
+  work: [['7@5', 'one for each hour?', { b: '✗', c: '#d0342a', r: ['7@5', '{r|5}'] }], ['8@8', 'on the way: 8, 9, 10, 11', { r: ['8@4', '{b|4}'] }], ['9@12', 'leave later: 12, 1, 2, 3, 4', { r: ['9@5#2', '{b|5}'] }]], answer: ['10@9', '4 + 5 = 9 trains'],
+  set(s) {
+    const W_ = XR - XL + 3.4; s.add(R(W_, 1.1, 7.4, '#cfe3c0', 0, -1.1, 0, .3), R(W_ - .2, .1, 7.2, '#a9d48c', 0, -.05, 0, .05), R(W_ - .1, .5, 7.3, '#a9826a', 0, -1.35, 0, .2)); const ZU = s.ZU = .78, ZO = s.ZO = -.62;
+    for (const z of [ZU, ZO]) s.add(B(XR - XL + 1.4, .03, .8, '#c9b79a', 0, .05, z), ...N(30, i => B(.1, .03, .64, '#7a5236', XL - .5 + i * (XR - XL + 1) / 29, .07, z)), ...[-.2, .2].map(q => B(XR - XL + 1.4, .05, .05, '#56607a', 0, .1, z + q)));
+    const rr_ = rng('vtrees'); for (let i = 0; i < 30; i++) { const x = -2.9 + (i % 10) * .62 + (rr_() - .5) * .4, z = i < 10 ? -2.05 - rr_() * .3 : i < 20 ? -2.75 - rr_() * .5 : 2.75 + rr_() * .5; if (Math.abs(x) < 2.8) s.add(pine(x, z, 1.15 + rr_() * .6)); } const town = (x, c, d) => [[.05, -1.75], [.62, -2.3], [-.5, -2.45], [.1, 2.3], [.62, 2.75], [-.5, 2.75]].forEach(([a, b], j) => s.add(hut(x + a * .9, b, 1.7, c, hs(j, d) * .4))); town(XL - .2, '#e2523f', 1); town(XR + .2, '#3f86d8', 2);
+    for (const [x, c] of [[XL, '#e2523f'], [XR, '#3f86d8']]) s.add(R(1.0, .12, .5, '#f4efe4', x, .05, 1.5, .02), B(.86, .05, .44, c, x, .62, 1.5), ...[-1, 1].map(q => B(.05, .5, .05, '#7a5236', x + q * .34, .14, 1.5)));
+    const tr = (c, you) => { const o = G(R(.62, .26, .26, c, 0, .12, 0, .05), ...[-.17, 0, .17].map(x => B(.1, .1, .27, '#ffffff', x, .22, 0)), B(.5, .05, .2, '#2a2d38', 0, .08, 0)); return o; }; const you = tr('#d0342a', 1); you.scale.setScalar(1.75); s.add(you); s.you = you; s.HS = N(11, i => i + 7); s.oth = s.HS.map(() => { const o = tr('#1767dd'); o.scale.setScalar(1.6); s.add(o); return o; });
+    const k0 = intro(s, plate('BCG', 'Hourly trains #156', 2.9, 1.62, { bg: '#ffffff', c: '#0f6b3f', c2: '#13315c', frame: '#13315c', res: 560, fz: .12, lw: .6 }), 0, 9, 9, { rx: -.55, up: 12 }); const w = (n, q, o = 0) => s.wt(n, q) + o;
+    // the clock. Runs on its own for a while, waits at 12:00, then you travel
+    const t0 = w(4, '12'), a0 = w(9, 'meet') - .3, a1 = w(9, '5#2') + .5; s.T0 = [a0, a1]; s.clock = t => t < t0 ? 12 - (t0 - t) * .42 : t < a0 ? 12 : 12 + 5 * cl((t - a0) / (a1 - a0)); s.ox = (h, T) => XR - HR * (T - h); s.met = h => a0 + (a1 - a0) * ((h - 7) / 2) / 5; s.sfx.push({ n: 'whistle', t: a0 - .2, g: .3 }, ...N(9, i => ({ n: 'pop', t: s.met(i + 8), g: .35 })));
+    const K_ = (w_, tx, tz, wd, d, el = .82) => { const [e, l, f] = from(tx, tz, wd, el); return [w_, e, l, f, d]; }; view(s, [k0, K_({ t: .95 }, 0, 0, 8.7, 1.9, 1.0), K_(5, 0, 0, 8.9, 1, 1.0), K_('7+-.8', 0, .1, 8.8, 1.1, .98)], 0);
+    return t => { const T_ = s.clock(t), x = XL + HR * Math.max(0, T_ - 12); you.visible = t > w(4) - .1; you.position.set(x, .06, ZU); s.oth.forEach((o, i) => { const h = s.HS[i], q = T_ - h, vis = t < w(4) ? true : h <= 17; const qq = t < w(4) ? ((T_ - h) % 5 + 5) % 5 : q; o.visible = vis && qq >= 0 && qq <= 5.02 && (t >= w(4) || i < 5); o.position.set(XR - HR * qq, .06, ZO); }); };
+  },
+  draw(k) {
+    const { t, s, on, past, P, at } = k, T_ = s.clock(t), nm = h => String(h > 12 ? h - 12 : h); if (past('3@5') && !past(9)) k.dim([XL, .1, 1.98], [XR, .1, 1.98], '5 hours', 'n', { k: on('3@5', .7), z: 50, w: 10 });
+    const hh = Math.floor(T_ + 1e-6), mm = Math.floor((T_ - hh) * 60 + .01), ty = past(7) ? 338 : P([0, 0, -4.1])[1]; if (past('4@12') && !(past(5) && !past(7))) k.tag(`${hh > 12 ? hh - 12 : hh}:${String(mm).padStart(2, '0')}`, [t > s.T0[0] ? 330 : 540, ty], 'r', { k: past(7) ? 1 : on('4@12', .3), z: 58 });
+    if (past(4)) { const p = P([s.you.position.x, .85, s.ZU]); k.tag('you', [cl(p[0], 66, 1014), p[1] - 14], 'r', { k: on('4@You', .3), z: 42 }); }
+    // each train carries the time it left. A tick when you have passed it
+    if (past('8@8')) { let n = 0; s.HS.forEach((h, i) => { const o = s.oth[i]; const went = h >= 8 && h <= 16 && t >= s.met(h); if (went) n++; if (!o.visible || h === 7 || h === 17) return; const p = P([o.position.x, .8, s.ZO]); const q = h <= 11 ? cl((t - at('8@8') - (h - 8) * .28) / .3) : cl((t - at('9@12') + .1) / .3); k.disc(went ? '✓' : nm(h), cl(p[0], 44, 1036), p[1] - 30, 38, went ? 'n' : 'b', { k: q, tc: '#ffffff' }); }); if (t > s.T0[0]) k.tag(`passed ${n}`, [740, 338], 'n', { k: cl((t - s.T0[0]) / .3), z: 58 }); }
+  },
+});
 export default F;

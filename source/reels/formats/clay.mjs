@@ -40,4 +40,26 @@ F.QQ41 = lesson({
     if (past(10)) { const v = past(13) ? 90 : t > s.R[2] + 1.4 ? 90 : t > s.R[1] + 1.6 ? 60 : t > s.R[0] + 1.1 ? 30 : 0; k.tag(`${v} s`, [c[0], c[1]], v > 89 ? 'n' : 'w', { k: on(10, .3), z: 62 }); }
   },
 });
+// ------------------------------------------------------------------ 227 · chocolate bar. A piece moves by how far its middle is from the middle of the bar, so pieces never touch
+const NX = 8, NY = 6, SPL = (() => { const Q_ = [[0, 0, NX, NY]], o = []; while (Q_.length) { Q_.sort((a, b) => (b[2] - b[0]) * (b[3] - b[1]) - (a[2] - a[0]) * (a[3] - a[1])); const p = Q_.shift(), [x0, y0, x1, y1] = p, w = x1 - x0, h = y1 - y0; if (w * h === 1) continue; const c = w >= h ? [[x0, y0, x0 + (w >> 1), y1], [x0 + (w >> 1), y0, x1, y1]] : [[x0, y0, x1, y0 + (h >> 1)], [x0, y0 + (h >> 1), x1, y1]]; o.push([p, ...c]); Q_.push(...c); } return o; })();   // 47 snaps
+F.QQ227 = lesson({
+  skin: SK.clay, n: 11, ask: 4, feats: ['Quant puzzles', 'Daily challenges', 'Interview questions'], step: 12, mood: 'pastel', look: LOOK, music: 'quirky*.7', cy: [830, 960, 662], y0: 1000,
+  facts: [['2@6', 'bar', '6 × 8', 'g'], ['2@48', 'squares', '48', 'b'], ['3@one', '', 'one piece at a time', 'r']],
+  work: [['7@1', 'pieces: {b|1}', '7@2', ', {b|2}', '7@3', ', {b|3}', '8@one', ', one more each snap'], ['9@start', 'start with {b|1} piece'], ['9@48', 'end with {b|48} pieces']], answer: ['10@47', '48 − 1 = 47 snaps'],
+  set(s) {
+    room(s); const k0 = sign(s, 'MORGAN STANLEY', 'Chocolate bar #227', 1.0, 2.9); const SQ = .42, GAP = s.GAP = .115; s.add(rb(4.5, .1, 3.5, .08, '#ffe3bd', .012, 7));
+    const board_ = s.scene.children[s.scene.children.length - 1]; board_.position.set(0, .02, .1);
+    const sq = N(NX * NY, i => { const o = new THREE.Group(), b = rb(SQ, .2, SQ, .05, '#7a4324', .006, 3), t_ = rb(SQ * .7, .06, SQ * .7, .03, '#96562f', .004, 4); t_.position.y = .11; o.add(b, t_); s.add(o); return o; }); const w = (n, q, k = 1) => s.wt(n, q, k);
+    // which snap touches which square, and how far it moves it
+    const off = p => [((p[0] + p[2]) / 2 - NX / 2) * GAP, ((p[1] + p[3]) / 2 - NY / 2) * GAP]; const path = sq.map((_, i) => { const x = i % NX, y = Math.floor(i / NX), o = []; SPL.forEach(([p, a, b], j) => { if (x < p[0] || x >= p[2] || y < p[1] || y >= p[3]) return; const c = x >= a[0] && x < a[2] && y >= a[1] && y < a[3] ? a : b, u = off(p), v = off(c); o.push([j, v[0] - u[0], v[1] - u[1]]); }); return o; });
+    const T_ = s.TS = [w(7, 'snap') - .05, w(7, 'snaps') - .05], a = w(10, 'add') - .1, b = w(10, '47', 2); for (let i = 2; i < SPL.length; i++) T_.push(lerp(a, b, ((i - 1) / 46) ** .75)); const demo = s.demo = [w(3, 'snap'), w(3, 'snap', 2)], end = s.wt(4) + .1; s.kk = (j, t) => { if (t < end + .6 && j < 2) return eo((t - demo[j]) / .3) * (1 - eio((t - end) / .5)); return eo((t - T_[j]) / .3); }; s.cnt = t => t < end + .6 ? demo.filter(q => t >= q).length * (t < end ? 1 : 0) : T_.filter(q => t >= q).length; s.sfx.push(...demo.map(t => ({ n: 'crack', t, g: .4 })), ...T_.map((t, i) => ({ n: i < 2 ? 'crack' : 'click', t, g: i < 2 ? .4 : .2 })));
+    view(s, [k0, [{ t: .95 }, [0, 10.6, 8.6], [0, 0, .1], 34, 1.7], [4, [0, 11.0, 8.8], [0, 0, .1], 34, 1], ['6+-.8', [0, 11.6, 9.0], [0, 0, .1], 34, 1.1]], .12);
+    return t => { const f = Math.floor(t * 12); sq.forEach((o, i) => { let x = 0, z = 0, y = 0; for (const [j, dx, dz] of path[i]) { const k = s.kk(j, t); x += dx * k; z += dz * k; if (k > 0 && k < 1) y = Math.max(y, .12 * sin(PI * k)); } o.position.set((i % NX - (NX - 1) / 2) * SQ * .985 + x, .2 + y + .002 * hs(f, i), (Math.floor(i / NX) - (NY - 1) / 2) * SQ * .985 + .1 + z); o.rotation.y = .008 * hs(f * 1.3, i); }); };
+  },
+  draw(k) {
+    const { t, s, on, past, P, at } = k, c = s.cnt(t); if (past('2@6') && !past(7)) { const h = NY * .42 / 2, w = NX * .42 / 2; k.dim([-w, .25, -h + .1 - .34], [w, .25, -h + .1 - .34], '8', 'g', { k: on('2@8', .5), z: 48 }); k.dim([-w - .3, .25, -h + .1], [-w - .3, .25, h + .1], '6', 'g', { k: on('2@6', .5), z: 48 }); }
+    // the two counts, side by side, always one apart
+    if (past('3@snap') && !past(4) || past('7@1')) { const y = past(7) ? 338 : P([0, 0, -2.15])[1], q = past(7) ? on('7@1', .3) : on('3@snap', .3); k.tag(`snaps ${c}`, [330, y], 'r', { k: q, z: 56 }); k.tag(`pieces ${c + 1}`, [735, y], 'b', { k: q, z: 56 }); }
+  },
+});
 export default F;

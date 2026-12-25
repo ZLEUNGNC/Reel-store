@@ -46,4 +46,30 @@ F.QQ47 = lesson({
     if (past('11@8')) { const u = xr + .3; if (!past('12@9')) k.dim([u, 0, z], [u, 92 * f, z], '92 floors', 'r', { k: on('11@8', .7), dx: 142, z: 50 }); else { k.dim([u, 0, z], [u, 36 * f, z], '36 below', 'g', { k: on('12@9', .5), dx: 132, z: 44 }); k.line([xl, 37 * f, z], [u + .25, 37 * f, z], 'n', 8, { k: on('12@check', .4) }); k.tag('+ 1', [u + .25, 37 * f, z], 'n', { k: on('12@check', .3), dx: 52, z: 40 }); k.dim([u, 38 * f, z], [u, 129 * f, z], '92 above', 'b', { k: on('12@check', .7), dx: 134, z: 44 }); k.dim([u + 3.2, 0, z], [u + 3.2, 129 * f, z], '129', 'g', { k: on('12@129', .6), dx: 72, z: 54, at: .78 }); } }
   },
 });
+// ------------------------------------------------------------------ 420 · round the corner. Plan of two corridors, 1 m = 1 unit. The sofa's ends run along the two outside walls
+const LS = 2 * Math.SQRT2;
+F.QQ420 = lesson({
+  skin: SK.blueprint, n: 12, ask: 4, feats: ['Quant puzzles', 'Brainteasers', 'Interview questions'], mood: 'night', look: LOOK, music: 'doc*.65', cy: [820, 940, 628], y0: 976,
+  facts: [['2@1', 'corridors', '1 m wide', 'b'], ['3@thin', 'sofa', 'long, thin', 'g'], ['3@flat', '', 'flat on the floor', 'n']],
+  work: [['6@inside', 'the inside corner stops it'], ['7@tightest', 'tightest half way, at {r|45°}'], ['8@half', 'half = diagonal of a 1 m square'], ['9@root', 'diagonal = √2 = {g|1.41 m}']], answer: ['11@2.83', '1.41 + 1.41 = 2.83 m'],
+  set(s) {
+    const E = 3.7, H = .5, W1 = '#1b5fc0', p3 = (x, y) => [x, 0, -y]; const fl = texq(E, E, (g, w, h) => { g.fillStyle = '#0a2c66'; g.fillRect(0, 0, w, h); g.fillStyle = '#3f8ff0'; g.fillRect(0, h * (1 - 1 / E), w, h / E); g.fillRect(0, 0, w / E, h); g.strokeStyle = 'rgba(255,255,255,.4)'; g.lineWidth = 3; for (let i = 1; i < E * 2; i++) { const q = i * w / E / 2; g.beginPath(); g.moveTo(q, h * (1 - 1 / E)); g.lineTo(q, h); g.moveTo(0, h - q); g.lineTo(w / E, h - q); g.stroke(); } }, E / 2, .002, -E / 2, 0, { res: 220, glow: 1 }).rx(-PI / 2); s.add(texq(44, 44, grid, 0, -.02, 0, 0, { glow: 1, res: 48 }).rx(-PI / 2), fl);
+    s.add(B(E + .14, H, .14, W1, E / 2 - .07, 0, .07), B(.14, H, E + .14, W1, -.07, 0, -E / 2 + .0), B(E - 1, H, E - 1, '#0b2f6b', 1 + (E - 1) / 2, 0, -1 - (E - 1) / 2)); s.add(frame(1, 0, -E, E, H, -1, .016), edge([-.0, H, 0], [E, H, 0], .018), edge([0, H, 0], [0, H, -E], .018));
+    const sofa = G(R(1, .26, .13, '#ffd45e', 0, .05, 0, .02)); s.add(sofa); const k0 = intro(s, plate('SIG', 'Round the corner #420', 3.4, 1.7, { bg: '#ffffff', c: '#0a2f68', c2: '#0a2f68', ly: .38, lw: .8, fz: .1, res: 560 }), 1.4, 6.5, 5, { rx: -.7, up: 9 });
+    // the sofa's angle: slides in from the right, turns, leaves at the top. Stops half way when he says so
+    const w = (n, q, o = 0) => s.wt(n, q) + o, D45 = PI / 4; const K_ = [[w(3, 'get') - .2, .12], [w(3, 'flat') + .6, 1.42], [w(4) - .1, 1.42], [w(4) + .6, .5], [w(6) + .1, .28], [w(6, 'stops') + .2, 1.2], [w(7), 1.2], [w(7, 'half') + .1, D45]]; s.th = t => { let v = K_[0][1]; for (let i = 1; i < K_.length; i++) { const [a, x] = K_[i - 1], [b, y] = K_[i]; if (t >= a) v = lerp(x, y, eio(cl((t - a) / (b - a)))); } return v; }; s.sfx.push({ n: 'slide', t: K_[0][0], g: .3 }, { n: 'slide', t: K_[4][0], g: .3 });
+    view(s, [k0, [{ t: .95 }, [1.72, 13.2, 3.3], [1.72, 0, -1.72], 34, 1.9], [4, [1.72, 13.8, 3.4], [1.72, 0, -1.7], 34, 1], ['6+-.8', [1.72, 15.6, 3.6], [1.72, 0, -1.68], 34, 1.1]], .1);
+    return t => { const a = s.th(t), x = LS * cos(a), y = LS * sin(a); sofa.visible = t > w(3) - .1; sofa.position.set(x / 2, 0, -y / 2); sofa.rotation.y = PI - a; sofa.rotation.y = -(PI - a); sofa.rotation.y = a * -1 * -1; sofa.rotation.y = -a; sofa.scale.set(LS, 1, 1); };
+  },
+  draw(k) {
+    const { t, s, on, past, P, at } = k, y = .52, a = s.th(t), p3 = (x, v, h = .34) => [x, h, -v]; const ex = LS * cos(a), ey = LS * sin(a);
+    k.dim(p3(3.35, 0), p3(3.35, 1), '1 m', 'b', { k: on('2@1', .5), dx: 72, z: 48 }); k.dim(p3(0, 3.35), p3(1, 3.35), '1 m', 'b', { k: cl((t - at('2@1') - .25) / .5), dy: 48, z: 48 });
+    if (past(4) && !past(8)) k.tag('?', p3(ex / 2, ey / 2), 'g', { k: on(4, .3), dx: -46, dy: 46, z: 54 });
+    if (past('6@ends')) { for (const q of [[ex, 0], [0, ey]]) { const p = P(p3(...q)); k.disc('', p[0], p[1], 15, 'n', { k: on('6@ends', .3) }); } } if (past('6@inside')) { const p = P(p3(1, 1, .5)); k.disc('', p[0], p[1], 17, 'r', { k: on('6@inside', .3) }); if (!past('8')) k.tag('inside corner', p, 'r', { k: on('6@inside', .3), dx: 178, dy: -34, z: 40 }); }
+    if (past('7@45')) { const q = on('7@45', .4), r = .62; k.pts(N(13, i => { const u = -PI / 2 + PI / 4 * (i / 12) * q; return P(p3(r * cos(u), 2 + r * sin(u))); }), 'r', 7); k.tag('45°', p3(0, 1.42), 'r', { k: q, dx: -72, z: 44 }); }
+    // one half of the sofa across a 1 m square
+    if (past('8@half')) { const q = on('8@square', .5); k.path([p3(1, 0), p3(2, 0), p3(2, 1), p3(1, 1), p3(1, 0)], 'n', 6, { k: q, dash: [14, 10] }); k.line(p3(1, 1), p3(2, 0), 'g', 12, { k: on('8@half', .5) }); if (past('8@metre')) { k.tag('1', p3(2, .5), 'n', { k: on('8@metre', .3), dx: 34, z: 42 }); k.tag('1', p3(1.62, 1), 'n', { k: on('8@metre', .3), dy: -34, z: 42 }); } }
+    if (past('9@1.41')) k.tag('1.41', p3(1.5, .5), 'g', { k: on('9@1.41', .3), dx: 44, dy: -40, z: 46 }); if (past('10@half')) { k.line(p3(1, 1), p3(0, 2), 'g', 12, { k: on('10@half', .5) }); k.tag('1.41', p3(.5, 1.5), 'g', { k: on('10@same', .3), dx: 60, dy: -44, z: 46 }); }
+  },
+});
 export default F;
