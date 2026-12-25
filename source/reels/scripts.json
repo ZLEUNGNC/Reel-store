@@ -31163,5 +31163,116 @@
 ]
 }
 ]
+},
+{
+"id": "301",
+"slug": "twas-the-night-before-christmas",
+"firm": "Goldman Sachs",
+"title": "'TWAS THE NIGHT",
+"voices": {
+"n": "rp",
+"a": "jack",
+"boss": "mafia"
+},
+"lines": [
+{
+"who": "n",
+"text": "{Twas|'Twas} the night before Christmas, on *Goldman's* floor three. Not a creature was sleeping. Not even the *tree*.",
+"files": [
+"rp_3eb881fe3ab4"
+]
+},
+{
+"who": "n",
+"text": "The stockings were hung by the printer with care, in the hope that a *bonus* might turn up in there.",
+"files": [
+"rp_20a5e47e6bc0"
+]
+},
+{
+"who": "n",
+"text": "The analyst dozed, with his face on the keys. His email to clients was four thousand {ease|*Es*}.",
+"files": [
+"rp_9bae497071c1"
+]
+},
+{
+"who": "n",
+"text": "When out by the lifts, there arose such a *clatter*, he sprang from his desk, to see what was the *matter*.",
+"files": [
+"rp_39392c8ae4f9"
+]
+},
+{
+"who": "n",
+"text": "A man dressed in *red*! With a very big sack!",
+"files": [
+"rp_10ea82f1955d"
+]
+},
+{
+"who": "a",
+"text": "Is it *sleep*? Is it sleep? Or a *snack*?",
+"files": [
+"jack_9c117975713a"
+]
+},
+{
+"who": "n",
+"text": "The man gave a wink. And he pulled out... a *deck*.",
+"files": [
+"rp_419de8709f76"
+]
+},
+{
+"who": "boss",
+"text": "It's two hundred *pages*. I need you to *check*.",
+"files": [
+"mafia_fdb2842e7ec6"
+]
+},
+{
+"who": "n",
+"text": "He took off his beard. It was Greg, the {M D|*MD*}.",
+"files": [
+"rp_44d0e1749326"
+]
+},
+{
+"who": "boss",
+"text": "And I'll have it *back*, by a quarter to *three*.",
+"files": [
+"mafia_b9d6939dd288"
+]
+},
+{
+"who": "n",
+"text": "And they heard him call out, as his cab sped from sight:",
+"files": [
+"rp_a4c5e9accf56"
+]
+},
+{
+"who": "boss",
+"text": "Happy Christmas to *all*! And I need it *tonight*.",
+"files": [
+"mafia_a11041f923f4"
+]
+},
+{
+"who": "n",
+"text": "Still want to work there? Well, here's what to do. On *SimplyTK*, there's the OA, and the *HireVue*.",
+"files": [
+"rp_b314f1c71481"
+]
+},
+{
+"who": "n",
+"text": "OA prep. HireVue prep. Interview questions. Get ready on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_c466a1fa4e3c"
+]
+}
+]
 }
 ]

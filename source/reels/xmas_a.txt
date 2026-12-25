@@ -180,9 +180,9 @@ Mum: I've kept the receipt. In case you wanted *Optiver*.
 Dad: ...I got *socks*.
 end: Nobody's going to wrap yours. OA prep on simplytk.com.
 
-# jpm2 | Jane Street | THERE'S A JANE STREET INTERNSHIP UNDER THE TREE | 24–26 Dec | 8 | 9
+# jpm2 | J.P. Morgan | THERE'S A J.P. MORGAN INTERNSHIP UNDER THE TREE | 24–26 Dec | 8 | 9
 look: The biggest present under the tree, with the logo on the paper and a bow. Your little sister in a tiara, legs swinging off an interview chair.
-n: There's a *Jane Street* internship under your tree. It's wrapped. It's got your *name* on it.
+n: There's a *J.P. Morgan* internship under your tree. It's wrapped. It's got your *name* on it.
 You: No *way*.
 Mum: Read the card first, love.
 n: "To open this present, please complete the following seven *stages*."
