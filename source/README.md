@@ -184,47 +184,64 @@ Firm names on merch, signs, lanyards, chests and the INSIDE / INTERVIEW / OA PRA
 
 ## Quant question reels (QQ...)
 
-Slower reels that solve one interview question. The number is the problem's row in ZL's sheet of 500, so QQ204 is problem 204.
+Slower reels that solve one interview question. The number is the problem's row in ZL's sheet of 500, so QQ204 is problem 204. **3D only** (ZL, 25 Dec).
 
-- `reels/quant_1.txt`: the scripts. `python voices/add_quant.py` adds them to `scripts.json` and `lines.json` without touching any other reel, and lists the lines that still need a voice in `voices/todo_quant.txt`.
-- `reels/quant.mjs`: the scenes. `core/quant.mjs`: everything the series shares (opening banner, header, captions, coloured numbers, answer box, ending).
-- `voices` role `calm` is the narrator: the same voice as `rp`, slower and with longer pauses.
-- Render: `core/make.py QQ204,QQ440 --force`
+### The eleven formats
 
-### Rules for new scripts
-- **The first line is always, word for word: "[Firm] asked this question in a real interview."** Nothing before it. The story starts straight after. Never say "like this" anywhere, in the hook or the ending.
-- **No countdown, no long thinking gap.** Say "Pause the video and try it yourself" and carry on after a very short pause (about 0.4 s). Word it differently in each reel: "Pause it here and have a go", "Pause now if you want to try it", "Have a go first. I'll wait."
-- **Show something during the first line.** It runs 4 to 5 seconds, so don't leave the space under the banner empty.
-- Ending: "And that's about it. Now lock in and ... at simplytk.com. Comment SimplyTK for the link." The middle changes, the website and the comment line don't.
-
-### Drawing styles
-The second set (scripts in `reels/quant_2.txt`) has one drawing style per reel. Each style is one file in `reels/styles/`, and `reels/quant2.mjs` says which reel uses which.
-
-| File | Look | Reel |
+| Format | File | Reels |
 |---|---|---|
-| `notebook.mjs` | blue biro in a school notebook | QQ53 |
-| `pixel.mjs` | 8-bit fantasy game | QQ424 |
-| `comic.mjs` | comic book | QQ109 |
-| `terminal.mjs` | green hacker terminal | QQ224 |
-| `papercut.mjs` | cut-out paper | QQ97 |
-| `neon.mjs` | neon signs | QQ392 |
-| `noir.mjs` | black and white detective film, only the gold in colour | QQ411 |
-| `vase.mjs` | Greek vase | QQ19 |
-| `poster.mjs` | Swiss poster, huge type | QQ82 |
-| `clay.mjs` | plasticine stop motion (3D) | QQ41 |
-| `chat.mjs` | group chat, the messages are the captions | QQ196 |
-| `news.mjs` | rolling news | QQ496 |
-| `snow.mjs` | tiny model village (3D) | QQ127 |
-| `crayon.mjs` | child's crayon drawing | QQ423 |
-| `storybook.mjs` | watercolour picture book | QQ13 |
-| `vase3d.mjs` | the first 3D look with the Greek vase filter over it | QQ229 |
+| Normal | `reels/quant3.mjs` | QQ204, QQ440, QQ395, QQ35, QQ254 |
+| Blueprint | `reels/formats/blueprint.mjs` | QQ47, QQ420 |
+| Clay | `reels/formats/clay.mjs` | QQ41, QQ227 |
+| Model village | `reels/formats/village.mjs` | QQ127, QQ156 |
+| Comic | `reels/formats/comic.mjs` | QQ42, QQ228 |
+| Hacker | `reels/formats/hacker.mjs` | QQ96, QQ385 |
+| Paper | `reels/formats/paper.mjs` | QQ218, QQ444 |
+| Noir | `reels/formats/noir.mjs` | QQ201, QQ409 |
+| Greek vase | `reels/formats/vase.mjs` | QQ229, QQ434 |
+| Poster | `reels/formats/poster.mjs` | QQ9, QQ356 |
+| Video call | `reels/formats/call.mjs` | QQ168, QQ368 |
 
-**Which styles to keep making** (ZL, 24 Dec): default 3D (the first five: QQ204, QQ395 and so on count as one style), clay, snow, comic, terminal, papercut, noir, vase, poster, chat, and the 3D versions of the last seven. **Dropped, don't make more:** neon (QQ392), notebook (QQ53), pixel (QQ424), news (QQ496), crayon (QQ423), storybook (QQ13).
+**Dropped, don't make more:** neon (QQ392), notebook (QQ53), pixel (QQ424), news (QQ496), crayon (QQ423), storybook (QQ13), and everything else in 2D. Their files stay in `reels/styles/` only so an old reel can be drawn again.
 
-**Filters** (`core/filters.mjs`) go over a finished 3D frame, under the captions. Add `post: vase(clay)` to a 3D reel to get the vase look: black, orange clay and cream, ink round every shape, cracks. It works from brightness, so pick set colours by how light they are: near white = cream, mid grey = clay, near black = black.
+### How every one runs
 
-`core/flat.mjs` is what they share: hand-drawn lines, paper and grain, seven kinds of caption, the moving view, and the SimplyTK ending in each reel's own colours. `k.L(5, 'coin')` is the moment "coin" is said in line 5, so drawings follow the voice even after a line is recorded again.
-The pauses (`gaps`) are read by `node core/render.mjs meta`. Run that before `core/voice.py build` if you change them; `make.py` does it for you.
+1. The firm's sign fills the first second, then lifts away.
+2. The facts. Each number appears when it is said, both in the scene and as a small plate, and **stays**.
+3. The question, big. Only the last bit, the thing being asked ("What's the fewest flips that's sure to open it?"), not the whole problem again.
+4. The pause line, with two bars on the question. Then the question shrinks and stays at the top until the end card.
+5. The working. A panel under the scene fills up one line at a time, and nothing in it is ever taken away.
+6. The answer in a box, then the ending with three real site features that suit the problem.
+
+`core/lesson.mjs` does all of that, and `core/skins.mjs` holds the plates, fonts, colours and captions of each format. A reel only says what is in the scene and what goes on each line, so a new one is about 30 lines.
+
+### Rules for the scripts
+
+- **The first line is always, word for word: "[Firm] asked this question in a real interview."** Nothing before it. Never say "like this" anywhere.
+- **The question is a line of its own**, straight before the pause line.
+- **The pause line is one of these:** "Pause the video, put your answer in the comments, and follow for more puzzles." or "Pause the video, try it yourself, and follow for more problems." (puzzles and problems can swap). No countdown, no long gap.
+- One idea a line, and say why. Plain English. No joke or prop that doesn't help with the problem.
+- Ending: "And that's about it. Now lock in, and ... at simplytk.com. Comment SimplyTK for the link." The middle changes, the website and the comment line don't.
+
+### Making a new one
+
+1. Write the script in `reels/quant_5.txt` (or the next number) and run `python voices/add_quant.py`. It adds the script and its lines without touching any other reel, and lists what still needs a voice in `voices/todo_quant.txt`. Push, and GitHub records it (see the next section).
+2. Add the answer to `reels/quant_check.py`, worked out by brute force or simulation. The sheet's own answers are not always right. `python reels/quant_check.py` runs all of them.
+3. Add the reel to its format's file with `lesson({...})`:
+   - `n` lines, `ask` = the line with the question, `feats` = the three features, `cy` = where the middle of the scene sits on screen during the facts, the question and the working, `y0` = top of the panel.
+   - `facts: [['3@10', 'row on', '10 min', 'b']]`: when, label, value, colour.
+   - `work: [['9@away', '{b|10 min} away', '9@back', ' + {n|10 min} back']]`: one row, its parts appearing as they are said. `{r: ['9@5', '5']}` at the end puts something on the right, `{b: '✗'}` changes the number in front.
+   - `answer: ['12@3', '3 km an hour']`.
+   - `set(s)` builds the scene and returns what moves. `draw(k)` draws lines, lengths and labels on it: `k.dim`, `k.tag`, `k.line`, `k.path`, `k.arrow`, `k.cross`, `k.disc`. They take points in the scene, so they stay attached to it.
+   - `'9@away'` is the moment "away" is said in line 9; `'9@10#2'` is the second "10". Drawings follow the voice even after a line is recorded again.
+4. `node core/render.mjs meta`, then `core/voice.py build QQ254`, then stills of every line, then `core/precheck.py QQ254`.
+5. Add the number to `queue.txt`. `QQ254#2` draws it again after a fix.
+
+`node core/render.mjs meta` also has to run whenever the pauses (`gaps`) change; `make.py` does it for you.
+
+**Filters** (`core/filters.mjs`) go over the finished 3D frame, under the text, so numbers and labels are always sharp. Comic, hacker, paper, noir, vase and poster each have one. The vase, noir and hacker filters work from brightness, so pick scene colours by how light they are (vase: near white = cream, mid grey = clay, near black = black; hacker: orange and red come out amber, everything else green).
+
+Voices: `calm` is the usual narrator (the same voice as `rp`, slower and with longer pauses).
 
 ## Recording voices without a laptop
 
