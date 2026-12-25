@@ -224,6 +224,8 @@ Slower reels that solve one interview question. The number is the problem's row 
 
 **Look (ZL, 25 Dec):** he likes a proper place with the firm's sign built into it (the sail on QQ440, the sign over the bridge on QQ395) more than plain blocks on a plain colour. QQ9 starts as a flat 2D poster and the camera swings round to show it is 3D: that is `orbit()` in `core/lesson.mjs`.
 
+To check a finished video, `python core/look.py finished/QQ35-*.mp4` prints its length, loudness and last lines and makes a sheet of pictures. `--loop` measures the join of a looping reel.
+
 For the quip, `guest(s, who, {...})` brings a person in front of the camera from any side, whatever angle the scene is seen from. `mouth(s, who, t)` opens the mouth of anything that isn't a person (the snowman in QQ127, the pigeon in QQ228). If the speaker is already in the scene, move the camera to them instead (QQ254, QQ440, QQ395).
 
 `core/lesson.mjs` does all of that, and `core/skins.mjs` holds the plates, fonts, colours and captions of each format. A reel only says what is in the scene and what goes on each line, so a new one is about 30 lines.
