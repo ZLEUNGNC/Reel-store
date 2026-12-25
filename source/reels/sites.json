@@ -240,5 +240,35 @@
 },
 "307": {
 "scr": "hire"
+},
+"308": {
+"scr": "hire"
+},
+"309": {
+"scr": "market"
+},
+"310": {
+"scr": "daily, streak@minutes"
+},
+"311": {
+"scr": "hire"
+},
+"312": {
+"scr": "prob"
+},
+"313": {
+"scr": "hire"
+},
+"314": {
+"scr": "hire"
+},
+"315": {
+"scr": "track, cv@rates"
+},
+"316": {
+"scr": "firms"
+},
+"317": {
+"scr": "deck"
 }
 }
