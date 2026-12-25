@@ -1,0 +1,153 @@
+# QQ254 | lifejacket-254 | DRW | Lifejacket #254
+voices n=calm
+n: {D R W|DRW} asked this question in a real interview.
+n: You're rowing up a river. As you go under a bridge, your lifejacket falls in the water.
+n: You don't notice for {ten|10} minutes. Then you turn round, and row back just as hard.
+n: You catch it {one|1} kilometre downstream of the bridge.
+n: How fast is the river flowing?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: It feels like you need to know how fast you row. You don't.
+n: Forget the land, and think about the water. The river carries you and the lifejacket along by exactly the same amount.
+n: So it's the same as rowing on a still lake. You row away for {ten|10} minutes, so it takes {ten|10} minutes to get back.
+n: That's {twenty|20} minutes. And in that time, the river has carried the jacket {one|1} kilometre.
+n: {One|1} kilometre in {twenty|20} minutes is {three|3} kilometres in an hour.
+n: So the answer is {three|3} kilometres an hour.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ420 | round-the-corner-420 | SIG | Round the corner #420
+voices n=calm
+n: {S I G|SIG} asked this question in a real interview.
+n: Two corridors meet at a corner. Each one is {one|1} metre wide.
+n: You have to get a long, thin sofa round it, flat on the floor.
+n: What's the longest sofa that fits?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: As it turns, both ends slide along the outside walls. The thing that stops it is the inside corner.
+n: So find the tightest moment. That's exactly half way round, at {forty five|45} degrees.
+n: Now look at one half of the sofa. It goes from corner to corner of a {one|1} metre square.
+n: That distance is the square root of {two|2}. It's about {one point four one|1.41} metres.
+n: The other half is exactly the same. Add them up, and you get {two point eight three|2.83}.
+n: So the longest sofa is {two point eight three|2.83} metres.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ227 | chocolate-bar-227 | MORGAN STANLEY | Chocolate bar #227
+voices n=liz
+n: Morgan Stanley asked this question in a real interview.
+n: Here's a chocolate bar. It's {six|6} squares by {eight|8}, so that's {forty eight|48} squares.
+n: You pick up one piece, and snap it along a line. Then you pick up any piece, and snap again.
+n: What's the fewest snaps to split it into single squares?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Don't look for a clever order. Just count the pieces.
+n: At the start, you have {one|1} piece. After {one|1} snap, you have {two|2}. After {two|2} snaps, you have {three|3}.
+n: Every snap turns one piece into two. So every snap adds exactly {one|1}.
+n: You start with {one|1} piece, and you need to end up with {forty eight|48}.
+n: So you have to add {forty seven|47}. That's {forty seven|47} snaps, whatever order you do them in.
+n: And that's about it. Now lock in, and warm up at simplytk.com. Comment SimplyTK for the link.
+# QQ156 | hourly-trains-156 | BCG | Hourly trains #156
+voices n=priya
+n: {B C G|BCG} asked this question in a real interview.
+n: Two towns are joined by a railway. A train leaves each town every hour, on the hour.
+n: Every trip takes exactly {five|5} hours.
+n: You get on a train at {twelve|12} o'clock. Only count the trains you pass out on the track, not the ones in the stations.
+n: How many trains do you pass?
+n: Pause the video, try it yourself, and follow for more problems.
+n: You might say {five|5}, one for each hour. But some trains are already on the track before you leave.
+n: The trains that left the other town at {eight|8}, {nine|9}, {ten|10} and {eleven|11} are all still coming towards you. That's {four|4}.
+n: You arrive at {five|5} o'clock. So you also meet the ones that leave at {twelve|12}, {one|1}, {two|2}, {three|3} and {four|4}. That's {five|5} more.
+n: {Four|4} plus {five|5}. So you pass {nine|9} trains.
+n: And that's about it. Now lock in, and practise a few more at simplytk.com. Comment SimplyTK for the link.
+# QQ228 | pigeon-run-228 | IMC TRADING | Pigeon run #228
+voices n=calm
+n: {I M C|IMC} asked this question in a real interview.
+n: Two trains are {a hundred|100} kilometres apart, heading straight for each other.
+n: Each train goes at {fifty|50} kilometres an hour.
+n: A pigeon flies from one train to the other, turns round, and flies back again. It keeps going until the trains meet.
+n: The pigeon goes at {seventy five|75} kilometres an hour.
+n: How far does the pigeon fly?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: You could add up every trip it makes. But there are endless trips, and each one is shorter than the last.
+n: So stop watching the pigeon. Watch the trains.
+n: Together, they close the gap by {a hundred|100} kilometres every hour. So they meet after exactly {one|1} hour.
+n: And the pigeon is flying for that whole hour, at {seventy five|75} kilometres an hour.
+n: So it flies {seventy five|75} kilometres.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ385 | ten-alarms-385 | HUDSON RIVER TRADING | Ten alarms #385
+voices n=calm
+n: Hudson River Trading asked this question in a real interview.
+n: There are {ten|10} switches in the basement, and {ten|10} alarms upstairs. Each switch controls one alarm.
+n: You can turn on as many switches as you like. But to see the alarms, you have to walk upstairs.
+n: What's the fewest trips to match them all up?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Testing one switch each trip is slow. You want every trip to tell you something about all {ten|10} of them.
+n: On one trip, an alarm is either on or off. So {one|1} trip can split them into {two|2} groups.
+n: Every extra trip doubles that. {Two|2} trips make {four|4} groups. {Three|3} trips make {eight|8}. That isn't enough for {ten|10}.
+n: {Four|4} trips make {sixteen|16}. So give every switch its own pattern of ons and offs.
+n: On each trip, write down which alarms are on. Then match each alarm's pattern to its switch.
+n: So the answer is {four|4} trips.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ444 | spider-and-fly-444 | G-RESEARCH | Spider and fly #444
+voices n=calm
+n: {G Research|G-Research} asked this question in a real interview.
+n: Here's a room. It's {thirty|30} metres long, {twelve|12} metres wide, and {twelve|12} metres high.
+n: There's a spider in the middle of one end wall, {one|1} metre below the ceiling.
+n: And there's a fly in the middle of the other end wall, {one|1} metre above the floor.
+n: What's the shortest way for the spider to walk there?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: The obvious way is up, along the ceiling, and down the far wall. That's {one|1}, plus {thirty|30}, plus {eleven|11}. {Forty two|42} metres.
+n: To find something shorter, unfold the room, as if it's a cardboard box.
+n: When it's flat, the shortest way is a straight line. And you can choose how to unfold it.
+n: The best way crosses five of the six sides. It's {thirty two|32} metres along, and {twenty four|24} metres up.
+n: Now use Pythagoras. The straight line is {forty|40} metres.
+n: So the answer is {forty|40}.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ409 | five-partners-409 | UBS | Five partners #409
+voices n=deep
+n: {U B S|UBS} asked this question in a real interview.
+n: Five partners share a safe. And none of them trust each other.
+n: Any {three|3} of them together should be able to open it. But never just {two|2}.
+n: So they put padlocks on it, and share out copies of the keys.
+n: What's the fewest padlocks they need?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Pick any two partners. There has to be a padlock that neither of them can open.
+n: But if anyone else joins them, it has to open. So the other {three|3} all get that key.
+n: Two pairs can't share the same padlock, or it would keep out {three|3} people.
+n: So every pair needs its own. And with {five|5} people, there are {ten|10} different pairs.
+n: The answer is {ten|10} padlocks. Each partner carries {six|6} keys.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ434 | last-one-standing-434 | NOMURA | Last one standing #434
+voices n=calm
+n: Nomura asked this question in a real interview.
+n: {Forty one|41} people stand in a circle, numbered {one|1} to {forty one|41}.
+n: {One|1} stays in, {two|2} goes out. {Three|3} stays in, {four|4} goes out. It keeps going round, until one person is left.
+n: Where do you stand to be the last one?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Try a small circle first. With {eight|8} people, one trip round takes out exactly half. So it's number {one|1}'s turn again.
+n: Then there are {four|4}, then {two|2}, and number {one|1} wins. That works for any number you get by doubling. Like {sixteen|16}, or {thirty two|32}.
+n: So in the big circle, wait until {thirty two|32} people are left. Whoever's turn it is then will win.
+n: To get from {forty one|41} down to {thirty two|32}, {nine|9} people have to go out.
+n: One stays, one goes. So that uses up the first {eighteen|18} people.
+n: The next turn is number {nineteen|19}. So stand at number {nineteen|19}.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ356 | one-cut-356 | GOOGLE | One cut #356
+voices n=calm
+n: Google asked this question in a real interview.
+n: Here are two cakes. They're both rectangles, but they're different sizes, and one is at an angle.
+n: You only get one straight cut. It has to split both cakes exactly in half.
+n: Where do you cut?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Start with one cake. Any straight cut through the middle splits it in half.
+n: That's because a rectangle looks the same if you turn it half way round. So the two pieces just swap places.
+n: The angle doesn't matter. The cut only has to go through the middle.
+n: So for two cakes, you need one line that goes through both middles.
+n: And there's exactly one line through any two points. So that's your cut.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ368 | nine-minutes-368 | BANK OF AMERICA | Nine minutes #368
+voices m=priya s=sam l=frgirl
+m: Bank of America asked this question in a real interview.
+m: You've got two hourglasses. One runs for {four|4} minutes. The other one runs for {seven|7}.
+s: There's no clock, and you can't guess.
+m: How do you time exactly {nine|9} minutes?
+m: Pause the video, put your answer in the comments, and follow for more puzzles.
+l: Start them both together. At {four|4} minutes, the small one runs out. Turn it over.
+l: At {seven|7} minutes, the big one runs out. Turn that one over too.
+s: At {eight|8} minutes, the small one runs out again.
+l: So the big one has been running for exactly {one|1} minute. That means there's {one|1} minute of sand at the bottom.
+l: Turn it over again, and that sand runs out at {nine|9} minutes.
+m: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

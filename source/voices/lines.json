@@ -22608,5 +22608,555 @@
 "file": "sam_223b098edd3f",
 "voice": "802e3bc2b27e49c2995d23ef70e6ac89",
 "text": "Thirty plus fifteen. That's forty five minutes."
+},
+{
+"file": "rp_3411670aa9de",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "D R W asked this question in a real interview."
+},
+{
+"file": "rp_44369c8fe80f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You're rowing up a river. As you go under a bridge, your lifejacket falls in the water."
+},
+{
+"file": "rp_9f408e016fc9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You don't notice for ten minutes. Then you turn round, and row back just as hard."
+},
+{
+"file": "rp_6e8660c2f5e7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You catch it one kilometre downstream of the bridge."
+},
+{
+"file": "rp_2a5a4ed2e648",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How fast is the river flowing?"
+},
+{
+"file": "rp_59bb4dd62b79",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It feels like you need to know how fast you row. You don't."
+},
+{
+"file": "rp_fb384874d124",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Forget the land, and think about the water. The river carries you and the lifejacket along by exactly the same amount."
+},
+{
+"file": "rp_93ca7c3ba734",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So it's the same as rowing on a still lake. You row away for ten minutes, so it takes ten minutes to get back."
+},
+{
+"file": "rp_3ee3c56021ae",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That's twenty minutes. And in that time, the river has carried the jacket one kilometre."
+},
+{
+"file": "rp_b346d8b56fe8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "One kilometre in twenty minutes is three kilometres in an hour."
+},
+{
+"file": "rp_a992831ab189",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is three kilometres an hour."
+},
+{
+"file": "rp_130d7d409314",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "S I G asked this question in a real interview."
+},
+{
+"file": "rp_116789f8569e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Two corridors meet at a corner. Each one is one metre wide."
+},
+{
+"file": "rp_71b67d6aa461",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You have to get a long, thin sofa round it, flat on the floor."
+},
+{
+"file": "rp_c2082af11c7e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the longest sofa that fits?"
+},
+{
+"file": "rp_63f9430c776f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "As it turns, both ends slide along the outside walls. The thing that stops it is the inside corner."
+},
+{
+"file": "rp_7ca5b83145d8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So find the tightest moment. That's exactly half way round, at forty five degrees."
+},
+{
+"file": "rp_5ea4db16948c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now look at one half of the sofa. It goes from corner to corner of a one metre square."
+},
+{
+"file": "rp_164102cdad8d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That distance is the square root of two. It's about one point four one metres."
+},
+{
+"file": "rp_6ba7deef8edc",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The other half is exactly the same. Add them up, and you get two point eight three."
+},
+{
+"file": "rp_c7a388e73fb2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the longest sofa is two point eight three metres."
+},
+{
+"file": "liz_06e7c7205712",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Morgan Stanley asked this question in a real interview."
+},
+{
+"file": "liz_0ffaa8576cba",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Here's a chocolate bar. It's six squares by eight, so that's forty eight squares."
+},
+{
+"file": "liz_f1e27d0ed191",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "You pick up one piece, and snap it along a line. Then you pick up any piece, and snap again."
+},
+{
+"file": "liz_420f475e1aa7",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "What's the fewest snaps to split it into single squares?"
+},
+{
+"file": "liz_97912c4ad543",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Pause the video, put your answer in the comments, and follow for more problems."
+},
+{
+"file": "liz_6b58b6bb2dd5",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Don't look for a clever order. Just count the pieces."
+},
+{
+"file": "liz_5810a051dda6",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "At the start, you have one piece. After one snap, you have two. After two snaps, you have three."
+},
+{
+"file": "liz_855deb110689",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Every snap turns one piece into two. So every snap adds exactly one."
+},
+{
+"file": "liz_27b36fa9d65e",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "You start with one piece, and you need to end up with forty eight."
+},
+{
+"file": "liz_7c50c8dd3c33",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "So you have to add forty seven. That's forty seven snaps, whatever order you do them in."
+},
+{
+"file": "priya_2d8a4346b7ae",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "B C G asked this question in a real interview."
+},
+{
+"file": "priya_8a2ae9a43d32",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Two towns are joined by a railway. A train leaves each town every hour, on the hour."
+},
+{
+"file": "priya_94e17967507d",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Every trip takes exactly five hours."
+},
+{
+"file": "priya_05417ffa6f81",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "You get on a train at twelve o'clock. Only count the trains you pass out on the track, not the ones in the stations."
+},
+{
+"file": "priya_7d61dbe5710f",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "How many trains do you pass?"
+},
+{
+"file": "priya_e02f7b93e0f4",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "You might say five, one for each hour. But some trains are already on the track before you leave."
+},
+{
+"file": "priya_d5943284fbad",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "The trains that left the other town at eight, nine, ten and eleven are all still coming towards you. That's four."
+},
+{
+"file": "priya_e7d6f0aa922f",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "You arrive at five o'clock. So you also meet the ones that leave at twelve, one, two, three and four. That's five more."
+},
+{
+"file": "priya_cd31f099706c",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Four plus five. So you pass nine trains."
+},
+{
+"file": "rp_e3d329eee2a0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "I M C asked this question in a real interview."
+},
+{
+"file": "rp_148cabaa7e30",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Two trains are a hundred kilometres apart, heading straight for each other."
+},
+{
+"file": "rp_3fd9311a0ccf",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Each train goes at fifty kilometres an hour."
+},
+{
+"file": "rp_1b015b0e56d3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A pigeon flies from one train to the other, turns round, and flies back again. It keeps going until the trains meet."
+},
+{
+"file": "rp_a6aec1044a3c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The pigeon goes at seventy five kilometres an hour."
+},
+{
+"file": "rp_f5b224e7da8a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How far does the pigeon fly?"
+},
+{
+"file": "rp_3a4df5932983",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You could add up every trip it makes. But there are endless trips, and each one is shorter than the last."
+},
+{
+"file": "rp_af33128adf6f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So stop watching the pigeon. Watch the trains."
+},
+{
+"file": "rp_3d2d729a6a5c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Together, they close the gap by a hundred kilometres every hour. So they meet after exactly one hour."
+},
+{
+"file": "rp_011623f3bd9f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And the pigeon is flying for that whole hour, at seventy five kilometres an hour."
+},
+{
+"file": "rp_011d8669c38f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So it flies seventy five kilometres."
+},
+{
+"file": "rp_18703a5abcf3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Hudson River Trading asked this question in a real interview."
+},
+{
+"file": "rp_0a2fc3aa853f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are ten switches in the basement, and ten alarms upstairs. Each switch controls one alarm."
+},
+{
+"file": "rp_b6491d8ba117",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You can turn on as many switches as you like. But to see the alarms, you have to walk upstairs."
+},
+{
+"file": "rp_6107ca8a5fa1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the fewest trips to match them all up?"
+},
+{
+"file": "rp_67a462ddcab9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Testing one switch each trip is slow. You want every trip to tell you something about all ten of them."
+},
+{
+"file": "rp_ede3dec6b3ea",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "On one trip, an alarm is either on or off. So one trip can split them into two groups."
+},
+{
+"file": "rp_de64c41b7336",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every extra trip doubles that. Two trips make four groups. Three trips make eight. That isn't enough for ten."
+},
+{
+"file": "rp_181dfdcd0fc9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Four trips make sixteen. So give every switch its own pattern of ons and offs."
+},
+{
+"file": "rp_c2728f8c3835",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "On each trip, write down which alarms are on. Then match each alarm's pattern to its switch."
+},
+{
+"file": "rp_4794797d8b9b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is four trips."
+},
+{
+"file": "rp_827e39b0d613",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "G Research asked this question in a real interview."
+},
+{
+"file": "rp_23fdfecc0bd7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Here's a room. It's thirty metres long, twelve metres wide, and twelve metres high."
+},
+{
+"file": "rp_e9e08d31fe9e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There's a spider in the middle of one end wall, one metre below the ceiling."
+},
+{
+"file": "rp_b1c1d3f43fbf",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And there's a fly in the middle of the other end wall, one metre above the floor."
+},
+{
+"file": "rp_08efdb647e4d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the shortest way for the spider to walk there?"
+},
+{
+"file": "rp_bd8cfe4ce983",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The obvious way is up, along the ceiling, and down the far wall. That's one, plus thirty, plus eleven. Forty two metres."
+},
+{
+"file": "rp_cb44ccf47efa",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "To find something shorter, unfold the room, as if it's a cardboard box."
+},
+{
+"file": "rp_e2fd62f2b125",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "When it's flat, the shortest way is a straight line. And you can choose how to unfold it."
+},
+{
+"file": "rp_d3b02a9ac8d3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The best way crosses five of the six sides. It's thirty two metres along, and twenty four metres up."
+},
+{
+"file": "rp_586966d431e6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now use Pythagoras. The straight line is forty metres."
+},
+{
+"file": "rp_761ced800718",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is forty."
+},
+{
+"file": "deep_59c06704712d",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "U B S asked this question in a real interview."
+},
+{
+"file": "deep_331a8982b0c2",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Five partners share a safe. And none of them trust each other."
+},
+{
+"file": "deep_d1fb266de818",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Any three of them together should be able to open it. But never just two."
+},
+{
+"file": "deep_8aab924040d9",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "So they put padlocks on it, and share out copies of the keys."
+},
+{
+"file": "deep_378827651f55",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "What's the fewest padlocks they need?"
+},
+{
+"file": "deep_58fddbb6b7a6",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Pause the video, put your answer in the comments, and follow for more problems."
+},
+{
+"file": "deep_98d8b3e93a4f",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Pick any two partners. There has to be a padlock that neither of them can open."
+},
+{
+"file": "deep_3a7dbadf371c",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "But if anyone else joins them, it has to open. So the other three all get that key."
+},
+{
+"file": "deep_2d875a9cb4ca",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Two pairs can't share the same padlock, or it would keep out three people."
+},
+{
+"file": "deep_f5a5ddc87a19",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "So every pair needs its own. And with five people, there are ten different pairs."
+},
+{
+"file": "deep_d2efcaf09027",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "The answer is ten padlocks. Each partner carries six keys."
+},
+{
+"file": "rp_69e582b3b015",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Nomura asked this question in a real interview."
+},
+{
+"file": "rp_9cae3e635520",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Forty one people stand in a circle, numbered one to forty one."
+},
+{
+"file": "rp_52dff714ecef",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "One stays in, two goes out. Three stays in, four goes out. It keeps going round, until one person is left."
+},
+{
+"file": "rp_520bee830026",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Where do you stand to be the last one?"
+},
+{
+"file": "rp_127ad1d2ea95",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Try a small circle first. With eight people, one trip round takes out exactly half. So it's number one's turn again."
+},
+{
+"file": "rp_c8b97c2c4560",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then there are four, then two, and number one wins. That works for any number you get by doubling. Like sixteen, or thirty two."
+},
+{
+"file": "rp_fa79ed3a535d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So in the big circle, wait until thirty two people are left. Whoever's turn it is then will win."
+},
+{
+"file": "rp_0c64bb373ac7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "To get from forty one down to thirty two, nine people have to go out."
+},
+{
+"file": "rp_f87d19663d27",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "One stays, one goes. So that uses up the first eighteen people."
+},
+{
+"file": "rp_7a3f72c98409",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The next turn is number nineteen. So stand at number nineteen."
+},
+{
+"file": "rp_555bd5fe45de",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Here are two cakes. They're both rectangles, but they're different sizes, and one is at an angle."
+},
+{
+"file": "rp_245e058e29fd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You only get one straight cut. It has to split both cakes exactly in half."
+},
+{
+"file": "rp_ff576bb118d6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Where do you cut?"
+},
+{
+"file": "rp_a35583d31216",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Start with one cake. Any straight cut through the middle splits it in half."
+},
+{
+"file": "rp_114c9b955175",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That's because a rectangle looks the same if you turn it half way round. So the two pieces just swap places."
+},
+{
+"file": "rp_ab5b8df8c8d0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The angle doesn't matter. The cut only has to go through the middle."
+},
+{
+"file": "rp_b85ab44a097f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So for two cakes, you need one line that goes through both middles."
+},
+{
+"file": "rp_dc3f2a283e71",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And there's exactly one line through any two points. So that's your cut."
+},
+{
+"file": "priya_71cdbacfb856",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Bank of America asked this question in a real interview."
+},
+{
+"file": "priya_32710f66f17f",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "You've got two hourglasses. One runs for four minutes. The other one runs for seven."
+},
+{
+"file": "sam_14a9c20bc9ca",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "There's no clock, and you can't guess."
+},
+{
+"file": "priya_a59711dfe33d",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "How do you time exactly nine minutes?"
+},
+{
+"file": "frgirl_83c8c95ed403",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "Start them both together. At four minutes, the small one runs out. Turn it over."
+},
+{
+"file": "frgirl_5bd18d9d56f3",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "At seven minutes, the big one runs out. Turn that one over too."
+},
+{
+"file": "sam_6e3cf5682576",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "At eight minutes, the small one runs out again."
+},
+{
+"file": "frgirl_c76c007c5d31",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "So the big one has been running for exactly one minute. That means there's one minute of sand at the bottom."
+},
+{
+"file": "frgirl_add8278d172c",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "Turn it over again, and that sand runs out at nine minutes."
 }
 ]

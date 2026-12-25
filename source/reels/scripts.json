@@ -31163,6 +31163,1046 @@
 ]
 },
 {
+"id": "QQ254",
+"slug": "lifejacket-254",
+"firm": "DRW",
+"title": "Lifejacket #254",
+"voices": {
+"n": "calm"
+},
+"lines": [
+{
+"who": "n",
+"text": "{D R W|DRW} asked this question in a real interview.",
+"files": [
+"rp_3411670aa9de"
+]
+},
+{
+"who": "n",
+"text": "You're rowing up a river. As you go under a bridge, your lifejacket falls in the water.",
+"files": [
+"rp_44369c8fe80f"
+]
+},
+{
+"who": "n",
+"text": "You don't notice for {ten|10} minutes. Then you turn round, and row back just as hard.",
+"files": [
+"rp_9f408e016fc9"
+]
+},
+{
+"who": "n",
+"text": "You catch it {one|1} kilometre downstream of the bridge.",
+"files": [
+"rp_6e8660c2f5e7"
+]
+},
+{
+"who": "n",
+"text": "How fast is the river flowing?",
+"files": [
+"rp_2a5a4ed2e648"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "It feels like you need to know how fast you row. You don't.",
+"files": [
+"rp_59bb4dd62b79"
+]
+},
+{
+"who": "n",
+"text": "Forget the land, and think about the water. The river carries you and the lifejacket along by exactly the same amount.",
+"files": [
+"rp_fb384874d124"
+]
+},
+{
+"who": "n",
+"text": "So it's the same as rowing on a still lake. You row away for {ten|10} minutes, so it takes {ten|10} minutes to get back.",
+"files": [
+"rp_93ca7c3ba734"
+]
+},
+{
+"who": "n",
+"text": "That's {twenty|20} minutes. And in that time, the river has carried the jacket {one|1} kilometre.",
+"files": [
+"rp_3ee3c56021ae"
+]
+},
+{
+"who": "n",
+"text": "{One|1} kilometre in {twenty|20} minutes is {three|3} kilometres in an hour.",
+"files": [
+"rp_b346d8b56fe8"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {three|3} kilometres an hour.",
+"files": [
+"rp_a992831ab189"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ420",
+"slug": "round-the-corner-420",
+"firm": "SIG",
+"title": "Round the corner #420",
+"voices": {
+"n": "calm"
+},
+"lines": [
+{
+"who": "n",
+"text": "{S I G|SIG} asked this question in a real interview.",
+"files": [
+"rp_130d7d409314"
+]
+},
+{
+"who": "n",
+"text": "Two corridors meet at a corner. Each one is {one|1} metre wide.",
+"files": [
+"rp_116789f8569e"
+]
+},
+{
+"who": "n",
+"text": "You have to get a long, thin sofa round it, flat on the floor.",
+"files": [
+"rp_71b67d6aa461"
+]
+},
+{
+"who": "n",
+"text": "What's the longest sofa that fits?",
+"files": [
+"rp_c2082af11c7e"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"rp_2dc5223adaf7"
+]
+},
+{
+"who": "n",
+"text": "As it turns, both ends slide along the outside walls. The thing that stops it is the inside corner.",
+"files": [
+"rp_63f9430c776f"
+]
+},
+{
+"who": "n",
+"text": "So find the tightest moment. That's exactly half way round, at {forty five|45} degrees.",
+"files": [
+"rp_7ca5b83145d8"
+]
+},
+{
+"who": "n",
+"text": "Now look at one half of the sofa. It goes from corner to corner of a {one|1} metre square.",
+"files": [
+"rp_5ea4db16948c"
+]
+},
+{
+"who": "n",
+"text": "That distance is the square root of {two|2}. It's about {one point four one|1.41} metres.",
+"files": [
+"rp_164102cdad8d"
+]
+},
+{
+"who": "n",
+"text": "The other half is exactly the same. Add them up, and you get {two point eight three|2.83}.",
+"files": [
+"rp_6ba7deef8edc"
+]
+},
+{
+"who": "n",
+"text": "So the longest sofa is {two point eight three|2.83} metres.",
+"files": [
+"rp_c7a388e73fb2"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ227",
+"slug": "chocolate-bar-227",
+"firm": "MORGAN STANLEY",
+"title": "Chocolate bar #227",
+"voices": {
+"n": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "Morgan Stanley asked this question in a real interview.",
+"files": [
+"liz_06e7c7205712"
+]
+},
+{
+"who": "n",
+"text": "Here's a chocolate bar. It's {six|6} squares by {eight|8}, so that's {forty eight|48} squares.",
+"files": [
+"liz_0ffaa8576cba"
+]
+},
+{
+"who": "n",
+"text": "You pick up one piece, and snap it along a line. Then you pick up any piece, and snap again.",
+"files": [
+"liz_f1e27d0ed191"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest snaps to split it into single squares?",
+"files": [
+"liz_420f475e1aa7"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"liz_97912c4ad543"
+]
+},
+{
+"who": "n",
+"text": "Don't look for a clever order. Just count the pieces.",
+"files": [
+"liz_6b58b6bb2dd5"
+]
+},
+{
+"who": "n",
+"text": "At the start, you have {one|1} piece. After {one|1} snap, you have {two|2}. After {two|2} snaps, you have {three|3}.",
+"files": [
+"liz_5810a051dda6"
+]
+},
+{
+"who": "n",
+"text": "Every snap turns one piece into two. So every snap adds exactly {one|1}.",
+"files": [
+"liz_855deb110689"
+]
+},
+{
+"who": "n",
+"text": "You start with {one|1} piece, and you need to end up with {forty eight|48}.",
+"files": [
+"liz_27b36fa9d65e"
+]
+},
+{
+"who": "n",
+"text": "So you have to add {forty seven|47}. That's {forty seven|47} snaps, whatever order you do them in.",
+"files": [
+"liz_7c50c8dd3c33"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and warm up at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"liz_fdfe3b940b26"
+]
+}
+]
+},
+{
+"id": "QQ156",
+"slug": "hourly-trains-156",
+"firm": "BCG",
+"title": "Hourly trains #156",
+"voices": {
+"n": "priya"
+},
+"lines": [
+{
+"who": "n",
+"text": "{B C G|BCG} asked this question in a real interview.",
+"files": [
+"priya_2d8a4346b7ae"
+]
+},
+{
+"who": "n",
+"text": "Two towns are joined by a railway. A train leaves each town every hour, on the hour.",
+"files": [
+"priya_8a2ae9a43d32"
+]
+},
+{
+"who": "n",
+"text": "Every trip takes exactly {five|5} hours.",
+"files": [
+"priya_94e17967507d"
+]
+},
+{
+"who": "n",
+"text": "You get on a train at {twelve|12} o'clock. Only count the trains you pass out on the track, not the ones in the stations.",
+"files": [
+"priya_05417ffa6f81"
+]
+},
+{
+"who": "n",
+"text": "How many trains do you pass?",
+"files": [
+"priya_7d61dbe5710f"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"priya_d3ff904f68ad"
+]
+},
+{
+"who": "n",
+"text": "You might say {five|5}, one for each hour. But some trains are already on the track before you leave.",
+"files": [
+"priya_e02f7b93e0f4"
+]
+},
+{
+"who": "n",
+"text": "The trains that left the other town at {eight|8}, {nine|9}, {ten|10} and {eleven|11} are all still coming towards you. That's {four|4}.",
+"files": [
+"priya_d5943284fbad"
+]
+},
+{
+"who": "n",
+"text": "You arrive at {five|5} o'clock. So you also meet the ones that leave at {twelve|12}, {one|1}, {two|2}, {three|3} and {four|4}. That's {five|5} more.",
+"files": [
+"priya_e7d6f0aa922f"
+]
+},
+{
+"who": "n",
+"text": "{Four|4} plus {five|5}. So you pass {nine|9} trains.",
+"files": [
+"priya_cd31f099706c"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise a few more at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"priya_4fb50410da8f"
+]
+}
+]
+},
+{
+"id": "QQ228",
+"slug": "pigeon-run-228",
+"firm": "IMC TRADING",
+"title": "Pigeon run #228",
+"voices": {
+"n": "calm"
+},
+"lines": [
+{
+"who": "n",
+"text": "{I M C|IMC} asked this question in a real interview.",
+"files": [
+"rp_e3d329eee2a0"
+]
+},
+{
+"who": "n",
+"text": "Two trains are {a hundred|100} kilometres apart, heading straight for each other.",
+"files": [
+"rp_148cabaa7e30"
+]
+},
+{
+"who": "n",
+"text": "Each train goes at {fifty|50} kilometres an hour.",
+"files": [
+"rp_3fd9311a0ccf"
+]
+},
+{
+"who": "n",
+"text": "A pigeon flies from one train to the other, turns round, and flies back again. It keeps going until the trains meet.",
+"files": [
+"rp_1b015b0e56d3"
+]
+},
+{
+"who": "n",
+"text": "The pigeon goes at {seventy five|75} kilometres an hour.",
+"files": [
+"rp_a6aec1044a3c"
+]
+},
+{
+"who": "n",
+"text": "How far does the pigeon fly?",
+"files": [
+"rp_f5b224e7da8a"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "You could add up every trip it makes. But there are endless trips, and each one is shorter than the last.",
+"files": [
+"rp_3a4df5932983"
+]
+},
+{
+"who": "n",
+"text": "So stop watching the pigeon. Watch the trains.",
+"files": [
+"rp_af33128adf6f"
+]
+},
+{
+"who": "n",
+"text": "Together, they close the gap by {a hundred|100} kilometres every hour. So they meet after exactly {one|1} hour.",
+"files": [
+"rp_3d2d729a6a5c"
+]
+},
+{
+"who": "n",
+"text": "And the pigeon is flying for that whole hour, at {seventy five|75} kilometres an hour.",
+"files": [
+"rp_011623f3bd9f"
+]
+},
+{
+"who": "n",
+"text": "So it flies {seventy five|75} kilometres.",
+"files": [
+"rp_011d8669c38f"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ385",
+"slug": "ten-alarms-385",
+"firm": "HUDSON RIVER TRADING",
+"title": "Ten alarms #385",
+"voices": {
+"n": "calm"
+},
+"lines": [
+{
+"who": "n",
+"text": "Hudson River Trading asked this question in a real interview.",
+"files": [
+"rp_18703a5abcf3"
+]
+},
+{
+"who": "n",
+"text": "There are {ten|10} switches in the basement, and {ten|10} alarms upstairs. Each switch controls one alarm.",
+"files": [
+"rp_0a2fc3aa853f"
+]
+},
+{
+"who": "n",
+"text": "You can turn on as many switches as you like. But to see the alarms, you have to walk upstairs.",
+"files": [
+"rp_b6491d8ba117"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest trips to match them all up?",
+"files": [
+"rp_6107ca8a5fa1"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"rp_b240a2ac86b4"
+]
+},
+{
+"who": "n",
+"text": "Testing one switch each trip is slow. You want every trip to tell you something about all {ten|10} of them.",
+"files": [
+"rp_67a462ddcab9"
+]
+},
+{
+"who": "n",
+"text": "On one trip, an alarm is either on or off. So {one|1} trip can split them into {two|2} groups.",
+"files": [
+"rp_ede3dec6b3ea"
+]
+},
+{
+"who": "n",
+"text": "Every extra trip doubles that. {Two|2} trips make {four|4} groups. {Three|3} trips make {eight|8}. That isn't enough for {ten|10}.",
+"files": [
+"rp_de64c41b7336"
+]
+},
+{
+"who": "n",
+"text": "{Four|4} trips make {sixteen|16}. So give every switch its own pattern of ons and offs.",
+"files": [
+"rp_181dfdcd0fc9"
+]
+},
+{
+"who": "n",
+"text": "On each trip, write down which alarms are on. Then match each alarm's pattern to its switch.",
+"files": [
+"rp_c2728f8c3835"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {four|4} trips.",
+"files": [
+"rp_4794797d8b9b"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ444",
+"slug": "spider-and-fly-444",
+"firm": "G-RESEARCH",
+"title": "Spider and fly #444",
+"voices": {
+"n": "calm"
+},
+"lines": [
+{
+"who": "n",
+"text": "{G Research|G-Research} asked this question in a real interview.",
+"files": [
+"rp_827e39b0d613"
+]
+},
+{
+"who": "n",
+"text": "Here's a room. It's {thirty|30} metres long, {twelve|12} metres wide, and {twelve|12} metres high.",
+"files": [
+"rp_23fdfecc0bd7"
+]
+},
+{
+"who": "n",
+"text": "There's a spider in the middle of one end wall, {one|1} metre below the ceiling.",
+"files": [
+"rp_e9e08d31fe9e"
+]
+},
+{
+"who": "n",
+"text": "And there's a fly in the middle of the other end wall, {one|1} metre above the floor.",
+"files": [
+"rp_b1c1d3f43fbf"
+]
+},
+{
+"who": "n",
+"text": "What's the shortest way for the spider to walk there?",
+"files": [
+"rp_08efdb647e4d"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"rp_2dc5223adaf7"
+]
+},
+{
+"who": "n",
+"text": "The obvious way is up, along the ceiling, and down the far wall. That's {one|1}, plus {thirty|30}, plus {eleven|11}. {Forty two|42} metres.",
+"files": [
+"rp_bd8cfe4ce983"
+]
+},
+{
+"who": "n",
+"text": "To find something shorter, unfold the room, as if it's a cardboard box.",
+"files": [
+"rp_cb44ccf47efa"
+]
+},
+{
+"who": "n",
+"text": "When it's flat, the shortest way is a straight line. And you can choose how to unfold it.",
+"files": [
+"rp_e2fd62f2b125"
+]
+},
+{
+"who": "n",
+"text": "The best way crosses five of the six sides. It's {thirty two|32} metres along, and {twenty four|24} metres up.",
+"files": [
+"rp_d3b02a9ac8d3"
+]
+},
+{
+"who": "n",
+"text": "Now use Pythagoras. The straight line is {forty|40} metres.",
+"files": [
+"rp_586966d431e6"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {forty|40}.",
+"files": [
+"rp_761ced800718"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ409",
+"slug": "five-partners-409",
+"firm": "UBS",
+"title": "Five partners #409",
+"voices": {
+"n": "deep"
+},
+"lines": [
+{
+"who": "n",
+"text": "{U B S|UBS} asked this question in a real interview.",
+"files": [
+"deep_59c06704712d"
+]
+},
+{
+"who": "n",
+"text": "Five partners share a safe. And none of them trust each other.",
+"files": [
+"deep_331a8982b0c2"
+]
+},
+{
+"who": "n",
+"text": "Any {three|3} of them together should be able to open it. But never just {two|2}.",
+"files": [
+"deep_d1fb266de818"
+]
+},
+{
+"who": "n",
+"text": "So they put padlocks on it, and share out copies of the keys.",
+"files": [
+"deep_8aab924040d9"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest padlocks they need?",
+"files": [
+"deep_378827651f55"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"deep_58fddbb6b7a6"
+]
+},
+{
+"who": "n",
+"text": "Pick any two partners. There has to be a padlock that neither of them can open.",
+"files": [
+"deep_98d8b3e93a4f"
+]
+},
+{
+"who": "n",
+"text": "But if anyone else joins them, it has to open. So the other {three|3} all get that key.",
+"files": [
+"deep_3a7dbadf371c"
+]
+},
+{
+"who": "n",
+"text": "Two pairs can't share the same padlock, or it would keep out {three|3} people.",
+"files": [
+"deep_2d875a9cb4ca"
+]
+},
+{
+"who": "n",
+"text": "So every pair needs its own. And with {five|5} people, there are {ten|10} different pairs.",
+"files": [
+"deep_f5a5ddc87a19"
+]
+},
+{
+"who": "n",
+"text": "The answer is {ten|10} padlocks. Each partner carries {six|6} keys.",
+"files": [
+"deep_d2efcaf09027"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"deep_b025d1afc6d7"
+]
+}
+]
+},
+{
+"id": "QQ434",
+"slug": "last-one-standing-434",
+"firm": "NOMURA",
+"title": "Last one standing #434",
+"voices": {
+"n": "calm"
+},
+"lines": [
+{
+"who": "n",
+"text": "Nomura asked this question in a real interview.",
+"files": [
+"rp_69e582b3b015"
+]
+},
+{
+"who": "n",
+"text": "{Forty one|41} people stand in a circle, numbered {one|1} to {forty one|41}.",
+"files": [
+"rp_9cae3e635520"
+]
+},
+{
+"who": "n",
+"text": "{One|1} stays in, {two|2} goes out. {Three|3} stays in, {four|4} goes out. It keeps going round, until one person is left.",
+"files": [
+"rp_52dff714ecef"
+]
+},
+{
+"who": "n",
+"text": "Where do you stand to be the last one?",
+"files": [
+"rp_520bee830026"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"rp_2dc5223adaf7"
+]
+},
+{
+"who": "n",
+"text": "Try a small circle first. With {eight|8} people, one trip round takes out exactly half. So it's number {one|1}'s turn again.",
+"files": [
+"rp_127ad1d2ea95"
+]
+},
+{
+"who": "n",
+"text": "Then there are {four|4}, then {two|2}, and number {one|1} wins. That works for any number you get by doubling. Like {sixteen|16}, or {thirty two|32}.",
+"files": [
+"rp_c8b97c2c4560"
+]
+},
+{
+"who": "n",
+"text": "So in the big circle, wait until {thirty two|32} people are left. Whoever's turn it is then will win.",
+"files": [
+"rp_fa79ed3a535d"
+]
+},
+{
+"who": "n",
+"text": "To get from {forty one|41} down to {thirty two|32}, {nine|9} people have to go out.",
+"files": [
+"rp_0c64bb373ac7"
+]
+},
+{
+"who": "n",
+"text": "One stays, one goes. So that uses up the first {eighteen|18} people.",
+"files": [
+"rp_f87d19663d27"
+]
+},
+{
+"who": "n",
+"text": "The next turn is number {nineteen|19}. So stand at number {nineteen|19}.",
+"files": [
+"rp_7a3f72c98409"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ356",
+"slug": "one-cut-356",
+"firm": "GOOGLE",
+"title": "One cut #356",
+"voices": {
+"n": "calm"
+},
+"lines": [
+{
+"who": "n",
+"text": "Google asked this question in a real interview.",
+"files": [
+"rp_324e89ff71b0"
+]
+},
+{
+"who": "n",
+"text": "Here are two cakes. They're both rectangles, but they're different sizes, and one is at an angle.",
+"files": [
+"rp_555bd5fe45de"
+]
+},
+{
+"who": "n",
+"text": "You only get one straight cut. It has to split both cakes exactly in half.",
+"files": [
+"rp_245e058e29fd"
+]
+},
+{
+"who": "n",
+"text": "Where do you cut?",
+"files": [
+"rp_ff576bb118d6"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"rp_c5600b347dd7"
+]
+},
+{
+"who": "n",
+"text": "Start with one cake. Any straight cut through the middle splits it in half.",
+"files": [
+"rp_a35583d31216"
+]
+},
+{
+"who": "n",
+"text": "That's because a rectangle looks the same if you turn it half way round. So the two pieces just swap places.",
+"files": [
+"rp_114c9b955175"
+]
+},
+{
+"who": "n",
+"text": "The angle doesn't matter. The cut only has to go through the middle.",
+"files": [
+"rp_ab5b8df8c8d0"
+]
+},
+{
+"who": "n",
+"text": "So for two cakes, you need one line that goes through both middles.",
+"files": [
+"rp_b85ab44a097f"
+]
+},
+{
+"who": "n",
+"text": "And there's exactly one line through any two points. So that's your cut.",
+"files": [
+"rp_dc3f2a283e71"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ368",
+"slug": "nine-minutes-368",
+"firm": "BANK OF AMERICA",
+"title": "Nine minutes #368",
+"voices": {
+"m": "priya",
+"s": "sam",
+"l": "frgirl"
+},
+"lines": [
+{
+"who": "m",
+"text": "Bank of America asked this question in a real interview.",
+"files": [
+"priya_71cdbacfb856"
+]
+},
+{
+"who": "m",
+"text": "You've got two hourglasses. One runs for {four|4} minutes. The other one runs for {seven|7}.",
+"files": [
+"priya_32710f66f17f"
+]
+},
+{
+"who": "s",
+"text": "There's no clock, and you can't guess.",
+"files": [
+"sam_14a9c20bc9ca"
+]
+},
+{
+"who": "m",
+"text": "How do you time exactly {nine|9} minutes?",
+"files": [
+"priya_a59711dfe33d"
+]
+},
+{
+"who": "m",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"priya_330b8d4e72e3"
+]
+},
+{
+"who": "l",
+"text": "Start them both together. At {four|4} minutes, the small one runs out. Turn it over.",
+"files": [
+"frgirl_83c8c95ed403"
+]
+},
+{
+"who": "l",
+"text": "At {seven|7} minutes, the big one runs out. Turn that one over too.",
+"files": [
+"frgirl_5bd18d9d56f3"
+]
+},
+{
+"who": "s",
+"text": "At {eight|8} minutes, the small one runs out again.",
+"files": [
+"sam_6e3cf5682576"
+]
+},
+{
+"who": "l",
+"text": "So the big one has been running for exactly {one|1} minute. That means there's {one|1} minute of sand at the bottom.",
+"files": [
+"frgirl_c76c007c5d31"
+]
+},
+{
+"who": "l",
+"text": "Turn it over again, and that sand runs out at {nine|9} minutes.",
+"files": [
+"frgirl_add8278d172c"
+]
+},
+{
+"who": "m",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"priya_a493138d9adb"
+]
+}
+]
+},
+{
 "id": "301",
 "slug": "twas-the-night-before-christmas",
 "firm": "Goldman Sachs",
