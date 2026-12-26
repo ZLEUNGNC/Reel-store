@@ -1,0 +1,266 @@
+# QQ27 | one-card-left-27 | GOLDMAN SACHS | One card left #27
+voices n=deep d=cock
+n: Goldman Sachs asked this question in a real interview.
+n: {ten|10} cards are on a table. They go from {one|1} to {ten|10}.
+n: Pick any {two|2} of them. Add them together. Then multiply them together, and add that on as well. Write it on a new card, and throw the {two|2} old ones away.
+n: Keep doing that, until there's only {one|1} card left.
+n: What number's on it?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: You'd think it depends on which ones you pick. So let's try it. {two|2} plus {three|3} is {five|5}. Then {two|2} times {three|3} is {six|6}. So the new card says {eleven|11}.
+n: Now add {one|1} to all of them. The {two|2} and the {three|3} turn into a {three|3} and a {four|4}. And the {eleven|11} turns into a {twelve|12}.
+n: {three|3} times {four|4} is {twelve|12}. So really, you're just multiplying. And it doesn't matter what order you do that in.
+n: So the last card, with {one|1} added on, is {two|2} times {three|3} times {four|4}, all the way up to {eleven|11}.
+n: That's {thirty nine million, nine hundred and sixteen thousand, eight hundred|39,916,800}. Now take the {one|1} back off.
+n: So it always says {thirty nine million, nine hundred and sixteen thousand, seven hundred and ninety nine|39,916,799}.
+d: I'm going to need a bigger card.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ46 | splitting-the-necklace-46 | MORGAN STANLEY | Splitting the necklace #46
+voices n=deep t=mafia
+n: Morgan Stanley asked this question in a real interview.
+n: {two|2} thieves have stolen a necklace. It's got {ten|10} red stones and {six|6} blue ones, in any old order.
+n: They want to share it fairly. That's {five|5} reds and {three|3} blues each. But every cut makes it worth less.
+n: What's the fewest cuts that always works?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: The necklace is a loop. So {two|2} cuts gives you {two|2} pieces. Make them both {eight|8} stones long.
+n: Now count the reds in your piece. Say you've got too many. Then the other thief hasn't got enough.
+n: So slide both cuts along by {one|1} stone. You lose a stone at one end, and you gain one at the other. So the reds can only go up by {one|1}, or down by {one|1}, or stay the same.
+n: Do that {eight|8} times, and you're holding the other piece. So you've gone from too many to not enough, {one|1} at a time.
+n: So somewhere on the way, you had exactly {five|5}. And then the other {three|3} have to be blue.
+n: So the answer is {two|2} cuts.
+t: Can't we just sell it?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ94 | one-more-coat-hook-94 | PWC | One more coat hook #94
+voices n=deep g=frman
+n: {P W C|PwC} asked this question in a real interview.
+n: A cloakroom's only got {three|3} hooks. When they're full, the coat that's been up there the longest goes out to the back.
+n: Guests keep asking for their coats, in this order. And if a coat isn't on a hook, somebody has to go and get it.
+n: With {three|3} hooks, that's {nine|9} trips.
+n: How many trips is it with {four|4} hooks?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: It has to be less than {nine|9}, surely. So let's go through it.
+n: The first {four|4} coats all need a trip. Then guests {one|1} and {two|2} come back, and theirs are already up. So that's {four|4} trips so far.
+n: Now it's guest {five|5}. The hooks are full. So coat {one|1} goes out to the back, because it's been up the longest.
+n: And who's next? Guest {one|1}. So you go and get it, and coat {two|2} goes out to the back. And who's next? Guest {two|2}.
+n: That keeps on happening, right to the very end. So it's {six|6} more trips.
+n: So the answer is {ten|10}. The extra hook made it worse.
+g: This isn't even my coat.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ98 | keys-in-the-dark-98 | OLD MISSION | Keys in the dark #98
+voices n=deep k=liz
+n: Old Mission asked this question in a real interview.
+n: It's pitch black. You've got {eight|8} keys on a ring, and they all feel exactly the same.
+n: So you're going to put rubber caps on some of them. But the ring can spin round, and it can get flipped over.
+n: How many caps do you need, to always know which key's which?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Try {one|1} cap. You can find that key. But the ones on either side of it feel the same. If you flip the ring over, they swap.
+n: Try {two|2}. Wherever you put them, you can flip the ring over, and it feels just like it did before.
+n: Now try {three|3}. If the gaps between them are all different, there's only one way round that fits.
+n: So put them on the first, the second and the fourth key. The gaps are {one|1}, {two|2} and {five|5}.
+n: Now you can spin it, or flip it, and you can always tell.
+n: So the answer is {three|3} caps.
+k: The door's not even locked.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ111 | dodgy-dice-111 | JANE STREET | Dodgy dice #111
+voices n=deep d=scot
+n: Jane Street asked this question in a real interview.
+n: Somebody's brought their own dice. And the numbers on them look wrong.
+n: But every total, from {two|2} up to {twelve|12}, comes up exactly as often as it does with normal dice.
+n: The first one says {one|1}, {two|2}, {two|2}, {three|3}, {three|3} and {four|4}.
+n: What's on the other one?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Go through it, one total at a time. With normal dice, there's only {one|1} way to make a {two|2}. So the other dice has exactly one {one|1} on it.
+n: There are {two|2} ways to make a {three|3}. And you've already got them both. It's that {one|1}, with each of these {two|2}s. So it can't have a {two|2} on it.
+n: There are {three|3} ways to make a {four|4}. That {one|1} goes with both of the {three|3}s. So you need {one|1} more way, and that has to be a {three|3}.
+n: Keep going like that, and you get a {four|4}, a {five|5} and a {six|6}.
+n: And there's only {one|1} way to make {twelve|12}. The biggest number here's a {four|4}. So the last one has to be an {eight|8}.
+n: So it's {one|1}, {three|3}, {four|4}, {five|5}, {six|6} and {eight|8}.
+d: They were like that when I got here.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ406 | change-for-a-pound-406 | EY | Change for a pound #406
+voices n=deep b=uncle
+n: {E Y|EY} asked this question in a real interview.
+n: You've got as many coins as you like. {one pee|1p}, {two pee|2p}, {five pee|5p}, {ten pee|10p}, {twenty pee|20p}, {fifty pee|50p}, and {one pound|£1} coins.
+n: How many different ways can you make exactly {one pound|£1}?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Don't try to write them down. Bring in one kind of coin at a time.
+n: If you've only got {one pee|1p} coins, there's {one|1} way to make any price.
+n: Now bring in the {two pee|2p}. For every price, you either don't use one, or you do. If you don't, it's the same as before. If you do, you just need to make what's left.
+n: So every number's the old one, plus the one that's {two|2} places back. That's {fifty one|51} ways to make {one pound|£1}.
+n: Then do the same with the {five pee|5p}, and it's {five hundred and forty one|541}. With the {ten pee|10p}, it's {two thousand, one hundred and fifty six|2,156}.
+n: Then {four thousand, one hundred and eleven|4,111}, and then {four thousand, five hundred and sixty two|4,562}.
+n: And the last way's just handing over a {one pound|£1} coin.
+n: So the answer is {four thousand, five hundred and sixty three|4,563} ways.
+b: Do you take contactless?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ159 | two-hands-the-same-159 | DA VINCI | Two hands the same #159
+voices n=deep m=grandpa
+n: Da Vinci asked this question in a real interview.
+n: The {two|2} hands on this clock look exactly the same.
+n: Most of the time, you can still work out which is which. But sometimes you can swap them over, and it's still a real time.
+n: How many times does that happen, in {twelve|12} hours?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: On a real clock, the minute hand's always gone {twelve|12} times as far as the hour hand.
+n: So if it works both ways round, you can go {twelve|12} times as far, and then {twelve|12} times as far again, and you're back in the same place.
+n: {twelve|12} times {twelve|12} is {one hundred and forty four|144}. So that's {one hundred and forty three|143} times further than where you started. And that has to be a whole number of laps.
+n: In {twelve|12} hours, that happens {one hundred and forty three|143} times.
+n: But in {eleven|11} of those, the hands are right on top of each other. So there's nothing to mix up.
+n: {one hundred and forty three|143}, minus {eleven|11}.
+n: So the answer is {one hundred and thirty two|132} times.
+m: There's one on the oven.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ185 | whos-the-famous-one-185 | G-RESEARCH | Who's the famous one? #185
+voices n=deep f=frgirl
+n: {G Research|G-Research} asked this question in a real interview.
+n: There are {ten|10} people at a party. One of them might be famous. Everybody knows them, but they don't know anybody.
+n: You can only ask one thing. You pick {two|2} people, and you ask if the first one knows the second one.
+n: How many questions do you need, to be sure?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Every question knocks somebody out. If the first one does know them, the first one's not famous. If they don't, the second one's not famous.
+n: So run it like a knockout. After {nine|9} questions, there's only {one|1} person left.
+n: But you still have to check them. Does everybody know them? And do they really not know anybody? That's {eighteen|18} more. So {twenty seven|27}.
+n: But you've already asked some of those. To win a knockout with {ten|10} people, you have to play at least {three|3} times.
+n: So that's {three|3} questions you don't need to ask again.
+n: So the answer is {twenty four|24} questions.
+f: I just asked for a selfie.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ205 | nine-different-answers-205 | ROLAND BERGER | Nine different answers #205
+voices n=deep p=frwoman
+n: Roland Berger asked this question in a real interview.
+n: You and your partner have {four|4} other couples round for dinner. So there are {ten|10} of you.
+n: Some people shake hands. But nobody shakes hands with their own partner.
+n: Then you ask the other {nine|9} how many hands they shook. And they all say a different number.
+n: How many hands did your partner shake?
+n: Pause the video, try it yourself, and follow for more problems.
+n: The most you could shake is {eight|8}. So the {nine|9} answers are everything from {zero|0} to {eight|8}.
+n: The one who said {eight|8} shook hands with everybody, except their own partner. So everybody else has shaken at least {one|1} hand. So their partner must be the one who said {zero|0}.
+n: Now send that couple home, and take {one|1} off everybody else. The answers go from {zero|0} to {six|6}, and the same thing happens again.
+n: So {seven|7} and {one|1} are a couple. Then {six|6} and {two|2}. Then {five|5} and {three|3}.
+n: That only leaves one person. And they said {four|4}.
+n: So your partner shook {four|4} hands.
+p: I was doing the washing up.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ259 | settling-up-259 | MAVEN SECURITIES | Settling up #259
+voices n=deep g=cock
+n: Maven asked this question in a real interview.
+n: {six|6} people have just finished a card game. {three|3} of them have won, and {three|3} of them have lost.
+n: The winners need {thirty pounds|£30}, {fifteen pounds|£15} and {ten pounds|£10}. And the losers owe {twenty pounds|£20}, {twenty pounds|£20} and {fifteen pounds|£15}.
+n: What's the fewest payments to settle up?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: If a group of people owe each other the right amount, they can always sort it out with {one|1} payment less than the number of people.
+n: So if you do all {six|6} together, that's {five|5} payments.
+n: But if you can split them into {two|2} groups that both work out, you save {one|1}.
+n: This one owes {fifteen pounds|£15}. And this one needs {fifteen pounds|£15}. So that's a group of {two|2}, and it takes {one|1} payment.
+n: The other {four|4} work out as well. That's {three|3} payments. And you can't split them up any more than that.
+n: {one|1}, plus {three|3}.
+n: So the answer is {four|4} payments.
+g: I've left my wallet in the car.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ304 | seven-cases-304 | ACCENTURE | Seven cases #304
+voices n=deep b=ibra
+n: Accenture asked this question in a real interview.
+n: A detective's got {seven|7} cases on her desk. Each one takes a whole day.
+n: Every file says what it pays, and how many days are left. If it's late, she gets nothing.
+n: What's the most she can make?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: None of them can wait longer than {four|4} days. So she can only ever do {four|4} of them.
+n: Don't start with the most urgent one. Start with the one that pays the most. That's {fifty nine pounds|£59}.
+n: And do it as late as you can. It's got {two|2} days left, so put it on day {two|2}. That keeps day {one|1} free.
+n: Then the {fifty eight pounds|£58} has to go on day {one|1}. And the {forty one pounds|£41} can wait until day {four|4}.
+n: Next is the {twenty nine pounds|£29}. But that has to be done today, and today's taken. So throw it away.
+n: Then the {ten pounds|£10} goes on day {three|3}.
+n: So she can make {one hundred and sixty eight pounds|£168}.
+b: It was the butler, by the way.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ305 | first-to-fifteen-305 | IMC TRADING | First to fifteen #305
+voices n=deep h=german
+n: {I M C|IMC} asked this question in a real interview.
+n: {nine|9} cards are face up on a table, from {one|1} to {nine|9}.
+n: {two|2} players take turns to pick one. The first one with {three|3} cards that add up to {fifteen|15} wins.
+n: If nobody makes a mistake, who wins?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Put the cards in a square. {two|2}, {seven|7}, {six|6}. Then {nine|9}, {five|5}, {one|1}. Then {four|4}, {three|3}, {eight|8}.
+n: Now add up any line. Across, down, or corner to corner. They all make {fifteen|15}.
+n: And there's no other way to make {fifteen|15} with {three|3} of these cards.
+n: So getting to {fifteen|15} is exactly the same as getting {three|3} in a row.
+n: You're not really playing cards. You're playing noughts and crosses.
+n: And if both players know what they're doing, that always ends in a draw.
+n: So nobody wins.
+h: I've been counting on my fingers.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ340 | the-hidden-card-340 | AQR | The hidden card #340
+voices n=deep c=mark
+n: {A Q R|AQR} asked this question in a real interview.
+n: Somebody picks any {five|5} cards from a pack. Your partner looks at them, and hides one.
+n: Then they lay the other {four|4} out in a row. And they don't say a word.
+n: How do you always know what the hidden card is?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: There are only {four|4} suits, and they've got {five|5} cards. So at least {two|2} of them are the same suit.
+n: Your partner hides one of those {two|2}, and puts the other one down first. So now you know the suit.
+n: Put the {thirteen|13} cards of that suit in a circle. If your partner hides the right one, it's never more than {six|6} steps ahead.
+n: So all you need now is a number from {one|1} to {six|6}. And there are {three|3} cards left.
+n: You can lay out {three|3} cards in {six|6} different orders. Small, medium, large means {one|1}. Large, medium, small means {six|6}.
+n: So start at the first card, and count on that many.
+n: So the first card's the suit, and the other {three|3} are the number.
+c: Is this your card?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ353 | one-light-switch-353 | MILLENNIUM | One light switch #353
+voices n=deep w=southern
+n: Millennium asked this question in a real interview.
+n: {twenty|20} prisoners are locked in separate cells. Every day, {one|1} of them gets taken to a room with a light switch in it.
+n: It could be anyone, and they can go more than once. If one of them says that everybody's been in, and they're right, they all go free.
+n: But if they're wrong, nobody ever gets out. And they can only make a plan before it starts.
+n: What's the plan?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Pick {one|1} person to be the counter. Everybody else gets {one|1} simple job.
+n: The first time you walk in and the light's off, turn it on. After that, never touch it again.
+n: The counter's the only one who ever turns it off. And every time they do, that's {one|1} more person who's been in.
+n: Nobody turns it on twice. So nobody gets counted twice.
+n: When the counter's turned it off {nineteen|19} times, that's everyone.
+n: So {one|1} person counts, and everybody else turns it on once.
+w: Who keeps leaving that light on?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ383 | flip-one-coin-383 | BLOOMBERG | Flip one coin #383
+voices n=deep g=jack
+n: Bloomberg asked this question in a real interview.
+n: There's a coin on every square of a chessboard. Some are heads, and some are tails.
+n: A guard shows you which square a key's hidden under. Then you have to flip exactly {one|1} coin.
+n: Your friend walks in, looks at the board, and has to find the key.
+n: What's the plan?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Cut the board in half. Count the heads in one half, and see if it's odd or even. That gives you {one|1} answer.
+n: There are {six|6} ways to cut it up like that. So you get {six|6} answers. And that's enough to point at any {one|1} of the {sixty four|64} squares.
+n: At the moment, some of those answers are right, and some are wrong.
+n: But every square's in its own mix of halves. So there's exactly {one|1} coin that changes all the wrong ones, and leaves the right ones alone. Flip that one.
+n: Now your friend counts the heads {six|6} times, and walks straight over to the key.
+n: So flipping {one|1} coin is always enough.
+g: Couldn't you just point at it?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ417 | two-padlocks-417 | KEARNEY | Two padlocks #417
+voices n=deep p=priya
+n: Kearney asked this question in a real interview.
+n: You need to send something valuable to a friend. But if the box isn't locked, somebody's going to open it on the way.
+n: You've got a padlock and a key. Your friend has a different padlock, with its own key.
+n: How do you get it there safely?
+n: Pause the video, try it yourself, and follow for more problems.
+n: If you lock it, your friend can't open it. And if you post the key, somebody could copy that as well.
+n: So lock it, and send it anyway. Without the key.
+n: Your friend can't open it. But they can put their own padlock on, right next to yours. Then they send it back.
+n: Now you take yours off. It's still safe, because theirs is still on there. So send it again.
+n: And this time, the only padlock on it is theirs. And they've got the key for that.
+n: So it goes there, and back, and there again. And it's never once unlocked.
+p: That's {three|3} lots of postage.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ14 | gloves-in-the-dark-14 | NOMURA | Gloves in the dark #14
+voices n=deep v=miku
+n: Nomura asked this question in a real interview.
+n: The power's gone out. There's a drawer with {ten|10} pairs of black gloves in it, and {ten|10} pairs of brown ones. And they're all mixed up.
+n: You need {two|2} that you can actually wear. The same colour, with {one|1} left and {one|1} right.
+n: How many do you have to take out, to be sure?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: If they were socks, the answer would be {three|3}. But a glove only fits on one hand.
+n: So think of the worst luck you could have. You take out a left one. Then another left one. Then another.
+n: There are {ten|10} black left ones, and {ten|10} brown left ones. So you could be holding {twenty|20} gloves, and still not have a pair.
+n: But now there's nothing in the drawer except right ones. So whatever comes out next has to match.
+n: So the answer is {twenty one|21} gloves.
+v: Why have you got {twenty|20} pairs of gloves?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

@@ -1,0 +1,268 @@
+# QQ66 | five-delivery-jobs-66 | JPMORGAN CHASE | Five delivery jobs #66
+voices m=priya s=sam l=frgirl
+m: {J P Morgan|JPMorgan} asked this question in a real interview.
+m: You're a delivery driver, and there are {five|5} jobs going today. Each bar shows when it starts, and when it ends.
+m: You can only do one at a time. And the number shows how much it pays.
+m: What's the most you can make?
+m: Pause the video, put your answer in the comments, and follow for more problems.
+s: I'd always take the one that finishes first. That gets me {three|3} jobs, and {forty two pounds|£42}.
+l: But then you miss the big one. It clashes with {two|2} of yours.
+l: So go through them in the order they finish. Every time, you either skip the job, or you take it, and add on the best you could've made before it started.
+s: So after the first job, the best is {fifteen|15}. The second one clashes with it. But {thirty|30} beats {fifteen|15}.
+l: The {ten pounds|£10} one clashes with the {thirty|30}. So it doesn't help.
+s: Then the {seventeen pounds|£17} one starts after that. {thirty|30} plus {seventeen|17} is {forty seven|47}. And the last one can't beat it.
+m: So the answer is {forty seven pounds|£47}.
+s: Does that include petrol?
+m: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ118 | four-angry-clients-118 | BLOOMBERG | Four angry clients #118
+voices m=priya s=sam l=frgirl
+m: Bloomberg asked this question in a real interview.
+m: {four|4} clients are waiting for you to finish a job. Each job takes a few hours. And every hour that somebody waits, it costs you money.
+m: What order should you do them in?
+m: Pause the video, put your answer in the comments, and follow for more problems.
+s: I'd do the quickest ones first. That costs me {ninety pounds|£90}.
+l: But C's costing you {five pounds|£5} an hour. You don't want that one hanging around.
+s: So I should do the most expensive one first?
+l: Not quite. You want both. So take what it costs an hour, and divide it by how long it takes.
+l: D comes out at {one|1}. C's {zero point eight three|0.83}. {Ay|A} is {zero point seven five|0.75}. And B's only {zero point five|0.5}.
+s: So do the big numbers first. That's D, C, {ay|A}, B.
+l: If you swap any {two|2} that are next to each other, it only gets worse.
+m: So it's D, C, {ay|A}, then B. And that costs {eighty two pounds|£82}.
+s: I'm client B, by the way.
+m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ134 | give-up-your-seat-134 | GOLDMAN SACHS | Give up your seat #134
+voices m=priya s=sam l=frgirl
+m: Goldman Sachs asked this question in a real interview.
+m: A flight's overbooked. The airline needs {five|5} people to give up their seats.
+m: Everybody writes down how much money they'd want. And the {five|5} lowest numbers get picked.
+m: How do you get everyone to tell the truth?
+m: Pause the video, put your answer in the comments, and follow for more problems.
+s: If you just pay me what I write down, I'm not going to be honest. I'd be happy with {one hundred pounds|£100}. But I'd put {two hundred|200}, and hope for the best.
+l: So don't pay people their own number. Pay all {five|5} of them the sixth lowest one.
+s: So what I write decides if I get picked. But it doesn't change what I get paid.
+l: If you write too much, you could miss out on money that you'd have been happy with.
+l: And if you write too little, you could get stuck with less than you wanted.
+s: So I might as well just tell the truth.
+m: So pay all of them the lowest number that didn't get picked.
+s: I'd do it for a meal deal.
+m: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ136 | rent-it-or-buy-it-136 | OPTIVER | Rent it or buy it #136
+voices m=priya s=sam l=frgirl
+m: Optiver asked this question in a real interview.
+m: Your heating's broken. You can rent a heater for {ten pounds|£10} a day, or you can buy one for {one hundred pounds|£100}.
+m: But nobody can tell you how long it's going to take to fix.
+m: When should you stop renting, and buy one?
+m: Pause the video, put your answer in the comments, and follow for more puzzles.
+s: If I buy one today, and it's fixed tomorrow, I've paid {ten|10} times too much.
+l: And if you just keep renting, it could go on forever.
+l: So rent one for {nine|9} days. If it's still broken on day {ten|10}, buy one.
+s: And if it gets fixed before that, I've paid the lowest price I could've.
+l: The worst that can happen is that it gets fixed just after you've bought it. You've paid {ninety|90} to rent, and then {one hundred|100} to buy.
+s: That's {one hundred and ninety|190}. And I could've just paid {one hundred|100}.
+l: So you never pay more than {one point nine|1.9} times too much. And no other plan can promise you better than that.
+m: So rent for {nine|9} days, and buy one on day {ten|10}.
+s: I'll just put a coat on.
+m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ138 | getting-ready-for-a-party-138 | DA VINCI | Getting ready for a party #138
+voices m=priya s=sam l=frgirl
+m: Da Vinci asked this question in a real interview.
+m: There are {eight|8} jobs to do before a party. But some of them can't start until another one's finished.
+m: The arrows show you what has to wait. And the numbers are how many minutes each one takes.
+m: If you've got as many people as you like, how fast can it be done?
+m: Pause the video, put your answer in the comments, and follow for more problems.
+s: If I do it all on my own, it's {fifty|50} minutes. With loads of people, isn't it just the longest job? That's {eight|8}.
+l: But F can't start until D's finished. And D has to wait for C. And C has to wait for {ay|A}.
+s: So those {four|4} have to go one after another. It doesn't matter how many people you've got.
+l: {three|3}, plus {four|4}, plus {eight|8}, plus {eight|8}. That's {twenty three|23} minutes.
+s: What about all the other ones?
+l: They fit in around it. No other line of jobs takes longer than that.
+m: So the answer is {twenty three|23} minutes.
+s: I've blown up {one|1} balloon.
+m: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ153 | three-friends-one-clock-153 | G-RESEARCH | Three friends, one clock #153
+voices m=priya s=sam l=frgirl
+m: {G Research|G-Research} asked this question in a real interview.
+m: {three|3} friends keep walking past the same clock. These are the minutes when each of them goes past.
+m: You want to stand there, and see all {three|3} of them.
+m: What's the shortest time you could be there for?
+m: Pause the video, try it yourself, and follow for more problems.
+s: I could try every mix of {three|3} times. But there are {eighty|80} of them.
+l: So just start with the first time in each list. {four|4}, {zero|0} and {five|5}. To see all of those, you'd have to be there from {zero|0} to {five|5}.
+l: Now, the only way to make that shorter is to move the earliest one. So cross out the {zero|0}, and use the next one along.
+s: That's {nine|9}. So now it's from {four|4} to {nine|9}. That's {five|5} minutes again. And now the {four|4}'s the earliest, so I move that one.
+l: Just keep going. You always move whichever one's furthest behind.
+s: And when you get to {twenty|20}, {twenty two|22} and {twenty four|24}, that's only {four|4} minutes. Nothing beats that.
+m: So the answer is {four|4} minutes.
+s: Ann was late, as usual.
+m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ180 | who-never-finds-out-180 | UBS | Who never finds out? #180
+voices m=priya s=sam l=frgirl
+m: {U B S|UBS} asked this question in a real interview.
+m: {Ay|A} knows a secret. And if you're in a meeting with somebody who knows it, you find out as well.
+m: Here are all the meetings today, and what time they are.
+m: Who never finds out?
+m: Pause the video, put your answer in the comments, and follow for more puzzles.
+s: Everybody's joined up to somebody. So I'd say that they all find out.
+l: But it matters what order they're in. So go through it, {one|1} hour at a time.
+l: At {one|1} o'clock, {ay|A} tells B. E and F have a meeting as well. But neither of them knows anything yet.
+s: At {two|2} o'clock, B tells C. And D has a meeting with E. But they still don't know.
+l: At {three|3} o'clock, C tells D. And at {four|4} o'clock, {ay|A} tells F.
+s: So both of E's meetings were too early.
+m: So the answer is E.
+l: Nobody tells me anything.
+m: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ331 | fair-pay-331 | BNP PARIBAS | Fair pay #331
+voices m=priya s=sam l=frgirl
+m: {B N P Paribas|BNP Paribas} asked this question in a real interview.
+m: You need to hire {three|3} of these {five|5} people. Each of them packs a different number of boxes. And they've all got a lowest price.
+m: But the pay has to be fair. So everybody gets the same amount for every box.
+m: What's the least you can pay?
+m: Pause the video, try it yourself, and follow for more puzzles.
+s: The {two|2} fastest ones only want {two pounds|£2} each. So I'm having both of them.
+l: But now you need a third one. And whoever that is sets the price for everybody.
+l: The best one packs {three|3} boxes, and wants {four pounds|£4}. That's {one point three three pounds|£1.33} a box.
+s: So now I've got to pay the fast ones {one point three three pounds|£1.33} a box as well. And they do {ten|10} each.
+l: Yes. But the other {two|2} want at least {seven pounds|£7} for {one|1} box. That would be a lot worse.
+s: So that's {twenty three|23} boxes, at {one point three three pounds|£1.33} each.
+m: So the answer is {thirty point six seven pounds|£30.67}.
+s: Can I be one of the slow ones?
+m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ403 | gossip-on-the-phone-403 | KEARNEY | Gossip on the phone #403
+voices m=priya s=sam l=frgirl
+m: Kearney asked this question in a real interview.
+m: {six|6} friends each know a different bit of gossip.
+m: When {two|2} of them are on the phone, they tell each other everything they know.
+m: What's the fewest calls, until everybody knows everything?
+m: Pause the video, try it yourself, and follow for more puzzles.
+s: They could all ring me, one after another. That's {five|5} calls. Then I ring {four|4} of them back. So that's {nine|9}.
+l: You can do it in less. Pick {four|4} people to be in the middle. The other {two|2} ring in first. That's {two|2} calls.
+l: Now {ay|A} rings B, and C rings D. Then {ay|A} rings C, and B rings D. So that's {four|4} calls, and all {four|4} of them know everything.
+s: Then you just need to ring the other {two|2} back. That's {two|2} more.
+l: {two|2}, plus {four|4}, plus {two|2}. And it's been proved that you can't do it in any less.
+m: So the answer is {eight|8} calls.
+s: Or just start a group chat.
+m: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ410 | whos-really-in-charge-410 | MORGAN STANLEY | Who's really in charge? #410
+voices m=priya s=sam l=frgirl
+m: Morgan Stanley asked this question in a real interview.
+m: {four|4} flatmates are having a vote. One of them's got {four|4} votes. The others have {three|3}, {two|2} and {one|1}. And you need {six|6} to win.
+m: How much power does each of them really have?
+m: Pause the video, put your answer in the comments, and follow for more problems.
+s: There are {ten|10} votes. So isn't it just {forty|40} percent, {thirty|30}, {twenty|20} and {ten|10}?
+l: It's not about how many votes you've got. It's about how often you're the one who makes the difference.
+l: So let's say they come in one at a time, and add their votes to the pile. Whoever gets it up to {six|6} is the one with the power.
+s: There are {twenty four|24} different orders they could come in.
+l: The one with {four|4} votes does it {ten|10} times. The {three|3} does it {six|6} times. And so does the {two|2}. The {one|1} only does it twice.
+s: So having {three|3} votes is no better than having {two|2}.
+m: So out of {twenty four|24}, it's {ten|10}, {six|6}, {six|6} and {two|2}.
+s: I'm still not doing the bins.
+m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ125 | food-on-your-face-125 | JUMP TRADING | Food on your face #125
+voices m=priya s=sam l=frgirl
+m: Jump Trading asked this question in a real interview.
+m: There are {twenty|20} people on a call. {three|3} of them have got food on their face. You can see everybody else's face, but you can't see your own.
+m: Somebody says that at least {one|1} person's got food on their face. Then every minute, anyone who's sure that it's them turns their camera off.
+m: When do the cameras go off?
+m: Pause the video, try it yourself, and follow for more problems.
+s: Let's say it was only {one|1} person. They can't see food on anybody else. So it has to be them. Their camera goes off in the first minute.
+l: Now say it's {two|2} people. They can each see {one|1}. And they think that one's about to turn their camera off. But nobody does.
+s: So now they both know. There must be another one, and it's me. So they both go off in the second minute.
+l: With {three|3} people, it's the same again. Each of them can see {two|2}. They wait for those {two|2} to go in the second minute. And nothing happens.
+m: So all {three|3} cameras go off in the third minute.
+l: You could've just told me.
+m: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ311 | dont-invite-the-boss-311 | SIG | Don't invite the boss #311
+voices m=priya s=sam l=frgirl
+m: {S I G|SIG} asked this question in a real interview.
+m: You're having a party, and you're inviting people from work. This shows you who's whose boss.
+m: But nobody comes if their own boss is going to be there.
+m: What's the most people you can invite?
+m: Pause the video, try it yourself, and follow for more puzzles.
+s: I'd do it by row. Invite one row, skip the next one, and so on. That gets me {five|5} people.
+l: You can do better. Start with the people who aren't anybody's boss. They only cause trouble for {one|1} person each.
+s: There are {five|5} of those. So I'll invite all of them.
+l: So now their bosses can't come. That's these {three|3}.
+s: And that only leaves the big boss, at the top.
+l: And nobody who works for them directly is coming. So they can come as well.
+m: So the answer is {six|6} people.
+s: Who invited the boss?
+m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ71 | two-tables-71 | BLACKROCK | Two tables #71
+voices m=priya s=sam l=frgirl
+m: BlackRock asked this question in a real interview.
+m: You've got {eight|8} guests, and {two|2} tables. But some of them refuse to sit together.
+m: Every line joins {two|2} people who can't be at the same table.
+m: Can you find everybody a seat?
+m: Pause the video, try it yourself, and follow for more puzzles.
+s: Just pick somebody, and start. Ann goes on the red table. So Bo and Fay have to go on the blue one.
+l: So Cy and Ed both have to be red. And then Di has to be blue.
+s: Gus can't sit with Cy, so he's blue. And Hal can't sit with Ed, so he's blue as well.
+l: But look. Gus and Hal can't sit together either.
+s: What if I start with somebody else?
+l: It won't help. There's a loop with {seven|7} people in it. The colours have to swap all the way round. And that never works with an odd number.
+m: So no. You need another table.
+l: I'll just eat in the car.
+m: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ328 | cheapest-barbecue-328 | MILLENNIUM | Cheapest barbecue #328
+voices m=priya s=sam l=frgirl
+m: Millennium asked this question in a real interview.
+m: You're doing a barbecue. In the first hour, people want {three|3} burgers. Then it's {two|2}, then {four|4}, then {one|1}.
+m: The grill only fits {three|3} at a time, and they take an hour. It costs {two pounds|£2} for every hour it's on. And it costs {one pound|£1} an hour to keep a burger warm.
+m: What's the cheapest way to do it?
+m: Pause the video, put your answer in the comments, and follow for more puzzles.
+s: I'd try to turn the grill off for an hour. That saves me {two pounds|£2}.
+l: You can't. That's {ten|10} burgers. And if it's only on for {three|3} hours, you can only make {nine|9}.
+s: So it's on for all {four|4} hours. That's {eight pounds|£8}. Then I just cook what people want.
+l: But look at the third hour. They want {four|4}, and you can only make {three|3}.
+s: So I make an extra one the hour before, and I keep it warm. That's {one pound|£1}.
+m: So the answer is {nine pounds|£9}.
+s: Who wants the old one?
+m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ310 | trips-to-the-van-310 | TOWER RESEARCH CAPITAL | Trips to the van #310
+voices m=priya s=sam l=frgirl
+m: Tower Research asked this question in a real interview.
+m: You're fixing a kitchen. You need these tools, in this order. But you can only have {three|3} of them with you.
+m: If you need one that you haven't got, you have to go back to the van. And if your hands are full, you have to leave one there.
+m: What's the fewest trips?
+m: Pause the video, put your answer in the comments, and follow for more problems.
+s: B, C and {ay|A} all need a trip. That's {three|3}. Then I'm fine, until I need D.
+l: So now you've got to give one up. Which one?
+s: The one I haven't used for the longest time. That's B.
+l: That's the wrong way to look. Don't look back. Look at what's coming up.
+l: You're about to need {ay|A}, and then B. It's C that you won't need for ages. So give up C.
+s: So D is trip number {four|4}. Then I've got everything, until I need C again. That's {five|5}.
+l: If you'd given up B, it would've been {seven|7}.
+m: So the answer is {five|5} trips.
+s: I've left the van keys at home.
+m: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ115 | packing-for-a-flight-115 | STANDARD CHARTERED | Packing for a flight #115
+voices m=priya s=sam l=frgirl
+m: Standard Chartered asked this question in a real interview.
+m: You're packing for a flight. Each bag can only hold {ten|10} kilos.
+m: You've got {seven|7} things to take. They weigh {two|2}, {five|5}, {four|4}, {seven|7}, {one|1}, {three|3} and {eight|8} kilos.
+m: What's the fewest bags you need?
+m: Pause the video, try it yourself, and follow for more puzzles.
+s: I'd just start putting them in, in that order. If one doesn't fit, I open a new bag. That takes me {four|4} bags.
+l: Add them all up first. It's {thirty|30} kilos. So you need at least {three|3} bags. And if you do it in {three|3}, every bag has to be completely full.
+l: So start with the big ones. They're the hardest to fit in.
+s: The {eight|8} needs a {two|2}. And the {seven|7} needs a {three|3}.
+l: And what's left is {five|5}, {four|4} and {one|1}. That's exactly {ten|10}.
+m: So the answer is {three|3} bags.
+s: What have you got that weighs {eight|8} kilos?
+m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ445 | three-pounds-to-start-445 | AMAZON | Three pounds to start #445
+voices m=priya s=sam l=frgirl
+m: Amazon asked this question in a real interview.
+m: You've got {three pounds|£3}. And there are {seven|7} projects you can do. For each one, you need to have some money first. Then it pays you some more.
+m: You don't spend the money. You just have to show that you've got it. But you've only got time for {three|3} projects.
+m: What's the most you can end up with?
+m: Pause the video, try it yourself, and follow for more problems.
+s: I want the one that pays {nine pounds|£9}. But you need to have {nine pounds|£9} already, and I've only got {three|3}.
+l: So look at the ones you can do. There's only {one|1}. It pays {four|4}. So now you've got {seven|7}.
+s: So now I can do more of them. The best one pays {six|6}. That makes {thirteen|13}.
+l: And now you can do the big one. That's {nine|9} more.
+s: So I just keep taking the best one I'm allowed to do.
+l: It never hurts. The more you've got, the more there is to choose from.
+m: So the answer is {twenty two pounds|£22}.
+s: Where do I get the first {three pounds|£3}?
+m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

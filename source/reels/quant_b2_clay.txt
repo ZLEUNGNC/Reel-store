@@ -186,7 +186,7 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 # QQ398 | every-price-up-to-99p-398 | CITI | Every price up to 99p #398
 voices n=liz s=cock
 n: Citi asked this question in a real interview.
-n: You want to be able to pay any price, from {one|1}p to {ninety nine|99}p, exactly.
+n: You want to be able to pay any price, from {one pee|1p} to {ninety nine pee|99p}, exactly.
 n: You can use any normal coins. {ones|1s}, {twos|2s}, {fives|5s}, {tens|10s}, {twenties|20s} and {fifties|50s}.
 n: What's the fewest coins you need?
 n: Pause the video, put your answer in the comments, and follow for more problems.

@@ -1,0 +1,260 @@
+# QQ60 | wrong-name-cards-60 | STANDARD CHARTERED | Wrong name cards #60
+voices n=calm g=frwoman
+n: Standard Chartered asked this question in a real interview.
+n: {ten|10} people sit down at a round table. Everybody's got a name card in front of them. And every single one's wrong.
+n: But the top of the table spins round.
+n: Can you always spin it so that at least {two|2} of the cards are right?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Everybody's card is on the table somewhere. So there's exactly {one|1} spin that brings it round to them.
+n: There are {ten|10} people. So that's {ten|10} matches, shared out between all the different ways you can turn it.
+n: There are {ten|10} ways to turn it. But the way it is now, nobody's got the right card. So that one doesn't get any.
+n: So all {ten|10} matches have to go into the other {nine|9}.
+n: And that means one of them has to get at least {two|2}.
+n: So yes. You always can.
+g: Can't we just swap seats?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ62 | everybody-fights-everybody-62 | FLOW TRADERS | Everybody fights everybody #62
+voices n=calm w=mafia
+n: Flow Traders asked this question in a real interview.
+n: There are {sixteen|16} wrestlers. Everybody has to fight everybody else once.
+n: There's plenty of room, so they can all fight at the same time. But nobody fights more than once a day.
+n: How many days does it take?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Everyone has {fifteen|15} people to fight. So it can't be less than {fifteen|15} days.
+n: But can you really do it in {fifteen|15}? Put {one|1} wrestler in the middle, and the other {fifteen|15} in a circle.
+n: The one in the middle fights whoever's at the top. And everyone else fights the person straight across from them.
+n: The next day, turn the circle round by {one|1} place. Now everybody's got someone new.
+n: Keep turning it. After {fifteen|15} days, you've gone all the way round, and nobody's had the same fight twice.
+n: So the answer is {fifteen|15} days.
+w: Do we get a day off?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ113 | heaviest-and-lightest-113 | DRW | Heaviest and lightest #113
+voices n=calm w=scot
+n: {D R W|DRW} asked this question in a real interview.
+n: There are {ten|10} wrestlers. You want to know who's the heaviest, and who's the lightest.
+n: You've got a giant pair of scales. All it does is tell you which of {two|2} people is heavier.
+n: What's the fewest goes you need?
+n: Pause the video, try it yourself, and follow for more problems.
+n: It takes {nine|9} goes to find the heaviest. And if you do it all again for the lightest, that's {eighteen|18}.
+n: But put them in pairs first. That's {five|5} goes.
+n: The heaviest has to be one of the {five|5} who went down. And the lightest has to be one of the {five|5} who went up.
+n: So find the heaviest out of those {five|5}. That's {four|4} goes. Then find the lightest out of the other {five|5}. That's {four|4} more.
+n: {five|5}, plus {four|4}, plus {four|4}.
+n: So the answer is {thirteen|13} goes.
+w: I've just had a big lunch.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ114 | second-fastest-114 | WINTON | Second fastest #114
+voices n=calm r=frman
+n: Winton asked this question in a real interview.
+n: {sixteen|16} runners are in a knockout. They race in pairs, and the faster one always wins.
+n: After {fifteen|15} races, you know who's the fastest.
+n: How many more races do you need, to find the second fastest?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: It might not be the one who lost the final. The {two|2} best runners could've met in the first round.
+n: But the second fastest can only ever lose to the fastest. So just look at who the winner beat.
+n: The winner ran {four|4} races. So there are only {four|4} people it could be.
+n: Everybody else lost to somebody who isn't the winner. So they're out.
+n: Now have a little knockout with just those {four|4}. That takes {three|3} races.
+n: So the answer is {three|3} more races.
+r: I pulled a hamstring.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ211 | nobody-runs-off-211 | PWC | Nobody runs off #211
+voices n=calm u=uncle
+n: {P W C|PwC} asked this question in a real interview.
+n: {four|4} men and {four|4} women want to get married. And everyone's got a list of who they like, in order.
+n: You want to pair them up so that nobody runs off. That means there can't be {two|2} people who'd both rather be with each other.
+n: Can you always do it?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Let the men go first. Each of them asks the woman at the top of his list.
+n: Each woman says maybe to the one she likes the best. And she says no to all the others.
+n: If you get a no, you ask the next one on your list. And she's allowed to change her mind, if she likes you better.
+n: Keep going, until nobody's left on their own.
+n: Now say one of the men would rather be with somebody else. Then he's already asked her. And she turned him down for someone she liked more.
+n: So nobody can run off, because the other one would never agree.
+n: So yes. It always works.
+u: I'm only here for the cake.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ298 | beat-the-one-behind-you-298 | MAN GROUP | Beat the one behind you #298
+voices n=calm f=ibra
+n: Man Group asked this question in a real interview.
+n: {sixteen|16} fighters have all fought each other once. And there weren't any draws.
+n: You want to line them up, so that everyone's beaten the person standing right behind them.
+n: Can you always do it?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: It's not as easy as it sounds. The red one can beat the blue one, and the blue one can beat the green one. And then the green one beats the red one.
+n: So build the line one person at a time. Say you've got a line that works. Here's the next fighter.
+n: Walk down from the front, until you get to somebody that they beat. And squeeze them in right there.
+n: They beat the one behind them. And the one in front beat them, or you'd have stopped sooner.
+n: And if they never beat anybody, they just go on the end.
+n: So yes. There's always a place for the next one.
+f: I let him win.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ379 | swapping-horses-379 | MORGAN STANLEY | Swapping horses #379
+voices n=calm h=cock
+n: Morgan Stanley asked this question in a real interview.
+n: {two|2} white horses are on the top corners, and {two|2} black horses are on the bottom ones. There are {nine|9} squares altogether.
+n: They move like knights in chess. {two|2} squares one way, and {one|1} to the side. And they can only land on an empty square.
+n: How many moves does it take to swap the colours over?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Nobody can ever get to the square in the middle. So there are only {eight|8} to use.
+n: Now draw a line for every jump you can make. It looks like a complete mess.
+n: But untangle it, and it's just one big ring. So all a horse can do is go one way round it, or the other.
+n: And they can't get past each other. So they all have to go round the same way, until the colours have swapped.
+n: That's {four|4} jumps each. And there are {four|4} horses.
+n: So the answer is {sixteen|16} moves.
+h: Nobody asked the horses.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ384 | three-guards-384 | BANK OF AMERICA | Three guards #384
+voices n=calm c=german
+n: Bank of America asked this question in a real interview.
+n: {three|3} guards are standing at a gate. Each one always tells the truth, or always lies.
+n: The first one says, the second one's a liar. The second one says, the other {two|2} are the same as each other.
+n: Is the third one honest, or a liar?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: You can't work out the first {two|2}. But you don't need to. Just try it both ways.
+n: Say the first one's honest. Then the second one's a liar. So the other {two|2} aren't the same. So the third one's a liar.
+n: Now say the first one's lying. Then the second one's honest. So the other {two|2} are the same. So the third one's lying as well.
+n: You get the same answer both times.
+n: So the third one's a liar.
+c: No, I'm not.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ401 | coins-on-a-spinning-table-401 | DELOITTE | Coins on a spinning table #401
+voices n=calm b=frgirl
+n: Deloitte asked this question in a real interview.
+n: There are {four|4} coins on a round table, in a square. And you're wearing a blindfold.
+n: Every turn, you can flip as many of them as you like. Then somebody spins the table, so you don't know which one's which.
+n: If they're ever all the same way up, a bell rings, and you win.
+n: How many turns do you need, to be certain you'll win?
+n: Pause the video, try it yourself, and follow for more problems.
+n: You can't aim. So there are only {three|3} things to try. Flip {two|2} opposite ones. Flip {two|2} that are next to each other. Or flip {one|1}.
+n: Start with {two|2} opposite ones. Then {two|2} next to each other. Then {two|2} opposite ones again. If there were {two|2} heads and {two|2} tails, that always gets it.
+n: If the bell still hasn't gone, there must be {three|3} one way up, and {one|1} the other way. So flip any {one|1} of them.
+n: If that doesn't do it, now there are {two|2} of each. So do the same {three|3} turns again.
+n: {three|3}, plus {one|1}, plus {three|3}.
+n: So the answer is {seven|7} turns.
+b: I'm going to be sick.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ457 | lion-in-the-arena-457 | MAVEN SECURITIES | Lion in the arena #457
+voices n=calm y=jack
+n: Maven asked this question in a real interview.
+n: You're in a round arena with a lion. You both run at exactly the same speed. And neither of you ever gets tired.
+n: Can the lion always catch you?
+n: Pause the video, try it yourself, and follow for more problems.
+n: For years, people thought that it could. If you run round the edge, the lion stays on the inside, and cuts you off.
+n: So don't go to the edge. Look at the lion, and run off sideways, at a right angle to it.
+n: Whichever way it comes at you, it's got further to go than you have. So it can't catch you on that run.
+n: Then stop. Look at the lion again, and do the same thing. But make every run a bit shorter than the last one.
+n: If you get the lengths right, you can keep going forever. And you never get as far as the wall.
+n: So it gets closer, and closer, and closer. But it never gets there.
+n: So no. You can always get away.
+y: I don't think the lion knows that.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ108 | friends-or-strangers-108 | EY | Friends or strangers #108
+voices n=calm g=southern
+n: {E Y|EY} asked this question in a real interview.
+n: You're having a party. Any {two|2} people either know each other, or they don't.
+n: You want to be sure that there are {three|3} people who all know each other. Or {three|3} people who've never met.
+n: How many people do you need?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: {five|5} isn't enough. Stand them in a ring, where everybody only knows the {two|2} people next to them. There aren't {three|3} friends. And there aren't {three|3} strangers.
+n: So try {six|6}. Pick any one of them. There are {five|5} other people. So there are at least {three|3} that they know, or at least {three|3} that they don't.
+n: Say it's {three|3} that they know. If any {two|2} of those know each other, that makes {three|3} friends.
+n: But if none of those {three|3} know each other, then that's {three|3} strangers.
+n: And it works just the same the other way round. So you can't get away from it.
+n: So the answer is {six|6} people.
+g: I don't know anyone here.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ437 | twelve-coins-437 | GOLDMAN SACHS | Twelve coins #437
+voices n=calm m=grandpa
+n: Goldman Sachs asked this question in a real interview.
+n: Here are {twelve|12} coins, and one of them's a fake. It's too heavy or too light, but you don't know which.
+n: You've got a pair of scales.
+n: How many weighings do you need, to find the fake, and say if it's heavy or light?
+n: Pause the video, try it yourself, and follow for more problems.
+n: There are {twelve|12} coins, and each one could be heavy or light. So there are {twenty four|24} possible answers.
+n: Every weighing can go {three|3} ways. Left, right, or level. So {two|2} weighings only gives you {nine|9} results. But {three|3} gives you {twenty seven|27}.
+n: Start with {four|4} against {four|4}. If it's level, the fake's one of the {four|4} you left out.
+n: If it tips, keep some of them where they are, swap some over, and take some off. Then weigh them again.
+n: If it tips the same way, it's one you didn't move. If it tips the other way, it's one you swapped. And if it's level, it's one you took off.
+n: Now it's only {one|1} of {three|3}, at the most. And {one|1} more weighing finds it.
+n: So the answer is {three|3} weighings.
+m: They all taste the same to me.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ36 | last-stone-in-the-jar-36 | ROLAND BERGER | Last stone in the jar #36
+voices n=calm b=mark
+n: Roland Berger asked this question in a real interview.
+n: There are {twenty|20} blue stones and {thirteen|13} red ones in a jar.
+n: Take out any {two|2}. If they're the same colour, put back a blue one. If they're different, put back a red one.
+n: Every time, there's {one|1} less in the jar. So keep going, until there's only {one|1} left.
+n: What colour is it?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: It looks like it's all down to luck. But try only counting the red ones.
+n: Take out {two|2} blues, and nothing happens to the reds. Take out {one|1} of each, and the red goes straight back in. So nothing happens then, either.
+n: The only time you lose any is when you take out {two|2} reds. And then they both go.
+n: So it's {thirteen|13}, then {eleven|11}, then {nine|9}. It's always an odd number.
+n: And zero isn't odd. So you can never run out of reds.
+n: So the last one's always red.
+b: I had money on blue.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ320 | change-for-the-ferry-320 | KEARNEY | Change for the ferry #320
+voices n=calm f=uncle
+n: Kearney asked this question in a real interview.
+n: A ferry costs {one pound|£1}. {six|6} people have got a {one pound|£1} coin. The other {six|6} have only got a {two pounds|£2} coin, so they need change.
+n: But the ferryman starts the day with no money at all.
+n: How many ways can the {two|2} kinds of people line up, so that he always has change?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Draw it as a path. It goes up when somebody pays with {one pound|£1}. And it goes down when somebody needs change.
+n: There are {nine hundred and twenty four|924} paths altogether. But you've got to throw out all the ones that go under the water.
+n: So take a bad one. Find the first place where it goes under. And flip everything after that upside down.
+n: Now it always finishes {two|2} below where it should. And there are exactly {seven hundred and ninety two|792} ways to get there.
+n: So {seven hundred and ninety two|792} of the paths were bad. {nine hundred and twenty four|924}, minus {seven hundred and ninety two|792}.
+n: So the answer is {one hundred and thirty two|132} ways.
+f: Do you take card?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ200 | sixty-wedding-guests-200 | ACCENTURE | Sixty wedding guests #200
+voices n=calm g=liz
+n: Accenture asked this question in a real interview.
+n: There are {sixty|60} guests at a wedding. Some of them know each other, and some of them don't.
+n: So everybody counts how many of the other guests they know.
+n: Do {two|2} of them always get the same number?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: You could know nobody, or you could know all {fifty nine|59}. So that's {sixty|60} different numbers, for {sixty|60} guests. It looks like everybody could get a different one.
+n: But look at the person who got {fifty nine|59}. They know everyone in the room.
+n: So everybody knows at least {one|1} person. And that means nobody can get a zero.
+n: So you can never have a zero and a {fifty nine|59} at the same wedding.
+n: That only leaves {fifty nine|59} numbers, for {sixty|60} guests.
+n: So yes. {two|2} of them always match.
+g: I only know the groom.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ466 | eight-plates-four-spots-466 | AQR | Eight plates, four spots #466
+voices n=calm w=frman
+n: {A Q R|AQR} asked this question in a real interview.
+n: There are {eight|8} plates in a stack, with the biggest one at the bottom. And you need to move them all to another spot.
+n: You can only move {one|1} at a time. And a big one can never go on top of a small one.
+n: With {three|3} spots to use, it takes {two hundred and fifty five|255} moves.
+n: How many does it take with {four|4} spots?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Don't move them all in one go. Split the stack in half.
+n: Get the top {four|4} out of the way first. You've got all {four|4} spots to use, so that only takes {nine|9} moves.
+n: Now move the bottom {four|4}. They've only got {three|3} spots, so that takes {fifteen|15}.
+n: Then bring the top {four|4} back again. That's another {nine|9}.
+n: {nine|9}, plus {fifteen|15}, plus {nine|9}.
+n: So the answer is {thirty three|33} moves.
+w: They were fine where they were.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ402 | seven-litres-402 | BARCLAYS | Seven litres #402
+voices n=calm v=priya
+n: Barclays asked this question in a real interview.
+n: You've got {two|2} jugs. One holds {eleven|11} litres, and the other one holds {twelve|12}. There aren't any lines on them.
+n: Every time you fill one up, tip one out, or pour one into the other, that's {one|1} step.
+n: How many steps does it take to get exactly {seven|7} litres?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Fill the small one, and pour it into the big one. Now there's only room for {one|1} more litre in there.
+n: So fill the small one again, and top up the big one. That leaves you with {ten|10}. That was {four|4} steps.
+n: Now tip out the big one, and pour the {ten|10} in. Fill the small one again, and top it up. This time it takes {two|2}. So now you've got {nine|9}.
+n: So every {four|4} steps, you lose {one|1} more litre.
+n: Do it again, and you've got {eight|8}. And again, and you've got {seven|7}.
+n: That's {four|4} lots of {four|4}.
+n: So the answer is {sixteen|16} steps.
+v: What's wrong with {eleven|11}?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

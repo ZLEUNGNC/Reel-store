@@ -1,0 +1,251 @@
+# QQ28 | melting-lake-28 | DEUTSCHE BANK | Melting lake #28
+voices n=calm w=frman
+n: Deutsche Bank asked this question in a real interview.
+n: This lake's frozen over. But every day, one more square of ice melts. The numbers show you which day.
+n: You need to walk from the top to the bottom. You can go up, down or sideways, but not diagonally.
+n: What's the last day you can still get across?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: You could check every day, one after another. But it's much easier to go backwards.
+n: Start at the end, when nearly everything's melted. Now put the squares back, one at a time.
+n: Every time you put one back, it joins on to any ice that's next to it.
+n: So just keep going, until there's one piece that touches the top and the bottom.
+n: And that happens when you put back number {six|6}. So on day {six|6}, that square melts, and you're stuck.
+n: So the answer is day {five|5}.
+w: Or you could just walk round it.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ54 | twelve-lights-in-a-ring-54 | GOOGLE | Twelve lights in a ring #54
+voices n=calm l=scot
+n: Google asked this question in a real interview.
+n: Here are {twelve|12} lights in a ring. They're all off.
+n: If you touch one, it switches. But so do the {two|2} on either side of it.
+n: What's the fewest touches to get them all on?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Every touch switches {three|3} lights. There are {twelve|12} of them. So you need at least {four|4} touches.
+n: And {four|4} is enough. Just touch every third light. Then every one of them gets switched exactly once.
+n: But add one more light, and it all goes wrong.
+n: With {thirteen|13}, whatever you do to one light, you have to do to the one {three|3} places along. And if you go round in threes, you end up on every single light.
+n: So you'd have to touch all {thirteen|13}.
+n: But with {twelve|12} lights, it's just {four|4} touches.
+l: Hurry up, I'm on a ladder.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ55 | lost-in-the-fog-55 | JANE STREET | Lost in the fog #55
+voices n=calm d=german
+n: Jane Street asked this question in a real interview.
+n: You're lost in thick fog. There's a long, straight road exactly {one|1} kilometre away. But you've got no idea which way.
+n: What's the shortest walk that's sure to find it?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Walk out {one|1} kilometre, and then go all the way round in a circle. Wherever the road is, you'd hit it. That's {seven point two eight|7.28} kilometres.
+n: But you can do better. You don't need to go all the way round. And you don't need to go straight out.
+n: So head out a bit further, at an angle. Then cut back in until you're touching the circle.
+n: Then follow it for just over half the way round. And then leave it, in a straight line, for {one|1} more kilometre.
+n: Now try the road at every angle. It always crosses your path.
+n: So the answer is {six point four|6.4} kilometres.
+d: I can hear traffic.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ61 | ghost-behind-a-door-61 | QRT | Ghost behind a door #61
+voices n=calm g=priya
+n: {Q R T|QRT} asked this question in a real interview.
+n: There's a ghost behind one of these {ten|10} doors. You can open {one|1} door every minute.
+n: If it isn't there, it moves to one of the doors right next to it. And it always has to move.
+n: How many doors do you need to open, to be sure you catch it?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Every time it moves, it goes from an even door to an odd one, or the other way round.
+n: So let's say it starts behind an even door. Open number {two|2}, then {three|3}, then {four|4}, all the way up to {nine|9}.
+n: It can never slip past you, because it's never on the door right next to yours. So you push it all the way to the end, and catch it.
+n: And if you didn't catch it? Then it started behind an odd door. So go back the other way. {nine|9}, {eight|8}, {seven|7}, all the way to {two|2}.
+n: That's {eight|8} doors there, and {eight|8} doors back.
+n: So the answer is {sixteen|16} doors.
+g: It's behind you.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ63 | red-and-green-lights-63 | POINT72 | Red and green lights #63
+voices n=calm m=grandpa
+n: {Point seventy two|Point72} asked this question in a real interview.
+n: You're making a string of lights, and each one's red or green.
+n: There's only one rule. You can't have {three|3} lights of the same colour with equal gaps between them.
+n: How long can you make it?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: {eight|8} lights works. {two|2} reds, {two|2} greens, {two|2} reds, {two|2} greens. You can check every set of {three|3}.
+n: Now try to add number {nine|9}. If it's red, then {one|1}, {five|5} and {nine|9} are all red. And the gaps are the same.
+n: If it's green, then {seven|7}, {eight|8} and {nine|9} are all green.
+n: Maybe you just started with the wrong {eight|8}. But there are only {five hundred and twelve|512} ways to colour {nine|9} lights. And if you check them all, every single one breaks the rule.
+n: So the longest you can make it is {eight|8}.
+m: Just get the ones that flash.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ133 | there-and-back-133 | VIRTU FINANCIAL | There and back #133
+voices n=calm f=frwoman
+n: Virtu asked this question in a real interview.
+n: You need to cross a river, and then come back again. There are {four|4} bits of ice you can jump on.
+n: But each one sinks when you jump off it. So you can only use it once.
+n: How far do you need to be able to jump?
+n: Pause the video, try it yourself, and follow for more problems.
+n: If you use them all on the way there, there's nothing left to come back on.
+n: So share them out. Use every other one on the way there, and use the ones that you skipped on the way back.
+n: Then the longest jump you ever have to do is {five|5} metres.
+n: Can you do any better? Look at the first bit of ice. You can only use it one way.
+n: So on the other trip, you have to jump straight over it. And that's {five|5} metres, whatever you do.
+n: So the answer is {five|5} metres.
+f: Why am I coming back?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ161 | nine-trees-ten-rows-161 | MAN GROUP | Nine trees, ten rows #161
+voices n=calm t=uncle
+n: Man Group asked this question in a real interview.
+n: You've got {nine|9} trees to plant. And you want as many straight rows of {three|3} as you can get.
+n: A tree's allowed to be in more than one row.
+n: How many rows can you make?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Put them in a square, {three|3} by {three|3}. That's {three|3} rows across, {three|3} rows down, and {two|2} diagonals. So that's {eight|8}.
+n: Now try this. Take these {two|2} trees from the sides, and move them in, towards the middle.
+n: You lose the {two|2} rows down the sides.
+n: But look what lines up. There's one here, and here, and here, and here. That's {four|4} new ones.
+n: So {eight|8}, minus {two|2}, plus {four|4}.
+n: So the answer is {ten|10} rows.
+t: Who's watering all of those?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ256 | eight-campfires-256 | DRW | Eight campfires #256
+voices n=calm s=cock
+n: {D R W|DRW} asked this question in a real interview.
+n: You're putting {eight|8} campfires on a grid. It's {eight|8} squares by {eight|8}.
+n: No {two|2} of them can be in the same row, or the same column, or on the same diagonal.
+n: How many ways can you do it?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: There are more than {four|4} billion ways to put {eight|8} fires on {sixty four|64} squares. You can't check all of those.
+n: But there has to be exactly {one|1} in every row. So go down the grid, one row at a time.
+n: Put the first one in the corner. Then find the first safe square in the next row. Then the next.
+n: When you get to a row with no safe squares, go back up, and move the last one along.
+n: That way, you skip nearly everything. You only ever have to look at about {two thousand|2,000} layouts.
+n: So the answer is {ninety two|92} ways.
+s: Has anyone brought any matches?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ268 | square-neighbours-268 | CITADEL | Square neighbours #268
+voices n=calm v=liz
+n: Citadel asked this question in a real interview.
+n: Here are {fifteen|15} cards, numbered from {one|1} to {fifteen|15}.
+n: You've got to put them in a line, so that any {two|2} next to each other add up to a square number. That's {four|4}, {nine|9}, {sixteen|16} or {twenty five|25}.
+n: What order do they go in?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Don't start guessing. Draw a line between any {two|2} cards that are allowed to be next to each other.
+n: Now look at the {eight|8}. The only thing it can go next to is the {one|1}. And the {nine|9} can only go next to the {seven|7}.
+n: If you've only got {one|1} neighbour, you have to be on the end. So those are your {two|2} ends.
+n: Now just follow the lines. {eight|8}, {one|1}, {fifteen|15}, {ten|10}, {six|6}, {three|3}, {thirteen|13}.
+n: Then {twelve|12}, {four|4}, {five|5}, {eleven|11}, {fourteen|14}, {two|2}, {seven|7} and {nine|9}.
+n: So that's the only way to do it, unless you go backwards.
+v: There's one under the sofa.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ335 | stepping-stones-335 | HSBC | Stepping stones #335
+voices n=calm h=southern
+n: {H S B C|HSBC} asked this question in a real interview.
+n: There are {eight|8} stones in a row. The number on each one's the furthest you can jump from there.
+n: What's the fewest jumps to get to the last stone?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: You'd think you should always jump as far as you can. From the first stone, that's {two|2}. But then you land on a {one|1}. And after that, it's another {one|1}.
+n: So don't look at how far you can jump. Look at how far you could get with the jump after that.
+n: So only jump {one|1}, onto the {three|3}. From there, you can get all the way to the {four|4}.
+n: And from the {four|4}, you can get straight to the end.
+n: Can you do it in {two|2}? With {two|2} jumps, the {four|4} is the furthest you can ever get.
+n: So the answer is {three|3} jumps.
+h: My socks are soaking.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ357 | crumpled-up-map-357 | OLIVER WYMAN | Crumpled up map #357
+voices n=calm r=jack
+n: Oliver Wyman asked this question in a real interview.
+n: Take a map of a park. Screw it up into a ball, and drop it on the ground, anywhere in the park.
+n: Is there always a point on the map that's right above the place it shows?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Start with a flat map. It shows the whole park. So somewhere on it, there's the exact bit of ground that it's lying on.
+n: Draw a box round that bit. It's a tiny copy of the map. And inside that, there's an even tinier one.
+n: They get smaller and smaller, and they all close in on one point. And that point's exactly where it says it is.
+n: Now screw the map up. As long as you don't tear it, nothing gets pulled apart from the bits next to it.
+n: And a mathematician called Brouwer proved that there's always at least {one|1} point that doesn't move.
+n: So yes. There's always one.
+r: We're still lost, though.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ372 | cut-out-a-cube-372 | STANDARD CHARTERED | Cut out a cube #372
+voices n=calm k=frgirl
+n: Standard Chartered asked this question in a real interview.
+n: You want to cut out one piece of paper, and fold it into a cube. So it needs {six|6} squares, joined along the edges.
+n: There are {thirty five|35} different shapes you can make with {six|6} squares.
+n: How many of them fold up into a cube?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Get rid of the bad ones first. If there are {five|5} in a row, {two|2} of them end up on top of each other. And if there's a block of {four|4}, it doesn't fold up at all.
+n: Now take the ones with {four|4} in a row. That wraps round the sides, so you just need a lid and a bottom. That gives you {six|6} shapes.
+n: If the longest row's {three|3}, there are {four|4} more that work.
+n: And if it's only {two|2}, there's just {one|1}. It looks like a staircase.
+n: {six|6}, plus {four|4}, plus {one|1}.
+n: So the answer is {eleven|11}.
+k: I'm out of sticky tape.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ373 | how-many-tents-373 | CITI | How many tents? #373
+voices n=calm c=mark
+n: Citi asked this question in a real interview.
+n: Here's a campsite. It's {eight|8} squares by {eight|8}, and each tent takes up {one|1} square.
+n: But no {two|2} tents can touch. Not even at the corners.
+n: How many tents can you fit in?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Every tent blocks the squares all the way round it. So you want them to share those gaps as much as they can.
+n: Cut the field into blocks, {two|2} squares by {two|2}.
+n: All {four|4} squares in a block touch each other. So you can never have more than {one|1} tent in a block.
+n: And there are {sixteen|16} blocks. So {sixteen|16}'s the most you could ever have.
+n: Can you really do it? Put every tent in the top left corner of its block. Now none of them touch.
+n: So the answer is {sixteen|16} tents.
+c: We're next to the toilets again.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ415 | corner-to-corner-415 | MAKO | Corner to corner #415
+voices n=calm h=grandpa
+n: Mako asked this question in a real interview.
+n: A knight's in the corner of a chessboard. It jumps {two|2} squares one way, and {one|1} square to the side.
+n: How many jumps does it take to get to the opposite corner?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: That corner's {seven|7} squares across, and {seven|7} squares up. So altogether, that's {fourteen|14}.
+n: Every jump only covers {three|3} of those. So {four|4} jumps gets you {twelve|12}. That's not enough. So you need at least {five|5}.
+n: But look at the colours. Every time it jumps, it lands on the other colour.
+n: And these {two|2} corners are the same colour. So it has to be an even number of jumps.
+n: So {five|5}'s no good. It has to be {six|6}.
+n: And here's one way to do it.
+n: So the answer is {six|6} jumps.
+h: That horse needs a sit down.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ436 | evenly-spaced-436 | UBS | Evenly spaced #436
+voices n=calm p=miku
+n: {U B S|UBS} asked this question in a real interview.
+n: {five|5} stones are in a row, all the same distance apart.
+n: You want to pick {three|3} or more of them. But the gaps between the ones you pick all have to be the same.
+n: How many ways can you do it?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Start with stones that are next to each other. There are {three|3} ways to pick {three|3} in a row.
+n: There are {two|2} ways to pick {four|4}. And there's {one|1} way to pick all {five|5}.
+n: That's {six|6}. And that's where most people stop.
+n: But the gaps can be bigger. Skip one each time, and you get the first, the third and the fifth.
+n: Skip {two|2} each time, and you run out of stones.
+n: So the answer is {seven|7} ways.
+p: I just wanted to cross.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ235 | running-out-of-air-235 | JPMORGAN CHASE | Running out of air #235
+voices n=calm d=ibra
+n: {J P Morgan|JPMorgan} asked this question in a real interview.
+n: A diver's {twenty|20} metres down. Her gauge says she's got {three|3} minutes of air left.
+n: She can go up {ten|10} metres a minute. But when she gets to {five|5} metres, she has to stop, and wait there for {three|3} minutes.
+n: Does she make it?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: {two|2} minutes going up, and {three|3} minutes waiting. That's {five|5} minutes, and she's only got {three|3}. So it doesn't look good.
+n: But the deeper you are, the more air you use. At {twenty|20} metres, it's {three|3} times as much as it is at the top. So her {three|3} minutes are really worth {nine|9}.
+n: Going up, it drops from {three|3} times as much, to the normal amount. So that's {two|2} on average, for {two|2} minutes. That uses {four|4}.
+n: Where she stops, it's {one point five|1.5} times as much. For {three|3} minutes, that's {four point five|4.5}.
+n: So she needs {eight point five|8.5}. And she's got {nine|9}.
+n: So yes. She makes it, but only just.
+d: I've left my phone down there.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ126 | three-robots-126 | IMC TRADING | Three robots #126
+voices n=calm r=roblox
+n: {I M C|IMC} asked this question in a real interview.
+n: {three|3} robots are standing at the corners of a triangle, {six|6} metres apart.
+n: Each one walks straight at the next one, at {one|1} metre a second. And they keep turning, so they're always facing each other.
+n: How long until they bump into each other?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: They go round in a spiral. So it looks like you need to work out the length of the curve. But you don't.
+n: They're all doing the same thing. So they always make a perfect triangle. It just spins, and gets smaller.
+n: So only look at {one|1} side. The robot at the back is closing the gap by {one|1} metre a second.
+n: And the one in front isn't walking straight away from it. It's cutting across, and it comes back half a metre a second.
+n: So the gap shrinks by {one point five|1.5} metres a second. And {six|6} divided by {one point five|1.5} is {four|4}.
+n: So the answer is {four|4} seconds.
+r: Sorry. Sorry. Sorry.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

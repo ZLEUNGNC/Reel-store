@@ -1,0 +1,255 @@
+# QQ32 | hundred-suspects-32 | MCKINSEY COMPANY | Hundred suspects #32
+voices n=calm s=frman
+n: McKinsey asked this question in a real interview.
+n: {one hundred|100} people are standing in a line. Some of them are liars, and they always lie. Everyone else always tells the truth.
+n: The first one says, at least {one|1} of us is a liar. The second one says, at least {two|2} of us are liars. And so on, all the way up to {one hundred|100}.
+n: How many liars are there?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Let's try {ten|10} liars. Then at least {one|1} is true, and so is at least {two|2}. All the way up to at least {ten|10}.
+n: So the first {ten|10} people are telling the truth, and everybody after them is lying.
+n: But that would make {ninety|90} liars. And we said there were {ten|10}. So that can't be right.
+n: Whatever number you try, that many people at the front are honest, and everyone else is a liar.
+n: So the {two|2} halves have to be exactly the same size.
+n: So there are {fifty|50} liars.
+s: He told me it was {fifty one|51}.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ67 | five-rocks-on-a-road-67 | BNP PARIBAS | Five rocks on a road #67
+voices n=calm c=cock
+n: {B N P Paribas|BNP Paribas} asked this question in a real interview.
+n: {five|5} rocks have landed on a patch of road. It's {two|2} metres by {two|2} metres.
+n: They could be anywhere on it. And you can't see where they are.
+n: How close together can you be sure that {two|2} of them are?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Cut the patch into {four|4} squares. Each one's {one|1} metre by {one|1} metre.
+n: There are {five|5} rocks, and only {four|4} squares. So {two|2} of the rocks have to be in the same one.
+n: And the furthest apart they can be in there is from corner to corner. That's {one point four one|1.41} metres.
+n: You can't promise any better than that. Put {one|1} on each corner of the patch, and {one|1} in the middle. Now none of them are any closer.
+n: So {two|2} of them are always within {one point four one|1.41} metres.
+c: The council said they'd fix that.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ90 | seven-balloons-three-arrows-90 | JUMP TRADING | Seven balloons, three arrows #90
+voices n=calm k=frgirl
+n: Jump Trading asked this question in a real interview.
+n: {seven|7} balloons are floating at different heights. Some are long, some are short, and some of them overlap.
+n: An arrow flies straight across, and it pops every balloon at that height.
+n: What's the fewest arrows to pop them all?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Don't aim for the biggest crowd. Find the balloon with the lowest top.
+n: Something's got to pop that one. So aim as high up on it as you can. That gives you the best chance of hitting the others as well.
+n: That gets {three|3} of them in one go.
+n: Now do the same with the ones that are left. Find the lowest top, and aim right there. That's {two|2} more.
+n: And the last {two|2} overlap as well. So one more arrow does both of those.
+n: So the answer is {three|3} arrows.
+k: It was my birthday.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ93 | back-in-line-93 | AMAZON | Back in line #93
+voices n=calm w=frwoman
+n: Amazon asked this question in a real interview.
+n: {six|6} people were standing in a queue. Now they're all mixed up.
+n: Each of them remembers {two|2} things. How tall they are, and how many people in front of them were at least as tall.
+n: How do you put them back in order?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Start with the tallest. There are two {seven|7}s. One had nobody in front, and the other one had {one|1}.
+n: Then add the next tallest. That's the {six|6}, and there was {one|1} in front. So she goes in second.
+n: Everybody who's left is shorter than that. So wherever you squeeze them in, nobody else's number changes.
+n: So the {five|5} with nobody in front goes first. The other {five|5} had {two|2} in front, so she goes in third.
+n: And the {four|4} had {four|4} people in front. So he goes in fifth.
+n: So it's {five|5}, {seven|7}, {five|5}, {six|6}, {four|4}, {seven|7}.
+w: Excuse me, I was here first.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ192 | popping-balloons-192 | OPTIVER | Popping balloons #192
+voices n=calm m=liz
+n: Optiver asked this question in a real interview.
+n: There are {four|4} balloons in a row. {three|3}, {one|1}, {five|5} and {eight|8}.
+n: When you pop one, you score its number, times the {two|2} on either side of it. If there's nothing there, that counts as {one|1}.
+n: What's the most you can score?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: If you just pop the smallest one every time, you get {seventy eight|78}.
+n: So think backwards. The last balloon has nothing next to it. So it only scores itself. So leave the {eight|8} until last.
+n: Just before that, you want something next to the {eight|8}. The {three|3} can go there. That's {three|3} times {eight|8}, which is {twenty four|24}.
+n: And before that, the {five|5} can sit between the {three|3} and the {eight|8}. That's {three|3}, times {five|5}, times {eight|8}. {one hundred and twenty|120}.
+n: So the {one|1} was only in the way. Pop that first, for {fifteen|15}.
+n: {fifteen|15}, {one hundred and twenty|120}, {twenty four|24}, and {eight|8}.
+n: So the answer is {one hundred and sixty seven|167}.
+m: I've just got the baby to sleep.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ248 | two-loos-six-people-248 | DELOITTE | Two loos, six people #248
+voices n=calm b=uncle
+n: Deloitte asked this question in a real interview.
+n: {six|6} people need the loo, and there are only {two|2} of them.
+n: The numbers are how many minutes each person needs. And you get to choose who goes next.
+n: You want everybody's time to add up to as little as possible. That's their waiting, and their own turn.
+n: What's the smallest total?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: If somebody slow goes first, everyone behind them has to stand there. So let the quick ones go first.
+n: The {two|2} and the {three|3} go in. Then the {four|4} and the {five|5}. Then the {seven|7} and the {eight|8}.
+n: On the left, they're finished after {two|2}, {six|6} and {thirteen|13} minutes. On the right, it's {three|3}, {eight|8} and {sixteen|16}.
+n: Add them all up, and that's {forty eight|48}.
+n: The first person's time gets counted {three|3} times, because there are {two|2} more people behind them. That's why it should be a small one.
+n: So the answer is {forty eight|48} minutes.
+b: I'm the {eight|8}.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ265 | one-lifeboat-265 | BAIN COMPANY | One lifeboat #265
+voices n=calm c=scot
+n: Bain asked this question in a real interview.
+n: A lifeboat gets {eleven|11} calls in one day. But there's only {one|1} boat, and it can only do one job at a time.
+n: Each bar shows when a job starts, and when it ends.
+n: What's the most jobs it can do?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Don't just take the first one that comes in. And don't look for the shortest.
+n: Always take the one that finishes first. Then the boat's free again as soon as it can be.
+n: So the first job's this one, because it's finished by {four|4}. Cross out everything that clashes with it.
+n: Out of what's left, this one finishes first, at {seven|7}. Then cross out everything that clashes with that.
+n: Then there's one that ends at {eleven|11}, and one that ends at {sixteen|16}.
+n: So the answer is {four|4} jobs.
+c: What about the other {seven|7}?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ308 | narrow-corridor-308 | D. E. SHAW | Narrow corridor #308
+voices n=calm g=german
+n: {D E Shaw|D. E. Shaw} asked this question in a real interview.
+n: {six|6} people are stuck in a narrow corridor. They're in the order {five|5}, {one|1}, {four|4}, {two|2}, {six|6}, {three|3}.
+n: You want them to go from {one|1} up to {six|6}. But only {two|2} people who are next to each other can swap places.
+n: What's the fewest swaps?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Look at every pair of people, and count the ones that are the wrong way round.
+n: The {five|5} is in front of {four|4} people that it should be behind. The {four|4} is in front of {two|2}. And the {six|6} is in front of {one|1}. That's {seven|7}.
+n: When {two|2} people swap, it only fixes that one pair. Everybody else is still on the same side of them.
+n: So you need at least {seven|7} swaps.
+n: And as long as you always swap {two|2} that are the wrong way round, every swap counts.
+n: So the answer is {seven|7} swaps.
+g: Could everybody breathe in, please?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ339 | ten-in-a-line-339 | SIG | Ten in a line #339
+voices n=calm l=southern
+n: {S I G|SIG} asked this question in a real interview.
+n: {ten|10} people stand in a line, in any order. They're all different heights.
+n: You want to find {four|4} of them who go up in height, from left to right. Or {four|4} who go down. They don't have to be next to each other.
+n: Can you always do it?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Give everybody {two|2} scores. The longest line going up that finishes with them. And the longest line going down.
+n: Now look at any {two|2} people. If the second one's taller, their up score has to be bigger. If they're shorter, their down score has to be bigger.
+n: So {two|2} people can never have the same pair of scores.
+n: Now pretend that nobody gets to {four|4}. Then every score's a {one|1}, a {two|2} or a {three|3}. And that only makes {nine|9} different pairs.
+n: But there are {ten|10} people. So somebody has to have a {four|4}.
+n: So yes. It always works.
+l: I'm wearing heels, by the way.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ346 | falling-bins-346 | BCG | Falling bins #346
+voices n=calm m=grandpa
+n: {B C G|BCG} asked this question in a real interview.
+n: There are {fourteen|14} bins in a row. {five|5} of them get pushed at the same time. The arrows show you which way.
+n: Each one knocks over the next one a second later. But if a bin gets hit from both sides at once, it stays up.
+n: How many are still standing at the end?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Don't follow every bin. Just look at the gaps between the ones that got pushed.
+n: On the left, these {two|2} are falling away from each other. So nothing ever touches the one in between.
+n: Here, they're falling towards each other, with {three|3} in the gap. The one in the middle gets hit from both sides. So it stays up.
+n: And here, there are only {two|2} in the gap. So they both go over, and there's nobody in the middle.
+n: Then there are {two|2} at the end that nobody ever gets to.
+n: So {four|4} bins are still standing.
+m: They don't collect until Thursday.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ359 | ten-hats-one-guess-359 | FIVE RINGS | Ten hats, one guess #359
+voices n=calm j=ibra
+n: Five Rings asked this question in a real interview.
+n: {ten|10} people each get a hat, with a number from {zero|0} to {nine|9}. Some of the numbers might be the same.
+n: You can see everyone's hat except your own. Then you all guess your own number, at exactly the same time.
+n: If just {one|1} of you is right, you all win. And you can make a plan before you start.
+n: What's the plan?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Think about adding up all {ten|10} hats. Nobody knows the total. But you know that it ends in something from {zero|0} to {nine|9}.
+n: That's {ten|10} different endings. And there are {ten|10} of you.
+n: So the first person pretends that it ends in {zero|0}. The next one pretends that it ends in {one|1}. And so on.
+n: Then you work out what your own hat would have to be, to make that true. And that's what you guess.
+n: Only one ending's right. But somebody's always got it.
+n: So everybody picks a different ending.
+j: I just said {seven|7}.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ375 | not-enough-rope-375 | HUDSON RIVER TRADING | Not enough rope #375
+voices n=calm r=jack
+n: Hudson River Trading asked this question in a real interview.
+n: You're on top of a tower that's {two hundred|200} metres high. And you've got a rope that's {one hundred and fifty|150} metres long.
+n: There's a hook up here, and another one on a ledge, halfway down. And you've got a knife.
+n: How do you get to the bottom?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: You could climb straight down to the ledge. But then most of your rope's still tied to the roof.
+n: So you need to get some of it back. Cut off {fifty|50} metres. Tie one end to the hook, and make a little loop in the other end.
+n: Now put the long piece halfway through the loop, and climb down both sides of it at once. It's {one hundred|100} metres, so folded in half, it goes down another {fifty|50}.
+n: That gets you to the ledge. Now let go of one side, and pull. The whole {one hundred|100} metres comes back.
+n: And that's exactly what you need for the rest.
+n: So cut off {fifty|50}, and use the {one hundred|100} twice.
+r: The lift's working again.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ414 | one-name-one-number-414 | TWO SIGMA | One name, one number #414
+voices n=calm p=mark
+n: Two Sigma asked this question in a real interview.
+n: A long line of football fans walks past you, one at a time. More than half of them support the same team.
+n: But your memory's terrible. You can only remember {one|1} team, and {one|1} number.
+n: How do you work out which team it is?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Remember the first person's team, and start at {one|1}.
+n: If the next person supports the same team, add {one|1}. If they don't, take {one|1} off.
+n: And if you're ever down to zero, forget that team, and start again with whoever comes next.
+n: Every time you take {one|1} off, {two|2} fans from different teams are cancelling each other out.
+n: But more than half of them are on the same side. So there just aren't enough of the others to cancel them all.
+n: So the team you're left with at the end is always the right one.
+p: I'm only here for the pies.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ473 | red-hats-and-blue-hats-473 | CITADEL SECURITIES | Red hats and blue hats #473
+voices n=calm b=roblox
+n: Citadel Securities asked this question in a real interview.
+n: {twenty|20} people are wearing hats, and they're all red or blue. Nobody knows what colour their own one is. And nobody's allowed to talk.
+n: They've got to make one line, with all the reds together, and all the blues together.
+n: How do they do it?
+n: Pause the video, try it yourself, and follow for more problems.
+n: They join the line one at a time. And when it's your turn, you can see everybody else's hat.
+n: So look for the place where the reds stop, and the blues start. Then step into that gap.
+n: If your hat's red, you're on the end of the reds. If it's blue, you're on the end of the blues. So you're in the right place, and you don't even know why.
+n: And if everybody in the line's the same colour so far, just stand on the end.
+n: Then the next person does exactly the same thing.
+n: So always step in where the colours meet.
+b: Can't I just take mine off?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ487 | catch-the-thief-487 | XTX MARKETS | Catch the thief #487
+voices n=calm o=mafia
+n: {X T X|XTX} asked this question in a real interview.
+n: There's a thief loose in the city. The streets make a grid, {five|5} by {five|5}.
+n: You take turns. The guards can all move {one|1} block. Then the thief can move {one|1} block.
+n: How many guards do you need to catch the thief?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: {one|1} guard can never do it. The thief finds a square of {four|4} corners, and just keeps going round it. Whenever the guard gets close, there's always a safe corner to go to.
+n: With {two|2} guards, it's different. One of them gets level with the thief going across, and stays level. The other one does the same going up and down.
+n: Now if the thief runs, one guard copies, and the other one closes in. If the thief stops, they both get closer.
+n: So the thief gets pushed towards the edge of the city, and then into a corner.
+n: So you need {two|2} guards.
+o: He got on a bus.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ110 | six-lifejackets-110 | KPMG | Six lifejackets #110
+voices n=calm h=cock
+n: {K P M G|KPMG} asked this question in a real interview.
+n: {six|6} people need a lifejacket. There are {six|6} of them, all different sizes.
+n: Each line shows you which ones fit which person.
+n: What's the most people you can fit?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: If everybody just grabs the first one that fits them, {four|4} people get one. And the other {two|2} get nothing.
+n: But number {one|1} took the B, and they could've worn the C instead. So swap them over, and now the B's free for number {six|6}.
+n: That's {five|5}. So can you do all {six|6}?
+n: Look at these {three|3} people. Between them, they only fit {two|2} of the jackets. So one of them always misses out.
+n: So the answer is {five|5} people.
+h: Have you got it in black?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ164 | fighting-over-pizza-164 | AKUNA CAPITAL | Fighting over pizza #164
+voices n=calm f=miku
+n: Akuna asked this question in a real interview.
+n: Here are {four|4} pizza boxes in a row. They've got {three|3}, {nine|9}, {one|1} and {two|2} slices in them.
+n: You and your friend take turns. You can only take a box from one of the {two|2} ends. And you go first.
+n: Which box should you take?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: You really want the {nine|9}. But you can't get to it yet.
+n: If you take the {three|3}, then the {nine|9}'s on the end. And it's your friend's turn. So that's gone.
+n: So take the {two|2} instead. It looks like a bad idea. But now, your friend has to take the {three|3} or the {one|1}.
+n: And whichever one they take, the {nine|9}'s on the end. And it's your turn.
+n: So you finish with {eleven|11} slices, and they get {four|4}.
+n: So take the {two|2}.
+f: I'm not even that hungry.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
