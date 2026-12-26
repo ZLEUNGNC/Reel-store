@@ -20,6 +20,7 @@ Read `reels/WRITERS.md` first and follow it. It says exactly what else to read, 
 
 **Check these on every sheet before you hand it back.** They're what gets sent back most.
 
+- **Never a blank picture.** While the sign leaves (1 to 3 seconds in), the place is already there and the camera is moving over it. Not plain sky.
 - **The first two seconds:** only the firm's sign and its title. No labels or numbers on top of it.
 - **Every line of the facts moves something.** If the script says "2 lights both change", two lights change. If it says "a bad one lies", we see one lie. A still picture with a label isn't enough, and that goes for the lines before the question too.
 - **Big.** What matters fills the width of the picture. Numbers on objects are readable on the sheet. If you have to zoom in to read it, it's too small.
@@ -31,6 +32,10 @@ Read `reels/WRITERS.md` first and follow it. It says exactly what else to read, 
 
 - **While the voice says "pause the video", everything needed to solve it is on screen.** Prices, distances, times and names stay up from when they're introduced until the working starts.
 - **Water looks like water.** Blue, never brown, or it reads as a road.
+
+- **Four working lines on the board at most**, or the answer lands on top of the captions.
+- **Labels stay clear** of the question at the top and the board at the bottom.
+- **Look back at the other files in your style** before picking a look. Two reels in one style shouldn't share a set, a time of day and a camera angle.
 
 **Found out the hard way**
 
