@@ -1,7 +1,7 @@
 // The 3D quant reels. Every one runs the same way, whatever it looks like, and every one has a quip from somebody in the scene just before the ending:
 //   banner -> facts (each number stays) -> the final question, big -> "pause the video" -> the question shrinks and stays pinned -> working, one line under another, nothing removed -> ending.
 // lesson({ skin, n, ask, facts, work, answer, feats, set(s), draw(k) }) makes the reel. The looks are in skins.mjs.
-import * as X from './gfx.mjs'; import * as K from './kit.mjs'; import { when, plate } from './quant.mjs'; import { say, fin, small, hs } from './flat.mjs';
+import * as X from './gfx.mjs'; import * as K from './kit.mjs'; import { when, plate } from './quant.mjs'; import { say, fin, small, hs, endW } from './flat.mjs';
 const { cl, lerp, eio, eo, ei, back, N, THREE, G, sin, cos, PI, TAU } = K; export { when, plate, hs }; const W = 1080, H = 1920;
 // ---- text with colours in it: 'drop = {b|50} − {n|10}'. Letters are the skin's colours: g gold, b blue, n green, r red, p purple, s soft, w normal
 const MEMO = new Map(); const parse = s => { let p = MEMO.get(s); if (!p) { p = []; let i = 0; for (const m of s.matchAll(/\{(\w)\|([^}]*)\}/g)) { if (m.index > i) p.push(['w', s.slice(i, m.index)]); p.push([m[1], m[2]]); i = m.index + m[0].length; } if (i < s.length) p.push(['w', s.slice(i)]); MEMO.set(s, p); } return p; };
@@ -51,7 +51,7 @@ export const lesson = d => {
   const rows = (d.work || []).map(r => { const o = typeof r[r.length - 1] === 'object' && !Array.isArray(r[r.length - 1]) ? r[r.length - 1] : {}; const p = []; for (let i = 0; i + 1 < r.length + (o === r[r.length - 1] ? 0 : 1) && typeof r[i + 1] === 'string'; i += 2) p.push([r[i], r[i + 1]]); return { p, o }; });
   return { hook: false, foot: false, cap: false, noend: true, apron: false, tail: 1.1, end: null, ...d, gap, shots, look: { blur: 0, vig: .1, ...(d.look || {}) },
     set(s, sc) {
-      const at = w => when(s, w), M = s.M = { q: s.wt(q) - .12, p: s.wt(q + 1), s: s.wt(q + 2) - .82, e: s.wt(n, 'Now') - .1 };
+      const at = w => when(s, w), M = s.M = { q: s.wt(q) - .12, p: s.wt(q + 1), s: s.wt(q + 2) - .82, e: s.wt(n, endW(s)) - .1 };
       s.pin = t => eio((t - M.s) / .7); s.askK = t => cl((t - M.q) / .4); s.cy = t => lerp(lerp(D.cy[0], D.cy[1], eio((t - M.q) / .8)), D.cy[2], s.pin(t)); s.cams.path = () => ({ eye: [0, 1, 6], look: [0, 1, 0], fov: 34 });
       const tick = d.set ? d.set(s, sc) : null;
       if (!d.quiet) { (d.facts || []).forEach(f => s.sfx.push({ n: 'pop', t: at(f[0]), g: .3 })); rows.forEach(r => s.sfx.push({ n: 'tick', t: at(r.p[0][0]), g: .45 })); } s.sfx.push({ n: 'whoosh', t: .8, g: .4 }, { n: 'ding', t: M.q, g: .5 }, { n: 'swish', t: M.s, g: .4 }); if (d.answer) s.sfx.push({ n: 'bell', t: at(d.answer[0]), g: .7 });

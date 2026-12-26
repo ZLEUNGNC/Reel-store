@@ -33045,6 +33045,1222 @@
 ]
 },
 {
+"id": "QQ49",
+"slug": "shoelace-at-the-gate-49",
+"firm": "BAIN COMPANY",
+"title": "Shoelace at the gate #49",
+"voices": {
+"n": "calm",
+"g": "germangirl"
+},
+"lines": [
+{
+"who": "n",
+"text": "Bain asked this question in a real interview.",
+"files": [
+"rp_2311366350e3"
+]
+},
+{
+"who": "n",
+"text": "It's the last call for your flight. The way to the gate is part floor, and part moving walkway.",
+"files": [
+"rp_064b2610422b"
+]
+},
+{
+"who": "n",
+"text": "Your shoelace comes undone. It takes {twenty|20} seconds to tie, and you have to stand still to do it.",
+"files": [
+"rp_0ad6dccd2d15"
+]
+},
+{
+"who": "n",
+"text": "Should you tie it on the floor, or on the walkway?",
+"files": [
+"rp_eaa7d0a2e88a"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "It feels like it can't matter. {Twenty|20} seconds is {twenty|20} seconds.",
+"files": [
+"rp_267844dca962"
+]
+},
+{
+"who": "n",
+"text": "Say you walk {one|1} metre a second, and the walkway does the same.",
+"files": [
+"rp_a6db22d64e90"
+]
+},
+{
+"who": "n",
+"text": "Stop on the floor, and you go nowhere. So you lose all {twenty|20} seconds.",
+"files": [
+"rp_db0965c4b23f"
+]
+},
+{
+"who": "n",
+"text": "Stop on the walkway, and it still carries you {twenty|20} metres.",
+"files": [
+"rp_2019693812c1"
+]
+},
+{
+"who": "n",
+"text": "If you'd kept walking, those {twenty|20} metres would have taken {ten|10} seconds. So stopping only costs you {ten|10}.",
+"files": [
+"rp_1fff7bb4cffb"
+]
+},
+{
+"who": "n",
+"text": "So tie it on the walkway.",
+"files": [
+"rp_f5fc99701caa"
+]
+},
+{
+"who": "g",
+"text": "Your flight's delayed, by the way.",
+"files": [
+"germangirl_6c17c115b91d"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ243",
+"slug": "lifeguard-243",
+"firm": "JUMP TRADING",
+"title": "Lifeguard #243",
+"voices": {
+"n": "calm",
+"s": "southern"
+},
+"lines": [
+{
+"who": "n",
+"text": "Jump Trading asked this question in a real interview.",
+"files": [
+"rp_1aa63075eff3"
+]
+},
+{
+"who": "n",
+"text": "You're a lifeguard, {ten|10} metres up the beach from the water.",
+"files": [
+"rp_593399e0d39c"
+]
+},
+{
+"who": "n",
+"text": "Somebody's in trouble. They're {twenty|20} metres out, and {thirty|30} metres along.",
+"files": [
+"rp_81c95ee45623"
+]
+},
+{
+"who": "n",
+"text": "You run at {seven|7} metres a second, but you only swim at {two|2}.",
+"files": [
+"rp_ef89c0013056"
+]
+},
+{
+"who": "n",
+"text": "Where should you get into the water?",
+"files": [
+"rp_1e675a59708d"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"rp_b240a2ac86b4"
+]
+},
+{
+"who": "n",
+"text": "Go straight at them, and you swim {twenty eight|28} metres. That takes about {sixteen|16} seconds.",
+"files": [
+"rp_81db6c245655"
+]
+},
+{
+"who": "n",
+"text": "Swimming's the slow part. So run further along the sand, and swim less.",
+"files": [
+"rp_cc0a3cef8a6d"
+]
+},
+{
+"who": "n",
+"text": "But run until you're right in front of them, and the run gets too long. That's {fourteen point five|14.5} seconds.",
+"files": [
+"rp_ec0112b9de69"
+]
+},
+{
+"who": "n",
+"text": "The best spot is just before that. It takes {fourteen point two|14.2} seconds, and nothing beats it.",
+"files": [
+"rp_e38d9115529d"
+]
+},
+{
+"who": "n",
+"text": "So get in about {twenty four|24} metres along.",
+"files": [
+"rp_121f04e6a5a4"
+]
+},
+{
+"who": "s",
+"text": "It's fine. I can stand up here.",
+"files": [
+"southern_a9c713ca54b7"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ365",
+"slug": "books-off-the-edge-365",
+"firm": "MILLENNIUM",
+"title": "Books off the edge #365",
+"voices": {
+"n": "calm",
+"l": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "Millennium asked this question in a real interview.",
+"files": [
+"rp_89a5f316d14c"
+]
+},
+{
+"who": "n",
+"text": "You've got {four|4} identical books, stacked at the edge of a table.",
+"files": [
+"rp_58ce95977158"
+]
+},
+{
+"who": "n",
+"text": "You can slide each one out as far as you like. No glue, and nothing on top to hold them down.",
+"files": [
+"rp_781f72fcfaf3"
+]
+},
+{
+"who": "n",
+"text": "Can the top book get completely past the edge?",
+"files": [
+"rp_560868d33f9e"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "Start with the top book, and work down. On its own, it balances with a half hanging over.",
+"files": [
+"rp_ad427b83b5c4"
+]
+},
+{
+"who": "n",
+"text": "Now slide the next book out underneath. Those {two|2} together balance a quarter further out.",
+"files": [
+"rp_0c3dd65e6673"
+]
+},
+{
+"who": "n",
+"text": "The third book gets you another sixth. And the last one gets you an eighth.",
+"files": [
+"rp_1c763d29d310"
+]
+},
+{
+"who": "n",
+"text": "Add them up. A half, a quarter, a sixth and an eighth is {one point oh four|1.04} books.",
+"files": [
+"rp_70dfabedacd7"
+]
+},
+{
+"who": "n",
+"text": "So yes. The whole top book is past the edge, and nothing falls.",
+"files": [
+"rp_bacdd060ced2"
+]
+},
+{
+"who": "l",
+"text": "Those are due back tomorrow.",
+"files": [
+"liz_e4a0a1aa7c48"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ382",
+"slug": "cheese-cubes-382",
+"firm": "DELOITTE",
+"title": "Cheese cubes #382",
+"voices": {
+"n": "liz",
+"m": "miku"
+},
+"lines": [
+{
+"who": "n",
+"text": "Deloitte asked this question in a real interview.",
+"files": [
+"liz_1948f072a772"
+]
+},
+{
+"who": "n",
+"text": "Here's a block of cheese. You want to cut it into {twenty seven|27} little cubes.",
+"files": [
+"liz_c6af365f5ef9"
+]
+},
+{
+"who": "n",
+"text": "Every cut is one straight slice. And between cuts, you can stack the pieces up however you like.",
+"files": [
+"liz_31b0fbaf3d9a"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest cuts?",
+"files": [
+"liz_f1beb44e6b11"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"liz_209b55bddd03"
+]
+},
+{
+"who": "n",
+"text": "The obvious way is {two|2} cuts in each direction. That's {six|6}.",
+"files": [
+"liz_353833d20a44"
+]
+},
+{
+"who": "n",
+"text": "Stacking the pieces feels like it should save you one. But it can't.",
+"files": [
+"liz_a8cae753e5a1"
+]
+},
+{
+"who": "n",
+"text": "Look at the little cube right in the middle. It has {six|6} faces, and none of them are on the outside.",
+"files": [
+"liz_6327573b6016"
+]
+},
+{
+"who": "n",
+"text": "So all {six|6} of them have to be cut. And one straight slice can only ever make {one|1} of them.",
+"files": [
+"liz_5c94d806dd68"
+]
+},
+{
+"who": "n",
+"text": "{Six|6} faces, {six|6} slices. So the answer is {six|6} cuts.",
+"files": [
+"liz_c36ed1d08f04"
+]
+},
+{
+"who": "m",
+"text": "I'd have had it in one bite.",
+"files": [
+"miku_dffd0f61fcbe"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"liz_30a5b43636dd"
+]
+}
+]
+},
+{
+"id": "QQ120",
+"slug": "new-shortcut-120",
+"firm": "OLIVER WYMAN",
+"title": "New shortcut #120",
+"voices": {
+"n": "priya",
+"c": "cock"
+},
+"lines": [
+{
+"who": "n",
+"text": "Oliver Wyman asked this question in a real interview.",
+"files": [
+"priya_cf86d9569c03"
+]
+},
+{
+"who": "n",
+"text": "Every morning, {four thousand|4,000} people drive from home to work. There are {two|2} routes.",
+"files": [
+"priya_7e3712cda387"
+]
+},
+{
+"who": "n",
+"text": "Each route has a wide road that always takes {forty five|45} minutes.",
+"files": [
+"priya_52252f7d458b"
+]
+},
+{
+"who": "n",
+"text": "It also has a narrow road. That one takes {one|1} minute for every {hundred|100} cars on it.",
+"files": [
+"priya_4c8ae7380f73"
+]
+},
+{
+"who": "n",
+"text": "Then the council opens a shortcut in the middle, and it takes no time at all.",
+"files": [
+"priya_3639041dc048"
+]
+},
+{
+"who": "n",
+"text": "How long does everyone's drive take now?",
+"files": [
+"priya_7d4be27ef497"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"priya_d3ff904f68ad"
+]
+},
+{
+"who": "n",
+"text": "Before, they split evenly. {Two thousand|2,000} cars makes the narrow road {twenty|20} minutes. Add {forty five|45}, and that's {sixty five|65}.",
+"files": [
+"priya_86ed65fbc133"
+]
+},
+{
+"who": "n",
+"text": "But even with every car on it, a narrow road only takes {forty|40}. So nobody picks the {forty five|45} minute road any more.",
+"files": [
+"priya_d844ab9c37d1"
+]
+},
+{
+"who": "n",
+"text": "Now everyone takes both narrow roads, with the shortcut in between. That's {forty|40}, plus another {forty|40}.",
+"files": [
+"priya_3ab9ffdca422"
+]
+},
+{
+"who": "n",
+"text": "So the drive now takes {eighty|80} minutes. The shortcut made it slower for everybody.",
+"files": [
+"priya_7b11174e97e4"
+]
+},
+{
+"who": "c",
+"text": "Well, the council's very pleased with it.",
+"files": [
+"cock_377963cded4e"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"priya_119140d75381"
+]
+}
+]
+},
+{
+"id": "QQ323",
+"slug": "two-balls-one-bounce-323",
+"firm": "OPTIVER",
+"title": "Two balls, one bounce #323",
+"voices": {
+"n": "calm",
+"w": "grandpa"
+},
+"lines": [
+{
+"who": "n",
+"text": "Optiver asked this question in a real interview.",
+"files": [
+"rp_cf11f9c963db"
+]
+},
+{
+"who": "n",
+"text": "Put a tennis ball on top of a basketball, and drop them together.",
+"files": [
+"rp_99c282d3652e"
+]
+},
+{
+"who": "n",
+"text": "The basketball's much heavier, and every bounce is perfect. No speed gets lost.",
+"files": [
+"rp_6e794121cf93"
+]
+},
+{
+"who": "n",
+"text": "How high does the tennis ball go?",
+"files": [
+"rp_f0be641d2218"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "They fall together, so they reach the ground at the same speed. Call it {one|1}.",
+"files": [
+"rp_58353cc24372"
+]
+},
+{
+"who": "n",
+"text": "The basketball bounces first. Now it's going up at {one|1}, and the tennis ball's still coming down at {one|1}.",
+"files": [
+"rp_0c0f895522b1"
+]
+},
+{
+"who": "n",
+"text": "So they meet at a speed of {two|2}. And in a perfect bounce, they split up at {two|2} as well.",
+"files": [
+"rp_729e4119f238"
+]
+},
+{
+"who": "n",
+"text": "The basketball barely notices. It's still going up at {one|1}. So the tennis ball leaves at {one|1} plus {two|2}. That's {three|3}.",
+"files": [
+"rp_e518637470b0"
+]
+},
+{
+"who": "n",
+"text": "{Three|3} times the speed gets you {three|3} times {three|3} the height.",
+"files": [
+"rp_a207fd946955"
+]
+},
+{
+"who": "n",
+"text": "So it goes {nine|9} times as high as you dropped it.",
+"files": [
+"rp_753d4c24013b"
+]
+},
+{
+"who": "w",
+"text": "That'll be my window, then.",
+"files": [
+"grandpa_7809276b03b9"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ483",
+"slug": "lights-out-483",
+"firm": "GOOGLE",
+"title": "Lights out #483",
+"voices": {
+"n": "calm",
+"p": "jack"
+},
+"lines": [
+{
+"who": "n",
+"text": "Google asked this question in a real interview.",
+"files": [
+"rp_324e89ff71b0"
+]
+},
+{
+"who": "n",
+"text": "This door only opens when all {nine|9} lights are off. Right now, just the middle one is on.",
+"files": [
+"rp_32c686ee0531"
+]
+},
+{
+"who": "n",
+"text": "Press a light, and it flips. So do the ones directly above, below, left and right.",
+"files": [
+"rp_889d8381f51c"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest presses to turn everything off?",
+"files": [
+"rp_049dbf008685"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"rp_b240a2ac86b4"
+]
+},
+{
+"who": "n",
+"text": "Press the middle, and it goes off. But now the {four|4} lights around it are on.",
+"files": [
+"rp_35a78f81afa0"
+]
+},
+{
+"who": "n",
+"text": "So press those {four|4} as well. Watch the corners. Each one gets flipped {twice|twice}, so it stays off.",
+"files": [
+"rp_1bf10fba0f7e"
+]
+},
+{
+"who": "n",
+"text": "Those {four|4} lights get flipped twice too. Once by the middle, and once by themselves. So they end up off.",
+"files": [
+"rp_8957aad7b679"
+]
+},
+{
+"who": "n",
+"text": "And the middle gets flipped {five|5} times in total. So that's off as well.",
+"files": [
+"rp_e2b5cceac828"
+]
+},
+{
+"who": "n",
+"text": "The order never matters, so there are {five hundred and twelve|512} ways to press this. Only one of them works.",
+"files": [
+"rp_3e9e53a8a672"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {five|5} presses.",
+"files": [
+"rp_e1413204dd17"
+]
+},
+{
+"who": "p",
+"text": "Great. Now I can't see the door.",
+"files": [
+"jack_8b869556e196"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ381",
+"slug": "frog-swap-381",
+"firm": "SIG",
+"title": "Frog swap #381",
+"voices": {
+"n": "calm",
+"f": "mark"
+},
+"lines": [
+{
+"who": "n",
+"text": "{S I G|SIG} asked this question in a real interview.",
+"files": [
+"rp_130d7d409314"
+]
+},
+{
+"who": "n",
+"text": "{Three|3} green frogs and {three|3} orange frogs are facing each other, with one empty lily pad in between.",
+"files": [
+"rp_f48c5c264b8a"
+]
+},
+{
+"who": "n",
+"text": "A frog can step forward onto the empty pad, or hop over one frog to land on it. Nobody can go backwards.",
+"files": [
+"rp_ceae97b2087a"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest moves for them to swap sides?",
+"files": [
+"rp_0563f194b1ba"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "Every green frog has to get past every orange frog. That's {three|3} times {three|3}, so there are {nine|9} hops.",
+"files": [
+"rp_f00e0e2e6dda"
+]
+},
+{
+"who": "n",
+"text": "Now count the distance. Each frog ends up {four|4} pads further along. {Six|6} frogs makes {twenty four|24} pads.",
+"files": [
+"rp_ea80317c97d2"
+]
+},
+{
+"who": "n",
+"text": "A hop covers {two|2} pads, so the {nine|9} hops cover {eighteen|18}. The last {six|6} have to be single steps.",
+"files": [
+"rp_8f1122cb8e5d"
+]
+},
+{
+"who": "n",
+"text": "{Nine|9} hops and {six|6} steps. And you can actually do it.",
+"files": [
+"rp_bad344a49abd"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {fifteen|15} moves.",
+"files": [
+"rp_3f5f02054daf"
+]
+},
+{
+"who": "f",
+"text": "I preferred my old pad.",
+"files": [
+"mark_0e58b02f5207"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ244",
+"slug": "rolling-coin-244",
+"firm": "VIRTU FINANCIAL",
+"title": "Rolling coin #244",
+"voices": {
+"n": "deep",
+"g": "mafia"
+},
+"lines": [
+{
+"who": "n",
+"text": "Virtu asked this question in a real interview.",
+"files": [
+"deep_79f7c0df48c3"
+]
+},
+{
+"who": "n",
+"text": "Two identical coins are lying flat on a table, just touching.",
+"files": [
+"deep_78f5f572b0a1"
+]
+},
+{
+"who": "n",
+"text": "One of them stays still. The other one rolls all the way around it, without slipping, until it's back where it started.",
+"files": [
+"deep_7b57e3db1c64"
+]
+},
+{
+"who": "n",
+"text": "How many full turns does the rolling coin make?",
+"files": [
+"deep_bac49dd3ea89"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"deep_6e1137a0f22d"
+]
+},
+{
+"who": "n",
+"text": "The edges are the same length. So most people say {one|1}.",
+"files": [
+"deep_ccf02124c0f5"
+]
+},
+{
+"who": "n",
+"text": "But watch the arrow. Halfway round, it's pointing up again. That's already one full turn.",
+"files": [
+"deep_afeab1b0d97c"
+]
+},
+{
+"who": "n",
+"text": "Here's why. Follow the middle of the coin that's moving. It's {two|2} radiuses from the centre, not {one|1}.",
+"files": [
+"deep_93d478c8104e"
+]
+},
+{
+"who": "n",
+"text": "So the middle goes round a circle that's twice as long as the edge of the coin.",
+"files": [
+"deep_753f00915256"
+]
+},
+{
+"who": "n",
+"text": "Twice the distance means twice the turns.",
+"files": [
+"deep_679e09a23364"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {two|2} full turns.",
+"files": [
+"deep_09c578020c5a"
+]
+},
+{
+"who": "g",
+"text": "I had fifty on it being one.",
+"files": [
+"mafia_ca35649e2a9b"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"deep_4a685d7259fc"
+]
+}
+]
+},
+{
+"id": "QQ380",
+"slug": "lying-guards-380",
+"firm": "BLACKROCK",
+"title": "Lying guards #380",
+"voices": {
+"n": "calm",
+"g": "scot"
+},
+"lines": [
+{
+"who": "n",
+"text": "BlackRock asked this question in a real interview.",
+"files": [
+"rp_2f64aef0205d"
+]
+},
+{
+"who": "n",
+"text": "Two guards stand at a gate. The first one lies on Monday, Tuesday and Wednesday.",
+"files": [
+"rp_5fe71ea17c99"
+]
+},
+{
+"who": "n",
+"text": "The second one lies on Thursday, Friday and Saturday. The rest of the time, they both tell the truth.",
+"files": [
+"rp_db6e6241f293"
+]
+},
+{
+"who": "n",
+"text": "Today, they both say, yesterday was one of my lying days.",
+"files": [
+"rp_172a150e4c43"
+]
+},
+{
+"who": "n",
+"text": "What day is it?",
+"files": [
+"rp_8c97ca884304"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "Take the first guard. If he's telling the truth, he must have just finished lying. That's Thursday.",
+"files": [
+"rp_6e6c3eea2cee"
+]
+},
+{
+"who": "n",
+"text": "If he's lying, then he can't have lied yesterday. So he's only just started. That's Monday.",
+"files": [
+"rp_941e7e4bb218"
+]
+},
+{
+"who": "n",
+"text": "Now the second guard. He finishes on Saturday, so he could say it on Sunday. And he starts on Thursday.",
+"files": [
+"rp_8bc25cbdc966"
+]
+},
+{
+"who": "n",
+"text": "Only one day is on both lists.",
+"files": [
+"rp_b735b60d0927"
+]
+},
+{
+"who": "n",
+"text": "So today is Thursday.",
+"files": [
+"rp_9d5a4050fa0f"
+]
+},
+{
+"who": "g",
+"text": "No it isn't. It's Tuesday.",
+"files": [
+"scot_9e5af984a7c7"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ467",
+"slug": "missing-corners-467",
+"firm": "IMC TRADING",
+"title": "Missing corners #467",
+"voices": {
+"n": "calm",
+"b": "cock"
+},
+"lines": [
+{
+"who": "n",
+"text": "{I M C|IMC} asked this question in a real interview.",
+"files": [
+"rp_e3d329eee2a0"
+]
+},
+{
+"who": "n",
+"text": "This floor is {eight|8} squares by {eight|8}. But two opposite corners are missing, so there are {sixty two|62} squares left.",
+"files": [
+"rp_c1cfcbeab268"
+]
+},
+{
+"who": "n",
+"text": "You've got {thirty one|31} tiles, and each one covers exactly {two|2} squares.",
+"files": [
+"rp_9665bba95f5c"
+]
+},
+{
+"who": "n",
+"text": "Can you cover the whole floor?",
+"files": [
+"rp_f18fdc094c2e"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "The numbers look fine. {Thirty one|31} times {two|2} is {sixty two|62}.",
+"files": [
+"rp_be47fa7166bd"
+]
+},
+{
+"who": "n",
+"text": "But colour the floor like a chessboard. Wherever you put a tile, it covers one red square and one white square.",
+"files": [
+"rp_63a071ea435c"
+]
+},
+{
+"who": "n",
+"text": "So {thirty one|31} tiles need {thirty one|31} reds, and {thirty one|31} whites.",
+"files": [
+"rp_7408ee209ff8"
+]
+},
+{
+"who": "n",
+"text": "Now look at the {two|2} missing corners. They were both white.",
+"files": [
+"rp_672b9874516d"
+]
+},
+{
+"who": "n",
+"text": "That leaves {thirty two|32} reds, and only {thirty|30} whites.",
+"files": [
+"rp_de23f3776956"
+]
+},
+{
+"who": "n",
+"text": "So no. However you do it, two red squares get left over.",
+"files": [
+"rp_b0b406282f8e"
+]
+},
+{
+"who": "b",
+"text": "I'd just put a rug on it.",
+"files": [
+"cock_df8d8af9e570"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ413",
+"slug": "average-pay-413",
+"firm": "DEUTSCHE BANK",
+"title": "Average pay #413",
+"voices": {
+"m": "priya",
+"s": "sam",
+"l": "frgirl"
+},
+"lines": [
+{
+"who": "m",
+"text": "Deutsche Bank asked this question in a real interview.",
+"files": [
+"priya_b7c1a77623c9"
+]
+},
+{
+"who": "m",
+"text": "{Five|5} friends want to know their average salary.",
+"files": [
+"priya_2ebf26725986"
+]
+},
+{
+"who": "m",
+"text": "But nobody wants to tell the others what they earn. All they can do is message one person at a time.",
+"files": [
+"priya_29622bc9acd2"
+]
+},
+{
+"who": "m",
+"text": "How do they find the average?",
+"files": [
+"priya_057554dfc9fb"
+]
+},
+{
+"who": "m",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"priya_d3ff904f68ad"
+]
+},
+{
+"who": "s",
+"text": "I'll go first. I think of a big secret number. Then I add my salary, and send the total to the next person.",
+"files": [
+"sam_ef366cbafb36"
+]
+},
+{
+"who": "l",
+"text": "I can't work out his salary, because I don't know his secret number. So I add mine, and pass it on.",
+"files": [
+"frgirl_74b7110dcfb8"
+]
+},
+{
+"who": "m",
+"text": "Everybody adds their own, until the total gets back to him.",
+"files": [
+"priya_e192554476c1"
+]
+},
+{
+"who": "s",
+"text": "Then I take my secret number off again. What's left is all {five|5} salaries added up.",
+"files": [
+"sam_7f627eca9d88"
+]
+},
+{
+"who": "s",
+"text": "Divide that by {five|5}, and there's the average.",
+"files": [
+"sam_fc5766be5b34"
+]
+},
+{
+"who": "m",
+"text": "So hide the first salary behind a secret number, and nobody finds out a thing.",
+"files": [
+"priya_fba3d696cc31"
+]
+},
+{
+"who": "l",
+"text": "So which one of you is dragging it down?",
+"files": [
+"frgirl_8932e78ce9b6"
+]
+},
+{
+"who": "m",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"priya_119140d75381"
+]
+}
+]
+},
+{
 "id": "301",
 "slug": "twas-the-night-before-christmas",
 "firm": "Goldman Sachs",

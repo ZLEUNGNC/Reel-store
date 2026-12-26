@@ -1,0 +1,177 @@
+# QQ49 | shoelace-at-the-gate-49 | BAIN COMPANY | Shoelace at the gate #49
+voices n=calm g=germangirl
+n: Bain asked this question in a real interview.
+n: It's the last call for your flight. The way to the gate is part floor, and part moving walkway.
+n: Your shoelace comes undone. It takes {twenty|20} seconds to tie, and you have to stand still to do it.
+n: Should you tie it on the floor, or on the walkway?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: It feels like it can't matter. {Twenty|20} seconds is {twenty|20} seconds.
+n: Say you walk {one|1} metre a second, and the walkway does the same.
+n: Stop on the floor, and you go nowhere. So you lose all {twenty|20} seconds.
+n: Stop on the walkway, and it still carries you {twenty|20} metres.
+n: If you'd kept walking, those {twenty|20} metres would have taken {ten|10} seconds. So stopping only costs you {ten|10}.
+n: So tie it on the walkway.
+g: Your flight's delayed, by the way.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ243 | lifeguard-243 | JUMP TRADING | Lifeguard #243
+voices n=calm s=southern
+n: Jump Trading asked this question in a real interview.
+n: You're a lifeguard, {ten|10} metres up the beach from the water.
+n: Somebody's in trouble. They're {twenty|20} metres out, and {thirty|30} metres along.
+n: You run at {seven|7} metres a second, but you only swim at {two|2}.
+n: Where should you get into the water?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Go straight at them, and you swim {twenty eight|28} metres. That takes about {sixteen|16} seconds.
+n: Swimming's the slow part. So run further along the sand, and swim less.
+n: But run until you're right in front of them, and the run gets too long. That's {fourteen point five|14.5} seconds.
+n: The best spot is just before that. It takes {fourteen point two|14.2} seconds, and nothing beats it.
+n: So get in about {twenty four|24} metres along.
+s: It's fine. I can stand up here.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ365 | books-off-the-edge-365 | MILLENNIUM | Books off the edge #365
+voices n=calm l=liz
+n: Millennium asked this question in a real interview.
+n: You've got {four|4} identical books, stacked at the edge of a table.
+n: You can slide each one out as far as you like. No glue, and nothing on top to hold them down.
+n: Can the top book get completely past the edge?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Start with the top book, and work down. On its own, it balances with a half hanging over.
+n: Now slide the next book out underneath. Those {two|2} together balance a quarter further out.
+n: The third book gets you another sixth. And the last one gets you an eighth.
+n: Add them up. A half, a quarter, a sixth and an eighth is {one point oh four|1.04} books.
+n: So yes. The whole top book is past the edge, and nothing falls.
+l: Those are due back tomorrow.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ382 | cheese-cubes-382 | DELOITTE | Cheese cubes #382
+voices n=liz m=miku
+n: Deloitte asked this question in a real interview.
+n: Here's a block of cheese. You want to cut it into {twenty seven|27} little cubes.
+n: Every cut is one straight slice. And between cuts, you can stack the pieces up however you like.
+n: What's the fewest cuts?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: The obvious way is {two|2} cuts in each direction. That's {six|6}.
+n: Stacking the pieces feels like it should save you one. But it can't.
+n: Look at the little cube right in the middle. It has {six|6} faces, and none of them are on the outside.
+n: So all {six|6} of them have to be cut. And one straight slice can only ever make {one|1} of them.
+n: {Six|6} faces, {six|6} slices. So the answer is {six|6} cuts.
+m: I'd have had it in one bite.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ120 | new-shortcut-120 | OLIVER WYMAN | New shortcut #120
+voices n=priya c=cock
+n: Oliver Wyman asked this question in a real interview.
+n: Every morning, {four thousand|4,000} people drive from home to work. There are {two|2} routes.
+n: Each route has a wide road that always takes {forty five|45} minutes.
+n: It also has a narrow road. That one takes {one|1} minute for every {hundred|100} cars on it.
+n: Then the council opens a shortcut in the middle, and it takes no time at all.
+n: How long does everyone's drive take now?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Before, they split evenly. {Two thousand|2,000} cars makes the narrow road {twenty|20} minutes. Add {forty five|45}, and that's {sixty five|65}.
+n: But even with every car on it, a narrow road only takes {forty|40}. So nobody picks the {forty five|45} minute road any more.
+n: Now everyone takes both narrow roads, with the shortcut in between. That's {forty|40}, plus another {forty|40}.
+n: So the drive now takes {eighty|80} minutes. The shortcut made it slower for everybody.
+c: Well, the council's very pleased with it.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ323 | two-balls-one-bounce-323 | OPTIVER | Two balls, one bounce #323
+voices n=calm w=grandpa
+n: Optiver asked this question in a real interview.
+n: Put a tennis ball on top of a basketball, and drop them together.
+n: The basketball's much heavier, and every bounce is perfect. No speed gets lost.
+n: How high does the tennis ball go?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: They fall together, so they reach the ground at the same speed. Call it {one|1}.
+n: The basketball bounces first. Now it's going up at {one|1}, and the tennis ball's still coming down at {one|1}.
+n: So they meet at a speed of {two|2}. And in a perfect bounce, they split up at {two|2} as well.
+n: The basketball barely notices. It's still going up at {one|1}. So the tennis ball leaves at {one|1} plus {two|2}. That's {three|3}.
+n: {Three|3} times the speed gets you {three|3} times {three|3} the height.
+n: So it goes {nine|9} times as high as you dropped it.
+w: That'll be my window, then.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ483 | lights-out-483 | GOOGLE | Lights out #483
+voices n=calm p=jack
+n: Google asked this question in a real interview.
+n: This door only opens when all {nine|9} lights are off. Right now, just the middle one is on.
+n: Press a light, and it flips. So do the ones directly above, below, left and right.
+n: What's the fewest presses to turn everything off?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Press the middle, and it goes off. But now the {four|4} lights around it are on.
+n: So press those {four|4} as well. Watch the corners. Each one gets flipped {twice|twice}, so it stays off.
+n: Those {four|4} lights get flipped twice too. Once by the middle, and once by themselves. So they end up off.
+n: And the middle gets flipped {five|5} times in total. So that's off as well.
+n: The order never matters, so there are {five hundred and twelve|512} ways to press this. Only one of them works.
+n: So the answer is {five|5} presses.
+p: Great. Now I can't see the door.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ381 | frog-swap-381 | SIG | Frog swap #381
+voices n=calm f=mark
+n: {S I G|SIG} asked this question in a real interview.
+n: {Three|3} green frogs and {three|3} orange frogs are facing each other, with one empty lily pad in between.
+n: A frog can step forward onto the empty pad, or hop over one frog to land on it. Nobody can go backwards.
+n: What's the fewest moves for them to swap sides?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Every green frog has to get past every orange frog. That's {three|3} times {three|3}, so there are {nine|9} hops.
+n: Now count the distance. Each frog ends up {four|4} pads further along. {Six|6} frogs makes {twenty four|24} pads.
+n: A hop covers {two|2} pads, so the {nine|9} hops cover {eighteen|18}. The last {six|6} have to be single steps.
+n: {Nine|9} hops and {six|6} steps. And you can actually do it.
+n: So the answer is {fifteen|15} moves.
+f: I preferred my old pad.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ244 | rolling-coin-244 | VIRTU FINANCIAL | Rolling coin #244
+voices n=deep g=mafia
+n: Virtu asked this question in a real interview.
+n: Two identical coins are lying flat on a table, just touching.
+n: One of them stays still. The other one rolls all the way around it, without slipping, until it's back where it started.
+n: How many full turns does the rolling coin make?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: The edges are the same length. So most people say {one|1}.
+n: But watch the arrow. Halfway round, it's pointing up again. That's already one full turn.
+n: Here's why. Follow the middle of the coin that's moving. It's {two|2} radiuses from the centre, not {one|1}.
+n: So the middle goes round a circle that's twice as long as the edge of the coin.
+n: Twice the distance means twice the turns.
+n: So the answer is {two|2} full turns.
+g: I had fifty on it being one.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ380 | lying-guards-380 | BLACKROCK | Lying guards #380
+voices n=calm g=scot
+n: BlackRock asked this question in a real interview.
+n: Two guards stand at a gate. The first one lies on Monday, Tuesday and Wednesday.
+n: The second one lies on Thursday, Friday and Saturday. The rest of the time, they both tell the truth.
+n: Today, they both say, yesterday was one of my lying days.
+n: What day is it?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Take the first guard. If he's telling the truth, he must have just finished lying. That's Thursday.
+n: If he's lying, then he can't have lied yesterday. So he's only just started. That's Monday.
+n: Now the second guard. He finishes on Saturday, so he could say it on Sunday. And he starts on Thursday.
+n: Only one day is on both lists.
+n: So today is Thursday.
+g: No it isn't. It's Tuesday.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ467 | missing-corners-467 | IMC TRADING | Missing corners #467
+voices n=calm b=cock
+n: {I M C|IMC} asked this question in a real interview.
+n: This floor is {eight|8} squares by {eight|8}. But two opposite corners are missing, so there are {sixty two|62} squares left.
+n: You've got {thirty one|31} tiles, and each one covers exactly {two|2} squares.
+n: Can you cover the whole floor?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: The numbers look fine. {Thirty one|31} times {two|2} is {sixty two|62}.
+n: But colour the floor like a chessboard. Wherever you put a tile, it covers one red square and one white square.
+n: So {thirty one|31} tiles need {thirty one|31} reds, and {thirty one|31} whites.
+n: Now look at the {two|2} missing corners. They were both white.
+n: That leaves {thirty two|32} reds, and only {thirty|30} whites.
+n: So no. However you do it, two red squares get left over.
+b: I'd just put a rug on it.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ413 | average-pay-413 | DEUTSCHE BANK | Average pay #413
+voices m=priya s=sam l=frgirl
+m: Deutsche Bank asked this question in a real interview.
+m: {Five|5} friends want to know their average salary.
+m: But nobody wants to tell the others what they earn. All they can do is message one person at a time.
+m: How do they find the average?
+m: Pause the video, try it yourself, and follow for more problems.
+s: I'll go first. I think of a big secret number. Then I add my salary, and send the total to the next person.
+l: I can't work out his salary, because I don't know his secret number. So I add mine, and pass it on.
+m: Everybody adds their own, until the total gets back to him.
+s: Then I take my secret number off again. What's left is all {five|5} salaries added up.
+s: Divide that by {five|5}, and there's the average.
+m: So hide the first salary behind a secret number, and nobody finds out a thing.
+l: So which one of you is dragging it down?
+m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
