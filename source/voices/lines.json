@@ -27633,5 +27633,1845 @@
 "file": "mark_20ddab90f4a9",
 "voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
 "text": "It doesn't feel very dry."
+},
+{
+"file": "rp_1ce47c45b181",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A door only opens when all forty five lights are the same colour. Right now there are thirteen red, fifteen green and seventeen blue."
+},
+{
+"file": "rp_3af40d9e4579",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You can pick any two lights that are different colours. Then they both change to the third colour."
+},
+{
+"file": "rp_bf4cbd01f964",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Can you ever get the door open?"
+},
+{
+"file": "rp_38f3fcb1d2a2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "For one colour to win, the other two have to run out at exactly the same time. So just before the end, there has to be the same number of each."
+},
+{
+"file": "rp_6024f5a7f7d5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So watch the gap between two colours. Pick a red and a green, and they both lose one. The gap doesn't move."
+},
+{
+"file": "rp_574232792fcb",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But pick a red and a blue. Red loses one, and green gains two. So the gap moves by three."
+},
+{
+"file": "rp_d8566213c5b8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That's all that can ever happen. A gap stays the same, or it moves by three."
+},
+{
+"file": "rp_e8501f229a0e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Right now, the gaps are two, two and four. If you go up or down in threes, you can never land on zero."
+},
+{
+"file": "rp_7fb7427d3ecc",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So no. The door never opens."
+},
+{
+"file": "cock_90c661a98d22",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "Have you tried the handle?"
+},
+{
+"file": "rp_a2e4f92361dc",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are one hundred bulbs, numbered one to one hundred. But two of them are missing."
+},
+{
+"file": "rp_a7e832d1b19c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Add up all the numbers you've got left, and you get five thousand. Add up their squares, and you get three hundred and thirty seven thousand and fifty."
+},
+{
+"file": "rp_049a3418a4cd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Which two are missing?"
+},
+{
+"file": "rp_6fee1c4a4c09",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "All one hundred numbers should add up to five thousand and fifty. So the missing ones add up to fifty."
+},
+{
+"file": "rp_da4d8e14c4e8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And all the squares should add up to three hundred and thirty eight thousand, three hundred and fifty. So the missing squares add up to one thousand, three hundred."
+},
+{
+"file": "rp_6b6fbda2ba25",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now have a guess. If they were both twenty five, the squares would only make one thousand, two hundred and fifty. That's fifty short."
+},
+{
+"file": "rp_1930fa4cd1e1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So pull them apart. If one goes up by five, and the other goes down by five, that adds five times five, twice. And that's fifty."
+},
+{
+"file": "rp_5894737c909e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "twenty five minus five, and twenty five plus five."
+},
+{
+"file": "rp_d33727b58994",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So it's twenty and thirty."
+},
+{
+"file": "jack_80f3bf1726fe",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "I've got a spare in the van."
+},
+{
+"file": "rp_b3d77f7848bf",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Tower Research asked this question in a real interview."
+},
+{
+"file": "rp_fbba9cd7cd90",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A door code uses the numbers one to seven, once each."
+},
+{
+"file": "rp_0c82fe449039",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You've got a list of every possible code, with the smallest one first. And the right one's number one thousand on the list."
+},
+{
+"file": "rp_5fe475433ab4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the code?"
+},
+{
+"file": "rp_2c154ebd9afe",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Don't write out the list. Skip through it in blocks."
+},
+{
+"file": "rp_6c270eb39349",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If a code starts with one, there are seven hundred and twenty ways to finish it. So the first seven hundred and twenty codes all start with one. That's not far enough."
+},
+{
+"file": "rp_07fdc31f9249",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So yours starts with two. And it's number two hundred and eighty in that block."
+},
+{
+"file": "rp_e160db0bcd4f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now do the same with the second number. This time, each block's one hundred and twenty codes long. You skip one and three, and you land on four."
+},
+{
+"file": "rp_712c9bba0aff",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "After that, the blocks are twenty four long, then six, then two. And every time, you just skip the ones you don't need."
+},
+{
+"file": "rp_0efddabf3e34",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the code is two, four, three, six, five, seven, one."
+},
+{
+"file": "liz_5bc8b46e378d",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Mine's just one, two, three, four."
+},
+{
+"file": "rp_d3d17000db23",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are ten lights in a row. Each one can be on or off."
+},
+{
+"file": "rp_f1d96aea3534",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But if two lights next to each other are both on, the fuse blows."
+},
+{
+"file": "rp_c0a58aa5671b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many safe ways are there to set them?"
+},
+{
+"file": "rp_0855e1e9ec3b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Start small. With one light, there are two safe ways. With two lights, there are three."
+},
+{
+"file": "rp_47c86b1f9d8d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now add another light on the end. If it's off, anything that was safe before is still safe. So that's three ways."
+},
+{
+"file": "rp_0585baad9832",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If it's on, the one next to it has to be off. So you go back two lights, and count those. That's two ways."
+},
+{
+"file": "rp_80fb56bcee47",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So every number's just the last two added together. two and three make five. three and five make eight."
+},
+{
+"file": "rp_8bcaa1fb6098",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Keep going until you've got ten lights. thirteen, twenty one, thirty four, fifty five, eighty nine, one hundred and forty four."
+},
+{
+"file": "rp_27ea018d8b1e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So there are one hundred and forty four safe ways."
+},
+{
+"file": "grandpa_88837057cf46",
+"voice": "86d2e997840443a1832c999ee71468b2",
+"text": "I'd just leave them all off."
+},
+{
+"file": "rp_848f8feb1f58",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "This phone's got nine dots. To unlock it, you join up at least four of them."
+},
+{
+"file": "rp_979a4fb726bd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You can't use a dot twice. And you can't jump over a dot, unless you've already used it."
+},
+{
+"file": "rp_26d91bd579b4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many different patterns are there?"
+},
+{
+"file": "rp_826419817265",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You could count from every dot, one at a time. But turn the phone round, and all four corners look the same. And so do all four sides."
+},
+{
+"file": "rp_b5dae2e84240",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So there are really only three places to start. A corner, a side, and the middle."
+},
+{
+"file": "rp_38bdabe5cf8c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now let a computer try every path. If you start in a corner, there are thirty eight thousand and forty two patterns."
+},
+{
+"file": "rp_f5f4efc23f0c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If you start on a side, there are forty three thousand, one hundred and seventy six. And from the middle, there are sixty four thousand, two hundred and forty."
+},
+{
+"file": "rp_466e32caa15c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "four corners, four sides and one middle."
+},
+{
+"file": "rp_23014602f475",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So there are three hundred and eighty nine thousand, one hundred and twelve patterns."
+},
+{
+"file": "frgirl_cd6222142939",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "Mine's just a letter L."
+},
+{
+"file": "rp_c82a3541483c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Squarepoint asked this question in a real interview."
+},
+{
+"file": "rp_7344dfc1c31a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You're typing a code, but your thumb can only move like a knight in chess. two keys one way, and one to the side."
+},
+{
+"file": "rp_c780714010d1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You can start on any key. And the code has to be seven numbers long."
+},
+{
+"file": "rp_956cf101f8d8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many different codes can you type?"
+},
+{
+"file": "rp_2adaeed7204e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Don't try to list them. Just write a number on every key, for how many codes could end there."
+},
+{
+"file": "rp_1574a4d77d3c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "After one key, that's one each. So ten codes altogether."
+},
+{
+"file": "rp_26fba315bf41",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now jump. Every key adds up the numbers on all the keys that can reach it. And nothing can reach the five, so that one goes to zero."
+},
+{
+"file": "rp_0d4569a698b8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That makes twenty. Then do it again, and you get forty six."
+},
+{
+"file": "rp_f9612acbb797",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then one hundred and four, then two hundred and forty, then five hundred and forty four."
+},
+{
+"file": "rp_668720f8c1fc",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "One more jump, and that's seven numbers. So the answer is one thousand, two hundred and fifty six."
+},
+{
+"file": "uncle_490c7f0d3ad5",
+"voice": "8c220d312c914148aa00ce1f9f780c44",
+"text": "Can't I just use my face?"
+},
+{
+"file": "rp_4adba5add25e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You're sending a message with a torch. It's got S five times, O three times and H twice. And it's got E and L once each."
+},
+{
+"file": "rp_2bd0126ed34a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Each letter gets its own code, made of short and long flashes. And no code can be the start of another one."
+},
+{
+"file": "rp_0682d9b55528",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the fewest flashes you need for the whole message?"
+},
+{
+"file": "rp_b4955a7b5c1c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The letters you use the most should get the shortest codes. So the ones you use the least can go at the bottom."
+},
+{
+"file": "rp_d8ce5748e4ce",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Join up E and L first. Between them, you use those twice. Now join that to H. That makes four."
+},
+{
+"file": "rp_bc59180e19ef",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Join that to O, and you've got seven. Then join that to S, and you've got all twelve."
+},
+{
+"file": "rp_c517c223be49",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every time you join two things together, everything underneath gets one flash longer. So just add up the totals. two, four, seven and twelve."
+},
+{
+"file": "rp_9d01a56526b3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is twenty five flashes."
+},
+{
+"file": "scot_530d000eae6f",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "You could've just shouted."
+},
+{
+"file": "rp_e3f49f3258fa",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are sixteen lights, and they're all on. When you press one, its whole row and its whole column flip over."
+},
+{
+"file": "rp_684bb729b38a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So anything that's on goes off. But anything that's off comes back on."
+},
+{
+"file": "rp_fa0acac365e1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Can you turn them all off?"
+},
+{
+"file": "rp_55271be323a0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Press one, and seven of them go off. Press another one, and some of those come straight back on."
+},
+{
+"file": "rp_27f87bbc5028",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So stop thinking about what each press does. Just pick one light, and count how many times it gets flipped."
+},
+{
+"file": "rp_8086ff0a0346",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If that's an odd number, it ends up off."
+},
+{
+"file": "rp_59f0aed368e3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now press every light once. This one gets flipped by itself, by the three others in its row, and by the three others in its column."
+},
+{
+"file": "rp_042c1c066e5a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That's seven. And seven's odd."
+},
+{
+"file": "rp_7937272e9339",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And it's exactly the same for all the others."
+},
+{
+"file": "rp_a6906a3e1c97",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So yes. Just press every light once."
+},
+{
+"file": "southern_e58ea757205d",
+"voice": "772e1ba7da654abeb1b38634093f27a3",
+"text": "Now I can't find the door."
+},
+{
+"file": "rp_a89b950726f5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Here's the price of a share over ten days."
+},
+{
+"file": "rp_c294c6f81e7a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You're allowed to buy and sell twice. But you've got to sell the first time before you can buy again."
+},
+{
+"file": "rp_baa29cd1762b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the most money you can make?"
+},
+{
+"file": "rp_07c59e5b8f99",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If you only did it once, you'd buy at one pound, and sell at nineteen pounds. That makes eighteen."
+},
+{
+"file": "rp_9a6af909e174",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "To do it twice, cut the chart in half. You do one trade on the left of the cut, and one on the right."
+},
+{
+"file": "rp_974c5bb590d9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So try every place you could cut it. If you cut it too early, you miss the big climb. If you cut it too late, there's nothing left on the right."
+},
+{
+"file": "rp_7e4e4fdd3709",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Cut it here, after the big climb. You make eighteen on the left. Then you buy at two pounds, and sell at eighteen pounds. That's another sixteen."
+},
+{
+"file": "rp_c7e2b8820e32",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And no other cut beats that."
+},
+{
+"file": "rp_f9fadf98d78f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the most you can make is thirty four pounds."
+},
+{
+"file": "mafia_e4e3313b5612",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "I bought at nineteen."
+},
+{
+"file": "rp_9d4ce5a9f7e6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Akuna asked this question in a real interview."
+},
+{
+"file": "rp_382c6f7d5a85",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There's a sensor hidden under this floor. It's two squares long, and it could be going across or down."
+},
+{
+"file": "rp_1510d85e8446",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You can only test one square at a time."
+},
+{
+"file": "rp_f3d7519e30d3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many squares do you have to test, to be sure you find it?"
+},
+{
+"file": "rp_2bd0209120c6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Colour the floor like a chessboard. Wherever the sensor is, it covers one dark square and one light one."
+},
+{
+"file": "rp_21e6dd426739",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So if you test all the light ones, you can't miss it. And there are twelve of those."
+},
+{
+"file": "rp_a9059f21b5c8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Can you do it in eleven? Cover the floor in pairs of squares. You can fit twelve pairs, with one square left over."
+},
+{
+"file": "rp_21c99fe95c6a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The sensor could be sitting under any of those pairs. So every pair needs at least one test. That's twelve again."
+},
+{
+"file": "rp_c2ec9ffe246b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is twelve squares."
+},
+{
+"file": "mark_3463a360dee4",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "Found it. With my foot."
+},
+{
+"file": "rp_b7c70bfa1512",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Virtu asked this question in a real interview."
+},
+{
+"file": "rp_1fa5b2440b13",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "This lock has three dials, and each one goes from one to eight."
+},
+{
+"file": "rp_7ab837b491dd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But it's broken. It opens as long as any two of the dials are right."
+},
+{
+"file": "rp_9095c2201040",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many codes do you need to try, to be sure it opens?"
+},
+{
+"file": "rp_eb2f002a9afb",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You could ignore the last dial, and try everything on the other two. That's sixty four codes."
+},
+{
+"file": "rp_9e27b30fe930",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But split the numbers in half. one to four, and five to eight. There are three dials, and only two halves. So at least two of the right numbers are in the same half."
+},
+{
+"file": "rp_2d21136b68cf",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So let's say two of them are low. Pick any two low numbers, and there's always one low number for the last dial that makes them add up to a multiple of four."
+},
+{
+"file": "rp_a99ab19fb688",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Try all of the low codes that do that, and you must get those two dials right. There are only sixteen of them."
+},
+{
+"file": "rp_423e3a4e6f23",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then do the same thing with the high half. That's sixteen more. And it's been proved that you can't do it in less."
+},
+{
+"file": "rp_d60827e976cd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is thirty two codes."
+},
+{
+"file": "cock_775548e59964",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "I've got some bolt cutters."
+},
+{
+"file": "rp_c12a3e304e0f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You've got nine computer chips, and more than half of them are good."
+},
+{
+"file": "rp_e9aca9a063fa",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Any chip can test another one. A good chip always tells the truth. A bad one says whatever it likes."
+},
+{
+"file": "rp_e730216250e8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How do you find one that's definitely good?"
+},
+{
+"file": "rp_817cb3b16cbe",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Make a pile. Put one chip down. Then let the one on top test the next one."
+},
+{
+"file": "rp_934ff4353644",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If it says that one's good, put it on top of the pile. If it says it's bad, throw them both away."
+},
+{
+"file": "rp_1c630fdd0bbf",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "When you throw two away, at least one of them really was bad. So you never lose more good ones than bad ones."
+},
+{
+"file": "rp_6f8d07c60efb",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So by the end, there has to be at least one good chip somewhere in the pile."
+},
+{
+"file": "rp_50eb16c82dea",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And good chips tell the truth. So the one on top of it is good, and the one on top of that. All the way up."
+},
+{
+"file": "rp_274f87fcbc09",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So it's always the one on top."
+},
+{
+"file": "mark_e1f98122bb64",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "Can I have salt and vinegar on mine?"
+},
+{
+"file": "rp_3b8bdb564245",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Here's a grid of numbers, one hundred across and one hundred down. They get bigger along every row, and bigger down every column."
+},
+{
+"file": "rp_763f19c8c93c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You want to know if forty seven is in there. But you can only look at one number at a time."
+},
+{
+"file": "rp_b595e74c75da",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the most you'd ever have to look at?"
+},
+{
+"file": "rp_7ec50ac35a60",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are ten thousand numbers. But start in the top right corner. That's the biggest one in its row, and the smallest one in its column."
+},
+{
+"file": "rp_51123e14e46e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If it's too big, everything under it is even bigger. So cross out the whole column, and move left."
+},
+{
+"file": "rp_79c4e84bd346",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If it's too small, everything to the left is even smaller. So cross out the whole row, and move down."
+},
+{
+"file": "rp_613227fff21f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every time you look, you lose a whole row or a whole column. There are two hundred of those."
+},
+{
+"file": "rp_56287a113036",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And by the last look, there's only one row and one column left. So that one look finishes them both."
+},
+{
+"file": "rp_3f25cbe863c0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the most is one hundred and ninety nine."
+},
+{
+"file": "german_2ee8172d6893",
+"voice": "cbd6119e1e274ea1ae02fcdb6540e399",
+"text": "Have you tried control F?"
+},
+{
+"file": "rp_7276a062b752",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A submarine's hiding somewhere on an endless line. Every minute, it moves the same number of steps."
+},
+{
+"file": "rp_4e6dac99e391",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You don't know where it started, how far it moves, or which way it's going. And every minute, you can check one spot."
+},
+{
+"file": "rp_7cb44837fb90",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Can you be sure you'll find it?"
+},
+{
+"file": "rp_b6b60501fe4e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are endless places it could have started. And there are endless speeds. So it sounds hopeless."
+},
+{
+"file": "rp_da210653945b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But put them all in one big grid. Where it started goes along the top, and how fast it moves goes down the side."
+},
+{
+"file": "rp_e804afeb7dbf",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now start in the middle, and go round in a spiral, numbering the boxes. Every box gets a number in the end."
+},
+{
+"file": "rp_18a27a0c9ccf",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "On minute one, pretend it's box one. Work out where that submarine would be by now, and check there. On minute two, do box two."
+},
+{
+"file": "rp_e1ee4cdcf058",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The real one's in there somewhere. If it's box five hundred, then on minute five hundred, you're looking right at it."
+},
+{
+"file": "rp_6d7dae234073",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So yes. You always find it."
+},
+{
+"file": "ibra_5e66db80ca54",
+"voice": "93e73be5bcb64e9bad4f249062472c48",
+"text": "It's been parked outside since Tuesday."
+},
+{
+"file": "rp_cd9088dfd57d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A robot's stuck doing the same nine instructions, over and over again, forever."
+},
+{
+"file": "rp_7be14816a554",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Forward three. Turn left. Forward one. Turn right. Forward two. Turn left."
+},
+{
+"file": "rp_ad686adbb921",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Does it wander off, or does it always stay close to home?"
+},
+{
+"file": "rp_0b47e6685add",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It doesn't finish where it started. So you'd think it would drift further and further away."
+},
+{
+"file": "rp_d48ea5d6bc1d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But look at which way it's facing. Left, then right, then left. So every time round, it ends up turned a quarter to the left."
+},
+{
+"file": "rp_d128d3452489",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the second time, it makes exactly the same trip, but sideways. And the third time, it's the exact opposite of the first. So those two cancel out."
+},
+{
+"file": "rp_37144834e14a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then the fourth one cancels out the second."
+},
+{
+"file": "rp_092374cb9a83",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So after four times round, it's back home again."
+},
+{
+"file": "rp_54e758c0e524",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So it always stays close to home."
+},
+{
+"file": "roblox_97d4a1cf195f",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "You missed a bit."
+},
+{
+"file": "rp_27f641a88274",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Five Rings asked this question in a real interview."
+},
+{
+"file": "rp_31a75e49d58d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You've got eight batteries. four of them work, four of them are dead, and they all look the same."
+},
+{
+"file": "rp_d3be351e552d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Your torch takes two of them. And it only comes on if they're both good."
+},
+{
+"file": "rp_6afbd3697012",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many goes do you need, to be sure you get some light?"
+},
+{
+"file": "rp_b9897d733a0b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are twenty eight different pairs. But you don't need to try them all."
+},
+{
+"file": "rp_e81068422370",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Split the batteries into three groups. three, three and two."
+},
+{
+"file": "rp_524e727077f4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are four good ones, and only three groups. So at least one group has two good ones in it."
+},
+{
+"file": "rp_4bd35f3d46a0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So only try pairs from inside the same group. That's three goes here, three goes here, and one go here. seven."
+},
+{
+"file": "rp_089ae62e9dd5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And six goes isn't enough. Whatever you try, there's a way to pick four good ones that you never put together."
+},
+{
+"file": "rp_a416072bb29c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is seven goes."
+},
+{
+"file": "frwoman_2ba88ef736f3",
+"voice": "a9bd89d93bd24c91aa18fe2be835d07d",
+"text": "Take the ones out of the remote."
+},
+{
+"file": "rp_d9497cfcf980",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A share costs one hundred pounds today. And there are two kinds of ticket for sale."
+},
+{
+"file": "rp_473514c78edc",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "One of them lets you buy the share for one hundred pounds, a year from now. That ticket costs ten pounds."
+},
+{
+"file": "rp_9597755dc33a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The other one lets you sell the share for one hundred pounds, a year from now. That one's only seven pounds."
+},
+{
+"file": "rp_d9c45af7960c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How do you make money without taking any risk?"
+},
+{
+"file": "rp_8979b44aad2e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Buy the share, and buy the ticket that lets you sell it. That's one hundred and seven pounds."
+},
+{
+"file": "rp_fe9e40a41077",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now sell somebody else the ten pounds ticket. So altogether, you've only spent ninety seven."
+},
+{
+"file": "rp_4e504d0af5f9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If the price goes up, they use their ticket, and they buy your share for one hundred pounds. If it goes down, you use yours, and you sell it for one hundred pounds."
+},
+{
+"file": "rp_cab0c58b1136",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So whatever happens, you get one hundred pounds back."
+},
+{
+"file": "rp_d17ce05a1b4d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So that's three pounds, for nothing."
+},
+{
+"file": "mafia_a2cc6a5e7b58",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "So why isn't everybody doing it?"
+},
+{
+"file": "rp_986e17eee479",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "I B M asked this question in a real interview."
+},
+{
+"file": "rp_ebf802ef5647",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "This keypad's nearly out of battery. It's got nine units left, and every number you press uses some of them up."
+},
+{
+"file": "rp_e45099f9a8e6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The small number on each key is how much it uses. And you've got to use exactly nine."
+},
+{
+"file": "rp_fc49f5708a6d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the biggest number you can type?"
+},
+{
+"file": "rp_14365ae4dbdb",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A longer number always beats a shorter one. So you want as many digits as you can get."
+},
+{
+"file": "rp_2b2f67ac26ec",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The cheapest keys cost two. four of those makes eight, and five would be too many. So the most you can have is four digits."
+},
+{
+"file": "rp_fb72f4427830",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But that leaves one unit over. So swap one of them for a key that costs three."
+},
+{
+"file": "rp_31a4db90f286",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The best key for two units is a seven. And the only one that costs three is a two."
+},
+{
+"file": "rp_0d370dead7fd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So put the big ones at the front. seven, seven, seven, two."
+},
+{
+"file": "rp_4726c8f8ea72",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is seven thousand, seven hundred and seventy two."
+},
+{
+"file": "miku_db007fbabe11",
+"voice": "75cea27272464f8e8a529c9105d40297",
+"text": "Has anyone got a charger?"
+},
+{
+"file": "rp_c38ff0d992a5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "This floor's covered in small triangles. There are five of them along every side."
+},
+{
+"file": "rp_6d13447c14ff",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But if you look, there are bigger triangles in there as well."
+},
+{
+"file": "rp_6ad919385acb",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many triangles are there altogether?"
+},
+{
+"file": "rp_2fb800ec8da2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Start with the ones that point up. There are fifteen small ones."
+},
+{
+"file": "rp_8e39c9a2ecc3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then go up a size. There are ten of those, then six, then three, and then the whole floor. That's thirty five."
+},
+{
+"file": "rp_8cc97bc6f868",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now for the ones everybody forgets. The ones that point down."
+},
+{
+"file": "rp_f08257c6dfa9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are ten small ones. And there are three that are one size bigger. Any bigger than that, and they won't fit."
+},
+{
+"file": "rp_43b52f773923",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So that's thirteen more. thirty five plus thirteen."
+},
+{
+"file": "rp_c4d830c87832",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is forty eight triangles."
+},
+{
+"file": "german_adc11c493ab2",
+"voice": "cbd6119e1e274ea1ae02fcdb6540e399",
+"text": "I'd have gone with carpet."
+},
+{
+"file": "rp_5523545f3bc0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "McKinsey asked this question in a real interview."
+},
+{
+"file": "rp_ca986dc1cb48",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Here's a triangular tile. Somebody's drawn a line from each corner, to a point a third of the way along the opposite side."
+},
+{
+"file": "rp_83463bc8ebb9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That leaves a small triangle in the middle."
+},
+{
+"file": "rp_f1727d4aab82",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How much of the tile does it cover?"
+},
+{
+"file": "rp_6ae00f644506",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Take that small triangle, and make copies of it. Put them all the way round it."
+},
+{
+"file": "rp_44a58a95fa96",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Some of them stick out over the edge of the tile. And there are some gaps as well."
+},
+{
+"file": "rp_5cbd3da8f295",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But look at one side. The bit that sticks out is exactly the same shape as the gap. So cut it off, spin it round, and it fits."
+},
+{
+"file": "rp_8267e98f4099",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Do that on all three sides, and the whole tile's covered."
+},
+{
+"file": "rp_492be448e5ef",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now count them. There's one in the middle, and six round the outside. seven altogether."
+},
+{
+"file": "rp_b97866536792",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So it's exactly one seventh."
+},
+{
+"file": "uncle_f6927cc25cac",
+"voice": "8c220d312c914148aa00ce1f9f780c44",
+"text": "That's the one that's cracked."
+},
+{
+"file": "rp_8b61fd5ee961",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Some of the tiles on this floor are wet."
+},
+{
+"file": "rp_ca9cfc4a7da9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "One push of the mop dries a whole row, or a whole column."
+},
+{
+"file": "rp_ec5debce8972",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the fewest pushes to dry them all?"
+},
+{
+"file": "rp_27b1dc6492b9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Go for the busiest lines first. This row's got three wet ones. And so has this column."
+},
+{
+"file": "rp_fec0bcb2ef18",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That only leaves these two. And they're both in the same column. So that's three pushes."
+},
+{
+"file": "rp_cd66b72d31e3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Could you do it with two? Look at these three tiles."
+},
+{
+"file": "rp_d8978c965d4f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "None of them share a row, and none of them share a column. So one push can never dry two of them."
+},
+{
+"file": "rp_3fc5659b0fb2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So you need at least one push for each of them."
+},
+{
+"file": "rp_21ad6d94be30",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is three pushes."
+},
+{
+"file": "frman_3e3a134d0de8",
+"voice": "064ff800f88048c29da4ad3d335ecbb7",
+"text": "Or you could just open a window."
+},
+{
+"file": "rp_bb540bb529a6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "K P M G asked this question in a real interview."
+},
+{
+"file": "rp_f68fc4aa062b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A floor's eleven metres by thirteen metres."
+},
+{
+"file": "rp_2d4827077495",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You want to cover it with square tiles. They can all be different sizes, but only whole metres."
+},
+{
+"file": "rp_8c197ebeadab",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the fewest tiles you can use?"
+},
+{
+"file": "rp_dfe834f71f60",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Most people start with the biggest one that fits. That's eleven by eleven. But then you're left with a thin strip, and it takes seven more tiles to fill it. So that's eight."
+},
+{
+"file": "rp_5909cbc4e3a6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So start smaller. Put a seven next to a six. seven and six is exactly thirteen."
+},
+{
+"file": "rp_3aeaf4d5aa38",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are four metres left under the seven. So put two fours in there."
+},
+{
+"file": "rp_cd717789c500",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And there are five metres left under the six. So that's a five."
+},
+{
+"file": "rp_4c697daba512",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now there's just one tiny gap in the middle. And it's exactly one by one."
+},
+{
+"file": "rp_eb5ee424c8ca",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is six tiles."
+},
+{
+"file": "jack_dcda971c2966",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Who's cutting all of those?"
+},
+{
+"file": "rp_e2fe94815db7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Barclays asked this question in a real interview."
+},
+{
+"file": "rp_1a7b4304a3a1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Here's a car park with one hundred spaces, ten by ten."
+},
+{
+"file": "rp_53444c66b162",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A coach takes up four spaces in a row, across or down."
+},
+{
+"file": "rp_c0b5aaae3abd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Can you fit in exactly twenty five coaches?"
+},
+{
+"file": "rp_d255f8a14902",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "twenty five times four is one hundred. So it sounds like it should be fine."
+},
+{
+"file": "rp_73801ace28d5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But paint the spaces in diagonal stripes, using four colours, always in the same order."
+},
+{
+"file": "rp_776deb88ed83",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now, wherever you park a coach, it covers one of each colour."
+},
+{
+"file": "rp_229cdf7d8ad4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So twenty five coaches would need exactly twenty five of each colour."
+},
+{
+"file": "rp_02292bb92163",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But count them up. There are twenty five, twenty six, twenty five and twenty four. There's one too many of one colour, and not enough of another."
+},
+{
+"file": "rp_883886787c15",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So no. You can't do it."
+},
+{
+"file": "cock_50310533524d",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "I'll just park across the entrance."
+},
+{
+"file": "rp_d64ad0f40e70",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "U B S asked this question in a real interview."
+},
+{
+"file": "rp_0f25a0833ec1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Here are twenty five dots, in five rows of five."
+},
+{
+"file": "rp_5993a4dca247",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You make a square by joining up four of them. And it's allowed to be tilted."
+},
+{
+"file": "rp_affd38494738",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many different squares can you make?"
+},
+{
+"file": "rp_af105fa7f89e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Start with the straight ones. sixteen small ones, then nine, then four, then the big one. That's thirty."
+},
+{
+"file": "rp_f3ea78a43243",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Most people stop there. But every tilted square fits exactly inside a straight one, with its corners on the edges."
+},
+{
+"file": "rp_1c5b7247a989",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A square that's two wide has one tilted one inside it. If it's three wide, there are two of them. And the big one's got three."
+},
+{
+"file": "rp_382cbdd73566",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are nine that are two wide. So that's nine. There are four that are three wide. So that's eight. And the big one gives you three."
+},
+{
+"file": "rp_6f9f44c041b1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That's twenty more. thirty plus twenty."
+},
+{
+"file": "rp_68eddb985f10",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is fifty squares."
+},
+{
+"file": "miku_e018e2dd16cc",
+"voice": "75cea27272464f8e8a529c9105d40297",
+"text": "I can see a duck."
+},
+{
+"file": "rp_d946a81ea267",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Here are two train lines. Every stop's got some gold at it, and the numbers are how much."
+},
+{
+"file": "rp_61438f4a76e4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The lines cross at the four, and at the eight. Those are the only places you can change trains."
+},
+{
+"file": "rp_7889c5d297f8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the most gold you can collect?"
+},
+{
+"file": "rp_8e32f1c71e81",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You don't have to check every route. Just look at one piece at a time, between the places where they cross."
+},
+{
+"file": "rp_d1345baba573",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Before the four, the top line has two, and the bottom line has nothing. So start at the top."
+},
+{
+"file": "rp_311c27b03fd3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Between the four and the eight, the top line has five, and the bottom has six. So change at the four."
+},
+{
+"file": "rp_c632ef09c5ec",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "After the eight, the top line has ten, and the bottom has nine. So change back again."
+},
+{
+"file": "rp_7efcf7a64c5a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That's two, four, six, eight and ten."
+},
+{
+"file": "rp_6bd2e4a633a6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is thirty."
+},
+{
+"file": "frwoman_520b41a1a592",
+"voice": "a9bd89d93bd24c91aa18fe2be835d07d",
+"text": "There's a replacement bus today."
+},
+{
+"file": "rp_1ba783746d04",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "seven trains are coming into the station this morning. Each one gets in, waits for a bit, and then leaves."
+},
+{
+"file": "rp_32fcd21d677d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Each bar shows when a train's at the station."
+},
+{
+"file": "rp_6a0c9aba84d9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many platforms do you need, so that nobody has to wait outside?"
+},
+{
+"file": "rp_36f1f7c23118",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It doesn't matter which train goes where. It only matters how many of them are here at the same time."
+},
+{
+"file": "rp_7d1d7b9712a0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So run a line across the morning, and count how many bars it's touching."
+},
+{
+"file": "rp_ea4b431fd14a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "When a train comes in, that's one more. When a train leaves, that's one less."
+},
+{
+"file": "rp_18b150a5daf1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Most of the time, it's one or two. Then here, just before the middle train goes, it's three."
+},
+{
+"file": "rp_31b99e1fa13a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And it gets to three once more. But it never gets to four."
+},
+{
+"file": "rp_81398fe346ac",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So you need three platforms."
+},
+{
+"file": "southern_a2db70d5270f",
+"voice": "772e1ba7da654abeb1b38634093f27a3",
+"text": "They'll all be late anyway."
+},
+{
+"file": "rp_82390372903e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You've got to paint these seven panels. Red, blue, red, green, red, blue, red."
+},
+{
+"file": "rp_c35573b24e9d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "In one go, you can paint as many as you like in a row, all in one colour. And you can paint over what's already there."
+},
+{
+"file": "rp_aaaeb41a53cf",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the fewest goes you need?"
+},
+{
+"file": "rp_b245ba0ad53e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If you do them one by one, it's seven. But you're allowed to paint over things."
+},
+{
+"file": "rp_ee14fd489af5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So do the whole lot in red first. That's one go, and four panels are already done."
+},
+{
+"file": "rp_a8c4b3d46735",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then blue, green, and blue. That's four goes."
+},
+{
+"file": "rp_11deb638eb94",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Can you do it in three? Count the edges, where the colour changes. There are six in the middle, and one at each end. That's eight."
+},
+{
+"file": "rp_3b2e6d01b1d0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But one go only ever makes two edges. One where you start, and one where you stop."
+},
+{
+"file": "rp_2e459c3bdc9e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is four goes."
+},
+{
+"file": "scot_174a9212bf66",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "I'm not doing the other side."
+},
+{
+"file": "rp_dd5931193ee4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Deutsche Bank asked this question in a real interview."
+},
+{
+"file": "rp_bae315fef396",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "four train wagons turn up in the wrong order. First it's two, then four, then one, then three."
+},
+{
+"file": "rp_f76362538df7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There's one siding you can use, and it's a dead end. So whatever goes in last has to come out first."
+},
+{
+"file": "rp_eeb0c04cae82",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You need them to leave in order. one, two, three, four."
+},
+{
+"file": "rp_b824826a4924",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Can you do it?"
+},
+{
+"file": "rp_24ee535dc82e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Number one has to leave first. So the two and the four have to go into the siding, and wait."
+},
+{
+"file": "rp_c9375784c22a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The two goes in first. Then the four goes in behind it."
+},
+{
+"file": "rp_e41e5b08b6af",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now the one can go straight through. And the next one you need is the two."
+},
+{
+"file": "rp_7a1e40d3381f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But the two's at the back, and the four's in the way."
+},
+{
+"file": "rp_a9cf83ad933b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There was never anywhere else for the four to go."
+},
+{
+"file": "rp_80c6dee55e29",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So no. It can't be done."
+},
+{
+"file": "ibra_1aee27b872c9",
+"voice": "93e73be5bcb64e9bad4f249062472c48",
+"text": "Can't you just swap the numbers over?"
+},
+{
+"file": "rp_63d6291b38f2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Draw as many straight lines as you like across a map. They cut it up into fields."
+},
+{
+"file": "rp_cbd17137f3ee",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You've got two colours. And if two fields share an edge, they can't be the same colour."
+},
+{
+"file": "rp_84c9ef9eaa7a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Can you always do it?"
+},
+{
+"file": "rp_f49a943b32a0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "With one line, it's easy. One side's red, and the other side's blue."
+},
+{
+"file": "rp_3f02262ddc84",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now add another line. It cuts some of the fields in half. So now there's red next to red, and blue next to blue."
+},
+{
+"file": "rp_28596d85852a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So pick one side of the new line, and swap every colour on that side."
+},
+{
+"file": "rp_0dace3575933",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now it's different all the way along the new line. And everything else was fine before, and it's still fine after you swap it."
+},
+{
+"file": "rp_9237447173e8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So you can add another one, and do the same thing again. It works every time."
+},
+{
+"file": "rp_5afc218a8281",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So yes. two colours are always enough."
+},
+{
+"file": "priya_6b9ea87a8e4c",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "I've only got green."
+},
+{
+"file": "rp_5011cb1ffc2e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Here's a floor that's eight squares by eight. You want to put spotlights on it."
+},
+{
+"file": "rp_57aeb50ad71a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Each one shines along its diagonals, in all four directions. And no spotlight's allowed to shine on another one."
+},
+{
+"file": "rp_a23173a7626f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many can you fit?"
+},
+{
+"file": "rp_cb1785eeb91d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Look at the diagonals that go this way. There are fifteen of them. And each one can only have one spotlight on it."
+},
+{
+"file": "rp_fbc1de2db09a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So you'd think it's fifteen. But the first one and the last one are just a single square, in opposite corners."
+},
+{
+"file": "rp_6aacfcfc7d8f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And those two corners shine right at each other. So you can only use one of them. That brings it down to fourteen."
+},
+{
+"file": "rp_0d026eab8955",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And you can really do it. Put eight along the top, and six along the bottom."
+},
+{
+"file": "rp_7a363b078fd2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is fourteen spotlights."
+},
+{
+"file": "grandpa_69a73d32bcae",
+"voice": "86d2e997840443a1832c999ee71468b2",
+"text": "Who's paying for the electric?"
+},
+{
+"file": "rp_620749d4035b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You're putting knights on a chessboard. And none of them can be able to take each other."
+},
+{
+"file": "rp_487e3712b309",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many can you fit on?"
+},
+{
+"file": "rp_12165178d0c6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A knight always lands on the other colour. If it's on a white square, it can only take something on a black one."
+},
+{
+"file": "rp_0a4878d94a32",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So put a knight on every white square, and they're all safe. That's thirty two."
+},
+{
+"file": "rp_bb8bf3c15ad5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Can you fit any more? Cut the board into eight boxes, like these."
+},
+{
+"file": "rp_63dd5a45c96c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "In every box, the squares go together in pairs. The two squares in a pair are exactly one jump apart."
+},
+{
+"file": "rp_49ea7f59329c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So you can only ever use one from each pair. That's four in every box."
+},
+{
+"file": "rp_c4e525070213",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And there are eight boxes. So it can't be more than thirty two."
+},
+{
+"file": "rp_719a735d6ba7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is thirty two knights."
+},
+{
+"file": "liz_3e0a98353a6d",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "That's a lot of horses."
+},
+{
+"file": "rp_fd607805edb6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "World Quant asked this question in a real interview."
+},
+{
+"file": "rp_54cc82068e3f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Here's a window with sixty four panes, eight by eight."
+},
+{
+"file": "rp_6ca463878010",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You can draw any rectangle you like, as long as it goes along the lines. It could be one pane, or the whole window."
+},
+{
+"file": "rp_6222ee95b6af",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many different rectangles are there?"
+},
+{
+"file": "rp_fd62ed2ae7d4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Don't try to count them one size at a time. You'll be here all day."
+},
+{
+"file": "rp_7a1ec1915d11",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every rectangle has a left side and a right side. There are nine lines going down, and you need to pick two of them. That's thirty six ways."
+},
+{
+"file": "rp_71a597b1f731",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And it needs a top and a bottom. There are nine lines going across, and you pick two of those. That's thirty six as well."
+},
+{
+"file": "rp_8a19ce7d4a15",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Any sides go with any top and bottom. So it's thirty six times thirty six."
+},
+{
+"file": "rp_7fb6ab1c0dbf",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So there are one thousand, two hundred and ninety six rectangles."
+},
+{
+"file": "cock_88a4582dd887",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "I charge by the pane."
+},
+{
+"file": "rp_6bb04a06c477",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You paint the outside of a big cube, and then you cut it up into little ones."
+},
+{
+"file": "rp_1c31c10990b2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Some of the little ones have paint on just one side. And the ones from the inside don't have any."
+},
+{
+"file": "rp_2c61e630ea00",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How big is the cube, if there are the same number of each?"
+},
+{
+"file": "rp_33fc073f2626",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The clean ones make a smaller cube, right in the middle. It's two less each way, because you lose a layer on both sides."
+},
+{
+"file": "rp_ee2478188e2a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And the ones with one painted side sit right on top of its six faces."
+},
+{
+"file": "rp_766a94f9d485",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So say the inside's three wide. That's twenty seven clean ones. But six faces, with nine on each, is fifty four."
+},
+{
+"file": "rp_5f461693ebeb",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Make it bigger, and the clean ones catch up. If it's six wide, there are six layers of thirty six. And there are six faces of thirty six."
+},
+{
+"file": "rp_e7d5f00b5c62",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the inside's six wide. Add one on each side, and the big one's eight."
+},
+{
+"file": "rp_519e3aa13104",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is eight by eight by eight."
+},
+{
+"file": "mark_04e360c1e7e2",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "You could've painted them after."
+},
+{
+"file": "rp_191e85940fbc",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "six trains are stuck at a station. Every one of them's waiting for another one to move first."
+},
+{
+"file": "rp_b882855961c5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Each arrow shows you which one it's waiting for."
+},
+{
+"file": "rp_754d98851a4d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Which trains are never going to move?"
+},
+{
+"file": "rp_c98d386d3f30",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Just pick a train, and follow the arrows. Start with number one."
+},
+{
+"file": "rp_e142bad5fa00",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "one's waiting for three. three's waiting for five. five's waiting for two. And two is waiting for one."
+},
+{
+"file": "rp_a88a32b0ddd3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So you're back where you started. All four of them are waiting for each other, so nobody can go first."
+},
+{
+"file": "rp_a10f66b028b7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now look at the other two. four is waiting for two, and two's stuck in the loop."
+},
+{
+"file": "rp_375cee457a3d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And six is waiting for four."
+},
+{
+"file": "rp_4b4060b1fdca",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So it's all six of them. They're stuck forever."
+},
+{
+"file": "frgirl_93e89aeb9c6e",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "We're sorry for any inconvenience."
+},
+{
+"file": "rp_bec1318264e1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A football's made out of pentagons and hexagons. And there are always three pieces meeting at every corner."
+},
+{
+"file": "rp_4a7471090182",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many pentagons does it need?"
+},
+{
+"file": "rp_26980bdd05e7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Try making one with just hexagons. three of them fit together perfectly flat. So however many you use, it never turns into a ball."
+},
+{
+"file": "rp_fde78e0d3e09",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A pentagon has smaller corners. So when you put one in, there's a gap. And when you close the gap, it bends."
+},
+{
+"file": "rp_ccaf68d43f16",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It's twelve degrees short at each corner. A pentagon has five corners, so that's sixty degrees of bend."
+},
+{
+"file": "rp_ad43ca3a0bb4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And to close up any ball, you always need the same amount of bend. It's seven hundred and twenty degrees."
+},
+{
+"file": "rp_d64f24354ad6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "seven hundred and twenty divided by sixty is twelve. It doesn't matter how many hexagons there are."
+},
+{
+"file": "rp_8ff3b9be2787",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So it always needs exactly twelve."
+},
+{
+"file": "mark_ec185c948dd8",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "It's flat anyway."
+},
+{
+"file": "rp_c25feed31483",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Here's a sliding puzzle. Everything's in the right place, except that the fourteen and the fifteen are the wrong way round."
+},
+{
+"file": "rp_27051f4fbaef",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Can you slide them back into order?"
+},
+{
+"file": "rp_6bc8c4dc0812",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every time you slide a tile, it swaps places with the gap. So let's count the swaps."
+},
+{
+"file": "rp_09896c2644dd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now colour the squares like a chessboard. Every time you slide something, the gap moves onto the other colour."
+},
+{
+"file": "rp_55a6a450d595",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The gap has to end up back in the corner, where it started. That's the same colour. So it takes an even number of swaps."
+},
+{
+"file": "rp_91bf74aa8c33",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But all you want to do is swap two tiles. That's one swap. And one's an odd number."
+},
+{
+"file": "rp_48249cfd9ae7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And an even number of swaps can never do the same job as an odd number."
+},
+{
+"file": "rp_f08d00203664",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So no. It's impossible."
+},
+{
+"file": "scot_d360a07bbf89",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "You can get them out with a spoon."
 }
 ]

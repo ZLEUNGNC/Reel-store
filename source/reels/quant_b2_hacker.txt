@@ -1,0 +1,269 @@
+# QQ37 | one-colour-door-37 | DRW | One colour door #37
+voices n=calm d=cock
+n: {D R W|DRW} asked this question in a real interview.
+n: A door only opens when all {forty five|45} lights are the same colour. Right now there are {thirteen|13} red, {fifteen|15} green and {seventeen|17} blue.
+n: You can pick any {two|2} lights that are different colours. Then they both change to the third colour.
+n: Can you ever get the door open?
+n: Pause the video, try it yourself, and follow for more problems.
+n: For one colour to win, the other {two|2} have to run out at exactly the same time. So just before the end, there has to be the same number of each.
+n: So watch the gap between {two|2} colours. Pick a red and a green, and they both lose {one|1}. The gap doesn't move.
+n: But pick a red and a blue. Red loses {one|1}, and green gains {two|2}. So the gap moves by {three|3}.
+n: That's all that can ever happen. A gap stays the same, or it moves by {three|3}.
+n: Right now, the gaps are {two|2}, {two|2} and {four|4}. If you go up or down in threes, you can never land on zero.
+n: So no. The door never opens.
+d: Have you tried the handle?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ40 | two-missing-bulbs-40 | G-RESEARCH | Two missing bulbs #40
+voices n=calm v=jack
+n: {G Research|G-Research} asked this question in a real interview.
+n: There are {one hundred|100} bulbs, numbered {one|1} to {one hundred|100}. But {two|2} of them are missing.
+n: Add up all the numbers you've got left, and you get {five thousand|5,000}. Add up their squares, and you get {three hundred and thirty seven thousand and fifty|337,050}.
+n: Which {two|2} are missing?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: All {one hundred|100} numbers should add up to {five thousand and fifty|5,050}. So the missing ones add up to {fifty|50}.
+n: And all the squares should add up to {three hundred and thirty eight thousand, three hundred and fifty|338,350}. So the missing squares add up to {one thousand, three hundred|1,300}.
+n: Now have a guess. If they were both {twenty five|25}, the squares would only make {one thousand, two hundred and fifty|1,250}. That's {fifty|50} short.
+n: So pull them apart. If one goes up by {five|5}, and the other goes down by {five|5}, that adds {five|5} times {five|5}, twice. And that's {fifty|50}.
+n: {twenty five|25} minus {five|5}, and {twenty five|25} plus {five|5}.
+n: So it's {twenty|20} and {thirty|30}.
+v: I've got a spare in the van.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ140 | code-number-1-000-140 | TOWER RESEARCH CAPITAL | Code number 1,000 #140
+voices n=calm g=liz
+n: Tower Research asked this question in a real interview.
+n: A door code uses the numbers {one|1} to {seven|7}, once each.
+n: You've got a list of every possible code, with the smallest one first. And the right one's number {one thousand|1,000} on the list.
+n: What's the code?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Don't write out the list. Skip through it in blocks.
+n: If a code starts with {one|1}, there are {seven hundred and twenty|720} ways to finish it. So the first {seven hundred and twenty|720} codes all start with {one|1}. That's not far enough.
+n: So yours starts with {two|2}. And it's number {two hundred and eighty|280} in that block.
+n: Now do the same with the second number. This time, each block's {one hundred and twenty|120} codes long. You skip {one|1} and {three|3}, and you land on {four|4}.
+n: After that, the blocks are {twenty four|24} long, then {six|6}, then {two|2}. And every time, you just skip the ones you don't need.
+n: So the code is {two|2}, {four|4}, {three|3}, {six|6}, {five|5}, {seven|7}, {one|1}.
+g: Mine's just {one|1}, {two|2}, {three|3}, {four|4}.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ151 | blown-fuse-151 | CITADEL SECURITIES | Blown fuse #151
+voices n=calm m=grandpa
+n: Citadel Securities asked this question in a real interview.
+n: There are {ten|10} lights in a row. Each one can be on or off.
+n: But if {two|2} lights next to each other are both on, the fuse blows.
+n: How many safe ways are there to set them?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Start small. With {one|1} light, there are {two|2} safe ways. With {two|2} lights, there are {three|3}.
+n: Now add another light on the end. If it's off, anything that was safe before is still safe. So that's {three|3} ways.
+n: If it's on, the one next to it has to be off. So you go back {two|2} lights, and count those. That's {two|2} ways.
+n: So every number's just the last {two|2} added together. {two|2} and {three|3} make {five|5}. {three|3} and {five|5} make {eight|8}.
+n: Keep going until you've got {ten|10} lights. {thirteen|13}, {twenty one|21}, {thirty four|34}, {fifty five|55}, {eighty nine|89}, {one hundred and forty four|144}.
+n: So there are {one hundred and forty four|144} safe ways.
+m: I'd just leave them all off.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ194 | unlock-patterns-194 | XTX MARKETS | Unlock patterns #194
+voices n=calm f=frgirl
+n: {X T X|XTX} asked this question in a real interview.
+n: This phone's got {nine|9} dots. To unlock it, you join up at least {four|4} of them.
+n: You can't use a dot twice. And you can't jump over a dot, unless you've already used it.
+n: How many different patterns are there?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: You could count from every dot, one at a time. But turn the phone round, and all {four|4} corners look the same. And so do all {four|4} sides.
+n: So there are really only {three|3} places to start. A corner, a side, and the middle.
+n: Now let a computer try every path. If you start in a corner, there are {thirty eight thousand and forty two|38,042} patterns.
+n: If you start on a side, there are {forty three thousand, one hundred and seventy six|43,176}. And from the middle, there are {sixty four thousand, two hundred and forty|64,240}.
+n: {four|4} corners, {four|4} sides and {one|1} middle.
+n: So there are {three hundred and eighty nine thousand, one hundred and twelve|389,112} patterns.
+f: Mine's just a letter L.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ253 | knight-on-a-keypad-253 | SQUAREPOINT CAPITAL | Knight on a keypad #253
+voices n=calm t=uncle
+n: Squarepoint asked this question in a real interview.
+n: You're typing a code, but your thumb can only move like a knight in chess. {two|2} keys one way, and {one|1} to the side.
+n: You can start on any key. And the code has to be {seven|7} numbers long.
+n: How many different codes can you type?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Don't try to list them. Just write a number on every key, for how many codes could end there.
+n: After {one|1} key, that's {one|1} each. So {ten|10} codes altogether.
+n: Now jump. Every key adds up the numbers on all the keys that can reach it. And nothing can reach the {five|5}, so that one goes to zero.
+n: That makes {twenty|20}. Then do it again, and you get {forty six|46}.
+n: Then {one hundred and four|104}, then {two hundred and forty|240}, then {five hundred and forty four|544}.
+n: One more jump, and that's {seven|7} numbers. So the answer is {one thousand, two hundred and fifty six|1,256}.
+t: Can't I just use my face?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ260 | message-by-torch-260 | OPTIVER | Message by torch #260
+voices n=calm s=scot
+n: Optiver asked this question in a real interview.
+n: You're sending a message with a torch. It's got S {five|5} times, O {three|3} times and H twice. And it's got E and L once each.
+n: Each letter gets its own code, made of short and long flashes. And no code can be the start of another one.
+n: What's the fewest flashes you need for the whole message?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: The letters you use the most should get the shortest codes. So the ones you use the least can go at the bottom.
+n: Join up E and L first. Between them, you use those twice. Now join that to H. That makes {four|4}.
+n: Join that to O, and you've got {seven|7}. Then join that to S, and you've got all {twelve|12}.
+n: Every time you join {two|2} things together, everything underneath gets {one|1} flash longer. So just add up the totals. {two|2}, {four|4}, {seven|7} and {twelve|12}.
+n: So the answer is {twenty five|25} flashes.
+s: You could've just shouted.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ325 | rows-and-columns-325 | BLOOMBERG | Rows and columns #325
+voices n=calm e=southern
+n: Bloomberg asked this question in a real interview.
+n: There are {sixteen|16} lights, and they're all on. When you press one, its whole row and its whole column flip over.
+n: So anything that's on goes off. But anything that's off comes back on.
+n: Can you turn them all off?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Press one, and {seven|7} of them go off. Press another one, and some of those come straight back on.
+n: So stop thinking about what each press does. Just pick one light, and count how many times it gets flipped.
+n: If that's an odd number, it ends up off.
+n: Now press every light once. This one gets flipped by itself, by the {three|3} others in its row, and by the {three|3} others in its column.
+n: That's {seven|7}. And {seven|7}'s odd.
+n: And it's exactly the same for all the others.
+n: So yes. Just press every light once.
+e: Now I can't find the door.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ333 | two-trades-333 | CITADEL | Two trades #333
+voices n=calm t=mafia
+n: Citadel asked this question in a real interview.
+n: Here's the price of a share over {ten|10} days.
+n: You're allowed to buy and sell twice. But you've got to sell the first time before you can buy again.
+n: What's the most money you can make?
+n: Pause the video, try it yourself, and follow for more problems.
+n: If you only did it once, you'd buy at {one pound|£1}, and sell at {nineteen pounds|£19}. That makes {eighteen|18}.
+n: To do it twice, cut the chart in half. You do one trade on the left of the cut, and one on the right.
+n: So try every place you could cut it. If you cut it too early, you miss the big climb. If you cut it too late, there's nothing left on the right.
+n: Cut it here, after the big climb. You make {eighteen|18} on the left. Then you buy at {two pounds|£2}, and sell at {eighteen pounds|£18}. That's another {sixteen|16}.
+n: And no other cut beats that.
+n: So the most you can make is {thirty four pounds|£34}.
+t: I bought at {nineteen|19}.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ362 | hidden-sensor-362 | AKUNA CAPITAL | Hidden sensor #362
+voices n=calm b=mark
+n: Akuna asked this question in a real interview.
+n: There's a sensor hidden under this floor. It's {two|2} squares long, and it could be going across or down.
+n: You can only test one square at a time.
+n: How many squares do you have to test, to be sure you find it?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Colour the floor like a chessboard. Wherever the sensor is, it covers one dark square and one light one.
+n: So if you test all the light ones, you can't miss it. And there are {twelve|12} of those.
+n: Can you do it in {eleven|11}? Cover the floor in pairs of squares. You can fit {twelve|12} pairs, with {one|1} square left over.
+n: The sensor could be sitting under any of those pairs. So every pair needs at least {one|1} test. That's {twelve|12} again.
+n: So the answer is {twelve|12} squares.
+b: Found it. With my foot.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ364 | broken-lock-364 | VIRTU FINANCIAL | Broken lock #364
+voices n=calm p=cock
+n: Virtu asked this question in a real interview.
+n: This lock has {three|3} dials, and each one goes from {one|1} to {eight|8}.
+n: But it's broken. It opens as long as any {two|2} of the dials are right.
+n: How many codes do you need to try, to be sure it opens?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: You could ignore the last dial, and try everything on the other {two|2}. That's {sixty four|64} codes.
+n: But split the numbers in half. {one|1} to {four|4}, and {five|5} to {eight|8}. There are {three|3} dials, and only {two|2} halves. So at least {two|2} of the right numbers are in the same half.
+n: So let's say {two|2} of them are low. Pick any {two|2} low numbers, and there's always {one|1} low number for the last dial that makes them add up to a multiple of {four|4}.
+n: Try all of the low codes that do that, and you must get those {two|2} dials right. There are only {sixteen|16} of them.
+n: Then do the same thing with the high half. That's {sixteen|16} more. And it's been proved that you can't do it in less.
+n: So the answer is {thirty two|32} codes.
+p: I've got some bolt cutters.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ387 | good-chip-bad-chip-387 | HUDSON RIVER TRADING | Good chip, bad chip #387
+voices n=calm c=mark
+n: Hudson River Trading asked this question in a real interview.
+n: You've got {nine|9} computer chips, and more than half of them are good.
+n: Any chip can test another one. A good chip always tells the truth. A bad one says whatever it likes.
+n: How do you find one that's definitely good?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Make a pile. Put {one|1} chip down. Then let the one on top test the next one.
+n: If it says that one's good, put it on top of the pile. If it says it's bad, throw them both away.
+n: When you throw {two|2} away, at least {one|1} of them really was bad. So you never lose more good ones than bad ones.
+n: So by the end, there has to be at least {one|1} good chip somewhere in the pile.
+n: And good chips tell the truth. So the one on top of it is good, and the one on top of that. All the way up.
+n: So it's always the one on top.
+c: Can I have salt and vinegar on mine?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ389 | is-it-in-the-grid-389 | GOOGLE | Is it in the grid? #389
+voices n=calm u=german
+n: Google asked this question in a real interview.
+n: Here's a grid of numbers, {one hundred|100} across and {one hundred|100} down. They get bigger along every row, and bigger down every column.
+n: You want to know if {forty seven|47} is in there. But you can only look at one number at a time.
+n: What's the most you'd ever have to look at?
+n: Pause the video, try it yourself, and follow for more problems.
+n: There are {ten thousand|10,000} numbers. But start in the top right corner. That's the biggest one in its row, and the smallest one in its column.
+n: If it's too big, everything under it is even bigger. So cross out the whole column, and move left.
+n: If it's too small, everything to the left is even smaller. So cross out the whole row, and move down.
+n: Every time you look, you lose a whole row or a whole column. There are {two hundred|200} of those.
+n: And by the last look, there's only {one|1} row and {one|1} column left. So that one look finishes them both.
+n: So the most is {one hundred and ninety nine|199}.
+u: Have you tried control F?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ396 | find-the-submarine-396 | JUMP TRADING | Find the submarine #396
+voices n=calm s=ibra
+n: Jump Trading asked this question in a real interview.
+n: A submarine's hiding somewhere on an endless line. Every minute, it moves the same number of steps.
+n: You don't know where it started, how far it moves, or which way it's going. And every minute, you can check one spot.
+n: Can you be sure you'll find it?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: There are endless places it could have started. And there are endless speeds. So it sounds hopeless.
+n: But put them all in one big grid. Where it started goes along the top, and how fast it moves goes down the side.
+n: Now start in the middle, and go round in a spiral, numbering the boxes. Every box gets a number in the end.
+n: On minute {one|1}, pretend it's box {one|1}. Work out where that submarine would be by now, and check there. On minute {two|2}, do box {two|2}.
+n: The real one's in there somewhere. If it's box {five hundred|500}, then on minute {five hundred|500}, you're looking right at it.
+n: So yes. You always find it.
+s: It's been parked outside since Tuesday.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ422 | same-nine-steps-422 | JPMORGAN CHASE | Same nine steps #422
+voices n=calm r=roblox
+n: {J P Morgan|JPMorgan} asked this question in a real interview.
+n: A robot's stuck doing the same {nine|9} instructions, over and over again, forever.
+n: Forward {three|3}. Turn left. Forward {one|1}. Turn right. Forward {two|2}. Turn left.
+n: Does it wander off, or does it always stay close to home?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: It doesn't finish where it started. So you'd think it would drift further and further away.
+n: But look at which way it's facing. Left, then right, then left. So every time round, it ends up turned a quarter to the left.
+n: So the second time, it makes exactly the same trip, but sideways. And the third time, it's the exact opposite of the first. So those {two|2} cancel out.
+n: Then the fourth one cancels out the second.
+n: So after {four|4} times round, it's back home again.
+n: So it always stays close to home.
+r: You missed a bit.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ455 | dead-batteries-455 | FIVE RINGS | Dead batteries #455
+voices n=calm o=frwoman
+n: Five Rings asked this question in a real interview.
+n: You've got {eight|8} batteries. {four|4} of them work, {four|4} of them are dead, and they all look the same.
+n: Your torch takes {two|2} of them. And it only comes on if they're both good.
+n: How many goes do you need, to be sure you get some light?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: There are {twenty eight|28} different pairs. But you don't need to try them all.
+n: Split the batteries into {three|3} groups. {three|3}, {three|3} and {two|2}.
+n: There are {four|4} good ones, and only {three|3} groups. So at least one group has {two|2} good ones in it.
+n: So only try pairs from inside the same group. That's {three|3} goes here, {three|3} goes here, and {one|1} go here. {seven|7}.
+n: And {six|6} goes isn't enough. Whatever you try, there's a way to pick {four|4} good ones that you never put together.
+n: So the answer is {seven|7} goes.
+o: Take the ones out of the remote.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ471 | free-money-471 | MAKO | Free money #471
+voices n=calm b=mafia
+n: Mako asked this question in a real interview.
+n: A share costs {one hundred pounds|£100} today. And there are {two|2} kinds of ticket for sale.
+n: One of them lets you buy the share for {one hundred pounds|£100}, a year from now. That ticket costs {ten pounds|£10}.
+n: The other one lets you sell the share for {one hundred pounds|£100}, a year from now. That one's only {seven pounds|£7}.
+n: How do you make money without taking any risk?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Buy the share, and buy the ticket that lets you sell it. That's {one hundred and seven pounds|£107}.
+n: Now sell somebody else the {ten pounds|£10} ticket. So altogether, you've only spent {ninety seven|97}.
+n: If the price goes up, they use their ticket, and they buy your share for {one hundred pounds|£100}. If it goes down, you use yours, and you sell it for {one hundred pounds|£100}.
+n: So whatever happens, you get {one hundred pounds|£100} back.
+n: So that's {three pounds|£3}, for nothing.
+b: So why isn't everybody doing it?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ474 | nine-units-of-battery-474 | IBM | Nine units of battery #474
+voices n=calm k=miku
+n: {I B M|IBM} asked this question in a real interview.
+n: This keypad's nearly out of battery. It's got {nine|9} units left, and every number you press uses some of them up.
+n: The small number on each key is how much it uses. And you've got to use exactly {nine|9}.
+n: What's the biggest number you can type?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: A longer number always beats a shorter one. So you want as many digits as you can get.
+n: The cheapest keys cost {two|2}. {four|4} of those makes {eight|8}, and {five|5} would be too many. So the most you can have is {four|4} digits.
+n: But that leaves {one|1} unit over. So swap one of them for a key that costs {three|3}.
+n: The best key for {two|2} units is a {seven|7}. And the only one that costs {three|3} is a {two|2}.
+n: So put the big ones at the front. {seven|7}, {seven|7}, {seven|7}, {two|2}.
+n: So the answer is {seven thousand, seven hundred and seventy two|7,772}.
+k: Has anyone got a charger?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
