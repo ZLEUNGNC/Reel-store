@@ -248,7 +248,23 @@ For the quip, `guest(s, who, {...})` brings a person in front of the camera from
 - **The pause line is one of these:** "Pause the video, put your answer in the comments, and follow for more puzzles." or "Pause the video, try it yourself, and follow for more problems." (puzzles and problems can swap). No countdown, no long gap.
 - One idea a line, and say why. Plain English. Keep jokes out of the explanation: there's one, and it's the quip.
 - **The quip is the line just before "And that's about it."** Add its voice to the `voices` line (`voices n=calm r=jack`) and give it its own letter (`r: Is there a prize for {twenty fifth|25th}?`). Eight words or so, no swearing, and it only works for this problem.
-- Ending: "And that's about it. Now lock in, and ... at simplytk.com. Comment SimplyTK for the link." The middle changes, the website and the comment line don't.
+- **Two endings, half the reels each (ZL, 25 Dec), so we can see which one works better.** The end card works with both.
+  - **A:** "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link."
+  - **B:** "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link." (His own words, so "like this" is fine here and nowhere else.)
+
+### What ZL wants from a batch (25 and 26 Dec)
+
+- **Pick problems you can see.** If it's only numbers, choose another one. A graph is fine now and then. Don't use up all the good ones first.
+- **The picture explains the working with the sound off**, and every scene has its own idea.
+- Listen to every quip. A flat one gets recorded again.
+- Look at the awkward moments: the first second, things entering, camera moves, the quip. Check it at phone size, and keep words clear of the bottom and the right edge.
+- **Nothing goes on GitHub or Coconut until it's drawn and checked.** Post and schedule only what he says.
+- The two endings have to come out equal over everything planned, and styles spread evenly.
+- **5 scene writers a batch**, whole reels each. Scripts and voices first, in one push. Stills and contact sheets, never test videos.
+- Captions: one short, casual, lowercase line that teases and never gives the answer away, then about 5 hashtags, `#simplytk.com` first, then the firm, then the topic. No emoji. `ready/CAPTIONS.md` on `main` has plenty to read first. Don't edit that file.
+- After a week of posts, compare views and saves by style, hook, quip and ending, and make more of what works. Change one thing at a time.
+
+A big batch has its own plan file: `BATCH.md` is the 200 from 25 Dec. `reels/IDEAS.md` has a picture idea for every one of them, `reels/WRITERS.md` and `reels/tools/` are what the scene writers use.
 
 ### Making a new one
 

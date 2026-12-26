@@ -50,7 +50,7 @@ Order of every reel: firm's sign, facts, question (`ask`), pause line, working, 
 
 1. Read the script. Decide the one picture that explains it, and what moves on each line. Then write the whole reel in one go.
 2. `node core/render.mjs check QQ49` : loads it and tries every shot. `SKIPPED` means a mistake in that file.
-3. `python3 /home/claude/tools/lines.py QQ49` : about 30 pictures (two for each line, the first second, the quip) on one sheet, `/tmp/s/sheet_QQ49.jpg`. **Read it and look at every picture.** For detail: `node core/render.mjs still QQ49 53.4,54.1`, then read `/tmp/s/QQ49_53.4.jpg`.
+3. `python3 reels/tools/lines.py QQ49` : about 30 pictures (two for each line, the first second, the quip) on one sheet, `/tmp/s/sheet_QQ49.jpg`. **Read it and look at every picture.** For detail: `node core/render.mjs still QQ49 53.4,54.1`, then read `/tmp/s/QQ49_53.4.jpg`.
 4. Fix, and look again. Usually two or three rounds. Look hardest at: the first second, the moment the question arrives, the change of layout just after the pause line, anything entering or leaving, every camera move, the quip.
 5. `python3 core/precheck.py QQ49` once at the end: it also checks every sound effect and the music.
 6. Work out the answer yourself in the check file named in your task: brute force or simulation, not the formula from the script. If the script is wrong, stop and say so in your report.

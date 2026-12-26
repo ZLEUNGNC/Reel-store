@@ -1,0 +1,58 @@
+"""python3 reels/tools/short.py FOLDER : turns short script files (FOLDER/STYLE.txt) into reels/quant_b2_STYLE.txt
+Short form:   ## 65 A JS | Parking by the cliff | d=scot
+              plain line = narrator. '? ...' = the question (the pause line is added after it). 'd: ...' = that voice.
+Numbers are written as digits and turned into {words|digits}."""
+import re, sys, glob, os, json
+F = {'JS': ('JANE STREET', 'Jane Street'), 'OP': ('OPTIVER', 'Optiver'), 'CI': ('CITADEL', 'Citadel'), 'CS': ('CITADEL SECURITIES', 'Citadel Securities'), 'GS': ('GOLDMAN SACHS', 'Goldman Sachs'), 'JP': ('JPMORGAN CHASE', '{J P Morgan|JPMorgan}'), 'MS': ('MORGAN STANLEY', 'Morgan Stanley'), 'GO': ('GOOGLE', 'Google'), 'AM': ('AMAZON', 'Amazon'), 'BB': ('BLOOMBERG', 'Bloomberg'), 'MK': ('MCKINSEY COMPANY', 'McKinsey'), 'BC': ('BCG', '{B C G|BCG}'), 'BA': ('BAIN COMPANY', 'Bain'), 'SI': ('SIG', '{S I G|SIG}'), 'IM': ('IMC TRADING', '{I M C|IMC}'), 'HR': ('HUDSON RIVER TRADING', 'Hudson River Trading'), 'TS': ('TWO SIGMA', 'Two Sigma'), 'JU': ('JUMP TRADING', 'Jump Trading'), 'DR': ('DRW', '{D R W|DRW}'), 'FT': ('FLOW TRADERS', 'Flow Traders'), 'DE': ('D. E. SHAW', '{D E Shaw|D. E. Shaw}'), 'GR': ('G-RESEARCH', '{G Research|G-Research}'), 'QR': ('QRT', '{Q R T|QRT}'), 'XT': ('XTX MARKETS', '{X T X|XTX}'), 'FR': ('FIVE RINGS', 'Five Rings'), 'AK': ('AKUNA CAPITAL', 'Akuna'), 'VI': ('VIRTU FINANCIAL', 'Virtu'), 'TR': ('TOWER RESEARCH CAPITAL', 'Tower Research'), 'P7': ('POINT72', '{Point seventy two|Point72}'), 'MI': ('MILLENNIUM', 'Millennium'), 'BR': ('BLACKROCK', 'BlackRock'), 'BY': ('BARCLAYS', 'Barclays'), 'UB': ('UBS', '{U B S|UBS}'), 'HS': ('HSBC', '{H S B C|HSBC}'), 'CT': ('CITI', 'Citi'), 'DB': ('DEUTSCHE BANK', 'Deutsche Bank'), 'BO': ('BANK OF AMERICA', 'Bank of America'), 'BN': ('BNP PARIBAS', '{B N P Paribas|BNP Paribas}'), 'DL': ('DELOITTE', 'Deloitte'), 'PW': ('PWC', '{P W C|PwC}'), 'EY': ('EY', '{E Y|EY}'), 'KP': ('KPMG', '{K P M G|KPMG}'), 'OW': ('OLIVER WYMAN', 'Oliver Wyman'), 'WQ': ('WORLDQUANT', '{World Quant|WorldQuant}'), 'AQ': ('AQR', '{A Q R|AQR}'), 'SP': ('SQUAREPOINT CAPITAL', 'Squarepoint'), 'MA': ('MAKO', 'Mako'), 'MV': ('MAVEN SECURITIES', 'Maven'), 'MG': ('MAN GROUP', 'Man Group'), 'WI': ('WINTON', 'Winton'), 'NO': ('NOMURA', 'Nomura'), 'MQ': ('MACQUARIE', 'Macquarie'), 'RB': ('ROLAND BERGER', 'Roland Berger'), 'KE': ('KEARNEY', 'Kearney'), 'AC': ('ACCENTURE', 'Accenture'), 'IB': ('IBM', '{I B M|IBM}'), 'SC': ('STANDARD CHARTERED', 'Standard Chartered'), 'OM': ('OLD MISSION', 'Old Mission'), 'DV': ('DA VINCI', 'Da Vinci')}
+VO = {'normal': 'calm', 'blueprint': 'calm', 'clay': 'liz', 'village': 'priya', 'comic': 'calm', 'hacker': 'calm', 'paper': 'calm', 'noir': 'deep', 'vase': 'calm', 'poster': 'calm', 'call': None}
+P = ['Pause the video, put your answer in the comments, and follow for more puzzles.', 'Pause the video, try it yourself, and follow for more problems.', 'Pause the video, put your answer in the comments, and follow for more problems.', 'Pause the video, try it yourself, and follow for more puzzles.']
+END = {'A': "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.", 'B': "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link."}
+ONE = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(); TEN = '_ _ twenty thirty forty fifty sixty seventy eighty ninety'.split()
+def w(n):
+    if n < 20: return ONE[n]
+    if n < 100: return TEN[n // 10] + (' ' + ONE[n % 10] if n % 10 else '')
+    if n < 1000: return ONE[n // 100] + ' hundred' + (' and ' + w(n % 100) if n % 100 else '')
+    for q, s in ((10 ** 9, 'billion'), (10 ** 6, 'million'), (1000, 'thousand')):
+        if n >= q: r = n % q; return w(n // q) + ' ' + s + ((' and ' if r < 100 else ', ') + w(r) if r else '')
+ORD = {'one': 'first', 'two': 'second', 'three': 'third', 'five': 'fifth', 'eight': 'eighth', 'nine': 'ninth', 'twelve': 'twelfth'}
+def o(n): a = w(n).split(' '); a[-1] = ORD.get(a[-1]) or (a[-1][:-1] + 'ieth' if a[-1].endswith('y') else a[-1] + 'th'); return ' '.join(a)
+def num(t):
+    keep = []; t = re.sub(r'\{[^}]*\}', lambda m: keep.append(m.group(0)) or f'\x00{chr(97 + len(keep) - 1)}\x00', t)
+    def f(m):
+        s = m.group(0); po = s.startswith('£'); q = s.lstrip('£').replace(',', '')
+        x = re.match(r'(\d+)(st|nd|rd|th)$', q)
+        if x: return '{%s|%s}' % (o(int(x.group(1))), s)
+        if '.' in q: a, b = q.split('.'); z = w(int(a)) + ' point ' + ' '.join(ONE[int(c)] for c in b)
+        else: z = w(int(q))
+        if po: z += ' pound' if q == '1' else ' pounds'
+        return '{%s|%s}' % (z, s)
+    t = re.sub(r'£?\d[\d,]*(?:\.\d+)?(?:st|nd|rd|th)?(?<!,)', f, t)
+    return re.sub('\x00(.)\x00', lambda m: keep[ord(m.group(1)) - 97], t)
+def conv(path):
+    st = os.path.basename(path)[:-4]; out = []; cur = None; info = []
+    for l in open(path, encoding='utf-8'):
+        l = l.strip()
+        if not l: continue
+        if l.startswith('## '):
+            if cur: out += close(cur)
+            a, title, vs = [x.strip() for x in l[3:].split('|')]; n, v, fm = a.split(); cur = dict(n=n, v=v, st=st, title=title, vs=vs, fm=fm, L=[])
+            info.append(dict(id='QQ' + n, style=st, cta=v, firm=F[fm][0], title=f'{title} #{n}')); continue
+        cur['L'].append(l)
+    out += close(cur); open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), f'quant_b2_{st}.txt'), 'w', encoding='utf-8').write('\n'.join(out) + '\n'); return info
+def close(c):
+    st, n = c['st'], c['n']; nar = 'm' if st == 'call' else 'n'; slug = re.sub(r'[^a-z0-9]+', '-', re.sub(r"[’']", '', c['title'].lower())).strip('-') + '-' + n; o_ = [f"# QQ{n} | {slug} | {F[c['fm']][0]} | {c['title']} #{n}", 'voices ' + (('m=priya s=sam l=frgirl ' if st == 'call' else f'n={VO[st]} ') + c['vs']).strip(), f"{nar}: {F[c['fm']][1]} asked this question in a real interview."]; q = 0
+    for l in c['L']:
+        m = re.match(r'([a-z]): (.*)', l)
+        if l.startswith('? '): o_ += [f'{nar}: ' + num(l[2:]), f'{nar}: ' + P[int(n) % 4]]; q += 1
+        elif m: o_.append(f'{m.group(1)}: ' + num(m.group(2)))
+        else: o_.append(f'{nar}: ' + num(l))
+    o_.append(f"{nar}: {END[c['v']]}"); last = o_[-2]
+    if q != 1: print('!!', n, 'questions:', q)
+    if st != 'call' and last.startswith(nar + ':'): print('!!', n, 'no quip')
+    if any('like this' in x.lower() for x in o_[:-1]): print('!!', n, 'says like this')
+    return o_
+if __name__ == '__main__':
+    info = []
+    for p in sorted(glob.glob(os.path.join(sys.argv[1], '*.txt'))): info += conv(p)
+    ids = [i['id'] for i in info]; assert len(ids) == len(set(ids)), 'same number twice'; json.dump(info, open(os.path.join(sys.argv[1], 'info.json'), 'w'), indent=0)
+    from collections import Counter; print(len(info), Counter((i['style'], i['cta']) for i in info)); print(Counter(i['firm'] for i in info).most_common(60))

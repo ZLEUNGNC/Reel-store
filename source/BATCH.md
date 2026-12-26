@@ -1,0 +1,41 @@
+# The 200 quant batch (started 25 Dec 2026)
+
+ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly over the 11 styles and over two endings, on top of the 25 already made.
+
+**Rules he set for this batch**
+
+- Two endings. **A** is the old one. **B** says "Over 15,000 students use simplytk.com for puzzles like this." All 225 come to 113 A and 112 B. What matters is that it's equal once everything planned has been posted, not every day.
+- No new reel goes on GitHub or Coconut until it's drawn and checked. Scripts, voices and scenes on this branch are fine.
+- Don't post the runaway train (QQ9) until the new version is drawn: the view only changes after the answer, during the quip. `QQ9#3` is in the queue.
+- Nothing is scheduled past 26 Dec until he says so. The plan is 25 a day, spread evenly over styles and endings.
+- After a reel is drawn: caption in his style, and its ending (A or B) in the tracker.
+- Later: try the graphics card (RTX 4060) for saving the videos.
+
+**Where things are**
+
+| What | Where |
+|---|---|
+| Scripts | `reels/quant_6.txt` (12, all B) and `reels/quant_b2_STYLE.txt` (188) |
+| Every answer worked out again | `python3 reels/checks/run.py` (338 checks). The exact grids and numbers for the pictures are in there too |
+| Scenes | `reels/formats/b2_*_a.mjs` (first 12), then `b3_*.mjs` and on |
+| Notes for scene writers | `reels/WRITERS.md` |
+| What's drawn | the laptop's `finished` folder, `queue.txt` for what's waiting |
+
+**The questions, by style** (a bold number has ending B)
+
+| Style | New | A | B | Questions |
+|---|---|---|---|---|
+| Normal | 15 | 5 | 10 | **49** **243** 65 129 4 215 197 **131** **209** **234** **239** **386** **210** **124** **246** |
+| Blueprint | 19 | 9 | 10 | **365** 24 **48** 64 **68** 88 **128** 207 **240** 257 **363** 400 **441** 462 **472** 489 **495** 262 **428** |
+| Clay | 19 | 9 | 10 | **382** 16 **25** 26 **43** 92 **117** 162 **171** 276 **283** 332 **360** 398 **405** 418 **421** 427 **493** |
+| Village | 19 | 8 | 11 | **120** 2 **69** 87 **122** 155 **166** **170** 174 **183** **199** 231 **241** 302 **313** 371 **438** 449 **20** |
+| Hacker | 19 | 9 | 10 | **483** **37** 40 **140** 151 **194** 253 **260** 325 **333** 362 **364** 387 **389** 396 **422** 455 **471** 474 |
+| Poster | 19 | 8 | 11 | **467** **3** 31 **76** 165 **191** 233 **247** 258 **303** 377 **431** 446 **450** 456 **494** **221** 232 **10** |
+| Comic | 18 | 8 | 10 | **323** **32** 67 **90** 93 **192** 248 **265** 308 **339** 346 **359** 375 **414** 473 **487** 110 **164** |
+| Paper | 18 | 8 | 10 | **381** 28 **54** 55 **61** 63 **133** 161 **256** 268 **335** 357 **372** 373 **415** 436 **235** **126** |
+| Noir | 18 | 8 | 10 | **244** 27 **46** 94 **98** 111 **406** 159 **185** 205 **259** 304 **305** 340 **353** 383 **417** **14** |
+| Vase | 18 | 8 | 10 | **380** 60 **62** 113 **114** 211 **298** 379 **384** 401 **457** 108 **437** 36 **320** 200 **466** **402** |
+| Video call | 18 | 8 | 10 | **413** 66 **118** 134 **136** 138 **153** 180 **331** 403 **410** 125 **311** 71 **328** 310 **115** **445** |
+| All | 200 | 88 | 112 | |
+
+The 25 made before this are all ending A.
