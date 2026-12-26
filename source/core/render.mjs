@@ -24,9 +24,9 @@ else if (mode === 'dry') {
   console.log(JSON.stringify(o));
 } else if (mode === 'video') {
   // Each shot is saved on its own in build/shots/ID. Next time, only shots whose picture would be different are drawn again. FRESH=1 draws everything.
-  const here = fileURLToPath(import.meta.url), ENC = ['-c:v', 'libx264', '-preset', process.env.PRESET || 'medium', '-crf', process.env.CRF || '18', '-pix_fmt', 'yuv420p', '-threads', process.env.TH || '1'];
+  const here = fileURLToPath(import.meta.url), ENC = process.env.VENC === 'nvenc' ? ['-c:v', 'h264_nvenc', '-preset', process.env.PRESET || 'p6', '-tune', 'hq', '-rc', 'vbr', '-cq', process.env.CQ || '20', '-b:v', '0', '-bf', '2', '-profile:v', 'high', '-pix_fmt', 'yuv420p'] : ['-c:v', 'libx264', '-preset', process.env.PRESET || 'medium', '-crf', process.env.CRF || '18', '-pix_fmt', 'yuv420p', '-threads', process.env.TH || '1'];   // VENC=nvenc saves the video on an Nvidia card. Only gpu_test.ps1 uses it so far
   const base = createHash('sha1').update(fs.readFileSync(path.join(path.dirname(here), 'rast.cpp'))).update(shot.toString()).update([W, H, FPS, backend, ENC, process.env.TAG || ''].join('|')).digest('hex');
-  const dir = path.join(ROOT, 'build', 'shots', ids); if (process.env.FRESH) fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true }); const old = fs.readdirSync(dir).some(f => /^[0-9a-f]{40}\.mp4$/.test(f)), file = k => path.join(dir, k + '.mp4'), t0 = performance.now();
+  const dir = path.join(ROOT, 'build', 'shots', ids); if (process.env.FRESH && !/\//.test(a4 || '')) fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true }); const old = fs.readdirSync(dir).some(f => /^[0-9a-f]{40}\.mp4$/.test(f)), file = k => path.join(dir, k + '.mp4'), t0 = performance.now();
   const open = async () => { X.reset(0, 0); K.resetCaches(); return load(ids); };
   const print = (s, t) => { const b = s.fx.find(f => f.n === 'bw' && t >= f.t && t < f.e); return KEY.last + createHash('sha1').update(ov.data()).digest('hex') + (b ? (t - b.t).toFixed(4) : ''); };
   KEY.on = true; let s = await open(); const n = Math.round(s.dur * FPS), [pk, pn] = /^\d+\/\d+$/.test(a4 || '') ? a4.split('/').map(Number) : [0, 0], T = i => (i + .5) / FPS;

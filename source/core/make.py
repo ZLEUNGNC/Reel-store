@@ -22,6 +22,7 @@ BUSY = threading.BoundedSemaphore(W); PIECE = [60.0]; LIMIT = 95e6
 def run(cmd, **k):   # never more than W programs at once, however many reels are open
     with BUSY: return subprocess.run(cmd, check=True, capture_output=True, **k)
 def draw(i, out):    # the picture: drawn in pieces side by side, then joined
+    if os.environ.get('FRESH'): shutil.rmtree(f'build/shots/{i}', ignore_errors=True)   # once, before the pieces start, so they don't delete each other's work
     dur = json.load(open(f'build/timing/{i}.json'))['dur']; n = max(1, round(dur / PIECE[0])); parts = [f'build/tmp/{i}.p{k}.mp4' for k in range(1, n + 1)]
     with ThreadPoolExecutor(n) as ex: R_ = list(ex.map(lambda k: json.loads(run(['node', 'core/render.mjs', 'video', i, parts[k - 1], f'{k}/{n}']).stdout.decode().strip().splitlines()[-1]), range(1, n + 1)))
     with open(f'build/tmp/{i}.txt', 'w') as f: f.write(''.join(f"file '{os.path.basename(p)}'\n" for p in parts))
