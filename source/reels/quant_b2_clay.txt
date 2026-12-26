@@ -1,0 +1,276 @@
+# QQ16 | five-cuts-of-cake-16 | JPMORGAN CHASE | Five cuts of cake #16
+voices n=liz k=frgirl
+n: {J P Morgan|JPMorgan} asked this question in a real interview.
+n: Here's a cake. You get {five|5} straight cuts, with a very long knife.
+n: You can cut at any angle, even sideways. But you can't move the pieces.
+n: What's the most pieces you can make?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: The first {three|3} cuts double it every time. {two|2}, {four|4}, {eight|8}. As long as one of them goes sideways.
+n: You'd think {sixteen|16} comes next. But the {fourth|4th} cut can't go through all {eight|8} pieces.
+n: Look at the knife itself. The first {three|3} cuts leave {three|3} lines across the blade. {three|3} lines split it into {seven|7} parts, so it goes through {seven|7} pieces.
+n: {eight|8} plus {seven|7} is {fifteen|15}.
+n: The {fifth|5th} cut gets {four|4} lines across it. That makes {eleven|11} parts, so you get {eleven|11} more pieces.
+n: So the answer is {twenty six|26} pieces.
+k: It's mostly crumbs now.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ25 | mixed-up-vitamins-25 | HSBC | Mixed up vitamins #25
+voices n=liz g=grandpa
+n: {H S B C|HSBC} asked this question in a real interview.
+n: Grandad takes one vitamin C and one vitamin D every day.
+n: Today he tipped {two|2} of each into his hand. And they all look exactly the same.
+n: They're the last {four|4}. So he needs them for today and tomorrow.
+n: How does he get it right?
+n: Pause the video, try it yourself, and follow for more problems.
+n: He can't tell which is which. But he doesn't need to.
+n: Cut every tablet in half.
+n: Now put one half of each tablet on the left. And put the other halves on the right.
+n: Each side has {four|4} halves. {two|2} of them came from vitamin C tablets, and {two|2} came from vitamin D.
+n: {two|2} halves make a whole one. So each side is exactly one C and one D.
+n: So cut them all in half. One side's for today, and the other's for tomorrow.
+g: I'll just have an orange.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ26 | four-weights-26 | BARCLAYS | Four weights #26
+voices n=liz b=cock
+n: Barclays asked this question in a real interview.
+n: You've got a set of scales. And you can pick any {four|4} weights you like.
+n: You want to be able to weigh {one|1} kilo, {two|2} kilos, {three|3} kilos, and so on, with no gaps.
+n: And the weights can go on either side.
+n: How high can you go?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: If the weights only went on one side, you'd pick {one|1}, {two|2}, {four|4} and {eight|8}. That gets you up to {fifteen|15}.
+n: But if a weight goes on the other side, it counts as minus. So each one can add, take away, or stay off. That's {three|3} choices.
+n: So go up in threes. {one|1}, {three|3}, {nine|9} and {twenty seven|27}.
+n: Say you want {five|5}. Put the {nine|9} on one side. Then put the {three|3} and the {one|1} on the other side, to take away {four|4}.
+n: The most you can weigh is when they're all on the same side. {one|1}, plus {three|3}, plus {nine|9}, plus {twenty seven|27}.
+n: So you can weigh everything up to {forty|40} kilos.
+b: I only need a bag of flour.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ43 | sweets-in-piles-43 | TOWER RESEARCH CAPITAL | Sweets in piles #43
+voices n=liz k=miku
+n: Tower Research asked this question in a real interview.
+n: Here are {fifteen|15} sweets, all in one pile.
+n: Every round, you take one sweet from each pile. Then you make a new pile out of the ones you took.
+n: Then you do it again, and again.
+n: What do the piles end up as?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: At first it's just a mess. {fourteen|14} and {one|1}. Then {thirteen|13} and {two|2}. Then {twelve|12}, {two|2} and {one|1}.
+n: But there's one set of piles that never changes. {five|5}, {four|4}, {three|3}, {two|2} and {one|1}.
+n: Take one from each, and they drop to {four|4}, {three|3}, {two|2}, {one|1} and nothing.
+n: And you're holding {five|5} sweets. So that's your new pile of {five|5}, and you're back where you started.
+n: And with {fifteen|15} sweets, you always end up there. It doesn't matter how you start.
+n: So it's {five|5}, {four|4}, {three|3}, {two|2}, {one|1}.
+k: There were {sixteen|16} a minute ago.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ92 | biscuits-for-nine-kids-92 | AMAZON | Biscuits for nine kids #92
+voices n=liz k=priya
+n: Amazon asked this question in a real interview.
+n: {nine|9} kids are sitting in a row. Each of them got a score in a test.
+n: Everyone gets at least one biscuit. And if you beat the kid next to you, you have to get more than them.
+n: What's the fewest biscuits you need?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Give everyone {one|1} to start with.
+n: Now go from left to right. If a kid beat the one on their left, give them {one|1} more than that kid.
+n: That's not enough yet. You've only checked one side.
+n: So go back, from right to left, and do the same thing. Only the first kid changes. They beat the one on their right, so they get {two|2}.
+n: Now add them all up.
+n: So the answer is {thirteen|13} biscuits.
+k: Can I swap mine for crisps?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ117 | five-burgers-117 | DELOITTE | Five burgers #117
+voices n=liz c=german
+n: Deloitte asked this question in a real interview.
+n: You've got {five|5} burger orders. Every one goes on the grill first, and then it gets put together.
+n: There's only {one|1} grill, and only {one|1} person putting them together.
+n: The numbers are how many minutes each bit takes.
+n: How fast can you get them all out?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Do them in the order they came in, and it takes {twenty eight|28} minutes. The person at the end keeps standing around, waiting for the grill.
+n: So give them something to do as soon as you can. Start with the orders that are quick to grill.
+n: And finish with the ones that are quick to put together.
+n: So look for the smallest number on the board. If it's grilling, that order goes first. If it's putting together, it goes last. Then cross it off, and look again.
+n: Now there's hardly any waiting.
+n: So they're all out in {twenty four|24} minutes.
+c: I ordered mine without onions.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ162 | two-equal-towers-162 | FLOW TRADERS | Two equal towers #162
+voices n=liz o=frgirl
+n: Flow Traders asked this question in a real interview.
+n: You've got {six|6} blocks. They're {one|1}, {two|2}, {three|3}, {four|4}, {five|5} and {six|6} centimetres tall.
+n: You want to build {two|2} towers that are exactly the same height. You don't have to use every block.
+n: How tall can they be?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Add up all the blocks, and you get {twenty one|21}.
+n: That's an odd number. So you can't split it into {two|2} equal towers. At least one block has to stay out.
+n: Leave out the smallest one. That leaves you with {twenty|20}. So the best you could ever get is {ten|10} each.
+n: And it works. {six|6} and {four|4} makes {ten|10}. And so does {five|5}, {three|3} and {two|2}.
+n: So the answer is {ten|10} centimetres.
+o: I never get picked.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ171 | pizza-with-friends-171 | FIVE RINGS | Pizza with friends #171
+voices n=liz f=jack
+n: Five Rings asked this question in a real interview.
+n: A pizza's cut into {six|6} slices. The numbers are how many bites there are in each one.
+n: You take a slice first. Then your {two|2} friends take the ones on either side of it.
+n: Then you take another one, and they finish it off.
+n: What's the most bites you can get?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: You only get {two|2} slices. So it feels like you should grab the {nine|9}.
+n: But then your friends take the two {eight|8}s next to it. All you've got left is a {six|6}. That's {fifteen|15}.
+n: So don't take the {nine|9}. Take this {eight|8} instead. Now your friends have to take the {nine|9}, and that tiny one.
+n: And the other {eight|8}'s still there.
+n: {eight|8} plus {eight|8} is {sixteen|16}.
+n: So the answer is {sixteen|16} bites.
+f: We could've just ordered {two|2}.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ276 | ten-strawberries-276 | NOMURA | Ten strawberries #276
+voices n=liz m=grandpa
+n: Nomura asked this question in a real interview.
+n: You've got {ten|10} strawberries. Every day, you've got {three|3} choices.
+n: You can eat one. Or if it's an even number, you can eat half of them.
+n: Or if it divides by {three|3}, you can eat two thirds of them.
+n: What's the fewest days to finish them?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Eating half sounds good. {ten|10} becomes {five|5}. But {five|5} isn't even, and it doesn't divide by {three|3}. So then you have to eat just one, and it ends up taking {five|5} days.
+n: Instead, just eat one. That leaves {nine|9}.
+n: {nine|9} divides by {three|3}. So eat {six|6} of them, and now there are {three|3} left.
+n: Do it again, and there's {one|1} left. Then eat that.
+n: So the answer is {four|4} days.
+m: They'd gone mouldy by Tuesday.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ283 | three-trays-of-seeds-283 | KPMG | Three trays of seeds #283
+voices n=liz s=uncle
+n: {K P M G|KPMG} asked this question in a real interview.
+n: You've got {three|3} trays of seeds to plant, and you can only plant one tray at a time.
+n: They take {one|1}, {four|4} and {three|3} days to plant. After that, they grow on their own, for {two|2}, {three|3} and {one|1} days.
+n: What's the soonest they can all be grown?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: The planting takes {eight|8} days altogether, whatever order you do it in. You can't change that.
+n: But the growing's free. It happens on its own, while you're busy planting the next one.
+n: So plant the slowest grower first. That's this one, which needs {three|3} days.
+n: Then the one that needs {two|2} days. And the quickest one goes last.
+n: That one's planted on day {eight|8}, and it only needs {one|1} more day.
+n: So they're all grown by day {nine|9}.
+s: I'll come back on day {ten|10}.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ332 | brussels-sprouts-332 | IMC TRADING | Brussels sprouts #332
+voices n=liz o=scot
+n: {I M C|IMC} asked this question in a real interview.
+n: Here's a pub game called Brussels sprouts. You start with {two|2} crosses. Each one has {four|4} loose ends.
+n: On your turn, join up {two|2} loose ends, without crossing any lines. Then draw a little bar across your line, which makes {two|2} new ends.
+n: If you can't move, you lose.
+n: Do you want to go first or second?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: You use up {two|2} loose ends, and then you make {two|2} new ones. So there are always {eight|8}.
+n: You're stuck when every space has just one loose end in it. With {eight|8} loose ends, that means {eight|8} spaces.
+n: You start with {one|1} space, and {two|2} separate crosses.
+n: It takes {one|1} move to join the crosses together. Then every other move makes {one|1} more space. That's {seven|7} more.
+n: So the game always lasts exactly {eight|8} moves, whatever anybody does. And the second player makes the last one.
+n: So go second.
+o: It's your round, by the way.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ360 | two-gloves-three-patients-360 | BNP PARIBAS | Two gloves, three patients #360
+voices n=liz p=frman
+n: {B N P Paribas|BNP Paribas} asked this question in a real interview.
+n: A doctor has to treat {three|3} patients, one after another. But there are only {two|2} gloves left. She only needs one hand.
+n: Nobody can touch anything that's touched somebody else. And that includes the doctor.
+n: How can she treat all {three|3}?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: {two|2} gloves have {four|4} sides. And there are {four|4} people. So everybody gets one side to themselves.
+n: Put both gloves on the same hand, one on top of the other. The outside treats the first patient.
+n: Take the top glove off. The one underneath is still clean, so use that for the second patient.
+n: Now turn the first glove inside out, and put it back on top.
+n: The dirty side's on the inside, and the clean side's facing out. That's for the third patient.
+n: So turn the first glove inside out.
+p: Is there another doctor?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ398 | every-price-up-to-99p-398 | CITI | Every price up to 99p #398
+voices n=liz s=cock
+n: Citi asked this question in a real interview.
+n: You want to be able to pay any price, from {one|1}p to {ninety nine|99}p, exactly.
+n: You can use any normal coins. {ones|1s}, {twos|2s}, {fives|5s}, {tens|10s}, {twenties|20s} and {fifties|50s}.
+n: What's the fewest coins you need?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Start with the small prices. To make everything from {one|1} to {four|4}, you need at least {three|3} coins. Two {ones|1s} and a {two|2} will do it.
+n: Add a {five|5}, and now you can make everything up to {nine|9}.
+n: Now do exactly the same thing with the tens. Two {tens|10s}, a {twenty|20} and a {fifty|50}.
+n: Any price is just some tens, and some pennies. So you've got all of them covered.
+n: That's {four|4} coins for the pennies, and {four|4} for the tens.
+n: So the answer is {eight|8} coins.
+s: It's card only, love.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ405 | seven-cups-405 | IBM | Seven cups #405
+voices n=liz m=frwoman
+n: {I B M|IBM} asked this question in a real interview.
+n: {seven|7} cups are upside down on a table.
+n: On every move, you have to turn over exactly {three|3} of them.
+n: What's the fewest moves to get them all the right way up?
+n: Pause the video, try it yourself, and follow for more problems.
+n: {two|2} moves only turns over {six|6} cups. That's not enough for {seven|7}.
+n: {three|3} moves gives you {nine|9} turns. That's {two|2} more than you need.
+n: But if you turn the same cup over {three|3} times, it ends up the right way up. That uses up the {two|2} extra turns.
+n: So on every move, turn over this cup, and {two|2} new ones.
+n: After {three|3} moves, that's {six|6} cups turned once, and this one turned {three|3} times.
+n: So the answer is {three|3} moves.
+m: My tea was under one of those.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ418 | mouldy-strawberries-418 | WORLDQUANT | Mouldy strawberries #418
+voices n=liz g=grandpa
+n: {World Quant|WorldQuant} asked this question in a real interview.
+n: Here's a tray of {twenty five|25} strawberries.
+n: A good one goes mouldy if at least {two|2} of the ones next to it are mouldy.
+n: What's the fewest mouldy ones that can ruin the whole tray?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Look at the edge around the mouldy ones. One strawberry on its own has an edge of {four|4} sides.
+n: When a new one goes mouldy, at least {two|2} of its sides are already touching mould. So at least {two|2} sides disappear, and at most {two|2} new ones appear.
+n: So the edge can never get longer.
+n: The whole tray has an edge of {twenty|20} sides. And each mouldy one you start with only gives you {four|4}. So you need at least {five|5}.
+n: And {five|5} is enough. Put them in a diagonal line, and watch.
+n: So the answer is {five|5} strawberries.
+g: They're still fine for jam.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ421 | wobbly-table-421 | JANE STREET | Wobbly table #421
+voices n=liz w=frman
+n: Jane Street asked this question in a real interview.
+n: You're in a café, and your square table's wobbling. {three|3} legs touch the ground, and one doesn't.
+n: The floor's a bit bumpy, but there aren't any steps in it.
+n: Can you always fix it, just by turning the table?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Look at the legs in pairs, going corner to corner. Add up how high the floor is under each pair.
+n: If both pairs come to the same total, the table's steady. Right now, this pair's higher.
+n: Now turn the table a quarter of the way round. The {two|2} pairs have swapped places. So now it's the other one that's higher.
+n: The floor's got no steps in it. So the difference can't jump. It has to slide from one to the other.
+n: And that means somewhere in the middle, they're exactly the same.
+n: So yes. You never have to turn it more than a quarter of the way.
+w: We've got beer mats for that.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ427 | chocolate-with-chilli-427 | CITADEL | Chocolate with chilli #427
+voices n=liz y=scot
+n: Citadel asked this question in a real interview.
+n: Here's a bar of chocolate. But the square in the corner has chilli in it.
+n: You take turns. Pick a square, and eat it, along with everything above it and to the right.
+n: Whoever has to eat the chilli loses.
+n: Who can always win, the first player or the second?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Nobody's ever found a simple plan for this game. But you can still prove who wins.
+n: Pretend that the second player has a perfect answer to everything you do.
+n: So start by eating just this one square, in the far corner. They give you their perfect answer.
+n: But whatever they pick, it eats that corner square too. So you could have made exactly that move yourself, on your first go.
+n: So any winning plan they've got, you can steal it before they use it.
+n: So the first player can always win.
+y: Can I have the chilli one?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ493 | flipping-pancakes-493 | SIG | Flipping pancakes #493
+voices n=liz c=miku
+n: {S I G|SIG} asked this question in a real interview.
+n: Here's a stack of {six|6} pancakes, all different sizes, in a mess.
+n: You can slide a spatula under any one of them, and flip everything above it over.
+n: What's the fewest flips to get them in order?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Look at the pancakes that are touching. {four|4} and {six|6} shouldn't be together. And neither should {six|6} and {one|1}, or {two|2} and {five|5}, or {five|5} and {three|3}.
+n: And the one on the plate should be the biggest. So that's {five|5} bad joins.
+n: Now, a flip only changes one join. It's the one where the spatula goes in. Everything above it just turns over together.
+n: So {five|5} bad joins need at least {five|5} flips.
+n: And you can do it in {five|5}.
+n: So the answer is {five|5} flips.
+c: They've gone cold now.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
