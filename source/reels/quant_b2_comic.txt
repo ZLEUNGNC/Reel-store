@@ -236,7 +236,7 @@ n: But number {one|1} took the B, and they could've worn the C instead. So swap 
 n: That's {five|5}. So can you do all {six|6}?
 n: Look at these {three|3} people. Between them, they only fit {two|2} of the jackets. So one of them always misses out.
 n: So the answer is {five|5} people.
-h: Have you got it in black?
+h: Do they do it in black?
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
 # QQ164 | fighting-over-pizza-164 | AKUNA CAPITAL | Fighting over pizza #164
 voices n=calm f=miku
