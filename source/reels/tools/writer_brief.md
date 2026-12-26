@@ -17,3 +17,9 @@ Read `reels/WRITERS.md` first and follow it. It says exactly what else to read, 
 3. Look at a contact sheet (`python3 reels/tools/lines.py QQ..`), list everything that's wrong, fix all of it in one edit, look again. Three sheets a reel at most. Single stills only when the sheet can't settle something.
 4. Finish with `node core/render.mjs check QQ..` for each and `python3 core/precheck.py QQ..,QQ..` once.
 5. Final reply: one line per reel saying it's done, plus anything you're unsure about. No summary of the code.
+
+**Found out the hard way**
+
+- The renderer keeps a custom shape's points as they were first given, so moving vertices does nothing. Move, turn or stretch the whole shape instead, or swap between shapes.
+- `edges` styles (Comic, Blueprint, Hacker, Poster) draw a line round every separate piece. Too many small pieces turn into a black mess at phone size.
+- Don't name your own helper `act`, `tick`, `draw`, `camera` or `over` on `s`: the show already has methods with those names, and yours would quietly replace them.

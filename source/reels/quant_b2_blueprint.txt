@@ -177,7 +177,7 @@ n: Now put a ball inside it. Every slice of the ball is a circle, and it fits ex
 n: A square's always {four|4} over pi times bigger than the circle inside it. And that's true for every slice. So the whole shape's {four|4} over pi times bigger than the ball.
 n: Multiply it out, and the pi disappears.
 n: So it's exactly two thirds of a cubic metre.
-p: That'll be {ninety|90} quid.
+p: That's {ninety|90} quid, please.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
 # QQ462 | cube-of-wire-462 | XTX MARKETS | Cube of wire #462
 voices n=calm e=scot
