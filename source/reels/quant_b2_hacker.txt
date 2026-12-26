@@ -160,7 +160,7 @@ n: So let's say {two|2} of them are low. Pick any {two|2} low numbers, and there
 n: Try all of the low codes that do that, and you must get those {two|2} dials right. There are only {sixteen|16} of them.
 n: Then do the same thing with the high half. That's {sixteen|16} more. And it's been proved that you can't do it in less.
 n: So the answer is {thirty two|32} codes.
-p: I've got some bolt cutters.
+p: There's bolt cutters in the shed.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
 # QQ387 | good-chip-bad-chip-387 | HUDSON RIVER TRADING | Good chip, bad chip #387
 voices n=calm c=mark
