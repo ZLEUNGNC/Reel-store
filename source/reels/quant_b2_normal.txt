@@ -1,0 +1,205 @@
+# QQ65 | parking-by-the-cliff-65 | TWO SIGMA | Parking by the cliff #65
+voices n=calm d=scot
+n: Two Sigma asked this question in a real interview.
+n: A dead end road has {five|5} parking spaces, and then a cliff.
+n: {five|5} cars turn up, one at a time. Each driver picks a favourite space at random.
+n: If it's taken, they roll on to the next free one. Nobody can reverse.
+n: What's the chance they all get parked?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Counting it directly is horrible. So add a {sixth|6th} space, and bend the road into a loop.
+n: Now nobody can fall off. Everyone parks, and exactly one space is left empty.
+n: With {six|6} spaces to choose from, there are {seven thousand, seven hundred and seventy six|7,776} ways for {five|5} drivers to pick. And the loop looks the same all the way round.
+n: So the extra space is the empty one a sixth of the time. That's {one thousand, two hundred and ninety six|1,296} ways. And if it's empty, nobody ever went past the end.
+n: On the real road, they've got {three thousand, one hundred and twenty five|3,125} ways to pick. And the same {one thousand, two hundred and ninety six|1,296} of them work.
+n: So that's about {forty one|41} percent.
+d: I'll get the bus next time.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ129 | rising-water-129 | GOOGLE | Rising water #129
+voices n=calm p=frwoman
+n: Google asked this question in a real interview.
+n: You're in a boat in a flooded town, and the water's rising by {one|1} metre an hour.
+n: The numbers are how high each roof is. You can only float over a roof once the water's reached it.
+n: You start in the top corner. The rescue helicopter's in the bottom one.
+n: How long until you can get there?
+n: Pause the video, try it yourself, and follow for more problems.
+n: You don't need the shortest way. You need the way with the lowest high point.
+n: So let the water rise, and see how far you can float. After {five|5} hours, you've got round the first corner.
+n: Now you're stuck. Every other roof around you is over {twenty|20}. The lowest way through is this one, and it's {sixteen|16}.
+n: So you wait. After {sixteen|16} hours, you're over it.
+n: And everything after that is lower, so you go straight there.
+n: So the answer is {sixteen|16} hours.
+p: I should've brought a book.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ4 | broken-lift-4 | HSBC | Broken lift #4
+voices n=calm s=liz
+n: {H S B C|HSBC} asked this question in a real interview.
+n: A lift's only got {two|2} buttons that work. One goes up {eight|8} floors, and the other one goes down {five|5}.
+n: The building has {twelve|12} floors. If a button would take you too high or too low, nothing happens.
+n: You're on floor {one|1}, and you want to get to floor {twelve|12}.
+n: What's the fewest presses?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: You need to go up {eleven|11} floors altogether.
+n: Going up once is only {eight|8}. Going up twice is {sixteen|16}, and that's {five|5} too many.
+n: But going down takes off exactly {five|5}. So you need {two|2} ups, and {one|1} down.
+n: Now get the order right. If you go up twice in a row, you'd go through the roof.
+n: So it's up to {nine|9}, down to {four|4}, and up to {twelve|12}.
+n: So the answer is {three|3} presses.
+s: The stairs are just there.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ215 | anchor-overboard-215 | MORGAN STANLEY | Anchor overboard #215
+voices n=calm b=southern
+n: Morgan Stanley asked this question in a real interview.
+n: A boat's floating in a small pool, with a heavy anchor on board.
+n: The anchor weighs {seventy eight|78} kilos. But it's steel, so it only takes up as much room as {ten|10} litres of water.
+n: You throw it over the side, and it sinks to the bottom.
+n: Does the water level go up, or down?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: When it's in the boat, the water has to hold it up. So the boat pushes away {seventy eight|78} kilos of water. That's {seventy eight|78} litres.
+n: On the bottom, the floor's holding it up. So now it only pushes away its own size. That's {ten|10} litres.
+n: So the pool goes from having {seventy eight|78} litres pushed out of the way, to having just {ten|10}.
+n: That's {sixty eight|68} litres less.
+n: So the water level goes down.
+b: So how do we get it back?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ197 | endless-train-197 | CITADEL | Endless train #197
+voices n=calm m=german
+n: Citadel asked this question in a real interview.
+n: You wake up on a train. All the carriages look the same, and they're joined up in one big loop.
+n: Each carriage has a light. Some are on and some are off, and you can switch any of them.
+n: You can walk as far as you like, but you've got nothing to leave behind.
+n: How do you count the carriages?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Turn your own light on. That's home.
+n: Now walk forwards, counting as you go, until you find a light that's on. Turn it off.
+n: Then walk back the same number of carriages, and look at your own light.
+n: If it's still on, that was somebody else's. So do it again, and go further this time.
+n: But if it's off, the light you just turned off was your own. You've gone all the way round.
+n: So the number you counted is the number of carriages.
+m: Is there a buffet car?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ131 | overloaded-boat-131 | BCG | Overloaded boat #131
+voices n=calm w=frwoman
+n: {B C G|BCG} asked this question in a real interview.
+n: Your boat can only take another {fifty|50} kilos. And there are {three|3} bags on the dock.
+n: One's {ten|10} kilos and worth {sixty pounds|£60}. One's {twenty|20} kilos and worth {one hundred pounds|£100}. The last one's {thirty|30} kilos and worth {one hundred and twenty pounds|£120}.
+n: You can't open them. You take the whole bag, or you leave it.
+n: What's the most you can save?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: The small bag's the best value. It's worth {six pounds|£6} a kilo. The others are {five|5}, and {four|4}.
+n: So the obvious plan is to take the best value first. That's the small one, then the middle one. {one hundred and sixty pounds|£160}.
+n: But now there are {twenty|20} kilos of space left, and the last bag's {thirty|30}. So that space gets wasted.
+n: Fill the boat instead. The {twenty|20} and the {thirty|30} make exactly {fifty|50}.
+n: And {one hundred pounds|£100} plus {one hundred and twenty pounds|£120} is {two hundred and twenty pounds|£220}.
+n: So leave the best value bag behind, and you save {two hundred and twenty pounds|£220}.
+w: That one was mine.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ209 | tent-on-fire-209 | QRT | Tent on fire #209
+voices n=calm f=cock
+n: {Q R T|QRT} asked this question in a real interview.
+n: Your tent's on fire. You're {thirty|30} metres from the river, and the tent's {fifty|50} metres from it.
+n: The tent's also {sixty|60} metres further along.
+n: You need to run to the river, fill a bucket, and then run to the tent.
+n: How far is the shortest run?
+n: Pause the video, try it yourself, and follow for more problems.
+n: You could run straight to the water first, and then across. That's {one hundred and eight|108} metres.
+n: But here's the trick. Imagine the tent reflected on the other side of the river.
+n: Wherever you touch the water, it's just as far to the reflection as it is to the real tent.
+n: And the shortest way to the reflection is a straight line.
+n: It's {sixty|60} metres along, and {eighty|80} across. So the straight line is exactly {one hundred|100} metres.
+n: So the shortest run is {one hundred|100} metres.
+f: I've got a fire extinguisher, you know.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ234 | runaway-car-234 | OPTIVER | Runaway car #234
+voices n=calm d=uncle
+n: Optiver asked this question in a real interview.
+n: Your car's rolling down a hill towards a lake. Every second, it gets {one|1} metre a second faster.
+n: The lake's {forty|40} metres away. And you don't notice for {three|3} seconds.
+n: Then you start running, at the same speed the whole way.
+n: What's the slowest you can run and still catch it?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: You could try to catch it right at the edge of the lake. You'd need to run at {six point seven|6.7} metres a second.
+n: But try catching it earlier. After {five|5} seconds it's gone {twelve point five|12.5} metres, and you've only had {two|2} seconds to do it. So that's {six point two five|6.25}.
+n: After {six|6} seconds, it's gone {eighteen|18} metres, and you've had {three|3} seconds. That's {six|6} metres a second.
+n: Work it out for every moment, and it makes a curve. And {six|6} is the bottom of it.
+n: Any slower than that, and you never catch it.
+n: So the answer is {six|6} metres a second.
+d: I thought you were driving.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ239 | tide-coming-in-239 | FLOW TRADERS | Tide coming in #239
+voices n=calm s=ibra
+n: Flow Traders asked this question in a real interview.
+n: It's low tide, and you've walked out to a sandbar. It takes {thirty six|36} minutes to walk back.
+n: The tide comes up {six|6} metres in {six|6} hours. Once it's risen {two point five|2.5} metres, you're cut off.
+n: How long can you stay?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: {six|6} metres in {six|6} hours sounds like {one|1} metre an hour. That would give you {two|2} and a half hours, minus the walk.
+n: But tides don't work that way. They start slowly, and speed up in the middle.
+n: Sailors use this rule. It rises half a metre in the first hour, then {one|1} metre, then {one point five|1.5}.
+n: So after {two|2} hours, it's up {one point five|1.5}. You've got {one|1} more metre to go, and now it only takes {forty|40} minutes.
+n: That's {two|2} hours {forty|40}. Take off the {thirty six|36} minute walk, and you've got to leave after {two|2} hours and {four|4} minutes.
+n: So you can stay for {two|2} hours and {four|4} minutes.
+s: I'm quite happy here, thanks.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ386 | lost-robots-386 | GOOGLE | Lost robots #386
+voices n=calm r=roblox
+n: Google asked this question in a real interview.
+n: {two|2} identical robots land somewhere on an endless line. Each one leaves its parachute where it landed.
+n: They have to run exactly the same program. And they can't see or talk to each other.
+n: They can only step left, step right, wait, or check if they're standing on a parachute.
+n: How do you make them meet?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: If they always do the same thing, they always stay the same distance apart. So something has to change for just one of them.
+n: Tell them both to walk right, slowly. Take a step, then have a rest.
+n: They stay the same distance apart. But sooner or later, the one behind walks onto the other one's parachute.
+n: And that's the signal. If you find a parachute, stop resting, and step every time.
+n: Now the one behind is twice as fast. So it has to catch up.
+n: So walk slowly, and speed up when you find a parachute.
+r: Is that my parachute, or yours?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ210 | cracked-planks-210 | AMAZON | Cracked planks #210
+voices n=calm b=jack
+n: Amazon asked this question in a real interview.
+n: You've got to cross a bridge with {nine|9} planks. But some of them are cracked.
+n: Each number tells you how many are cracked, counting that plank and the ones either side of it.
+n: Which planks are cracked?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Start with the zeros. A zero means that plank's safe, and so are both of its neighbours.
+n: There's a zero on plank {four|4}. So {three|3}, {four|4} and {five|5} are safe. And the zeros on {eight|8} and {nine|9} mean that {seven|7}, {eight|8} and {nine|9} are safe.
+n: That only leaves {one|1}, {two|2} and {six|6}.
+n: Plank {three|3} says there's one next to it. {four|4}'s safe, so it has to be {two|2}.
+n: Plank {one|1} says there's only one out of {one|1} and {two|2}. So {one|1} is fine. And plank {five|5} needs one as well, so that's {six|6}.
+n: So it's planks {two|2} and {six|6}.
+b: After you, then.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ124 | panic-on-the-river-bank-124 | SIG | Panic on the river bank #124
+voices n=calm p=frgirl
+n: {S I G|SIG} asked this question in a real interview.
+n: {three|3} rescuers and {three|3} panicking people all need to get across a river.
+n: The boat only holds {two|2} people, and somebody has to row it back each time.
+n: If the panickers ever outnumber the rescuers on either side, somebody ends up in the water.
+n: What's the fewest crossings?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: {two|2} people go over, and {one|1} comes back. So each round trip only gets {one|1} person across. Without the rule, it would take {nine|9}.
+n: Start with the panickers. {two|2} go over, and {one|1} comes back. Then do that again.
+n: Now {two|2} rescuers go over. And here's the awkward bit. One of each has to come back, to keep it balanced.
+n: Then the last {two|2} rescuers go over, and the panickers row themselves across.
+n: Bringing {two|2} people back instead of {one|1} costs you one more round trip. So {nine|9} becomes {eleven|11}.
+n: So the answer is {eleven|11} crossings.
+p: I can swim, by the way.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ246 | barrel-race-246 | JUMP TRADING | Barrel race #246
+voices n=calm l=mark
+n: Jump Trading asked this question in a real interview.
+n: {two|2} barrels are at the top of a hill. They're the same size, but one's full and one's empty.
+n: It's {twenty|20} metres to the bottom, and you let them go at the same time.
+n: Think of the full one as solid, and the empty one as just a thin shell.
+n: How far behind is the empty one when the full one finishes?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: A rolling barrel has {two|2} jobs. It has to move down the hill, and it has to spin.
+n: The empty one has all of its weight on the outside. That's the hardest place to spin. So half of its energy goes on spinning, and only half goes on moving.
+n: The full one's weight goes all the way to the middle, so it's easier to spin. Two thirds of its energy goes on moving.
+n: A half, against two thirds. So in the same time, the empty one only gets three quarters as far.
+n: Three quarters of {twenty|20} is {fifteen|15}.
+n: So the empty one's {five|5} metres behind.
+l: Catch the full one!
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

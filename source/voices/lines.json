@@ -23923,5 +23923,1695 @@
 "file": "mark_0e58b02f5207",
 "voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
 "text": "I preferred my old pad."
+},
+{
+"file": "rp_e3912d84e0a1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A gallery has twelve walls, and it can be any shape you like."
+},
+{
+"file": "rp_e6a77273d3f0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A camera can turn all the way round, but it can't see through walls."
+},
+{
+"file": "rp_746c9342487e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many cameras are always enough?"
+},
+{
+"file": "rp_c78a72ddd85f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Cut the room into triangles, from corner to corner. A camera in the corner of a triangle can see all of it."
+},
+{
+"file": "rp_55eb3d41974f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now colour the corners with three colours, so that every triangle has one of each. You can always do that."
+},
+{
+"file": "rp_1483fa0d00ad",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Pick one colour, and put a camera on every corner that's that colour. Now there's a camera in every triangle."
+},
+{
+"file": "rp_e6c18a17e4dd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are twelve corners and three colours. So one of the colours is used four times at most."
+},
+{
+"file": "rp_51716caae04d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And some rooms really do need four. In this one, no camera can see into two of the spikes."
+},
+{
+"file": "rp_979141a64570",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So four cameras are always enough."
+},
+{
+"file": "uncle_a2320a65a71d",
+"voice": "8c220d312c914148aa00ce1f9f780c44",
+"text": "Nobody watches them anyway."
+},
+{
+"file": "rp_423d451068be",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A heavy block slides towards a light one, and there's a wall behind it."
+},
+{
+"file": "rp_f6140c0b988e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The heavy one weighs one hundred times as much. Every bump is perfectly bouncy, and nothing slows down."
+},
+{
+"file": "rp_7b880a740849",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many bumps are there altogether?"
+},
+{
+"file": "rp_fe88287445b7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Plot the two speeds as one dot. No energy ever gets lost, so the dot always stays on this circle."
+},
+{
+"file": "rp_6d96a657e762",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every bump makes the dot jump along the circle. And it's always the same size of jump."
+},
+{
+"file": "rp_25b616a2cd4a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "When one block's one hundred times heavier, each jump is a fifth of the radius long."
+},
+{
+"file": "rp_aa95adbdeabe",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The whole way round a circle is two pi times the radius. That's six point two eight. So there's room for thirty one jumps."
+},
+{
+"file": "rp_0f736b25ff28",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "thirty one. Those are the first two digits of pi. Make it ten thousand times heavier, and you get three hundred and fourteen."
+},
+{
+"file": "rp_7912c8b4afa9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is thirty one bumps."
+},
+{
+"file": "miku_c7c0ae44ed75",
+"voice": "75cea27272464f8e8a529c9105d40297",
+"text": "I've got a bit of a headache."
+},
+{
+"file": "rp_1abf5b62eb34",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Mako asked this question in a real interview."
+},
+{
+"file": "rp_acf6de09af5d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A four metre ladder's leaning on a wall. There's a tin of paint on the middle rung."
+},
+{
+"file": "rp_f34aa0afbe12",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The bottom slips, and the ladder slides all the way down to the floor."
+},
+{
+"file": "rp_ec0510441fcc",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How far does the tin travel?"
+},
+{
+"file": "rp_41a142facda0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Draw a line from the tin to the corner, where the wall meets the floor."
+},
+{
+"file": "rp_208d06d1f466",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The ladder, the wall and the floor make a triangle. Double it, and you get a rectangle."
+},
+{
+"file": "rp_97dffacb772f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The ladder's one diagonal of the rectangle. And both diagonals are the same length, and they cross in the middle."
+},
+{
+"file": "rp_dded1159fc5e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the tin's always two metres from the corner, wherever the ladder is."
+},
+{
+"file": "rp_dd87e1f7e26f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Always the same distance from one point. That's a circle. And it goes a quarter of the way round."
+},
+{
+"file": "rp_8b16d0a7fd29",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So it travels three point one four metres. Exactly pi."
+},
+{
+"file": "cock_c01280919baa",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "That was magnolia."
+},
+{
+"file": "rp_4fed7cc47a67",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Here are twelve blocks in a row, seen from the side. The numbers are how tall they are."
+},
+{
+"file": "rp_8be6914df39a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It rains, and the water gets stuck in the dips."
+},
+{
+"file": "rp_bbb9e8861a28",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many squares of water stay?"
+},
+{
+"file": "rp_2eb8d9bf647f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Don't try to do it one puddle at a time. Look at one column."
+},
+{
+"file": "rp_f3a39b6120e2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Water runs off the lower side. So find the tallest block to the left, and the tallest one to the right. The water only comes up to the shorter of the two."
+},
+{
+"file": "rp_9f70e568a1dc",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now do that for every column, and take away the block that's already there."
+},
+{
+"file": "rp_109ed0a00c96",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The first dip holds one. The big one in the middle holds one, then two, then one."
+},
+{
+"file": "rp_40e2046ec921",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And there's one more near the end. That's six."
+},
+{
+"file": "rp_bb64ce895672",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So six squares of water stay."
+},
+{
+"file": "southern_89f50657ea6f",
+"voice": "772e1ba7da654abeb1b38634093f27a3",
+"text": "I only came to clean the gutters."
+},
+{
+"file": "rp_8aef0cf43af8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "P W C asked this question in a real interview."
+},
+{
+"file": "rp_f0fe0673bd3e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "four sheets get thrown over a car park, to keep the hail off."
+},
+{
+"file": "rp_dd2f949c064f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "They cover twenty four, thirty, twelve and twelve square metres. That's seventy eight altogether."
+},
+{
+"file": "rp_663cf5071095",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But some of them overlap."
+},
+{
+"file": "rp_91aa0af0fe8e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How much ground is really covered?"
+},
+{
+"file": "rp_70b2f20e93d8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Wherever two sheets overlap, you've counted that bit twice. So take the overlaps off."
+},
+{
+"file": "rp_e6d23986f58a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are four of them. six, three, three and two. That's fourteen, so you're down to sixty four."
+},
+{
+"file": "rp_e29bd7b7ded6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But look at this one square. three sheets cover it."
+},
+{
+"file": "rp_f18097057fe1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You counted it three times, and then you took it off three times. So now you're not counting it at all."
+},
+{
+"file": "rp_4d0353920d0e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Put it back. sixty four plus one is sixty five."
+},
+{
+"file": "rp_519ea026267b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So sixty five square metres are covered."
+},
+{
+"file": "german_6bb31043b1a5",
+"voice": "cbd6119e1e274ea1ae02fcdb6540e399",
+"text": "Mine's the one with the dents."
+},
+{
+"file": "rp_242cac2ac8a8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Winton asked this question in a real interview."
+},
+{
+"file": "rp_e77291b00345",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You pull the plug on a full bath. It takes twelve minutes to empty."
+},
+{
+"file": "rp_0ed0ec08e8cb",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The deeper the water is, the faster it drains."
+},
+{
+"file": "rp_aaeb9bfcb04d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How long until it's half empty?"
+},
+{
+"file": "rp_9c989182a49b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It isn't six minutes. It drains fastest at the start, when it's deepest."
+},
+{
+"file": "rp_52bef7b1296e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "As it empties, the speed drops steadily, all the way down to zero."
+},
+{
+"file": "rp_9877f180bf7a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That's just like throwing a ball straight up. It slows down steadily until it stops at the top."
+},
+{
+"file": "rp_0599067d62b5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So how much is left goes with the time that's left, squared."
+},
+{
+"file": "rp_1c475ccbe43c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Half the water means the time left is twelve divided by the square root of two. That's eight point five minutes still to go."
+},
+{
+"file": "rp_47a002901bba",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So it's half empty after just three point five minutes."
+},
+{
+"file": "grandpa_dbd6dbc27fa8",
+"voice": "86d2e997840443a1832c999ee71468b2",
+"text": "I was still in there."
+},
+{
+"file": "rp_01f3ec3a1eac",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Point seventy two asked this question in a real interview."
+},
+{
+"file": "rp_3d85b32a4012",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You're walking across a bridge that's one hundred metres long. You do one metre a minute."
+},
+{
+"file": "rp_29db41e37f9d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But every minute, the whole bridge stretches by another one hundred metres."
+},
+{
+"file": "rp_20080acfa6a1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Do you ever get to the other side?"
+},
+{
+"file": "rp_ad07ca7114b8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It looks hopeless. You do one metre, and the end moves one hundred metres further away."
+},
+{
+"file": "rp_e24b6b600987",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But the bridge stretches behind you as well, and it carries you along. So don't think in metres. Think about what fraction of the bridge you've done."
+},
+{
+"file": "rp_a420f803635c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "In the first minute, you do a hundredth of it. Now it's twice as long, so in the second minute you do half as much. Then a third as much. Then a quarter."
+},
+{
+"file": "rp_33a779808ad9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "one, plus a half, plus a third, plus a quarter. It grows slower and slower, but it never stops growing."
+},
+{
+"file": "rp_530584c4a584",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So one day it gets to one hundred, and you're across. It just takes a number of minutes with forty four digits."
+},
+{
+"file": "rp_1996907a2953",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So yes. You always get there in the end."
+},
+{
+"file": "mark_a6bf512a5dcc",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "I might be a bit late."
+},
+{
+"file": "rp_87f59f255959",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You've got one hundred metres of fence, and one very long, straight wall."
+},
+{
+"file": "rp_c09a751f5c38",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You want to fence off as much land as you can. And the wall can be one of the sides."
+},
+{
+"file": "rp_652c73e0d567",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What shape gives you the most land?"
+},
+{
+"file": "rp_be8ffc7b81af",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Most people go for a rectangle. The best one gives you one thousand, two hundred and fifty square metres."
+},
+{
+"file": "rp_bc43af9abefe",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now pretend the wall's a mirror. You've got a loop of two hundred metres, with twice the land in it."
+},
+{
+"file": "rp_20b89df9fa3b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And if you've got a closed loop, nothing holds more than a circle."
+},
+{
+"file": "rp_36e6c2d475c8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the best shape is half a circle, with the wall along the flat side."
+},
+{
+"file": "rp_e7f7e41bcace",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That's one thousand, five hundred and ninety two square metres. A quarter more than the rectangle, with the same fence."
+},
+{
+"file": "rp_f1488ed35e2f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is a semicircle."
+},
+{
+"file": "liz_cac5abcaf460",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Where's the gate?"
+},
+{
+"file": "rp_c7f46688777f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "D E Shaw asked this question in a real interview."
+},
+{
+"file": "rp_c15c50bf2607",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A plane's tank only gets it halfway round the world. And there's only one island where it can refuel."
+},
+{
+"file": "rp_31d50326ae04",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But planes can pass fuel to each other in the air."
+},
+{
+"file": "rp_40f0ffc0cc67",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You want one plane to get all the way round. And every plane has to land safely."
+},
+{
+"file": "rp_4fe5e8724e52",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the fewest planes you need?"
+},
+{
+"file": "rp_149fe29417d7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "three planes take off together. An eighth of the way round, the first helper fills up the other two, and flies home."
+},
+{
+"file": "rp_75a67b13594a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A quarter of the way round, the second helper fills up the main plane, and flies home too."
+},
+{
+"file": "rp_bd73ee47c566",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now the main plane's on its own, with a full tank. That gets it to three quarters of the way round."
+},
+{
+"file": "rp_3df8c6bb2265",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "By then, the helpers have refuelled. They fly out the other way to meet it, and share their fuel to bring it home."
+},
+{
+"file": "rp_825bf655cbf8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "With only one helper, there's always a gap in the middle that nobody can reach."
+},
+{
+"file": "rp_bc3374bef5e2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is three planes."
+},
+{
+"file": "pro_6c5add2f9966",
+"voice": "73770ea2927d46c19e461e7e812b2f95",
+"text": "I've only got peanuts for half of that."
+},
+{
+"file": "rp_94144582535b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A river's thirty metres wide, and it flows at two metres a second."
+},
+{
+"file": "rp_b0a2639319ef",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You can only swim at one. So you're getting swept downstream, whatever you do."
+},
+{
+"file": "rp_b8a8f8b165dc",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Which way should you swim, to get swept the least?"
+},
+{
+"file": "rp_76a07b4dc350",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Swim straight across, and it takes thirty seconds. You get swept sixty metres."
+},
+{
+"file": "rp_f28bb05e9734",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now draw it. The river moves you two to the right. Then your swimming adds one, in any direction you like. So you end up somewhere on this circle."
+},
+{
+"file": "rp_6caacbde06f9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You want the steepest line from the start to the circle. That's the one that just touches the edge."
+},
+{
+"file": "rp_6bc421100e95",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And that happens when you aim thirty degrees upstream."
+},
+{
+"file": "rp_cc04334b2d95",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It takes a bit longer, but now you only get swept fifty two metres."
+},
+{
+"file": "rp_6856461d2332",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So aim thirty degrees upstream."
+},
+{
+"file": "uncle_b2e89dfb95e3",
+"voice": "8c220d312c914148aa00ce1f9f780c44",
+"text": "You could use the bridge."
+},
+{
+"file": "rp_2e42bb4326a0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You've got a thirteen metre pole, and you want to put marks on it."
+},
+{
+"file": "rp_915cb47db69b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You need to be able to measure every whole number of metres, from one to thirteen, between two of the marks."
+},
+{
+"file": "rp_0cfaef882c49",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the fewest marks you need, counting both ends?"
+},
+{
+"file": "rp_e15148303876",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every pair of marks measures one distance."
+},
+{
+"file": "rp_32fdaac368ac",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "five marks only make ten pairs. That's not enough for thirteen lengths."
+},
+{
+"file": "rp_7cead70f49a1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "six marks make fifteen pairs. So that could work, with two to spare."
+},
+{
+"file": "rp_cece0fc2a5cb",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Put them at zero, one, two, six, ten and thirteen."
+},
+{
+"file": "rp_2172a5a33175",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now tick them off. one, two, three, four, five, all the way up to thirteen. They're all there."
+},
+{
+"file": "rp_32a47655e9d4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is six marks."
+},
+{
+"file": "german_2dd97ab9e08b",
+"voice": "cbd6119e1e274ea1ae02fcdb6540e399",
+"text": "They do sell tape measures."
+},
+{
+"file": "rp_008c5e785d9d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Citadel Securities asked this question in a real interview."
+},
+{
+"file": "rp_f534f5518bdd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "two round pipes cross at right angles. They're both one metre wide."
+},
+{
+"file": "rp_26187f688971",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How much space is inside both of them?"
+},
+{
+"file": "rp_348ac47187ae",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It's a strange shape. So cut it into thin, flat slices."
+},
+{
+"file": "rp_35de30d64b15",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Slice through one pipe, and you get a strip. Slice through both, and where the strips cross, you get a square."
+},
+{
+"file": "rp_32791a961ec8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now put a ball inside it. Every slice of the ball is a circle, and it fits exactly inside the square."
+},
+{
+"file": "rp_3beeaa078f95",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A square's always four over pi times bigger than the circle inside it. And that's true for every slice. So the whole shape's four over pi times bigger than the ball."
+},
+{
+"file": "rp_f9acded7c863",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Multiply it out, and the pi disappears."
+},
+{
+"file": "rp_07a30396e020",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So it's exactly two thirds of a cubic metre."
+},
+{
+"file": "cock_caafd11d7f9e",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "That'll be ninety quid."
+},
+{
+"file": "rp_549958175e96",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "X T X asked this question in a real interview."
+},
+{
+"file": "rp_0c490150c095",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Here's a cube made out of wire. Each edge is one ohm."
+},
+{
+"file": "rp_16d594ec285e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Electricity goes in at one corner, and comes out at the opposite one."
+},
+{
+"file": "rp_236039e82c17",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the resistance between them?"
+},
+{
+"file": "rp_211f65c273ea",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "From the first corner, there are three ways to go, and they're all the same. So a third of the current goes down each one."
+},
+{
+"file": "rp_4d810f8e73f3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then each of those splits in two. So the six edges in the middle get a sixth each."
+},
+{
+"file": "rp_2a18cc4a32b5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then they join back up. three edges, with a third each."
+},
+{
+"file": "rp_55462fcc79e0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every path from one corner to the other goes through three edges. So add them up. A third, a sixth, and a third."
+},
+{
+"file": "rp_9e48fa9d70e0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That's five sixths."
+},
+{
+"file": "rp_e8b1be949dfc",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the resistance is five sixths of an ohm."
+},
+{
+"file": "scot_90a670ea4a0e",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "I wouldn't touch that."
+},
+{
+"file": "rp_be9287fb3c75",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Two Sigma asked this question in a real interview."
+},
+{
+"file": "rp_075bfac5a6ca",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Here's a ladder made of wire, and it goes on forever."
+},
+{
+"file": "rp_9c8a74ffd741",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every piece is one ohm. That's each rung, and each bit of rail in between."
+},
+{
+"file": "rp_fe96a535be14",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the resistance between the first two ends?"
+},
+{
+"file": "rp_2abda31b5d7c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Call the answer R. Now cut off the first section."
+},
+{
+"file": "rp_7346c6112df3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The ladder goes on forever. So what's left is exactly the same as what you started with. It's R as well."
+},
+{
+"file": "rp_bbe946768c9b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So swap everything after the first rung for one resistor, called R."
+},
+{
+"file": "rp_f71f28d16690",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now it's easy. The two rails are two ohms. Then you add the rung, side by side with R."
+},
+{
+"file": "rp_154c57dc0ee9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That gives you a small equation, and only one answer's bigger than zero. one plus the square root of three."
+},
+{
+"file": "rp_d57ac7429401",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the resistance is two point seven three ohms."
+},
+{
+"file": "jack_961928a82dc0",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "I'm going to need more wire."
+},
+{
+"file": "rp_cd5de2e14df0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Macquarie asked this question in a real interview."
+},
+{
+"file": "rp_86a848de345c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A five metre ladder's standing straight up against a wall."
+},
+{
+"file": "rp_1ac574785e63",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The bottom slides out, and it comes all the way down until it's flat on the floor."
+},
+{
+"file": "rp_8b745c0a709e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How much area does it sweep through?"
+},
+{
+"file": "rp_42794bc7864f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You might think it's a triangle, five by five. That would be twelve point five square metres."
+},
+{
+"file": "rp_adf04effe611",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But freeze it at every angle, and draw them all. The edge isn't straight. It curves in."
+},
+{
+"file": "rp_443bc3013e19",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It's the same curve you get when a small wheel rolls round the inside of a big one, four times its size."
+},
+{
+"file": "rp_3ed2af46ad17",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And that curve always covers three eighths of the big circle. You've got a quarter of it."
+},
+{
+"file": "rp_c8293addcda0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Three eighths, of a quarter, of seventy eight point five is about seven point four."
+},
+{
+"file": "rp_d35fb513dd73",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So it sweeps through seven point four square metres."
+},
+{
+"file": "mark_41a59c0e25bf",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "I'd nearly finished up there."
+},
+{
+"file": "rp_19a1d5b18bb2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Here are nine posts in a row, one metre apart. The numbers are how tall they are."
+},
+{
+"file": "rp_933aeadc4995",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Pick two of them, and fill the gap in between with water. It only goes as high as the shorter one."
+},
+{
+"file": "rp_3e6577de7c38",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the most water you can hold?"
+},
+{
+"file": "rp_dd35c3b28ee2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You could check all thirty six pairs. Or you could start with the two on the ends."
+},
+{
+"file": "rp_b89222e03a8b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "They're eight metres apart. But the left one's only one metre high. So that's just eight."
+},
+{
+"file": "rp_adfeada31b4a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now move one of them in. Always move the shorter one, because that's the one holding you back."
+},
+{
+"file": "rp_014c49933b58",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the one moves along to the eight. Now they're seven metres apart, and seven high. That's forty nine."
+},
+{
+"file": "rp_c190b98f1dd8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Keep going until they meet, and nothing beats it."
+},
+{
+"file": "rp_40ce9d57d32f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is forty nine square metres."
+},
+{
+"file": "frman_fa0b4530a2e3",
+"voice": "064ff800f88048c29da4ad3d335ecbb7",
+"text": "I only wanted a paddling pool."
+},
+{
+"file": "rp_370768dc0374",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Citi asked this question in a real interview."
+},
+{
+"file": "rp_f6bb885fd95d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The man who owns this building hates the number nine. So he skips every floor that has a nine in it."
+},
+{
+"file": "rp_17927ff2b678",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "After eight comes ten. After eighty eight comes one hundred."
+},
+{
+"file": "rp_f271751d0251",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What number is on the one thousandth floor?"
+},
+{
+"file": "rp_1d410d40597d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Without the nine, there are only nine digits left. zero to eight."
+},
+{
+"file": "rp_a18e3cdd0c0b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So this building doesn't count in tens. It counts in nines."
+},
+{
+"file": "rp_b727adbb3a0a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "In nines, the columns are worth seven hundred and twenty nine, eighty one, nine and one."
+},
+{
+"file": "rp_120c21d2b528",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "one thousand is one lot of seven hundred and twenty nine, three lots of eighty one, three lots of nine, and one left over."
+},
+{
+"file": "rp_90afb8282291",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "one, three, three, one."
+},
+{
+"file": "rp_9edbc6ac3262",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the one thousandth floor says one thousand, three hundred and thirty one."
+},
+{
+"file": "ibra_2cdf05b75354",
+"voice": "93e73be5bcb64e9bad4f249062472c48",
+"text": "What did nine ever do to him?"
+},
+{
+"file": "rp_3aefa487e5ee",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Kearney asked this question in a real interview."
+},
+{
+"file": "rp_18605b72f7a3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "five towers are standing in a row, and some of them are in front of others."
+},
+{
+"file": "rp_51ca9af5cbe2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The sun goes down, and all you can see is one black outline."
+},
+{
+"file": "rp_f3b9f30c8aa5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many times does the outline change height?"
+},
+{
+"file": "rp_cc853cadea82",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every tower has a left edge and a right edge. So that's ten edges."
+},
+{
+"file": "rp_c63b98269178",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But some of them are hidden. So sweep across from left to right, and look for them."
+},
+{
+"file": "rp_5f4a2a9db697",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "This tower starts behind a taller one. So you never see that edge."
+},
+{
+"file": "rp_b4bb5136c7ad",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "This one ends behind a taller one. And this one starts behind one. That's three hidden edges."
+},
+{
+"file": "rp_919f8611c7c3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "ten minus three is seven."
+},
+{
+"file": "rp_bd44e6eb0d5b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the outline changes seven times."
+},
+{
+"file": "frwoman_610631fb2f47",
+"voice": "a9bd89d93bd24c91aa18fe2be835d07d",
+"text": "I used to have a sea view."
+},
+{
+"file": "rp_e4af9dc0c6cd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A dead end road has five parking spaces, and then a cliff."
+},
+{
+"file": "rp_21355f2973bf",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "five cars turn up, one at a time. Each driver picks a favourite space at random."
+},
+{
+"file": "rp_6936286371e3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If it's taken, they roll on to the next free one. Nobody can reverse."
+},
+{
+"file": "rp_f1f0738a14c7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the chance they all get parked?"
+},
+{
+"file": "rp_43f4a43776e5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Counting it directly is horrible. So add a sixth space, and bend the road into a loop."
+},
+{
+"file": "rp_78b117d6dc30",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now nobody can fall off. Everyone parks, and exactly one space is left empty."
+},
+{
+"file": "rp_28965589c76a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "With six spaces to choose from, there are seven thousand, seven hundred and seventy six ways for five drivers to pick. And the loop looks the same all the way round."
+},
+{
+"file": "rp_1d0ff98daa3e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the extra space is the empty one a sixth of the time. That's one thousand, two hundred and ninety six ways. And if it's empty, nobody ever went past the end."
+},
+{
+"file": "rp_f092c3cd6745",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "On the real road, they've got three thousand, one hundred and twenty five ways to pick. And the same one thousand, two hundred and ninety six of them work."
+},
+{
+"file": "rp_bb914d7fd74a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So that's about forty one percent."
+},
+{
+"file": "scot_d71181237eef",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "I'll get the bus next time."
+},
+{
+"file": "rp_2bae5ef47f25",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You're in a boat in a flooded town, and the water's rising by one metre an hour."
+},
+{
+"file": "rp_8de5c1391fd8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The numbers are how high each roof is. You can only float over a roof once the water's reached it."
+},
+{
+"file": "rp_c710862052ad",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You start in the top corner. The rescue helicopter's in the bottom one."
+},
+{
+"file": "rp_9a5b50611c8c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How long until you can get there?"
+},
+{
+"file": "rp_9f43999ebb95",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You don't need the shortest way. You need the way with the lowest high point."
+},
+{
+"file": "rp_8b700e94258c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So let the water rise, and see how far you can float. After five hours, you've got round the first corner."
+},
+{
+"file": "rp_4de6d701d172",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now you're stuck. Every other roof around you is over twenty. The lowest way through is this one, and it's sixteen."
+},
+{
+"file": "rp_50a1707b8e16",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So you wait. After sixteen hours, you're over it."
+},
+{
+"file": "rp_a0a7e38a1900",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And everything after that is lower, so you go straight there."
+},
+{
+"file": "rp_bb7a9485c480",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is sixteen hours."
+},
+{
+"file": "frwoman_d4447f59bba4",
+"voice": "a9bd89d93bd24c91aa18fe2be835d07d",
+"text": "I should've brought a book."
+},
+{
+"file": "rp_57ebb45a2370",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "H S B C asked this question in a real interview."
+},
+{
+"file": "rp_f753cf976869",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A lift's only got two buttons that work. One goes up eight floors, and the other one goes down five."
+},
+{
+"file": "rp_0bbe5392019b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The building has twelve floors. If a button would take you too high or too low, nothing happens."
+},
+{
+"file": "rp_ba43f049b6a4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You're on floor one, and you want to get to floor twelve."
+},
+{
+"file": "rp_243cd2289ac2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the fewest presses?"
+},
+{
+"file": "rp_15c4a750a97e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You need to go up eleven floors altogether."
+},
+{
+"file": "rp_ad7f8ab11ab4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Going up once is only eight. Going up twice is sixteen, and that's five too many."
+},
+{
+"file": "rp_41ba8d9444f5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But going down takes off exactly five. So you need two ups, and one down."
+},
+{
+"file": "rp_bf9a30e3d49f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now get the order right. If you go up twice in a row, you'd go through the roof."
+},
+{
+"file": "rp_162182643c51",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So it's up to nine, down to four, and up to twelve."
+},
+{
+"file": "rp_a5e3594994f7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is three presses."
+},
+{
+"file": "liz_461c21898d88",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "The stairs are just there."
+},
+{
+"file": "rp_d05b6d0c695f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Morgan Stanley asked this question in a real interview."
+},
+{
+"file": "rp_299cc098f87c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A boat's floating in a small pool, with a heavy anchor on board."
+},
+{
+"file": "rp_4db4816f29f2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The anchor weighs seventy eight kilos. But it's steel, so it only takes up as much room as ten litres of water."
+},
+{
+"file": "rp_eba646f86906",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You throw it over the side, and it sinks to the bottom."
+},
+{
+"file": "rp_fbedc40114c2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Does the water level go up, or down?"
+},
+{
+"file": "rp_182a7fe227f6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "When it's in the boat, the water has to hold it up. So the boat pushes away seventy eight kilos of water. That's seventy eight litres."
+},
+{
+"file": "rp_dc28bacc9d8a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "On the bottom, the floor's holding it up. So now it only pushes away its own size. That's ten litres."
+},
+{
+"file": "rp_0c169d254479",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the pool goes from having seventy eight litres pushed out of the way, to having just ten."
+},
+{
+"file": "rp_cbea47d8f891",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That's sixty eight litres less."
+},
+{
+"file": "rp_c2d19ed9789d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the water level goes down."
+},
+{
+"file": "southern_c5114f677416",
+"voice": "772e1ba7da654abeb1b38634093f27a3",
+"text": "So how do we get it back?"
+},
+{
+"file": "rp_6968b17172a8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Citadel asked this question in a real interview."
+},
+{
+"file": "rp_068b46ae698c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You wake up on a train. All the carriages look the same, and they're joined up in one big loop."
+},
+{
+"file": "rp_93cc2977288c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Each carriage has a light. Some are on and some are off, and you can switch any of them."
+},
+{
+"file": "rp_e4dd174daa57",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You can walk as far as you like, but you've got nothing to leave behind."
+},
+{
+"file": "rp_49d25d88e819",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How do you count the carriages?"
+},
+{
+"file": "rp_648d360c1eaf",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Turn your own light on. That's home."
+},
+{
+"file": "rp_266eee478e0b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now walk forwards, counting as you go, until you find a light that's on. Turn it off."
+},
+{
+"file": "rp_c969b574f19b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then walk back the same number of carriages, and look at your own light."
+},
+{
+"file": "rp_4aed045a5bb6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If it's still on, that was somebody else's. So do it again, and go further this time."
+},
+{
+"file": "rp_7b79662de397",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But if it's off, the light you just turned off was your own. You've gone all the way round."
+},
+{
+"file": "rp_646190b106ea",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the number you counted is the number of carriages."
+},
+{
+"file": "german_bdf28baa468a",
+"voice": "cbd6119e1e274ea1ae02fcdb6540e399",
+"text": "Is there a buffet car?"
+},
+{
+"file": "rp_5e7e1e6975ce",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "B C G asked this question in a real interview."
+},
+{
+"file": "rp_d9e0b4f9cb16",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Your boat can only take another fifty kilos. And there are three bags on the dock."
+},
+{
+"file": "rp_75cc788d07d6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "One's ten kilos and worth sixty pounds. One's twenty kilos and worth one hundred pounds. The last one's thirty kilos and worth one hundred and twenty pounds."
+},
+{
+"file": "rp_946af8a3f62f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You can't open them. You take the whole bag, or you leave it."
+},
+{
+"file": "rp_c815dbf7f213",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the most you can save?"
+},
+{
+"file": "rp_0a8f697ace98",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The small bag's the best value. It's worth six pounds a kilo. The others are five, and four."
+},
+{
+"file": "rp_d4257ab12083",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the obvious plan is to take the best value first. That's the small one, then the middle one. one hundred and sixty pounds."
+},
+{
+"file": "rp_ecaede5e24d0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But now there are twenty kilos of space left, and the last bag's thirty. So that space gets wasted."
+},
+{
+"file": "rp_e74168177d1b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Fill the boat instead. The twenty and the thirty make exactly fifty."
+},
+{
+"file": "rp_1cdebae069af",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And one hundred pounds plus one hundred and twenty pounds is two hundred and twenty pounds."
+},
+{
+"file": "rp_764b9aab8569",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So leave the best value bag behind, and you save two hundred and twenty pounds."
+},
+{
+"file": "frwoman_7529d3875736",
+"voice": "a9bd89d93bd24c91aa18fe2be835d07d",
+"text": "That one was mine."
+},
+{
+"file": "rp_cd32bea1f3f3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Q R T asked this question in a real interview."
+},
+{
+"file": "rp_c09ed97d215a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Your tent's on fire. You're thirty metres from the river, and the tent's fifty metres from it."
+},
+{
+"file": "rp_0691776dd53e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The tent's also sixty metres further along."
+},
+{
+"file": "rp_f63a28708914",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You need to run to the river, fill a bucket, and then run to the tent."
+},
+{
+"file": "rp_90f608672118",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How far is the shortest run?"
+},
+{
+"file": "rp_e83999a13aeb",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You could run straight to the water first, and then across. That's one hundred and eight metres."
+},
+{
+"file": "rp_b01fc664213e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But here's the trick. Imagine the tent reflected on the other side of the river."
+},
+{
+"file": "rp_e736028913c1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Wherever you touch the water, it's just as far to the reflection as it is to the real tent."
+},
+{
+"file": "rp_b86b9d7e02c0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And the shortest way to the reflection is a straight line."
+},
+{
+"file": "rp_b0e327bef026",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It's sixty metres along, and eighty across. So the straight line is exactly one hundred metres."
+},
+{
+"file": "rp_5dae8b903369",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the shortest run is one hundred metres."
+},
+{
+"file": "cock_7f4f7651e438",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "I've got a fire extinguisher, you know."
+},
+{
+"file": "rp_2c2adf1ab967",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Your car's rolling down a hill towards a lake. Every second, it gets one metre a second faster."
+},
+{
+"file": "rp_c1e3e52283df",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The lake's forty metres away. And you don't notice for three seconds."
+},
+{
+"file": "rp_63f47be868fc",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then you start running, at the same speed the whole way."
+},
+{
+"file": "rp_3fec51a1c0dd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the slowest you can run and still catch it?"
+},
+{
+"file": "rp_a978cd4bad5b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You could try to catch it right at the edge of the lake. You'd need to run at six point seven metres a second."
+},
+{
+"file": "rp_a089813054e9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But try catching it earlier. After five seconds it's gone twelve point five metres, and you've only had two seconds to do it. So that's six point two five."
+},
+{
+"file": "rp_ce8531e803c1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "After six seconds, it's gone eighteen metres, and you've had three seconds. That's six metres a second."
+},
+{
+"file": "rp_677e4fe75af3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Work it out for every moment, and it makes a curve. And six is the bottom of it."
+},
+{
+"file": "rp_c43c23afca43",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Any slower than that, and you never catch it."
+},
+{
+"file": "rp_736223982498",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is six metres a second."
+},
+{
+"file": "uncle_05b198c114d9",
+"voice": "8c220d312c914148aa00ce1f9f780c44",
+"text": "I thought you were driving."
+},
+{
+"file": "rp_38636255ebb6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Flow Traders asked this question in a real interview."
+},
+{
+"file": "rp_5623557d4383",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It's low tide, and you've walked out to a sandbar. It takes thirty six minutes to walk back."
+},
+{
+"file": "rp_efdb09192e60",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The tide comes up six metres in six hours. Once it's risen two point five metres, you're cut off."
+},
+{
+"file": "rp_c6951fa47247",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How long can you stay?"
+},
+{
+"file": "rp_55c451529426",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "six metres in six hours sounds like one metre an hour. That would give you two and a half hours, minus the walk."
+},
+{
+"file": "rp_932cdd17a5fd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But tides don't work that way. They start slowly, and speed up in the middle."
+},
+{
+"file": "rp_a083dcff8f2a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Sailors use this rule. It rises half a metre in the first hour, then one metre, then one point five."
+},
+{
+"file": "rp_fdb214474835",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So after two hours, it's up one point five. You've got one more metre to go, and now it only takes forty minutes."
+},
+{
+"file": "rp_cc48b9029123",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That's two hours forty. Take off the thirty six minute walk, and you've got to leave after two hours and four minutes."
+},
+{
+"file": "rp_f9a922899a9c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So you can stay for two hours and four minutes."
+},
+{
+"file": "ibra_e7a1405f3e2d",
+"voice": "93e73be5bcb64e9bad4f249062472c48",
+"text": "I'm quite happy here, thanks."
+},
+{
+"file": "rp_bea92774ec04",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "two identical robots land somewhere on an endless line. Each one leaves its parachute where it landed."
+},
+{
+"file": "rp_c55b0d7a7ca7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "They have to run exactly the same program. And they can't see or talk to each other."
+},
+{
+"file": "rp_3274aa283734",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "They can only step left, step right, wait, or check if they're standing on a parachute."
+},
+{
+"file": "rp_ec647e2d3b55",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How do you make them meet?"
+},
+{
+"file": "rp_e3a7a5deda4c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If they always do the same thing, they always stay the same distance apart. So something has to change for just one of them."
+},
+{
+"file": "rp_745de12fb2f3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Tell them both to walk right, slowly. Take a step, then have a rest."
+},
+{
+"file": "rp_0bec17722490",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "They stay the same distance apart. But sooner or later, the one behind walks onto the other one's parachute."
+},
+{
+"file": "rp_1b78f5aa1709",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And that's the signal. If you find a parachute, stop resting, and step every time."
+},
+{
+"file": "rp_18cdc7f2bc8e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now the one behind is twice as fast. So it has to catch up."
+},
+{
+"file": "rp_031e8102ed2f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So walk slowly, and speed up when you find a parachute."
+},
+{
+"file": "roblox_d9a393cae7f9",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Is that my parachute, or yours?"
+},
+{
+"file": "rp_3c9aa68e6a0d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You've got to cross a bridge with nine planks. But some of them are cracked."
+},
+{
+"file": "rp_9129b44fc044",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Each number tells you how many are cracked, counting that plank and the ones either side of it."
+},
+{
+"file": "rp_21b9b250280f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Which planks are cracked?"
+},
+{
+"file": "rp_8fb8f24fa8dc",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Start with the zeros. A zero means that plank's safe, and so are both of its neighbours."
+},
+{
+"file": "rp_d40344c82047",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There's a zero on plank four. So three, four and five are safe. And the zeros on eight and nine mean that seven, eight and nine are safe."
+},
+{
+"file": "rp_b7b424c2aa84",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That only leaves one, two and six."
+},
+{
+"file": "rp_0fbe2172b0e8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Plank three says there's one next to it. four's safe, so it has to be two."
+},
+{
+"file": "rp_21cfc97c9eb8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Plank one says there's only one out of one and two. So one is fine. And plank five needs one as well, so that's six."
+},
+{
+"file": "rp_3a4573a46599",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So it's planks two and six."
+},
+{
+"file": "jack_68cd069cdd3d",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "After you, then."
+},
+{
+"file": "rp_cb88327df418",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "three rescuers and three panicking people all need to get across a river."
+},
+{
+"file": "rp_50c0c098094c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The boat only holds two people, and somebody has to row it back each time."
+},
+{
+"file": "rp_1023569d5585",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If the panickers ever outnumber the rescuers on either side, somebody ends up in the water."
+},
+{
+"file": "rp_a4d9ec6c8c9f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the fewest crossings?"
+},
+{
+"file": "rp_4c5faf015d89",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "two people go over, and one comes back. So each round trip only gets one person across. Without the rule, it would take nine."
+},
+{
+"file": "rp_088b039992b1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Start with the panickers. two go over, and one comes back. Then do that again."
+},
+{
+"file": "rp_e4a744566b23",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now two rescuers go over. And here's the awkward bit. One of each has to come back, to keep it balanced."
+},
+{
+"file": "rp_80668817c8bf",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then the last two rescuers go over, and the panickers row themselves across."
+},
+{
+"file": "rp_c66044f48475",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Bringing two people back instead of one costs you one more round trip. So nine becomes eleven."
+},
+{
+"file": "rp_f34fd5aacf23",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is eleven crossings."
+},
+{
+"file": "frgirl_de9b90113d8c",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "I can swim, by the way."
+},
+{
+"file": "rp_318811de8fd2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "two barrels are at the top of a hill. They're the same size, but one's full and one's empty."
+},
+{
+"file": "rp_613a8283dfa4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It's twenty metres to the bottom, and you let them go at the same time."
+},
+{
+"file": "rp_363d8cbf251e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Think of the full one as solid, and the empty one as just a thin shell."
+},
+{
+"file": "rp_364a99c83680",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How far behind is the empty one when the full one finishes?"
+},
+{
+"file": "rp_968f28240724",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A rolling barrel has two jobs. It has to move down the hill, and it has to spin."
+},
+{
+"file": "rp_ad79e303ccfe",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The empty one has all of its weight on the outside. That's the hardest place to spin. So half of its energy goes on spinning, and only half goes on moving."
+},
+{
+"file": "rp_a16ff65d79dd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The full one's weight goes all the way to the middle, so it's easier to spin. Two thirds of its energy goes on moving."
+},
+{
+"file": "rp_45deb5344f19",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A half, against two thirds. So in the same time, the empty one only gets three quarters as far."
+},
+{
+"file": "rp_68ea66537e92",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Three quarters of twenty is fifteen."
+},
+{
+"file": "rp_7e0893a73a7c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the empty one's five metres behind."
+},
+{
+"file": "mark_e6c7aea9a31a",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "Catch the full one!"
 }
 ]

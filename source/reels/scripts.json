@@ -34261,6 +34261,3276 @@
 ]
 },
 {
+"id": "QQ24",
+"slug": "cameras-in-the-gallery-24",
+"firm": "HUDSON RIVER TRADING",
+"title": "Cameras in the gallery #24",
+"voices": {
+"n": "calm",
+"g": "uncle"
+},
+"lines": [
+{
+"who": "n",
+"text": "Hudson River Trading asked this question in a real interview.",
+"files": [
+"rp_18703a5abcf3"
+]
+},
+{
+"who": "n",
+"text": "A gallery has {twelve|12} walls, and it can be any shape you like.",
+"files": [
+"rp_e3912d84e0a1"
+]
+},
+{
+"who": "n",
+"text": "A camera can turn all the way round, but it can't see through walls.",
+"files": [
+"rp_e6a77273d3f0"
+]
+},
+{
+"who": "n",
+"text": "How many cameras are always enough?",
+"files": [
+"rp_746c9342487e"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "Cut the room into triangles, from corner to corner. A camera in the corner of a triangle can see all of it.",
+"files": [
+"rp_c78a72ddd85f"
+]
+},
+{
+"who": "n",
+"text": "Now colour the corners with {three|3} colours, so that every triangle has one of each. You can always do that.",
+"files": [
+"rp_55eb3d41974f"
+]
+},
+{
+"who": "n",
+"text": "Pick one colour, and put a camera on every corner that's that colour. Now there's a camera in every triangle.",
+"files": [
+"rp_1483fa0d00ad"
+]
+},
+{
+"who": "n",
+"text": "There are {twelve|12} corners and {three|3} colours. So one of the colours is used {four|4} times at most.",
+"files": [
+"rp_e6c18a17e4dd"
+]
+},
+{
+"who": "n",
+"text": "And some rooms really do need {four|4}. In this one, no camera can see into {two|2} of the spikes.",
+"files": [
+"rp_51716caae04d"
+]
+},
+{
+"who": "n",
+"text": "So {four|4} cameras are always enough.",
+"files": [
+"rp_979141a64570"
+]
+},
+{
+"who": "g",
+"text": "Nobody watches them anyway.",
+"files": [
+"uncle_a2320a65a71d"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ48",
+"slug": "bumps-and-pi-48",
+"firm": "JANE STREET",
+"title": "Bumps and pi #48",
+"voices": {
+"n": "calm",
+"k": "miku"
+},
+"lines": [
+{
+"who": "n",
+"text": "Jane Street asked this question in a real interview.",
+"files": [
+"rp_a27741786252"
+]
+},
+{
+"who": "n",
+"text": "A heavy block slides towards a light one, and there's a wall behind it.",
+"files": [
+"rp_423d451068be"
+]
+},
+{
+"who": "n",
+"text": "The heavy one weighs {one hundred|100} times as much. Every bump is perfectly bouncy, and nothing slows down.",
+"files": [
+"rp_f6140c0b988e"
+]
+},
+{
+"who": "n",
+"text": "How many bumps are there altogether?",
+"files": [
+"rp_7b880a740849"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "Plot the {two|2} speeds as one dot. No energy ever gets lost, so the dot always stays on this circle.",
+"files": [
+"rp_fe88287445b7"
+]
+},
+{
+"who": "n",
+"text": "Every bump makes the dot jump along the circle. And it's always the same size of jump.",
+"files": [
+"rp_6d96a657e762"
+]
+},
+{
+"who": "n",
+"text": "When one block's {one hundred|100} times heavier, each jump is a fifth of the radius long.",
+"files": [
+"rp_25b616a2cd4a"
+]
+},
+{
+"who": "n",
+"text": "The whole way round a circle is {two|2} pi times the radius. That's {six point two eight|6.28}. So there's room for {thirty one|31} jumps.",
+"files": [
+"rp_aa95adbdeabe"
+]
+},
+{
+"who": "n",
+"text": "{thirty one|31}. Those are the first {two|2} digits of pi. Make it {ten thousand|10,000} times heavier, and you get {three hundred and fourteen|314}.",
+"files": [
+"rp_0f736b25ff28"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {thirty one|31} bumps.",
+"files": [
+"rp_7912c8b4afa9"
+]
+},
+{
+"who": "k",
+"text": "I've got a bit of a headache.",
+"files": [
+"miku_c7c0ae44ed75"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ64",
+"slug": "paint-tin-on-a-ladder-64",
+"firm": "MAKO",
+"title": "Paint tin on a ladder #64",
+"voices": {
+"n": "calm",
+"p": "cock"
+},
+"lines": [
+{
+"who": "n",
+"text": "Mako asked this question in a real interview.",
+"files": [
+"rp_1abf5b62eb34"
+]
+},
+{
+"who": "n",
+"text": "A {four|4} metre ladder's leaning on a wall. There's a tin of paint on the middle rung.",
+"files": [
+"rp_acf6de09af5d"
+]
+},
+{
+"who": "n",
+"text": "The bottom slips, and the ladder slides all the way down to the floor.",
+"files": [
+"rp_f34aa0afbe12"
+]
+},
+{
+"who": "n",
+"text": "How far does the tin travel?",
+"files": [
+"rp_ec0510441fcc"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "Draw a line from the tin to the corner, where the wall meets the floor.",
+"files": [
+"rp_41a142facda0"
+]
+},
+{
+"who": "n",
+"text": "The ladder, the wall and the floor make a triangle. Double it, and you get a rectangle.",
+"files": [
+"rp_208d06d1f466"
+]
+},
+{
+"who": "n",
+"text": "The ladder's one diagonal of the rectangle. And both diagonals are the same length, and they cross in the middle.",
+"files": [
+"rp_97dffacb772f"
+]
+},
+{
+"who": "n",
+"text": "So the tin's always {two|2} metres from the corner, wherever the ladder is.",
+"files": [
+"rp_dded1159fc5e"
+]
+},
+{
+"who": "n",
+"text": "Always the same distance from one point. That's a circle. And it goes a quarter of the way round.",
+"files": [
+"rp_dd87e1f7e26f"
+]
+},
+{
+"who": "n",
+"text": "So it travels {three point one four|3.14} metres. Exactly pi.",
+"files": [
+"rp_8b16d0a7fd29"
+]
+},
+{
+"who": "p",
+"text": "That was magnolia.",
+"files": [
+"cock_c01280919baa"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ68",
+"slug": "rain-on-the-roof-68",
+"firm": "GOLDMAN SACHS",
+"title": "Rain on the roof #68",
+"voices": {
+"n": "calm",
+"b": "southern"
+},
+"lines": [
+{
+"who": "n",
+"text": "Goldman Sachs asked this question in a real interview.",
+"files": [
+"rp_7cf283579f3d"
+]
+},
+{
+"who": "n",
+"text": "Here are {twelve|12} blocks in a row, seen from the side. The numbers are how tall they are.",
+"files": [
+"rp_4fed7cc47a67"
+]
+},
+{
+"who": "n",
+"text": "It rains, and the water gets stuck in the dips.",
+"files": [
+"rp_8be6914df39a"
+]
+},
+{
+"who": "n",
+"text": "How many squares of water stay?",
+"files": [
+"rp_bbb9e8861a28"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "Don't try to do it one puddle at a time. Look at one column.",
+"files": [
+"rp_2eb8d9bf647f"
+]
+},
+{
+"who": "n",
+"text": "Water runs off the lower side. So find the tallest block to the left, and the tallest one to the right. The water only comes up to the shorter of the two.",
+"files": [
+"rp_f3a39b6120e2"
+]
+},
+{
+"who": "n",
+"text": "Now do that for every column, and take away the block that's already there.",
+"files": [
+"rp_9f70e568a1dc"
+]
+},
+{
+"who": "n",
+"text": "The first dip holds {one|1}. The big one in the middle holds {one|1}, then {two|2}, then {one|1}.",
+"files": [
+"rp_109ed0a00c96"
+]
+},
+{
+"who": "n",
+"text": "And there's {one|1} more near the end. That's {six|6}.",
+"files": [
+"rp_40e2046ec921"
+]
+},
+{
+"who": "n",
+"text": "So {six|6} squares of water stay.",
+"files": [
+"rp_bb64ce895672"
+]
+},
+{
+"who": "b",
+"text": "I only came to clean the gutters.",
+"files": [
+"southern_89f50657ea6f"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ88",
+"slug": "overlapping-covers-88",
+"firm": "PWC",
+"title": "Overlapping covers #88",
+"voices": {
+"n": "calm",
+"c": "german"
+},
+"lines": [
+{
+"who": "n",
+"text": "{P W C|PwC} asked this question in a real interview.",
+"files": [
+"rp_8aef0cf43af8"
+]
+},
+{
+"who": "n",
+"text": "{four|4} sheets get thrown over a car park, to keep the hail off.",
+"files": [
+"rp_f0fe0673bd3e"
+]
+},
+{
+"who": "n",
+"text": "They cover {twenty four|24}, {thirty|30}, {twelve|12} and {twelve|12} square metres. That's {seventy eight|78} altogether.",
+"files": [
+"rp_dd2f949c064f"
+]
+},
+{
+"who": "n",
+"text": "But some of them overlap.",
+"files": [
+"rp_663cf5071095"
+]
+},
+{
+"who": "n",
+"text": "How much ground is really covered?",
+"files": [
+"rp_91aa0af0fe8e"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "Wherever {two|2} sheets overlap, you've counted that bit twice. So take the overlaps off.",
+"files": [
+"rp_70b2f20e93d8"
+]
+},
+{
+"who": "n",
+"text": "There are {four|4} of them. {six|6}, {three|3}, {three|3} and {two|2}. That's {fourteen|14}, so you're down to {sixty four|64}.",
+"files": [
+"rp_e6d23986f58a"
+]
+},
+{
+"who": "n",
+"text": "But look at this one square. {three|3} sheets cover it.",
+"files": [
+"rp_e29bd7b7ded6"
+]
+},
+{
+"who": "n",
+"text": "You counted it {three|3} times, and then you took it off {three|3} times. So now you're not counting it at all.",
+"files": [
+"rp_f18097057fe1"
+]
+},
+{
+"who": "n",
+"text": "Put it back. {sixty four|64} plus {one|1} is {sixty five|65}.",
+"files": [
+"rp_4d0353920d0e"
+]
+},
+{
+"who": "n",
+"text": "So {sixty five|65} square metres are covered.",
+"files": [
+"rp_519ea026267b"
+]
+},
+{
+"who": "c",
+"text": "Mine's the one with the dents.",
+"files": [
+"german_6bb31043b1a5"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ128",
+"slug": "draining-the-bath-128",
+"firm": "WINTON",
+"title": "Draining the bath #128",
+"voices": {
+"n": "calm",
+"m": "grandpa"
+},
+"lines": [
+{
+"who": "n",
+"text": "Winton asked this question in a real interview.",
+"files": [
+"rp_242cac2ac8a8"
+]
+},
+{
+"who": "n",
+"text": "You pull the plug on a full bath. It takes {twelve|12} minutes to empty.",
+"files": [
+"rp_e77291b00345"
+]
+},
+{
+"who": "n",
+"text": "The deeper the water is, the faster it drains.",
+"files": [
+"rp_0ed0ec08e8cb"
+]
+},
+{
+"who": "n",
+"text": "How long until it's half empty?",
+"files": [
+"rp_aaeb9bfcb04d"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "It isn't {six|6} minutes. It drains fastest at the start, when it's deepest.",
+"files": [
+"rp_9c989182a49b"
+]
+},
+{
+"who": "n",
+"text": "As it empties, the speed drops steadily, all the way down to zero.",
+"files": [
+"rp_52bef7b1296e"
+]
+},
+{
+"who": "n",
+"text": "That's just like throwing a ball straight up. It slows down steadily until it stops at the top.",
+"files": [
+"rp_9877f180bf7a"
+]
+},
+{
+"who": "n",
+"text": "So how much is left goes with the time that's left, squared.",
+"files": [
+"rp_0599067d62b5"
+]
+},
+{
+"who": "n",
+"text": "Half the water means the time left is {twelve|12} divided by the square root of {two|2}. That's {eight point five|8.5} minutes still to go.",
+"files": [
+"rp_1c475ccbe43c"
+]
+},
+{
+"who": "n",
+"text": "So it's half empty after just {three point five|3.5} minutes.",
+"files": [
+"rp_47a002901bba"
+]
+},
+{
+"who": "m",
+"text": "I was still in there.",
+"files": [
+"grandpa_dbd6dbc27fa8"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ207",
+"slug": "stretchy-bridge-207",
+"firm": "POINT72",
+"title": "Stretchy bridge #207",
+"voices": {
+"n": "calm",
+"w": "mark"
+},
+"lines": [
+{
+"who": "n",
+"text": "{Point seventy two|Point72} asked this question in a real interview.",
+"files": [
+"rp_01f3ec3a1eac"
+]
+},
+{
+"who": "n",
+"text": "You're walking across a bridge that's {one hundred|100} metres long. You do {one|1} metre a minute.",
+"files": [
+"rp_3d85b32a4012"
+]
+},
+{
+"who": "n",
+"text": "But every minute, the whole bridge stretches by another {one hundred|100} metres.",
+"files": [
+"rp_29db41e37f9d"
+]
+},
+{
+"who": "n",
+"text": "Do you ever get to the other side?",
+"files": [
+"rp_20080acfa6a1"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"rp_2dc5223adaf7"
+]
+},
+{
+"who": "n",
+"text": "It looks hopeless. You do {one|1} metre, and the end moves {one hundred|100} metres further away.",
+"files": [
+"rp_ad07ca7114b8"
+]
+},
+{
+"who": "n",
+"text": "But the bridge stretches behind you as well, and it carries you along. So don't think in metres. Think about what fraction of the bridge you've done.",
+"files": [
+"rp_e24b6b600987"
+]
+},
+{
+"who": "n",
+"text": "In the first minute, you do a hundredth of it. Now it's twice as long, so in the second minute you do half as much. Then a third as much. Then a quarter.",
+"files": [
+"rp_a420f803635c"
+]
+},
+{
+"who": "n",
+"text": "{one|1}, plus a half, plus a third, plus a quarter. It grows slower and slower, but it never stops growing.",
+"files": [
+"rp_33a779808ad9"
+]
+},
+{
+"who": "n",
+"text": "So one day it gets to {one hundred|100}, and you're across. It just takes a number of minutes with {forty four|44} digits.",
+"files": [
+"rp_530584c4a584"
+]
+},
+{
+"who": "n",
+"text": "So yes. You always get there in the end.",
+"files": [
+"rp_1996907a2953"
+]
+},
+{
+"who": "w",
+"text": "I might be a bit late.",
+"files": [
+"mark_a6bf512a5dcc"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ240",
+"slug": "fence-and-a-wall-240",
+"firm": "BLACKROCK",
+"title": "Fence and a wall #240",
+"voices": {
+"n": "calm",
+"s": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "BlackRock asked this question in a real interview.",
+"files": [
+"rp_2f64aef0205d"
+]
+},
+{
+"who": "n",
+"text": "You've got {one hundred|100} metres of fence, and one very long, straight wall.",
+"files": [
+"rp_87f59f255959"
+]
+},
+{
+"who": "n",
+"text": "You want to fence off as much land as you can. And the wall can be one of the sides.",
+"files": [
+"rp_c09a751f5c38"
+]
+},
+{
+"who": "n",
+"text": "What shape gives you the most land?",
+"files": [
+"rp_652c73e0d567"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "Most people go for a rectangle. The best one gives you {one thousand, two hundred and fifty|1,250} square metres.",
+"files": [
+"rp_be8ffc7b81af"
+]
+},
+{
+"who": "n",
+"text": "Now pretend the wall's a mirror. You've got a loop of {two hundred|200} metres, with twice the land in it.",
+"files": [
+"rp_bc43af9abefe"
+]
+},
+{
+"who": "n",
+"text": "And if you've got a closed loop, nothing holds more than a circle.",
+"files": [
+"rp_20b89df9fa3b"
+]
+},
+{
+"who": "n",
+"text": "So the best shape is half a circle, with the wall along the flat side.",
+"files": [
+"rp_36e6c2d475c8"
+]
+},
+{
+"who": "n",
+"text": "That's {one thousand, five hundred and ninety two|1,592} square metres. A quarter more than the rectangle, with the same fence.",
+"files": [
+"rp_e7f7e41bcace"
+]
+},
+{
+"who": "n",
+"text": "So the answer is a semicircle.",
+"files": [
+"rp_f1488ed35e2f"
+]
+},
+{
+"who": "s",
+"text": "Where's the gate?",
+"files": [
+"liz_cac5abcaf460"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ257",
+"slug": "round-the-world-257",
+"firm": "D. E. SHAW",
+"title": "Round the world #257",
+"voices": {
+"n": "calm",
+"p": "pro"
+},
+"lines": [
+{
+"who": "n",
+"text": "{D E Shaw|D. E. Shaw} asked this question in a real interview.",
+"files": [
+"rp_c7f46688777f"
+]
+},
+{
+"who": "n",
+"text": "A plane's tank only gets it halfway round the world. And there's only one island where it can refuel.",
+"files": [
+"rp_c15c50bf2607"
+]
+},
+{
+"who": "n",
+"text": "But planes can pass fuel to each other in the air.",
+"files": [
+"rp_31d50326ae04"
+]
+},
+{
+"who": "n",
+"text": "You want one plane to get all the way round. And every plane has to land safely.",
+"files": [
+"rp_40f0ffc0cc67"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest planes you need?",
+"files": [
+"rp_4fe5e8724e52"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"rp_b240a2ac86b4"
+]
+},
+{
+"who": "n",
+"text": "{three|3} planes take off together. An eighth of the way round, the first helper fills up the other {two|2}, and flies home.",
+"files": [
+"rp_149fe29417d7"
+]
+},
+{
+"who": "n",
+"text": "A quarter of the way round, the second helper fills up the main plane, and flies home too.",
+"files": [
+"rp_75a67b13594a"
+]
+},
+{
+"who": "n",
+"text": "Now the main plane's on its own, with a full tank. That gets it to three quarters of the way round.",
+"files": [
+"rp_bd73ee47c566"
+]
+},
+{
+"who": "n",
+"text": "By then, the helpers have refuelled. They fly out the other way to meet it, and share their fuel to bring it home.",
+"files": [
+"rp_3df8c6bb2265"
+]
+},
+{
+"who": "n",
+"text": "With only {one|1} helper, there's always a gap in the middle that nobody can reach.",
+"files": [
+"rp_825bf655cbf8"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {three|3} planes.",
+"files": [
+"rp_bc3374bef5e2"
+]
+},
+{
+"who": "p",
+"text": "I've only got peanuts for half of that.",
+"files": [
+"pro_6c5add2f9966"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ363",
+"slug": "swept-downstream-363",
+"firm": "IMC TRADING",
+"title": "Swept downstream #363",
+"voices": {
+"n": "calm",
+"d": "uncle"
+},
+"lines": [
+{
+"who": "n",
+"text": "{I M C|IMC} asked this question in a real interview.",
+"files": [
+"rp_e3d329eee2a0"
+]
+},
+{
+"who": "n",
+"text": "A river's {thirty|30} metres wide, and it flows at {two|2} metres a second.",
+"files": [
+"rp_94144582535b"
+]
+},
+{
+"who": "n",
+"text": "You can only swim at {one|1}. So you're getting swept downstream, whatever you do.",
+"files": [
+"rp_b0a2639319ef"
+]
+},
+{
+"who": "n",
+"text": "Which way should you swim, to get swept the least?",
+"files": [
+"rp_b8a8f8b165dc"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"rp_2dc5223adaf7"
+]
+},
+{
+"who": "n",
+"text": "Swim straight across, and it takes {thirty|30} seconds. You get swept {sixty|60} metres.",
+"files": [
+"rp_76a07b4dc350"
+]
+},
+{
+"who": "n",
+"text": "Now draw it. The river moves you {two|2} to the right. Then your swimming adds {one|1}, in any direction you like. So you end up somewhere on this circle.",
+"files": [
+"rp_f28bb05e9734"
+]
+},
+{
+"who": "n",
+"text": "You want the steepest line from the start to the circle. That's the one that just touches the edge.",
+"files": [
+"rp_6caacbde06f9"
+]
+},
+{
+"who": "n",
+"text": "And that happens when you aim {thirty|30} degrees upstream.",
+"files": [
+"rp_6bc421100e95"
+]
+},
+{
+"who": "n",
+"text": "It takes a bit longer, but now you only get swept {fifty two|52} metres.",
+"files": [
+"rp_cc04334b2d95"
+]
+},
+{
+"who": "n",
+"text": "So aim {thirty|30} degrees upstream.",
+"files": [
+"rp_6856461d2332"
+]
+},
+{
+"who": "d",
+"text": "You could use the bridge.",
+"files": [
+"uncle_b2e89dfb95e3"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ400",
+"slug": "marks-on-a-pole-400",
+"firm": "BLOOMBERG",
+"title": "Marks on a pole #400",
+"voices": {
+"n": "calm",
+"t": "german"
+},
+"lines": [
+{
+"who": "n",
+"text": "Bloomberg asked this question in a real interview.",
+"files": [
+"rp_59ba3a87462a"
+]
+},
+{
+"who": "n",
+"text": "You've got a {thirteen|13} metre pole, and you want to put marks on it.",
+"files": [
+"rp_2e42bb4326a0"
+]
+},
+{
+"who": "n",
+"text": "You need to be able to measure every whole number of metres, from {one|1} to {thirteen|13}, between {two|2} of the marks.",
+"files": [
+"rp_915cb47db69b"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest marks you need, counting both ends?",
+"files": [
+"rp_0cfaef882c49"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "Every pair of marks measures one distance.",
+"files": [
+"rp_e15148303876"
+]
+},
+{
+"who": "n",
+"text": "{five|5} marks only make {ten|10} pairs. That's not enough for {thirteen|13} lengths.",
+"files": [
+"rp_32fdaac368ac"
+]
+},
+{
+"who": "n",
+"text": "{six|6} marks make {fifteen|15} pairs. So that could work, with {two|2} to spare.",
+"files": [
+"rp_7cead70f49a1"
+]
+},
+{
+"who": "n",
+"text": "Put them at {zero|0}, {one|1}, {two|2}, {six|6}, {ten|10} and {thirteen|13}.",
+"files": [
+"rp_cece0fc2a5cb"
+]
+},
+{
+"who": "n",
+"text": "Now tick them off. {one|1}, {two|2}, {three|3}, {four|4}, {five|5}, all the way up to {thirteen|13}. They're all there.",
+"files": [
+"rp_2172a5a33175"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {six|6} marks.",
+"files": [
+"rp_32a47655e9d4"
+]
+},
+{
+"who": "t",
+"text": "They do sell tape measures.",
+"files": [
+"german_2dd97ab9e08b"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ441",
+"slug": "two-pipes-crossing-441",
+"firm": "CITADEL SECURITIES",
+"title": "Two pipes crossing #441",
+"voices": {
+"n": "calm",
+"p": "cock"
+},
+"lines": [
+{
+"who": "n",
+"text": "Citadel Securities asked this question in a real interview.",
+"files": [
+"rp_008c5e785d9d"
+]
+},
+{
+"who": "n",
+"text": "{two|2} round pipes cross at right angles. They're both {one|1} metre wide.",
+"files": [
+"rp_f534f5518bdd"
+]
+},
+{
+"who": "n",
+"text": "How much space is inside both of them?",
+"files": [
+"rp_26187f688971"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"rp_b240a2ac86b4"
+]
+},
+{
+"who": "n",
+"text": "It's a strange shape. So cut it into thin, flat slices.",
+"files": [
+"rp_348ac47187ae"
+]
+},
+{
+"who": "n",
+"text": "Slice through one pipe, and you get a strip. Slice through both, and where the strips cross, you get a square.",
+"files": [
+"rp_35de30d64b15"
+]
+},
+{
+"who": "n",
+"text": "Now put a ball inside it. Every slice of the ball is a circle, and it fits exactly inside the square.",
+"files": [
+"rp_32791a961ec8"
+]
+},
+{
+"who": "n",
+"text": "A square's always {four|4} over pi times bigger than the circle inside it. And that's true for every slice. So the whole shape's {four|4} over pi times bigger than the ball.",
+"files": [
+"rp_3beeaa078f95"
+]
+},
+{
+"who": "n",
+"text": "Multiply it out, and the pi disappears.",
+"files": [
+"rp_f9acded7c863"
+]
+},
+{
+"who": "n",
+"text": "So it's exactly two thirds of a cubic metre.",
+"files": [
+"rp_07a30396e020"
+]
+},
+{
+"who": "p",
+"text": "That'll be {ninety|90} quid.",
+"files": [
+"cock_caafd11d7f9e"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ462",
+"slug": "cube-of-wire-462",
+"firm": "XTX MARKETS",
+"title": "Cube of wire #462",
+"voices": {
+"n": "calm",
+"e": "scot"
+},
+"lines": [
+{
+"who": "n",
+"text": "{X T X|XTX} asked this question in a real interview.",
+"files": [
+"rp_549958175e96"
+]
+},
+{
+"who": "n",
+"text": "Here's a cube made out of wire. Each edge is {one|1} ohm.",
+"files": [
+"rp_0c490150c095"
+]
+},
+{
+"who": "n",
+"text": "Electricity goes in at one corner, and comes out at the opposite one.",
+"files": [
+"rp_16d594ec285e"
+]
+},
+{
+"who": "n",
+"text": "What's the resistance between them?",
+"files": [
+"rp_236039e82c17"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"rp_c5600b347dd7"
+]
+},
+{
+"who": "n",
+"text": "From the first corner, there are {three|3} ways to go, and they're all the same. So a third of the current goes down each one.",
+"files": [
+"rp_211f65c273ea"
+]
+},
+{
+"who": "n",
+"text": "Then each of those splits in {two|2}. So the {six|6} edges in the middle get a sixth each.",
+"files": [
+"rp_4d810f8e73f3"
+]
+},
+{
+"who": "n",
+"text": "Then they join back up. {three|3} edges, with a third each.",
+"files": [
+"rp_2a18cc4a32b5"
+]
+},
+{
+"who": "n",
+"text": "Every path from one corner to the other goes through {three|3} edges. So add them up. A third, a sixth, and a third.",
+"files": [
+"rp_55462fcc79e0"
+]
+},
+{
+"who": "n",
+"text": "That's {five|5} sixths.",
+"files": [
+"rp_9e48fa9d70e0"
+]
+},
+{
+"who": "n",
+"text": "So the resistance is {five|5} sixths of an ohm.",
+"files": [
+"rp_e8b1be949dfc"
+]
+},
+{
+"who": "e",
+"text": "I wouldn't touch that.",
+"files": [
+"scot_90a670ea4a0e"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ472",
+"slug": "endless-ladder-of-wire-472",
+"firm": "TWO SIGMA",
+"title": "Endless ladder of wire #472",
+"voices": {
+"n": "calm",
+"e": "jack"
+},
+"lines": [
+{
+"who": "n",
+"text": "Two Sigma asked this question in a real interview.",
+"files": [
+"rp_be9287fb3c75"
+]
+},
+{
+"who": "n",
+"text": "Here's a ladder made of wire, and it goes on forever.",
+"files": [
+"rp_075bfac5a6ca"
+]
+},
+{
+"who": "n",
+"text": "Every piece is {one|1} ohm. That's each rung, and each bit of rail in between.",
+"files": [
+"rp_9c8a74ffd741"
+]
+},
+{
+"who": "n",
+"text": "What's the resistance between the first {two|2} ends?",
+"files": [
+"rp_fe96a535be14"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "Call the answer R. Now cut off the first section.",
+"files": [
+"rp_2abda31b5d7c"
+]
+},
+{
+"who": "n",
+"text": "The ladder goes on forever. So what's left is exactly the same as what you started with. It's R as well.",
+"files": [
+"rp_7346c6112df3"
+]
+},
+{
+"who": "n",
+"text": "So swap everything after the first rung for one resistor, called R.",
+"files": [
+"rp_bbe946768c9b"
+]
+},
+{
+"who": "n",
+"text": "Now it's easy. The {two|2} rails are {two|2} ohms. Then you add the rung, side by side with R.",
+"files": [
+"rp_f71f28d16690"
+]
+},
+{
+"who": "n",
+"text": "That gives you a small equation, and only one answer's bigger than zero. {one|1} plus the square root of {three|3}.",
+"files": [
+"rp_154c57dc0ee9"
+]
+},
+{
+"who": "n",
+"text": "So the resistance is {two point seven three|2.73} ohms.",
+"files": [
+"rp_d57ac7429401"
+]
+},
+{
+"who": "e",
+"text": "I'm going to need more wire.",
+"files": [
+"jack_961928a82dc0"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ489",
+"slug": "falling-ladder-489",
+"firm": "MACQUARIE",
+"title": "Falling ladder #489",
+"voices": {
+"n": "calm",
+"m": "mark"
+},
+"lines": [
+{
+"who": "n",
+"text": "Macquarie asked this question in a real interview.",
+"files": [
+"rp_cd5de2e14df0"
+]
+},
+{
+"who": "n",
+"text": "A {five|5} metre ladder's standing straight up against a wall.",
+"files": [
+"rp_86a848de345c"
+]
+},
+{
+"who": "n",
+"text": "The bottom slides out, and it comes all the way down until it's flat on the floor.",
+"files": [
+"rp_1ac574785e63"
+]
+},
+{
+"who": "n",
+"text": "How much area does it sweep through?",
+"files": [
+"rp_8b745c0a709e"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"rp_b240a2ac86b4"
+]
+},
+{
+"who": "n",
+"text": "You might think it's a triangle, {five|5} by {five|5}. That would be {twelve point five|12.5} square metres.",
+"files": [
+"rp_42794bc7864f"
+]
+},
+{
+"who": "n",
+"text": "But freeze it at every angle, and draw them all. The edge isn't straight. It curves in.",
+"files": [
+"rp_adf04effe611"
+]
+},
+{
+"who": "n",
+"text": "It's the same curve you get when a small wheel rolls round the inside of a big one, {four|4} times its size.",
+"files": [
+"rp_443bc3013e19"
+]
+},
+{
+"who": "n",
+"text": "And that curve always covers three eighths of the big circle. You've got a quarter of it.",
+"files": [
+"rp_3ed2af46ad17"
+]
+},
+{
+"who": "n",
+"text": "Three eighths, of a quarter, of {seventy eight point five|78.5} is about {seven point four|7.4}.",
+"files": [
+"rp_c8293addcda0"
+]
+},
+{
+"who": "n",
+"text": "So it sweeps through {seven point four|7.4} square metres.",
+"files": [
+"rp_d35fb513dd73"
+]
+},
+{
+"who": "m",
+"text": "I'd nearly finished up there.",
+"files": [
+"mark_41a59c0e25bf"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ495",
+"slug": "water-between-posts-495",
+"firm": "AMAZON",
+"title": "Water between posts #495",
+"voices": {
+"n": "calm",
+"g": "frman"
+},
+"lines": [
+{
+"who": "n",
+"text": "Amazon asked this question in a real interview.",
+"files": [
+"rp_af0c74717138"
+]
+},
+{
+"who": "n",
+"text": "Here are {nine|9} posts in a row, {one|1} metre apart. The numbers are how tall they are.",
+"files": [
+"rp_19a1d5b18bb2"
+]
+},
+{
+"who": "n",
+"text": "Pick {two|2} of them, and fill the gap in between with water. It only goes as high as the shorter one.",
+"files": [
+"rp_933aeadc4995"
+]
+},
+{
+"who": "n",
+"text": "What's the most water you can hold?",
+"files": [
+"rp_3e6577de7c38"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"rp_2dc5223adaf7"
+]
+},
+{
+"who": "n",
+"text": "You could check all {thirty six|36} pairs. Or you could start with the {two|2} on the ends.",
+"files": [
+"rp_dd35c3b28ee2"
+]
+},
+{
+"who": "n",
+"text": "They're {eight|8} metres apart. But the left one's only {one|1} metre high. So that's just {eight|8}.",
+"files": [
+"rp_b89222e03a8b"
+]
+},
+{
+"who": "n",
+"text": "Now move one of them in. Always move the shorter one, because that's the one holding you back.",
+"files": [
+"rp_adfeada31b4a"
+]
+},
+{
+"who": "n",
+"text": "So the {one|1} moves along to the {eight|8}. Now they're {seven|7} metres apart, and {seven|7} high. That's {forty nine|49}.",
+"files": [
+"rp_014c49933b58"
+]
+},
+{
+"who": "n",
+"text": "Keep going until they meet, and nothing beats it.",
+"files": [
+"rp_c190b98f1dd8"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {forty nine|49} square metres.",
+"files": [
+"rp_40ce9d57d32f"
+]
+},
+{
+"who": "g",
+"text": "I only wanted a paddling pool.",
+"files": [
+"frman_fa0b4530a2e3"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ262",
+"slug": "no-number-nine-262",
+"firm": "CITI",
+"title": "No number nine #262",
+"voices": {
+"n": "calm",
+"l": "ibra"
+},
+"lines": [
+{
+"who": "n",
+"text": "Citi asked this question in a real interview.",
+"files": [
+"rp_370768dc0374"
+]
+},
+{
+"who": "n",
+"text": "The man who owns this building hates the number {nine|9}. So he skips every floor that has a {nine|9} in it.",
+"files": [
+"rp_f6bb885fd95d"
+]
+},
+{
+"who": "n",
+"text": "After {eight|8} comes {ten|10}. After {eighty eight|88} comes {one hundred|100}.",
+"files": [
+"rp_17927ff2b678"
+]
+},
+{
+"who": "n",
+"text": "What number is on the {one thousandth|1,000th} floor?",
+"files": [
+"rp_f271751d0251"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"rp_c5600b347dd7"
+]
+},
+{
+"who": "n",
+"text": "Without the {nine|9}, there are only {nine|9} digits left. {zero|0} to {eight|8}.",
+"files": [
+"rp_1d410d40597d"
+]
+},
+{
+"who": "n",
+"text": "So this building doesn't count in tens. It counts in nines.",
+"files": [
+"rp_a18e3cdd0c0b"
+]
+},
+{
+"who": "n",
+"text": "In nines, the columns are worth {seven hundred and twenty nine|729}, {eighty one|81}, {nine|9} and {one|1}.",
+"files": [
+"rp_b727adbb3a0a"
+]
+},
+{
+"who": "n",
+"text": "{one thousand|1,000} is {one|1} lot of {seven hundred and twenty nine|729}, {three|3} lots of {eighty one|81}, {three|3} lots of {nine|9}, and {one|1} left over.",
+"files": [
+"rp_120c21d2b528"
+]
+},
+{
+"who": "n",
+"text": "{one|1}, {three|3}, {three|3}, {one|1}.",
+"files": [
+"rp_90afb8282291"
+]
+},
+{
+"who": "n",
+"text": "So the {one thousandth|1,000th} floor says {one thousand, three hundred and thirty one|1,331}.",
+"files": [
+"rp_9edbc6ac3262"
+]
+},
+{
+"who": "l",
+"text": "What did {nine|9} ever do to him?",
+"files": [
+"ibra_2cdf05b75354"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ428",
+"slug": "city-skyline-428",
+"firm": "KEARNEY",
+"title": "City skyline #428",
+"voices": {
+"n": "calm",
+"o": "frwoman"
+},
+"lines": [
+{
+"who": "n",
+"text": "Kearney asked this question in a real interview.",
+"files": [
+"rp_3aefa487e5ee"
+]
+},
+{
+"who": "n",
+"text": "{five|5} towers are standing in a row, and some of them are in front of others.",
+"files": [
+"rp_18605b72f7a3"
+]
+},
+{
+"who": "n",
+"text": "The sun goes down, and all you can see is one black outline.",
+"files": [
+"rp_51ca9af5cbe2"
+]
+},
+{
+"who": "n",
+"text": "How many times does the outline change height?",
+"files": [
+"rp_f3b9f30c8aa5"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "Every tower has a left edge and a right edge. So that's {ten|10} edges.",
+"files": [
+"rp_cc853cadea82"
+]
+},
+{
+"who": "n",
+"text": "But some of them are hidden. So sweep across from left to right, and look for them.",
+"files": [
+"rp_c63b98269178"
+]
+},
+{
+"who": "n",
+"text": "This tower starts behind a taller one. So you never see that edge.",
+"files": [
+"rp_5f4a2a9db697"
+]
+},
+{
+"who": "n",
+"text": "This one ends behind a taller one. And this one starts behind one. That's {three|3} hidden edges.",
+"files": [
+"rp_b4bb5136c7ad"
+]
+},
+{
+"who": "n",
+"text": "{ten|10} minus {three|3} is {seven|7}.",
+"files": [
+"rp_919f8611c7c3"
+]
+},
+{
+"who": "n",
+"text": "So the outline changes {seven|7} times.",
+"files": [
+"rp_bd44e6eb0d5b"
+]
+},
+{
+"who": "o",
+"text": "I used to have a sea view.",
+"files": [
+"frwoman_610631fb2f47"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ65",
+"slug": "parking-by-the-cliff-65",
+"firm": "TWO SIGMA",
+"title": "Parking by the cliff #65",
+"voices": {
+"n": "calm",
+"d": "scot"
+},
+"lines": [
+{
+"who": "n",
+"text": "Two Sigma asked this question in a real interview.",
+"files": [
+"rp_be9287fb3c75"
+]
+},
+{
+"who": "n",
+"text": "A dead end road has {five|5} parking spaces, and then a cliff.",
+"files": [
+"rp_e4af9dc0c6cd"
+]
+},
+{
+"who": "n",
+"text": "{five|5} cars turn up, one at a time. Each driver picks a favourite space at random.",
+"files": [
+"rp_21355f2973bf"
+]
+},
+{
+"who": "n",
+"text": "If it's taken, they roll on to the next free one. Nobody can reverse.",
+"files": [
+"rp_6936286371e3"
+]
+},
+{
+"who": "n",
+"text": "What's the chance they all get parked?",
+"files": [
+"rp_f1f0738a14c7"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"rp_b240a2ac86b4"
+]
+},
+{
+"who": "n",
+"text": "Counting it directly is horrible. So add a {sixth|6th} space, and bend the road into a loop.",
+"files": [
+"rp_43f4a43776e5"
+]
+},
+{
+"who": "n",
+"text": "Now nobody can fall off. Everyone parks, and exactly one space is left empty.",
+"files": [
+"rp_78b117d6dc30"
+]
+},
+{
+"who": "n",
+"text": "With {six|6} spaces to choose from, there are {seven thousand, seven hundred and seventy six|7,776} ways for {five|5} drivers to pick. And the loop looks the same all the way round.",
+"files": [
+"rp_28965589c76a"
+]
+},
+{
+"who": "n",
+"text": "So the extra space is the empty one a sixth of the time. That's {one thousand, two hundred and ninety six|1,296} ways. And if it's empty, nobody ever went past the end.",
+"files": [
+"rp_1d0ff98daa3e"
+]
+},
+{
+"who": "n",
+"text": "On the real road, they've got {three thousand, one hundred and twenty five|3,125} ways to pick. And the same {one thousand, two hundred and ninety six|1,296} of them work.",
+"files": [
+"rp_f092c3cd6745"
+]
+},
+{
+"who": "n",
+"text": "So that's about {forty one|41} percent.",
+"files": [
+"rp_bb914d7fd74a"
+]
+},
+{
+"who": "d",
+"text": "I'll get the bus next time.",
+"files": [
+"scot_d71181237eef"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ129",
+"slug": "rising-water-129",
+"firm": "GOOGLE",
+"title": "Rising water #129",
+"voices": {
+"n": "calm",
+"p": "frwoman"
+},
+"lines": [
+{
+"who": "n",
+"text": "Google asked this question in a real interview.",
+"files": [
+"rp_324e89ff71b0"
+]
+},
+{
+"who": "n",
+"text": "You're in a boat in a flooded town, and the water's rising by {one|1} metre an hour.",
+"files": [
+"rp_2bae5ef47f25"
+]
+},
+{
+"who": "n",
+"text": "The numbers are how high each roof is. You can only float over a roof once the water's reached it.",
+"files": [
+"rp_8de5c1391fd8"
+]
+},
+{
+"who": "n",
+"text": "You start in the top corner. The rescue helicopter's in the bottom one.",
+"files": [
+"rp_c710862052ad"
+]
+},
+{
+"who": "n",
+"text": "How long until you can get there?",
+"files": [
+"rp_9a5b50611c8c"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"rp_b240a2ac86b4"
+]
+},
+{
+"who": "n",
+"text": "You don't need the shortest way. You need the way with the lowest high point.",
+"files": [
+"rp_9f43999ebb95"
+]
+},
+{
+"who": "n",
+"text": "So let the water rise, and see how far you can float. After {five|5} hours, you've got round the first corner.",
+"files": [
+"rp_8b700e94258c"
+]
+},
+{
+"who": "n",
+"text": "Now you're stuck. Every other roof around you is over {twenty|20}. The lowest way through is this one, and it's {sixteen|16}.",
+"files": [
+"rp_4de6d701d172"
+]
+},
+{
+"who": "n",
+"text": "So you wait. After {sixteen|16} hours, you're over it.",
+"files": [
+"rp_50a1707b8e16"
+]
+},
+{
+"who": "n",
+"text": "And everything after that is lower, so you go straight there.",
+"files": [
+"rp_a0a7e38a1900"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {sixteen|16} hours.",
+"files": [
+"rp_bb7a9485c480"
+]
+},
+{
+"who": "p",
+"text": "I should've brought a book.",
+"files": [
+"frwoman_d4447f59bba4"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ4",
+"slug": "broken-lift-4",
+"firm": "HSBC",
+"title": "Broken lift #4",
+"voices": {
+"n": "calm",
+"s": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "{H S B C|HSBC} asked this question in a real interview.",
+"files": [
+"rp_57ebb45a2370"
+]
+},
+{
+"who": "n",
+"text": "A lift's only got {two|2} buttons that work. One goes up {eight|8} floors, and the other one goes down {five|5}.",
+"files": [
+"rp_f753cf976869"
+]
+},
+{
+"who": "n",
+"text": "The building has {twelve|12} floors. If a button would take you too high or too low, nothing happens.",
+"files": [
+"rp_0bbe5392019b"
+]
+},
+{
+"who": "n",
+"text": "You're on floor {one|1}, and you want to get to floor {twelve|12}.",
+"files": [
+"rp_ba43f049b6a4"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest presses?",
+"files": [
+"rp_243cd2289ac2"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "You need to go up {eleven|11} floors altogether.",
+"files": [
+"rp_15c4a750a97e"
+]
+},
+{
+"who": "n",
+"text": "Going up once is only {eight|8}. Going up twice is {sixteen|16}, and that's {five|5} too many.",
+"files": [
+"rp_ad7f8ab11ab4"
+]
+},
+{
+"who": "n",
+"text": "But going down takes off exactly {five|5}. So you need {two|2} ups, and {one|1} down.",
+"files": [
+"rp_41ba8d9444f5"
+]
+},
+{
+"who": "n",
+"text": "Now get the order right. If you go up twice in a row, you'd go through the roof.",
+"files": [
+"rp_bf9a30e3d49f"
+]
+},
+{
+"who": "n",
+"text": "So it's up to {nine|9}, down to {four|4}, and up to {twelve|12}.",
+"files": [
+"rp_162182643c51"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {three|3} presses.",
+"files": [
+"rp_a5e3594994f7"
+]
+},
+{
+"who": "s",
+"text": "The stairs are just there.",
+"files": [
+"liz_461c21898d88"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ215",
+"slug": "anchor-overboard-215",
+"firm": "MORGAN STANLEY",
+"title": "Anchor overboard #215",
+"voices": {
+"n": "calm",
+"b": "southern"
+},
+"lines": [
+{
+"who": "n",
+"text": "Morgan Stanley asked this question in a real interview.",
+"files": [
+"rp_d05b6d0c695f"
+]
+},
+{
+"who": "n",
+"text": "A boat's floating in a small pool, with a heavy anchor on board.",
+"files": [
+"rp_299cc098f87c"
+]
+},
+{
+"who": "n",
+"text": "The anchor weighs {seventy eight|78} kilos. But it's steel, so it only takes up as much room as {ten|10} litres of water.",
+"files": [
+"rp_4db4816f29f2"
+]
+},
+{
+"who": "n",
+"text": "You throw it over the side, and it sinks to the bottom.",
+"files": [
+"rp_eba646f86906"
+]
+},
+{
+"who": "n",
+"text": "Does the water level go up, or down?",
+"files": [
+"rp_fbedc40114c2"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"rp_2dc5223adaf7"
+]
+},
+{
+"who": "n",
+"text": "When it's in the boat, the water has to hold it up. So the boat pushes away {seventy eight|78} kilos of water. That's {seventy eight|78} litres.",
+"files": [
+"rp_182a7fe227f6"
+]
+},
+{
+"who": "n",
+"text": "On the bottom, the floor's holding it up. So now it only pushes away its own size. That's {ten|10} litres.",
+"files": [
+"rp_dc28bacc9d8a"
+]
+},
+{
+"who": "n",
+"text": "So the pool goes from having {seventy eight|78} litres pushed out of the way, to having just {ten|10}.",
+"files": [
+"rp_0c169d254479"
+]
+},
+{
+"who": "n",
+"text": "That's {sixty eight|68} litres less.",
+"files": [
+"rp_cbea47d8f891"
+]
+},
+{
+"who": "n",
+"text": "So the water level goes down.",
+"files": [
+"rp_c2d19ed9789d"
+]
+},
+{
+"who": "b",
+"text": "So how do we get it back?",
+"files": [
+"southern_c5114f677416"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ197",
+"slug": "endless-train-197",
+"firm": "CITADEL",
+"title": "Endless train #197",
+"voices": {
+"n": "calm",
+"m": "german"
+},
+"lines": [
+{
+"who": "n",
+"text": "Citadel asked this question in a real interview.",
+"files": [
+"rp_6968b17172a8"
+]
+},
+{
+"who": "n",
+"text": "You wake up on a train. All the carriages look the same, and they're joined up in one big loop.",
+"files": [
+"rp_068b46ae698c"
+]
+},
+{
+"who": "n",
+"text": "Each carriage has a light. Some are on and some are off, and you can switch any of them.",
+"files": [
+"rp_93cc2977288c"
+]
+},
+{
+"who": "n",
+"text": "You can walk as far as you like, but you've got nothing to leave behind.",
+"files": [
+"rp_e4dd174daa57"
+]
+},
+{
+"who": "n",
+"text": "How do you count the carriages?",
+"files": [
+"rp_49d25d88e819"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"rp_b240a2ac86b4"
+]
+},
+{
+"who": "n",
+"text": "Turn your own light on. That's home.",
+"files": [
+"rp_648d360c1eaf"
+]
+},
+{
+"who": "n",
+"text": "Now walk forwards, counting as you go, until you find a light that's on. Turn it off.",
+"files": [
+"rp_266eee478e0b"
+]
+},
+{
+"who": "n",
+"text": "Then walk back the same number of carriages, and look at your own light.",
+"files": [
+"rp_c969b574f19b"
+]
+},
+{
+"who": "n",
+"text": "If it's still on, that was somebody else's. So do it again, and go further this time.",
+"files": [
+"rp_4aed045a5bb6"
+]
+},
+{
+"who": "n",
+"text": "But if it's off, the light you just turned off was your own. You've gone all the way round.",
+"files": [
+"rp_7b79662de397"
+]
+},
+{
+"who": "n",
+"text": "So the number you counted is the number of carriages.",
+"files": [
+"rp_646190b106ea"
+]
+},
+{
+"who": "m",
+"text": "Is there a buffet car?",
+"files": [
+"german_bdf28baa468a"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ131",
+"slug": "overloaded-boat-131",
+"firm": "BCG",
+"title": "Overloaded boat #131",
+"voices": {
+"n": "calm",
+"w": "frwoman"
+},
+"lines": [
+{
+"who": "n",
+"text": "{B C G|BCG} asked this question in a real interview.",
+"files": [
+"rp_5e7e1e6975ce"
+]
+},
+{
+"who": "n",
+"text": "Your boat can only take another {fifty|50} kilos. And there are {three|3} bags on the dock.",
+"files": [
+"rp_d9e0b4f9cb16"
+]
+},
+{
+"who": "n",
+"text": "One's {ten|10} kilos and worth {sixty pounds|£60}. One's {twenty|20} kilos and worth {one hundred pounds|£100}. The last one's {thirty|30} kilos and worth {one hundred and twenty pounds|£120}.",
+"files": [
+"rp_75cc788d07d6"
+]
+},
+{
+"who": "n",
+"text": "You can't open them. You take the whole bag, or you leave it.",
+"files": [
+"rp_946af8a3f62f"
+]
+},
+{
+"who": "n",
+"text": "What's the most you can save?",
+"files": [
+"rp_c815dbf7f213"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"rp_2dc5223adaf7"
+]
+},
+{
+"who": "n",
+"text": "The small bag's the best value. It's worth {six pounds|£6} a kilo. The others are {five|5}, and {four|4}.",
+"files": [
+"rp_0a8f697ace98"
+]
+},
+{
+"who": "n",
+"text": "So the obvious plan is to take the best value first. That's the small one, then the middle one. {one hundred and sixty pounds|£160}.",
+"files": [
+"rp_d4257ab12083"
+]
+},
+{
+"who": "n",
+"text": "But now there are {twenty|20} kilos of space left, and the last bag's {thirty|30}. So that space gets wasted.",
+"files": [
+"rp_ecaede5e24d0"
+]
+},
+{
+"who": "n",
+"text": "Fill the boat instead. The {twenty|20} and the {thirty|30} make exactly {fifty|50}.",
+"files": [
+"rp_e74168177d1b"
+]
+},
+{
+"who": "n",
+"text": "And {one hundred pounds|£100} plus {one hundred and twenty pounds|£120} is {two hundred and twenty pounds|£220}.",
+"files": [
+"rp_1cdebae069af"
+]
+},
+{
+"who": "n",
+"text": "So leave the best value bag behind, and you save {two hundred and twenty pounds|£220}.",
+"files": [
+"rp_764b9aab8569"
+]
+},
+{
+"who": "w",
+"text": "That one was mine.",
+"files": [
+"frwoman_7529d3875736"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ209",
+"slug": "tent-on-fire-209",
+"firm": "QRT",
+"title": "Tent on fire #209",
+"voices": {
+"n": "calm",
+"f": "cock"
+},
+"lines": [
+{
+"who": "n",
+"text": "{Q R T|QRT} asked this question in a real interview.",
+"files": [
+"rp_cd32bea1f3f3"
+]
+},
+{
+"who": "n",
+"text": "Your tent's on fire. You're {thirty|30} metres from the river, and the tent's {fifty|50} metres from it.",
+"files": [
+"rp_c09ed97d215a"
+]
+},
+{
+"who": "n",
+"text": "The tent's also {sixty|60} metres further along.",
+"files": [
+"rp_0691776dd53e"
+]
+},
+{
+"who": "n",
+"text": "You need to run to the river, fill a bucket, and then run to the tent.",
+"files": [
+"rp_f63a28708914"
+]
+},
+{
+"who": "n",
+"text": "How far is the shortest run?",
+"files": [
+"rp_90f608672118"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"rp_b240a2ac86b4"
+]
+},
+{
+"who": "n",
+"text": "You could run straight to the water first, and then across. That's {one hundred and eight|108} metres.",
+"files": [
+"rp_e83999a13aeb"
+]
+},
+{
+"who": "n",
+"text": "But here's the trick. Imagine the tent reflected on the other side of the river.",
+"files": [
+"rp_b01fc664213e"
+]
+},
+{
+"who": "n",
+"text": "Wherever you touch the water, it's just as far to the reflection as it is to the real tent.",
+"files": [
+"rp_e736028913c1"
+]
+},
+{
+"who": "n",
+"text": "And the shortest way to the reflection is a straight line.",
+"files": [
+"rp_b86b9d7e02c0"
+]
+},
+{
+"who": "n",
+"text": "It's {sixty|60} metres along, and {eighty|80} across. So the straight line is exactly {one hundred|100} metres.",
+"files": [
+"rp_b0e327bef026"
+]
+},
+{
+"who": "n",
+"text": "So the shortest run is {one hundred|100} metres.",
+"files": [
+"rp_5dae8b903369"
+]
+},
+{
+"who": "f",
+"text": "I've got a fire extinguisher, you know.",
+"files": [
+"cock_7f4f7651e438"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ234",
+"slug": "runaway-car-234",
+"firm": "OPTIVER",
+"title": "Runaway car #234",
+"voices": {
+"n": "calm",
+"d": "uncle"
+},
+"lines": [
+{
+"who": "n",
+"text": "Optiver asked this question in a real interview.",
+"files": [
+"rp_cf11f9c963db"
+]
+},
+{
+"who": "n",
+"text": "Your car's rolling down a hill towards a lake. Every second, it gets {one|1} metre a second faster.",
+"files": [
+"rp_2c2adf1ab967"
+]
+},
+{
+"who": "n",
+"text": "The lake's {forty|40} metres away. And you don't notice for {three|3} seconds.",
+"files": [
+"rp_c1e3e52283df"
+]
+},
+{
+"who": "n",
+"text": "Then you start running, at the same speed the whole way.",
+"files": [
+"rp_63f47be868fc"
+]
+},
+{
+"who": "n",
+"text": "What's the slowest you can run and still catch it?",
+"files": [
+"rp_3fec51a1c0dd"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"rp_c5600b347dd7"
+]
+},
+{
+"who": "n",
+"text": "You could try to catch it right at the edge of the lake. You'd need to run at {six point seven|6.7} metres a second.",
+"files": [
+"rp_a978cd4bad5b"
+]
+},
+{
+"who": "n",
+"text": "But try catching it earlier. After {five|5} seconds it's gone {twelve point five|12.5} metres, and you've only had {two|2} seconds to do it. So that's {six point two five|6.25}.",
+"files": [
+"rp_a089813054e9"
+]
+},
+{
+"who": "n",
+"text": "After {six|6} seconds, it's gone {eighteen|18} metres, and you've had {three|3} seconds. That's {six|6} metres a second.",
+"files": [
+"rp_ce8531e803c1"
+]
+},
+{
+"who": "n",
+"text": "Work it out for every moment, and it makes a curve. And {six|6} is the bottom of it.",
+"files": [
+"rp_677e4fe75af3"
+]
+},
+{
+"who": "n",
+"text": "Any slower than that, and you never catch it.",
+"files": [
+"rp_c43c23afca43"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {six|6} metres a second.",
+"files": [
+"rp_736223982498"
+]
+},
+{
+"who": "d",
+"text": "I thought you were driving.",
+"files": [
+"uncle_05b198c114d9"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ239",
+"slug": "tide-coming-in-239",
+"firm": "FLOW TRADERS",
+"title": "Tide coming in #239",
+"voices": {
+"n": "calm",
+"s": "ibra"
+},
+"lines": [
+{
+"who": "n",
+"text": "Flow Traders asked this question in a real interview.",
+"files": [
+"rp_38636255ebb6"
+]
+},
+{
+"who": "n",
+"text": "It's low tide, and you've walked out to a sandbar. It takes {thirty six|36} minutes to walk back.",
+"files": [
+"rp_5623557d4383"
+]
+},
+{
+"who": "n",
+"text": "The tide comes up {six|6} metres in {six|6} hours. Once it's risen {two point five|2.5} metres, you're cut off.",
+"files": [
+"rp_efdb09192e60"
+]
+},
+{
+"who": "n",
+"text": "How long can you stay?",
+"files": [
+"rp_c6951fa47247"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"rp_2dc5223adaf7"
+]
+},
+{
+"who": "n",
+"text": "{six|6} metres in {six|6} hours sounds like {one|1} metre an hour. That would give you {two|2} and a half hours, minus the walk.",
+"files": [
+"rp_55c451529426"
+]
+},
+{
+"who": "n",
+"text": "But tides don't work that way. They start slowly, and speed up in the middle.",
+"files": [
+"rp_932cdd17a5fd"
+]
+},
+{
+"who": "n",
+"text": "Sailors use this rule. It rises half a metre in the first hour, then {one|1} metre, then {one point five|1.5}.",
+"files": [
+"rp_a083dcff8f2a"
+]
+},
+{
+"who": "n",
+"text": "So after {two|2} hours, it's up {one point five|1.5}. You've got {one|1} more metre to go, and now it only takes {forty|40} minutes.",
+"files": [
+"rp_fdb214474835"
+]
+},
+{
+"who": "n",
+"text": "That's {two|2} hours {forty|40}. Take off the {thirty six|36} minute walk, and you've got to leave after {two|2} hours and {four|4} minutes.",
+"files": [
+"rp_cc48b9029123"
+]
+},
+{
+"who": "n",
+"text": "So you can stay for {two|2} hours and {four|4} minutes.",
+"files": [
+"rp_f9a922899a9c"
+]
+},
+{
+"who": "s",
+"text": "I'm quite happy here, thanks.",
+"files": [
+"ibra_e7a1405f3e2d"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ386",
+"slug": "lost-robots-386",
+"firm": "GOOGLE",
+"title": "Lost robots #386",
+"voices": {
+"n": "calm",
+"r": "roblox"
+},
+"lines": [
+{
+"who": "n",
+"text": "Google asked this question in a real interview.",
+"files": [
+"rp_324e89ff71b0"
+]
+},
+{
+"who": "n",
+"text": "{two|2} identical robots land somewhere on an endless line. Each one leaves its parachute where it landed.",
+"files": [
+"rp_bea92774ec04"
+]
+},
+{
+"who": "n",
+"text": "They have to run exactly the same program. And they can't see or talk to each other.",
+"files": [
+"rp_c55b0d7a7ca7"
+]
+},
+{
+"who": "n",
+"text": "They can only step left, step right, wait, or check if they're standing on a parachute.",
+"files": [
+"rp_3274aa283734"
+]
+},
+{
+"who": "n",
+"text": "How do you make them meet?",
+"files": [
+"rp_ec647e2d3b55"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"rp_c5600b347dd7"
+]
+},
+{
+"who": "n",
+"text": "If they always do the same thing, they always stay the same distance apart. So something has to change for just one of them.",
+"files": [
+"rp_e3a7a5deda4c"
+]
+},
+{
+"who": "n",
+"text": "Tell them both to walk right, slowly. Take a step, then have a rest.",
+"files": [
+"rp_745de12fb2f3"
+]
+},
+{
+"who": "n",
+"text": "They stay the same distance apart. But sooner or later, the one behind walks onto the other one's parachute.",
+"files": [
+"rp_0bec17722490"
+]
+},
+{
+"who": "n",
+"text": "And that's the signal. If you find a parachute, stop resting, and step every time.",
+"files": [
+"rp_1b78f5aa1709"
+]
+},
+{
+"who": "n",
+"text": "Now the one behind is twice as fast. So it has to catch up.",
+"files": [
+"rp_18cdc7f2bc8e"
+]
+},
+{
+"who": "n",
+"text": "So walk slowly, and speed up when you find a parachute.",
+"files": [
+"rp_031e8102ed2f"
+]
+},
+{
+"who": "r",
+"text": "Is that my parachute, or yours?",
+"files": [
+"roblox_d9a393cae7f9"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ210",
+"slug": "cracked-planks-210",
+"firm": "AMAZON",
+"title": "Cracked planks #210",
+"voices": {
+"n": "calm",
+"b": "jack"
+},
+"lines": [
+{
+"who": "n",
+"text": "Amazon asked this question in a real interview.",
+"files": [
+"rp_af0c74717138"
+]
+},
+{
+"who": "n",
+"text": "You've got to cross a bridge with {nine|9} planks. But some of them are cracked.",
+"files": [
+"rp_3c9aa68e6a0d"
+]
+},
+{
+"who": "n",
+"text": "Each number tells you how many are cracked, counting that plank and the ones either side of it.",
+"files": [
+"rp_9129b44fc044"
+]
+},
+{
+"who": "n",
+"text": "Which planks are cracked?",
+"files": [
+"rp_21b9b250280f"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"rp_c5600b347dd7"
+]
+},
+{
+"who": "n",
+"text": "Start with the zeros. A zero means that plank's safe, and so are both of its neighbours.",
+"files": [
+"rp_8fb8f24fa8dc"
+]
+},
+{
+"who": "n",
+"text": "There's a zero on plank {four|4}. So {three|3}, {four|4} and {five|5} are safe. And the zeros on {eight|8} and {nine|9} mean that {seven|7}, {eight|8} and {nine|9} are safe.",
+"files": [
+"rp_d40344c82047"
+]
+},
+{
+"who": "n",
+"text": "That only leaves {one|1}, {two|2} and {six|6}.",
+"files": [
+"rp_b7b424c2aa84"
+]
+},
+{
+"who": "n",
+"text": "Plank {three|3} says there's one next to it. {four|4}'s safe, so it has to be {two|2}.",
+"files": [
+"rp_0fbe2172b0e8"
+]
+},
+{
+"who": "n",
+"text": "Plank {one|1} says there's only one out of {one|1} and {two|2}. So {one|1} is fine. And plank {five|5} needs one as well, so that's {six|6}.",
+"files": [
+"rp_21cfc97c9eb8"
+]
+},
+{
+"who": "n",
+"text": "So it's planks {two|2} and {six|6}.",
+"files": [
+"rp_3a4573a46599"
+]
+},
+{
+"who": "b",
+"text": "After you, then.",
+"files": [
+"jack_68cd069cdd3d"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ124",
+"slug": "panic-on-the-river-bank-124",
+"firm": "SIG",
+"title": "Panic on the river bank #124",
+"voices": {
+"n": "calm",
+"p": "frgirl"
+},
+"lines": [
+{
+"who": "n",
+"text": "{S I G|SIG} asked this question in a real interview.",
+"files": [
+"rp_130d7d409314"
+]
+},
+{
+"who": "n",
+"text": "{three|3} rescuers and {three|3} panicking people all need to get across a river.",
+"files": [
+"rp_cb88327df418"
+]
+},
+{
+"who": "n",
+"text": "The boat only holds {two|2} people, and somebody has to row it back each time.",
+"files": [
+"rp_50c0c098094c"
+]
+},
+{
+"who": "n",
+"text": "If the panickers ever outnumber the rescuers on either side, somebody ends up in the water.",
+"files": [
+"rp_1023569d5585"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest crossings?",
+"files": [
+"rp_a4d9ec6c8c9f"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "{two|2} people go over, and {one|1} comes back. So each round trip only gets {one|1} person across. Without the rule, it would take {nine|9}.",
+"files": [
+"rp_4c5faf015d89"
+]
+},
+{
+"who": "n",
+"text": "Start with the panickers. {two|2} go over, and {one|1} comes back. Then do that again.",
+"files": [
+"rp_088b039992b1"
+]
+},
+{
+"who": "n",
+"text": "Now {two|2} rescuers go over. And here's the awkward bit. One of each has to come back, to keep it balanced.",
+"files": [
+"rp_e4a744566b23"
+]
+},
+{
+"who": "n",
+"text": "Then the last {two|2} rescuers go over, and the panickers row themselves across.",
+"files": [
+"rp_80668817c8bf"
+]
+},
+{
+"who": "n",
+"text": "Bringing {two|2} people back instead of {one|1} costs you one more round trip. So {nine|9} becomes {eleven|11}.",
+"files": [
+"rp_c66044f48475"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {eleven|11} crossings.",
+"files": [
+"rp_f34fd5aacf23"
+]
+},
+{
+"who": "p",
+"text": "I can swim, by the way.",
+"files": [
+"frgirl_de9b90113d8c"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ246",
+"slug": "barrel-race-246",
+"firm": "JUMP TRADING",
+"title": "Barrel race #246",
+"voices": {
+"n": "calm",
+"l": "mark"
+},
+"lines": [
+{
+"who": "n",
+"text": "Jump Trading asked this question in a real interview.",
+"files": [
+"rp_1aa63075eff3"
+]
+},
+{
+"who": "n",
+"text": "{two|2} barrels are at the top of a hill. They're the same size, but one's full and one's empty.",
+"files": [
+"rp_318811de8fd2"
+]
+},
+{
+"who": "n",
+"text": "It's {twenty|20} metres to the bottom, and you let them go at the same time.",
+"files": [
+"rp_613a8283dfa4"
+]
+},
+{
+"who": "n",
+"text": "Think of the full one as solid, and the empty one as just a thin shell.",
+"files": [
+"rp_363d8cbf251e"
+]
+},
+{
+"who": "n",
+"text": "How far behind is the empty one when the full one finishes?",
+"files": [
+"rp_364a99c83680"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"rp_c5600b347dd7"
+]
+},
+{
+"who": "n",
+"text": "A rolling barrel has {two|2} jobs. It has to move down the hill, and it has to spin.",
+"files": [
+"rp_968f28240724"
+]
+},
+{
+"who": "n",
+"text": "The empty one has all of its weight on the outside. That's the hardest place to spin. So half of its energy goes on spinning, and only half goes on moving.",
+"files": [
+"rp_ad79e303ccfe"
+]
+},
+{
+"who": "n",
+"text": "The full one's weight goes all the way to the middle, so it's easier to spin. Two thirds of its energy goes on moving.",
+"files": [
+"rp_a16ff65d79dd"
+]
+},
+{
+"who": "n",
+"text": "A half, against two thirds. So in the same time, the empty one only gets three quarters as far.",
+"files": [
+"rp_45deb5344f19"
+]
+},
+{
+"who": "n",
+"text": "Three quarters of {twenty|20} is {fifteen|15}.",
+"files": [
+"rp_68ea66537e92"
+]
+},
+{
+"who": "n",
+"text": "So the empty one's {five|5} metres behind.",
+"files": [
+"rp_7e0893a73a7c"
+]
+},
+{
+"who": "l",
+"text": "Catch the full one!",
+"files": [
+"mark_e6c7aea9a31a"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
 "id": "301",
 "slug": "twas-the-night-before-christmas",
 "firm": "Goldman Sachs",
