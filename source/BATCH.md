@@ -2,6 +2,24 @@
 
 ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly over the 11 styles and over two endings, on top of the 25 already made.
 
+**Where it's got to (26 Dec, 11pm)**
+
+- 102 of the 200 are built, checked and in `queue.txt`, with `QQ9#3` (the train). None are drawn yet: ZL starts the loop when he has the Legion.
+- ZL asked to stop there to save usage. 98 are left to build. Their scripts, voices and word timings are done, so only the scene is missing:
+  - blueprint: 472 495 428
+  - call: 66 118 134 136 138 153 180 331 403 410 125 311 71 328 310 115 445
+  - clay: 283 360 398 405 421 427 493
+  - comic: 93 192 265 308 339 346 359 375 414 473 487 110 164
+  - hacker: 325 471
+  - noir: 27 46 94 98 111 406 159 185 205 259 304 305 340 353 383 417 14
+  - normal: 210 124 246
+  - paper: 55 63 133 256 268 335 357 372 373 415 436 235 126
+  - poster: 494 221 10
+  - vase: 60 62 113 114 211 298 379 384 401 457 108 437 36 320 200 466 402
+  - village: 313 438 20
+- The endings only come out equal once all 200 are posted.
+- Captions and the A/B tracker are ready in the working folder. They go on GitHub once the reels are drawn.
+
 **Rules he set for this batch**
 
 - Two endings. **A** is the old one. **B** says "Over 15,000 students use simplytk.com for puzzles like this." All 225 come to 113 A and 112 B. What matters is that it's equal once everything planned has been posted, not every day.
