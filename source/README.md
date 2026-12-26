@@ -256,7 +256,7 @@ For the quip, `guest(s, who, {...})` brings a person in front of the camera from
 
 - **Pick problems you can see.** If it's only numbers, choose another one. A graph is fine now and then. Don't use up all the good ones first.
 - **The picture explains the working with the sound off**, and every scene has its own idea.
-- Listen to every quip. A flat one gets recorded again.
+- Listen to every quip. A flat one gets recorded again. **It has to make sense from that reel alone**, using only what the voice has said and what's on screen. "Sorry everyone, I was on mute" went out after the bit it was about had been cut, and ZL spotted it (26 Dec). If you change a script, read the joke again.
 - Look at the awkward moments: the first second, things entering, camera moves, the quip. Check it at phone size, and keep words clear of the bottom and the right edge.
 - **Nothing goes on GitHub or Coconut until it's drawn and checked.** Post and schedule only what he says.
 - The two endings have to come out equal over everything planned, and styles spread evenly.

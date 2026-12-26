@@ -27,6 +27,8 @@ Read `reels/WRITERS.md` first and follow it. It says exactly what else to read, 
 - **Busy backgrounds** (grids, wires, lots of thin lines) don't fight with what matters. Turn them down or leave them out.
 - **A thing should look like the thing** at a glance: a horse is a horse from the side, not a blob.
 
+- **The joke has to land without explaining.** Whoever says it is clearly that person, holding or standing by the thing they're joking about.
+
 **Found out the hard way**
 
 - The renderer keeps a custom shape's points as they were first given, so moving vertices does nothing. Move, turn or stretch the whole shape instead, or swap between shapes.

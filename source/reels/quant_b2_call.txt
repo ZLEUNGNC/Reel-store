@@ -93,7 +93,7 @@ s: That's {nine|9}. So now it's from {four|4} to {nine|9}. That's {five|5} minut
 l: Just keep going. You always move whichever one's furthest behind.
 s: And when you get to {twenty|20}, {twenty two|22} and {twenty four|24}, that's only {four|4} minutes. Nothing beats that.
 m: So the answer is {four|4} minutes.
-s: Ann was late, as usual.
+s: Or I could just ring them.
 m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
 # QQ180 | who-never-finds-out-180 | UBS | Who never finds out? #180
 voices m=priya s=sam l=frgirl
