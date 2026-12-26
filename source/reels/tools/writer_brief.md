@@ -18,8 +18,17 @@ Read `reels/WRITERS.md` first and follow it. It says exactly what else to read, 
 4. Finish with `node core/render.mjs check QQ..` for each and `python3 core/precheck.py QQ..,QQ..` once.
 5. Final reply: one line per reel saying it's done, plus anything you're unsure about. No summary of the code.
 
+**Check these on every sheet before you hand it back.** They're what gets sent back most.
+
+- **The first two seconds:** only the firm's sign and its title. No labels or numbers on top of it.
+- **Every line of the facts moves something.** If the script says "2 lights both change", two lights change. If it says "a bad one lies", we see one lie. A still picture with a label isn't enough, and that goes for the lines before the question too.
+- **Big.** What matters fills the width of the picture. Numbers on objects are readable on the sheet. If you have to zoom in to read it, it's too small.
+- **Nothing cut off:** no label or object half behind the panel, the question or the header, or off the side.
+- **Busy backgrounds** (grids, wires, lots of thin lines) don't fight with what matters. Turn them down or leave them out.
+- **A thing should look like the thing** at a glance: a horse is a horse from the side, not a blob.
+
 **Found out the hard way**
 
 - The renderer keeps a custom shape's points as they were first given, so moving vertices does nothing. Move, turn or stretch the whole shape instead, or swap between shapes.
 - `edges` styles (Comic, Blueprint, Hacker, Poster) draw a line round every separate piece. Too many small pieces turn into a black mess at phone size.
-- Don't name your own helper `act`, `tick`, `draw`, `camera` or `over` on `s`: the show already has methods with those names, and yours would quietly replace them.
+- Don't name your own helper or value `act`, `pos`, `tick`, `draw`, `camera`, `close`, `end` or `over` on `s` (put your things on `s.my = {...}`): the show already has methods with those names, and yours would quietly replace them.
