@@ -38,6 +38,6 @@ if ($most -ge 16) { Try-It 'GPU saves, 16 pieces' 16 $true }
 Remove-Item Env:FRESH, Env:W, Env:OUTDIR, Env:VENC -ErrorAction SilentlyContinue
 git checkout -q -- build
 Write-Host "`nResults for $Ids" -ForegroundColor Green
-$rows | Format-Table -AutoSize | Out-String | Write-Host
+foreach ($r in $rows) { Write-Host ('  {0,-26}{1,6} seconds{2,9} MB   {3}' -f $r.Way, $r.Seconds, $r.MB, $r.Result) }
 $rows | ConvertTo-Csv -NoTypeInformation | Set-Content "$out/_results.csv" -Encoding UTF8
 Write-Host "Send Claude a screenshot of that table. The videos are in source\$($out -replace '/', '\')" -ForegroundColor Green
