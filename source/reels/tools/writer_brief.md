@@ -29,6 +29,9 @@ Read `reels/WRITERS.md` first and follow it. It says exactly what else to read, 
 
 - **The joke has to land without explaining.** Whoever says it is clearly that person, holding or standing by the thing they're joking about.
 
+- **While the voice says "pause the video", everything needed to solve it is on screen.** Prices, distances, times and names stay up from when they're introduced until the working starts.
+- **Water looks like water.** Blue, never brown, or it reads as a road.
+
 **Found out the hard way**
 
 - The renderer keeps a custom shape's points as they were first given, so moving vertices does nothing. Move, turn or stretch the whole shape instead, or swap between shapes.

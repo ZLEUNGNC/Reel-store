@@ -34335,9 +34335,9 @@
 },
 {
 "who": "n",
-"text": "And some rooms really do need {four|4}. In this one, no camera can see into {two|2} of the spikes.",
+"text": "And some rooms really do need {four|4}. In this one, no camera can see into {two|2} spikes at once.",
 "files": [
-"rp_51716caae04d"
+"rp_0f9fa5e06d88"
 ]
 },
 {
@@ -34417,16 +34417,16 @@
 },
 {
 "who": "n",
-"text": "Every bump makes the dot jump along the circle. And it's always the same size of jump.",
+"text": "Every bump makes the dot jump somewhere new on the circle. And it always uses up the same size of piece.",
 "files": [
-"rp_6d96a657e762"
+"rp_035d7b089525"
 ]
 },
 {
 "who": "n",
-"text": "When one block's {one hundred|100} times heavier, each jump is a fifth of the radius long.",
+"text": "When one block's {one hundred|100} times heavier, each jump uses up about a fifth of the radius.",
 "files": [
-"rp_25b616a2cd4a"
+"rp_6bb3091455e4"
 ]
 },
 {

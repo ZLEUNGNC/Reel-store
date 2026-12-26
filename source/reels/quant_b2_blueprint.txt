@@ -9,7 +9,7 @@ n: Cut the room into triangles, from corner to corner. A camera in the corner of
 n: Now colour the corners with {three|3} colours, so that every triangle has one of each. You can always do that.
 n: Pick one colour, and put a camera on every corner that's that colour. Now there's a camera in every triangle.
 n: There are {twelve|12} corners and {three|3} colours. So one of the colours is used {four|4} times at most.
-n: And some rooms really do need {four|4}. In this one, no camera can see into {two|2} of the spikes.
+n: And some rooms really do need {four|4}. In this one, no camera can see into {two|2} spikes at once.
 n: So {four|4} cameras are always enough.
 g: Nobody watches them anyway.
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
@@ -21,8 +21,8 @@ n: The heavy one weighs {one hundred|100} times as much. Every bump is perfectly
 n: How many bumps are there altogether?
 n: Pause the video, put your answer in the comments, and follow for more puzzles.
 n: Plot the {two|2} speeds as one dot. No energy ever gets lost, so the dot always stays on this circle.
-n: Every bump makes the dot jump along the circle. And it's always the same size of jump.
-n: When one block's {one hundred|100} times heavier, each jump is a fifth of the radius long.
+n: Every bump makes the dot jump somewhere new on the circle. And it always uses up the same size of piece.
+n: When one block's {one hundred|100} times heavier, each jump uses up about a fifth of the radius.
 n: The whole way round a circle is {two|2} pi times the radius. That's {six point two eight|6.28}. So there's room for {thirty one|31} jumps.
 n: {thirty one|31}. Those are the first {two|2} digits of pi. Make it {ten thousand|10,000} times heavier, and you get {three hundred and fourteen|314}.
 n: So the answer is {thirty one|31} bumps.
