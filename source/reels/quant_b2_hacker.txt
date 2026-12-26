@@ -116,7 +116,7 @@ n: Now press every light once. This one gets flipped by itself, by the {three|3}
 n: That's {seven|7}. And {seven|7}'s odd.
 n: And it's exactly the same for all the others.
 n: So yes. Just press every light once.
-e: Now I can't find the door.
+e: There's a main switch, you know.
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
 # QQ333 | two-trades-333 | CITADEL | Two trades #333
 voices n=calm t=mafia
