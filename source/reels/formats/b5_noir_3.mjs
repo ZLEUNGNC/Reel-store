@@ -11,7 +11,7 @@ const cam = (when, at, D, el = 0, az = 0, fov = 34, d = 1.2) => { const e = el *
 const RX = 2.55, RZ = 1.9, seat = (i, m = 1) => { const a = PI / 2 + i * TAU / 10; return [RX * m * cos(a), RZ * m * sin(a)]; };
 const PAIR = [[3, 6, 8, 0], [7, 2, 7, 1], [1, 8, 6, 2], [9, 4, 5, 3]];
 F.QQ205 = lesson({
-  skin: SK.noir, n: 14, ask: 5, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'quirky*.55', cy: [810, 930, 690], y0: 992, rowZ: 45, rowH: 63,
+  skin: SK.noir, n: 14, ask: 5, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'quirky*.55', cy: [810, 930, 722], y0: 992, rowZ: 45, rowH: 63,
   facts: [['2@10', '', '10 people'], ['3@partner', 'never', 'your partner', 'g'], ['4@different', '9', 'different answers']],
   cast: { w: ['s1 h:bob/black t:apron/white/grey l:char f:black lash nomark', 0, 0, 0, { to: 'cam', arm: 'hold' }] }, hold0: { w: 'dish' }, acts: { 13: 'w:flat+hold', 14: 'w:smug+hold' },
   work: [['7@8', 'the 9 answers: {g|0} to {g|8}'], ['8@So#2', '{g|8} and {g|0} are a couple'], ['10@7', '{g|7+1}, ', '10@6', '{g|6+2}, ', '10@5', '{g|5+3}'], ['11@4', 'only {g|4} is left over']], answer: ['12@4', 'your partner: 4'],
@@ -23,7 +23,7 @@ F.QQ205 = lesson({
     // a candle stick in the middle
     s.add(G(C(.2, .26, .08, '#cfcdc5', 0, 0, 0, 24), C(.05, .07, .42, '#cfcdc5', 0, .06, 0, 12), C(.07, .07, .18, '#f4f2ea', 0, .48, 0, 12))); const flame = S(.09, GO + '!', 0, .76, 0, 2); s.add(flame);
     const men = N(10, i => { const [x, z] = seat(i), c = i === 0 ? '#d8d6ce' : i === 5 ? '#c4c2ba' : ['#6f6f6f', '#8a8a8a', '#575757', '#7c7c7c'][i % 4];
-      const chair = G(C(.36, .36, .1, '#161616', 0, -.55, 0, 24), B(.66, .85, .08, '#161616', 0, -.55, .34), ...[-1, 1].map(q => B(.07, .75, .07, '#111111', q * .24, -1.3, 0))); chair.position.set(...[x * 1.04, 0, z * 1.04]); chair.rotation.y = Math.atan2(x, z); s.add(chair);
+      const chair = G(C(.36, .36, .1, '#8a8a8a', 0, -.55, 0, 24), B(.66, .85, .08, '#6a6a6a', 0, -.55, .34), B(.72, .09, .11, '#c4c2ba', 0, .3, .34), ...[-1, 1].map(q => B(.07, .75, .07, '#111111', q * .24, -1.3, 0))); chair.position.set(...[x * 1.04, 0, z * 1.04]); chair.rotation.y = Math.atan2(x, z); s.add(chair);
       const o = G(C(.2, .34, .62, c, 0, -.45, 0, 24), S(.25, '#eeece4', 0, .43, 0, 3), S(.26, i % 2 ? '#242424' : '#4a4a4a', 0, .49, -.04, 3).sc(1, .78, 1)); o.rotation.y = Math.atan2(-x, -z); s.add(o); return o; });
     N(10, i => { const [x, z] = seat(i, .6); s.add(C(.2, .2, .025, '#f4f2ea', x, .005, z, 30), T(.13, .008, '#777777', x, .032, z, 30).rx(PI / 2)); });
     // the kitchen end, off to the right: the sink, the plates, a window
@@ -35,7 +35,7 @@ F.QQ205 = lesson({
     const dish = G(C(.2, .2, .02, '#f4f2ea', 0, 0, 0, 30), T(.13, .008, '#666666', 0, .025, 0, 30).rx(PI / 2)); dish.rotation.x = PI / 2; s.prop('dish', G(dish), [0, .02, .08, 0, 0, 0, 1]);
     const k0 = intro(s, plate('ROLAND BERGER', 'Nine different answers #205', 3.6, 2.25, { ...SIGN, fz: .078 }), 0, 4.0, 3.4, { rx: -.6, up: 9 });
     const q0 = s.u[12].s - .5; s.q0 = q0;
-    view(s, [k0, cam({ t: .95 }, [2.0, 0, 0], 21, 46, 10, 34, 1.3), cam({ t: 2.3 }, [0, 0, 0], 18.6, 52, 0, 34, 1.3), cam(5, [0, 0, 0], 19.6, 54, 0, 34, 1), cam('7+-.8', [0, .1, 0], 19.8, 54, 0, 34, 1), cam({ t: q0 }, [7.15, .75, -.8], 11.8, 9, -4, 34, .9)], .08);
+    view(s, [k0, cam({ t: .95 }, [5.0, .3, -.6], 20, 34, 6, 34, 1.3), cam({ t: 2.8 }, [0, 0, 0], 18.6, 52, 0, 34, 1.3), cam(5, [0, 0, 0], 19.6, 54, 0, 34, 1), cam('7+-.8', [0, .1, 0], 19.8, 54, 0, 34, 1), cam({ t: q0 }, [7.15, .75, -.8], 11.8, 9, -4, 34, .9)], .08);
     const T_ = s.T = { home: [w(9, 'home', -.15), w(10, '7', .7), w(10, '6', .7), w(10, '5', .7)] };
     s.sfx.push(...N(5, i => ({ n: 'thud', t: w(2, '4') + i * .28, g: .25 })), ...T_.home.map(t => ({ n: 'swoop', t, g: .35 })), { n: 'wrong', t: w(3, 'partner'), g: .3 }, { n: 'whoosh', t: q0, g: .4 }, { n: 'splash', t: q0 + .5, g: .35 });
     s.labA = t => 1 - cl((t - q0) / .2);
@@ -62,7 +62,7 @@ F.QQ205 = lesson({
     if (past(5) && !past(6)) k.tag('partner shook ?', [her[0], her[1] - 82], 'g', { k: on(5, .3), z: 46 });
     if (t < s.wt(7) - .2) return;
     // the nine answers: a row at the top, each one flies down to whoever said it
-    const RY = 392, rx = n => 108 + n * 108, home = T_.home;
+    const RY = 332, rx = n => 108 + n * 108, home = T_.home;
     const fly = [null, null, null, null, null, null, null, null, null]; const sit = (n, i, when) => fly[n] = [i, when];
     sit(8, 3, k.at('8@8')); sit(0, 6, k.at('8@0')); sit(7, 7, k.at('10@7')); sit(1, 2, k.at('10@1')); sit(6, 1, k.at('10@6')); sit(2, 8, k.at('10@2')); sit(5, 9, k.at('10@5')); sit(3, 4, k.at('10@3')); sit(4, 5, k.at('11@4'));
     const less = t > k.at('9@take') && t < s.wt(10) - .15;
@@ -86,7 +86,7 @@ F.QQ205 = lesson({
 const CX = [-1.65, 0, 1.65], WY = 1.75, WZ = -1.1, LZ = .5, WIN = ['£30', '£10', '£15'], LOSE = ['£20', '£20', '£15'];
 const car = () => G(R(3.3, .62, 1.3, '#8c8c8c', 0, .28, 0, .2), poly([[-.95, 0], [1.15, 0], [.72, .62], [-.55, .62]], 1.18, '#8c8c8c', 0, .88, 0), ...[[-.4, -.83], [.18, .2]].map(([a]) => B(.56, .38, 1.22, '#17171a', a + .12, .98, 0)), ...[-1, 1].map(q => G(C(.36, .36, 1.42, '#0c0c0c', 0, 0, -.71, 30).rx(PI / 2), C(.16, .16, 1.46, '#d9d7cf', 0, 0, -.73, 20).rx(PI / 2)).at(q * 1.08, .34, 0)), B(.06, .16, .3, '#ffffff!', -1.66, .62, .35), B(.06, .14, .24, GO + '!', 1.66, .62, .4));
 F.QQ259 = lesson({
-  skin: SK.noir, n: 14, ask: 4, feats: ['Quant puzzles', 'Logic games', 'Mental maths'], mood: 'stage', look: LOOK, post: noir, music: 'lofi*.6', cy: [830, 920, 630], y0: 992, rowZ: 45, rowH: 63,
+  skin: SK.noir, n: 14, ask: 4, feats: ['Quant puzzles', 'Logic games', 'Mental maths'], mood: 'stage', look: LOOK, post: noir, music: 'lofi*.6', cy: [830, 920, 682], y0: 992, rowZ: 45, rowH: 63,
   facts: [['2@3', '3', 'won, 3 lost'], ['4@fewest', '', 'fewest payments', 'g']],
   cast: { a: ['s1 h:slick/black t:suit/grey/white/black l:char f:black nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }], b: ['s2 h:bun/black t:shirt/white l:char f:black lash nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }], c: ['s1 h:crop/grey t:turtle/grey l:char f:black nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }],
     d: ['s2 h:curly/black t:shirt/grey l:char f:black nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }], g: ['s1 h:crop/black t:hoodie/white l:char f:black hat:cap/black nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }], f: ['s2 h:long/black t:suit/char/white/black l:char f:black lash nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }] },
@@ -97,7 +97,6 @@ F.QQ259 = lesson({
     s.add(B(60, .2, 30, '#2b2b2b', 0, -.2, 0), ...N(16, i => B(.04, .005, 8, '#141414', -12 + i * 1.6, 0, 1)));
     // the step the winners stand on, and the card room behind it
     s.add(B(5.3, WY, 1.2, '#454545', 0, 0, WZ - .15), B(5.45, .08, 1.3, '#a9a79f', 0, WY - .07, WZ - .15), B(24, 9, .2, '#262626', 0, 0, -2.4), ...N(22, i => B(24, .03, .02, '#171717', 0, .5 + i * .38, -2.29)));
-    s.add(G(B(2.5, .62, .1, '#0c0c0c', 0, 0, 0), face(2.4, .54, '#0c0c0c', [['CARD ROOM', .55, .56, '#ffc02e', 'Type']]).at(0, .31, .06)).at(0, 4.35, -2.2));
     const motor = car(); motor.position.set(5.5, 0, -.6); s.add(motor, G(C(.07, .09, 4.6, '#161616', 0, 0, 0, 12), B(.7, .12, .3, '#161616', -.3, 4.55, 0), B(.45, .05, .22, '#ffffff!', -.4, 4.5, 0)).at(7.7, 0, -1.2));
     const k0 = intro(s, plate('MAVEN SECURITIES', 'Settling up #259', 3.6, 2.25, { ...SIGN, fz: .09 }), 0, 3.4, 4.4, { rx: -.25, up: 9 });
     const q0 = s.q0 = s.u[12].s - .5;
@@ -112,7 +111,7 @@ F.QQ259 = lesson({
   draw(k) {
     const { t, s, on, past, P, at } = k;
     const wp = i => P([CX[i], WY + 1.72, WZ]), lp = i => P([CX[i], .46, LZ + .4]);
-    const from = i => P([CX[i], 1.5, LZ]), to = i => P([CX[i], WY + .42, WZ + .5]);
+    const from = i => P([CX[i], 1.5, LZ]), to = i => P([CX[i], WY + .8, WZ + .3]);
     // who has what
     [0, 2, 1].forEach((i, j) => { if (past('3@' + WIN[i])) { const p = wp(i); k.tag('+' + WIN[i], p, 'g', { k: cl((t - at('3@' + WIN[i])) / .25), z: 56 }); } });
     const owe = ['3@£20', '3@£20#2', '3@£15#2']; [0, 1, 2].forEach(i => { if (past(owe[i])) k.tag('−' + LOSE[i], lp(i), 'w', { k: on(owe[i], .25), z: 56 }); });
@@ -137,7 +136,7 @@ const CASES = [[4, 6], [2, 59], [1, 29], [1, 58], [4, 41], [4, 10], [1, 7]];
 const FW = 1.16, FH = 1.0, SX = i => -1.95 + i * 1.3, slot = d => [SX(d - 1), 2.95], HOMEF = i => i < 4 ? [SX(i), 1.38] : [SX(i - 4), .16];
 const file = (pay, days, gold) => { const bg = gold ? GO : '#e4e2da'; return G(B(FW, FH, .05, gold ? '#8f6512' : '#8a8a8a', 0, -FH / 2, -.03), B(.46, .14, .05, gold ? '#8f6512' : '#8a8a8a', -.3, FH / 2 - .02, -.03), face(FW - .06, FH - .06, bg, [['£' + pay, .36, .46], [days + (days > 1 ? ' days' : ' day'), .78, .25, '#0a0a0a', 'Type']], 320).at(0, 0, .024)); };
 F.QQ304 = lesson({
-  skin: SK.noir, n: 14, ask: 4, feats: ['Logic games', 'Quant puzzles', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'spy*.6', cy: [830, 900, 646], y0: 992, rowZ: 45, rowH: 63,
+  skin: SK.noir, n: 14, ask: 4, feats: ['Logic games', 'Quant puzzles', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'spy*.6', cy: [830, 900, 708], y0: 992, rowZ: 45, rowH: 63,
   facts: [['2@7', '', '7 cases'], ['2@day', 'each:', '1 day'], ['3@nothing', 'late:', '£0', 'g']],
   cast: { b: ['s2 h:quiff/black t:shirt/white l:char f:black mo:black nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }] }, acts: { 13: 'b:smug+point', 14: 'b:grin+rest' },
   work: [['6@4', '4 days, so only 4 cases'], ['7@most', 'best pay first, ', '8@late', 'as late as it can'], ['9@£58', '£58 on day 1, ', '9@£41', '£41 on day 4'], ['10@throw', '£29: no room. ', '11@£10', '£10 on day 3']], answer: ['12@£168', 'she can make £168'],
@@ -178,7 +177,6 @@ F.QQ304 = lesson({
     const frame = (x, y, c, q, wd = FW, ht = FH, lw = 11) => { if (q <= 0) return; const a = F_(x - wd / 2 - .04, y + ht / 2 + .04), b = F_(x + wd / 2 + .04, y - ht / 2 - .04); k.pts([[a[0], a[1]], [b[0], a[1]], [b[0], b[1]], [a[0], b[1]]], c, lw, { close: 1, a: q }); };
     if (past('2@day') && !past(3)) N(7, i => { const [x, y] = HOMEF(i), p = F_(x, y - .2); k.tag('1 day', p, 'g', { k: cl((t - at('2@day') - i * .05) / .25), z: 40 }); });
     if (past('3@late') && !past(4)) { const p = F_(...HOMEF(2)); k.cross(p[0], p[1], 66, 'w', cl((t - at('3@late')) / .3), 18); if (past('3@nothing')) k.tag('late: £0', [p[0], p[1] + 120], 'g', { k: on('3@nothing', .25), z: 46 }); }
-    if (past('4@most') && !past(6)) { const p = F_(SX(3), .25); k.tag('£ ?', p, 'g', { k: on('4@most', .3), z: 60 }); }
     if (past('6@4') && !past(7)) N(4, i => { const [x, y] = slot(i + 1); frame(x, y, 'g', cl((t - at('6@4') - i * .12) / .25)); });
     if (past('6@only') && !past(7)) k.tag('only 4 of the 7', F_(0, 2.05, .3), 'g', { k: on('6@only', .25), z: 52 });
     if (past('7@urgent') && t < at('7@Start')) for (const i of [2, 3, 6]) { const p = F_(...HOMEF(i)); k.cross(p[0], p[1], 56, 'w', cl((t - at('7@urgent')) / .3), 14); }

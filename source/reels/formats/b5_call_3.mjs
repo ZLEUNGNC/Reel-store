@@ -111,6 +111,7 @@ F.QQ410 = lesson({
     // where each strip goes: first a 6 by 4 grid, then a column under whoever tipped it
     const count = [0, 0, 0, 0]; const spot = PERM.map((p, i) => { const n = count[p.piv]++; return { g: [-305 + (i % 6) * 122, -18 + Math.floor(i / 6) * 92], c: [BX4[p.piv] + (n % 2 ? 45 : -45), -5 + Math.floor(n / 2) * 60], n }; });
     s.T4 = { grid: s.u[7].s - .2, sort: s.u[8].s - .25, say: [w(9, '4'), w(9, '3'), w(9, '2'), w(9, '1')] };
+    if (process.env.DBG) console.log(JSON.stringify(s.goes), s.u.map(u => u.s.toFixed(1)).join(" "));
     for (const g of s.goes) for (const [t] of g.list) s.sfx.push({ n: 'thud', t: t + .45, g: .45 }); s.sfx.push({ n: 'pop', t: w(2, '4'), g: .4 }, { n: 'thud', t: w(2, '6') + .2, g: .5 }, { n: 'swish', t: s.T4.grid + .1, g: .5 }, { n: 'slide', t: s.T4.sort + .1, g: .5 }, ...s.T4.say.map(t => ({ n: 'coin', t, g: .35 })));
     return t => {
       const Z = frame(s, t), ky = Z.ky, T_ = s.T4;
