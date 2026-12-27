@@ -1,10 +1,12 @@
 // Greek vase, fifth batch (filter: vase). Works from brightness: near white = cream, mid grey = clay, near black = black. Runs on core/lesson.mjs
 // 401 a potter's wheel, 457 an arena from above, 108 a painted party plate
-import { G, B, R, C, S, T, Q, D, poly, texq, N, sin, cos, abs, PI, TAU, cl, lerp, eio, eo, ei, back, rng, shade, rod, setRod, THREE } from '../../core/base2.mjs'; import { lesson, orbit, guest, intro, plate, hs } from '../../core/lesson.mjs'; import * as SK from '../../core/skins.mjs'; import { vase } from '../../core/filters.mjs'; import { meander, clay } from '../styles/vase.mjs';
+import { G, B, R, C, S, T, Q, D, poly, texq, N, sin, cos, abs, PI, TAU, cl, lerp, eio, eo, ei, back, rng, shade, rod, setRod, THREE, lathe } from '../../core/base2.mjs'; import { lesson, orbit, guest, intro, plate, hs, place } from '../../core/lesson.mjs'; import * as SK from '../../core/skins.mjs'; import { vase } from '../../core/filters.mjs'; import { meander, clay } from '../styles/vase.mjs';
 const LOOK = { sun: [-.45, .9, .8], key: [1.2, 1.18, 1.14], sky: [.5, .5, .52], ground: [.42, .40, .39], bgt: [.46, .44, .42], bgb: [.46, .44, .42], bloom: 0, vig: 0, ao: .5, aor: .22, sat: 1 }; const FIN = { ...SK.vase.fin, back: (g, a) => { g.globalAlpha = a; g.drawImage(clay(), -60, -60); meander(g, 330); meander(g, 1660); g.globalAlpha = 1; } }; const skin = { ...SK.vase, fin: FIN }; const F = {}; const BK = '#17110f', CM = '#fff8e8', GR = '#8d857b', LT = '#a39a8f', CR = '#f8e8c6', RED = '#9c1c08';
 const sign_ = (s, firm, title, y, z, fz = .12) => intro(s, plate(firm, title, 2.9, 1.7, { bg: '#fff8ea', c: BK, c2: BK, frame: BK, res: 640, fz, lw: .84 }), 0, y, z);
 const word = (g, str, p, z, c, a = 1) => { if (a <= .01) return; g.save(); g.globalAlpha *= a; g.font = `${z}px Serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = c; g.fillText(str, p[0], p[1] + z * .04); g.restore(); };
 const at3 = (p, y) => [p[0], y, p[1]];
+const ring = (k, x, y, rx, ry, q = 1, lw = 10, c = 'r') => { if (q <= 0) return; k.pts(N(37, i => { const a = -PI / 2 + TAU * cl(q) * i / 36; return [x + rx * cos(a), y + ry * sin(a)]; }), c, lw, { casing: null }); };
+const pop = (t, a, d = .3) => { const q = cl((t - a) / d); return q <= 0 ? .001 : back(q); };
 // ------------------------------------------------------------------ 401 · a potter's workshop. Four coins on the wheel (cream = heads, black = tails), a bell on a post. The seven turns are seven tiles
 const POS = p => [sin(PI / 4 + p * PI / 2), cos(PI / 4 + p * PI / 2)];   // 0 front right, 1 back right, 2 back left, 3 front left
 const MOVES = [[0, 2], [0, 3], [0]], PLAN = [0, 1, 0, 2, 0, 1, 0];
@@ -66,18 +68,18 @@ F.QQ401 = lesson({
   },
   draw(k) {
     const { g, t, s, on, past, P, at } = k, J = s.J; const [r, moving] = s.spinAt(t);
-    for (const t0 of s.rings) { const d = t - t0; if (d > 0 && d < 1.6) { const b = P([1.45, 1.75, -.9]), a = 1 - cl((d - 1.1) / .5); for (const q of [-1, 1]) for (let i = 0; i < 2; i++) k.pts(N(9, j => { const an = (q > 0 ? 0 : PI) - .6 + j * .15, rr = b[3] * (.55 + i * .18 + .05 * sin(d * 20)); return [b[0] + rr * cos(an), b[1] + rr * sin(an)]; }), CR, 8, { a, casing: BK }); k.tag(t0 === J.bell ? 'ding!' : 'ding! you win', [b[0] - 90, b[1] - b[3] * .85], 'r', { k: cl(d / .25), a, z: 56 }); } }
+    for (const t0 of s.rings) { const d = t - t0; if (d > 0 && d < 1.6) { const b = P([1.45, 1.75, -.9]), a = 1 - cl((d - 1.1) / .5); for (const q of [-1, 1]) for (let i = 0; i < 2; i++) k.pts(N(9, j => { const an = (q > 0 ? 0 : PI) - .6 + j * .15, rr = b[3] * (.55 + i * .18 + .05 * sin(d * 20)); return [b[0] + rr * cos(an), b[1] + rr * sin(an)]; }), CR, 8, { a, casing: BK }); k.tag(t0 === J.bell ? 'ding!' : 'ding! you win', [b[0] - 110, b[1] + b[3] * .8], 'r', { k: cl(d / .25), a, z: 56 }); } }
     // the spin, drawn as arrows round the wheel
     if (moving) for (const q of [0, PI]) { const A = N(14, i => { const a = q + r * PI / 2 - 1.2 + i * .09; return [1.95 * sin(a), .4, 1.95 * cos(a)]; }); k.path(A, BK, 11); const a = P(A[12]), b = P(A[13]); k.arrow(a[0], a[1], lerp(a[0], b[0], 2), lerp(a[1], b[1], 2), BK, 11, { h: 34 }); }
     if (past('2@blindfold') && !past(3)) k.tag('you', P([-.35, 1.85, -2.15]), 'w', { k: on('2@blindfold', .3), z: 52 });
     // the three moves
-    if (t > J.three && !past(8)) [['across', J.opp], ['next to', J.adj], ['just one', J.one]].forEach(([name, t0], m) => { const x = 540 + (m - 1) * 300, q = cl((t - J.three - m * .1) / .25), lit = t > t0 - .05 && t < t0 + 1.1; tile(g, x, 875, 130, m, { lit, a: q, sz: lit ? 1.1 : 1 }); word(g, name, [x, 964], 46, BK, q); });
+    if (t > J.three && !past(8)) [['across', J.opp], ['next to', J.adj], ['just one', J.one]].forEach(([name, t0], m) => { const x = 540 + (m - 1) * 300, q = cl((t - J.three - m * .1) / .25), lit = t > t0 - .05 && t < t0 + 1.1; tile(g, x, 845, 130, m, { lit, a: q, sz: lit ? 1.1 : 1 }); word(g, name, [x, 938], 46, BK, q); });
     // the seven turns
     if (past(8)) { const T_ = [J.t1, J.t2, J.t3, J.t4, J.t5, J.t6, J.t7]; const out = 1; for (let i = 0; i < 7; i++) { const x = 540 + (i - 3) * 138, a = cl((t - (i < 3 ? T_[i] - .15 : i === 3 ? J.t4 - .15 : T_[i] - .15)) / .2); const lit = (t > T_[i] && t < T_[i] + .9 && !past(11)) || (past('11@3') && i < 3 && !past('11@1')) || (past('11@1') && i === 3 && !past('11@3#2')) || (past('11@3#2') && i > 3 && !past(12)) || past('12@7');
-          if (a <= 0) { k.pts([[x - 55, 830], [x + 55, 830], [x + 55, 940], [x - 55, 940]], BK, 4, { close: 1, casing: null, a: .5, dash: [10, 10] }); continue; } tile(g, x, 885, 116, PLAN[i], { lit, a, num: String(i + 1) }); } }
-    if (t > J.two && t < J.reset) k.tag('2 heads, 2 tails', P([0, -.55, 1.75]), 'w', { k: cl((t - J.two) / .3), z: 50 });
-    if (t > J.odd && t < J.even) k.tag('3 and 1', P([0, -.55, 1.75]), 'r', { k: cl((t - J.odd) / .3), z: 58 });
-    if (t > J.even && t < J.ring2) k.tag('now 2 and 2', P([0, -.55, 1.75]), 'r', { k: cl((t - J.even) / .3), z: 54 });
+          if (a <= 0) { k.pts([[x - 55, 795], [x + 55, 795], [x + 55, 905], [x - 55, 905]], BK, 4, { close: 1, casing: null, a: .5, dash: [10, 10] }); continue; } tile(g, x, 845, 116, PLAN[i], { lit, a, num: String(i + 1) }); } }
+    if (t > J.two && t < J.reset) k.tag('2 heads, 2 tails', [540, 745], 'w', { k: cl((t - J.two) / .3), z: 50 });
+    if (t > J.odd && t < J.even) k.tag('3 and 1', [540, 745], 'r', { k: cl((t - J.odd) / .3), z: 58 });
+    if (t > J.even && t < J.ring2) k.tag('now 2 and 2', [540, 745], 'r', { k: cl((t - J.even) / .3), z: 54 });
   },
 });
 // ------------------------------------------------------------------ 457 · an arena seen from above. The man runs at a right angle to the lion, each run shorter than the last
@@ -88,7 +90,6 @@ const RA = 2.6, ME = .75 / 1, CH = (() => { const L = k => 1.25 / k, m = [[.75, 
   const man = p => { const k = Math.min(K_ - 1, Math.floor(p)), f = p - k; return [lerp(m[k][0], m[k + 1][0], f), lerp(m[k][1], m[k + 1][1], f)]; };
   const lion = p => { const q = p * 20, i = Math.min(K_ * 20 - 1, Math.floor(q)), f = q - i; return [lerp(lp[i][0], lp[i + 1][0], f), lerp(lp[i][1], lp[i + 1][1], f)]; };
   return { m, u, L, man, lion, far: Math.max(...m.map(a => Math.hypot(...a))) }; })();
-if (process.env.GAPS) console.log([0, 1, 2, 3, 4, 10, 30, 45, 60].map(p => [p, Math.hypot(CH.man(p)[0] - CH.lion(p)[0], CH.man(p)[1] - CH.lion(p)[1]).toFixed(2)].join(':')).join(' '), 'far', CH.far.toFixed(2));
 const manFig = () => { const legs = [-1, 1].map(q => G(C(.05, .045, .34, BK, 0, -.34, 0, 10), B(.1, .05, .17, BK, 0, -.35, .04)).at(q * .09, .36, 0)); const arms = [-1, 1].map(q => G(C(.038, .034, .3, BK, 0, -.3, 0, 8)).at(q * .19, .66, 0).rz(q * .35)); const o = G(...legs, ...arms, C(.12, .2, .42, CM, 0, .3, 0, 18), T(.17, .022, BK, 0, .42, 0, 22).rx(PI / 2), S(.15, CM, 0, .87, 0, 2), S(.158, BK, 0, .91, -.035, 2), ...[-1, 1].map(q => S(.025, BK, q * .055, .88, .14, 1))); o.legs = legs; o.arms = arms; return o; };
 const lionFig = () => { const legs = [[-1, 1], [1, 1], [-1, -1], [1, -1]].map(([a, b]) => G(C(.065, .06, .3, BK, 0, -.3, 0, 10), S(.075, BK, 0, -.3, .03, 1)).at(a * .15, .32, b * .24));
   const tail = G(rod([0, 0, 0], [0, .28, -.3], .035, BK), S(.1, BK, 0, .31, -.33, 1)).at(0, .42, -.36);
@@ -118,8 +119,8 @@ F.QQ457 = lesson({
       const go = (p, q, k) => [lerp(p[0], q[0], k), lerp(p[1], q[1], k)];
       const k1 = eio((t - J.q) / .9); m = go(m, CH.m[0], k1); l = go(l, [-1.3, .2], k1);
       const k2 = eio((t - J.ppl) / Math.max(.6, J.run - J.ppl - .1)); m = go(m, circle(0, 2.25), k2); l = go(l, [0, 0], k2);
-      if (t >= J.run) { const th = edge(t); m = circle(th, 2.25); l = circle(th, 2.25 * sin(th) - .62 * eio((th - .9) / .6)); }
-      const k3 = eio((t - s.wt(6) + .1) / .8); if (k3 > 0) { const p = prog(t), cm = CH.man(p), cp = CH.lion(p), dx = cp[0] - cm[0], dz = cp[1] - cm[1], d = Math.hypot(dx, dz) || 1, v = Math.max(d, .62); m = go(m, cm, k3); l = go(l, [cm[0] + dx / d * v, cm[1] + dz / d * v], k3); }
+      if (t >= J.run) { const th = edge(t); m = circle(th, 2.25); l = circle(th, 2.25 * sin(th) - .95 * eio((th - .9) / .6)); }
+      const k3 = eio((t - s.wt(6) + .1) / .8); if (k3 > 0) { const p = prog(t), cm = CH.man(p), cp = CH.lion(p), dx = cp[0] - cm[0], dz = cp[1] - cm[1], d = Math.hypot(dx, dz) || 1, fl = lerp(lerp(.95, 1.45, cl(p - 1)), .9, cl((t - J.c1) / (J.end - J.c1))), v = Math.max(d, fl); m = go(m, cm, k3); l = go(l, [cm[0] + dx / d * v, cm[1] + dz / d * v], k3); }
       return [m, l]; };
     s.sfx.push({ n: 'pop', t: J.lion, g: .4 }, { n: 'wrong', t: J.cut + .25, g: .4 }, { n: 'swish', t: J.go, g: .5 }, ...[J.same2, J.short, J.short + .8].map(t => ({ n: 'swish', t, g: .4 })), ...N(10, i => ({ n: 'tick', t: J.ever - .9 + i * .3, g: .3 })));
     const li2 = lionFig(); li2.jaw.scale.setScalar(1); li2.hd.add(poly([[-.22, 0], [.22, 0], [0, -.34]], .03, CM, 0, -.17, .2), ...[-1, 1].map(q => S(.02, BK, q * .06, -.25, .235, 1))); s.add(li2);
@@ -161,7 +162,7 @@ F.QQ457 = lesson({
 });
 // ------------------------------------------------------------------ 108 · a great painted plate on the wall of a party. Black line = they know each other, cream dashes = never met
 const HEX = i => [1.72 * sin(i * TAU / 6), 1.72 * cos(i * TAU / 6)], PEN = i => [1.72 * sin(i * TAU / 5), 1.72 * cos(i * TAU / 5)];
-const guestFig = i => { const c = i % 2 ? CM : BK, d = i % 2 ? BK : CM; const o = G(poly([[-.27, -.5], [.27, -.5], [.17, .1], [-.17, .1]], .16, BK, 0, 0, -.08), B(.56, .05, .18, CM, 0, -.46, -.08), rod([-.14, -.3, .09], [-.07, .08, .09], .016, CM), rod([.06, -.34, .09], [.04, -.02, .09], .016, CM), S(.19, CM, 0, .31, .02, 2), S(.2, BK, 0, .37, -.06, 2), ...[-1, 1].map(q => S(.027, BK, q * .068, .32, .2, 1)), T(.06, .016, BK, 0, .27, .2, 12, null, PI).rz(PI));
+const guestFig = i => { const c = i % 2 ? CM : BK, d = i % 2 ? BK : CM; const o = G(poly([[-.27, -.5], [.27, -.5], [.17, .1], [-.17, .1]], .16, BK, 0, 0, -.08), B(.56, .05, .18, CM, 0, -.46, -.08), rod([-.14, -.3, .09], [-.07, .08, .09], .016, CM), rod([.06, -.34, .09], [.04, -.02, .09], .016, CM), S(.19, CM, 0, .31, .02, 2), S(.2, BK, 0, .37, -.06, 2), ...[-1, 1].map(q => S(.027, BK, q * .068, .32, .2, 1)), T(.06, .016, BK, 0, .27, .2, 12, {}, PI).rz(PI));
   if (i === 0) o.add(T(.17, .035, CM, 0, .46, 0, 20).rx(PI / 2.6)); if (i === 1) o.add(S(.1, BK, 0, .58, -.05, 1)); if (i === 2) o.add(poly([[-.14, 0], [.14, 0], [0, -.26]], .08, BK, 0, .2, .13)); if (i === 3) o.add(...[-1, 1].map(q => S(.09, BK, q * .2, .24, -.02, 1))); if (i === 4) o.add(C(.02, .17, .2, BK, 0, .49, -.02, 16), T(.16, .022, CM, 0, .51, -.02, 20).rx(PI / 2)); if (i === 5) o.add(B(.4, .06, .08, CM, 0, .42, .12), S(.07, BK, .2, .5, 0, 1));
   const cup = G(C(.11, .02, .09, CM, 0, 0, 0, 16), C(.015, .015, .08, CM, 0, -.08, 0, 8), C(.06, .06, .015, CM, 0, -.09, 0, 12), T(.11, .012, BK, 0, .09, 0, 18).rx(PI / 2)); cup.position.set(.24, -.1, .12); o.add(cup, rod([.13, .02, .09], [.23, -.14, .11], .03, BK)); return o; };
 const PAIR = [...N(6, i => N(i, j => [j, i])).flat()];

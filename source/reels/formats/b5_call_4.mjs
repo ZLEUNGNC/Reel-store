@@ -52,7 +52,7 @@ F.QQ311 = lesson({
     const big = G(guy(['#6c8cff'], { skin: '#f0c29a', hair: '#d8d8de', tie: '#e0383e' }), partyHat('#ff5f8f').at(0, U(60), 0));
     s.add(...halos, ...links.filter(Boolean).flat(), ...folk, ...hats, ...bal, big);
     // ---- who wears a hat (is coming), from when to when
-    const E = s.E = { demoA: w(3, 'nobody'), demoB: w(3, 'boss'), demoX: w(3, 'there'), gone: w(4) - .15, row1: w(6, 'Invite'), skip: w(6, 'skip'), row3: w(6, 'so#2'), skip2: w(6, 'on'), clear: w(7, 'better'), leaf: w(7, 'people'), one: w(7, '1'), inv: w(8, 'invite'), bosses: w(9, 'bosses'), three: w(9, '3'), big: w(10, 'big'), dir: w(11, 'directly'), come: w(11, 'come'), six: w(12, '6') };
+    const E = s.E = { demoA: w(3, 'nobody'), demoB: w(3, 'boss'), demoX: w(3, 'there'), gone: w(4) - .15, row1: w(6, 'Invite'), skip: w(6, 'skip'), row3: w(6, 'so'), skip2: w(6, 'so') + .45, clear: w(7, 'better'), leaf: w(7, 'people'), one: w(7, '1'), inv: w(8, 'invite'), bosses: w(9, 'bosses'), three: w(9, '3'), big: w(10, 'big'), dir: w(11, 'directly'), come: w(11, 'come'), six: w(12, '6') };
     const on = AT.map(() => []); on[4].push([E.demoA, E.demoX]); on[1].push([E.demoB, E.gone]); on[0].push([E.row1, E.clear]); [3, 4, 5, 6].forEach((i, j) => on[i].push([E.row3 + j * .08, E.clear])); LEAF.forEach((i, j) => on[i].push([E.inv + j * .13, 1e9])); on[0].push([E.come, 1e9]);
     const out = AT.map(() => []); out[4].push([E.demoX, E.gone]); [1, 2].forEach(i => out[i].push([E.skip, E.clear])); [7, 8].forEach(i => out[i].push([E.skip2, E.clear])); MID_.forEach((i, j) => out[i].push([E.bosses + j * .14, 1e9]));
     const inn = s.inn = (L_, t) => L_.find(q => t >= q[0] && t < q[1]); s.on_ = on; s.out_ = out;
@@ -127,7 +127,7 @@ F.QQ71 = lesson({
     NAME.forEach((n, i) => { const [x, y] = s.pt(G_, i); k.tag(n, W(x, y + 70 * sz), 'w', { k: cl((t - 2.2 - i * .06) / .25), z: 40 }); });
     if (t > w(9, 'together') && t < w(10, 'start')) k.tag('both blue', W(0, -298 * G_.ky), 'r', { k: cl((t - w(9, 'together')) / .25), z: 46 });
     if (t > w(11, '7') && t < w(12, 'another')) LOOP.forEach((i, j) => { const [x, y] = s.pt(G_, i); k.disc(String(j + 1), ...W(x + 46 * sz, y - 40 * sz), 25, 'g', { k: cl((t - w(11, '7') + .1 - j * .1) / .2) }); });
-    if (t > w(11, 'odd') && t < w(12, 'another')) k.tag('7 and 1: both red', W(0, 92 * G_.ky), 'r', { k: cl((t - w(11, 'odd')) / .25), z: 46 });
+    if (t > w(11, 'odd') && t < w(12, 'another')) k.tag('both red', W(0, 130 * G_.ky), 'r', { k: cl((t - w(11, 'odd')) / .25), z: 46 });
     if (past('12@another')) k.tag('3rd table', W(s.tp(G_, 2)[0] + 22, s.tp(G_, 2)[1] + 80), 'n', { k: on('12@another', .3), z: 44 });
     slide(k, L, '#ffffff', '#000000');
   },
@@ -170,13 +170,13 @@ F.QQ328 = lesson({
     const Y = r => s.y(G_, r), shown = [w(2, '3'), w(2, '2'), w(2, '4'), w(2, '1')];
     const ring = (x, y, c, wd, a, dash) => { if (a > 0) k.pts(N(28, i => W(x + 56 * sz * cos(i / 28 * TAU), y - 4 + 42 * sz * sin(i / 28 * TAU))), c, wd, { close: 1, a, dash, casing: null }); };
     const filled = (r, j) => s.has[r][j].some(q => t >= q[0] && t < q[1]) || (r === 2 && j === 3 && t > E.warm + .7) || (r === 1 && j === 2 && t > E.extra && t < E.warm) || (r === 0 && j === 3 && t > E.one && t < E.gone);
-    for (let r = 0; r < 4; r++) { k.tag(`hour ${r + 1}`, W(-318, Y(r) - 34), 'w', { k: cl((t - 2.1 - r * .1) / .25), z: 34 }); k.tag(`wants ${WANT[r]}`, W(-318, Y(r) + 18), 'g', { k: cl((t - shown[r]) / .25), z: 34 }); for (let j = 0; j < WANT[r]; j++) if (!filled(r, j)) { const miss = j === 3 && t > E.can && t < E.warm + .7; ring(SX[j], Y(r), miss ? 'r' : '#ffffff', miss ? 9 : 5, cl((t - shown[r] - j * .1) / .2), [14, 12]); } }
+    for (let r = 0; r < 4; r++) { k.tag(`hour ${r + 1}`, W(-318, Y(r) - 34), 'w', { k: cl((t - 2.1 - r * .1) / .25), z: 34 }); k.tag(`wants ${WANT[r]}`, W(-318, Y(r) + 18), 'g', { k: cl((t - shown[r]) / .25), z: 34 }); for (let j = 0; j < WANT[r]; j++) if (!filled(r, j)) { const miss = (j === 3 && t > E.can && t < E.warm + .7) || (r === 1 && t > E.three && t < E.eight); ring(SX[j], Y(r), miss ? 'r' : '#ffffff', miss ? 9 : 5, cl((t - shown[r] - j * .1) / .2), [14, 12]); } }
     if (t > E.two && t < E.gone) k.tag('£2', W(320, Y(0)), 'g', { k: cl((t - E.two) / .25), z: 48 });
     if (t > E.one && t < E.gone) k.tag('warm £1', W(236, Y(0) + 76), 'r', { k: cl((t - E.one) / .25), z: 40 });
     if (t > E.off && t < E.seven) { k.tag('OFF', W(-60, Y(1) - 16), 'r', { k: cl((t - E.off) / .25), z: 56 }); if (past('6@£2')) k.tag('+£2', W(318, Y(1)), 'n', { k: on('6@£2', .3), z: 48 }); }
     // ten wanted, three hours makes nine
     if (t > E.ten && t < E.eight) { let n = 0; for (let r = 0; r < 4; r++) for (let j = 0; j < WANT[r]; j++) { const i = n++; k.disc(String(i + 1), ...W(SX[j] + 38 * sz, Y(r) - 34 * sz), 24, 'w', { k: cl((t - E.ten - i * .06) / .2) }); } }
-    if (t > E.three && t < E.eight) { k.tag('OFF', W(318, Y(1)), 'r', { k: cl((t - E.three) / .25), z: 48 }); if (past('7@9')) k.tag('makes 9, need 10', W(30, Y(1)), 'r', { k: on('7@9', .3), z: 56 }); }
+    if (t > E.three && t < E.eight) { k.tag('OFF', W(318, Y(1)), 'r', { k: cl((t - E.three) / .25), z: 48 }); if (past('7@9')) k.tag('9, not 10', W(150, Y(1) - 4), 'r', { k: on('7@9', .3), z: 56 }); }
     if (t > E.all) for (let r = 0; r < 4; r++) k.tag('£2', W(320, Y(r)), 'g', { k: cl((t - E.all - r * .12) / .25), z: 46 });
     if (t > E.third && t < E.extra) { const [x0, y0] = W(-268, Y(2) - 70), [x1, y1] = W(270, Y(2) + 68); box2(k, x0, y0, x1, y1, 'g', 8, cl((t - E.third) / .25)); }
     if (t > E.four && t < E.extra) N(4, j => k.disc(String(j + 1), ...W(SX[j], Y(2) - 4), 30, j === 3 && t > E.can ? 'r' : 'g', { k: cl((t - E.four - j * .08) / .2) }));
