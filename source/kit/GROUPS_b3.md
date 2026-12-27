@@ -1,15 +1,15 @@
 # The 120 (batch b3), in groups for the scene writers
 
-Three writers at a time (ZL), Sonnet, top to bottom. One new file a group. Tick a group only when its sheets have been looked at and it has been shipped with `kit/ship.sh`.
+Three writers at a time (ZL), Sonnet, top to bottom. One new file a group. "seen" = Claude has looked at the sheets and fixed what was wrong. "sent" = shipped with `kit/ship.sh` once its real voices are in.
 
 Prompt: "You write 3D scenes for short vertical puzzle videos. Work in /home/claude/chk/Reel-store/source. Read reels/tools/b3_brief.md, then reels/tools/writer_brief.md, then reels/WRITERS.md, and do what they say (b3_brief wins). Your row in kit/GROUPS_b3.md is number N."
 
 | N | Style | New file | Reels | Standard to match | Copy the header from | Done |
 |---|---|---|---|---|---|---|
-| 1 | normal | reels/formats/b6_normal_1.mjs | QQ7 QQ74 QQ464 QQ477 | kit/examples/sheet_QQ65.jpg | reels/formats/b3_normal.mjs | |
-| 2 | blueprint | reels/formats/b6_blueprint_1.mjs | QQ77 QQ22 QQ374 QQ279 | kit/examples/sheet_QQ207.jpg | reels/formats/b3_blueprint.mjs | |
-| 3 | clay | reels/formats/b6_clay_1.mjs | QQ208 QQ5 QQ202 QQ488 | kit/examples/sheet_QQ25.jpg | reels/formats/b4_clay_1.mjs | |
-| 4 | village | reels/formats/b6_village_1.mjs | QQ367 QQ158 QQ78 QQ89 | kit/examples/sheet_QQ231.jpg | reels/formats/b4_village_3.mjs | |
+| 1 | normal | reels/formats/b6_normal_1.mjs | QQ7 QQ74 QQ464 QQ477 | kit/examples/sheet_QQ65.jpg | reels/formats/b3_normal.mjs | seen |
+| 2 | blueprint | reels/formats/b6_blueprint_1.mjs | QQ77 QQ22 QQ374 QQ279 | kit/examples/sheet_QQ207.jpg | reels/formats/b3_blueprint.mjs | seen |
+| 3 | clay | reels/formats/b6_clay_1.mjs | QQ208 QQ5 QQ202 QQ488 | kit/examples/sheet_QQ25.jpg | reels/formats/b4_clay_1.mjs | seen |
+| 4 | village | reels/formats/b6_village_1.mjs | QQ367 QQ158 QQ78 QQ89 | kit/examples/sheet_QQ231.jpg | reels/formats/b4_village_3.mjs | seen |
 | 5 | comic | reels/formats/b6_comic_1.mjs | QQ213 QQ337 QQ146 QQ17 | kit/examples/sheet_QQ67.jpg | reels/formats/b4_comic_1.mjs | |
 | 6 | hacker | reels/formats/b6_hacker_1.mjs | QQ147 QQ479 QQ83 QQ121 | kit/examples/sheet_QQ455.jpg | reels/formats/b4_hacker_2.mjs | |
 | 7 | paper | reels/formats/b6_paper_1.mjs | QQ289 QQ366 QQ18 QQ206 | kit/examples/sheet_QQ161.jpg | reels/formats/b4_paper_1.mjs | |

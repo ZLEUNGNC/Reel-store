@@ -18,3 +18,10 @@ The laptop is off. Never run `gpu/look.sh`. Draw sheets here: `python3 reels/too
 8. The figure or object that's "you" is the same one all the way through.
 
 **Before you hand back:** `node core/render.mjs check`, `node gpu/labels.mjs`, `node reels/tools/every.mjs`, `python3 core/precheck.py`, then read your last sheet once more as a stranger. Finish with one line per reel. No git.
+
+**Sent back so far in this batch, so check for them yourself:**
+
+- The top of a tall thing (a stack, a ladder, a tower) hidden behind the pinned question once the working starts. Pull the camera back until all of it shows.
+- A number in a label that's still counting up while the voice already says the total.
+- Two roads or corridors that cross and look like a junction. Put one on a little bridge, or move it.
+- If a script line is wrong or can't be drawn truthfully, say so in your report. Two were wrong, and the writers were right to say it.

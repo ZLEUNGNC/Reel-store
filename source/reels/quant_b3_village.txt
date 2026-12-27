@@ -5,7 +5,7 @@ n: There's a cat hiding in one of these {five|5} boxes. Every night, it moves to
 n: And every day, you're allowed to look in one box.
 n: How do you make sure you catch it?
 n: Pause the video, try it yourself, and follow for more puzzles.
-n: If you keep looking in the same box, it could go back and forth past you forever.
+n: If you keep looking in the same box, it could just go back and forth between {two|2} other ones forever.
 n: So paint the boxes. The odd ones are red, and the even ones are blue. Every night, the cat swaps colour.
 n: Say it starts on a blue one. So it's in {two|2} or {four|4}. Look in {two|2}. If it's not there, it was in {four|4}. So tonight, it goes to {three|3} or {five|5}.
 n: Look in {three|3}. Not there? Then it was in {five|5}. So it has to go to {four|4}. Look in {four|4}, and you've got it.

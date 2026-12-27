@@ -66816,9 +66816,9 @@
 },
 {
 "who": "n",
-"text": "If you keep looking in the same box, it could go back and forth past you forever.",
+"text": "If you keep looking in the same box, it could just go back and forth between {two|2} other ones forever.",
 "files": [
-"priya_712c456e1ebb"
+"priya_d385628387fa"
 ]
 },
 {
