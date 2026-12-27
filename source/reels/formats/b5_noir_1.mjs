@@ -69,7 +69,7 @@ F.QQ27 = lesson({
     if (between(k.at('7@depends'), M.t7)) k.tag('which two first?', [540, p(0, .65)[1] + 200], 'w', { k: on('7@depends', .25), z: 52 });
     if (between(M.t8, M.t9)) for (const x of [-1.65, 0]) { const c = p(x, .5); k.disc('+1', c[0], c[1] + 172, 46, 'g', { k: cl((t - M.t8) / .25) }); }
     if (between(k.at('8@12'), M.t9)) { const c = p(1.65, .5); k.disc('+1', c[0], c[1] + 172, 46, 'g', { k: on('8@12', .25) }); }
-    if (between(M.t9 + .45, M.t10)) { const c = p(0, .2), d = p(0, 2.05); k.tag('×', c, 'w', { k: cl((t - M.t9 - .45) / .2), z: 62 }); if (past('9@12')) { k.tag('=', [c[0], lerp(c[1], d[1], .5)], 'g', { k: on('9@12', .2), z: 54 }); } if (past('9@multiplying')) k.tag(past('9@order') ? 'any order' : 'just ×', [540, p(0, -1.9)[1] - 125], 'g', { k: on('9@multiplying', .2), z: 52 }); }
+    if (between(M.t9 + .45, M.t10)) { const c = p(0, .2), d = p(0, 2.05); k.tag('×', c, 'w', { k: cl((t - M.t9 - .45) / .2), z: 62 }); if (past('9@12')) { k.tag('=', [c[0], lerp(c[1], d[1], .5)], 'g', { k: on('9@12', .2), z: 54 }); } if (past('9@multiplying')) k.tag(past('9@order') ? 'any order' : 'just ×', [540, p(0, .2)[1] - 168], 'g', { k: on('9@multiplying', .2), z: 52 }); }
     if (between(M.t10 + .5, M.t11 - .5)) { for (let i = 0; i < 10; i++) { const x = (i % 5 - 2) * 1.3, z = i < 5 ? -.95 : .65, c = p(x, z); const word = i === 0 ? '10@2' : i === 1 ? '10@3' : i === 2 ? '10@4' : null; const at_ = word ? k.at(word) : i === 9 ? k.at('10@11') : lerp(k.at('10@all'), k.at('10@11'), (i - 3) / 6); if (t > at_) k.pts([[c[0] - 70, c[1] - 92], [c[0] + 70, c[1] - 92], [c[0] + 70, c[1] + 88], [c[0] - 70, c[1] + 88]], 'g', 8, { close: 1, a: cl((t - at_) / .2) }); if (i % 5 < 4) { const m = p(x + .65, z); k.tag('×', m, 'w', { z: 40, plain: 0 }); } } }
     if (between(M.tOff, M.t12)) k.tag('− 1', [540, p(0, 0)[1] + 240], 'g', { k: cl((t - M.tOff) / .2), z: 76 });
     if (between(k.at('11@39,916,800'), M.tOff)) k.tag('with 1 added on', [540, p(0, 0)[1] - 240], 'g', { k: on('11@39,916,800', .25), z: 46 });
@@ -114,7 +114,7 @@ F.QQ46 = lesson({
     const { t, s, on, past, P } = k, M = s.T, K = s.kk(t), a = K * PI / 8; const p = (i, y = .5) => { const [x, z] = stoneAt(i); return P([x, y, z]); };
     if (t > k.at('2@10') && t < s.u[2].s + .6) { k.tag('red', [150, p(4)[1] + 40], 'g', { k: on('2@red', .2), z: 50 }); k.tag('blue', [930, p(4)[1] + 40], 'w', { k: on('2@blue', .2), z: 50 }); }
     if (past('3@5') && t < M.t4) { const y = P([0, 3.5, -4.2])[1] - 66; for (const x of [-1.75, 1.75]) { const c = P([x, 3.5, -4.2]); for (let i = 0; i < 8; i++) k.disc('', c[0] + (i % 4 - 1.5) * 46, y - 52 + Math.floor(i / 4) * 48, 18, i < 5 ? 'g' : 'w', { k: cl((t - k.at('3@5') - i * .04) / .2) }); } }
-    if (past('3@worth') && t < M.t4) k.tag('each cut: worth less ↓', [540, P([0, 0, 3.2])[1] + 30], 'w', { k: on('3@worth', .25), z: 48 });
+    if (past('3@worth') && t < M.t4) k.tag('each cut: worth less ↓', [540, P([0, 0, 0])[1]], 'w', { k: on('3@worth', .25), z: 48 });
     const arc = (from, c, rad = 2.72) => P && N(33, j => { const th = from + PI * (.03 + .94 * j / 32); return P([rad * cos(th), .2, rad * sin(th) + (from === a && t > M.tSep && t < M.tSl ? .28 * eio((t - M.tSep) / .5) : 0)]); });
     if (t > M.tCut + .4) { const q = cl((t - M.tCut - .4) / .3); k.pts(arc(a, 'g'), 'g', 14, { a: q }); k.pts(arc(a + PI, 's'), 's', 8, { a: q, dash: [6, 22] }); const c0 = P([0, .2, 0]);
       const mine = P([1.3 * cos(a + PI / 2), .2, 1.3 * sin(a + PI / 2)]), them = P([1.3 * cos(a - PI / 2), .2, 1.3 * sin(a - PI / 2)]);
@@ -124,11 +124,11 @@ F.QQ46 = lesson({
         k.tag('you', [c0[0], c0[1] - 112], 'g', { z: 40, plain: 1 }); k.tag(`${c} red`, [c0[0], c0[1] - 52], 'g', { z: 76 });
         if (past('7@other')) k.tag(`them: ${10 - n} red`, [c0[0], c0[1] + 40], 'w', { k: on('7@other', .2), z: 46 });
         // the count as a line from not enough to too many
-        const y = c0[1] + 130; for (let v = 3; v <= 7; v++) { const x = c0[0] + (v - 5) * 74; k.disc(String(v), x, y, v === 5 ? 34 : 28, v === Math.round(n) ? 'g' : 's', { k: on('7@Say', .2) }); }
-        if (past('9@gone')) { k.tag('not enough', [c0[0] - 130, y + 66], 'w', { k: on('9@not', .2), z: 34 }); k.tag('too many', [c0[0] + 140, y + 66], 'w', { k: on('9@gone', .2), z: 34 }); } } }
+        const y = c0[1] + 100; for (let v = 3; v <= 7; v++) { const x = c0[0] + (v - 5) * 74; k.disc(String(v), x, y, v === 5 ? 34 : 28, v === Math.round(n) ? 'g' : 's', { k: on('7@Say', .2) }); }
+        if (past('9@gone')) { k.tag('not enough', [c0[0] - 130, y + 58], 'w', { k: on('9@not', .2), z: 34 }); k.tag('too many', [c0[0] + 140, y + 58], 'w', { k: on('9@gone', .2), z: 34 }); } } }
     // lose one end, gain the other
     if (t > M.tSl && t < M.t9) { const out = p(0, .6), inn = p(8, .6); k.tag('−1', [out[0] + 6, out[1] - 76], 'w', { k: on('8@lose', .2), z: 54 }); k.tag('+1', [inn[0] - 6, inn[1] + 80], 'g', { k: on('8@gain', .2), z: 54 }); }
-    if (past('9@8') && t < M.t10) k.tag(`slid ${Math.round(K)} of 8`, [540, P([0, 0, -3.1])[1] - 30], 'w', { z: 46 });
+    if (past('9@8') && t < M.t10) k.tag(`slid ${Math.round(K)} of 8`, [540, P([0, 0, 0])[1] - 195], 'w', { z: 46 });
     if (past('10@5') && t < M.q0) { let m = 0, n = 0; for (let j = 0; j < 8; j++) { const i = (2 + j) % 16, q_ = p(i, .6); if (NK[i]) k.disc(String(++m), q_[0], q_[1], 30, 'w', { k: on('10@5', .2) }); else if (past('10@3')) k.disc('✓', q_[0], q_[1], 30, 'g', { k: on('10@3', .2) }); } }
   },
 });
@@ -145,12 +145,12 @@ F.QQ94 = lesson({
     const w = (n, q, o = 0) => s.wt(n, q) + o;
     s.add(B(40, 14, .3, '#2b2b2b', 0, -4, -.6), ...N(17, i => B(.05, 14, .04, '#3c3c3c', -12 + i * 1.5, -4, -.44)), B(40, .2, 14, '#101010', 0, -2.6, 0), R(5.9, .3, .3, '#111111', 0, HY - .02, -.3, .06), B(6, .05, .04, '#bdbbb4', 0, HY + .28, -.14));
     // the back room: a black hatch in the wall with its own low rail
-    s.add(B(5.9, 1.36, .06, '#050505', 0, -.52, -.38), ...[-.54, .83].map(y => B(6.1, .08, .2, '#bdbbb4', 0, y, -.3)), ...[-1, 1].map(q => B(.08, 1.45, .2, '#bdbbb4', q * 3.02, -.54, -.3)), B(5.7, .05, .05, '#8a8a8a', 0, .68, -.2), R(6.6, .2, 1, '#4a4a4a', 0, -.86, .1, .05), B(6.4, 1.6, .5, '#1a1a1a', 0, -2.5, .1));
+    s.add(B(5.9, 1.11, .06, '#050505', 0, -.27, -.38), ...[-.29, .83].map(y => B(6.1, .08, .2, '#bdbbb4', 0, y, -.3)), ...[-1, 1].map(q => B(.08, 1.2, .2, '#bdbbb4', q * 3.02, -.29, -.3)), B(5.7, .05, .05, '#8a8a8a', 0, .68, -.2), R(6.6, .2, 1, '#4a4a4a', 0, -.6, .1, .05), B(6.4, 1.6, .5, '#1a1a1a', 0, -2.5, .1));
     const k0 = intro(s, plate('PWC', 'One more coat hook #94', 3.6, 2.25, { ...SIGN, fz: .085, lw: .5 }), 0, 1.6, 3.4, { up: 7 });
     const hx = (i, four) => four ? (i - 1.5) * 1.42 : (i - 1) * 1.8; const bx = n => (n - 3) * 1.12;
     const t5 = s.u[4].s; const hooks = N(4, i => { const o = G(C(.07, .07, .34, GO, 0, 0, 0, 12).rx(PI / 2).at(0, 0, -.2), S(.11, GO, 0, 0, .16, 2)); s.add(o); return o; });
     const coats = N(5, i => { const o = coat(i + 1, ['#9a9a9a', '#6a6a6a', '#b4b4b4', '#565656', '#828282'][i]); s.add(o); return o; });
-    const K = N(5, i => [[0, bx(i + 1), .7, -.05, 0, .7]]); const up = (n, t, h, four, d = .4) => K[n - 1].push([t, hx(h, four), HY - .08, .02, d, 1]), dn = (n, t, d = .4) => K[n - 1].push([t, bx(n), .7, -.05, d, .7]);
+    const K = N(5, i => [[0, bx(i + 1), .68, -.05, 0, .55]]); const up = (n, t, h, four, d = .4) => K[n - 1].push([t, hx(h, four), HY - .08, .02, d, 1]), dn = (n, t, d = .4) => K[n - 1].push([t, bx(n), .68, -.05, d, .55]);
     const trips = [[0, 0]], seen = []; const serve = (i, t, st, four, d) => { const n = ASK[i]; let h = st.indexOf(n), miss = h < 0; if (miss) { h = st.length < (four ? 4 : 3) && !st.includes(null) ? st.length : st.q.shift(); if (st[h]) dn(st[h], t, d); st[h] = n; st.q.push(h); up(n, t + d * .25, h, four, d); trips.push([t + d, trips[trips.length - 1][1] + 1]); } seen.push({ t, i, miss, four, h, old: st.q[0], full: st.length === (four ? 4 : 3) }); };
     const fresh = () => Object.assign([], { q: [] }); const reset = (t, d = .3) => { N(5, i => dn(i + 1, t, d)); trips.push([t, 0]); };
     // line 2: fill three, and the longest up goes out. line 3: one coat gets fetched
@@ -171,17 +171,17 @@ F.QQ94 = lesson({
     return t => { guy(t); const q = t >= s.T.q0; coats.forEach((o, i) => { put(o, t, K[i], .35); o.visible = !q; }); const four = eio((t - t5 - .1) / .5); hooks.forEach((o, i) => { o.visible = (i < 3 || four > 0) && !q; o.position.set(lerp(i < 3 ? hx(i, 0) : hx(3, 1), hx(i, 1), four), HY - .02, 0); o.scale.setScalar(i === 3 ? Math.max(.01, back(cl((t - t5 - .1) / .4))) : 1); }); };
   },
   draw(k) {
-    const { t, s, on, past, P } = k, M = s.T, four = t > M.t5 + .1; const hx = i => four ? (i - 1.5) * 1.42 : (i - 1) * 1.8; const top = P([0, HY + .35, 0])[1], bot = P([0, -.9, .4])[1];
+    const { t, s, on, past, P } = k, M = s.T, four = t > M.t5 + .1; const hx = i => four ? (i - 1.5) * 1.42 : (i - 1) * 1.8; const top = P([0, HY + .35, 0])[1], bot = P([0, -.29, 0])[1];
     // the order the guests ask in
     const a3 = k.at('3@Guests'), a3e = k.at('3@order'); const cur = [...s.seen].reverse().find(e => t >= e.t - .05 && e.four === (four ? 1 : 0));
     if (t > a3) for (let i = 0; i < 12; i++) { const at_ = lerp(a3, a3e, i / 11); const x = 92 + i * 81.5; const now = cur && cur.i === i && t < cur.t + 1.6, done = cur && i < cur.i; k.disc(String(ASK[i]), x, top - 88, now ? 43 : 35, now ? 'g' : done ? 's' : 'w', { k: cl((t - at_) / .2) }); if (cur && i <= cur.i) { const e = [...s.seen].reverse().find(v => v.i === i && v.four === cur.four && t >= v.t - .05); if (e) k.tag(e.miss ? '●' : '✓', [x, top - 148], e.miss ? 'g' : 'w', { z: e.miss ? 26 : 34, plain: 1 }); } }
-    k.tag('THE BACK', P([0, -.68, .1]), 'w', { k: cl((t - 2.2) / .3), z: 34 });
+    k.tag('the back', P([-2.55, .85, 0]), 'w', { k: cl((t - 2.2) / .3), z: 34 });
     if (past('2@3') && t < s.u[2].s) for (let i = 0; i < 3; i++) { const c = P([hx(i), HY, .2]); k.disc(String(i + 1), c[0], c[1] - 66, 34, 'g', { k: cl((t - k.at('2@3') - i * .15) / .2) }); }
     if (past('2@longest') && t < s.u[2].s - .1) k.tag('oldest goes out', [540, top - 140], 'g', { k: on('2@longest', .2), z: 46 });
     // whoever has been up the longest
     if (cur && cur.four && cur.full && t > k.at('9@full') && t < k.at('12') ) { const c = P([hx(cur.old), HY - 1.75, .2]); k.tag('oldest', [c[0], c[1] + 14], 'w', { z: 38 }); }
     if (past('8@already') && t < s.u[8].s) for (const i of [0, 1]) { const c = P([hx(i), HY - .5, .3]); k.tick(c[0], c[1] - 20, 40, 'w', on('8@already', .3), 16); }
-    const n = s.trips(t), y = bot + 30;
+    const n = s.trips(t), y = bot + 62;
     if (t > M.get - .1 && t < s.u[4].s) k.tag(`trips: ${n}`, [540, y], 'g', { z: 58 });
     else if (t >= s.u[4].s && t < k.at('7@less')) k.tag(past('5@4') ? '4 hooks: ? trips' : 'trips: ?', [540, y], 'g', { z: 58 });
     else if (past('7@less') && t < M.T8) k.tag('less than 9?', [540, y], 'g', { k: on('7@less', .2), z: 58 });
@@ -193,7 +193,7 @@ F.QQ94 = lesson({
 const RC = 2.2; const keyOf = () => G(T(.21, .085, '#d9d7cf', 0, 1.17, 0, 24), B(.14, .6, .09, '#d9d7cf', 0, 1.42, 0), B(.14, .09, .09, '#d9d7cf', .12, 1.72, 0), B(.19, .09, .09, '#d9d7cf', .14, 1.9, 0), R(.2, .18, .14, '#8a8a8a', 0, 1.33, 0, .03));
 const DEG = PI / 4; const UP = i => [sin(i * DEG), cos(i * DEG)];
 F.QQ98 = lesson({
-  skin: SK.noir, n: 13, ask: 4, feats: ['Logic games', 'Brainteasers', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'spy*.6', cy: [850, 960, 660], y0: 992, rowZ: 45, rowH: 63,
+  skin: SK.noir, n: 13, ask: 4, feats: ['Logic games', 'Brainteasers', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'spy*.6', cy: [850, 960, 675], y0: 992, rowZ: 45, rowH: 63,
   facts: [['2@8', '', '8 keys'], ['2@same', 'all feel', 'the same'], ['3@flipped', 'ring can', 'spin and flip', 'g']],
   cast: { k: ['s2 h:bun/grey t:robe/white l:char f:black lash nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }] }, acts: { 12: 'k:flat+reach', 13: 'k:smug+reach' },
   work: [['6@feel', '1 cap: its neighbours swap'], ['7@before', '2 caps: a flip looks the same'], ['9@gaps', '3 caps, gaps {g|1, 2, 5}'], ['10@tell', 'all different: only one way']], answer: ['11@3', '3 caps'],
@@ -220,7 +220,7 @@ F.QQ98 = lesson({
     const CAP = [[0, []], [w(3, 'caps'), [0]], [s.u[3].s - .2, []], [w(6, '1', -.1), [0]], [t7 - .1, []], [w(7, '2', -.1), [0, 3]], [f7b - .25, [0, 2]], [t8 - .2, []], [w(8, '3', -.1), [0, 1, 3]]];
     s.cap = t => { let v = CAP[0]; for (const c of CAP) if (t >= c[0]) v = c; return v; }; s.T = { t6, t7, t8, f7a, f7b, q0 };
     const turn = w(12, 'door', -.2), open = w(12, 'locked', -.25); s.sfx.push({ n: 'click', t: 1.6, g: .6 }, { n: 'slide', t: w(3, 'spin'), g: .3 }, { n: 'swoop', t: w(6, 'flip'), g: .35 }, { n: 'swoop', t: f7a, g: .35 }, { n: 'swoop', t: f7b, g: .35 }, { n: 'slide', t: w(10, 'spin'), g: .3 }, { n: 'swoop', t: w(10, 'flip'), g: .35 }, ...CAP.filter(c => c[1].length).map(c => ({ n: 'pop', t: c[0], g: .5 })), { n: 'click', t: turn, g: .7 }, { n: 'creak', t: open, g: .6 });
-    view(s, [k0, [{ t: .95 }, [0, RC + .2, 21], [0, RC, 0], 34, 1.6], [{ t: q0 }, [-1.2, 2.2, 14.5], [.55, 1.3, -2.8], 34, .9]], .08);
+    view(s, [k0, [{ t: .95 }, [0, RC + .2, 22], [0, RC, 0], 34, 1.6], [{ t: q0 }, [-1.2, 2.2, 14.5], [.55, 1.3, -2.8], 34, .9]], .08);
     s.labA = t => 1 - cl((t - q0) / .25);
     return t => { const gone = t > q0 + .1; ring.visible = !gone; torch.visible = !gone; ring.position.set(0, RC, 0); ring.quaternion.copy(s.Q(t));
       const [from, on] = s.cap(t); caps.forEach((c, i) => { c.visible = i < on.length; if (!c.visible) return; const [x, y] = UP(on[i]), d = 1 - cl((t - from) / .25); c.position.set(x * 1.17, y * 1.17, d * d * 2); });
@@ -239,7 +239,7 @@ F.QQ98 = lesson({
     // three caps: the gaps between them
     if (t > M.t8 && t < M.q0 && s.cap(t)[1].length === 3) { const keys = [0, 1, 3];
       if (past('9@first') && t < k.at('9@gaps')) ['9@first', '9@second', '9@fourth'].forEach((wd, n) => { if (past(wd)) { const c = kp(keys[n], 2.3); k.disc(String(keys[n] + 1), c[0], c[1], 38, 'g', { k: on(wd, .25) }); } });
-      if (past('9@gaps')) [[0, 1, '1', '9@1'], [1, 3, '2', '9@2'], [3, 8, '5', '9@5']].forEach(([a, b, n, wd]) => { if (!past(wd)) return; const q = on(wd, .3), pts = N(25, j => kp(lerp(a + .14, b - .14, j / 24 * q), 2.16)); k.pts(pts, n === '5' ? 'w' : 'g', 10); const c = kp((a + b) / 2, 2.42); k.disc(n, c[0], c[1], 36, n === '5' ? 'w' : 'g', { k: q }); });
+      if (past('9@gaps')) [[0, 1, '1', '9@1'], [1, 3, '2', '9@2'], [3, 8, '5', '9@5']].forEach(([a, b, n, wd]) => { if (!past(wd)) return; const q = on(wd, .3), pts = N(25, j => kp(lerp(a + .14, b - .14, j / 24 * q), 2.16)); k.pts(pts, n === '5' ? 'w' : 'g', 10); const c = kp((a + b) / 2, 2.36); k.disc(n, c[0], c[1], 36, n === '5' ? 'w' : 'g', { k: q }); });
       if (past('10@Now')) { const c = kp(0, 0); k.tag('key 1', kp(0, .5), 'g', { k: on('10@Now', .2), z: 44 }); } }
   },
 });
