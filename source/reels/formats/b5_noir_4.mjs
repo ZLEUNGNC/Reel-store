@@ -36,12 +36,12 @@ F.QQ305 = lesson({
     view(s, [k0, cam({ t: .95 }, [0, 0, 0], 19.5, 62, 14, 34, 1.3), cam({ t: 2.6 }, [0, 0, 0], 18.6, 68, 0, 34, 1.3), cam(4, [0, 0, 0], 19.6, 68, 0, 34, 1), cam('6+-.6', [0, 0, 0], 18.4, 70, 0, 34, 1)], .08);
     const deal = N(9, i => w(2, '9', -.55) + i * .13);
     const picks = [[8, 1, w(3, 'take', -.1)], [5, 0, w(3, 'turns', -.05)], [3, 1, w(3, 'pick', -.05)], [2, 0, w(3, 'first', -.05)], [4, 1, w(3, '3', -.05)]];
-    const back_ = s.u[3].s - .3, sqT = {}; [2, 7, 6, 9, 5, 1, 4, 3, 8].forEach(n => sqT[n] = w(6, String(n), -.3));
+    const back_ = s.u[3].s + .45, sqT = {}; [2, 7, 6, 9, 5, 1, 4, 3, 8].forEach(n => sqT[n] = w(6, String(n), -.3));
     const tg = w(10, 'not', -.1), tn = w(10, 'noughts', -.1), t11 = w(11, 'if'), tEnd = w(11, 'draw', -.1);
     const mt = ORD.map((_, i) => i < 3 ? tn + i * .22 : lerp(t11, tEnd, (i - 3) / 5));
     s.my = { picks, back_, sqT, tg, tn };
     s.sfx.push(...deal.map(t => ({ n: 'paper', t, g: .18 })), ...picks.map(p => ({ n: 'swish', t: p[2], g: .3 })), ...Object.values(sqT).map(t => ({ n: 'slide', t, g: .2 })), ...mt.map(t => ({ n: 'tick', t: t + .1, g: .5 })), { n: 'wrong', t: w(12, 'nobody'), g: .25 });
-    const quip = guest(s, 'h', { from: 'below', y: 600, h: 225 });
+    const quip = guest(s, 'h', { from: 'below', y: 600, h: 225, near: .3 });
     return t => {
       const got = [0, 0];
       cards.forEach((c, i) => { const n = i + 1, q = cl((t - deal[i]) / .35); let [x, z] = ROWS(n), y = 0, sc = 1, gold = false;
@@ -52,7 +52,7 @@ F.QQ305 = lesson({
         const d = t > tg; if (t > w(9, 'same', -.1) && t < tg && [2, 5, 8].includes(n)) gold = true;
         c.o.visible = q > 0; c.o.position.set(x, y + i * .001, z); c.o.scale.setScalar(sc); c.face.visible = !d && !gold; c.dim.visible = d; c.gold.visible = !d && gold; });
       // the two hands
-      [wh, gh].forEach((h, who) => { const dir = who ? 1 : -1; let x = who ? .9 : -.9, z = dir * 4.4; for (const [n, p, tp] of picks) { if (p !== who) continue; const a = eio((t - tp + .3) / .4) * (1 - eio((t - tp - .5) / .35)); if (a <= 0) continue; const from = ROWS(n), e = eio((t - tp - .12) / .45), tx = lerp(from[0], (picks.filter(q => q[1] === who).findIndex(q => q[0] === n) - 1) * .95 + (who ? 0 : .48), e), tz = lerp(from[1], dir * 2.42, e); x = lerp(x, tx, a); z = lerp(z, tz + dir * .55, a); }
+      [wh, gh].forEach((h, who) => { const dir = who ? 1 : -1; let x = who ? .9 : -.9, z = dir * 4.4; for (const [n, p, tp] of picks) { if (p !== who) continue; const a = eio((t - tp + .3) / .4) * (1 - eio((t - tp - .75) / .35)); if (a <= 0) continue; const from = ROWS(n), e = eio((t - tp - .12) / .45), tx = lerp(from[0], (picks.filter(q => q[1] === who).findIndex(q => q[0] === n) - 1) * .95 + (who ? 0 : .48), e), tz = lerp(from[1], dir * 2.42, e); x = lerp(x, tx, a); z = lerp(z, tz + dir * .55, a); }
         h.position.set(x, .08, z); h.rotation.y = who ? 0 : PI; h.visible = t > picks[0][2] - .5 && t < back_ + .3; });
       grid.visible = t > tg; grid.scale.setScalar(Math.max(.01, eo((t - tg) / .4)));
       marks.forEach((o, i) => { const q = cl((t - mt[i]) / .2); o.visible = q > 0; o.position.y = .07 + 1.2 * (1 - q) ** 2; });
@@ -61,11 +61,11 @@ F.QQ305 = lesson({
   },
   draw(k) {
     const { t, s, on, past, P, at } = k, M = s.my, p = (x, z, y = .12) => P([x, y, z]);
-    if (past('3@first') && t < M.back_) { if (past('3@15')) k.tag('8 + 3 + 4 = 15', p(0, 3.2), 'g', { k: on('3@15', .25), z: 56 }); }
+    if (past('3@first') && t < M.back_) { if (past('3@add')) k.tag('8 + 3 + 4 = 15', p(0, 3.2), 'g', { k: on('3@add', .25), z: 56 }); }
     if (past('3@players') && t < M.picks[2][2]) { k.tag('player 1', p(0, 2.5), 'g', { k: on('3@players', .25), z: 46 }); k.tag('player 2', p(0, -2.5), 'w', { k: on('3@players', .25), z: 46 }); }
     // every line makes fifteen
     if (past('7@Now') && t < M.tg) LINES.forEach(([a, b], i) => { const word = i < 3 ? '7@Across' : i < 6 ? '7@down' : '7@corner', q = cl((t - at(word) - (i % 3) * .12) / .35); if (q <= 0) return; const A = CELL(...a), B_ = CELL(...b), dx = (B_[0] - A[0]) * .08, dz = (B_[1] - A[1]) * .08; const hot = t < at(9) || i === 6 || i === 7;
-      if (past('9@same') && i !== 7) return; k.line([A[0] - dx, .14, A[1] - dz], [B_[0] + dx, .14, B_[1] + dz], 'g', past('9@same') ? 14 : 7, { k: q }); });
+      if (past('9@same') && i !== 7) return; const fade = past('9@same') ? 0 : cl((t - at(word) - .9) / .4); k.line([A[0] - dx, .14, A[1] - dz], [B_[0] + dx, .14, B_[1] + dz], 'g', past('9@same') ? 14 : 9 - 4 * fade, { k: q, a: 1 - .72 * fade, casing: fade > .5 ? null : undefined }); });
     if (past('7@15') && !past('9@same')) { N(3, r => k.tag('15', p(2.2, CELL(r, 0)[1]), 'g', { k: cl((t - at('7@15') - r * .08) / .25), z: 50 })); }
     if (past('8@way') && !past(9)) k.tag('8 ways, 8 lines', p(0, -.68), 'g', { k: on('8@way', .25), z: 54 });
     if (past('9@15') && t < M.tg) k.tag('15 = three in a row', p(0, .68), 'g', { k: on('9@15', .25), z: 54 });
@@ -100,7 +100,7 @@ F.QQ340 = lesson({
     s.add(C(1.5, 1.6, .14, '#6a6a6a', 0, -1.55, 0, 48).sc(1.3, 1, .6), C(.14, .4, 1.3, '#2a2a2a', 0, -2.85, 0, 16), T(1.55, .03, '#d9d7cf', 0, -1.42, 0, 60).rx(PI / 2).sc(1.3, .6, 1));
     const hat = G(C(.82, .82, .08, '#8a8a8a', 0, 0, 0, 40), C(.6, .52, .86, '#565656', 0, .06, 0, 36), C(.55, .54, .2, GO, 0, .1, 0, 36), C(.53, .53, .02, '#050505', 0, .91, 0, 36), T(.6, .035, '#d9d7cf', 0, .92, 0, 36).rx(PI / 2)); hat.position.set(0, -1.42, 0); s.add(hat);
     // the five cards
-    const hand = HAND.map(([r, k]) => { const f = pface(r, k), b = pback(); b.rotation.y = PI; const q = pback(); q.position.z = .005; const o = G(f, b, q); s.add(o); return { o, f, q }; });
+    const hand = HAND.map(([r, k]) => { const f = pface(r, k), q = pback(); q.position.z = .005; const o = G(f, q); s.add(o); return { o, f, q }; });
     const pack = G(B(CW, CH, .4, '#cfcdc5', 0, -CH / 2, -.42), pback(CW, CH, '').at(0, 0, .0)); pack.position.set(-3.9, -.5, -.2); s.add(pack);
     // the thirteen spades in a circle
     const wheel = RANK.map((r, i) => { const a = pface(r, 's', .52, .7, 300), gold = flat(.52, .7, (g, W, H) => { g.fillStyle = GO; g.fillRect(0, 0, W, H); words(g, W, H, r, .3, .42); suit(g, 's', W / 2, H * .72, W * .24); }, 300); gold.position.z = .006; const o = G(a, gold); o.position.set(...ring(i), 0); s.add(o); return { o, gold }; });
@@ -110,8 +110,8 @@ F.QQ340 = lesson({
     const k0 = intro(s, plate('AQR', 'The hidden card #340', 3.6, 2.25, { ...SIGN, fz: .09 }), 0, 1.2, 5.5, { up: 8 });
     view(s, [k0, cam({ t: .95 }, [-1.4, .4, 0], 19, 10, -16, 34, 1.3), cam({ t: 2.5 }, [0, .5, 0], 18.2, 6, 0, 34, 1.3), cam(4, [0, .5, 0], 19, 6, 0, 34, 1), cam('6+-.6', [0, .5, 0], 19.2, 5, 0, 34, 1)], .08);
     const five = w(2, '5', -.6), hide = w(2, 'hides', -.1), lay = w(3, 'lay', -.2);
-    const t6 = s.u[5].s - .35, hide2 = w(7, 'hides', -.1), first = w(7, 'puts', -.1), circ = w(8, 'circle', -.45), t9 = s.u[8].s, ord = w(10, 'orders', -.35), back11 = s.u[10].s - .25, row12 = s.u[11].s - .25, rise = w(12, 'number', .1);
-    const hops = N(4, i => lerp(w(11, 'count', -.2), w(11, 'many', .2), i / 3));
+    const t6 = s.u[5].s - .35, hide2 = w(7, 'hides', -.1), first = w(7, 'puts', -.1), circ = w(8, 'circle', -.45), t9 = s.u[8].s, ord = w(10, 'orders', -.35), back11 = s.u[10].s + .15, row12 = s.u[11].s + .25, rise = w(12, 'number', .1);
+    const hops = N(4, i => lerp(w(11, 'count', -.6), w(11, 'many', -.25), i / 3));
     s.my = { hide, lay, t6, hide2, first, circ, ord, back11, row12, rise, hops };
     s.sfx.push(...N(5, i => ({ n: 'paper', t: five + i * .14, g: .3 })), { n: 'swoop', t: hide, g: .35 }, { n: 'swish', t: lay, g: .35 }, { n: 'swoop', t: hide2, g: .35 }, { n: 'swish', t: first, g: .3 }, { n: 'whoosh', t: circ, g: .3 }, ...N(6, i => ({ n: 'pop', t: ord + i * .1, g: .2 })), ...hops.map(t => ({ n: 'tick', t, g: .6 })), { n: 'swoop', t: rise, g: .4 });
     const quip = guest(s, 'c', { from: 'below', y: 600, h: 215 });
@@ -194,7 +194,7 @@ F.QQ353 = lesson({
         for (const [who, a, b] of trips) { if (who !== i) continue; const e = eio((t - a) / .45) * (1 - eio((t - b) / .4)); if (e <= 0) continue; const from = i === 0 && t > pick ? DESK : [x, y]; x = lerp(from[0], SW[0], e); y = lerp(from[1], SW[1], e) + .35 * sin(PI * cl(e)); z = .4 * e; sc = lerp(1, 1.5, e); }
         if (i === 0) { const e = eio((t - pick) / .6); if (e > 0 && !trips.some(([who, a, b]) => who === 0 && t > a && t < b + .4)) { x = lerp(x, DESK[0], e); y = lerp(y, DESK[1], e) + .5 * sin(PI * e); z = .3 * e; sc = lerp(1, 1.5, e); } }
         const ri = rest.indexOf(i), done = (i === 0 && t > pick + .2) || (i === 3 && t > w(8, 'on', .1)) || (ri >= 0 && i !== 3 && t > got(ri)) || (i === 19 && t > got(rest.indexOf(19)));
-        m.o.visible = q > 0; m.cap.visible = !done; m.gcap.visible = done; m.o.position.set(x, y, z); m.o.scale.setScalar(sc); });
+        m.o.visible = q > 0; m.cap.visible = !done; m.gcap.visible = done; m.o.position.set(x, y, z); m.o.scale.setScalar(sc * 1.14); });
       const cnt = t < one ? 0 : t < t11 ? 1 : 1 + Math.min(18, Math.floor(18 * cl((t - t11) / (t19 - t11)) + .001));
       tally.forEach((o, i) => o.visible = i < cnt);
       s.my.cnt = cnt; quip(t);
@@ -207,17 +207,17 @@ F.QQ353 = lesson({
     if (past('3@everybody') && !past('3@free')) k.tag('"we\'ve all been in"', p(0, 1.15), 'w', { k: on('3@everybody', .25), z: 50 });
     if (past('3@free') && !past(4)) k.tag('right: all free', p(.4, 1.2), 'g', { k: on('3@free', .25), z: 56 });
     if (past('4@nobody') && !past('4@plan')) { k.tag('wrong: never out', p(.4, 1.2), 'w', { k: on('4@nobody', .25), z: 56 }); const c = p(0, -.3); k.cross(c[0], c[1], 130, 'w', cl((t - at('4@ever')) / .35), 26); }
-    if (past('4@plan') && !past(7)) k.tag(past(5) ? 'what\'s the plan?' : 'one plan, made first', p(.4, 1.2), 'g', { k: on('4@plan', .25), z: 52 });
+    if (past('4@plan') && !past(5)) k.tag('one plan, made first', p(.4, 1.2), 'g', { k: on('4@plan', .25), z: 52 });
     if (past('7@counter') && !past(13)) { const v = P([.28, 1.95, .3]); k.tag('counter', v, 'g', { k: on('7@counter', .25), z: 46 }); }
-    if (past('7@else') && !past(8)) k.tag('the other 19: 1 job', p(0, .5, .45), 'w', { k: on('7@else', .25), z: 50 });
+    if (past('7@else') && !past(8)) k.tag('the other 19: 1 job', p(0, .62, .45), 'w', { k: on('7@else', .25), z: 50 });
     if (past('8@light') && t < at('8@on')) k.tag('light off?', p(-.55, 1.35), 'w', { k: on('8@light', .25), z: 46 });
     if (past('8@turn') && !past('8@After')) k.tag('turn it on', p(-.55, 1.35), 'g', { k: on('8@turn', .25), z: 50 });
     if (past('8@never') && !past(9)) { const v = p(-2.5, 1.55); k.cross(v[0], v[1], 60, 'w', on('8@never', .3), 16); k.tag('never again', p(-.55, 1.35), 'w', { k: on('8@never', .25), z: 50 }); }
     if (past('9@only') && !past('9@every')) k.tag('only him: off', p(-.55, 1.35), 'g', { k: on('9@only', .25), z: 50 });
     if (M.cnt > 0 && !past(13)) k.tag(String(M.cnt), p(1.78, 2.72, -.5), 'g', { k: cl((t - M.one) / .25), z: 72 });
-    if (past('10@Nobody') && !past(11)) k.tag(past('10@counted') ? 'counted once only' : 'had his go: leaves it', p(-1.2, .42, .5), 'w', { k: on('10@twice', .25), z: 46 });
-    if (past('11@everyone') && !past(12)) k.tag('19 + him = all 20', p(0, .5, .45), 'g', { k: on('11@everyone', .25), z: 54 });
-    if (past('12@else') && !past(13)) k.tag('everyone else: on, once', p(0, .5, .45), 'w', { k: on('12@else', .25), z: 50 });
+    if (past('10@Nobody') && !past(11)) k.tag(past('10@counted') ? 'counted once only' : 'had his go: leaves it', p(-1.2, .62, .5), 'w', { k: on('10@twice', .25), z: 46 });
+    if (past('11@everyone') && !past(12)) k.tag('19 + him = all 20', p(0, .62, .45), 'g', { k: on('11@everyone', .25), z: 54 });
+    if (past('12@else') && !past(13)) k.tag('everyone else: on, once', p(0, .62, .45), 'w', { k: on('12@else', .25), z: 50 });
   },
 });
 export default F;
