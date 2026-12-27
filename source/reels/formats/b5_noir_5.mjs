@@ -280,7 +280,7 @@ F.QQ14 = lesson({
     if (past('8@black') && !past(11)) k.tag('10 black L', p(-1.5, .3, -.75), 'w', { k: on('8@black', .25), z: 46 });
     if (past('8@brown') && !past(11)) k.tag('10 brown L', p(1.5, .3, -.75), 'g', { k: on('8@brown', .25), z: 46 });
     if (past('8@pair') && !past(9)) k.tag('no pair yet', p(0, .6, .2), 'w', { k: on('8@pair', .25), z: 60 });
-    if (past('9@right') && !past(10)) k.tag('only R left', p(0, .5, 1.9), 'g', { k: on('9@right', .25), z: 56 });
+    if (past('9@right') && !past(10)) k.tag('only R left', p(0, .5, .6), 'g', { k: on('9@right', .25), z: 56 });
     if (past('9@match') && t < M.ans) k.tag('a pair!', p(1.1, 2, -.75), 'g', { k: on('9@match', .25), z: 62 });
   },
 });
