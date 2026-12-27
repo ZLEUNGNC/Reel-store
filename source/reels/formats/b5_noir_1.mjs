@@ -84,7 +84,7 @@ F.QQ46 = lesson({
   skin: SK.noir, n: 13, ask: 4, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'heist*.6', cy: [820, 930, 665], y0: 992, rowZ: 45, rowH: 63,
   facts: [['2@10', 'gold:', '10 red', 'g'], ['2@6', 'white:', '6 blue'], ['3@5', 'each gets', '5 red 3 blue']],
   cast: { t: ['s1 h:crop/black hat:beanie/black t:stripe/white/black l:char f:black nomark', 0, 0, 0, { to: 'cam', arm: 'hold' }], u: ['s1 h:bob/black hat:beanie/black t:stripe/white/black l:char f:black nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }] }, hold0: { t: 'loot' }, acts: { 2: 't:smug, u:smug', 3: 't:think, u:sus', 12: 't:worry+hold', 13: 't:sad+hold' },
-  work: [['6@pieces', '2 cuts: two pieces of 8'], ['7@many', 'you 7 red, them 3 red'], ['8@up', 'slide 1: red {g|+1, −1 or 0}'], ['9@not', '7 … down to 3, one at a time'], ['10@5', 'so somewhere: {g|5 red, 3 blue}']], answer: ['11@2', '2 cuts'],
+  work: [['6@pieces', '2 cuts: two pieces of 8'], ['7@many', 'you 7 red, them 3 red'], ['9@not', 'slide: 7 down to 3, 1 at a time'], ['10@5', 'so somewhere: {g|5 red, 3 blue}']], answer: ['11@2', '2 cuts'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o;
     // a jeweller's velvet pad under a torch

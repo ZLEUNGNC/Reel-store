@@ -52,7 +52,7 @@ F.QQ93 = lesson({
     const where = s.where = (k, t) => { const m = moves[k]; let i = 0; while (i + 1 < m.length && t >= m[i + 1][0]) i++; if (!i) return m[0][1]; const a = m[i - 1][1], b = m[i][1]; return jump(a, b, (t - m[i][0]) / .55, abs(a[1] - b[1]) > 1 ? .5 : .28); };
     const q = guest(s, 'w', { x: 610, y: 540, h: 245, from: 'right', keep: 1, yaw: -.25 }), gst = s.u[s.u.length - 2].s - .45;
     intro(s, sign_('Amazon', 'Back in line #93'), 0, 3.6, 2.2);
-    orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.2], h: 5.84, el: 8 }, 0], [{ t: .95 }, cam(-.2, 1.9, 150, 10), 1.8], ['4+-.45', cam(0, 1.9, 152, 10), 1], [{ t: J.deck }, cam(0, 2.22, 147, 10), .8]], .15);
+    orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.2], h: 5.84, el: 8 }, 0], [{ t: .95 }, cam(-.2, 1.9, 150, 10), 1.8], ['4+-.45', cam(0, 1.9, 152, 10), 1], [{ t: J.deck }, cam(0, 2.56, 127, 10), .8]], .15);
     s.sfx.push({ n: 'whoosh', t: J.mix, g: .5 }, ...[J.a, J.c, J.e, J.d, J.f, J.b].map(t => ({ n: 'swoop', t, g: .5 })), { n: 'swoop', t: J.sq, g: .4 }, ...J.say.map(t => ({ n: 'pop', t, g: .45 })));
     return t => {
       keys.forEach((k, i) => { const root = s.P[k].root, p = where(k, t); const j = FIN93.indexOf(k); root.position.set(p[0], p[1] + bounce(t, J.say[j], .3), p[2]); root.rotation.y = 0; cards[k].visible = t > J.cnt; cards[k].scale.setScalar(Math.max(.001, back(cl((t - J.cnt - i * .08) / .3)))); });
@@ -160,7 +160,7 @@ F.QQ265 = lesson({
     s.add(G(S(1.4, '#5d5f6e', 0, -.6, 0, 0), C(.45, .7, 4.2, WH, 0, 0, 0, 12), C(.57, .63, .8, RD, 0, 1.0, 0, 12), C(.49, .53, .7, RD, 0, 2.7, 0, 12), C(.4, .4, .55, YL + '!', 0, 4.2, 0, 10), C(0, .6, .5, RD, 0, 4.75, 0, 10)).at(-5.4, -.8, -3));
     // the job board
     s.add(B(6.6, 4.3, .16, '#f4efe2', 0, -.02, -.2), B(6.76, .12, .24, '#8d5c33', 0, 4.26, -.2), B(6.76, .12, .24, '#8d5c33', 0, -.08, -.2), ...[-2.6, 2.6].map(x => B(.18, 2.4, .14, '#8d5c33', x, -2.3, -.3)), ...N(5, i => B(.02, 3.75, .02, '#b9b2a0', tx(i * 4), .36, -.11)));
-    const bars = JB.map(([a, b]) => { const wd = (b - a) * .385 - .04; const o = G(), v = [bar(`${a}–${b}`, wd, '#ffb45a'), bar(`${a}–${b}`, wd, GN), bar(`${a}–${b}`, wd, '#cfd0d8', '#6f6a78')]; o.add(...v); o.v = v; s.add(o); return o; });
+    const bars = JB.map(([a, b]) => { const wd = (b - a) * .385 - .04; const o = G(), v = [bar('', wd, '#ffb45a'), bar('', wd, GN), bar('', wd, '#cfd0d8')]; o.add(...v); o.v = v; s.add(o); return o; });
     const byStart = JB.map((_, i) => i).sort((i, j) => JB[i][0] - JB[j][0] || JB[i][1] - JB[j][1]);
     const boatM = c => G(poly([[-.75, 0], [.55, 0], [.85, .38], [-.85, .38]], .5, c, 0, 0, -.25), B(1.72, .09, .56, '#1c3f86', 0, .36, 0), R(.7, .34, .4, WH, -.15, .45, 0, .08), B(.4, .16, .42, '#27366a', -.15, .55, .01), C(.03, .03, .35, K_, .1, .79, 0, 6), S(.08, RD, .1, 1.18, 0, 1));
     const boat = boatM(OR); s.add(boat);
@@ -190,6 +190,8 @@ F.QQ265 = lesson({
   draw(k) {
     const { g, t, s, on, past, P, at } = k, J = s.J, gst = s.u[s.u.length - 2].s - .45; if (t > gst + .3) return; const near = 1 - cl((t - gst) / .3);
     const mid = i => P([tx((JB[i][0] + JB[i][1]) / 2), rowY(s.row(i, t)), .06]), edge = v => [P([tx(v), 4.08, .06]), P([tx(v), .34, .06])];
+    // the hours on each bar, sharp on top
+    JB.forEach(([a, b], i) => { const n = s.row(i, 0), e = cl((t - J.bars[n] - .22) / .15), gr = t > J.grow && t < J.grow + 2 ? cl((t - J.grow - n * .05 - .35) / .2) : 1; if (e > 0) k.tag(`${a}–${b}`, mid(i), DIES.some((L, d) => L.includes(i) && t > J.kill[d] + L.indexOf(i) * .14) ? '#77727f' : K_, { z: 42, plain: true, a: near * e * gr }); });
     // the clock along the bottom
     if (past(1) && t > J.grow - .5) [0, 4, 8, 12, 16].forEach((v, i) => { const p = P([tx(v), .18, .06]); k.disc(String(v), p[0], p[1], 26, WH, { k: cl((t - J.grow - i * .06) / .25), tc: K_, a: near }); });
     if (past('3@starts') && !past(4)) { const i = 4, y = rowY(s.row(i, t)), a = P([tx(3), y, .06]), b = P([tx(9), y, .06]); k.arrow(a[0] - 90, a[1] - 90, a[0], a[1], 'g', 13, { k: on('3@starts', .3) }); k.tag('START', [a[0] - 100, a[1] - 120], 'g', { k: on('3@starts', .3), z: 54 }); if (past('3@ends')) { k.arrow(b[0] + 90, b[1] - 90, b[0], b[1], 'r', 13, { k: on('3@ends', .3) }); k.tag('END', [b[0] + 100, b[1] - 120], 'r', { k: on('3@ends', .3), z: 54 }); } }

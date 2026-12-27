@@ -145,7 +145,7 @@ const STEPS = [[2, 5, 0], [3, 12.5, 1], [7, 13.5, 2], [12, 6, 2], [15, 5, 3], [2
 const ED = [[2, 10, 0, 0], [3, 15, 1, 0], [5, 12, 2, 1], [7, 15, 1, 0], [9, 10, 0, 1], [12, 12, 2, 0], [15, 10, 3, 0], [19, 8, 4, 1], [20, 10, 3, 0], [24, 8, 4, 0]];
 F.QQ428 = lesson({
   skin: SK.blueprint, n: 13, ask: 4, feats: ['Quant puzzles', 'Logic games', 'Interview questions'], mood: 'night', look: LOOK, music: 'lofi*.6', cy: [850, 900, 680], y0: 1002,
-  facts: [['2@5', 'towers', '5', 'b'], ['3@black', 'you see', '1 black outline', 'g'], ['4@times', 'count', 'height changes', 'r']],
+  facts: [['2@5', 'towers', '5', 'b'], ['3@black', '', '1 black outline', 'g'], ['4@times', 'count', 'changes', 'r']],
   cast: { o: ['s4 h:long/brown t:tee/red l:white f:brown lash nomark', 0, 3, 0, { look: 'none', arm: 'rest' }] },
   acts: { 11: 'o:sad+hold', 12: 'o:sad+hold+look>cam', 13: 'o:flat+hold+look>cam' },
   work: [['6@10', '5 towers × 2 = {b|10 edges}'], ['8@never', 'hidden: {r|1}', '9@ends', ', {r|2}', '9@this#2', ', {r|3}'], ['10@7', '10 − 3 = {g|7}']], answer: ['11@7', '7 times'],
@@ -161,7 +161,7 @@ F.QQ428 = lesson({
     // her balcony, and the picture of what she used to see
     const rail = G(B(1.7, .09, .5, '#dcebff', 0, -.02, .25), B(1.6, .07, .07, '#ffffff', 0, .76, .42), ...N(9, i => B(.04, .76, .04, '#dcebff', -.76 + i * .19, .05, .42)));
     const view = G(R(.76, .54, .05, '#ffd45e', 0, -.27, 0, .02), texq(.66, .44, (g, A, H) => { g.fillStyle = '#bfe8ff'; g.fillRect(0, 0, A, H); g.fillStyle = '#ffd45e'; g.beginPath(); g.arc(A * .76, H * .25, H * .13, 0, TAU); g.fill(); g.fillStyle = '#1d78d6'; g.fillRect(0, H * .55, A, H * .45); g.strokeStyle = '#ffffff'; g.lineWidth = H * .025; for (let j = 0; j < 3; j++) { g.beginPath(); for (let x = 0; x <= A; x += 4) g.lineTo(x, H * (.66 + j * .12) + sin(x / A * 26 + j) * H * .022); g.stroke(); } g.fillStyle = '#ffffff'; g.beginPath(); g.moveTo(A * .33, H * .2); g.lineTo(A * .33, H * .52); g.lineTo(A * .53, H * .52); g.fill(); g.fillStyle = '#c4483c'; g.beginPath(); g.moveTo(A * .2, H * .55); g.lineTo(A * .56, H * .55); g.lineTo(A * .48, H * .65); g.lineTo(A * .28, H * .65); g.fill(); }, 0, 0, .03, 0, { glow: 1, res: 420 })); view.position.set(0, .9, .56); view.rotation.z = -.05; s.P.o.root.add(rail, view);
-    const sign = G(firm('KEARNEY', 'City skyline #428'), texq(3.1, .66, (g, A, H) => { g.fillStyle = '#ffffff'; g.fillRect(0, 0, A, H); g.fillStyle = '#0a2f68'; g.font = `${H * .66}px LMB`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('KEARNEY', A / 2, H * .54); }, 0, .23, .05, 0, { glow: 1, res: 300 }), ...[-1, 1].map(q => rod([q * 1.45, .87, 0], [q * 1.45, 8, 0], .025, LN, 6)));
+    const sign = G(firm('KEARNEY', 'City skyline #428'), ...[-1, 1].map(q => rod([q * 1.45, .87, 0], [q * 1.45, 8, 0], .025, LN, 6)));
     const night = w(3, 'sun'), X = s.X = { night, xray: w(6) - .15, out: w(11) - .2 };
     s.sweep = track([[w(7, 'sweep') - .1, 0], [w(8, 'This'), 5, eio], [w(9, 'This') - .5, 5], [w(9, 'This'), 9], [w(9, 'this#2') - .5, 9], [w(9, 'this#2'), 19], [w(10) - .1, 19], [w(10, '10') + .5, 27]]);
     s.sfx.push({ n: 'slidedown', t: night, g: .35 }, { n: 'ding', t: w(3, 'black'), g: .3 }, ...N(10, i => ({ n: 'tick', t: w(6, 'Every') + .2 + i * .17, g: .25 })), { n: 'swish', t: w(7, 'sweep'), g: .35 }, { n: 'wrong', t: w(8, 'never'), g: .25 }, { n: 'wrong', t: w(9, 'ends'), g: .25 }, { n: 'wrong', t: w(9, 'this#2') + .1, g: .25 }, { n: 'coin', t: w(10, '7'), g: .4 });

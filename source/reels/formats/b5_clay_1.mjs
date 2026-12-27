@@ -215,7 +215,7 @@ F.QQ398 = lesson({
   },
   draw(k) {
     const { t, s, P } = k, T = s.T;
-    const pr = s.price(t); if (pr && t > 2.2) { const v = P([.05, 1.48, .25]); k.tag(pr + 'p', v, 'r', { z: 88, plain: true }); }
+    const pr = s.price(t); if (pr && t > 2.2) { const v = P([.05, 1.2, .25]); k.tag(pr + 'p', v, 'r', { z: 88, plain: true }); }
     if (t > s.u[5].s + .4) [0, 1].forEach(r => N(9, i => i).forEach(i => { const lit = t >= s.L[r][i], v = P([LX(i), r ? -1.22 : .06, .15]); k.tag(String((i + 1) * (r ? 10 : 1)), [v[0], v[1] - 2], lit ? '#ffffff' : 's', { z: r ? 36 : 44, plain: true }); }));
     const cap = (str, c, a, z = 54) => k.tag(str, [0, 1.38, .3], c, { z, k: q1(t, a) });
     if (t > T.small && t < s.u[6].s) cap(t < T.ones ? 'start small' : '3 coins: 1p to 4p', 'g', t < T.ones ? T.small : T.ones);
