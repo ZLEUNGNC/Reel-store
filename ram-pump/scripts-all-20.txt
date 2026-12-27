@@ -1,0 +1,282 @@
+# 901 | only-knows-about-ram-pumps | Jane Street | HE ONLY KNOWS\nABOUT RAM PUMPS
+voices n=rp int=liz you=jack
+n: Your Jane Street interview's in ten minutes. No plan. No notes. No *electricity*.
+n: So what's he going to talk about? *Ram pumps*.
+int: Tell me about *yourself*.
+you: I push water uphill. With no *electricity*.
+int: A time you worked in a *team*?
+you: There's two valves. When one opens, the other one *shuts*.
+int: What's your biggest *weakness*?
+you: I waste {nine|9} litres for every {one|1} I *lift*.
+int: And how do you handle *pressure*?
+you: Pressure's how it *works*.
+int: Where do you see yourself in {five|5} *years*?
+you: Same stream. Still going *clack*.
+int: Any questions for *us*?
+you: Have you got a *stream*?
+n: Practise your interview answers on simplytk.com, so you've got more than *one*. Comment *SimplyTK* below for the link.
+
+# 902 | built-his-own-ram | Bloomberg | HE BUILT HIS\nOWN RAM
+voices n=roblox int=mark ed=sam two=liznan
+n: No motor. No fuel. No electricity. His CV says he built a RAM *pump*. And nobody at Bloomberg's read the last *word*.
+int: You built your own *RAM*?
+ed: Last summer. In a *field*.
+int: With these *prices*? What did it cost?
+ed: Forty quid. It's mostly *pipe*.
+int: Forty *quid*? How many *gigs*?
+ed: About {four|4} litres a *minute*.
+int: And what do you *use* it for?
+ed: It's in a *stream*.
+int: He's *streaming* on it.
+two: Does it ever *crash*?
+ed: Sixty times a minute. That's how you know it's *working*.
+n: He starts on Monday. They've given him the *server room*.
+n: He got lucky. Practise real interview questions on simplytk.com. Comment *SimplyTK* below for the link.
+
+# 903 | nine-litres-fall | Goldman Sachs | NINE LITRES FALL.\nONE CLIMBS.
+voices n=rp boss=grandpa dan=jack
+n: Goldman Sachs is on the {thirty-first|31st} floor. No motor. No fuel. No electricity. So how do you get the water *up there*?
+n: He's brought a *ram pump*.
+boss: What does it *do*?
+dan: Pushes water *uphill*.
+boss: Where's the *plug*?
+dan: There isn't *one*.
+boss: So what's it *run* on?
+dan: The *water*.
+boss: The water's pushing... the *water*.
+dan: Nine litres fall down. And that pushes {one|1} litre up to the *top*.
+boss: So nine of them do all the *work*. And one goes to the *top*.
+dan: *Yeah*.
+boss: That's this *building*.
+n: He starts on *Monday*.
+n: Over fifteen thousand students practise for interviews on simplytk.com. Comment *SimplyTK* below for the link.
+
+# 904 | pump-and-dump | Optiver | IS IT A PUMP\nAND DUMP?
+voices n=funny com=liznan kai=sam
+n: No motor. No fuel. No electricity. And Optiver's compliance team thinks it's a *scam*.
+com: Is this a *pump*?
+kai: Yeah. A really *good* one.
+com: And what does it do *after* it pumps?
+kai: It dumps {nine|9} *litres*.
+com: He's *admitted* it.
+com: Who else is *in* on this?
+kai: My *grandad*.
+com: How long's it been *going*?
+kai: Day and *night*. Since {nineteen sixty-one|1961}.
+com: And is it *liquid*?
+kai: It's *water*.
+n: It took them three weeks to find out it was a *pump*.
+n: Know your terms before your interview. Practise on simplytk.com. Comment *SimplyTK* below for the link.
+
+# 905 | natty-ram-pump | Citadel | NATTY OR NOT?
+voices n=roblox bro=cock pt=mark
+n: No motor. No fuel. No *rest days*. There's a ram pump in the *gym*. And the guy in the Citadel vest is *worried*.
+bro: What's he *on*?
+pt: *Water*.
+bro: Just *water*?
+pt: Just *water*.
+bro: How many *reps*?
+pt: Sixty a *minute*.
+bro: Since *when*?
+pt: *Tuesday*.
+bro: Does he ever take a *rest day*?
+pt: He hasn't got an *off* switch.
+bro: So is he *natty*?
+pt: He's not even *plugged in*.
+n: Consistency beats motivation. Do one question a day on simplytk.com. Comment *SimplyTK* below for the link.
+
+# 906 | grandads-pump | McKinsey | MCKINSEY VS GRANDAD
+voices n=rp con=priya gr=grandpa
+n: Grandad's had the same ram pump since {nineteen sixty-one|1961}. McKinsey came to *fix* it.
+con: Who manages *this*?
+gr: *Nobody*.
+con: What's the energy *spend*?
+gr: There isn't *one*.
+con: And the *headcount*?
+gr: It's a *pump*.
+n: Six weeks. Four consultants. Ninety *slides*.
+con: Our recommendation is, do *nothing*.
+gr: I was *doing* nothing.
+con: Yes. But now it's a *strategy*.
+n: Practise case questions on simplytk.com. Comment *SimplyTK* below for the link.
+
+# 907 | flatmate-found-ram-pumps | JPMorgan | MY FLATMATE FOUND\nRAM PUMPS
+voices n=sam me=sam fl=jack nan=liznan
+n: Monday. My flatmate watches one video about *ram pumps*.
+n: Tuesday. He's stood in a river, in his JPMorgan *fleece*.
+me: Haven't you got *work*?
+fl: This *is* work.
+n: Wednesday. There's no *bath*.
+me: Where's the *bath*?
+fl: It's *upstream* now.
+n: Thursday. There's water in the *attic*.
+me: Why's there water in the *attic*?
+fl: No *electricity*.
+me: That's not *why*.
+n: Friday. The whole street's got free water. And nobody's *slept*.
+nan: Can you turn it *off*?
+fl: It hasn't *got* an off.
+n: Get obsessed with something useful. simplytk.com. Comment *SimplyTK* below for the link.
+
+# 908 | power-cut-on-the-floor | Optiver | THE ONLY THING\nSTILL RUNNING
+voices n=funny a=mark b=priya
+n: The power's gone at Optiver. Four hundred screens. *Dead*.
+a: What's that *noise*?
+b: That's the ram *pump*.
+a: Why have we *got* a ram pump?
+b: Nobody *knows*.
+n: So that's what they're trading on. One clack means *buy*.
+a: And what's *sell*?
+b: Also one *clack*.
+n: Best day they've ever *had*.
+n: You can't rely on that. Practise on simplytk.com. Comment *SimplyTK* below for the link.
+
+# 909 | ram-pump-first-date | Bain | HE BROUGHT IT UP\nON A DATE
+voices n=liz he=jack she=priya
+n: It's going really well. Then he says it.
+he: Do you know how a *ram pump* works?
+n: She puts down her *fork*.
+she: *Water hammer*.
+he: ...What did you *say*?
+she: The valve slams shut. The pressure's got to go *somewhere*.
+he: So it goes *up*.
+she: So it goes *up*.
+n: They got married in a *stream*.
+n: Know your stuff before it comes up. simplytk.com. Comment *SimplyTK* below for the link.
+
+# 910 | pitch-me-a-stock-ram-pump | Morgan Stanley | "PITCH ME A STOCK"
+voices n=rp int=liz you=sam
+int: Pitch me a *stock*.
+you: Ram *pumps*.
+int: What's the *growth* story?
+you: It goes *uphill*.
+int: Running *costs*?
+you: *None*.
+int: What's the *catch*?
+you: It loses ninety *percent*.
+int: ...So it's like my *portfolio*.
+you: Yours needs *electricity*.
+n: Practise your stock pitch on simplytk.com. Comment *SimplyTK* below for the link.
+
+# 911 | witchcraft | Deloitte | 1412. THE KING\nWANTS A WORD
+voices n=rp king=grandpa you=jack
+n: You've gone back to fourteen twelve. You've got a Deloitte lanyard, and a *ram pump*.
+king: What *moves* it?
+you: The *water*.
+king: And what moves the *water*?
+you: The... *water*.
+king: *Witch*.
+you: It's got two *valves*!
+king: Two *witches*.
+n: They tried to burn him. It kept putting the *fire* out.
+n: Learn to explain things simply on simplytk.com. Comment *SimplyTK* below for the link.
+
+# 912 | nan-had-one | Barclays | HE EXPLAINED IT\nTO HIS NAN
+voices n=roblox boy=sam nan=liznan
+boy: So the water falls, and the valve shuts, and it goes *up*. With no *electricity*!
+nan: We had one of *them*.
+boy: You had a *ram pump*?
+nan: We had *three*.
+boy: What did you *use* them for?
+nan: *Water*, love.
+n: He's been in his room since *Sunday*.
+nan: He works at *Barclays*, you know.
+n: There's always someone who knows more. Catch up on simplytk.com. Comment *SimplyTK* below for the link.
+
+# 913 | investors-ram-pump | KKR | "I KEEP TEN PERCENT"
+voices n=funny a=liznan b=grandpa ed=jack
+ed: I'm asking for fifty thousand *pounds*.
+b: For how much of the *company*?
+ed: Oh, there's no *company*. It's a *pump*.
+a: What do you *keep*?
+ed: About ten *percent*.
+b: Of the *profit*?
+ed: Of the *water*.
+a: And the other *ninety*?
+ed: That goes in the *river*.
+b: ...I'm *in*.
+n: Do the maths first. simplytk.com. Comment *SimplyTK* below for the link.
+
+# 914 | out-of-office-pump | UBS | OUT OF OFFICE
+voices n=rp a=mark b=priya
+a: Where's *Ben*?
+b: He's with the *pump*.
+a: He's been with the pump since *Thursday*.
+b: He says it's nearly at the *top*.
+a: The top of *what*?
+b: He won't *say*.
+n: Meanwhile, on the roof of UBS, there's a *duck pond*.
+n: Find something worth staying late for. simplytk.com. Comment *SimplyTK* below for the link.
+
+# 915 | four-billion-data-centre | Google | $4 BILLION VS\nA BIT OF PIPE
+voices n=roblox eng=liz gr=grandpa
+n: Google's new data centre cost four *billion*. It's next door to *Grandad*.
+eng: We use enough power for a whole *city*.
+gr: What *for*?
+eng: To move *water*. It keeps the computers *cool*.
+gr: Mine moves *water*.
+eng: What does yours run *on*?
+gr: *Tuesday* to *Tuesday*.
+n: They've asked to *borrow* it.
+n: Simple answers win interviews. Practise on simplytk.com. Comment *SimplyTK* below for the link.
+
+# 916 | new-year-same-pump | EY | NEW YEAR.\nSAME PUMP.
+voices n=rp a=jack b=priya
+n: First of January. Everyone at EY's got a *resolution*.
+a: I'm getting up at {five|5} *a.m.*
+b: The pump's already *up*.
+a: I'm not missing a single *day*.
+b: The pump's never missed a *second*.
+a: Where does it get the *motivation*?
+b: It hasn't got *motivation*. It's got a *stream*.
+n: By the ninth, there's only one of them still *going*.
+n: Small and often. simplytk.com. Comment *SimplyTK* below for the link.
+
+# 917 | poker-with-a-ram-pump | SIG | IT NEVER BLINKS
+voices n=funny a=cock b=liznan
+n: SIG does interviews with *poker*. Somebody's dealt in the *ram pump*.
+a: I raise *twenty*.
+n: *Clack*.
+a: What does *that* mean?
+b: It means *clack*.
+a: It's *bluffing*.
+n: *Clack*.
+a: I *fold*.
+n: It had a two and a *seven*.
+n: Learn when to fold on simplytk.com. Comment *SimplyTK* below for the link.
+
+# 918 | group-project-pump | BCG | THE GROUP PROJECT
+voices n=roblox a=priya b=jack c=sam
+n: Ten people in the group. Nine of them just *fall down a pipe*.
+a: So who's doing the *presentation*?
+b: Not *me*. I'm going in the *river*.
+c: We're *all* going in the river.
+n: And one of them ends up at the *top*.
+a: How did *you* get up there?
+b: I don't *know*. I was *pushed*.
+n: And that's how you get into *BCG*.
+n: Or practise on simplytk.com. Comment *SimplyTK* below for the link.
+
+# 919 | secret-santa-ram-pump | KPMG | TEN POUND LIMIT
+voices n=liz a=liznan b=mark
+n: Secret Santa at KPMG. There's a ten pound *limit*.
+a: Ooh. It's *heavy*.
+b: Don't *shake* it.
+a: Is it a *candle*?
+b: It's a *ram pump*.
+a: Who's it *from*?
+b: It's meant to be a *secret*.
+n: *Clack*. *Clack*. He's got one in his *bag*.
+n: Get them something useful. simplytk.com. Comment *SimplyTK* below for the link.
+
+# 920 | landlord-inspection | Two Sigma | THE INSPECTION
+voices n=funny ll=cock you=sam
+ll: Why's your electric bill *nothing*?
+you: I don't *use* any.
+ll: You've got a *hot tub*. On the *roof*.
+you: *Yeah*.
+ll: How does the water get *up* there?
+you: Do you want the *short* answer?
+ll: *Please*.
+n: That was four *hours* ago. He's moved *in*.
+n: Learn the short answer. simplytk.com. Comment *SimplyTK* below for the link.
