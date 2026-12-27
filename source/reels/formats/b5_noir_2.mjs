@@ -183,7 +183,7 @@ F.QQ159 = lesson({
 const WIN = 1, RING = N(10, i => { const a = -PI / 2 + (i - 1) * TAU / 10; return [4.3 * cos(a), -3.3 * sin(a)]; }), ROW = N(10, i => [(i - 4.5) * 1.08, 0]);
 const OTH = [0, 2, 3, 4, 5, 6, 7, 8, 9], AROUND = N(10, i => { if (i === WIN) return [0, 0]; const a = PI / 2 + PI / 9 + OTH.indexOf(i) * TAU / 9; return [4.4 * cos(a), 3.7 * sin(a)]; });
 // every game of the knockout: the two who meet, who goes on, how high it is drawn
-const GAMES = [[0, 1, 1, 1], [2, 3, 3, 1], [5, 6, 6, 1], [7, 8, 8, 1], [3, 4, 4, 2], [8, 9, 9, 2], [1, 4, 1, 3], [6, 9, 6, 3], [1, 6, 1, 4]], LV = l => 1.55 + l * .92;
+const GAMES = [[0, 1, 1, 1], [2, 3, 3, 1], [5, 6, 6, 1], [7, 8, 8, 1], [3, 4, 4, 2], [8, 9, 9, 2], [1, 4, 1, 3], [6, 9, 6, 3], [1, 6, 1, 4]], LV = l => 1.45 + l * .85;
 const person = (c, i) => { const hat = i % 3 === 0 ? C(0, .18, .42, '#d9d7cf', 0, 1.62, 0, 16) : i % 3 === 1 ? S(.27, c, 0, 1.46, -.06, 2) : null; return G(C(.2, .4, 1.05, c, 0, 0, 0, 20), S(.22, c, 0, 1.02, 0, 2).sc(1.5, .8, 1), S(.27, c, 0, 1.4, 0, 2), hat); };
 F.QQ185 = lesson({
   skin: SK.noir, n: 13, ask: 4, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'funk*.55', cy: [800, 920, 650], y0: 992, rowZ: 45, rowH: 62,
@@ -201,7 +201,7 @@ F.QQ185 = lesson({
     const GT = s.GT = N(9, i => lerp(w(7, 'After', -.2), w(7, '9', .1), i / 8));
     s.sfx.push(...GT.map(t => ({ n: 'click', t, g: .35 })), { n: 'ding', t: T_.crown, g: .4 }, { n: 'swoop', t: T_.row, g: .4 }, { n: 'swoop', t: T_.round, g: .4 }, { n: 'wrong', t: w(6, 'first#2', .2), g: .25 }, { n: 'wrong', t: w(6, 'second', .2), g: .25 });
     const k0 = intro(s, plate('G-RESEARCH', "Who's the famous one? #185", 4.4, 2.7, { ...SIGN, fz: .068 }), 0, 3, 14);
-    const ring = (when, d, h = 17) => front(when, 0, .7, h, d, 36), row = (when, d) => front(when, 0, 2.95, 17.6, d, 5);
+    const ring = (when, d, h = 17) => front(when, 0, .7, h, d, 36), row = (when, d) => front(when, 0, 2.35, 17.6, d, 5);
     view(s, [k0, ring({ t: .95 }, 1.5), ring(4, 1, 18), row({ t: T_.row }, 1.0), front({ t: T_.round }, 0, .6, 18.6, 1.0, 50)], .12);
     const pos = s.where = (i, t) => { const a = eio((t - T_.row) / .9), b = eio((t - T_.round) / .9); return [0, 1].map(j => lerp(lerp(RING[i][j], ROW[i][j], a), AROUND[i][j], b)); };
     const ph = G(R(.17, .32, .03, '#1c1c1c', 0, -.16, 0, .02), Q(.14, .26, '#e8e6de!', 0, 0, .018)); s.prop('ph', ph, [0, .06, .08, 0, 0, 0, 1.2]);
