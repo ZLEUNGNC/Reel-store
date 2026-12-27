@@ -16,10 +16,10 @@ const little = (dark, woman) => { const c = dark ? BK : CM, d = dark ? CM : BK; 
 const groomFig = () => G(little(true, false), ...[-1, 1].flatMap(q => N(5, j => { const a = .25 + j * .27; return poly([[0, 0], [.035, .05], [0, .11], [-.035, .05]], .03, CM, q * .16 * cos(a), .43 + .16 * sin(a), .14).rz(q > 0 ? -1 + a : 1 - a); })));
 const brideFig = () => G(little(false, true), T(.13, .018, BK, 0, .52, .08, 24), poly([[-.1, .58], [-.3, .02], [-.18, .02], [-.05, .56]], .04, CM, 0, 0, -.1));
 F.QQ200 = lesson({
-  skin, n: 13, ask: 4, feats: ['Quant puzzles', 'Brainteasers', 'Interview questions'], mood: 'day', look: LOOK, post: vase(clay), music: 'waltz*.45', cy: [830, 960, 625], y0: 990, rowH: 62,
+  skin, n: 13, ask: 4, feats: ['Quant puzzles', 'Brainteasers', 'Interview questions'], mood: 'day', look: LOOK, post: vase(clay), music: 'waltz*.45', cy: [830, 960, 645], y0: 990, rowH: 62, gaps: [[12, .9]],
   facts: [['2@60', '', '60 guests', 'r'], ['3@counts', '', 'count who you know', 's']],
   work: [['6@60', 'knows 0 to 59: {r|60} numbers'], ['7@know', '59 knows all, ', '8@zero', 'so {r|no 0}'], ['10@leaves', '{r|59} numbers, {r|60} guests']], answer: ['11@yes', 'yes, 2 always match'],
-  cast: { g: ['s2 h:curly/black t:robe/white l:white f:brown beard:black nomark', 0, 0, 0, { to: 'cam', arm: 'hold', nolook: 1 }] }, acts: { 12: 'g:worry+point', 13: 'g:smile+hold' },
+  cast: { g: ['s2 h:curly/black t:robe/white l:white f:brown beard:black nomark', 0, 0, 0, { to: 'cam', arm: 'hold', nolook: 1 }] }, acts: { 12: 'g:worry+present', 13: 'g:smile+hold' },
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o; s.add(B(40, 30, .2, WALL, 0, -14, -1.5));
     for (const q of [-1, 1]) s.add(column(q * 5.9, -.5, -6, 10.5));
@@ -27,11 +27,11 @@ F.QQ200 = lesson({
     const ledges = G(...N(6, r => B(10.6, .05, .4, BK, 0, (2.5 - r) * 1.12 - .06, -.1))); s.add(ledges);
     const groom = groomFig(), bride = brideFig(); s.add(groom, bride);
     const garland = G(...N(25, i => { const x = -3 + i * .25; return S(.09, i % 2 ? BK : CM, x, 5.6 - .5 * sin(PI * i / 24), -.2, 1); })); s.add(garland);
-    const J = s.my = { in: w(2, '60'), some: w(2, 'Some'), count: w(3, 'counts'), how: w(3, 'how'), two: w(4, '2'), no: w(6, 'nobody'), all: w(6, '59'), diff: w(6, '60'), could: w(6, 'everybody'), l7: w(7, '59'), every: w(7, 'everyone'), l8: w(8, 'everybody'), z: w(8, 'zero'), big: w(9) - .15, b59: w(9, '59'), same: w(9, 'same'), back: w(10) - .1, sixty: w(10, '60'), m2: w(11, '2'), match: w(11, 'match') };
+    const J = s.my = { in: w(2, '60'), some: w(2, 'Some'), count: w(3, 'counts'), how: w(3, 'how'), two: w(4, '2'), no: w(6, 'nobody'), all: w(6, '59'), diff: w(6, '60'), could: w(6, 'everybody'), l7: w(7, '59'), every: w(7, 'everyone'), l8: w(8, 'everybody'), z: w(8, 'zero'), big: w(9) - .15, b59: w(9, '59'), same: w(9, 'same'), back: w(10) - .1, sixty: w(10, '60'), m2: w(11, 'yes'), match: w(11, '2') };
     s.my.pair = t => eio((t - J.big) / .45) * (1 - eio((t - J.back) / .45));
     s.sfx.push(...N(8, i => ({ n: 'pop', t: J.in + i * .09, g: .2 })), { n: 'slide', t: J.count, g: .4 }, { n: 'swoop', t: J.diff, g: .5 }, { n: 'swish', t: J.every, g: .5 }, { n: 'wrong', t: J.z + .2, g: .35 }, { n: 'thud', t: J.same, g: .5 }, { n: 'ding', t: J.match, g: .5 });
     const cup = G(C(.14, .07, .17, BK, 0, 0, 0, 20), C(.02, .02, .09, BK, 0, -.09, 0, 8)).at(0, .72, .5); s.P.g.root.add(cup);
-    const him = guest(s, 'g', { x: 330, y: 570, h: 225, keep: 1, from: 'left' }); const g0 = s.gst;
+    const him = guest(s, 'g', { x: 330, y: 570, h: 225, keep: 1, from: 'left', early: .15 }); const g0 = s.gst;
     open(s, 'ACCENTURE', 'Sixty wedding guests #200', [[{ t: .95 }, { at: [0, 0, 0], h: 19.2 }, 1.75]]);
     return t => { him(t); const q = J.pair(t), end = t >= g0;
       men.forEach((m, i) => { const ex = i === 0 || i === 59, wave = .14 * sin(PI * cl((t - J.in - (i % 10) * .06 - Math.floor(i / 10) * .05) / .35)); let x = GX(i), y = GY(i) + wave, z = 0, sc = 1; if (ex) { x = lerp(x, i ? 2.3 : -2.3, q); y = lerp(y, -1.0, q); z = q * .5; sc = lerp(1, 4, q); } else sc = 1 - q; if (i === 59) sc *= 1 + .35 * cl((t - J.l7) / .25) * (1 - cl((t - J.l8) / .3)); m.position.set(x, y, z); m.scale.setScalar(end ? .001 : Math.max(.001, sc)); });
@@ -44,20 +44,21 @@ F.QQ200 = lesson({
     const { g, t, s } = k, J = s.my, P = k.P;
     if (t >= s.gst) { k.tag('the groom', [2.3, -3.0, .5], 'r', { k: cl((t - s.gst - .4) / .3), z: 58 }); return; }
     const q = J.pair(t), at = i => P([GX(i), GY(i) + .3, .1]);
-    const line = (i, j, a, w = 6) => { const p = at(i), r = at(j); k.seg(p[0], p[1], lerp(p[0], r[0], a), lerp(p[1], r[1], a), 'r', w, { casing: null }); };
+    const line = (i, j, a, w = 6, casing = skin.casing) => { if (a <= 0) return; const p = at(i), r = at(j); k.seg(p[0], p[1], lerp(p[0], r[0], a), lerp(p[1], r[1], a), 'r', w, { casing }); };
     // some know each other
-    if (t > J.some && t < J.count) [[2, 3], [11, 22], [14, 5], [26, 27], [33, 44], [38, 29], [50, 41], [47, 57], [18, 9]].forEach(([a, b], n) => line(a, b, cl((t - J.some - n * .09) / .25), 8));
+    if (t > J.some && t < J.count) [[2, 3], [11, 22], [14, 5], [26, 27], [33, 44], [38, 29], [50, 41], [47, 57], [18, 9]].forEach(([a, b], n) => line(a, b, cl((t - J.some - n * .09) / .25), 10));
     // one guest counts
     const C0 = 24, KNOWS = [13, 15, 26, 33, 31];
-    if (t > J.count && t < J.two) KNOWS.forEach((j, n) => line(C0, j, cl((t - J.how - n * .22) / .2), 8));
+    if (t > J.count && t < J.two) KNOWS.forEach((j, n) => line(C0, j, cl((t - J.how - n * .22) / .2), 10));
     // everybody knows 59
-    if (t > J.every && t < J.big) { const a = 1 - cl((t - J.l8 - .8) / .5) * .75; g.save(); g.globalAlpha *= a * .85; for (let i = 0; i < 59; i++) line(59, i, cl((t - J.every - (58 - i) * .008) / .3), 3); g.restore(); }
+    if (t > J.every && t < J.big) { const a = 1 - cl((t - J.l8 - .8) / .5) * .5; g.save(); g.globalAlpha *= a; for (let i = 0; i < 59; i++) line(59, i, cl((t - J.every - (58 - i) * .008) / .3), 4, null); g.restore(); }
     if (q < .6 && t > J.count) {
       for (let i = 0; i < 60; i++) {
         const c = P([GX(i), GY(i) - .28, .1]); let str = '?', hot = false, a = cl((t - J.count - i * .006) / .2) * (1 - q / .6);
         if (i === C0 && t > J.how && t < J.two) str = String(KNOWS.filter((_, n) => t > J.how + n * .22 + .15).length);
         const given = i === 0 ? J.no : i === 59 ? J.all : J.diff + i * .012; if (t > given) str = String(i);
         if (i === 0 && t > J.no && t < J.diff) hot = true; if (i === 59 && ((t > J.all && t < J.diff) || (t > J.l7 && t < J.l8))) hot = true;
+        if (i === C0 && t > J.how && t < J.two) hot = true;
         if (t > J.two && t < J.no - .4 && (i === 22 || i === 37)) hot = true;
         if (t > J.back) { if (i === 0) { str = t > J.m2 ? '15' : '?'; hot = true; } if (i === 15 && t > J.m2) hot = true; }
         const bump = t > J.could && t < J.could + 1.8 ? 5 * sin(PI * cl((t - J.could - i * .016) / .3)) : t > J.l8 && t < J.l8 + 1.5 ? 6 * sin(PI * cl((t - J.l8 - i * .012) / .3)) : 0;
@@ -66,6 +67,7 @@ F.QQ200 = lesson({
         word(g, str, c, 44, hot ? CR : BK, a);
       }
       // nobody can have zero
+      if (t > J.l8 && t < J.big) k.tag('everyone knows 1 or more', [0, 0, .3], 'r', { k: cl((t - J.l8 - .2) / .3), z: 56 });
       if (t > J.z && t < J.big) { const c = P([GX(0), GY(0) - .28, .1]); k.cross(c[0], c[1], 40, BK, cl((t - J.z) / .3), 12); }
     }
     if (t > J.two && t < J.no - .4) { for (const i of [22, 37]) { const c = P([GX(i), GY(i) + .05, .1]); ring(k, c[0], c[1], 62, 72, cl((t - J.two) / .3), 9); } k.tag('same?', [540, P([0, 0, .2])[1]], 'r', { k: cl((t - J.two - .2) / .3), z: 70 }); }
@@ -148,10 +150,10 @@ const water = (cap, amt, [cx, cy, th]) => { const p = inner(cap).map(([x, y]) =>
 const jugs = (J, t) => { const amt = [0, 0], pose = HOME.map(([x, cap]) => [x, FLOOR + cap * LH / 2, 0]), flow = []; let steps = 0;
   for (const e of J.ev) { if (t < e.t) break; const u = cl((t - e.t) / e.d), m = eio(cl(u / .3)) * (1 - eio(cl((u - .75) / .25))), f = cl((u - .28) / .47); if (e.count && u > .6) steps++;
     const was = [...amt]; if (e.k === 'fa') amt[0] = lerp(was[0], 11, f); else if (e.k === 'fb') amt[1] = lerp(was[1], 12, f); else if (e.k === 'da') amt[0] = lerp(was[0], 0, f); else if (e.k === 'db') amt[1] = lerp(was[1], 0, f); else { const v = Math.min(was[0], 12 - was[1]); amt[0] = was[0] - v * f; amt[1] = was[1] + v * f; }
-    if (u < 1) { const i = e.k === 'fb' || e.k === 'db' ? 1 : 0; const to = e.k === 'ab' ? [HOME[1][0] - 2.0, 2.3, -1.5] : e.k === 'da' ? [-2.9, 1.0, 1.9] : e.k === 'db' ? [2.3, 1.3, -1.9] : null; if (to) pose[i] = pose[i].map((v, n) => lerp(v, to[n], m)); if (f > 0 && f < 1) flow.push(e.k); } }
+    if (u < 1) { const i = e.k === 'fb' || e.k === 'db' ? 1 : 0; const to = e.k === 'ab' ? [HOME[1][0] - 2.0, 2.05, -1.5] : e.k === 'da' ? [-2.9, 1.0, 1.9] : e.k === 'db' ? [2.3, 1.3, -1.9] : null; if (to) pose[i] = pose[i].map((v, n) => lerp(v, to[n], m)); if (f > 0 && f < 1) flow.push(e.k); } }
   return { amt, pose, flow, steps }; };
 F.QQ402 = lesson({
-  skin, n: 14, ask: 4, feats: ['Quant puzzles', 'Logic games', 'Brainteasers'], mood: 'day', look: LOOK, post: vase(clay), music: 'quirky*.45', cy: [830, 960, 632], y0: 990, rowH: 62,
+  skin, n: 14, ask: 4, feats: ['Quant puzzles', 'Logic games', 'Brainteasers'], mood: 'day', look: LOOK, post: vase(clay), music: 'quirky*.45', cy: [830, 960, 662], y0: 990, rowH: 62,
   facts: [['2@11', '', '11 L jug', 'r'], ['2@12', '', '12 L jug', 'r'], ['3@step', '', 'each move: 1 step', 's']],
   work: [['7@4', 'first 4 steps: {r|10} L'], ['8@9', 'next 4 steps: {r|9} L'], ['10@8', 'again: {r|8} L, ', '10@7', 'again: {r|7} L'], ['11@4', '4 lots of 4 steps']], answer: ['12@16', '16 steps'],
   cast: { v: ['s2 h:bun/black t:robe/white l:white f:brown lash nomark', 0, 0, 0, { to: 'cam', arm: 'hold', nolook: 1 }] }, acts: { 13: 'v:sus+shrug', 14: 'v:happy+hold' },
@@ -191,7 +193,7 @@ F.QQ402 = lesson({
     if (t > J.room && t < s.u[6].s + .5) { k.dim([HOME[1][0] + JW - .25, FLOOR + 11 * LH, .3], [HOME[1][0] + JW - .25, FLOOR + 12 * LH, .3], '', 'r', { k: cl((t - J.room) / .3) }); k.tag('room for {r|1}', [HOME[1][0], FLOOR + 12 * LH + .65, .3], 'w', { k: cl((t - J.room) / .3), z: 52 }); }
     // the step counter and what's left every four steps
     if (t > s.u[5].s && t < J.lots) k.tag(`step {r|${q.steps}}`, [3.3, 2.75, .3], 'w', { z: 56 });
-    [['10', J.ten], ['9', J.nine], ['8', J.eight], ['7', J.sev]].forEach(([str, a], i) => { const x = -3.6 + i * 2.4, y = -3.2; if (t < a) return; const four_ = t > J.lots + i * .18; k.tag(four_ ? `${str} L · {r|4}` : `${str} L left`, [x, y, .3], i === 3 ? 'r' : 'w', { k: cl((t - a) / .3), z: 46 });
+    [['10', J.ten], ['9', J.nine], ['8', J.eight], ['7', J.sev]].forEach(([str, a], i) => { const x = -3.6 + i * 2.4, y = -3.05; if (t < a) return; const four_ = t > J.lots + i * .18; k.tag(four_ ? '{r|4} steps' : `${str} L left`, [x, y, .3], i === 3 ? 'r' : 'w', { k: cl((t - a) / .3), z: 46 });
       if (i === 1 && t > J.lose && t < J.eight) k.tag('{r|1} less every 4 steps', [.1, 2.0, .3], 'w', { k: cl((t - J.lose) / .3), z: 50 }); });
     if (t > J.lots) k.tag('4 × 4 = {r|16}', [.1, 2.3, .3], 'w', { k: cl((t - J.lots - .5) / .3), z: 80 });
   },
