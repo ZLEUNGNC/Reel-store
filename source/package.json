@@ -12,6 +12,7 @@
   "dependencies": {
     "@napi-rs/canvas": "^1.2.1",
     "koffi": "^3.5.1",
-    "three": "^0.188.0"
+    "three": "^0.188.0",
+    "webgpu": "^0.6.2"
   }
 }

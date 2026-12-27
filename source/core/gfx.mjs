@@ -16,7 +16,8 @@ function wasm() {
   const E = new WebAssembly.Instance(mod, I).exports; if (E._initialize) E._initialize(); let out = 0, W_ = 0, H_ = 0; const put = a => { if (!a) return 0; const n = a.byteLength, p = E.rast_alloc(n); new Uint8Array(E.memory.buffer).set(new Uint8Array(a.buffer, a.byteOffset, n), p); return p; }; const free = p => p && E.rast_free(p);
   return { kind: 'wasm', init: (w, h, s) => { W_ = w; H_ = h; if (out) free(out); const r = E.rast_init(w, h, s); out = E.rast_alloc(w * h * 4 + 256); return r; }, geom: (p, n, u, c, nt) => { const q = [p, n, u, c].map(put); const r = E.rast_geom(q[0], q[1], q[2], q[3], nt); q.forEach(free); return r; }, tex: (d, w, h, id) => { const q = put(d); const r = E.rast_tex(q, w, h, id); free(q); return r; }, frame: (fr, dr, n, o) => { const a = put(fr), b = put(dr.subarray(0, Math.max(26, n * 26))); E.rast_frame(a, b, n, out); free(a); free(b); new Uint8Array(o.buffer, o.byteOffset, W_ * H_ * 4).set(new Uint8Array(E.memory.buffer, out, W_ * H_ * 4)); }, reset: (g, t) => E.rast_reset(g, t), ntri: () => E.rast_ntri() };
 }
-let F; if (process.env.RAST === 'wasm') F = wasm(); else if (process.env.RAST === 'native') F = native(); else { try { F = native(); } catch (e) { F = wasm(); } }
+let F; if (globalThis.REEL_GPU) F = globalThis.REEL_GPU;   // set by gpu/draw.mjs: the same renderer on a graphics card
+else if (process.env.RAST === 'wasm') F = wasm(); else if (process.env.RAST === 'native') F = native(); else { try { F = native(); } catch (e) { F = wasm(); } }
 export const backend = F.kind;
 export const FL = { CAST: 1, RECV: 2, UNLIT: 4, DS: 8, BLEND: 16, ADD: 32, CUT: 64, NOFOG: 128 };
 // Fingerprints. With KEY.on, KEY.last is a hash of everything the renderer uses for a frame, so two frames with the same hash look the same.

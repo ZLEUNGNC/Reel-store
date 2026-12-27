@@ -21,7 +21,14 @@ def missing(i): return sum(not any(os.path.exists(p) for p in (f'voices/fish/{f}
 BUSY = threading.BoundedSemaphore(W); PIECE = [60.0]; LIMIT = 95e6
 def run(cmd, **k):   # never more than W programs at once, however many reels are open
     with BUSY: return subprocess.run(cmd, check=True, capture_output=True, **k)
+GPU = threading.BoundedSemaphore(int(os.environ.get('GPUS') or 5)) if os.environ.get('GPU') else None   # GPU=1: the pictures are drawn and saved by the graphics card (gpu/draw.mjs), GPUS reels at a time
 def draw(i, out):    # the picture: drawn in pieces side by side, then joined
+    if GPU:
+        for n in range(2):   # if the card can't do it, try once more, then draw it the old way
+            try:
+                with GPU: r = json.loads(run(['node', 'gpu/draw.mjs', 'video', i, out]).stdout.decode().strip().splitlines()[-1])
+                return f"drew {r['frames']} pictures on the card in {r['s']:.0f}s ({r['fps']} a second), "
+            except (subprocess.CalledProcessError, ValueError, IndexError) as e: print('   ', i, 'the card could not draw it:', ((getattr(e, 'stderr', b'') or b'').decode(errors='replace').strip() or str(e))[-300:], flush=True)
     if os.environ.get('FRESH'): shutil.rmtree(f'build/shots/{i}', ignore_errors=True)   # once, before the pieces start, so they don't delete each other's work
     dur = json.load(open(f'build/timing/{i}.json'))['dur']; n = max(1, round(dur / PIECE[0])); parts = [f'build/tmp/{i}.p{k}.mp4' for k in range(1, n + 1)]
     with ThreadPoolExecutor(n) as ex: R_ = list(ex.map(lambda k: json.loads(run(['node', 'core/render.mjs', 'video', i, parts[k - 1], f'{k}/{n}']).stdout.decode().strip().splitlines()[-1]), range(1, n + 1)))
