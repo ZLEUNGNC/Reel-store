@@ -13,7 +13,7 @@ F.QQ210 = lesson({
   facts: [['2@9', 'planks', '9', 'g'], ['3@counting', 'number =', 'cracked in it + next door', 'b']],
   work: [['6@zero', 'a {g|0}: it and its neighbours are safe'], ['7@3', 'safe: {n|3 4 5}', '7@7', '{n| and 7 8 9}'], ['9@3', 'plank 3 says 1, so ', '9@2', '{r|2} is cracked'], ['10@5', 'plank 5 says 1, so ', '10@6', '{r|6} is cracked']],
   answer: ['11@2', 'cracked: planks 2 and 6'],
-  cast: { a: ['s2 h:crop/brown t:puffer/teal l:navy f:brown hat:beanie/orange nomark', -4.78, .9, 70, { to: 'none', arm: 'hold' }], b: ['s5 h:short/black t:puffer/orange l:char f:brown beard:black hat:cap/forest nomark', -5.35, 2.9, 25, { to: 'cam', arm: 'rest' }] },
+  cast: { a: ['s2 h:crop/brown t:puffer/teal l:navy f:brown hat:beanie/orange nomark', -4.62, 1.1, 70, { to: 'none', arm: 'hold' }], b: ['s5 h:short/black t:puffer/orange l:char f:brown beard:black hat:cap/forest nomark', -5.35, 2.9, 25, { to: 'cam', arm: 'rest' }] },
   acts: { 2: 'a:worry, b:neutral', 3: 'a:think+chin', 4: 'a:scared, b:think', 6: 'a:focus', 7: 'a:happy, b:smile', 9: 'a:worry', 10: 'a:sweat', 11: 'a:shock+headhold, b:shock', 12: 'a:flat, b:smug+present', 13: 'a:nerv, b:grin' },
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o;
