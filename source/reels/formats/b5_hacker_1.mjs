@@ -12,7 +12,7 @@ const D_ = 1.15, lx = j => (j - 1.5) * D_, ly = i => (1.5 - i) * D_, ALL = N(16,
 const inLine = p => ALL.filter(n => ri(n) === ri(p) || cj(n) === cj(p));
 const PA = 5, PB = 10, CH = 6;
 F.QQ325 = lesson({
-  ...base, skin: { ...SK.hacker, askZ: 92 }, n: 14, ask: 4, gaps: [[13, 1.6]], feats: ['brainteasers', 'logic_games', 'interview_questions'], music: 'heist*.5', cy: [800, 930, 640], y0: 990,
+  ...base, skin: { ...SK.hacker, askZ: 92 }, n: 14, ask: 4, feats: ['brainteasers', 'logic_games', 'interview_questions'], music: 'heist*.5', cy: [800, 930, 640], y0: 990,
   cast: { m: ['s2 h:crop/grey t:vest/white l:navy f:black hat:cap/slate beard:grey nomark', 0, 0, 0, { to: 'cam', arm: 'present', talk: 'present' }] }, acts: { 13: 'm:smug+present+look>cam', 14: 'm:happy+present+look>cam' },
   facts: [['2@16', 'lamps', '16, all on', 'g'], ['2@press', 'one press', 'flips row + column', 'b']],
   work: [['7@count', 'count one light’s flips'], ['8@odd', '{g|odd} flips: it ends off'], ['9@itself', '1 itself', '9@3', ' + 3 row', '9@3#2', ' + 3 column'], ['10@7', '= {g|7}, odd', '11@same', ', for all 16']], answer: ['12@press', 'press all 16 once'],
@@ -45,12 +45,12 @@ F.QQ325 = lesson({
     seq.forEach(q => { presses.push({ ...q, to: CH }); flip(CH, q.t + .1); });
     const others = ALL.filter(n => n !== CH), sm = others.map((n, i) => w(11, 'exactly') - .1 + i * .1); others.forEach((n, i) => set(n, sm[i], 1));
     // line 12: all on, every lamp pressed once, one after another
-    const t12 = U(12).s + .05; all(t12, 0, .01); const go = w(12, 'just') - .1, step = Math.min(.1, (U(13).s - 1.3 - go) / 16); ALL.forEach(p => { const t = go + p * step; presses.push({ p, t, bars: 1, fast: 1 }); inLine(p).forEach(n => flip(n, t + .03)); });
+    const t12 = U(12).s + .05; all(t12, 0, .01); const go = U(12).s + .08, step = Math.min(.1, (U(13).s - .5 - go) / 16); ALL.forEach(p => { const t = go + p * step; presses.push({ p, t, bars: 1, fast: 1 }); inLine(p).forEach(n => flip(n, t + .03)); });
     // line 13: somebody turns them back on, and there is the switch
-    all(U(13).s - .35, 0, .01); const off = w(13, 'switch') + .1; all(off, 1, 0);
-    const T_ = s.T_ = { seq, sm, pick, demo, presses, last, ev, go, step, off, end: go + 15 * step + .1 };
+    all(U(13).s + .05, 0, .01); const off = w(13, 'switch') + .1; all(off, 1, 0);
+    const T_ = s.T_ = { seq, sm, pick, demo, presses, last, ev, go, step, off, end: go + 15 * step + .06 };
     s.sfx.push(...presses.filter(q => !q.fast).map(q => ({ n: 'click', t: q.t, g: .5 })), ...ALL.filter(p => !(p % 2)).map(p => ({ n: 'tick', t: go + p * step, g: .4 })), ...demo.map(t => ({ n: 'click', t, g: .4 })), { n: 'ding', t: T_.end, g: .45 }, { n: 'thud', t: off, g: .8 });
-    const own = guest(s, 'm', { from: 'left', x: 400, y: 610, h: 250, yaw: .1 });
+    const own = guest(s, 'm', { from: 'left', x: 400, y: 610, h: 250, yaw: .1, early: .1 });
     const gb = swbox(.8); gb.position.set(.66, 1.06, .2); s.P.m.root.add(gb);
     const k0 = opening(s, 'BLOOMBERG', 'Rows and columns #325', 0, 0, 2.6, .86);
     orbit(s, [k0, [{ t: 1.05 }, { at: [0, 0, 0], az: -12, el: 5, h: 12, fov: 30 }, 1.4], ['4+-.4', { at: [0, 0, 0], az: -5, el: 3, h: 12.4, fov: 30 }, 1], ['6+-.8', { at: [0, 0, 0], az: 0, el: 0, h: 13.4, fov: 28 }, 1.1], [{ t: U(13).s - .7 }, { at: [0, 0, 0], az: 7, el: 3, h: 13.4, fov: 30 }, .8]], .15);
@@ -88,7 +88,7 @@ F.QQ325 = lesson({
 {
 const PY = p => (p - 100) * .042, mix3 = (a, b, k) => a.map((v, i) => lerp(v, b[i], k));
 F.QQ471 = lesson({
-  ...base, skin: { ...SK.hacker, askZ: 80 }, n: 13, ask: 5, gaps: [[9, .9]], feats: ['quant_puzzles', 'brainteasers', 'interview_questions'], music: 'lofi*.6', cy: [800, 930, 640], y0: 990,
+  ...base, skin: { ...SK.hacker, askZ: 80 }, n: 13, ask: 5, feats: ['quant_puzzles', 'brainteasers', 'interview_questions'], music: 'lofi*.6', cy: [800, 930, 640], y0: 990,
   cast: { c: ['s4 h:slick/black t:puffer/slate l:dark f:black hat:bowler/slate beard:dark nomark', 0, 0, 0, { to: 'cam', arm: 'shrug', talk: 'shrug' }] }, acts: { 12: 'c:smug+shrug+look>cam', 13: 'c:sus+shrug+look>cam' },
   facts: [['2@£100', 'share', '£100', 'w'], ['3@£10#2', 'buy ticket', '£10', 'g'], ['4@£7', 'sell ticket', '£7', 'b']],
   work: [['7@£107', 'share + sell ticket = {b|£107}'], ['8@97', 'sell the £10 ticket: {g|£97}'], ['9@£100', 'price up: they buy, {b|£100}'], ['9@£100#2', 'price down: you sell, {b|£100}']], answer: ['11@£3', '100 − 97 = £3 free'],
@@ -109,7 +109,7 @@ F.QQ471 = lesson({
     // paid against got back
     const stacks = G(B(5.8, .1, .8, '#8a8a8a', 0, -2.06, 0)); s.add(stacks); const slabs = [-1.35, 1.35].map(x => N(10, i => { const o = G(R(1.7, .21, .5, '#6a6a6a', 0, 0, 0, .04)); o.position.set(x, -1.95 + i * .24, 0); stacks.add(o); return o; })); const extra = G(R(1.7, .55, .55, '#ffb838!', 0, 0, 0, .06)); extra.position.set(1.35, .46, 0); stacks.add(extra);
     const T_ = s.T_ = { share: w(2, 'share') - .2, buy: w(3, 'lets') - .2, sell: w(4, 'lets') - .2, own: w(7, 'buy') - .1, own2: w(7, 'ticket') - .1, give: w(8, 'sell') - .1, pay: w(8, '£10') + .25,
-      B: U(9).s - .15, up: w(9, 'up') - .15, use: w(9, 'use') - .1, take: w(9, 'buy') - .1, back1: w(9, '£100') - .3, dn: w(9, 'down') - .3, use2: w(9, 'use#2') - .1, take2: w(9, 'sell') - .1, back2: w(9, '£100#2') - .3, any: U(10).s, C: U(11).s - .15, three: w(11, '£3') - .15 };
+      B: w(9, 'up') - .55, up: w(9, 'up') - .15, use: w(9, 'use') - .1, take: w(9, 'buy') - .1, back1: w(9, '£100') - .3, dn: w(9, 'down') - .3, use2: w(9, 'use#2') - .1, take2: w(9, 'sell') - .1, back2: w(9, '£100#2') - .3, any: U(10).s, C: U(11).s + .02, three: w(11, '£3') - .15 };
     T_.price = t => t < T_.up ? 100 : t < T_.dn ? lerp(100, 140, eio((t - T_.up) / .7)) : t < T_.any ? lerp(140, 60, eio((t - T_.dn) / .7)) : lerp(60, 100 + 40 * sin((t - T_.any) * 4.2 - PI / 2), eio((t - T_.any) / .4));
     s.sfx.push({ n: 'swish', t: T_.share, g: .4 }, { n: 'paper', t: T_.buy, g: .5 }, { n: 'paper', t: T_.sell, g: .5 }, { n: 'swoop', t: T_.own, g: .4 }, { n: 'swoop', t: T_.own2, g: .4 }, { n: 'swish', t: T_.give, g: .4 }, { n: 'coin', t: T_.pay, g: .5 }, { n: 'slideup', t: T_.up, g: .4 }, { n: 'coin', t: T_.back1 + .4, g: .5 }, { n: 'slidedown', t: T_.dn, g: .4 }, { n: 'coin', t: T_.back2 + .4, g: .5 }, { n: 'ding', t: T_.three + .1, g: .6 });
     const own = guest(s, 'c', { from: 'right', x: 560, y: 590, h: 235, yaw: -.1 });
@@ -122,23 +122,23 @@ F.QQ471 = lesson({
       bar.visible = rail.visible = mark.visible = Bs; stacks.visible = Cs;
       them.visible = (A && t > T_.give - .2) || Bs; them.position.set(A ? 1.75 : 2.35, A ? -.85 : -.15, -.1); them.scale.setScalar(A ? Math.max(.01, back(cl((t - T_.give + .2) / .3))) : .7);
       if (A) {
-        share.visible = true; share.scale.setScalar(1); blank.forEach((o, i) => { pop(o, (t - w(2, '2') - i * .2) / .3); o.visible = o.visible && t < (i ? T_.sell : T_.buy); o.position.set(i ? 1.65 : -1.65, -.75, 0); }); pop(buy, (t - T_.buy) / .4); pop(sell, (t - T_.sell) / .4);
+        share.visible = t > 1.25; share.scale.setScalar(1); blank.forEach((o, i) => { pop(o, (t - w(2, '2') - i * .2) / .3); o.visible = o.visible && t < (i ? T_.sell : T_.buy); o.position.set(i ? 1.65 : -1.65, -.75, 0); }); pop(buy, (t - T_.buy) / .4); pop(sell, (t - T_.sell) / .4);
         share.position.set(...mix3([0, 1.3, 0], [-1.65, 1.05, 0], o1));
         sell.position.set(...mix3([1.65, -.75, 0], [-1.65, -.6, .1], o2)); sell.position.y += .5 * sin(PI * o2); sell.position.z += .5 * sin(PI * o2);
         buy.position.set(...mix3(mix3([-1.65, -.75, 0], [1.75, .85, 0], o1), [1.75, .65, 0], gv)); buy.scale.multiplyScalar(lerp(1, .82, gv)); buy.position.z += .6 * sin(PI * o1);
         coins.forEach((c, i) => { const q = cl((t - T_.pay - i * .09) / .6); c.visible = q > 0 && q < 1; c.position.set(lerp(1.4, -1.2, eio(q)), lerp(-.7, -1.55, q) + 1.4 * sin(PI * q), .6); });
       } else if (Bs) {
         blank.forEach(o => o.visible = false);
-        const enter = eio((t - T_.B) / .5); bar.scale.x = Math.max(.01, enter); mark.position.set(-2.95, PY(T_.price(t)), .05);
+        const enter = eio((t - T_.B) / .35); bar.scale.x = Math.max(.01, enter); mark.position.set(-2.95, PY(T_.price(t)), .05);
         const lit1 = t > T_.use && t < T_.dn, lit2 = t > T_.use2 && t < T_.any;
-        sell.visible = buy.visible = true; sell.position.set(-1.0, -1.35, .1); sell.scale.setScalar(.68 * (lit2 ? 1.18 + .03 * sin(t * 9) : 1)); buy.position.set(1.7, 1.4, .1); buy.scale.setScalar(.68 * (lit1 ? 1.18 + .03 * sin(t * 9) : 1));
+        sell.visible = buy.visible = true; sell.position.set(-1.0, -1.35, .1); sell.scale.setScalar(.68 * (lit2 ? 1.18 + .03 * sin(t * 9) : 1)); buy.position.set(1.7, 1.55, .1); buy.scale.setScalar(.68 * (lit1 ? 1.18 + .03 * sin(t * 9) : 1));
         // the share goes over at the line, the money comes back along it, then both reset for the other case
         const go = t < T_.dn ? eio((t - T_.take) / .6) : eio((t - T_.take2) / .6), ret = t < T_.dn ? eio((t - T_.back1) / .6) : eio((t - T_.back2) / .6), w_ = t > T_.any ? 0 : go;
-        share.visible = true; share.scale.setScalar(.65); share.position.set(lerp(-1.0, 1.15, w_), .57, .3);
+        share.visible = true; share.scale.setScalar(.65); share.position.set(lerp(-1.0, 1.15, w_), .5, .3);
         coins.forEach((c, i) => { const q = t > T_.any ? 1 : cl((ret - i * .05) / .75); c.visible = q > 0; c.position.set(lerp(2.0, -1.45 + i * .22, q), .06 + (t > T_.any ? .06 * sin(t * 5 + i) : .5 * sin(PI * q)), .35 + i * .02); });
       } else {
         share.visible = buy.visible = sell.visible = false; blank.forEach(o => o.visible = false); coins.forEach(c => c.visible = false);
-        slabs.forEach((col, j) => col.forEach((o, i) => pop(o, (t - T_.C + .2 - i * .03 - j * .1) / .2))); pop(extra, (t - T_.three) / .35); extra.position.y = .46 + .08 * sin(t * 4);
+        slabs.forEach((col, j) => col.forEach((o, i) => pop(o, (t - T_.C + .15 - i * .008) / .2))); pop(extra, (t - T_.three) / .35); extra.position.y = .46 + .08 * sin(t * 4);
       }
       if (t >= s.gst) coins.forEach(c => c.visible = false); };
   },

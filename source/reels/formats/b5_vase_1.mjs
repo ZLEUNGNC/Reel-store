@@ -57,7 +57,7 @@ const RW = 2.15, slot = j => [RW * sin(j * TAU / 15), 0, -RW * cos(j * TAU / 15)
 const fighter = () => G(C(.25, .25, .04, GR, 0, 0, 0, 24), C(.19, .14, .34, BK, 0, .04, 0, 18), T(.165, .032, CM, 0, .13, 0, 22).rx(PI / 2), ...[-1, 1].map(q => S(.085, BK, q * .2, .31, .02, 1)), S(.135, BK, 0, .52, 0, 2), S(.06, BK, 0, .66, -.02, 1));
 const PAIRS = [[15, 0], ...N(7, j => [j + 1, 14 - j])];   // by place: 15 = middle
 F.QQ62 = lesson({
-  skin, n: 13, ask: 4, feats: ['Quant puzzles', 'Logic games', 'Sequences'], mood: 'day', look: LOOK, post: vase(clay), music: 'march*.45', cy: [800, 930, 608], y0: 990, rowH: 62,
+  skin, n: 13, ask: 4, feats: ['Quant puzzles', 'Logic games', 'Sequences'], mood: 'day', look: LOOK, post: vase(clay), music: 'march*.45', cy: [800, 930, 602], y0: 990, rowH: 62,
   facts: [['2@16', 'wrestlers', '16', 'r'], ['2@else', '', 'everyone fights everyone', 's'], ['3@once', 'fights a day', '1 each']],
   work: [['6@15', '15 to fight: at least {r|15} days'], ['7@middle', '1 in the middle, 15 round him'], ['9@turn', 'turn 1 place: all new pairs'], ['10@15', '15 days, no fight twice']], answer: ['11@15', '15 days'],
   cast: { w: ['s3 h:buzz/black t:vest/black l:black f:brown beard:black nomark', 0, 0, 0, { to: 'cam', arm: 'rest', nolook: 1 }] }, acts: { 12: 'w:tired+droop', 13: 'w:sad+droop' },
@@ -71,7 +71,7 @@ F.QQ62 = lesson({
     s.sfx.push(...N(16, i => ({ n: 'pop', t: J.in + i * .04, g: .15 })), { n: 'thud', t: J.same, g: .5 }, { n: 'swoop', t: J.mid, g: .4 }, { n: 'swish', t: J.t1, g: .5 }, ...N(13, i => ({ n: 'tick', t: J.run + (J.end - J.run) * i / 13, g: .4 })));
     const towel = G(...[-1, 1].map(q => R(.11, .36, .05, CM, q * .17, .72, .2, .02)), T(.17, .045, CM, 0, 1.1, .03, 20).rx(PI / 2)); s.P.w.root.add(towel); const him = guest(s, 'w', { x: 540, y: 565, h: 220 });
     const k0 = sign_(s, 'FLOW TRADERS', 'Everybody fights everybody #62', 3.6, 2.6, .1), cam = (el, h) => ({ at: [0, .25, 0], el, h });
-    orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.6], h: 6.04 }, 0], [{ t: .95 }, cam(52, 10.8), 1.8], [4, cam(54, 11), 1], ['6+-.8', cam(57, 11.2), 1.1]], .12);
+    orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.6], h: 6.04 }, 0], [{ t: .95 }, cam(52, 10.8), 1.8], [4, cam(54, 11), 1], ['6+-.8', cam(57, 12.6), 1.1]], .12);
     return t => { him(t); const fight = Math.max(cl((t - J.same) / .2) * (1 - cl((t - w(4) + .2) / .3)), 0); men.forEach((m, i) => { const p = s.where(i, t); const b = fight * .06 * abs(sin(t * 9 + (i % 2) * 1.5)); m.position.set(p[0], b, p[2]); m.scale.setScalar(pop(t, J.in + i * .04)); }); };
   },
   draw(k) {
@@ -89,7 +89,7 @@ F.QQ62 = lesson({
       if (i < 15 && t > J.top + .3) { const first = ((-i) % 15 + 15) % 15, got = d >= first - .05 && (first > 0 || t > J.top + .3); if (got && past(9)) k.tick(q[0] + q[3] * .2, q[1] - q[3] * .34, q[3] * .11, '#fff8e8', 1, 8); } }
     if (t > J.fan && t < J.mid) { const n = Math.min(15, Math.floor((t - J.fan) / .07) + 1); k.tag(`${n} to fight`, P([0, .5, 0]), 'r', { k: on('6@15', .3), z: 62 }); }
     // the calendar
-    if (t > J.fan + .4) { const y = P([0, 0, 3.02])[1], done = t < J.top ? 0 : Math.floor(d + .12) + 1; for (let n = 0; n < 15; n++) { const x = 540 + (n - 7) * 64, q = cl((t - J.fan - .4 - n * .03) / .2); if (q <= 0) continue; const fill = n < done; k.pts([[x - 28, y - 30], [x + 28, y - 30], [x + 28, y + 30], [x - 28, y + 30]], BK, 4, { close: 1, fill: fill ? RED : CR, casing: null, a: q }); word(g, String(n + 1), [x, y], 34, fill ? CR : BK, q); } word(g, 'days', [540, y + 58], 38, BK, cl((t - J.fan - .4) / .3)); }
+    if (t > J.fan + .4) { const y = 946, done = t < J.top ? 0 : Math.floor(d + .12) + 1; for (let n = 0; n < 15; n++) { const x = 540 + (n - 7) * 64, q = cl((t - J.fan - .4 - n * .03) / .2); if (q <= 0) continue; const fill = n < done; k.pts([[x - 28, y - 30], [x + 28, y - 30], [x + 28, y + 30], [x - 28, y + 30]], BK, 4, { close: 1, fill: fill ? RED : CR, casing: null, a: q }); word(g, String(n + 1), [x, y], 34, fill ? CR : BK, q); } }
   },
 });
 // ------------------------------------------------------------------ 113 · giant scales. Heavier = wider, and his side goes down
@@ -106,9 +106,9 @@ F.QQ113 = lesson({
     for (const x of [-3.05, 3.05]) s.add(C(.17, .2, 4.2, LT, x, 0, -1.3, 20), B(.55, .14, .55, BK, x, 4.2, -1.3), B(.55, .14, .55, BK, x, 0, -1.3));
     const men = WT.map(v => { const m = sumo(v); s.add(m); return m; });
     const big = balance(1.35, 3.55, 1.15); s.add(big); const minis = N(5, i => { const m = balance(.27, 1.55, .5); s.add(m); return m; });
-    const J = s.J = { in: w(2, '10'), heavy: w(2, 'heaviest'), light: w(2, 'lightest'), up: w(3, 'scales', -.3), tip: w(3, 'tells'), down: w(4) - .1, h1: w(6, '9', -.2), h2: w(6, 'again'), pairs: w(7, 'pairs', -.35), go5: w(7, '5'), sort: w(8, 'heaviest', -.2), sortU: w(8, 'lightest', -.2), a4: w(9, 'heaviest'), b4: w(9, 'lightest') };
-    const line = i => [((i % 5) - 2) * 1.02, i < 5 ? 1.15 : 0, i < 5 ? -.35 : .35]; s.add(B(5.3, .09, .5, BK, 0, 1.06, -.45));
-    const shelf = s.children ? null : null; const step = G(B(5.3, .09, .6, BK, 0, 1.56, 0)); s.add(step);
+    const J = s.J = { in: w(2, '10'), heavy: w(2, 'heaviest'), light: w(2, 'lightest'), up: w(3, 'scales', -.3), tip: w(3, 'tell'), down: w(4) - .1, h1: w(6, '9', -.2), h2: w(6, 'again'), pairs: w(7, 'pairs', -.35), go5: w(7, '5'), sort: w(8, 'heaviest', -.2), sortU: w(8, 'lightest', -.2), a4: w(9, 'heaviest'), b4: w(9, 'lightest') };
+    const line = i => [((i % 5) - 2) * 1.02, i < 5 ? 1.15 : 0, i < 5 ? -.35 : .35]; 
+    const shelf = B(5.3, .09, .5, BK, 0, 1.06, -.45); s.add(shelf); const step = G(B(5.3, .09, .6, BK, 0, 1.56, 0)); s.add(step);
     const H = N(5, p => WT[2 * p] > WT[2 * p + 1] ? 2 * p : 2 * p + 1), L = N(5, p => H[p] === 2 * p ? 2 * p + 1 : 2 * p);
     s.H = H; s.L = L; const pairX = p => (p - 2) * 1.08;
     s.where = (i, t) => { let [x, y, z] = line(i); const mv = (to, a, d = .7, hop = .25) => { const m = eio((t - a) / d); if (m <= 0) return; x = lerp(x, to[0], m); y = lerp(y, to[1], m) + hop * sin(PI * m); z = lerp(z, to[2], m); };
@@ -123,8 +123,7 @@ F.QQ113 = lesson({
     const k0 = sign_(s, 'DRW', 'Heaviest and lightest #113', 5.6, 1.6, .12), cam = (y, h) => ({ at: [0, y, 0], el: 6, h });
     orbit(s, [[{ t: 0 }, { at: [0, 5.6, 1.6], h: 6.04 }, 0], [{ t: .95 }, cam(1.85, 10.2), 1.8], ['6+-.8', cam(1.75, 10), 1.1]], .12);
     return t => { him(t); const gone = eio((t - J.pairs + .3) / .5); big.position.y = 5 * gone; big.visible = gone < 1 && t > .9; big.tilt(-(eio((t - J.tip) / .5) * (1 - eio((t - J.down) / .4))), .22); step.visible = t > J.sortU - .1; step.scale.x = Math.max(.01, eio((t - J.sortU) / .4));
-      s.children; const gm = cl((t - J.pairs - .1) / .4) * (1 - cl((t - J.sort) / .3)); minis.forEach((m, p) => { m.position.set(pairX(p), -.95 + .0, 0); m.visible = gm > 0; m.position.y = -1.6 * (1 - eo(gm)); const v = (H[p] % 2 ? 1 : -1) * eio((t - J.go5 - p * .12) / .35); m.tilt(v, .24); m.position.y += -.9 + .0; m.position.y += .0; });
-      minis.forEach(m => { m.position.y += .0; });
+      shelf.visible = t < J.pairs; const gm = cl((t - J.pairs - .1) / .4) * (1 - cl((t - J.sort) / .3)); minis.forEach((m, p) => { m.position.x = pairX(p); m.visible = gm > 0; m.position.y = -1.6 * (1 - eo(gm)); const v = (H[p] % 2 ? 1 : -1) * eio((t - J.go5 - p * .12) / .35); m.tilt(v, .24); m.position.y += -.9; });
       men.forEach((m, i) => { const [x, y, z] = s.where(i, t); m.position.set(x, y, z); const champ = (i === H.reduce((a, b) => WT[a] > WT[b] ? a : b) ? J.a4 + 1.7 : i === L.reduce((a, b) => WT[a] < WT[b] ? a : b) ? J.b4 + 1.7 : 1e9); m.scale.setScalar(pop(t, J.in + i * .05) * (1 + .18 * eio((t - champ) / .3))); }); };
   },
   draw(k) {
