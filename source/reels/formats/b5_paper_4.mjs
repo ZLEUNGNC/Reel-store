@@ -226,7 +226,7 @@ F.QQ126 = lesson({
     s.T = { t6, t7, t8, t9, t10, t11, t12, walk, run, bump, P: P_ };
     s.sfx.push({ n: 'engine', t: walk, g: .2 }, { n: 'whoosh', t: t6 + .2, g: .3 }, { n: 'wrong', t: w(6, "don't"), g: .25 }, { n: 'thud', t: bump, g: .7 }, { n: 'beep', t: bump + .1, g: .3 });
     const rest = { at: [0, 0, -.7], az: 0, el: 68, fov: 34, h: 15.4 };
-    orbit(s, [...keys([0, .5, -.7], 68, rest, 15, 4, 6).slice(0, 3), ['6+-.8', { ...rest, at: [0, 0, -1.6], h: 18.8 }, 1.1], ['12+-.75', { at: [0, .75, 0], az: 0, el: 22, fov: 34, h: 6.8 }, .9]], .08);
+    orbit(s, [...keys([0, .5, -.7], 68, rest, 15, 4, 6).slice(0, 3), ['6+-.8', { ...rest, at: [0, 0, -.95], h: 19.4 }, 1.1], ['12+-.75', { at: [0, .75, 0], az: 0, el: 22, fov: 34, h: 6.8 }, .9]], .08);
     const sg = signboard(s, 'IMC TRADING', 'Three robots #126', [0, .5, -.7], 68);
     const quip = N(3, i => w(12, `Sorry#${i + 1}`));
     s.gst = t12 - .7; s.labA = t => 1 - cl((t - s.gst) / .3);

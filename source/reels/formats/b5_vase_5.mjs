@@ -193,7 +193,7 @@ F.QQ402 = lesson({
     if (t > J.room && t < s.u[6].s + .5) { k.dim([HOME[1][0] + JW - .25, FLOOR + 11 * LH, .3], [HOME[1][0] + JW - .25, FLOOR + 12 * LH, .3], '', 'r', { k: cl((t - J.room) / .3) }); k.tag('room for {r|1}', [HOME[1][0], FLOOR + 12 * LH + .65, .3], 'w', { k: cl((t - J.room) / .3), z: 52 }); }
     // the step counter and what's left every four steps
     if (t > s.u[5].s && t < J.lots) k.tag(`step {r|${q.steps}}`, [3.3, 2.75, .3], 'w', { z: 56 });
-    [['10', J.ten], ['9', J.nine], ['8', J.eight], ['7', J.sev]].forEach(([str, a], i) => { const x = -3.6 + i * 2.4, y = -2.98; if (t < a) return; const four_ = t > J.lots + i * .18; k.tag(four_ ? '{r|4} steps' : `${str} L left`, [x, y, .3], i === 3 ? 'r' : 'w', { k: cl((t - a) / .3), z: 46 });
+    [['10', J.ten], ['9', J.nine], ['8', J.eight], ['7', J.sev]].forEach(([str, a], i) => { const x = -3.6 + i * 2.4, y = -2.8; if (t < a) return; const four_ = t > J.lots + i * .18; k.tag(four_ ? '{r|4} steps' : `${str} L left`, [x, y, .3], i === 3 ? 'r' : 'w', { k: cl((t - a) / .3), z: 46 });
       if (i === 1 && t > J.lose && t < J.eight) k.tag('{r|1} less every 4 steps', [-.7, 3.05, .3], 'w', { k: cl((t - J.lose) / .3), z: 46 }); });
     if (t > J.lots) k.tag('4 × 4 = {r|16}', [.1, 2.3, .3], 'w', { k: cl((t - J.lots - .5) / .3), z: 80 });
   },

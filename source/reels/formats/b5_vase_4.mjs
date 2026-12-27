@@ -159,8 +159,8 @@ F.QQ36 = lesson({
     if (t > J.q - .3 && t < J.cnt - .2) { const q = P([0, 3.62, .2]); stone(q[0], q[1], q[3] * .34 * back(cl((t - J.q + .3) / .3)), '#8d857b', 1); word(g, '?', q, q[3] * .46, CR); }
     // counting the reds
     let nr = 0; for (let i = 20; i < 33; i++) { const p = s.stone(i, t); if (p[3] > .5) nr++; }
-    if (t > J.cnt && t < J.last - .1) { const held = t > J.t2 && t < J.lose + .6, q = P([2.0, 3.52, .2]); k.tag(`reds: ${nr}`, q, 'r', { k: cl((t - J.cnt) / .3), z: 66 });
-      if ((t > J.no1 + .3 && t < J.one) || (t > J.bk + .4 && t < J.lose)) k.tick(q[0] + 176, q[1], 28, 'n', 1, 13); }
+    if (t > J.cnt && t < J.last - .1) { const held = t > J.t2 && t < J.lose + .6, q = P([1.55, 3.52, .2]); k.tag(`reds: ${nr}`, q, 'r', { k: cl((t - J.cnt) / .3), z: 66 });
+      if ((t > J.no1 + .3 && t < J.one) || (t > J.bk + .4 && t < J.lose)) k.tick(q[0] + 166, q[1], 28, 'n', 1, 13); }
     if (t > J.t2 && t < J.one - .1) tag('2 blue', -1.95, 3.52, 'w', cl((t - J.t2) / .3), 46); if (t > J.one && t < J.lose - .1) tag('1 of each', -2.05, 3.52, 'w', cl((t - J.one) / .3), 46); if (t > J.lose && t < J.n13 - .1) tag('2 red', -1.95, 3.52, 'r', cl((t - J.lose) / .3), 46);
     // pairs, and the one that has no partner
     if (t > J.odd - .2 && t < J.last - .1) { for (let n = 0; n < 4; n++) { const i = 20 + n * 2; if (s.stone(i, t)[3] < .9) continue; const q = P([(n % 3 - 1) * 1.08, n < 3 ? 1.16 : 1.66, .15]); ring(k, q[0], q[1], q[3] * .47, q[3] * .25, (t - J.odd + .2) / .35, 7, BK); } const q = P([0, 2.18, .15]); ring(k, q[0], q[1], q[3] * .31, q[3] * .31, (t - J.odd) / .3, 11); tag('no partner', 1.35, 2.3, 'r', cl((t - J.odd - .1) / .3), 44); }
