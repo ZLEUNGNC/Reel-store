@@ -50,7 +50,7 @@ F.QQ283 = lesson({
     const scoop = new THREE.Group(); put(scoop, cyl(.15, .07, .2, '#d9dee8', .006, 2), 0, 0, 0); put(scoop, cyl(.035, .035, .34, '#e0453a', .003, 1), .1, .14, 0).rotation.z = -.9; s.add(scoop);
     // the neighbour, leaning on the fence
     const nb = person({ skin: '#eeb08a', top: '#3f6fb0', hair: '#d8d4da', style: 9, sd: 4 }); put(nb, cyl(.3, .36, .2, '#d9a54a', .01, 2), 0, 1.66, -.02); put(nb, cyl(.55, .55, .05, '#d9a54a', .01, 3), 0, 1.66, -.02); for (const q of [-1, 1]) put(nb, ball(.085, '#eceaf2', .05, 3), q * .09, 1.315, .31, 1.3, .55, .6).rotation.z = q * -.28;
-    for (let i = -3; i <= 3; i++) put(nb, rb(.2, 1.3, .08, .05, i % 2 ? '#c99a62' : '#bd8c55', .01, 3 + i), i * .25, -.42, .55); put(nb, rb(1.8, .14, .1, .05, '#a5703f', .008, 2), 0, .66, .62); nb.arm(-1, -.45, .9, .62); nb.arm(1, .45, .9, .62); s.add(nb);
+    for (let i = -3; i <= 3; i++) put(nb, rb(.2, .55, .08, .05, i % 2 ? '#c99a62' : '#bd8c55', .01, 3 + i), i * .25, .55, .55); put(nb, rb(1.8, .14, .1, .05, '#a5703f', .008, 2), 0, .66, .62); nb.arm(-1, -.45, .9, .62); nb.arm(1, .45, .9, .62); s.add(nb);
     const come = guest(s, null, { obj: nb, unit: .68, up: 1.42, x: 520, y: 600, h: 280, roll: .03, sfx: 'boing' });
     const sg = signIn(s, 'KPMG', 'Three trays of seeds #283', 0, 3.7, .5, 2.3, '#3f8f3a');
     const T = s.T = { three: w(2, '3'), plant: w(2, 'plant'), one: w(2, 'time'), P: [w(3, '1'), w(3, '4'), w(3, '3')], G: [w(3, '2'), w(3, '3#2'), w(3, '1#2')], eight: w(6, '8'), order: w(6, 'order'), free: w(7, 'free'), next: w(7, 'next'), slow: w(8, 'slowest'), this_: w(8, 'this'), three3: w(8, '3'), two: w(9, '2'), last: w(9, 'last'), d8: w(10, '8'), more: w(10, '1'), nine: w(11, '9'), all: s.u[10].s };
@@ -82,6 +82,7 @@ F.QQ283 = lesson({
     TD.forEach(([p, g], i) => { const y = RY(s.row[i](t)[0]), a = s.st[i](t)[0];
       if (s.plantK(i, t) > .9) { const v = P([DX(a + (p - 1) / 2), y + .26, .15]); k.disc(String(p), v[0], v[1], 31, '#fff4e2', { tc: '#7a3d14' }); }
       if (s.growK(i, t) > .9) { const v = P([DX(a + p + (g - 1) / 2), y + .26, .15]); k.disc(String(g), v[0], v[1], 31, '#fff4e2', { tc: '#146b33' }); } });
+    if (t > s.u[5].s) TD.forEach(([p, g], i) => { const v = P([-1.83, RY(s.row[i](t)[0]) - .27, .5]); k.disc(String(g), v[0] + 62, v[1], 27, 'n', { k: q1(t, s.u[5].s + i * .1), tc: '#ffffff' }); });
     if (t > T.P[0] && t < s.u[5].s) { k.tag('brown: plant', [-.45, -1.3, .2], 'g', { z: 46, k: q1(t, T.P[0]) }); if (t > T.G[0]) k.tag('green: grow', [1.2, -1.3, .2], 'n', { z: 46, k: q1(t, T.G[0]) }); }
     const low = (str, c, a) => k.tag(str, [.45, -1.3, .2], c, { z: 52, k: q1(t, a) });
     if (t > T.one - .4 && t < s.u[2].s) low('one tray at a time', 'w', T.one - .4);
@@ -95,7 +96,7 @@ F.QQ283 = lesson({
 });
 // ------------------------------------------------------------------ 360 · two gloves, three patients. The clinic: three patients, one big gloved hand, and a slice through the layers so every side can be seen
 const GC = [['#3f86d8', '#ffd23f'], ['#3fa567', '#f284b6']], GERM = ['#e2453a', '#8a4fd0', '#f08a1c'], PX = [-1.5, 0, 1.5];
-const handShape = (o, c, cuff = .34) => { put(o, rb(.78, .74, .34, .16, c, .014, 3), 0, -.42, 0); [[-.29, .42], [-.097, .52], [.097, .5], [.29, .36]].forEach(([x, h], i) => { put(o, cyl(.095, .1, h, c, .006, i + 1), x, .24, 0); put(o, ball(.096, c, .012, i + 2), x, .24 + h, 0); }); const th = new THREE.Group(); put(th, cyl(.11, .12, .42, c, .006, 2), 0, 0, 0); put(th, ball(.112, c, .012, 3), 0, .42, 0); put(o, th, .3, -.24, 0).rotation.z = -.85; if (cuff) put(o, rb(.66, cuff, .32, .08, c, .008, 5), 0, -.4 - cuff, 0); return o; };
+const handShape = (o, c, cuff = .34) => { put(o, rb(.78, .74, .34, .16, c, .014, 3), 0, -.09, 0); [[-.29, .42], [-.097, .52], [.097, .5], [.29, .36]].forEach(([x, h], i) => { put(o, cyl(.095, .1, h, c, .006, i + 1), x, .24, 0); put(o, ball(.096, c, .012, i + 2), x, .24 + h, 0); }); const th = new THREE.Group(); put(th, cyl(.11, .12, .42, c, .006, 2), 0, 0, 0); put(th, ball(.112, c, .012, 3), 0, .42, 0); put(o, th, .3, -.24, 0).rotation.z = -.85; if (cuff) put(o, rb(.66, cuff, .32, .08, c, .008, 5), 0, -.42 - cuff / 2, 0); return o; };
 const germs = (o, c, z, n = 7, sd = 1) => { const g = new THREE.Group(), r = rng('germ' + sd); for (let i = 0; i < n; i++) put(g, ball(.055 + .02 * r(), c, .06, i % 3 + 1), -.27 + .54 * r(), -.32 + .9 * r() * (i % 2 ? 1 : .6), z, 1, 1, .5); o.add(g); return g; };
 F.QQ360 = lesson({
   skin: skinOf('30,72,96'), n: 13, ask: 4, feats: ['Brainteasers', 'Logic games', 'Interview questions'], step: 12, mood: 'pastel', look: look([.5, .8, .82], [.8, .93, .92]), music: 'quirky*.65', cy: [830, 965, 655], y0: 1000, rowZ: 48, rowH: 64,
@@ -107,11 +108,11 @@ F.QQ360 = lesson({
     for (const x of [-2.15, 2.15]) { put(s, rb(.6, .6, .14, .06, '#fff4e2', .008, 2), x, 2.75, -1.95); put(s, rb(.36, .1, .1, .04, '#e2453a', .004, 1), x, 3.0, -1.86); put(s, rb(.1, .36, .1, .04, '#e2453a', .004, 1), x, 2.87, -1.86); }
     // patients on their stools, each with a thermometer or a plaster
     const pats = [['#f0b48c', GERM[0], '#5a3520', 0], ['#a8683f', GERM[1], '#2a1a16', 1], ['#f6c6a0', GERM[2], '#a8462a', 2]].map(([sk, top, hair, style], i) => { const o = person({ skin: sk, top, hair, style, sd: i + 2 }); o.scale.setScalar(.56); o.position.set(PX[i], .72, -.3); s.add(o); if (i !== 1) { const th = put(o, cyl(.028, .028, .4, '#ffffff', 0, 1), .06, 1.23, .34); th.rotation.z = -1.25; put(o, ball(.05, '#e2453a', 0, 1), .44, 1.36, .34); } if (i > 0) { put(o, rb(.2, .08, .04, .03, '#e8c08a', .002, 1), -.13, 1.66, .3).rotation.z = .5; put(o, rb(.08, .08, .045, .02, '#fff4e2', .001, 1), -.13, 1.66, .3).rotation.z = .5; } put(s, rb(.8, .14, .5, .06, '#b9713c', .01, 3), PX[i], .63, -.35); return o; });
-    const hand = new THREE.Group(); handShape(hand, skin, .42); put(hand, rb(.72, .5, .36, .14, '#fff4e2', .012, 6), 0, -1.22, 0); s.add(hand);
+    const hand = new THREE.Group(); handShape(hand, skin, .42); put(hand, rb(.72, .5, .36, .14, '#fff4e2', .012, 6), 0, -1.0, 0); s.add(hand);
     const gloves = GC.map(([out, inn], i) => { const o = new THREE.Group(); const a = handShape(new THREE.Group(), out, i ? .42 : .26), b = handShape(new THREE.Group(), inn, i ? .42 : .26); o.add(a, b); o.a = a; o.b = b; o.g = i ? [germs(o, GERM[1], .2, 8, 5)] : [germs(o, GERM[0], .2, 8, 3), germs(o, GERM[2], .2, 7, 9)]; s.add(o); return o; });
     // the slice through the layers: hand, then glove layers going outwards
     const skinBar = rb(.34, 1.2, .22, .08, skin, .008, 2); s.add(skinBar);
-    const bars = GC.map(cs => cs.map((c, j) => { const o = new THREE.Group(); put(o, rb(.21, 1.2, .22, .06, c, .006, j + 2), 0, 0, 0); o.d = N(5, q => put(o, ball(.058, '#ffffff', .05, q % 3 + 1), (q % 2 ? .03 : -.03), .16 + q * .22, .13)); s.add(o); return o; }));
+    const bars = GC.map(cs => cs.map((c, j) => { const o = new THREE.Group(); put(o, rb(.21, 1.2, .22, .06, c, .006, j + 2), 0, .6, 0); o.d = N(5, q => put(o, ball(.058, '#ffffff', .05, q % 3 + 1), (q % 2 ? .03 : -.03), .16 + q * .22, .13)); s.add(o); return o; }));
     const paint = (bar, c) => bar.d.forEach(m => m.material = mat(c, { smooth: true }));
     paint(bars[0][0], GERM[0]); paint(bars[1][0], GERM[1]);
     const third = pats[2];
@@ -161,8 +162,8 @@ F.QQ360 = lesson({
     if (t > T.no && t < s.M.q) { const a = P([PX[0] + .4, 1.55, .2]), b = P([PX[1] - .4, 1.55, .2]); k.arrow(a[0], a[1] - 60, b[0], b[1] - 60, 'r', 12, { k: q1(t, T.some - .2, .4) }); k.cross((a[0] + b[0]) / 2, a[1] - 60, 34, 'r', q1(t, T.some)); head(t < T.doc ? 'never pass germs on' : 'not to the doctor either', 'r', T.no); if (t > T.doc) { const h = P([0, -.46, .5]); k.cross(h[0], h[1], 60, 'r', q1(t, T.doc)); } }
     // four sides, four people
     if (t > T.sides - .1 && t < s.u[6].s - .1) { [['1', -1.95], ['2', -1.2], ['3', 1.2], ['4', 1.95]].forEach(([n, x], i) => { const v = P([x, -1.22, .4]); k.disc(n, v[0], v[1], 38, 'b', { k: q1(t, T.sides + i * .12), tc: '#ffffff' }); }); if (t > T.four) { [...PX.map(x => [x, .95]), [0, .2]].forEach(([x, y], i) => { const v = P([x, y, .4]); k.disc(String(i + 1), v[0], v[1], 38, 'b', { k: q1(t, T.four + i * .14), tc: '#ffffff' }); }); k.tag('doctor', [0, -.05, .5], 'b', { z: 48, k: q1(t, T.four + .4) }); } if (t > T.each) k.tag('one side each', [0, -1.3, .5], 'n', { z: 50, k: q1(t, T.each) }); }
-    if (t > T.both + .3) { k.tag('hand', [.66, .36, .2], 's', { z: 44 }); k.tag('layers', [1.5, .36, .2], 's', { z: 44 }); }
-    const note = (str, c, a) => k.tag(str, [-.05, -1.33, .5], c, { z: 48, k: q1(t, a) });
+    if (t > T.both + .3) { if (t < s.G[0]) k.tag('hand + layers', [1.35, .45, .2], 's', { z: 44 }); }
+    const note = (str, c, a) => k.tag(str, [1.36, .45, .5], c, { z: 46, k: q1(t, a) });
     if (t > s.G[0] && t < s.u[7].s) note('outside: patient 1', 'r', s.G[0]);
     if (t > T.clean && t < s.u[8].s) note(t < s.G[1] ? 'still clean' : 'patient 2 done', t < s.G[1] ? 'n' : 'p', T.clean);
     if (t > T.turn && t < s.u[9].s) note(t < T.back ? 'inside out' : 'back on top', 'g', T.turn);
@@ -195,7 +196,7 @@ F.QQ398 = lesson({
     const T = s.T = { from: w(2, '1p'), to: w(2, '99p'), K: ['1s', '2s', '5s', '10s', '20s', '50s'].map(q => w(3, q)), small: w(6, 'small'), one: w(6, '1'), four: w(6, '4'), ones: w(6, '1s'), two: w(6, '2'), five: w(7, '5'), nine: w(7, '9'), same: w(8, 'same'), tens: w(8, 'tens'), tt: w(8, '10s'), tw: w(8, '20'), fi: w(8, '50'), any: w(9, 'Any'), st: w(9, 'tens'), sp: w(9, 'pennies'), all: w(9, 'covered'), c4: w(10, '4'), c4b: w(10, '4#2'), ans: w(11, '8') };
     // when each lamp lights
     const L = s.L = [N(9, i => i < 4 ? lerp(T.two + .15, s.u[5].e, i / 3) : lerp(T.five + .35, T.nine + .15, (i - 4) / 4)), N(9, i => lerp(T.tt + .2, s.u[7].e + .1, i / 8))];
-    const price = s.price = t => t < s.u[2].s ? Math.round(1 + 98 * cl((t - T.from) / Math.max(.6, T.to - T.from))) : t < s.u[8].s ? null : t < T.all - .2 ? 73 : t < s.u[9].s ? 99 : null;
+    const price = s.price = t => t < s.u[5].s - .2 ? Math.round(1 + 98 * cl((t - T.from) / Math.max(.6, T.to - T.from))) : t < s.u[8].s ? null : t < T.all - .2 ? 73 : t < s.u[9].s ? 99 : null;
     // [x, y, scale]
     const KIND = [0, 2, 3, 4, 6, 7], facts = i => [(i % 3 - 1) * 1.15, i < 3 ? .55 : -.5, 1.18];
     const pos = V.map((v, i) => { const kind = KIND.indexOf(i), tens = i > 3, work = [CX(i % 4), tens ? -.56 : .7, .92];
@@ -230,22 +231,22 @@ const UX = i => (i - 3) * .66, MOVES = [[3, 0, 1], [3, 2, 4], [3, 5, 6]];
 const cupOf = () => { const o = new THREE.Group(), c = '#e2554a'; const body = mesh('cup405', () => dent(new THREE.LatheGeometry([[0, -.33], [.19, -.33], [.215, -.3], [.29, .31], [.27, .33], [.245, .31], [.17, -.25], [0, -.25]].map(v => new THREE.Vector2(...v)), 40), .006, 6, 2), c, { ds: true }); o.add(body); const lip = mesh('lip405', () => new THREE.TorusGeometry(.27, .035, 10, 36).rotateX(PI / 2), '#fff4e2'); put(o, lip, 0, .32, 0); put(o, cyl(.232, .2, .1, '#fff4e2', .003, 1), 0, -.12, 0); return o; };
 F.QQ405 = lesson({
   skin: skinOf('24,68,60'), n: 13, ask: 4, feats: ['Brainteasers', 'Logic games', 'Quant puzzles'], step: 12, mood: 'pastel', look: look([.98, .8, .6], [1, .9, .76]), music: 'waltz*.65', cy: [830, 965, 655], y0: 1000, rowZ: 48, rowH: 64,
-  facts: [['2@7', 'cups', '7, upside down', 'r'], ['3@3', 'each move', 'turn exactly 3', 'b'], ['4@right', 'goal', 'all upright', 'n']],
+  facts: [['2@7', 'cups', '7 down', 'r'], ['3@3', 'a move', 'turns 3', 'b'], ['4@right', 'goal', '7 up', 'n']],
   work: [['6@6', '2 moves: only {r|6} turns'], ['7@9', '3 moves: 9 turns, {g|2} spare'], ['8@3', 'turn 1 cup 3 times: uses them'], ['10@6', '6 cups once, 1 cup 3 times']], answer: ['11@3', '3 moves'],
   set(s) {
     const w = (n, q) => s.wt(n, q);
     put(s, rb(16, 14, .3, .1, '#f2b880', .02, 2), 0, 3, -2.6); put(s, rb(4.6, 2.5, .14, .1, '#fff4e2', .01, 3), 0, 1.02, -1.0); put(s, rb(4.36, 2.26, .1, .08, '#3f7d6e', .008, 4), 0, 1.02, -.9);
     // table and checked cloth
-    put(s, rb(5.4, .22, 1.5, .09, '#c9773f', .012, 7), 0, -.24, .1); for (let i = -7; i <= 7; i++) put(s, rb(.34, .5, .08, .04, i % 2 ? '#fff4e2' : '#e86a5a', .008, 2 + (i + 7) % 3), i * .35, -.6, .86); put(s, rb(5.1, .9, .3, .08, '#a85b30', .012, 8), 0, -1.5, .1); put(s, rb(16, .4, 8, .1, '#8a5a4a', .02, 3), 0, -2.4, 0);
+    put(s, rb(5.4, .22, 1.5, .09, '#c9773f', .012, 7), 0, -.11, .1); for (let i = -7; i <= 7; i++) put(s, rb(.34, .5, .08, .04, i % 2 ? '#fff4e2' : '#e86a5a', .008, 2 + (i + 7) % 3), i * .35, -.6, .86); put(s, rb(5.1, .9, .3, .08, '#a85b30', .012, 8), 0, -1.5, .1); put(s, rb(16, .4, 8, .1, '#8a5a4a', .02, 3), 0, -2.4, 0);
     const cups = N(7, i => { const o = cupOf(); s.add(o); return o; });
     const ring = mesh('ring405', () => dent(new THREE.TorusGeometry(.34, .045, 10, 36).rotateX(PI / 2), .006, 8, 2), '#ffd23f'); s.add(ring);
     const chips = N(9, i => { const m = cyl(.17, .17, .1, '#4a8fe0', .006, i % 3 + 1), m2 = cyl(.19, .19, .11, '#ffb52e', .006, 2); s.add(m, m2); return [m, m2]; });
     // the dots on the chart
     const dots = MOVES.map((mv, r) => mv.map(c => { const d = put(s, ball(.15, c === 3 ? '#ffb52e' : '#fff4e2', .012, r + 1), UX(c), 0, -.8, 1, 1, .45); return d; }));
-    const tea = new THREE.Group(); put(tea, ball(.34, '#a9622a', .05, 3), 0, 0, 0, 1.2, .08, .8); put(tea, ball(.16, '#a9622a', .05, 2), .16, -.02, .34, 1, .12, 1); put(tea, ball(.08, '#a9622a', .03, 1), -.12, -.14, .6, 1, 1.5, .5); tea.position.set(UX(5) + .08, .0, .36); s.add(tea);
+    const tea = new THREE.Group(); put(tea, ball(.42, '#6b3a14', .05, 3), 0, 0, 0, 1.2, .1, 1); put(tea, ball(.2, '#6b3a14', .05, 2), .2, 0, .36, 1, .14, 1); put(tea, ball(.11, '#6b3a14', .03, 1), -.14, -.18, .72, 1, 2, .5); tea.position.set(UX(5) + .08, .02, .42); s.add(tea);
     // the man with tea all over him
-    const man = person({ skin: '#f0b48c', top: '#eef2f8', hair: '#4a2a18', style: 0, sd: 5 }); { const r = rng('tea405'); for (let i = 0; i < 9; i++) put(man, ball(.07 + .05 * r(), '#a9622a', .06, i % 3 + 1), -.26 + .52 * r(), .48 + .46 * r(), .22, 1, 1.2, .3); for (const [x, y, z, a] of [[-.16, 1.66, .27, 1], [.2, 1.6, .28, .7], [.02, 1.74, .2, 1.3], [-.24, 1.4, .27, .6]]) put(man, ball(.07 * a, '#a9622a', .05, 2), x, y, z, 1, 1.5, .4); for (const q of [-1, 1]) put(man, rb(.15, .035, .04, .015, '#4a2a18', .001, 1), q * .12, 1.62, .31).rotation.z = q * -.3; }
-    man.arm(-1, -.45, .72, .35); man.arm(1, .34, 1.0, .46); { const c = cupOf(); c.scale.setScalar(.6); put(man, c, .36, 1.12, .55).rotation.z = 2.1; put(man, ball(.04, '#a9622a', .02, 1), .2, .94, .58, 1, 1.7, 1); } s.add(man);
+    const man = person({ skin: '#f0b48c', top: '#eef2f8', hair: '#4a2a18', style: 0, sd: 5 }); { const r = rng('tea405'); for (let i = 0; i < 9; i++) put(man, ball(.06 + .04 * r(), '#8a4f1e', .06, i % 3 + 1), -.24 + .48 * r(), .48 + .42 * r(), .215, 1, 1.4, .15); for (const [x, y, z, a] of [[-.16, 1.66, .27, 1], [.2, 1.6, .28, .7], [.02, 1.74, .2, 1.3], [-.24, 1.4, .27, .6]]) put(man, ball(.06 * a, '#8a4f1e', .05, 2), x, y, z, 1, 1.7, .3); for (const q of [-1, 1]) put(man, rb(.15, .035, .04, .015, '#4a2a18', .001, 1), q * .12, 1.62, .31).rotation.z = q * -.3; }
+    man.arm(-1, -.45, .72, .35); man.arm(1, .5, .82, .42); { const c = cupOf(); c.scale.setScalar(.46); put(man, c, .54, .97, .5).rotation.z = 1.25; put(man, ball(.035, '#8a4f1e', .02, 1), .36, .84, .52, 1, 1.9, 1); } s.add(man);
     const come = guest(s, null, { obj: man, unit: .68, up: 1.42, x: 520, y: 600, h: 290, roll: -.05, sfx: 'boing' });
     const sg = signIn(s, 'IBM', 'Seven cups #405', 0, 4.2, .5, 2.3, '#2766c9');
     const T = s.T = { seven: w(2, '7'), up: w(2, 'upside'), ex: w(3, '3'), turn: w(3, 'turn'), right: w(4, 'right'), two: w(6, '2'), six: w(6, '6'), not: w(6, 'not'), three: w(7, '3'), nine: w(7, '9'), extra: w(7, '2'), same: w(8, 'same'), thr: w(8, '3'), uses: w(8, 'uses'), every: w(9, 'every'), this_: w(9, 'this'), neu: w(9, '2'), after: w(10, '3'), once: w(10, 'once'), times: w(10, '3#2'), ans: w(11, '3') };
