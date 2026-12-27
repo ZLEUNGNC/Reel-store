@@ -26,7 +26,7 @@ F.QQ339 = lesson({
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o;
     // ---- a theme park: the queue for a ride. Grass, a paved strip, a coaster behind, a height board
-    s.add(B(80, 1, 40, '#58c46a', 0, -1.3, -8), B(9, .06, 3.4, '#f2d9a8', 0, -.34, .3), B(7.2, .3, 1.5, '#d9a86a', 0, -.3, 0));
+    s.add(B(80, 1, 90, '#58c46a', 0, -1.3, 14), B(9, .06, 3.4, '#f2d9a8', 0, -.34, .3), B(7.2, .3, 1.5, '#d9a86a', 0, -.3, 0));
     const hump = x => 2.2 + 1.5 * sin(x * .55) + .5 * sin(x * 1.3 + 1), TX = N(41, i => -12 + i * .6);
     s.add(tube(TX.map(x => [x, hump(x), -6]), .11, RD), tube(TX.map(x => [x, hump(x) + .3, -6]), .05, RD), ...N(15, i => { const x = -10.5 + i * 1.5; return C(.07, .07, hump(x) + .3, WH, x, -.3, -6.1, 6); }));
     const car = G(R(.8, .45, .5, YL, 0, 0, 0, .14), ...[-.2, .2].map(q => S(.15, '#c98d62', q, .58, 0, 1))); s.add(car);
@@ -48,8 +48,8 @@ F.QQ339 = lesson({
     s.sfx.push(...moves.map(m => ({ n: 'swoop', t: m[0], g: .45 })), { n: 'pop', t: J.upA, g: .6 }, { n: 'pop', t: J.dnB, g: .6 }, { n: 'slideup', t: J.up, g: .4 }, { n: 'slidedown', t: J.dn, g: .4 }, { n: 'pop', t: J.p1, g: .5 }, { n: 'pop', t: J.p2, g: .5 }, ...N(9, i => ({ n: 'tick', t: J.nine + i * .14, g: .4 })), { n: 'wrong', t: J.ten + .5, g: .4 }, { n: 'ding', t: J.four, g: .6 });
     return t => {
       car.position.set(-8 + ((t * 2.2) % 16), hump(-8 + ((t * 2.2) % 16)) + .3, -6);
-      KY.forEach((key, r) => { const root = s.P[key].root, [x, y, z] = at339(r, t); root.visible = true; root.rotation.y = 0; root.scale.set(SX(r), SY(r), SX(r)); root.position.set(x, y + (r === 9 ? HEEL * SY(9) : 0), z); pads[r].visible = chosen(t).includes(r); pads[r].position.set(x, 0, z); });
-      q(t);
+      KY.forEach((key, r) => { const root = s.P[key].root, [x, y, z] = at339(r, t); root.visible = true; root.rotation.set(0, 0, 0); root.scale.set(SX(r), SY(r), SX(r)); root.position.set(x, y + (r === 9 ? HEEL * SY(9) : 0), z); pads[r].visible = chosen(t).includes(r); pads[r].position.set(x, 0, z); });
+      if (t >= s.gst) q(t);   // before that she's just the tenth one in the line
     };
   },
   draw(k) {
@@ -177,11 +177,11 @@ F.QQ359 = lesson({
     orbit(s, [[{ t: 0 }, { at: [0, 6.4, 2.4], h: 5.84, el: 18 }, 0], [{ t: .95 }, cam(0, 1.3, 165, 36), 1.8], ['5+-.45', cam(0, 1.3, 162, 36), 1], [{ t: s.u[6].s - .2 }, cam(0, 1.25, 126, 37), 1.1]], .12);
     s.sfx.push({ n: 'pop', t: J.hats, g: .6 }, { n: 'pop', t: J.num, g: .5 }, { n: 'swish', t: J.own, g: .4 }, { n: 'pop', t: J.guess, g: .6 }, { n: 'ding', t: J.win, g: .5 }, { n: 'whoosh', t: J.add, g: .5 }, ...N(10, i => ({ n: 'tick', t: J.first + i * .2, g: .45 })), ...N(10, i => ({ n: 'tick', t: J.say + i * .07, g: .3 })), { n: 'ding', t: J.got, g: .7 });
     return t => {
-      HK.forEach((key, i) => { const root = s.P[key].root; const huddle = eio((t - J.plan) / .4) * (1 - eio((t - J.plan - 1.1) / .4)); const rr_ = RR - .7 * huddle; const hop = i === WIN && t > J.got && t < s.u[11].s ? .18 * abs(sin((t - J.got) * 7)) : 0; root.visible = true; root.scale.setScalar(1); root.rotation.y = 0; root.position.set(RX(i, rr_), hop, RZ(i, rr_));
+      HK.forEach((key, i) => { const root = s.P[key].root; const huddle = eio((t - J.plan) / .4) * (1 - eio((t - J.plan - 1.1) / .4)); const rr_ = RR - .7 * huddle; const hop = i === WIN && t > J.got && t < s.u[11].s ? .18 * abs(sin((t - J.got) * 7)) : 0; root.visible = true; root.scale.setScalar(1); root.rotation.set(0, 0, 0); root.position.set(RX(i, rr_), hop, RZ(i, rr_));
         const e = cl((t - J.hats - i * .07) / .3); hats[i].visible = e > 0; hats[i].position.y = .25 + 1.2 * (1 - eo(e)); });
       spot.visible = (t > J.own && t < J.guess) || (t > J.mine && t < J.say) || (t > J.got && t < s.u[11].s); const si = t > J.got ? WIN : 0; spot.position.set(RX(si), .01, RZ(si));
       const cf = [J.win, J.got].filter(x => t > x).pop(); bits.forEach((m, i) => { const d = cf === undefined ? 9 : t - cf; m.visible = d < 1.7 && i % 1 === 0; if (!m.visible) return; const [x, y, z, a] = BP[i]; m.position.set(x, y - 1.9 * d * d * .6, z); m.rotation.set(a + d * 5, a, a + d * 7); });
-      q(t);
+      if (t >= s.gst) q(t);
     };
   },
   draw(k) {

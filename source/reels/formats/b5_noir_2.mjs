@@ -52,6 +52,7 @@ F.QQ111 = lesson({
       no2.visible = t > w(8, 'can\'t', -.3) && t < w(9, '3', -.1);
       chips.forEach(c => { const q = cl((t - c.t) / .5), e = eio(q); c.o.visible = q > 0; c.o.position.set(lerp(RX(c.j), c.x, e), lerp(Y2, c.y, e) + .5 * sin(PI * e), lerp(.3, -.1, e)); });
       // for the joke the board is taken down and he is left in the alley with his dice
+      slots.forEach(o => o.visible = true);
       if (t > s.gst + .15) { for (const o of [board, ...slots, ...row1, ...qs, ...row2, no2, ...chips.map(c => c.o), ...white.map(x => x[0])]) o.visible = false; sill.visible = d2.visible = d1.visible = true; sill.position.y = -1.55; d2.position.set(2.1, -.45, .2); d2.rotation.set(.22, -.55, 0); d1.position.set(-2.6, -.45, .2); d1.rotation.set(.22, .6, 0); } };
   },
   draw(k) {
@@ -119,7 +120,7 @@ F.QQ406 = lesson({
       if (past('7@do#2') && !past('8@51')) { const q = on('7@do#2', .45), low = from[1] + 90; k.pts([from, [from[0], low], [lerp(from[0], end[0], q), low]], 'g', 12); if (q >= 1) k.arrow(end[0], low, end[0], end[1], 'g', 12); k.tag('2p back', [(from[0] + end[0]) / 2, low + 4], 'g', { k: on('7@do#2', .3), z: 44 }); }
       if (past('7@left') && !past('8@51')) k.tag('1 + 2 = 3', [770, from[1] + 94], 'g', { k: on('7@left', .3), z: 48 });
     }
-    if (t > s.T.book + .6 && t < s.T.quip) { k.tag('coins so far', P([-3.2, 0, -3.57]), 's', { k: cl((t - s.T.book - .6) / .3), z: 36 }); k.tag('ways to make £1', P([1.05, 0, -3.57]), 's', { k: cl((t - s.T.book - .6) / .3), z: 36 }); let last = -1; s.NT.forEach((x, i) => { if (t >= x) last = i; }); if (last >= 0 && last < 6) { const a = P([-4.15, .15, LZ(last) - .49]), b = P([4.15, .15, LZ(last) + .49]); k.pts([a, [b[0], a[1]], b, [a[0], b[1]]], 'g', 8, { close: 1 }); } if (past('11@last')) k.tag('+1', P([3.3, .2, LZ(6)]), 'g', { k: on('11@last', .3), z: 46, a: 1 - on('12@4,563', .2) }); }
+    if (t > s.T.book + .6 && t < s.T.quip) { k.tag('coins so far', P([-3.2, 0, -3.57]), 's', { k: cl((t - s.T.book - .6) / .3), z: 36 }); k.tag('ways to make £1', P([1.05, 0, -3.57]), 's', { k: cl((t - s.T.book - .6) / .3), z: 36 }); let last = -1; s.NT.forEach((x, i) => { if (t >= x) last = i; }); if (last >= 0 && last < 6) { const a = P([-4.15, .15, LZ(last) - .49]), b = P([4.15, .15, LZ(last) + .49]); k.pts([a, [b[0], a[1]], b, [a[0], b[1]]], 'g', 8, { close: 1 }); } if (past('11@coin')) k.tag('+1', P([3.3, .2, LZ(6)]), 'g', { k: on('11@coin', .3), z: 46, a: 1 - on('12@4,563', .2) }); }
   },
 });
 // ------------------------------------------------------------------ 159 · two hands the same. A station clock at night, and a ring of 143 lights round it
@@ -130,7 +131,7 @@ const A_ = 28 / 143, B_ = 50 / 143;
 F.QQ159 = lesson({
   skin: SK.noir, n: 14, ask: 4, feats: ['Brainteasers', 'Quant puzzles', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'waltz*.55', cy: [800, 905, 645], y0: 992, rowZ: 45, rowH: 62,
   facts: [['2@same', 'hands:', 'identical'], ['4@12', 'count', '12 hours', 'g']],
-  cast: { m: ['s2 h:side/brown t:apron/white l:char f:black mo:brown nomark', 0, -30, 0, { to: 'cam', arm: 'point' }] }, acts: { 13: 'm:smug+point', 14: 'm:happy+point' },
+  cast: { m: ['s2 h:side/brown t:apron/white l:char f:black mo:brown nomark', 0, -30, 0, { to: 'cam', arm: 'pointL' }] }, acts: { 13: 'm:smug+pointL', 14: 'm:happy+pointL' },
   work: [['6@12', 'minute goes {g|12 ×} as far'], ['8@144', '12 × 12 = 144, ', '8@143', '{g|143} times on'], ['9@143', 'so {g|143} swaps in 12 hours'], ['10@11', '11 are on top: ', '11@minus', '143 − {g|11}']], answer: ['12@132', '132 times'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o;
