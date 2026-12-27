@@ -2,7 +2,7 @@
 
 Draws check pictures and finished reels on the graphics card of ZL's laptop (RTX 4060).
 
-**State (27 Dec, 00:25):** the engine works and matches the old one (average difference under 0.3 of 255 on all 11 styles, apart from the random grain in Noir), but only on a pretend card. **It hasn't run on the real card yet.** ZL starts it with the line at the top of `factory.ps1`.
+**State (27 Dec, 2am):** it runs on the RTX 4060 and matches the old engine (0.25 of 255 at worst). GPU videos go in `finished\gpu`. Quality setting is CQ 23 (19 gave 74 MB for QQ380). Still to do: time it with nothing else running. The old loop does 20 reels in about 12 minutes.
 
 | File | What it does |
 |---|---|
@@ -15,7 +15,7 @@ Draws check pictures and finished reels on the graphics card of ZL's laptop (RTX
 **First, when picking this up:** read these in `C:\Users\sleun\reel-factory\source\finished` with the device tools: `_gpu_card.txt` (which card, and whether the pictures matched), `_gpu_log.txt` (what it has done), `_look\_same.txt` (one line per reel already drawn the old way: the difference at 8 moments. Over 1 outside Noir usually means two surfaces in the same place that flicker in the old engine: queue that reel in `gpu/queue.txt` to redraw it here).
 
 **Making a scene**
-1. Write the scene, then `node core/render.mjs check QQ27` and `node gpu/labels.mjs QQ27`. Fix what they say before looking at any picture.
+1. Write the scene, then `node core/render.mjs check QQ27`, `node gpu/labels.mjs QQ27` and `node reels/tools/every.mjs QQ27` (every single frame, about 10 seconds). Fix what they say before looking at any picture.
 2. `gpu/look.sh QQ27` asks for a sheet. Fetch the `.txt` and `.jpg` it names with `device_stage_files` (about 15 seconds), read them, fix, and look once more. Two looks a reel at most.
 3. If the laptop doesn't answer: `python3 reels/tools/lines.py QQ27`, as before.
 4. When a reel is good, add it to `gpu/queue.txt` (not `queue.txt`, which is the old loop).

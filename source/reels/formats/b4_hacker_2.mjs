@@ -234,7 +234,7 @@ F.QQ194 = lesson({
     const { g, t, s, on, past, P, at } = k, T_ = s.T_, H = s.home(t), a = s.turn(t);
     // a point on the phone, however it is turned
     const W = (x, y) => [H.x + H.sc * (x * cos(a) + y * sin(a)), H.y + H.sc * (-x * sin(a) + y * cos(a)), .25 * H.sc], D_ = i => P(W(DX(i), DY(i))); const u = P([H.x + .5, H.y, .2])[0] - P([H.x - .5, H.y, .2])[0];
-    const Pt = s.path(t); if (Pt) { const Q = Pt.p.map(D_), n = Math.min(Q.length - 1, Pt.n), i = Math.floor(n), f = n - i, R_ = Q.slice(0, i + 1); if (f && Q[i + 1]) R_.push([lerp(Q[i][0], Q[i + 1][0], f), lerp(Q[i][1], Q[i + 1][1], f)]); k.pts(R_, Pt.c || WH, u * .1 * H.sc, { a: Pt.a ?? 1 }); R_.slice(0, i + 1).forEach(q => { g.fillStyle = Pt.c || WH; g.beginPath(); g.arc(q[0], q[1], u * .09 * H.sc, 0, TAU); g.fill(); }); }
+    const Pt = s.path(t); if (Pt) { const Q = Pt.p.map(D_), n = Math.max(0, Math.min(Q.length - 1, Pt.n)), i = Math.floor(n), f = n - i, R_ = Q.slice(0, i + 1); if (f && Q[i + 1]) R_.push([lerp(Q[i][0], Q[i + 1][0], f), lerp(Q[i][1], Q[i + 1][1], f)]); k.pts(R_, Pt.c || WH, u * .1 * H.sc, { a: Pt.a ?? 1 }); R_.slice(0, i + 1).forEach(q => { g.fillStyle = Pt.c || WH; g.beginPath(); g.arc(q[0], q[1], u * .09 * H.sc, 0, TAU); g.fill(); }); }
     if (past('2@9') && !past('2@join')) N(9, i => { const p = D_(i); mono(g, String(i + 1), p[0] + u * .4, p[1] - u * .36, 54, G1, 'center', cl((t - at('2@9') - i * .08) / .15)); });
     const banner = (txt, col, q) => k.tag(txt, P([H.x, H.y + 2.15, .3]), col, { z: 54, k: q });
     if (t > T_.p4 + 1.1 && !past(3)) banner('4 dots: unlocked', 'n', cl((t - T_.p4 - 1.1) / .25));
