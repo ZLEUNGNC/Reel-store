@@ -56,7 +56,7 @@ F.QQ375 = lesson({
       const open = eio((t - gst - .5) / .7); doorL.position.x = -.255 - .42 * open; doorR.position.x = .255 + .42 * open; doorL.scale.x = doorR.scale.x = 1 - .75 * open; doorL.position.z = doorR.position.z = .43;
       sOut.visible = t < gst + .5 && !(t > s.u[5].s - .8 && t < gst - .1); sOk.visible = t >= gst + .5; sOk.scale.setScalar(Math.max(.001, back(cl((t - gst - .5) / .35))));
       const e = s.P.e.root; e.visible = t >= gst; e.position.set(-1.55, 6, .25);
-      const chop = sin(PI * cl((t - J.cut) / .4)); knife.visible = t > J.knife && t < J.tie + .6; const kn = t < J.cut - .3 ? [-.35, 6.75, .5] : [.55, 4.5 - .35 * chop + .15, .6]; knife.position.set(...kn); knife.rotation.z = t < J.cut - .3 ? .5 : -.9 * chop; knife.scale.setScalar(Math.max(.001, back(cl((t - J.knife) / .35)) * 1.15));
+      const chop = sin(PI * cl((t - J.cut) / .4)); knife.visible = t > J.knife && (t < J.go || t > J.back + .45) && t < J.tie + .6; const kn = t < J.cut - .3 ? [-.35, 6.75, .5] : [.55, 4.5 - .35 * chop + .15, .6]; knife.position.set(...kn); knife.rotation.z = t < J.cut - .3 ? .5 : -.9 * chop; knife.scale.setScalar(Math.max(.001, back(cl((t - J.knife) / .35)) * 1.15));
     };
   },
   draw(k) {
@@ -66,7 +66,7 @@ F.QQ375 = lesson({
     const lab = (str, x, y, c, q, z = 56, a = 1) => { const p = P(pt(x, y)); k.tag(str, [p[0], p[1]], c, { k: q, z, a: a * near }); };
     const ring = (x, y, q, a = 1) => { if (q <= 0) return; k.pts(N(25, i => P(pt(x + .34 * cos(TAU * i / 24), y + .34 * sin(TAU * i / 24)))), RD, 9, { a: q * a * near }); };
     const bar = (x, y0, y1, str, c, q, a = 1, side = 0) => { if (q <= 0) return; k.dim(pt(x, y0), pt(x, lerp(y0, y1, eo(q))), '', c, { w: 11, a: a * near }); lab(str, x + side, (y0 + y1) / 2, c, cl(q * 1.5 - .4), 56, a); };
-    if (t > 2.4 && t < at(6) - .8) { const p = P([-2.75, 7.45, .04]); k.tag('LIFT BROKEN', [p[0], p[1] - 4], 'r', { k: cl((t - 2.4) / .3), z: 46 }); }
+    if (t > 2.4 && t < at(4) - .4) { const p = P([-2.75, 7.45, .04]); k.tag('LIFT BROKEN', [p[0], p[1] - 4], 'r', { k: cl((t - 2.4) / .3), z: 46 }); }
     // ---- the facts, and they stay while you think
     const pre = 1 - cl((t - at(6) + .5) / .3);
     if (past('2@200') && pre > 0) bar(-3.85, 6, 0, '200 m', 'w', on('2@200', .6), pre, .05);
