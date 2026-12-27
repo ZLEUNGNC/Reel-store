@@ -111,8 +111,8 @@ const plan = s => { const w = (n, q, o = 0) => s.wt(n, q) + o; const E = { bags:
   const last = [E.eight, E.two, E.seven, E.tri, E.five, E.fr, E.one], TO = { 8: [0, 0, 0], 2: [0, 8, 1], 7: [1, 0, 2], 3: [1, 7, 3], 5: [2, 0, 4], 4: [2, 5, 5], 1: [2, 9, 6] }; E.z = KG.map(v => { const [b, base, j] = TO[v]; return { t: last[j], b, base }; }); return E; };
 F.QQ115 = lesson({
   skin: SK.call, n: 13, ask: 4, feats: ['Brainteasers', 'Logic games', 'Daily challenges'], mood: 'office', look: LOOK, music: 'quirky*.5', cy: [960, 960, 960], y0: 968,
-  facts: [['2@10', 'each case', '10 kg', 'g'], ['3@7', 'things', '7', 'b']],
-  work: [['6@4', 'in that order: {r|4} cases'], ['7@30', '30 kg: ', '7@3', 'at least {g|3} cases'], ['9@8', '8 + 2 = 10', '9@7', ',  7 + 3 = 10'], ['10@5', '5 + 4 + 1 = {n|10}']], answer: ['11@3', 'fewest: 3 cases'], cast,
+  facts: [['2@10', 'each bag', '10 kg', 'g'], ['3@7', 'things', '7', 'b']],
+  work: [['6@4', 'in that order: {r|4} bags'], ['7@30', '30 kg: ', '7@3', 'at least {g|3} bags'], ['9@8', '8 + 2 = 10', '9@7', ',  7 + 3 = 10'], ['10@5', '5 + 4 + 1 = {n|10}']], answer: ['11@3', 'fewest: 3 bags'], cast,
   acts: { 1: 'm:smile+rest', 2: 'm:happy', 3: 'm:think', 4: 'm:think+chin', 6: 's:smug+rest, m&l:neutral', 7: 'l:happy+rest, s:worry', 8: 'l:smug', 9: 's:happy', 10: 'l:happy+rest', 11: 'm:happy, l:happy, s:happy', 12: 's:sus+hold, m&l:sus', 13: 'm:smile, l:laugh, s:worry' },
   set(s) {
     stage(s); const E = s.my = plan(s);
@@ -133,7 +133,7 @@ F.QQ115 = lesson({
     // the line at 10 and what's in each case
     const top = P.by - 10 * P.kg, nb = t < E.three + .5 ? 4 : 3;
     for (let b = 0; b < nb; b++) { if (t < E.bags - .1) break; const x = P.bx(b), [x0, y] = W(x - P.bw / 2 + 4, top), x1 = x0 + P.bw - 8; const sum = KG.reduce((a, v, i) => a + ([E.a, E.z].some((p, ph) => t >= p[i].t + .35 && p[i].b === b && (ph ? true : t < E.add + i * .04)) ? v : 0), 0); const full = t > E.full && t < E.sort, done = sum === 10; k.seg(x0, y, x1, y, done || full ? 'n' : 'w', full ? 11 : 6, { dash: done ? null : [16, 12] }); if (t > E.ten) k.tag(sum ? `${sum} kg` : full ? 'full = 10' : 'max 10', W(x, P.by + 38), done || full ? 'n' : 'w', { z: 36, k: cl((t - E.ten) / .25) }); if (done) k.tick(...W(x, top - 34), 24, 'n', cl((t - (b < 2 ? E.z[b ? 5 : 0].t : E.ex) - .3) / .3)); }
-    if (t > E.four && t < E.add) k.tag('4 cases', W(0, -298 * Z.ky + (Z.ky - 1) * 20), 'r', { k: cl((t - E.four) / .25), z: 52 });
+    if (t > E.four && t < E.add) k.tag('4 bags', W(0, -298 * Z.ky + (Z.ky - 1) * 20), 'r', { k: cl((t - E.four) / .25), z: 52 });
     if (t > E.thirty && t < E.sort) { k.tag(t < E.three ? 'all together: 30 kg' : '30 kg = 10 + 10 + 10', W(0, -16 * Z.ky), 'g', { k: cl((t - E.thirty) / .25), z: 46 }); }
     if (t > E.sort && t < E.eight) k.arrow(...W(-330, -22 * Z.ky), ...W(330, -22 * Z.ky), 'g', 10, { k: cl((t - E.sort - .2) / .5) });
     slide(k, L, '#ffffff', '#0a4f8a');
