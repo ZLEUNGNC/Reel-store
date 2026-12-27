@@ -51,3 +51,5 @@ Read `reels/WRITERS.md` first and follow it. It says exactly what else to read, 
 - Don't name your own helper or value `act`, `pos`, `tick`, `draw`, `camera`, `close`, `end` or `over` on `s` (put your things on `s.my = {...}`): the show already has methods with those names, and yours would quietly replace them.
 - A number used to pick something out of a list must never go below zero or past the end, not even for one frame while something fades in. `every.mjs` catches it.
 - Words that sit in the scene still have to be readable while the board is up: move the camera or the words, don't leave them behind the board.
+- When the question shrinks to the top after the pause, it often covers the top of the scene (heads, the top row, the first number). Pull the camera back a little at that moment: `[{ t: s.u[ask + 1].s - .82 }, ...]` where `ask` is the question's line number.
+- Words painted on objects come out smudged in the drawn styles (comic, poster, hacker). Draw them sharp on top with `k.tag(..., { plain: true })`.
