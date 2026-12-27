@@ -42,7 +42,7 @@ F.QQ339 = lesson({
       const j = W9.indexOf(r); for (const [t0, t1, pair] of [[J.p1, J.p2, [2, 3]], [J.p2, J.end7, [0, 1]]]) if (pair.includes(j) && t > t0 && t < t1 + .3) z += .55 * eio((t - t0) / .3) * (1 - eio((t - t1) / .3));
       if (chosen(t).includes(r)) y += .14 * abs(sin((t - J.upA) * 6)); return [x, y, z]; };
     s.chosen = chosen; s.top = (r, t) => { const [x, y, z] = at339(r, t); return [x, y + (r === 9 ? HEEL * SY(9) : 0) + 1.9 * SY(r), z]; };
-    const q = guest(s, 'l', { x: 540, y: 440, h: 158, from: 'right', near: .5, yaw: -1.2 });
+    const q = guest(s, 'l', { x: 540, y: 440, h: 158, from: 'right', near: .5, yaw: -.45 });
     intro(s, sign_('SIG', 'Ten in a line #339'), 0, 4.2, 2.2);
     orbit(s, [[{ t: 0 }, { at: [0, 4.2, 2.2], h: 5.84 }, 0], [{ t: .95 }, cam(0, 1.45, 160, 6), 1.7], ['4+-.45', cam(0, 1.5, 158, 6), 1], [{ t: s.u[5].s - .2 }, cam(0, 1.75, 160, 6), 1.1], [{ t: s.u[8].s - .2 }, cam(0, 3.0, 112, 5), 1.1]], .15);
     s.sfx.push(...moves.map(m => ({ n: 'swoop', t: m[0], g: .45 })), { n: 'pop', t: J.upA, g: .6 }, { n: 'pop', t: J.dnB, g: .6 }, { n: 'slideup', t: J.up, g: .4 }, { n: 'slidedown', t: J.dn, g: .4 }, { n: 'pop', t: J.p1, g: .5 }, { n: 'pop', t: J.p2, g: .5 }, ...N(9, i => ({ n: 'tick', t: J.nine + i * .14, g: .4 })), { n: 'wrong', t: J.ten + .5, g: .4 }, { n: 'ding', t: J.four, g: .6 });

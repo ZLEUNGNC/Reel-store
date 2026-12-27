@@ -205,7 +205,7 @@ F.QQ185 = lesson({
     const GT = s.GT = N(9, i => lerp(w(7, 'After', -.2), w(7, '9', .1), i / 8));
     s.sfx.push(...GT.map(t => ({ n: 'click', t, g: .35 })), { n: 'ding', t: T_.crown, g: .4 }, { n: 'swoop', t: T_.row, g: .4 }, { n: 'swoop', t: T_.round, g: .4 }, { n: 'wrong', t: w(6, 'first#2', .2), g: .25 }, { n: 'wrong', t: w(6, 'second', .2), g: .25 });
     const k0 = intro(s, plate('G-RESEARCH', "Who's the famous one? #185", 4.4, 2.7, { ...SIGN, fz: .068 }), 0, 3, 14);
-    const ring = (when, d, h = 17) => front(when, 0, .7, h, d, 36), row = (when, d) => front(when, 0, 2.35, 17.6, d, 5);
+    const ring = (when, d, h = 17) => front(when, 0, .7, h, d, 36), row = (when, d) => front(when, 0, 2.6, 19.4, d, 5);
     view(s, [k0, ring({ t: .95 }, 1.5), ring(4, 1, 18), row({ t: T_.row }, 1.0), front({ t: T_.round }, 0, .6, 18.6, 1.0, 50)], .12);
     const pos = s.where = (i, t) => { const a = eio((t - T_.row) / .9), b = eio((t - T_.round) / .9); return [0, 1].map(j => lerp(lerp(RING[i][j], ROW[i][j], a), AROUND[i][j], b)); };
     const ph = G(R(.17, .32, .03, '#1c1c1c', 0, -.16, 0, .02), Q(.14, .26, '#e8e6de!', 0, 0, .018)); s.prop('ph', ph, [0, .06, .08, 0, 0, 0, 1.2]);
