@@ -2,7 +2,17 @@
 
 ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly over the 11 styles and over two endings, on top of the 25 already made.
 
-**State, 27 Dec 4:25am, 7% of the usage left (this wins over everything below):**
+**State, 27 Dec 9:10am (this wins over everything below):**
+
+- **All 200 are drawn, checked and on GitHub**, branch `quant-reels`: `quant/` has all 225 videos, with `captions.txt` and `tracker.csv` (113 A, 112 B, posted times and links).
+- Of the last 18, six had something hidden or overlapping (QQ401 457 108 126 402 36). Fixed and drawn again.
+- **27 Dec is scheduled on Coconut:** 50 posts on simplytk.ai, 8:45 to 21:00, 40 quant and 10 normal. All 302 to 305 Christmas reels had already gone out under other names, so there were none left to post.
+- **28 to 31 Dec is planned, NOT scheduled.** `plan-28-31-dec.csv` on `quant-reels` (time, reel, Coconut id, caption). It needs ZL's OK first. The quant ones aren't on Coconut yet: add them from `https://raw.githubusercontent.com/ZLEUNGNC/Reel-store/quant-reels/quant/FILE`. Mog battles run out on the 29th, Apple reels on the 30th.
+- **Ram pump reels 901 to 905 are finished**: scenes in `reels/def_9.mjs`, videos in `ram-pump/` on `quant-reels`. Not on Coconut until ZL has watched them. `nofeat: 1` in a scene stops the first sentence of the closing line turning into a tick on the end card.
+- `334-only-1-percent-can-pause` stays off Coconut until he says so (it needs a discount code).
+- **Yesterday's 24 quant reels, read from Instagram at 9am:** 20 passed 1,000 views, middle one 1,239. Best: QQ35 Optiver 2,248, QQ229 J.P. Morgan 2,162, QQ385 HRT 2,084, QQ127 McKinsey 2,083, QQ440 Jane Street 1,881. Stuck: QQ204 Amazon 155, QQ409 UBS 163, QQ444 G-Research 433, QQ96 Amazon 657. All 24 had ending A, so nothing on A against B yet.
+
+**Older state, 27 Dec 4:25am, 7% of the usage left (this wins over everything below):**
 
 - Quant: the first 102 are drawn and looked at (the train too, fine to post). 80 of the last 98 are drawn and their sheets were looked at.
 - **The last 18 are sent to the card WITHOUT anyone looking at their pictures**, to save usage: QQ401 457 108 437 36 320 436 235 126, then QQ310 115 445 383 417 14 200 466 402. At 8:05 look at each finished video first. Things to look for: the question covering the top of the scene after the pause, a caption running into the board, words hidden behind the board. Fix, then `QQ..#2` in `gpu/queue.txt`. If one isn't in the queue it didn't pass the checks or wasn't finished: see `gpu/GROUPS.md` 22, 26 to 30.
