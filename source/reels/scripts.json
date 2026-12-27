@@ -59716,9 +59716,9 @@
 },
 {
 "who": "n",
-"text": "Now ask {three|3} more questions. One for each circle. Is there an even number of yeses in here?",
+"text": "Now ask {three|3} more questions. One for each circle. Should there be an even number of yeses in here?",
 "files": [
-"rp_e54a7ec68bf9"
+"rp_71aef2a13cf7"
 ]
 },
 {

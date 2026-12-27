@@ -25,3 +25,4 @@ The laptop is off. Never run `gpu/look.sh`. Draw sheets here: `python3 reels/too
 - A number in a label that's still counting up while the voice already says the total.
 - Two roads or corridors that cross and look like a junction. Put one on a little bridge, or move it.
 - If a script line is wrong or can't be drawn truthfully, say so in your report. Two were wrong, and the writers were right to say it.
+- A header of your own needs `max` in `small(...)`, or a long title runs out of its box. Better: keep the style's own header.

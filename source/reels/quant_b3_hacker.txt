@@ -58,7 +58,7 @@ n: Pause the video, try it yourself, and follow for more problems.
 n: If he never lied, you'd need {four|4}. Every answer cuts the doors in half. {sixteen|16}, {eight|8}, {four|4}, {two|2}, {one|1}.
 n: You could ask everything {three|3} times, and go with whatever he says most. But that's {twelve|12} questions. You can do a lot better.
 n: Put your {four|4} answers in these {three|3} circles. Each circle's got {three|3} of them in it.
-n: Now ask {three|3} more questions. One for each circle. Is there an even number of yeses in here?
+n: Now ask {three|3} more questions. One for each circle. Should there be an even number of yeses in here?
 n: If he's told the truth the whole way, all {three|3} circles match. But if one of his answers was a lie, some of them don't.
 n: And which circles go wrong tells you exactly which answer it was. This one's in all {three|3}. This one's in just these {two|2}. And this one's only in this circle.
 n: So you find the lie, and flip it back. And {six|6} can't be enough. There are too many different ways that he could've lied.

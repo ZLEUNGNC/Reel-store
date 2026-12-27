@@ -43,7 +43,7 @@ But he's allowed to lie once. And he won't tell you when he's done it.
 If he never lied, you'd need 4. Every answer cuts the doors in half. 16, 8, 4, 2, 1.
 You could ask everything 3 times, and go with whatever he says most. But that's 12 questions. You can do a lot better.
 Put your 4 answers in these 3 circles. Each circle's got 3 of them in it.
-Now ask 3 more questions. One for each circle. Is there an even number of yeses in here?
+Now ask 3 more questions. One for each circle. Should there be an even number of yeses in here?
 If he's told the truth the whole way, all 3 circles match. But if one of his answers was a lie, some of them don't.
 And which circles go wrong tells you exactly which answer it was. This one's in all 3. This one's in just these 2. And this one's only in this circle.
 So you find the lie, and flip it back. And 6 can't be enough. There are too many different ways that he could've lied.
