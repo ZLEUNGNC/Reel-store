@@ -216,7 +216,7 @@ F.QQ384 = lesson({
     s.kind = (i, t) => { let v = s.K[i][0]; for (const e of s.K[i]) if (t >= e[0]) v = e; return v; };
     s.sfx.push(...[J.h1, J.l2, J.l3, J.l1, J.h2, J.l3b].map(t => ({ n: 'pop', t, g: .5 })), { n: 'thud', t: J.l3, g: .4 }, { n: 'thud', t: J.l3b, g: .4 }, { n: 'bell', t: J.two, g: .3 }, { n: 'swish', t: J.no, g: .4 });
     const k0 = sign_(s, 'BANK OF AMERICA', 'Three guards #384', 4.9, 1.6, .11), cam = (x, y, h) => ({ at: [x, y, 0], el: 3, h });
-    orbit(s, [[{ t: 0 }, { at: [0, 4.9, 1.6], h: 6.04 }, 0], [{ t: .95 }, cam(0, 1.86, 10.1), 1.75], [{ t: J.no }, cam(1.42, 2.05, 5.0), .8]], .1);
+    orbit(s, [[{ t: 0 }, { at: [0, 4.9, 1.6], h: 6.04 }, 0], [{ t: .95 }, cam(0, 1.86, 10.1), 1.75], [{ t: s.u[5].s - .82 }, cam(0, 2.3, 11.9), .7], [{ t: J.no }, cam(1.42, 2.05, 5.0), .8]], .1);
     return t => { M.forEach((set_, i) => { const [t0, kd] = s.kind(i, t); set_.forEach((o, k_) => { o.visible = k_ === kd && t > .9; o.position.set(GXS[i], MY + .025 * sin(t * 2 + i), .1); o.scale.setScalar(Math.max(.01, t0 ? pop(t, t0) : 1)); }); }); };
   },
   draw(k) {

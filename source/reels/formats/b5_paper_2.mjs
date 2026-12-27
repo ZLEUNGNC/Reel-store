@@ -174,7 +174,7 @@ F.QQ357 = lesson({
   skin, n: 12, ask: 3, feats: ['Brainteasers', 'Quant puzzles', 'Interview questions'], mood: 'day', look: look([.66, .84, .94], [.84, .92, .86], { key: [1.14, 1.12, 1.06] }), post: paper, music: 'quirky*.55', cy: [830, 920, 660], y0: 992, rowZ: 46, rowH: 60,
   cast: { r: ['s4 h:mop/brown t:tee/teal l:navy f:brown nomark hat:bucket/red', 0, 0, 0, { to: 'cam', arm: 'hold' }] },
   acts: { 11: 'r:sad+hold' },
-  facts: [['2@map', '', 'a map of the park'], ['2@ball', '', 'screwed up, dropped', 'g'], ['3@above', 'a point', 'above its place?', 'b']],
+  facts: [['2@map', '', 'park map'], ['2@ball', '', 'screwed up', 'g'], ['3@above', '1 point', 'above its place?', 'b']],
   work: [['5@exact', 'the map has a copy of itself'], ['7@close', 'boxes close in on {g|1 point}'], ['8@tear', 'no tear: neighbours stay together'], ['9@Brouwer', 'Brouwer: 1 point stays put']], answer: ['10@yes', 'yes, always'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o;
