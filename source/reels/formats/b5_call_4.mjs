@@ -103,7 +103,7 @@ F.QQ71 = lesson({
     put(w(6, 'red'), 0, 1); put(w(6, 'blue'), 1, 2); put(w(6, 'blue') + .12, 5, 2); put(w(7, 'red'), 2, 1); put(w(7, 'red') + .12, 4, 1); put(w(7, 'blue'), 3, 2); put(w(8, 'blue'), 6, 2); put(w(8, 'blue#2'), 7, 2);
     NAME.forEach((n, i) => put(w(10, 'start') + i * .04, i, 0));
     const a = w(11, 'swap'), step = Math.max(.22, (w(11, 'round') + .5 - a) / 7); LOOP.forEach((i, j) => put(a + j * step, i, 1 + j % 2));
-    [1, 2, 1, 2, 1, 2, 2, 3].forEach((c, i) => put(w(12, 'another') + i * .06, i, c));
+    [1, 2, 1, 2, 1, 2, 2, 3].forEach((c, i) => put((w(12, 'no') + .3) + i * .06, i, c));
     ev.forEach(L_ => L_.sort((p, q) => p[0] - q[0]));
     const col = s.col_ = (i, t) => ev[i].reduce((c, q) => t >= q[0] ? q : c, [-9, 0]);
     s.pt = (G_, i) => [SEAT[i][0], SEAT[i][1] * G_.ky]; s.tp = (G_, j) => [[-322, 278], [322, 278], [-318, -240]][j].map((v, q) => q ? v * G_.ky : v);
@@ -112,23 +112,23 @@ F.QQ71 = lesson({
       s.t_ = t; const Z = frame(s, t), sz = 1.2 + (Z.ky - 1) * .35;
       folk.forEach((o, i) => { const [x, y] = s.pt(Z, i), a0 = w(2, '8') > 2.6 ? 1.9 + i * .08 : 1.9, q = col(i, t), bump = sin(PI * cl((t - q[0]) / .35)), mad = (i === 6 || i === 7) && t > w(2, 'refuse') && t < w(3) ? 1 : 0, seat = sin(PI * cl((t - w(4, 'seat') - i * .05) / .35)); o.visible = t > a0; o.position.set(Z.X(x + (mad ? (i === 6 ? -8 : 8) + 5 * sin(t * 30) : 0)), Z.Y(y - 16 * bump - 18 * seat - 14 * sin(PI * cl((t - w(2, '8') - i * .06) / .35))), 0); o.scale.setScalar(sz * pop_(t, a0) * (1 + .12 * bump)); o.paint(q[1]); o.rotation.y = mad ? (i === 6 ? -.7 : .7) : .1 * sin(t * 1.2 + i); o.op = 1;
         let ring = null; if (i === 0 && t > w(6, 'pick') && t < w(6, 'red') + .3) ring = 1; if (t > w(10, 'start') && t < w(11)) { const turn = [3, 6, 4][t < w(10, 'somebody') ? 0 : t < w(10, 'else') ? 1 : 2]; if (i === turn) ring = 1; } halos[i].visible = !!ring; halos[i].position.set(Z.X(x), Z.Y(y), U(-50)); halos[i].scale.setScalar(sz * (1 + .08 * sin(t * 7))); });
-      tabs.forEach((o, j) => { const [x, y] = s.tp(Z, j), a0 = j < 2 ? w(2, '2') + j * .15 : w(12, 'another'); o.visible = j < 2 ? t > 1.95 : t > a0; o.position.set(Z.X(x), Z.Y(y), 0); o.rotation.x = .42; o.scale.setScalar((j < 2 ? .82 * pop_(t, 1.95) * (1 + .3 * sin(PI * cl((t - a0) / .5))) : .82 * pop_(t, a0, .4)) * sz); });
+      tabs.forEach((o, j) => { const [x, y] = s.tp(Z, j), a0 = j < 2 ? w(2, '2') + j * .15 : (w(12, 'no') + .3); o.visible = j < 2 ? t > 1.95 : t > a0; o.position.set(Z.X(x), Z.Y(y), 0); o.rotation.x = .42; o.scale.setScalar((j < 2 ? .82 * pop_(t, 1.95) * (1 + .3 * sin(PI * cl((t - a0) / .5))) : .82 * pop_(t, a0, .4)) * sz); });
       const J = joking(s); ride.visible = food.visible = wheel.visible = t >= J; if (t >= J) { const k = eo(cl((t - J - .1) / .5)); front(ride, Z.L, .5 + .9 * (1 - k), .52 + .004 * sin(t * 23), 1, 7.2); ride.scale.y *= Z.L.h / 660; const bite = sin(PI * cl((t - s.u[12].e - .1) / .5)); front(food, Z.L, .64 - .08 * bite + .9 * (1 - k), .7 - .1 * bite, 1.25, 7.6); food.rotation.set(.3, -.25, -.1); front(wheel, Z.L, .34 + .9 * (1 - k), .8, 1, 7.7); wheel.rotation.set(-.35, 0, .06 * sin(t * 1.7)); }
     };
   },
   draw(k) {
     const { g, t, s, on, past } = k, G_ = geo(s, t), { L, W } = G_; app(k, L); const w = (n, q, o = 0) => s.wt(n, q) + o, sz = 1.2 + (G_.ky - 1) * .35; if (t < 1.9) { slide(k, L, '#ffffff', '#000000'); return; }
     const P = i => W(...s.pt(G_, i));
-    const loopOn = t > w(11, 'loop') && t < w(12, 'another'), inLoop = (a, b) => LOOP.some((v, j) => (v === a && LOOP[(j + 1) % 7] === b) || (v === b && LOOP[(j + 1) % 7] === a));
+    const loopOn = t > w(11, 'loop') && t < (w(12, 'no') + .3), inLoop = (a, b) => LOOP.some((v, j) => (v === a && LOOP[(j + 1) % 7] === b) || (v === b && LOOP[(j + 1) % 7] === a));
     const seg = (a, b, c, wd, q = 1, al = 1) => { if (q <= 0) return; const A = P(a), B_ = P(b), dx = B_[0] - A[0], dy = B_[1] - A[1], l = Math.hypot(dx, dy), m = 56 * sz / l, p0 = [A[0] + dx * m, A[1] + dy * m], p1 = [B_[0] - dx * m, B_[1] - dy * m]; k.seg(p0[0], p0[1], lerp(p0[0], p1[0], q), lerp(p0[1], p1[1], q), c, wd, { a: al }); };
     EDGE.forEach(([a, b], j) => { const q = cl((t - w(3, 'line') + .15 - j * .12) / .3), red = j === 0 && t > w(3, '2') && t < w(3, 'table') + .5; const g_ = loopOn && inLoop(a, b); seg(a, b, red ? 'r' : g_ ? 'g' : '#a9bbf0', red || g_ ? 14 : 9, q, loopOn && !g_ ? .22 : 1); });
     const clash = (a, b, from, to) => { if (t < from || t > to) return; const q = cl((t - from) / .25); seg(a, b, 'r', 17, q); const A = P(a), B_ = P(b); k.cross((A[0] + B_[0]) / 2, (A[1] + B_[1]) / 2, 34, 'r', cl((t - from - .15) / .3), 14); };
-    clash(6, 7, w(9, 'Gus'), w(10, 'start')); clash(1, 0, w(11, 'odd'), w(12, 'another'));
+    clash(6, 7, w(9, 'Gus'), w(10, 'start')); clash(1, 0, w(11, 'odd'), (w(12, 'no') + .3));
     NAME.forEach((n, i) => { const [x, y] = s.pt(G_, i); k.tag(n, W(x, y + 64 * sz), 'w', { k: cl((t - 2.2 - i * .06) / .25), z: 40 }); });
     if (t > w(9, 'together') && t < w(10, 'start')) k.tag('both blue', W(0, -298 * G_.ky), 'r', { k: cl((t - w(9, 'together')) / .25), z: 46 });
-    if (t > w(11, '7') && t < w(12, 'another')) LOOP.forEach((i, j) => { const [x, y] = s.pt(G_, i); k.disc(String(j + 1), ...W(x + 46 * sz, y - 40 * sz), 25, 'g', { k: cl((t - w(11, '7') + .1 - j * .1) / .2) }); });
-    if (t > w(11, 'odd') && t < w(12, 'another')) k.tag('both red', W(0, 130 * G_.ky), 'r', { k: cl((t - w(11, 'odd')) / .25), z: 46 });
-    if (past('12@another')) k.tag('3rd table', W(s.tp(G_, 2)[0] + 22, s.tp(G_, 2)[1] + 80), 'n', { k: on('12@another', .3), z: 44 });
+    if (t > w(11, '7') && t < (w(12, 'no') + .3)) LOOP.forEach((i, j) => { const [x, y] = s.pt(G_, i); k.disc(String(j + 1), ...W(x + 46 * sz, y - 40 * sz), 25, 'g', { k: cl((t - w(11, '7') + .1 - j * .1) / .2) }); });
+    if (t > w(11, 'odd') && t < (w(12, 'no') + .3)) k.tag('both red', W(0, 130 * G_.ky), 'r', { k: cl((t - w(11, 'odd')) / .25), z: 46 });
+    if (t > w(12, 'no') + .3) k.tag('3rd table', W(s.tp(G_, 2)[0] + 22, s.tp(G_, 2)[1] + 80), 'n', { k: cl((t - w(12, 'no') - .3) / .3), z: 44 });
     slide(k, L, '#ffffff', '#000000');
   },
 });

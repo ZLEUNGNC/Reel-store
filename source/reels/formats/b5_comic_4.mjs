@@ -189,10 +189,10 @@ F.QQ164 = lesson({
     if (past("6@can't") && t < J.t3) { const p = box(1, .25, .1); k.cross(p[0], p[1], 52, RD, on("6@can't", .3), 20); [0, 3].forEach(i => ring(i, BL, on("6@can't", .3))); }
     if (t > J.end && t < J.turn + .2) { point(1, RD, cl((t - J.end) / .3)); }
     if (t > J.turn && t < J.reset) { const p = P([1.0, TY, 1.0]); bam(g, t > J.gone ? "9's GONE" : "FRIEND'S TURN", Math.min(p[0], 760), p[1] - 10, 76, t > J.gone ? RD : YL, { k: back(cl((t - J.turn) / .3)) }); }
-    if (past('8@bad') && t < J.has) { const p = box(3, .9, 0); k.tag('looks bad…', [Math.max(190, p[0]), p[1] - 20], 'r', { k: on('8@bad', .3), z: 46 }); }
+    if (past('8@bad') && t < J.has) { const p = box(3, 1.3, -.5); k.tag('looks bad…', [Math.max(190, p[0]), p[1] - 30], 'r', { k: on('8@bad', .3), z: 46 }); }
     if (t > J.has && t < J.a) { ring(0, RD, cl((t - J.has) / .3)); ring(2, RD, cl((t - J.or1) / .3)); }
     if (t > J.mid && t < J.f3) { point(1, GN, cl((t - J.mid) / .3)); if (t > J.you) { const p = P([0, TY, 1.45]); bam(g, 'YOUR TURN', p[0] + 60, p[1], 80, YL, { k: back(cl((t - J.you) / .3)) }); } }
-    const total = (str, x, c, q) => { if (q <= 0) return; const p = P([x, TY, .85]); k.tag(str, [p[0], p[1]], c, { k: q, z: 58 }); };
+    const total = (str, x, c, q) => { if (q <= 0) return; const p = P([x, TY, .35]); k.tag(str, [p[0], p[1]], c, { k: q, z: 58 }); };
     if (past('10@11')) total('YOU: 11', -1.15, 'b', on('10@11', .3)); if (past('10@4')) total('THEM: 4', 1.15, 'r', on('10@4', .3));
   },
 });
