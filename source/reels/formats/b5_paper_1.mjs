@@ -30,7 +30,7 @@ F.QQ55 = lesson({
   facts: [['2@straight', '', 'a straight road'], ['2@1', '', '1 km away', 'g'], ['2@idea', '', 'which way? no idea', 'r']],
   work: [['5@circle', 'out 1 + full circle = {r|7.28}'], ['7@head', 'out at an angle, cut back in'], ['8@half', 'round 210°, then straight 1 km'], ['10@6', '1.15 + 0.58 + 3.67 + 1 = {g|6.4}']], answer: ['10@6', '6.4 km'],
   set(s) {
-    const w = (n, q, o = 0) => s.wt(n, q) + o, K_ = 2.25, W = (p, y = 0) => [p[0] * K_, y, -(p[1] + .18) * K_];
+    const w = (n, q, o = 0) => s.wt(n, q) + o, K_ = 2.38, W = (p, y = 0) => [p[0] * K_, y, -(p[1] + .18) * K_];
     s.add(lie(rect(30, 40), '#9aab8c', 0, -.3, 0));
     const r = rng('fog55');
     for (let i = 0; i < 46; i++) { const x = (r() - .5) * 11, z = (r() - .5) * 15; s.add(lie(soft(circ(.3 + r() * .7, 9, .25, i), 3), ['#8b9e7e', '#a9b998', '#82937a'][i % 3], x, -.2 + (i % 7) * .006, z, .03)); }
@@ -38,11 +38,11 @@ F.QQ55 = lesson({
     // the ring one kilometre out, dotted
     for (let i = 0; i < 64; i++) { const a = i / 64 * TAU, p = W(arcP(a), -.14); s.add(G(B(.11, .03, .035, '#fff4dc')).at(...p).ry(a + PI / 2)); }
     // the road: a long dark strip with a dashed middle
-    const road = (op) => { const o = G(lie(rect(.62, 14), '#3d3a46', 0, 0, 0, .04), ...N(17, i => lie(rect(.08, .42), '#ffd23c', 0, .03, -6.6 + i * .82, .03))); if (op < 1) o.traverse(m => { if (m.isMesh) m.material = mat('#4a4658', { op }); }); s.add(o); return o; };
+    const road = (op) => { const o = G(lie(rect(.62, 14), '#3d3a46', 0, 0, 0, .04), ...N(17, i => lie(rect(.08, .42), '#ffd23c', 0, .03, -6.6 + i * .82, .03))); if (op < 1) o.traverse(m => { if (m.isMesh) m.material = mat(`#4a4658@${op}`); }); s.add(o); return o; };
     const rd = road(1), ghosts = N(5, () => road(.22));
     const setRoad = (o, a, y = -.08) => { const p = W(arcP(a), y); o.position.set(p[0] + .31 * cos(a), y, p[2] - .31 * sin(a)); o.rotation.y = a; };
     // fog: thin sheets drifting over the edges
-    const fog = N(16, i => { const o = lie(soft(circ(1 + r() * .9, 8, .3, i), 4), '#f4f4f8', 0, 0, 0, .02); o.traverse(m => { if (m.isMesh) m.material = mat('#f2f3f8', { op: .3 }); }); s.add(o); const side = i % 2 ? 1 : -1; return { o, x: side * (2.9 + r() * 1.8), z: -7 + i * .95, ph: r() * 9, x0: (r() - .5) * 6, z0: (r() - .5) * 7 }; });
+    const fog = N(16, i => { const o = lie(soft(circ(1 + r() * .9, 8, .3, i), 4), '#f4f4f8', 0, 0, 0, .02); o.traverse(m => { if (m.isMesh) m.material = mat('#f4f5fa@.42'); }); s.add(o); const side = i % 2 ? 1 : -1; return { o, x: side * (2.9 + r() * 1.8), z: -7 + i * .95, ph: r() * 9, x0: (r() - .5) * 6, z0: (r() - .5) * 7 }; });
     const t2 = w(2, 'road', -.2), tw = w(2, 'idea', -.3), o5 = w(5, 'Walk'), c5 = w(5, 'circle', -1), c5e = w(5, "you'd", .2), t7 = w(7, 'head'), c7 = w(7, 'cut'), r8 = w(8, 'follow'), l8 = w(8, 'leave'), l8e = w(8, 'kilometre', .2), a9 = w(9, 'try'), a9e = s.u[8].e + .2;
     const d0 = RO, d1 = RO + Math.tan(A55), d2 = d1 + PI * 7 / 6, d3 = d2 + 1;
     // how much of each walk has been drawn, in km
@@ -63,8 +63,8 @@ F.QQ55 = lesson({
       fog.forEach((f, i) => { const k = i < 8 ? 1 - clear : 0; const x = lerp(f.x, f.x0, k), z = lerp(f.z, f.z0, k); f.o.position.set(x + .35 * sin(t * .35 + f.ph), .5 + (i % 4) * .08, z); f.o.visible = !(t > 1.2 && i < 8 && k < .05 && abs(f.x) < 3); });
       // the walker is wherever the drawn path ends
       const on = come(t); const g = s.gst;
-      if (t < g) { const P = t >= t7 ? along(BEST, best(t)) : full(t) > 0 && t < w(6, 'need') ? along(FULL, full(t)) : [[0, 0]]; const q = P[P.length - 1], p = W(q, -.05); man.visible = t > 2.2; man.position.set(...p); man.quaternion.identity(); man.rotation.x = -.75; man.scale.setScalar(.62); }
-      car.visible = t > s.u[10].s - .5; if (car.visible) car.position.set(lerp(6, 1.9, eo((t - s.u[10].s + .5) / 1.6)), 1.2, -2.7);
+      if (t < g) { const P = t >= t7 ? along(BEST, best(t)) : full(t) > 0 && t < w(6, 'need') ? along(FULL, full(t)) : [[0, 0]]; const q = P[P.length - 1], p = W(q, -.05); man.visible = t > 2.2; man.position.set(...p); man.quaternion.identity(); man.rotation.x = -.95; man.scale.setScalar(1.02); }
+      car.visible = t > s.u[10].s - .5; if (car.visible) car.position.set(lerp(6, 2.3, eo((t - s.u[10].s + .5) / 1.6)), 1.2, -.7);
     };
   },
   draw(k) {
@@ -113,9 +113,9 @@ F.QQ63 = lesson({
     s.add(B(8.3, .035, .035, '#e8cf9a', 0, 1.32, -.1));
     const oval = (a, b, n = 30) => N(n, i => [a * cos(i / n * TAU), b * sin(i / n * TAU)]);
     const COL = [['#cfc4b2', '#b4a894'], ['#ff4f3c!', '#c8301f'], ['#43d46a!', '#1f8f46']];
-    const lantern = () => { const o = G(B(.022, .45, .022, '#e8cf9a', 0, .72, 0), B(.34, .12, .2, '#3a2216', 0, .62, 0), B(.34, .12, .2, '#3a2216', 0, -.74, 0), B(.04, .28, .04, '#ffc93c', 0, -1.02, 0)); o.sk = COL.map(([c, rib]) => { const g = G(up(oval(.39, .66), c, 0, 0, 0, .12), ...[-.34, 0, .34].map(y => B(.78 * Math.sqrt(1 - (y / .66) ** 2), .03, .02, rib, 0, y, .085))); o.add(g); return g; }); o.halo = up(circ(.54, 30), '#c8863a', 0, 0, -.16, .02); o.add(o.halo); s.add(o); return o; };
+    const lantern = () => { const o = G(B(.022, .45, .022, '#e8cf9a', 0, .72, 0), B(.34, .12, .2, '#3a2216', 0, .62, 0), B(.34, .12, .2, '#3a2216', 0, -.74, 0), B(.04, .28, .04, '#ffc93c', 0, -1.02, 0)); o.sk = COL.map(([c, rib]) => { const g = G(up(oval(.39, .66), c, 0, 0, 0, .12), ...[-.34, 0, .34].map(y => B(.78 * Math.sqrt(1 - (y / .66) ** 2), .03, .02, rib, 0, y, .085))); o.add(g); return g; }); o.halo = up(circ(.54, 30), '#c8863a', 0, 0, -.16, .02); o.add(o.halo); s.add(o); o.scale.set(1.04, 1.36, 1); return o; };
     const lamps = N(9, lantern);
-    const t2 = w(2, 'each'), b3 = w(3, '3', -.2), bq = s.u[3].s - .3, on6 = [w(6, '8'), w(6, 'works'), w(6, '2'), w(6, '2', .3), w(6, '2#2'), w(6, '2#2', .3), w(6, '2#3'), w(6, '2#4', .2)], chk = w(6, 'check', -.4), t7 = w(7, 'add'), red = w(7, 'red'), all7 = w(7, '1'), green = w(8, 'green'), all8 = w(8, '7'), may = w(9, 'Maybe'), c9 = w(9, '512', -.2), c9e = s.u[8].e + .1;
+    const t2 = w(2, 'each'), b3 = w(3, '3', -.2), bq = s.u[2].e + .3, on6 = [w(6, '8'), w(6, 'works'), w(6, '2'), w(6, '2', .3), w(6, '2#2'), w(6, '2#2', .3), w(6, '2#3'), w(6, '2#4', .2)], chk = w(6, 'check', -.4), t7 = w(7, 'add'), red = w(7, 'red'), all7 = w(7, '1'), green = w(8, 'green'), all8 = w(8, '7'), may = w(9, 'Maybe'), c9 = w(9, '512', -.2), c9e = s.u[8].e + .1;
     const CHECKS = [[0, 2, 4], [1, 3, 5], [2, 4, 6], [3, 5, 7], [0, 3, 6], [1, 4, 7], [0, 1, 2], [5, 6, 7]];
     const state = t => { let c = N(9, () => 0), n = 8, idx = -1;
       if (t < s.u[2].s) c = N(9, () => 0);
@@ -129,7 +129,7 @@ F.QQ63 = lesson({
     s.sfx.push(...on6.map(t => ({ n: 'click', t, g: .4 })), { n: 'wrong', t: b3 + .5, g: .3 }, { n: 'wrong', t: all7 + .5, g: .3 }, { n: 'wrong', t: all8 + .5, g: .3 }, { n: 'ding', t: chk + 1.2, g: .4 });
     const rest = { at: [0, 0, 0], az: 0, el: 2, fov: 34, h: 14.2 }; orbit(s, keys([0, .2, 0], 2, rest, 14.4, 4, 6), .1);
     const sg = signboard(s, 'POINT72', 'Red and green lights #63', [0, .2, 0], 2);
-    const man = s.P.m.root; const box = G(B(.78, .46, .28, '#d8a060', 0, 0, 0), B(.84, .09, .32, '#b97a35', 0, .46, 0)); const blink = N(7, i => { const o = up(circ(.085, 14), ['#ff4f3c!', '#43d46a!', '#ffd23c!'][i % 3], -.36 + i * .12, .6 + .12 * sin(i * 2.4), .17, .03); box.add(o); return o; }); box.position.set(.12, .56, .36); man.add(box);
+    const man = s.P.m.root; const box = G(B(.78, .46, .28, '#d8a060', 0, 0, 0), B(.84, .09, .32, '#b97a35', 0, .46, 0)); const blink = N(7, i => { const o = up(circ(.085, 14), ['#ff4f3c!', '#43d46a!', '#ffd23c!'][i % 3], -.36 + i * .12, .6 + .12 * sin(i * 2.4), .17, .03); box.add(o); return o; }); box.position.set(.34, .28, .4); box.scale.setScalar(.72); man.add(box);
     const come = guest(s, 'm', { x: 500, y: 640, h: 235 });
     return t => { sg(t); const q = state(t), grow = eio((t - t7) / .6);
       lamps.forEach((o, i) => { const sw = .05 * sin(t * 1.3 + i * .7); o.visible = i < 8 || (t < bq) || (t > t7); const x = t < s.u[5].s - .1 ? X(i) : lerp(XL(i, 8), X(i), grow); const drop = i === 8 && t > t7 && t < t7 + .6 ? 3 * (1 - eo((t - t7) / .5)) : 0; o.position.set(x, .2 + drop, .05); o.rotation.z = sw * .5;
@@ -141,18 +141,18 @@ F.QQ63 = lesson({
     const { t, s, P } = k, T = s.T, { X, XL, state } = T; if (t < 2.4 || t >= s.gst) return; const q = state(t), grow = eio((t - T.t7) / .6);
     const xx = i => t < s.u[5].s - .1 ? X(i) : lerp(XL(i, 8), X(i), grow);
     const n = t < T.bq || t > T.t7 ? 9 : 8;
-    if (t > s.wt(3, "can't") - .4) for (let i = 0; i < n; i++) { const p = P([xx(i), -1.45, 0]); k.disc(String(i + 1), p[0], p[1], 31, 'w', { tc: '#3a2216' }); }
+    if (t > s.wt(3, "can't") - .4) for (let i = 0; i < n; i++) { const p = P([xx(i), -1.65, 0]); k.disc(String(i + 1), p[0], p[1], 31, '#fff4dc', { tc: '#3a2216' }); }
     // three lanterns picked out, with the gap between them measured
-    const triple = (L, c, q0, bad) => { if (q0 <= 0) return; const top = L.map(i => P([xx(i), 1.55, 0])); for (let j = 0; j < 2; j++) { const a = top[j], b = top[j + 1], f = cl(q0 * 2 - j), h = 105; if (f <= 0) continue; const arc = N(17, m => { const u = m / 16 * f; return [lerp(a[0], b[0], u), lerp(a[1], b[1], u) - h * sin(PI * u)]; }); k.pts(arc, c, 12); if (f >= 1) k.tag(`${L[j + 1] - L[j]}`, [(a[0] + b[0]) / 2, a[1] - h - 34], c, { z: 52 }); }
+    const triple = (L, c, q0, bad) => { if (q0 <= 0) return; const top = L.map(i => P([xx(i), 1.55, 0])); for (let j = 0; j < 2; j++) { const a = top[j], b = top[j + 1], f = cl(q0 * 2 - j), h = 76; if (f <= 0) continue; const arc = N(17, m => { const u = m / 16 * f; return [lerp(a[0], b[0], u), lerp(a[1], b[1], u) - h * sin(PI * u)]; }); k.pts(arc, c, 12); if (f >= 1) k.tag(`${L[j + 1] - L[j]}`, [(a[0] + b[0]) / 2, a[1] - h - 34], c, { z: 52 }); }
       L.forEach(i => { const p = P([xx(i), .2, .1]); k.pts(N(29, j => [p[0] + 56 * cos(j / 28 * TAU), p[1] + 88 * sin(j / 28 * TAU)]), c, 9, { a: cl(q0 * 3) }); });
-      if (bad && q0 >= 1) { const p = P([xx(L[1]), 3.55, 0]); k.cross(p[0], p[1], 40, 'r', 1, 15); } };
+      if (bad && q0 >= 1) { const p = P([xx(L[1]), .2, .2]); k.disc('', p[0], p[1], 46, '#fff4dc'); k.cross(p[0], p[1], 26, 'r', 1, 13); } };
     if (t > T.b3 && t < T.bq) triple([1, 3, 5], 'r', k.on({ t: T.b3 }, .8), true);
-    if (t > T.chk && t < T.t7) { const m = Math.min(T.CHECKS.length - 1, Math.floor((t - T.chk) / Math.max(.25, (T.t7 - T.chk - .1) / T.CHECKS.length))); const L = T.CHECKS[m]; triple(L, 'w', 1, false); const same = q.c[L[0]] === q.c[L[1]] && q.c[L[1]] === q.c[L[2]]; const p = P([xx(L[1]), 3.55, 0]); if (!same) k.tick(p[0], p[1], 38, 'n', 1, 14); }
+    if (t > T.chk && t < T.t7) { const m = Math.min(T.CHECKS.length - 1, Math.floor((t - T.chk) / Math.max(.25, (T.t7 - T.chk - .1) / T.CHECKS.length))); const L = T.CHECKS[m]; triple(L, 'w', 1, false); const same = q.c[L[0]] === q.c[L[1]] && q.c[L[1]] === q.c[L[2]]; const p = P([xx(L[1]), .2, .2]); if (!same) { k.disc('', p[0], p[1], 46, '#fff4dc'); k.tick(p[0], p[1], 27, 'n', 1, 12); } }
     if (t > T.all7 && t < T.green) triple([0, 4, 8], 'r', k.on({ t: T.all7 }, .7), true);
     if (t > T.all8 && t < T.may) triple([6, 7, 8], 'n', k.on({ t: T.all8 }, .7), true);
-    if (q.idx >= 0) { const L = badIn(q.c); if (L) triple(L, q.c[L[0]] === 1 ? 'r' : 'n', 1, true); k.tag(`${q.idx + 1} of 512: broken`, [540, P([0, -1.95, 0])[1]], 'g', { z: 56 }); }
-    if (t > T.may && t < T.c9) k.tag('a different first 8?', [540, P([0, -1.95, 0])[1]], 'w', { z: 56 });
-    if (t > s.u[9].s) k.dim([XL(0, 8), -2.0, 0], [XL(7, 8), -2.0, 0], '8 lights', 'g', { k: k.on('10@8', .5), z: 56 });
+    if (q.idx >= 0) { const L = badIn(q.c); if (L) triple(L, q.c[L[0]] === 1 ? 'r' : 'n', 1, true); k.tag(`${q.idx + 1} of 512: broken`, [540, P([0, -2.15, 0])[1]], 'g', { z: 56 }); }
+    if (t > T.may && t < T.c9) k.tag('a different first 8?', [540, P([0, -2.15, 0])[1]], 'w', { z: 56 });
+    if (t > s.u[9].s) k.dim([XL(0, 8), -2.2, 0], [XL(7, 8), -2.2, 0], '8 lights', 'g', { k: k.on('10@8', .5), z: 56 });
     if (t > s.wt(2, 'string') && t < T.b3) k.tag('how long?', [540, P([0, 2.6, 0])[1]], 'w', { z: 56, k: k.on('2@string', .3) });
   },
 });
@@ -160,20 +160,20 @@ F.QQ63 = lesson({
 // ------------------------------------------------------------------ 133 · there and back. Banks at 0 and 10 m, ice at 2, 5, 6 and 7
 const ICE = [2, 5, 6, 7];
 F.QQ133 = lesson({
-  skin, n: 13, ask: 4, feats: ['Brainteasers', 'Logic games', 'Quant puzzles'], mood: 'day', look: look([.62, .8, .95], [.85, .92, 1], { key: [1.1, 1.1, 1.14] }), post: paper, music: 'heist*.55', cy: [830, 960, 665], y0: 992, rowZ: 46, rowH: 60,
+  skin, n: 13, ask: 4, feats: ['Brainteasers', 'Logic games', 'Quant puzzles'], mood: 'day', look: look([.62, .8, .95], [.85, .92, 1], { key: [1.1, 1.1, 1.14] }), post: paper, music: 'heist*.55', cy: [830, 960, 630], y0: 992, rowZ: 46, rowH: 60,
   cast: { f: ['s2 h:bob/brown t:puffer/red l:navy f:brown nomark lash hat:beanie/yellow', 0, 0, 0, { to: 'cam', arm: 'rest' }] },
   acts: { 12: 'f:think+shrug' },
   facts: [['2@4', '', '4 bits of ice'], ['2@back', '', 'there and back', 'g'], ['3@sinks', 'ice', 'sinks after 1 jump', 'r']],
   work: [['6@all', 'use all 4 going: {r|10 m back}'], ['7@every', 'there: 5 m, 2 m, 3 m'], ['7@back', 'back: 4 m, 4 m, 2 m'], ['10@5', 'one trip skips the first: {g|5 m}']], answer: ['11@5', '5 metres'],
   set(s) {
-    const w = (n, q, o = 0) => s.wt(n, q) + o, U = .7, X = m => (m - 5) * U;
+    const w = (n, q, o = 0) => s.wt(n, q) + o, U = .6, X = m => (m - 5) * U;
     s.add(lie(rect(30, 40), '#2f86bd', 0, -.34, 0));
     const r = rng('r133'); const waves = N(60, i => { const o = lie(soft([[-.35, 0], [0, .05], [.35, 0], [0, -.02]], 3), i % 2 ? '#7cc4e8' : '#4fa4d4', 0, -.28, 0, .02); s.add(o); return { o, x: (r() - .5) * 7, z: r() * 18, v: .25 + r() * .3 }; });
     // the two banks, snowy, with a ragged edge
     for (const q of [-1, 1]) { const edge = N(29, i => [q * (5 * U + .12 + .13 * abs(sin(i * 2.3))), -14 + i]); s.add(lie([[q * 12, -14], ...edge, [q * 12, 14]], '#a9c6e0', 0, -.2, 0, .12), lie([[q * 12, -14], ...edge.map(p => [p[0] + q * .14, p[1]]), [q * 12, 14]], '#f6faff', 0, -.05, 0, .1)); }
     const pine = (x, z, k) => { const o = G(B(.14, .3, .1, '#7a4a2a'), ...[0, 1, 2].map(i => up([[-.55 + i * .11, 0], [.55 - i * .11, 0], [0, .62]], i % 2 ? '#2f7a5c' : '#246048', 0, .25 + i * .34, .04 * i)), up([[-.12, 0], [.12, 0], [0, .16]], '#ffffff', 0, 1.39, .12)).at(x, 0, z); o.scale.setScalar(k); o.rotation.x = -.45; s.add(o); };
     for (const [x, z, k] of [[-4.5, -2.6, 1.1], [-4.2, -4.6, 1.3], [4.4, -2.4, 1.2], [4.7, -4.9, 1], [-4.7, 2.9, .9], [4.4, 3.3, 1.1], [-4.3, 5.2, 1.2], [4.6, 5.6, .9], [-4.6, -7, 1], [4.3, -7.3, 1.2]]) pine(x, z, k);
-    const floe = m => { const P = [[-.3, -.85], [.05, -1], [.31, -.7], [.27, .1], [.32, .75], [-.02, 1], [-.31, .72], [-.26, -.05]]; const o = G(lie(P, '#9fd6f2', 0, -.1, 0, .16), lie(P.map(p => [p[0] * .86, p[1] * .92]), '#f4fcff', 0, .08, 0, .05)); o.position.set(X(m), 0, 0); s.add(o); return o; };
+    const floe = m => { const P = [[-.25, -.85], [.04, -1], [.26, -.7], [.23, .1], [.27, .75], [-.02, 1], [-.26, .72], [-.22, -.05]]; const o = G(lie(P, '#9fd6f2', 0, -.1, 0, .16), lie(P.map(p => [p[0] * .86, p[1] * .92]), '#f4fcff', 0, .08, 0, .05)); o.position.set(X(m), 0, 0); s.add(o); return o; };
     const ice = ICE.map(floe);
     // ---- jumps: [start, from m, to m]. Each floe sinks as she leaves it
     const J = [], reset = [], sinkAt = [];
@@ -198,23 +198,23 @@ F.QQ133 = lesson({
     return t => { sg(t);
       for (const v of waves) v.o.position.set(v.x + .08 * sin(t + v.z), -.28, ((v.z + t * v.v) % 18) - 9);
       ice.forEach((o, i) => { const k = sunk(i, t); o.visible = k < 1; o.position.y = -.55 * ei(k) + .025 * sin(t * 2.2 + i * 1.7) + (t > 2.3 && t < a3 ? hop(t, w(2, '4') + i * .14, .4, .25) : 0) + (i === 0 && t > n9 && t < o10 ? .06 * sin((t - n9) * 8) + .08 : 0); o.rotation.z = k * .5; });
-      come(t); if (t < s.gst) { const p = where(t); man.visible = t > 1.4; man.quaternion.identity(); man.rotation.y = p.y > 0 ? .7 * p.face : 0; man.scale.setScalar(.56); man.position.set(X(p.m) + (p.m === 0 ? -.42 : p.m === 10 ? .42 : 0), .1 + p.y, .1); }
+      come(t); if (t < s.gst) { const p = where(t); man.visible = t > 1.4; man.quaternion.identity(); man.rotation.y = p.y > 0 ? .7 * p.face : 0; man.scale.setScalar(.92); man.position.set(X(p.m) + (p.m === 0 ? -.36 : p.m === 10 ? .36 : 0), .1 + p.y, .1); }
     };
   },
   draw(k) {
     const { t, s, P } = k, T = s.T, { X } = T; if (t < 2.4 || t >= s.gst) return;
     // the ruler: where everything is
-    const q = k.on('2@river', .5); if (q > 0) { const a = P([X(0), 0, 1.75]), b = P([X(10), 0, 1.75]); k.seg(a[0], a[1], lerp(a[0], b[0], q), lerp(a[1], b[1], q), 'w', 8); [0, ...ICE, 10].forEach((m, i) => { const p = P([X(m), 0, 1.75]); k.seg(p[0], p[1] - 16, p[0], p[1] + 16, 'w', 7, { a: cl(q * 6 - i) }); k.tag(String(m), [p[0], p[1] + 58], 'w', { z: 46, a: cl(q * 6 - i) }); }); const e = P([X(5), 0, 1.75]); if (t < s.u[4].s) k.tag('metres', [e[0], e[1] + 128], 'w', { z: 44 }); }
+    const q = k.on('2@river', .5); if (q > 0) { const a = P([X(0), 0, 2.7]), b = P([X(10), 0, 2.7]); k.seg(a[0], a[1], lerp(a[0], b[0], q), lerp(a[1], b[1], q), 'w', 8); [0, ...ICE, 10].forEach((m, i) => { const p = P([X(m), 0, 2.7]); k.seg(p[0], p[1] - 16, p[0], p[1] + 16, 'w', 7, { a: cl(q * 6 - i) }); k.tag(String(m), [p[0], p[1] + 58], 'w', { z: 46, a: cl(q * 6 - i) }); }); const e = P([X(5), 0, 2.7]); if (t < s.u[4].s) k.tag('metres', [e[0], e[1] + 128], 'w', { z: 44 }); }
     // jumps drawn as arcs: out above, back below
-    const arc = (m0, m1, c, f, label, below) => { if (f <= 0) return; const a = P([X(m0), .15, 0]), b = P([X(m1), .15, 0]), h = 34 + abs(m1 - m0) * 13, y0 = below ? 1 : -1, base = below ? P([X(5), -.1, .9])[1] : P([X(5), 1.05, 0])[1]; const pts = N(21, i => { const u = i / 20 * f; return [lerp(a[0], b[0], u), base + y0 * h * sin(PI * u)]; }); k.pts(pts, c, 12); if (f >= .99) { const e = pts[pts.length - 1], p = pts[pts.length - 2]; k.arrow(p[0], p[1], e[0], e[1], c, 12, { h: 28 }); k.tag(label, [(a[0] + b[0]) / 2, base + y0 * (h + (below ? -38 : 40))], c, { z: 46 }); } };
+    const arc = (m0, m1, c, f, label, below) => { if (f <= 0) return; const a = P([X(m0), .15, 0]), b = P([X(m1), .15, 0]), h = 30 + abs(m1 - m0) * 12, y0 = below ? 1 : -1, base = P([X(5), .1, below ? 1.0 : -1.0])[1]; const pts = N(21, i => { const u = i / 20 * f; return [lerp(a[0], b[0], u), base + y0 * h * sin(PI * u)]; }); k.pts(pts, c, 12); if (f >= .99) { const e = pts[pts.length - 1], p = pts[pts.length - 2]; k.arrow(p[0], p[1], e[0], e[1], c, 12, { h: 28 }); k.tag(label, [(a[0] + b[0]) / 2, base + y0 * (h + (below ? 36 : 40))], c, { z: 46 }); } };
     const f = a => cl((t - a) / .45);
     const R = s.u;
     if (t > T.s6 && t < R[6].s - .1) { [[0, 2], [2, 5], [5, 6], [6, 7], [7, 10]].forEach(([a, b], i) => { const at = lerp(T.s6, T.s6e, i / 4); if (abs(b - a) > 1) arc(a, b, 'b', f(at), `${b - a}`); else arc(a, b, 'b', f(at), '1'); });
       if (t > T.fail) { arc(10, 0, 'r', cl((t - T.fail) / .6), '10 m'); const p = P([X(5), 0, 0]); k.cross(p[0], p[1], 60, 'r', cl((t - T.fail - .5) / .3), 18); } }
-    if (t > T.s7 && t < R[8].s - .2) { [[0, 5], [5, 7], [7, 10]].forEach(([a, b], i) => arc(a, b, 'b', f(T.s7 + i * .6), `${b - a} m`)); [[10, 6], [6, 2], [2, 0]].forEach(([a, b], i) => arc(a, b, 'g', f(T.bk + i * .6), `${a - b} m`)); 
+    if (t > T.s7 && t < R[8].s - .2) { [[0, 5], [5, 7], [7, 10]].forEach(([a, b], i) => arc(a, b, 'b', f(T.s7 + i * .6), `${b - a} m`)); [[10, 6], [6, 2], [2, 0]].forEach(([a, b], i) => arc(a, b, 'g', f(T.bk + i * .6), `${a - b} m`, true)); 
       if (t > R[7].s) { k.dim([X(0), 1.4, 0], [X(5), 1.4, 0], '', 'r', { k: k.on('8@5', .5), w: 14 }); if (k.past('8@5')) k.tag('longest: 5 m', [540, 345], 'r', { z: 58, k: k.on('8@5', .3) }); } }
     if (t > T.n9 && t < R[11].s - .4) { const p = P([X(2), 0, 0]); const r = 70 + 6 * sin(t * 7); if (t < T.o10 + 1) k.pts(N(29, j => [p[0] + r * .75 * cos(j / 28 * TAU), p[1] + r * sin(j / 28 * TAU)]), 'g', 11, { a: k.on('9@first', .3) }); if (k.past('9@one') && t < T.o10) k.tag('one way only', [p[0] + 60, P([X(2), 1.6, 0])[1]], 'g', { z: 52, k: k.on('9@one', .3) }); }
-    if (t > T.o10) { arc(0, 5, 'r', cl((t - T.o10) / .8), '5 m'); if (t > s.wt(10, '5') - .1) k.dim([X(0), -.1, 1.0], [X(5), -.1, 1.0], '5 m, no way round it', 'r', { k: k.on('10@5', .5), z: 48 }); }
+    if (t > T.o10) { arc(0, 5, 'r', cl((t - T.o10) / .8), '5 m'); if (t > s.wt(10, '5') - .1) k.dim([X(0), -.1, 1.5], [X(5), -.1, 1.5], '5 m, no way round it', 'r', { k: k.on('10@5', .5), z: 48 }); }
     // the question the voice asks
     if (t > s.wt(3, 'once') - .1 && t < s.u[3].s) k.tag('one use each', [540, 345], 'r', { z: 56, k: k.on('3@once', .3) });
   },
@@ -224,13 +224,13 @@ F.QQ133 = lesson({
 const TRACE = (() => { const L = [], p = []; let seen = 1; const safe = (r, c) => p.every((q, i) => q !== c && abs(q - c) !== r - i); const go = r => { if (r === 8) return true; for (let c = 0; c < 8; c++) if (safe(r, c)) { p.push(c); seen++; L.push({ p: [...p], seen }); if (go(r + 1)) return true; p.pop(); } return false; }; go(0); return L; })();
 const ALL = (() => { const out = []; let seen = 1; const snaps = []; const go = p => { if (p.length === 8) { out.push([...p]); return; } const r = p.length; for (let c = 0; c < 8; c++) if (p.every((q, i) => q !== c && abs(q - c) !== r - i)) { p.push(c); seen++; snaps.push({ p: [...p], seen }); go(p); p.pop(); } }; go([]); return { out, snaps, seen }; })();
 F.QQ256 = lesson({
-  skin, n: 13, ask: 4, feats: ['Quant puzzles', 'Brainteasers', 'Timed OA prep'], mood: 'night', look: look([.04, .08, .18], [.1, .18, .3], { key: [1.14, 1.1, 1.08] }), post: paper, music: 'western*.55', cy: [830, 950, 665], y0: 992, rowZ: 46, rowH: 60,
+  skin, n: 13, ask: 4, feats: ['Quant puzzles', 'Brainteasers', 'Timed OA prep'], mood: 'night', look: look([.04, .08, .18], [.1, .18, .3], { key: [1.14, 1.1, 1.08] }), post: paper, music: 'western*.55', cy: [830, 950, 660], y0: 992, rowZ: 46, rowH: 60,
   cast: { s: ['s4 h:crop/black t:hoodie/green l:brown f:brown nomark hat:beanie/red', 0, 0, 0, { to: 'cam', arm: 'hold' }] },
   acts: { 12: 's:worry+hold' },
   facts: [['2@8', '', '8 campfires, 8 × 8'], ['3@same', 'no shared', 'row or column', 'r'], ['3@diagonal', 'or', 'diagonal', 'r']],
   work: [['7@exactly', 'exactly 1 fire in every row'], ['8@first', 'take the first safe square'], ['9@no', 'stuck? go back a row'], ['10@2,000', 'only about {g|2,000} layouts']], answer: ['11@92', '92 ways'],
   set(s) {
-    const w = (n, q, o = 0) => s.wt(n, q) + o, D = .73, X = c => (c - 3.5) * D, Z = r => (r - 3.5) * D;
+    const w = (n, q, o = 0) => s.wt(n, q) + o, D = .69, X = c => (c - 3.5) * D, Z = r => (r - 3.5) * D;
     s.add(lie(rect(30, 40), '#1e4a3c', 0, -.3, 0), lie(rect(8 * D + .3, 8 * D + .3), '#e8cf9a', 0, -.2, 0, .1));
     for (let r = 0; r < 8; r++) for (let c = 0; c < 8; c++) s.add(lie(rect(D - .035, D - .035), (r + c) % 2 ? '#3f7f4c' : '#5c9c5a', X(c), -.1, Z(r), .06));
     const rg = rng('c256'); for (let i = 0; i < 80; i++) { const a = rg() * TAU, d = 4.2 + rg() * 3; s.add(lie(circ(.1 + rg() * .2, 9, .35, i), ['#2c6049', '#173a30', '#34704f'][i % 3], d * cos(a), -.22, d * sin(a) * 1.2, .04)); }
@@ -241,8 +241,8 @@ F.QQ256 = lesson({
     const fire = () => { const logs = G(...[-.6, .6].map(a => G(B(.56, .1, .12, '#8a5530', 0, 0, 0)).ry(a)), ...N(7, i => disc(.065, '#c3cbd8', .3 * cos(i / 7 * TAU), -.02, .24 * sin(i / 7 * TAU), .08))); const fl = G(up(flame(.72, .26), '#ff6a2a!', 0, 0, 0), up(flame(.5, .17), '#ffb52a!', 0, 0, .05), up(flame(.29, .09), '#fff27a!', 0, 0, .1)).at(0, .06, 0); fl.rotation.x = -.55; const smoke = N(3, i => up(circ(.1 + i * .035, 12, .15, i), '#b9c2d4', 0, 0, 0, .02)); const o = G(lie(circ(.33, 20), '#ffb44a', 0, -.05, 0, .02), logs, fl, ...smoke); o.fl = fl; o.glow = o.children[0]; o.smoke = smoke; s.add(o); return o; };
     const fires = N(8, fire);
     const spark = N(34, () => { const o = lie(circ(.075, 8), '#ffe14d!', 0, 0, 0, .03); s.add(o); return o; });
-    const wait = i => [X(i), Z(7) + 1.05], at = (r, c) => [X(c), Z(r)];
-    const mid = [3, 3], b3 = w(3, 'row'), bq = s.u[3].s - .3, t6 = w(6, '4', -.6), t7 = w(7, 'exactly'), p8 = [w(8, 'first'), w(8, 'first#2'), w(8, 'next'), w(8, 'Then'), w(8, 'next#2', .1)], dead = w(9, 'no', -.1), back9 = w(9, 'back'), mv = w(9, 'move'), g10 = s.u[9].s, g10e = w(10, '2,000', .2), g92 = w(11, 'ways', -.25), g11 = g92 - .9, out = s.u[11].s - .55;
+    const wait = i => [X(i), Z(7) + .9], at = (r, c) => [X(c), Z(r)];
+    const mid = [3, 3], b3 = w(3, 'row'), bq = s.u[2].e + .3, t6 = s.u[5].s - .5, t7 = w(7, 'exactly'), p8 = [w(8, 'first'), w(8, 'first#2'), w(8, 'next'), w(8, 'Then'), w(8, 'next#2', .1)], dead = w(9, 'no', -.1), back9 = w(9, 'back'), mv = w(9, 'move'), g10 = s.u[9].s, g10e = w(10, '2,000', .2), g92 = w(11, 'ways', -.25), g11 = g92 - .9, out = s.u[11].s - .55;
     const state = t => { const P = [], lit = N(8, () => 1); let cur = -1, seen = null, spot = N(8, i => wait(i));
       if (t > b3 - .5 && t < bq) spot[0] = at(...mid);
       if (t > t6 && t < t7) { const r = rng('j' + Math.floor((t - t6) * 7)); const used = new Set(); spot = N(8, () => { let q; do q = Math.floor(r() * 64); while (used.has(q)); used.add(q); return at(Math.floor(q / 8), q % 8); }); }
@@ -254,26 +254,26 @@ F.QQ256 = lesson({
       return { spot, cur, seen }; };
     s.T = { g92, X, Z, D, state, b3, bq, t6, t7, p8, dead, back9, mv, g10, g10e, g11, out, mid, at };
     s.sfx.push(...p8.map(t => ({ n: 'pop', t, g: .35 })), { n: 'wrong', t: dead + .2, g: .3 }, { n: 'slide', t: mv, g: .45 }, { n: 'fire', t: t7, g: .3 }, { n: 'ding', t: g92, g: .5 }, { n: 'whoosh', t: out, g: .7 });
-    const rest = { at: [0, 0, .25], az: 0, el: 62, fov: 34, h: 15.4 }; orbit(s, keys([0, .5, -.3], 62, rest, 15.2, 4, 6), .1);
-    const sg = signboard(s, 'DRW', 'Eight campfires #256', [0, .5, -.3], 62);
+    const rest = { at: [0, 0, .1], az: 0, el: 50, fov: 34, h: 15.4 }; orbit(s, keys([0, .5, -.3], 50, rest, 15.2, 4, 6), .1);
+    const sg = signboard(s, 'DRW', 'Eight campfires #256', [0, .5, -.3], 50);
     const man = s.P.s.root; const stick = G(B(.05, .95, .04, '#8a5530', 0, 0, 0), R(.19, .24, .14, '#fff4dc', 0, .9, 0, .06)); stick.position.set(.3, .55, .42); stick.rotation.z = -.5; man.add(stick);
     const come = guest(s, 's', { x: 420, y: 610, h: 230 });
     return t => { sg(t); const q = state(t), prev = state(t - .18), gone = cl((t - out - .15) / .35), moving = t > t6 && t < t7 || t > g10 && t < g11 + 1.5;
       fires.forEach((o, i) => { const a = prev.spot[i], b = q.spot[i]; let x = b[0], z = b[1]; if (!moving) { const p2 = state(t - .09).spot[i]; x = (a[0] + p2[0] + b[0]) / 3; z = (a[1] + p2[1] + b[1]) / 3; }
-        o.position.set(x, hop(t, w(2, '8') + i * .09, .4, .35), z); const born = back(cl((t - 1.5 - i * .06) / .4)); o.scale.setScalar(Math.max(.01, born));
+        o.position.set(x, hop(t, w(2, '8') + i * .09, .4, .35), z); const born = back(cl((t - 1.5 - i * .06) / .4)); o.scale.setScalar(Math.max(.01, born * 1.1));
         const f = 1 + .12 * sin(t * 11 + i * 2.1); o.fl.visible = gone < 1; o.fl.scale.set(1 - gone * .8, Math.max(.01, f * (1 - gone)), 1); o.fl.rotation.z = -1.1 * hop(t, out, .5, 1) + .06 * sin(t * 7 + i); o.glow.visible = gone < .5;
         o.smoke.forEach((m, j) => { const age = ((t - out) * .9 + j / 3 + i * .13) % 1; m.visible = gone > .7; m.position.set(.12 * sin(t * 2 + j + i), .15 + age * 1.1, -age * .25); m.scale.setScalar(.4 + age); }); });
       // sparks running out from the first fire: along its row, column and both diagonals
-      const on = t > b3 - .1 && t < bq; spark.forEach((o, i) => { const dirs = [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [-1, -1], [1, -1], [-1, 1]], d = dirs[i % 8], step = 1 + Math.floor(i / 8), r = mid[0] + d[1] * step, c = mid[1] + d[0] * step; const when_ = i % 8 < 2 ? b3 : i % 8 < 4 ? w(3, 'column') : w(3, 'diagonal'); o.visible = on && r >= 0 && r < 8 && c >= 0 && c < 8 && t > when_ + step * .07; if (o.visible) { o.position.set(X(c), .02, Z(r)); o.scale.setScalar(1 + .35 * sin(t * 9 + i)); } });
+      const on = t > b3 - .1 && t < bq; spark.forEach((o, i) => { const dirs = [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [-1, -1], [1, -1], [-1, 1]], d = dirs[i % 8], step = 1 + Math.floor(i / 8), r = mid[0] + d[1] * step, c = mid[1] + d[0] * step; const when_ = i % 8 < 2 ? b3 : i % 8 < 4 ? w(3, 'column') : w(3, 'diagonal'); o.visible = on && r >= 0 && r < 8 && c >= 0 && c < 8 && t > when_ + step * .07; if (o.visible) { o.position.set(X(c), .02, Z(r)); o.scale.setScalar(2 + .5 * sin(t * 9 + i)); } });
       come(t); };
   },
   draw(k) {
     const { t, s, P } = k, T = s.T, { X, Z, D, at } = T; if (t < 2.4 || t >= s.gst) return;
     const cell = (r, c, col, a = 1, fill) => { const h = D * .46; k.pts([[X(c) - h, .02, Z(r) - h], [X(c) + h, .02, Z(r) - h], [X(c) + h, .02, Z(r) + h], [X(c) - h, .02, Z(r) + h]].map(P), col, 7, { close: 1, a, fill }); };
     const x = (r, c, col = 'r', q = 1, z = 17) => { const p = P([X(c), .05, Z(r)]); k.cross(p[0], p[1], z, col, q, 9); };
-    const head = (str, col, z = 56) => k.tag(str, [540, 345], col, { z });
+    const head = (str, col, z = 56) => k.tag(str, [540, 318], col, { z: Math.min(z, 52) });
     // two on one line is not allowed
-    if (t > T.b3 - .1 && t < T.bq) { const l = [[T.b3 + .5, 3, 6], [s.wt(3, 'column') + .3, 6, 3], [s.wt(3, 'diagonal') + .3, 5, 5]]; for (const [a, r, c] of l) if (t > a) x(r, c, 'r', cl((t - a) / .25), 34); }
+    if (t > T.b3 - .1 && t < T.bq) { const R_ = (a, b, q) => { if (q <= 0) return; const A = P([X(a[1]), .05, Z(a[0])]), B_ = P([X(b[1]), .05, Z(b[0])]), M_ = P([X(3), .05, Z(3)]); for (const E of [A, B_]) k.seg(M_[0], M_[1], lerp(M_[0], E[0], q), lerp(M_[1], E[1], q), 'g', 10); }; R_([3, 0], [3, 7], k.on({ t: T.b3 }, .5)); R_([0, 3], [7, 3], k.on('3@column', .4)); R_([0, 0], [7, 7], k.on('3@diagonal', .4)); R_([0, 6], [6, 0], k.on('3@diagonal', .4)); const l = [[T.b3 + .5, 3, 6], [s.wt(3, 'column') + .3, 6, 3], [s.wt(3, 'diagonal') + .3, 5, 5]]; for (const [a, r, c] of l) if (t > a) x(r, c, 'r', cl((t - a) / .25), 34); }
     if (t > T.t6 && t < T.t7) head('over 4,000,000,000 ways', 'r', 58);
     if (t >= T.t7 && t < s.u[7].s - .1) { for (let r = 0; r < 8; r++) { const q = cl((t - T.t7 - r * .2) / .25); if (q <= 0) continue; const h = D * .47; k.pts([[X(0) - h, 0, Z(r) - h], [X(7) + h, 0, Z(r) - h], [X(7) + h, 0, Z(r) + h], [X(0) - h, 0, Z(r) + h]].map(P), 'g', 6, { close: 1, a: q }); const p = P([X(7) + .72, 0, Z(r)]); k.disc('1', p[0], p[1], 27, 'g', { k: q }); } }
     // one row at a time: which squares are safe in the next row

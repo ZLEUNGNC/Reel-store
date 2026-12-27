@@ -51,7 +51,7 @@ F.QQ494 = lesson({
     s.sfx.push({ n: 'swish', t: X.paint, g: .5 }, { n: 'swish', t: X.paint + .5, g: .4 }, { n: 'slide', t: X.cut, g: .5 }, { n: 'pop', t: X.one, g: .4 }, { n: 'pop', t: X.inner, g: .4 }, { n: 'whoosh', t: X.shell, g: .4 }, { n: 'click', t: X.sit, g: .5 }, ...N(6, i => ({ n: 'click', t: X.six + i * .1, g: .35 })), { n: 'whoosh', t: X.big, g: .4 }, ...N(6, i => ({ n: 'click', t: X.layers + i * .1, g: .35 })), { n: 'slide', t: X.add, g: .4 }, { n: 'thud', t: X.eight, g: .4 });
     signOn0(s, 'POINT72', 'Painted cube #494', 0, 0, 0);
     const iso = (h, at = [0, -.3, 0], el = 27, az = 33) => ({ at, az, el, h, fov: 14 });
-    orbit(s, [[{ t: 0 }, { at: [0, 0, 0], az: 0, el: 0, h: 17, fov: 7 }, 0], [{ t: 1.2 }, iso(17.5, [0, -.3, 0], 12, 14), 1.5], [{ t: X.cut }, iso(22), 1.3], [{ t: X.ask - .2 }, iso(23), 1], [{ t: X.shell }, iso(25), 1], [{ t: X.big - .1 }, iso(22), .8], [{ t: X.layers }, iso(25), .8], [{ t: X.add - .5 }, iso(23, [0, -1.2, 0]), .9], [{ t: X.quip }, iso(22, [1.6, -1.5, 0], 16, 14), 1]], .1);
+    orbit(s, [[{ t: 0 }, { at: [0, 0, 0], az: 0, el: 0, h: 17, fov: 7 }, 0], [{ t: 1.2 }, iso(17.5, [0, -.3, 0], 12, 14), 1.5], [{ t: X.cut }, iso(22), 1.3], [{ t: X.ask - .2 }, iso(23), 1], [{ t: X.shell }, iso(26), 1], [{ t: X.big - .1 }, iso(22), .8], [{ t: X.layers }, iso(25), .8], [{ t: X.add - .5 }, iso(23, [0, -1.2, 0]), .9], [{ t: X.quip }, iso(22, [1.6, -1.5, 0], 16, 14), 1]], .1);
     const man = guest(s, 'a', { from: 'right', x: 815, y: 640, h: 290, yaw: -.35, keep: 1 }); paint(s, 'a', WHT);
     const pb = G(B(.09, .09, .05, RED, 0, -.04, 0), B(.1, .05, .06, BLK, 0, .05, 0), B(.03, .17, .03, YEL, 0, .1, 0)); pb.position.set(0, .03, .08); pb.rz(.5); pb.scale.setScalar(1.8); pb.in(s.P.a.arms[1].grip);
     return t => { man(t);
@@ -60,7 +60,7 @@ F.QQ494 = lesson({
       const sweep = lerp(-3.4, 3.4, cl((t - X.paint) / 1.5)); const cut = eio((t - X.cut) / .6), one = eio((t - X.one) / .5) * (1 - eio((t - X.ask) / .5)), inn = eio((t - X.inner) / .6) * (1 - eio((t - X.ask) / .5)), shell = eio((t - X.shell) / .7), sit = eio((t - X.sit) / .7);
       A.L.forEach(o => { const q = o.q, painted = q.p[0] < sweep; let red = q.out.map(v => v && painted); let gap = 1 + .24 * cut - .14 * eio((t - X.again) / .5); let push = 0; const cat = t >= X.inner - .1 && t < X.ask + .2 || t >= X.shell; if (cat && q.k === 1) red = [1, 1, 1]; if (cat && q.k === 0) red = [0, 0, 0];
         let vis = true; push = one * (q.k === 1 ? 1.15 : 0) + inn * (q.k === 1 ? .45 : q.k > 1 ? 2.4 : 0); if (inn > .9 && q.k > 1) vis = false;
-        if (t >= X.shell) { push = q.k === 1 ? lerp(2.2, 1.35, sit) * shell : q.k > 1 ? shell * 4 : 0; if (q.k > 1 && shell > .75) vis = false; }
+        if (t >= X.shell) { push = q.k === 1 ? lerp(1.7, 1.3, sit) * shell : q.k > 1 ? shell * 4 : 0; if (q.k > 1 && shell > .75) vis = false; }
         const d = q.dir, p = q.p.map((v, i) => v * gap + d[i] * push); o.position.set(...p); o.visible = vis; o.red(red); });
       // the 8 wide one. first only the plates and the middle, the middle falls into 6 layers, then the whole cube comes back
       if (big) { const grow = back(cl((t - X.big - .25) / .5)); Z8.scale.setScalar(lerp(.6, 1, grow)); const lay_ = eio((t - X.layers) / .5) * (1 - eio((t - X.faces) / .5)), whole = eio((t - X.add) / 1); Z8.L.forEach(o => { const q = o.q; o.visible = q.k < 2 || whole > .05; const red = q.k === 0 ? [0, 0, 0] : whole > .6 ? q.out : [1, 1, 1]; o.red(red); let gap = lerp(1.04, 1, whole); const d = q.dir, push = q.k === 1 ? lerp(1.3, 0, whole) : q.k > 1 ? (1 - whole) * 3.5 : 0; const p = q.p.map((v, i) => v * gap + d[i] * push); if (q.k === 0) p[1] += (q.y - 3.5) * .42 * lay_; if (q.k === 1) { const f = lay_; d.forEach((v, i) => p[i] += v * 1.1 * f); } o.position.set(...p); }); }
@@ -86,8 +86,8 @@ F.QQ494 = lesson({
     if (t > X.L36 && t < X.faces) N(6, i => tag('36', [-3.3, (i - 2.5) * 1.05, 1.9], 'w', X.L36 + i * .08, { z: 58 }));
     if (t > X.faces + .3 && t < X.add) { const PL8 = [[0, 3.5, 0], [0, 0, 3.6], [3.6, 0, 0], [-3.6, 0, 0], [0, -3.5, 0], [0, 0, -3.6]]; PL8.forEach((p, i) => tag('36', p, 'r', X.F36 + i * .07, { z: 70 })); if (t > X.F36 + .5) { tag('clean 216', [290, 372], 'w', X.F36 + .5, { z: 54 }); tag('1 side 216', [790, 372], 'r', X.F36 + .5, { z: 54 }); } }
     if (t > X.six2 && t < X.add) tag('same!', [0, 0, 2.3], 'w', X.six2, { z: 90 });
-    const edge = [[-2.55, -2.95, 2.75], [2.55, -2.95, 2.75]];
-    if (t > X.add + .5 && t < X.ans) { const u = 5 / 8; k.dim(edge[0], [-2.5 + u, -2.95, 2.75], '', 'r', { k: cl((t - X.add - .5) / .3), w: 12 }); k.dim([-2.5 + u, -2.95, 2.75], [2.5 - u, -2.95, 2.75], '6', 'w', { k: cl((t - X.add - .7) / .3), z: 66, dy: 62, w: 9 }); k.dim([2.5 - u, -2.95, 2.75], edge[1], '', 'r', { k: cl((t - X.add - .9) / .3), w: 12 }); tag('+1', [-2.3, -3, 2.75], 'r', X.add + .6, { z: 56, dy: 62 }); tag('+1', [2.3, -3, 2.75], 'r', X.add + 1, { z: 56, dy: 62 }); if (t > X.eight) tag('8 wide', [540, 372], 'r', X.eight, { z: 76 }); }
+    const edge = [[-2.55, -2.95, 2.75], [2.55, -2.95, 2.75]], top_ = edge.map(p => [p[0], 2.7, p[2]]);
+    if (t > X.add + .5 && t < X.ans) { const u = 5 / 8; k.dim(top_[0], [-2.5 + u, 2.7, 2.75], '', 'r', { k: cl((t - X.add - .5) / .3), w: 12 }); k.dim([-2.5 + u, 2.7, 2.75], [2.5 - u, 2.7, 2.75], '6', 'w', { k: cl((t - X.add - .7) / .3), z: 66, dy: 62, w: 9 }); k.dim([2.5 - u, 2.7, 2.75], top_[1], '', 'r', { k: cl((t - X.add - .9) / .3), w: 12 }); tag('+1', [-2.3, 2.7, 2.75], 'r', X.add + .6, { z: 56, dy: 62 }); tag('+1', [2.3, 2.7, 2.75], 'r', X.add + 1, { z: 56, dy: 62 }); if (t > X.eight) tag('8 wide', [540, 372], 'r', X.eight, { z: 76 }); }
     if (t > X.ans && t < fade) { k.dim(edge[0], edge[1], '8', 'r', { k: cl((t - X.ans) / .3), z: 72, dy: 50, w: 10 }); k.dim([2.75, -2.95, 2.55], [2.75, -2.95, -2.55], '8', 'r', { k: cl((t - X.ans - .25) / .3), z: 72, dx: 60, dy: 30, w: 10 }); k.dim([-2.85, -2.5, 2.7], [-2.85, 2.5, 2.7], '8', 'r', { k: cl((t - X.ans - .5) / .3), z: 72, dx: -55, w: 10 }); }
   },
 });
@@ -115,8 +115,8 @@ F.QQ221 = lesson({
     s.sfx.push({ n: 'train', t: X.in_, g: .4 }, { n: 'horn', t: X.waitT, g: .3 }, ...N(6, i => ({ n: 'click', t: X.arr + i * .13, g: .35 })), ...[X.one, X.h1, X.h2, X.h3, X.h4].map(t => ({ n: 'pop', t, g: .5 })), { n: 'wrong', t: X.none, g: .3 }, { n: 'pop', t: X.f4, g: .4 }, { n: 'pop', t: X.six, g: .4 }, { n: 'thud', t: X.all, g: .45 });
     signOn0(s, 'JPMORGAN CHASE', 'Nobody can move #221', 0, 0, 1);
     orbit(s, [[{ t: 0 }, { at: [0, 0, 0], az: 0, el: 89.9, h: 17, fov: 7 }, 0], [{ t: 1.2 }, top(17.6, [0, 0, 0]), 1], [{ t: X.arr }, top(19.5, [0, 0, 0]), 1], [{ t: s.wt(6) - .3 }, top(23.5, [0, 0, .05]), 1], [{ t: X.quip }, tilt(23.5, 58, [1.2, 0, -.4]), 1.1]], .08);
-    const man = guest(s, 'c', { from: 'right', x: 850, y: 640, h: 290, yaw: -.3, keep: 1 }); paint(s, 'c', WHT);
-    const mic = G(C(.028, .06, .17, RED, 0, 0, 0, 14), C(.065, .065, .03, BLK, 0, .17, 0, 14), C(.018, .018, .06, BLK, 0, -.05, 0, 8)); mic.position.set(0, -.02, .06); mic.rz(.8); mic.in(s.P.c.arms[1].grip);
+    const man = guest(s, 'c', { from: 'right', x: 885, y: 655, h: 290, yaw: -.3, keep: 1 }); paint(s, 'c', WHT);
+    const mic = G(C(.028, .06, .17, RED, 0, 0, 0, 14), C(.065, .065, .03, BLK, 0, .17, 0, 14), C(.018, .018, .06, BLK, 0, -.05, 0, 8)); mic.position.set(0, -.02, .06); mic.rz(.8); mic.scale.setScalar(1.6); mic.in(s.P.c.arms[1].grip);
     return t => { man(t);
       trains.forEach((q, j) => { const e = eo((t - X.in_ - j * .09) / .7); q.o.visible = e > 0; let go = 0; const bump = (t0, d = .5) => { const k = (t - t0) / d; if (k > 0 && k < 1) go += .28 * sin(PI * k * 2) * (1 - k); };
           bump(X.waitT + j * .05); if ([1, 2, 3, 5].includes(q.i)) bump(X.none, .7); if (q.i === 4) bump(X.stuck, .7); if (q.i === 6) bump(X.six + .4, .7); bump(X.all, .8);
@@ -171,7 +171,7 @@ F.QQ10 = lesson({
     signOn0(s, 'OPTIVER', 'Fifteen and fourteen #10', 0, 0, 1.4);
     orbit(s, [[{ t: 0 }, { at: [0, 0, 0], az: 0, el: 89.9, h: 17, fov: 7 }, 0], [{ t: 1.2 }, tilt(17, 72, [0, 0, .2], 0, 14), 1.3], [{ t: s.u[3].s - .3 }, tilt(17.5, 74, [0, 0, 0], 0, 14), 1], [{ t: s.wt(5) - .3 }, tilt(23.5, 74, [0, 0, -.35], 0, 14), 1], [{ t: X.quip }, tilt(23, 50, [1.3, 0, .8], 0, 22), 1.1]], .08);
     const man = guest(s, 'r', { from: 'right', x: 850, y: 640, h: 290, yaw: -.3, keep: 1 }); paint(s, 'r', WHT);
-    const spoon = G(S(.065, RED, 0, .34, 0, 2).sc(1, 1.45, .5), B(.032, .3, .025, BLK, 0, .0, 0)); spoon.position.set(0, -.02, .06); spoon.rz(.45); spoon.in(s.P.r.arms[1].grip);
+    const spoon = G(S(.075, BLK, 0, .34, -.012, 2).sc(1, 1.45, .4), S(.058, YEL, 0, .34, .012, 2).sc(1, 1.45, .4), B(.04, .3, .03, BLK, 0, .0, 0)); spoon.position.set(0, -.02, .06); spoon.rz(.45); spoon.scale.setScalar(2.1); spoon.in(s.P.r.arms[1].grip);
     return t => { man(t); const { i } = s.gapAt(t), now = s.snaps[i], before = s.snaps[Math.max(0, i - 1)]; const k = i ? eio((t - now.t) / Math.min(.3, .9 * ((s.snaps[i + 1]?.t ?? 1e9) - now.t))) : 1;
       const board = t > X.board && t < X.quip + .2;
       ORDER.forEach((n, j) => { const o = tiles[n]; const a = before.pos[n], b = now.pos[n]; let x = PX(lerp(a[1], b[1], k)), z = PX(lerp(a[0], b[0], k)), y = 0, ry = 0, sc = 1; const born = cl((t - .9 - j * .04) / .3); o.visible = born > 0; y += 2 * (1 - eo(born));

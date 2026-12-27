@@ -86,7 +86,7 @@ F.QQ325 = lesson({
 }
 // ================================================================== 471 · free money. A dealing board: the price can go anywhere, but the two tickets hold what you get on one line
 {
-const PY = p => (p - 100) * .042, mix3 = (a, b, k) => a.map((v, i) => lerp(v, b[i], k));
+const PY = p => (p - 100) * .036, mix3 = (a, b, k) => a.map((v, i) => lerp(v, b[i], k));
 F.QQ471 = lesson({
   ...base, skin: { ...SK.hacker, askZ: 80 }, n: 13, ask: 5, feats: ['quant_puzzles', 'brainteasers', 'interview_questions'], music: 'lofi*.6', cy: [800, 930, 640], y0: 990,
   cast: { c: ['s4 h:slick/black t:puffer/slate l:dark f:black hat:bowler/slate beard:dark nomark', 0, 0, 0, { to: 'cam', arm: 'shrug', talk: 'shrug' }] }, acts: { 12: 'c:smug+shrug+look>cam', 13: 'c:sus+shrug+look>cam' },
@@ -105,7 +105,7 @@ F.QQ471 = lesson({
     const them = G(S(.36, '#8a8a8a', 0, .85, 0, 2), C(.3, .62, 1.1, '#6a6a6a', 0, -.7, 0, 20)); s.add(them);
     const coins = N(6, () => { const o = G(C(.24, .24, .08, '#ffb838!', 0, -.04, 0, 20), T(.17, .02, '#5a3a00', 0, .05, 0, 20).rx(PI / 2)); o.rotation.x = PI / 2; s.add(o); return o; });
     // the one line you always get, and the price rail beside it
-    const bar = G(B(5.6, .09, .1, '#ffb838!', .35, -.045, -.25)); const rail = G(B(.09, 4.2, .1, '#9a9a9a', -2.95, -2.1, -.2), ...[-40, -20, 0, 20, 40].map(d => B(.3, .05, .1, '#9a9a9a', -2.95, d * .042 - .025, -.15))); const mark = G(poly([[-.28, -.2], [.12, -.2], [.38, 0], [.12, .2], [-.28, .2]], .14, '#ffffff!', 0, 0, .05)); s.add(bar, rail, mark);
+    const bar = G(B(5.6, .09, .1, '#ffb838!', .35, -.045, -.25)); const rail = G(B(.09, 4.2, .1, '#9a9a9a', -2.95, -2.1, -.2), ...[-40, -20, 0, 20, 40].map(d => B(.3, .05, .1, '#9a9a9a', -2.95, d * .036 - .025, -.15))); const mark = G(poly([[-.28, -.2], [.12, -.2], [.38, 0], [.12, .2], [-.28, .2]], .14, '#ffffff!', 0, 0, .05)); s.add(bar, rail, mark);
     // paid against got back
     const stacks = G(B(5.8, .1, .8, '#8a8a8a', 0, -2.06, 0)); s.add(stacks); const slabs = [-1.35, 1.35].map(x => N(10, i => { const o = G(R(1.7, .21, .5, '#6a6a6a', 0, 0, 0, .04)); o.position.set(x, -1.95 + i * .24, 0); stacks.add(o); return o; })); const extra = G(R(1.7, .55, .55, '#ffb838!', 0, 0, 0, .06)); extra.position.set(1.35, .46, 0); stacks.add(extra);
     const T_ = s.T_ = { share: w(2, 'share') - .2, buy: w(3, 'lets') - .2, sell: w(4, 'lets') - .2, own: w(7, 'buy') - .1, own2: w(7, 'ticket') - .1, give: w(8, 'sell') - .1, pay: w(8, '£10') + .25,
@@ -120,12 +120,12 @@ F.QQ471 = lesson({
     return t => { own(t); const A = t < T_.B, Bs = t >= T_.B && t < T_.C, Cs = t >= T_.C, pop = (o, k, sc = 1) => { o.visible = k > 0; o.scale.setScalar(Math.max(.01, back(cl(k))) * sc); };
       const o1 = eio((t - T_.own) / .7), o2 = eio((t - T_.own2) / .7), gv = eio((t - T_.give) / .8);
       bar.visible = rail.visible = mark.visible = Bs; stacks.visible = Cs;
-      them.visible = (A && t > T_.give - .2) || Bs; them.position.set(A ? 1.75 : 2.35, A ? -.85 : -.15, -.1); them.scale.setScalar(A ? Math.max(.01, back(cl((t - T_.give + .2) / .3))) : .7);
+      them.visible = (A && t > T_.give - .2) || Bs; them.position.set(A ? 1.75 : 2.35, A ? -1.0 : -.15, -.1); them.scale.setScalar(A ? Math.max(.01, back(cl((t - T_.give + .2) / .3))) : .7);
       if (A) {
         share.visible = t > 1.25; share.scale.setScalar(1); blank.forEach((o, i) => { pop(o, (t - w(2, '2') - i * .2) / .3); o.visible = o.visible && t < (i ? T_.sell : T_.buy); o.position.set(i ? 1.65 : -1.65, -.75, 0); }); pop(buy, (t - T_.buy) / .4); pop(sell, (t - T_.sell) / .4);
         share.position.set(...mix3([0, 1.3, 0], [-1.65, 1.05, 0], o1));
         sell.position.set(...mix3([1.65, -.75, 0], [-1.65, -.6, .1], o2)); sell.position.y += .5 * sin(PI * o2); sell.position.z += .5 * sin(PI * o2);
-        buy.position.set(...mix3(mix3([-1.65, -.75, 0], [1.75, .85, 0], o1), [1.75, .65, 0], gv)); buy.scale.multiplyScalar(lerp(1, .82, gv)); buy.position.z += .6 * sin(PI * o1);
+        buy.position.set(...mix3(mix3([-1.65, -.75, 0], [1.75, 1.05, 0], o1), [1.75, .98, 0], gv)); buy.scale.multiplyScalar(lerp(1, .82, gv)); buy.position.z += .6 * sin(PI * o1);
         coins.forEach((c, i) => { const q = cl((t - T_.pay - i * .09) / .6); c.visible = q > 0 && q < 1; c.position.set(lerp(1.4, -1.2, eio(q)), lerp(-.7, -1.55, q) + 1.4 * sin(PI * q), .6); });
       } else if (Bs) {
         blank.forEach(o => o.visible = false);
