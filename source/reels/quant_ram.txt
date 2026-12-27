@@ -1,0 +1,86 @@
+# 901 | only-knows-about-ram-pumps | Jane Street | HE ONLY KNOWS ABOUT RAM PUMPS
+voices n=rp int=liz you=jack
+n: Your Jane Street interview's in ten minutes. No plan. No notes. No *electricity*.
+n: So what's he going to talk about? *Ram pumps*.
+int: Tell me about *yourself*.
+you: I push water uphill. With no *electricity*.
+int: A time you worked in a *team*?
+you: There's two valves. When one opens, the other one *shuts*.
+int: What's your biggest *weakness*?
+you: I waste {nine|9} litres for every {one|1} I *lift*.
+int: And how do you handle *pressure*?
+you: Pressure's how it *works*.
+int: Where do you see yourself in {five|5} *years*?
+you: Same stream. Still going *clack*.
+int: Any questions for *us*?
+you: Have you got a *stream*?
+n: Practise your interview answers on simplytk.com, so you've got more than *one*. Comment *SimplyTK* below for the link.
+
+# 902 | built-his-own-ram | Bloomberg | HE BUILT HIS OWN RAM
+voices n=roblox int=mark ed=sam two=liznan
+n: No motor. No fuel. No electricity. His CV says he built a RAM *pump*. And nobody at Bloomberg's read the last *word*.
+int: You built your own *RAM*?
+ed: Last summer. In a *field*.
+int: With these *prices*? What did it cost?
+ed: Forty quid. It's mostly *pipe*.
+int: Forty *quid*? How many *gigs*?
+ed: About {four|4} litres a *minute*.
+int: And what do you *use* it for?
+ed: It's in a *stream*.
+int: He's *streaming* on it.
+two: Does it ever *crash*?
+ed: Sixty times a minute. That's how you know it's *working*.
+n: He starts on Monday. They've given him the *server room*.
+n: He got lucky. Practise real interview questions on simplytk.com. Comment *SimplyTK* below for the link.
+
+# 903 | nine-litres-fall | Goldman Sachs | NINE LITRES FALL. ONE CLIMBS.
+voices n=rp boss=grandpa dan=jack
+n: Goldman Sachs is on the {thirty-first|31st} floor. No motor. No fuel. No electricity. So how do you get the water *up there*?
+n: He's brought a *ram pump*.
+boss: What does it *do*?
+dan: Pushes water *uphill*.
+boss: Where's the *plug*?
+dan: There isn't *one*.
+boss: So what's it *run* on?
+dan: The *water*.
+boss: The water's pushing... the *water*.
+dan: Nine litres fall down. And that pushes {one|1} litre up to the *top*.
+boss: So nine of them do all the *work*. And one goes to the *top*.
+dan: *Yeah*.
+boss: That's this *building*.
+n: He starts on *Monday*.
+n: Over fifteen thousand students practise for interviews on simplytk.com. Comment *SimplyTK* below for the link.
+
+# 904 | pump-and-dump | Optiver | IS IT A PUMP AND DUMP?
+voices n=funny com=liznan kai=sam
+n: No motor. No fuel. No electricity. And Optiver's compliance team thinks it's a *scam*.
+com: Is this a *pump*?
+kai: Yeah. A really *good* one.
+com: And what does it do *after* it pumps?
+kai: It dumps {nine|9} *litres*.
+com: He's *admitted* it.
+com: Who else is *in* on this?
+kai: My *grandad*.
+com: How long's it been *going*?
+kai: Day and *night*. Since {nineteen sixty-one|1961}.
+com: And is it *liquid*?
+kai: It's *water*.
+n: It took them three weeks to find out it was a *pump*.
+n: Know your terms before your interview. Practise on simplytk.com. Comment *SimplyTK* below for the link.
+
+# 905 | natty-ram-pump | Citadel | NATTY OR NOT?
+voices n=roblox bro=cock pt=mark
+n: No motor. No fuel. No *rest days*. There's a ram pump in the *gym*. And the guy in the Citadel vest is *worried*.
+bro: What's he *on*?
+pt: *Water*.
+bro: Just *water*?
+pt: Just *water*.
+bro: How many *reps*?
+pt: Sixty a *minute*.
+bro: Since *when*?
+pt: *Tuesday*.
+bro: Does he ever take a *rest day*?
+pt: He hasn't got an *off* switch.
+bro: So is he *natty*?
+pt: He's not even *plugged in*.
+n: Consistency beats motivation. Do one question a day on simplytk.com. Comment *SimplyTK* below for the link.

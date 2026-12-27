@@ -53936,6 +53936,576 @@
 ]
 },
 {
+"id": "901",
+"slug": "only-knows-about-ram-pumps",
+"firm": "Jane Street",
+"title": "HE ONLY KNOWS ABOUT RAM PUMPS",
+"voices": {
+"n": "rp",
+"int": "liz",
+"you": "jack"
+},
+"lines": [
+{
+"who": "n",
+"text": "Your Jane Street interview's in ten minutes. No plan. No notes. No *electricity*.",
+"files": [
+"rp_dd7bcf404ca7"
+]
+},
+{
+"who": "n",
+"text": "So what's he going to talk about? *Ram pumps*.",
+"files": [
+"rp_e3a664b4716b"
+]
+},
+{
+"who": "int",
+"text": "Tell me about *yourself*.",
+"files": [
+"liz_8ac1726113b1"
+]
+},
+{
+"who": "you",
+"text": "I push water uphill. With no *electricity*.",
+"files": [
+"jack_fb620efcf4be"
+]
+},
+{
+"who": "int",
+"text": "A time you worked in a *team*?",
+"files": [
+"liz_df1c0c992609"
+]
+},
+{
+"who": "you",
+"text": "There's two valves. When one opens, the other one *shuts*.",
+"files": [
+"jack_f8ddf421224e"
+]
+},
+{
+"who": "int",
+"text": "What's your biggest *weakness*?",
+"files": [
+"liz_25b0c964e8fb"
+]
+},
+{
+"who": "you",
+"text": "I waste {nine|9} litres for every {one|1} I *lift*.",
+"files": [
+"jack_9e10a333acad"
+]
+},
+{
+"who": "int",
+"text": "And how do you handle *pressure*?",
+"files": [
+"liz_ad8866adc60b"
+]
+},
+{
+"who": "you",
+"text": "Pressure's how it *works*.",
+"files": [
+"jack_fe1188455351"
+]
+},
+{
+"who": "int",
+"text": "Where do you see yourself in {five|5} *years*?",
+"files": [
+"liz_daec49a72dc8"
+]
+},
+{
+"who": "you",
+"text": "Same stream. Still going *clack*.",
+"files": [
+"jack_ac0f4a1efe0b"
+]
+},
+{
+"who": "int",
+"text": "Any questions for *us*?",
+"files": [
+"liz_74b9f1174c89"
+]
+},
+{
+"who": "you",
+"text": "Have you got a *stream*?",
+"files": [
+"jack_5efc6f5a5427"
+]
+},
+{
+"who": "n",
+"text": "Practise your interview answers on simplytk.com, so you've got more than *one*. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_3deeab54fb69"
+]
+}
+]
+},
+{
+"id": "902",
+"slug": "built-his-own-ram",
+"firm": "Bloomberg",
+"title": "HE BUILT HIS OWN RAM",
+"voices": {
+"n": "roblox",
+"int": "mark",
+"ed": "sam",
+"two": "liznan"
+},
+"lines": [
+{
+"who": "n",
+"text": "No motor. No fuel. No electricity. His CV says he built a RAM *pump*. And nobody at Bloomberg's read the last *word*.",
+"files": [
+"roblox_121338ac4e02"
+]
+},
+{
+"who": "int",
+"text": "You built your own *RAM*?",
+"files": [
+"mark_6eedb9b0965f"
+]
+},
+{
+"who": "ed",
+"text": "Last summer. In a *field*.",
+"files": [
+"sam_1700d88d5ba3"
+]
+},
+{
+"who": "int",
+"text": "With these *prices*? What did it cost?",
+"files": [
+"mark_99de1203dd2c"
+]
+},
+{
+"who": "ed",
+"text": "Forty quid. It's mostly *pipe*.",
+"files": [
+"sam_a729de9969d8"
+]
+},
+{
+"who": "int",
+"text": "Forty *quid*? How many *gigs*?",
+"files": [
+"mark_ce377493a0fc"
+]
+},
+{
+"who": "ed",
+"text": "About {four|4} litres a *minute*.",
+"files": [
+"sam_e1ecad75a10c"
+]
+},
+{
+"who": "int",
+"text": "And what do you *use* it for?",
+"files": [
+"mark_cb791008ca47"
+]
+},
+{
+"who": "ed",
+"text": "It's in a *stream*.",
+"files": [
+"sam_c4d7e84b7896"
+]
+},
+{
+"who": "int",
+"text": "He's *streaming* on it.",
+"files": [
+"mark_08ed30f72f29"
+]
+},
+{
+"who": "two",
+"text": "Does it ever *crash*?",
+"files": [
+"liz_99311694d14b"
+]
+},
+{
+"who": "ed",
+"text": "Sixty times a minute. That's how you know it's *working*.",
+"files": [
+"sam_6e30f5602012"
+]
+},
+{
+"who": "n",
+"text": "He starts on Monday. They've given him the *server room*.",
+"files": [
+"roblox_d3b6b5b0d519"
+]
+},
+{
+"who": "n",
+"text": "He got lucky. Practise real interview questions on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"roblox_aa32df1c9ad1"
+]
+}
+]
+},
+{
+"id": "903",
+"slug": "nine-litres-fall",
+"firm": "Goldman Sachs",
+"title": "NINE LITRES FALL. ONE CLIMBS.",
+"voices": {
+"n": "rp",
+"boss": "grandpa",
+"dan": "jack"
+},
+"lines": [
+{
+"who": "n",
+"text": "Goldman Sachs is on the {thirty-first|31st} floor. No motor. No fuel. No electricity. So how do you get the water *up there*?",
+"files": [
+"rp_0b10a872b20c"
+]
+},
+{
+"who": "n",
+"text": "He's brought a *ram pump*.",
+"files": [
+"rp_b62f50144839"
+]
+},
+{
+"who": "boss",
+"text": "What does it *do*?",
+"files": [
+"grandpa_1e64f6b77a3d"
+]
+},
+{
+"who": "dan",
+"text": "Pushes water *uphill*.",
+"files": [
+"jack_ed251a825819"
+]
+},
+{
+"who": "boss",
+"text": "Where's the *plug*?",
+"files": [
+"grandpa_38b8b4078ce3"
+]
+},
+{
+"who": "dan",
+"text": "There isn't *one*.",
+"files": [
+"jack_0141beb09132"
+]
+},
+{
+"who": "boss",
+"text": "So what's it *run* on?",
+"files": [
+"grandpa_b04a6a70f03a"
+]
+},
+{
+"who": "dan",
+"text": "The *water*.",
+"files": [
+"jack_7860859d7740"
+]
+},
+{
+"who": "boss",
+"text": "The water's pushing... the *water*.",
+"files": [
+"grandpa_29ca8e7a5770"
+]
+},
+{
+"who": "dan",
+"text": "Nine litres fall down. And that pushes {one|1} litre up to the *top*.",
+"files": [
+"jack_6bd22f643b1c"
+]
+},
+{
+"who": "boss",
+"text": "So nine of them do all the *work*. And one goes to the *top*.",
+"files": [
+"grandpa_c603b1442810"
+]
+},
+{
+"who": "dan",
+"text": "*Yeah*.",
+"files": [
+"jack_0c3e41b86567"
+]
+},
+{
+"who": "boss",
+"text": "That's this *building*.",
+"files": [
+"grandpa_63401a5914be"
+]
+},
+{
+"who": "n",
+"text": "He starts on *Monday*.",
+"files": [
+"rp_5d57c383ad54"
+]
+},
+{
+"who": "n",
+"text": "Over fifteen thousand students practise for interviews on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_5ac3fbf8f4c2"
+]
+}
+]
+},
+{
+"id": "904",
+"slug": "pump-and-dump",
+"firm": "Optiver",
+"title": "IS IT A PUMP AND DUMP?",
+"voices": {
+"n": "funny",
+"com": "liznan",
+"kai": "sam"
+},
+"lines": [
+{
+"who": "n",
+"text": "No motor. No fuel. No electricity. And Optiver's compliance team thinks it's a *scam*.",
+"files": [
+"funny_83462a53f997"
+]
+},
+{
+"who": "com",
+"text": "Is this a *pump*?",
+"files": [
+"liz_f707e2b26fb9"
+]
+},
+{
+"who": "kai",
+"text": "Yeah. A really *good* one.",
+"files": [
+"sam_c6a0f10f9dfd"
+]
+},
+{
+"who": "com",
+"text": "And what does it do *after* it pumps?",
+"files": [
+"liz_994eeba64073"
+]
+},
+{
+"who": "kai",
+"text": "It dumps {nine|9} *litres*.",
+"files": [
+"sam_b9b768cbffaa"
+]
+},
+{
+"who": "com",
+"text": "He's *admitted* it.",
+"files": [
+"liz_f8c89b608d7a"
+]
+},
+{
+"who": "com",
+"text": "Who else is *in* on this?",
+"files": [
+"liz_2d723c275ee7"
+]
+},
+{
+"who": "kai",
+"text": "My *grandad*.",
+"files": [
+"sam_89ad88af2eb8"
+]
+},
+{
+"who": "com",
+"text": "How long's it been *going*?",
+"files": [
+"liz_2a0139f950bb"
+]
+},
+{
+"who": "kai",
+"text": "Day and *night*. Since {nineteen sixty-one|1961}.",
+"files": [
+"sam_46b613423960"
+]
+},
+{
+"who": "com",
+"text": "And is it *liquid*?",
+"files": [
+"liz_de8dcd6ba0d2"
+]
+},
+{
+"who": "kai",
+"text": "It's *water*.",
+"files": [
+"sam_e7026feb2d4f"
+]
+},
+{
+"who": "n",
+"text": "It took them three weeks to find out it was a *pump*.",
+"files": [
+"funny_f0491b08fc22"
+]
+},
+{
+"who": "n",
+"text": "Know your terms before your interview. Practise on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"funny_1874d49a98bc"
+]
+}
+]
+},
+{
+"id": "905",
+"slug": "natty-ram-pump",
+"firm": "Citadel",
+"title": "NATTY OR NOT?",
+"voices": {
+"n": "roblox",
+"bro": "cock",
+"pt": "mark"
+},
+"lines": [
+{
+"who": "n",
+"text": "No motor. No fuel. No *rest days*. There's a ram pump in the *gym*. And the guy in the Citadel vest is *worried*.",
+"files": [
+"roblox_b4ff737cf1e1"
+]
+},
+{
+"who": "bro",
+"text": "What's he *on*?",
+"files": [
+"cock_12f830d1d4a8"
+]
+},
+{
+"who": "pt",
+"text": "*Water*.",
+"files": [
+"mark_8de5d955ad9f"
+]
+},
+{
+"who": "bro",
+"text": "Just *water*?",
+"files": [
+"cock_3d5cb2bceca3"
+]
+},
+{
+"who": "pt",
+"text": "Just *water*.",
+"files": [
+"mark_9927c4bc9007"
+]
+},
+{
+"who": "bro",
+"text": "How many *reps*?",
+"files": [
+"cock_1af903cd6cd7"
+]
+},
+{
+"who": "pt",
+"text": "Sixty a *minute*.",
+"files": [
+"mark_4891eb92b158"
+]
+},
+{
+"who": "bro",
+"text": "Since *when*?",
+"files": [
+"cock_b09ec6b04d9b"
+]
+},
+{
+"who": "pt",
+"text": "*Tuesday*.",
+"files": [
+"mark_11e092909507"
+]
+},
+{
+"who": "bro",
+"text": "Does he ever take a *rest day*?",
+"files": [
+"cock_3cf32812bcea"
+]
+},
+{
+"who": "pt",
+"text": "He hasn't got an *off* switch.",
+"files": [
+"mark_15829d959a4a"
+]
+},
+{
+"who": "bro",
+"text": "So is he *natty*?",
+"files": [
+"cock_5b5d2d3f318a"
+]
+},
+{
+"who": "pt",
+"text": "He's not even *plugged in*.",
+"files": [
+"mark_2792ef55d0c4"
+]
+},
+{
+"who": "n",
+"text": "Consistency beats motivation. Do one question a day on simplytk.com. Comment *SimplyTK* below for the link.",
+"files": [
+"roblox_dd7c3f49d110"
+]
+}
+]
+},
+{
 "id": "301",
 "slug": "twas-the-night-before-christmas",
 "firm": "Goldman Sachs",
