@@ -263,7 +263,7 @@ F.QQ279 = lesson({
     s.sfx.push({ n: 'thud', t: t2 + .4, g: .3 }, { n: 'thud', t: w(3, 'put') + .1, g: .35 }, { n: 'wrong', t: w(6, 'boxed') + .1, g: .3 }, { n: 'thud', t: r3 + .4, g: .3 }, { n: 'thud', t: w(9, '5#2') + .1, g: .3 }, ...EX.map(([, tt]) => ({ n: 'pop', t: tt + .5, g: .3 })));
     const ISO = { at: [1.7, 1.0, 1.7], az: 45, el: 30, h: 22, fov: 14 }, NEAR = { at: [1.1, .7, 1.1], az: 45, el: 33, h: 12.5, fov: 14 };
     const sign = SIGN('CITADEL SECURITIES', 'Forty boxes in a corner #279');
-    orbit(s, [front(s, sign, [1.5, 2, 1.5], 45, 5.5, 7), [{ t: 1.05 }, ISO, 1.7], ['3', NEAR, .9], ['4+-.2', ISO, 1], ['6', NEAR, 1], ['8@longer+-.3', ISO, 1], [{ t: w(14, 'light') - .9 }, { at: [1.7, 1.0, 1.7], az: 45, el: 30, h: 22, fov: 14 }, .7]], .15);
+    orbit(s, [front(s, sign, [1.5, 2, 1.5], 45, 5.5, 7), [{ t: 1.05 }, ISO, 1.7], ['3', NEAR, .9], ['4+-.2', ISO, 1], ['6', NEAR, 1], ['8@longer+-.3', ISO, 1], ['9+-.2', { ...ISO, at: [ISO.at[0], ISO.at[1] + .55, ISO.at[2]], h: ISO.h * 1.17 }, 1.2], [{ t: w(14, 'light') - .9 }, { at: [1.7, 1.0, 1.7], az: 45, el: 30, h: 22, fov: 14 }, .7]], .15);
     const own = guest(s, 'l', { from: 'right', x: 810, y: 660, h: 220, roll: -.02 });
     return t => { own(t); for (const { m, mv } of boxes) { if (t < mv[0][0]) { m.visible = false; continue; } let p = mv[0][1]; for (let i = 0; i < mv.length; i++) { const [a, to, d, arc] = mv[i]; if (t < a) break; const from = i ? mv[i - 1][1] : sky(to), u = eio((t - a) / d); p = [lerp(from[0], to[0], u), lerp(from[1], to[1], u) + arc * sin(PI * u), lerp(from[2], to[2], u)]; } m.visible = p[1] < 8; m.position.set(...p); } };
   },
