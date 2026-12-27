@@ -149,7 +149,7 @@ F.QQ10 = lesson({
   work: [['5@swaps', 'each slide = 1 swap'], ['7@even', 'gap goes home: {r|even} swaps'], ['8@odd', '14 \u2194 15 is 1 swap: {r|odd}'], ['9@never', 'even is never odd']], answer: ['10@impossible', 'no, it\u2019s impossible'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o;
-    const X = s.X = { show: w(2, 'sliding') - .4, right: w(2, 'right') - .2, f14: w(2, '14') - .15, f15: w(2, '15') - .15, ask: w(3, 'slide') - .1, gapq: w(5, 'gap') - .2, count: w(5, 'count') - .15, board: w(6, 'chessboard') - .5, every: w(6, 'Every') - .05, other: w(6, 'other') - .2, home: w(7, 'end') - .2, start: w(7, 'started') - .2, takes: w(7, 'even') - 1.1, even: w(7, 'even') - .1, want: w(8, 'swap') - .2, one: w(8, '1') - .15, odd: w(8, 'odd') - .15, never: w(9, 'even') - .1, no: w(10, 'no') - .1, quip: s.u[10].s - .6, spoon: w(11, 'spoon') - .5 };
+    const X = s.X = { show: w(2, 'sliding') - .4, right: w(2, 'right') - .2, f14: w(2, '14') - .15, f15: w(2, '15') - .15, ask: w(3, 'slide') - .1, gapq: w(5, 'gap') - .2, count: w(5, 'count') - .15, board: w(6, 'chessboard') - .5, every: w(6, 'Every') - .05, other: w(6, 'other') - .2, home: w(7, 'gap') - .2, start: w(7, 'started') - .2, takes: w(7, 'even') - 1.1, even: w(7, 'even') - .1, want: w(8, 'swap') - .2, one: w(8, '1') - .15, odd: w(8, 'odd') - .15, never: w(9, 'even') - .1, no: w(10, 'no') - .1, quip: s.u[10].s - .6, spoon: w(11, 'spoon') - .5 };
     // table, tray, and the chessboard hidden under the tiles
     s.add(B(60, .2, 60, WHT, 0, -1, 0), R(7.5, .55, 7.5, BLK, 0, -.8, 0, .2), ...[-1, 1].flatMap(q => [R(.45, .55, 7.5, RED, q * 3.55, -.3, 0, .12), R(7.5, .55, .45, RED, 0, -.3, q * 3.55, .12)]));
     const squares = N(16, i => { const r = i / 4 | 0, c = i % 4; const o = B(TS - .02, .06, TS - .02, (r + c) % 2 ? YEL : RED, PX(c), -.25, PX(r)); s.add(o); return o; });
@@ -162,7 +162,7 @@ F.QQ10 = lesson({
     seq(X.count, [14, 15, 13], .42); seq(X.count + 1.5, [13, 15, 14], .16);
     seq(X.every + .25, [14], 1); seq(X.other + .2, [15], 1); seq(X.other + .95, [15, 14], .28);
     // the gap walks a loop and comes home: up, left, down, right
-    const loop = [12, 11, 14, 12]; const t7 = X.home - .1, step = Math.max(.45, (X.even - t7 - .3) / 4); seq(t7, loop, step); seq(X.want - .7, [12, 14, 11, 12], .12); s.loop = { t7, step };
+    const loop = [12, 11, 14, 12]; const t7 = X.home - .1, step = Math.min(1, Math.max(.45, (X.even - t7 - .3) / 4)); seq(t7, loop, step); seq(X.want - .7, [12, 14, 11, 12], .12); s.loop = { t7, step };
     mv.sort((a, b) => a.t - b.t); if (process.env.DBG) console.log(mv.map(m => m.n + '@' + m.t.toFixed(2)).join(' '), JSON.stringify([X.ask, X.count, X.every, X.other, X.home, X.even, X.want]));
     // where everything is after each move
     let pos = {}, gap = [3, 3]; ORDER.forEach(n => pos[n] = home(n)); const snaps = [{ t: -1, pos: { ...pos }, gap }]; for (const m of mv) { const from = pos[m.n]; if (abs(from[0] - gap[0]) + abs(from[1] - gap[1]) !== 1) throw new Error('10: tile ' + m.n + ' is not next to the gap'); pos = { ...pos, [m.n]: gap }; gap = from; snaps.push({ t: m.t, pos, gap, n: m.n }); }
