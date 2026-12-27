@@ -140,7 +140,7 @@ F.QQ457 = lesson({
     if (t > J.same && !past(3)) k.tag('same speed', P([0, .1, 0]), 'r', { k: on('2@same', .3), z: 58 });
     // round the edge
     if (t > J.run && !past(6)) { const th = s.edge(t), c = q => [q * cos(q), 0]; const arc = N(30, i => { const a = th * i / 29; return [2.25 * cos(a), .03, -2.25 * sin(a)]; }); k.path(arc, BK, 9, { dash: [18, 16], casing: null }); k.path(N(30, i => { const a = th * i / 29, r = 2.25 * sin(a); return [r * cos(a), .03, -r * sin(a)]; }), 'r', 10); k.line([0, .03, 0], flat_(m), CM, 6);
-      if (t > J.cut + .25) { const q = P(at3(m, .6)); ring(k, q[0], q[1], 120, 100, cl((t - J.cut - .25) / .3), 11); k.tag('cut off!', q, 'r', { dy: -150, k: cl((t - J.cut - .25) / .3), z: 60 }); } }
+      if (t > J.cut + .25) { const q = P(at3(m, .6)); ring(k, q[0], q[1], 120, 100, cl((t - J.cut - .25) / .3), 11); k.tag('cut off!', q, 'r', { dy: 150, k: cl((t - J.cut - .25) / .3), z: 60 }); } }
     if (t > J.dont && t < J.look) { const q = P([2.6, .2, 0]); k.cross(q[0] - 40, q[1], 55, 'r', cl((t - J.dont) / .3), 15); }
     // the right angle
     const L1 = CH.L(1), end = CH.man(1), m0 = CH.m[0], l0 = CH.lion(0);
@@ -155,9 +155,9 @@ F.QQ457 = lesson({
       if (!past(10)) for (let i = 0; i < Math.min(4, Math.floor(p + .05)); i++) { const q = P(flat_([(CH.m[i][0] + CH.m[i + 1][0]) / 2, (CH.m[i][1] + CH.m[i + 1][1]) / 2])); k.disc(String(i + 1), q[0], q[1], 27, CR, { tc: BK }); }
       if (!past(9)) { if (t > J.look2 && t < J.short + 1.5) k.line(flat_(m, .4), flat_(l, .4), BK, 6, { dash: [16, 14], casing: CR });
         if (t > J.short) { const q = cl((t - J.short) / .3); [1, 2, 3, 4].forEach((n_, i) => { const y = 760 + i * 58, x = 70, wd = 330 / n_; if (p < i + .9) return; word(g, `run ${n_}`, [x + 55, y], 40, BK, q); k.seg(x + 130, y, x + 130 + wd, y, 'r', 22, { a: q }); }); } } }
-    if (past(9) && !past(10)) { const far = CH.far + .04; if (t > J.wall - 1) { k.path(N(61, i => [far * cos(i * TAU / 60), .03, far * sin(i * TAU / 60)]), BK, 7, { k: cl((t - J.wall + 1) / .8), dash: [18, 14], casing: CR }); const a = P([0, .03, far]), b = P([0, .03, RA]); k.arrow(a[0], a[1], b[0], b[1], 'r', 10, { k: on('9@wall', .3), h: 28 }); k.arrow(b[0], b[1], a[0], a[1], 'r', 10, { k: on('9@wall', .3), h: 28 }); k.tag('never gets to the wall', [540, b[1] + 60], 'r', { k: on('9@wall', .3), z: 52 }); }
-      k.tag(`runs: ${Math.max(1, Math.round(p))}`, P([0, .6, -RA]), 'w', { dy: -20, k: on(9, .3), z: 56 }); }
-    if (past(10) && !past(11)) { k.line(flat_(m, .45), flat_(l, .45), 'r', 12); k.tag('closer...', P(at3(m, 1.3)), 'r', { dy: -90, k: on('10@closer', .3), z: 62 }); if (past('10@never')) k.tag('never there', P(at3(m, 0)), 'w', { dy: 170, k: on('10@never', .3), z: 60 }); }
+    if (past(9) && !past(10)) { const far = CH.far + .04; if (t > J.wall - 1) { k.path(N(61, i => [far * cos(i * TAU / 60), .03, far * sin(i * TAU / 60)]), BK, 7, { k: cl((t - J.wall + 1) / .8), dash: [18, 14], casing: CR }); const a = P([0, .03, far]), b = P([0, .03, RA]); k.arrow(a[0], a[1], b[0], b[1], 'r', 10, { k: on('9@wall', .3), h: 28 }); k.arrow(b[0], b[1], a[0], a[1], 'r', 10, { k: on('9@wall', .3), h: 28 }); k.tag('never gets to the wall', [540, Math.min(930, b[1] + 60)], 'r', { k: on('9@wall', .3), z: 52 }); }
+      k.tag(`runs: ${Math.max(1, Math.round(p))}`, [540, 365], 'w', { k: on(9, .3), z: 56 }); }
+    if (past(10) && !past(11)) { k.line(flat_(m, .45), flat_(l, .45), 'r', 12); k.tag('closer...', [540, 370], 'r', { k: on('10@closer', .3), z: 62 }); if (past('10@never')) k.tag('never there', P(at3(m, 0)), 'w', { dy: 170, k: on('10@never', .3), z: 60 }); }
   },
 });
 // ------------------------------------------------------------------ 108 · a great painted plate on the wall of a party. Black line = they know each other, cream dashes = never met

@@ -65,7 +65,7 @@ F.QQ372 = lesson({
     const cross = [[1, 0], [1, 1], [1, 2], [1, 3], [0, 2], [2, 2]]; const big = net(s, cross, 1.5, () => [GOLD], [1, 1]).at(0, 0);
     const sheet = lie(rect(5.6, 6.9), CREAM, 0, .01, 0, .03); s.add(sheet);
     // line 3: all of them
-    const all = HEX.map(wide).map((P, i) => net(s, P, .29, () => [CREAM, RED]).at((i % 5 - 2) * 1.83, (Math.floor(i / 5) - 3) * 1.22));
+    const all = HEX.map(wide).map((P, i) => net(s, P, .31, () => [CREAM, RED]).at((i % 5 - 2) * 1.88, (Math.floor(i / 5) - 3) * 1.27));
     const bad = HEX.map(P => !folds(P));
     // line 6: the two kinds that fail
     const five = [[0, 0], [1, 0], [2, 0], [3, 0], [4, 0], [1, -1]], fn = net(s, norm(five), 1.35, () => [CREAM, RED], norm(five)[2]).at(0, 0);
@@ -74,24 +74,24 @@ F.QQ372 = lesson({
     // line 7: the row of four, then its six
     const demo = norm([[0, 0], [1, 0], [2, 0], [3, 0], [1, 1], [1, -1]]), dm = net(s, demo, 1.7, p => [p[1] === 1 ? GOLD : p[1] === 2 ? CORAL : CORAL], [1, 1]).at(0, 0);
     const demoCol = net(s, demo, 1.7, p => [p[1] === 1 ? GOLD : CORAL], [1, 1]).at(0, 0); dm.o.visible = false;
-    const six = G4.map((P, i) => net(s, P, .68, p => [P.filter(q => q[1] === p[1]).length === 4 ? GOLD : CORAL]).at((i % 2 ? 1 : -1) * 2.3, (Math.floor(i / 2) - 1) * 2.35));
-    const four = G3.map((P, i) => { const R_ = new Set(runs(P).cells); return net(s, P, .84, p => [R_.has(K2(p)) ? TEA : CREAM]).at((i % 2 ? 1 : -1) * 2.35, (i < 2 ? -1 : 1) * 1.55); });
+    const six = G4.map((P, i) => net(s, P, .62, p => [P.filter(q => q[1] === p[1]).length === 4 ? GOLD : CORAL]).at((i % 3 - 1) * 2.75, (i < 3 ? -1 : 1) * 1.3));
+    const four = G3.map((P, i) => { const R_ = new Set(runs(P).cells); return net(s, P, .8, p => [R_.has(K2(p)) ? TEA : CREAM]).at((i % 2 ? 1 : -1) * 2.15, (i < 2 ? -1 : 1) * 1.45 + .15); });
     const stair = net(s, G2[0], 1.6, p => [p[1] === 1 ? CREAM : CORAL]).at(0, 0);
     // line 10: the eleven, in their three groups
-    const slot = [...N(3, i => [(i - 1) * 2.7, -2.7]), ...N(3, i => [(i - 1) * 2.7, -1.15]), ...N(4, i => [(i - 1.5) * 2.25, .8]), [0, 2.75]];
+    const slot = [...N(3, i => [(i - 1) * 2.6, -2.5]), ...N(3, i => [(i - 1) * 2.6, -1.0]), ...N(4, i => [(i - 1.5) * 2.12, .8]), [0, 2.6]];
     const end = [...G4, ...G3, ...G2].map((P, i) => net(s, P, .47, () => [i < 6 ? GOLD : i < 10 ? TEA : CORAL]).at(...slot[i]));
     const t2 = s.u[1].s, cut1 = w(2, 'cut'), fo = w(2, 'fold', -.1), un = w(2, '6', -.35), t3 = s.u[2].s, t6 = s.u[5].s, t5r = w(6, '5', -.5), top = w(6, 'top', -.35), blk = w(6, 'block', -.55), t7 = s.u[6].s, wr = w(7, 'wraps'), lid = w(7, 'lid', -.1), bot = w(7, 'bottom', -.1), giv = w(7, 'gives', -.2), t8 = s.u[7].s, t9 = s.u[8].s, t10 = s.u[9].s, t11 = w(11, '11', -.3);
     s.T = { big, all, bad, fn, bl, pair, demo: demoCol, six, four, stair, end, slot, t2, un, t3, t6, t5r, top, blk, t7, wr, lid, bot, giv, t8, t9, t10, t11, fo };
     s.sfx.push({ n: 'paper', t: cut1, g: .5 }, { n: 'swish', t: fo, g: .4 }, { n: 'paper', t: t3, g: .4 }, { n: 'wrong', t: top + .4, g: .35 }, { n: 'wrong', t: w(6, "doesn't", .2), g: .35 }, { n: 'paper', t: wr, g: .4 }, { n: 'click', t: lid + .4, g: .4 }, { n: 'click', t: bot + .4, g: .4 }, { n: 'swoop', t: t11, g: .4 });
-    const rest = { at: [0, 0, 0], az: 0, el: 62, fov: 34, h: 17 }; orbit(s, keys([0, .4, 0], 62, rest, 16.8, 4, 6), .1);
+    const rest = { at: [0, 0, 0], az: 0, el: 62, fov: 34, h: 17 }; orbit(s, [...keys([0, .4, 0], 62, rest, 16.8, 4, 6).slice(0, 3), ['6+-.8', { ...rest, h: 15.2 }, 1.1]], .1);
     const sg = signboard(s, 'STANDARD CHARTERED', 'Cut out a cube #372', [0, .4, 0], 62);
     const girl = s.P.k.root; const tape = G(T(.17, .055, '#d9b779', 0, 0, 0, 26), T(.115, .015, '#8a6a3a', 0, 0, .02, 26)).at(.27, .93, .5); girl.add(tape); const come = guest(s, 'k', { x: 540, y: 500, h: 240 });
     return t => { sg(t);
       // the big cross
-      sheet.visible = t < cut1 + .2; const kb = t < t3 - .3 ? 1 : 1 - cl((t - t3 + .3) / .3); big.o.visible = kb > 0; big.o.scale.setScalar(Math.max(.01, kb)); big.fold(eio((t - fo) / .9) * (1 - eio((t - un) / .8)));
+      sheet.visible = t < cut1 + .2; const kb = t < t3 ? 1 : 1 - cl((t - t3) / .25); big.o.visible = kb > 0; big.o.scale.setScalar(Math.max(.01, kb)); big.fold(eio((t - fo) / .9) * (1 - eio((t - un) / .8)));
       big.o.position.y = .12 + (t < 1.62 ? 0 : hop(t, cut1, .5, .5));
       // thirty five
-      all.forEach((n, i) => { const a = cl((t - t3 - i * .035) / .3), gone = bad[i] ? cl((t - w(6, 'first', -.15) - (i % 7) * .04) / .3) : cl((t - t5r + .25) / .3); pop(n.o, a * (1 - gone)); n.wearAll(bad[i] && t > w(6, 'bad', -.2) ? 1 : 0); });
+      all.forEach((n, i) => { const a = cl((t - t3 - .2 - i * .035) / .3), gone = bad[i] ? cl((t - w(6, 'first', -.15) - (i % 7) * .04) / .3) : cl((t - t5r + .25) / .3); pop(n.o, a * (1 - gone)); n.wearAll(bad[i] && t > w(6, 'bad', -.2) ? 1 : 0); });
       // five in a row
       pop(fn.o, cl((t - t5r) / .35) * (1 - cl((t - blk + .25) / .25))); const ff = eio((t - w(6, '2', -.7)) / 1.1); fn.fold(ff); const red = t > top; pair.forEach((i, j) => { fn.wear(i, red ? 1 : 0); fn.cells[i].face.position.z = j && red ? -.16 : 0; });
       // the block of four jams
@@ -99,7 +99,7 @@ F.QQ372 = lesson({
       // four in a row: round the sides, lid, bottom
       const d = demoCol; pop(d.o, cl((t - t7) / .35) * (1 - cl((t - giv) / .25))); d.fold(h => h.b === 0 ? eio((t - wr) / .9) : h.b > 0 ? eio((t - lid) / .55) : eio((t - bot) / .55));
       six.forEach((n, i) => pop(n.o, cl((t - giv - .25 - i * .1) / .3) * (1 - cl((t - t8 + .1) / .2))));
-      four.forEach((n, i) => pop(n.o, cl((t - w(8, '4', -.35) - i * .14) / .3) * (1 - cl((t - t9 + .1) / .2))));
+      four.forEach((n, i) => pop(n.o, cl((t - t8 - .1 - i * .14) / .3) * (1 - cl((t - t9 + .1) / .2))));
       pop(stair.o, cl((t - t9 - .05) / .35) * (1 - cl((t - t10 + .1) / .2))); stair.fold(eio((t - w(9, 'staircase', .35)) / .9));
       // all eleven, then they all become cubes; with no tape, two spring open again
       end.forEach((n, i) => { const at = i < 6 ? w(10, '6', -.15) : i < 10 ? w(10, '4', -.15) : w(10, '1', -.15); let f = eio((t - t11 - i * .05) / .8); if (t > s.gst + .5 && (i === 1 || i === 7 || i === 10 || i === 3)) f *= 1 - .85 * eio((t - s.gst - .6 - (i % 4) * .25) / .5); n.fold(f); pop(n.o, cl((t - at - (i % 4) * .08) / .3), 1 + .55 * eio((t - t11) / .8)); });
@@ -108,7 +108,7 @@ F.QQ372 = lesson({
   draw(k) {
     const { t, s, P } = k, T = s.T; if (t < 2.3) return; const head = (str, c, z = 56) => k.tag(str, [540, 362], c, { z });
     // count the six squares, then show the joins
-    if (t > T.un + .5 && t < T.t3 - .3) { T.big.P.forEach((p, i) => { const v = P(T.big.spot(p)); k.disc(String(i + 1), v[0], v[1], 44, 'b', { k: cl((t - T.un - .6 - i * .1) / .25), tc: '#ffffff' }); });
+    if (t > T.un + .5 && t < T.t3) { T.big.P.forEach((p, i) => { const v = P(T.big.spot(p)); k.disc(String(i + 1), v[0], v[1], 44, 'b', { k: cl((t - T.un - .6 - i * .1) / .25), tc: '#ffffff' }); });
       const j = s.wt(2, 'joined'); T.big.hinges.forEach(h => { const a = T.big.spot(h.from), b = T.big.spot(h.to), m = [(a[0] + b[0]) / 2, .3, (a[2] + b[2]) / 2], d = [-(b[2] - a[2]) * .42, 0, (b[0] - a[0]) * .42]; k.line([m[0] - d[0], .3, m[2] - d[2]], [m[0] + d[0], .3, m[2] + d[2]], 'r', 14, { k: cl((t - j) / .3) }); }); }
     if (t > s.wt(3, '35') - .1 && t < T.t6 - .2 && t < s.u[3].s) head('35 shapes', 'g', 66);
     if (t > T.top && t < T.blk - .25) head('2 squares, 1 spot', 'r');
@@ -155,7 +155,7 @@ F.QQ373 = lesson({
     s.T = { X, Z, one, two, cor, t6, blk, share, t7, cutw, t8, never, t9, t10, none, t11, BL };
     s.sfx.push({ n: 'pop', t: one, g: .5 }, { n: 'wrong', t: two + .4, g: .3 }, { n: 'wrong', t: cor + .4, g: .3 }, { n: 'swish', t: cutw, g: .5 }, { n: 'wrong', t: never + .2, g: .3 }, ...N(16, i => ({ n: 'pop', t: put_t(i), g: .25 })), { n: 'ding', t: none + .2, g: .45 });
     const rest = { at: [0, 0, 0], az: 0, el: 55, fov: 34, h: 16.8 }, work = { ...rest, h: 19.2 };
-    orbit(s, [...keys([0, .4, 0], 55, rest, 16.8, 4, 6).slice(0, 3), ['6+-.8', work, 1.1], ['8+-.1', { ...rest, at: [X(BL[1]) + .5, 0, Z(BL[0]) + .5], h: 9.5 }, 1], ['9+-.6', work, .7], ['12+-.7', { ...rest, at: [-3.9, .8, -3.2], h: 8.2 }, .9]], .1);
+    orbit(s, [...keys([0, .4, 0], 55, rest, 16.8, 4, 6).slice(0, 3), ['6+-.8', work, 1.1], ['8+-.1', { ...rest, at: [X(BL[1]) + .5, 0, Z(BL[0]) + .5], h: 9.5 }, 1], ['9+-.6', work, .7], ['12+-.7', { ...rest, at: [-3.9, .9, -3.05], h: 6.6 }, .9]], .1);
     const sg = signboard(s, 'CITI', 'How many tents? #373', [0, .4, 0], 55);
     const man = s.P.c.root; s.gst = s.u[11].s - .7; s.labA = t => 1 - cl((t - s.gst) / .3);
     const stink = N(3, i => { const o = G(...N(3, j => S(.07, '#b9d94a', sin(j * 2.4) * .1, j * .17, 0, 1))); s.add(o); return o; });
@@ -173,11 +173,11 @@ F.QQ373 = lesson({
       tents.forEach((o, i) => { const a = cl((t - put_t(i)) / .35); pop(o, a); o.position.y = (1 - eo(a)) * 1.6 + hop(t, t11 + .1 + (i % 4 + Math.floor(i / 4)) * .09, .45, .5); });
       gaps.forEach(([o, d]) => { const a = t - none - d * .05; o.visible = a > 0 && a < .5; });
       // the camper by the toilets
-      const on = t >= s.gst; man.visible = on; if (on) { man.position.set(-3.35, 0, -2.35); man.scale.setScalar(.92); man.rotation.set(0, 0, 0); }
+      const on = t >= s.gst; man.visible = on; if (on) { man.position.set(-3.35, 0, -2.35); man.scale.setScalar(.92); man.rotation.set(-.42, 0, 0); }
       stink.forEach((o, i) => { const f = ((t * .5 + i / 3) % 1); o.visible = on; o.position.set(-5.15 + i * .4 + .1 * sin(t * 3 + i), 1.9 + f * .9, -3.9); o.scale.setScalar(.4 + .8 * sin(PI * f)); }); };
   },
   draw(k) {
-    const { t, s, P } = k, T = s.T, { X, Z, BL } = T; if (t < 2.3) return; const head = (str, c, z = 56) => k.tag(str, [540, 362], c, { z });
+    const { t, s, P } = k, T = s.T, { X, Z, BL } = T; if (t < 2.3) return; const head = (str, c, z = 56) => k.tag(str, [540, t > s.u[5].s - .8 && !(t > T.t8 && t < T.t9) ? 316 : 362], c, { z: Math.min(z, 54) });
     if (t > s.wt(2, '8') - .1 && t < s.u[3].s) { const a = [-4, .2, 4.35], b = [4, .2, 4.35]; k.dim(a, b, '8', 'w', { k: cl((t - s.wt(2, '8') + .1) / .4), z: 66 }); k.dim([4.35, .2, 4], [4.35, .2, -4], '8', 'w', { k: cl((t - s.wt(2, '8#2') + .1) / .4), z: 66 }); }
     const cross = (r, c, at, end) => { if (t < at || t > end) return; const v = P([X(c), .4, Z(r)]); k.cross(v[0], v[1], 42, 'r', cl((t - at) / .3), 14); };
     cross(4, 4, T.two + .4, T.cor); cross(3, 4, T.cor + .4, s.u[3].s);
@@ -194,7 +194,7 @@ F.QQ373 = lesson({
 // ------------------------------------------------------------------ 415 · corner to corner. A square is [across, up]; (0,0) is front left
 const WAY = [[0, 0], [2, 1], [4, 2], [6, 3], [7, 5], [5, 6], [7, 7]], FOUR = [[0, 0], [2, 1], [4, 2], [5, 4], [6, 6]];
 F.QQ415 = lesson({
-  skin, n: 13, ask: 3, feats: ['Quant puzzles', 'Brainteasers', 'Interview questions'], mood: 'day', look: look([.52, .7, .86], [.78, .86, .9]), post: paper, music: 'western*.6', cy: [830, 960, 645], y0: 992, rowZ: 46, rowH: 60,
+  skin, n: 13, ask: 3, feats: ['Quant puzzles', 'Brainteasers', 'Interview questions'], mood: 'day', look: look([.52, .7, .86], [.78, .86, .9]), post: paper, music: 'western*.6', cy: [830, 960, 682], y0: 992, rowZ: 46, rowH: 60,
   cast: { h: ['s2 h:side/grey t:shirt/red l:brown f:brown nomark hat:cowboy/brown beard:grey', 0, 0, 0, { to: 'cam', arm: 'present' }] },
   acts: { 12: 'h:worry+present' },
   facts: [['2@2', '', 'jumps: 2, then 1'], ['3@opposite', 'to', 'the opposite corner', 'g']],
@@ -228,8 +228,8 @@ F.QQ415 = lesson({
     const j0 = w(10, "here's", -.1), jg = (t11 + .5 - j0) / 6; [0, 1, 2, 3, 4, 5].forEach(i => jump(j0 + i * jg, WAY[i], WAY[i + 1], Math.min(.42, jg * .9)));
     s.T = { W, J, two, side, t3, t5, t6, four, g4, t7, hops, P7, t8, t9, t10, t11, j0, jg };
     s.sfx.push(...J.map(([t, , , d]) => ({ n: 'thud', t: t + d, g: .3 })), { n: 'ding', t: w(8, 'even', -.1), g: .4 }, { n: 'wrong', t: w(9, '5', .1), g: .3 });
-    const rest = { at: [0, 0, 0], az: 0, el: 55, fov: 34, h: 17 }, work = { ...rest, h: 19.6 };
-    orbit(s, [...keys([0, .4, 0], 55, rest, 16.8, 3, 5).slice(0, 3), ['5+-.8', work, 1.1], ['12+-.75', { ...rest, at: [3.75, .7, -3.3], h: 8.6 }, .9]], .1);
+    const rest = { at: [0, 0, 0], az: 0, el: 55, fov: 34, h: 17.7 }, work = { ...rest, h: 20.6 };
+    orbit(s, [...keys([0, .4, 0], 55, rest, 17.5, 3, 5).slice(0, 3), ['5+-.8', work, 1.1], ['12+-.75', { ...rest, at: [4.3, .7, -3.3], h: 8.4 }, .9]], .1);
     const sg = signboard(s, 'MAKO', 'Corner to corner #415', [0, .4, 0], 55);
     const man = s.P.h.root; s.gst = s.u[11].s - .65; s.labA = t => 1 - cl((t - s.gst) / .3);
     const stool = G(B(.6, .1, .45, '#a9713f', 0, .42, 0), B(.08, .42, .08, '#8a5a30', -.22, 0, .14), B(.08, .42, .08, '#8a5a30', .22, 0, .14), B(.08, .42, .08, '#8a5a30', -.22, 0, -.14), B(.08, .42, .08, '#8a5a30', .22, 0, -.14)); s.add(stool);
@@ -250,12 +250,12 @@ F.QQ415 = lesson({
       const on = t >= s.gst; man.visible = on; stool.visible = on; if (on) { man.position.set(4.95, 0, -3.25); man.scale.setScalar(.95); man.rotation.set(0, -.25, 0); stool.position.set(4.35, 0, -2.6); } };
   },
   draw(k) {
-    const { t, s, P } = k, T = s.T, { W } = T; if (t < 2.3) return; const head = (str, c, z = 56) => k.tag(str, [540, 362], c, { z });
+    const { t, s, P } = k, T = s.T, { W } = T; if (t < 2.3) return; const head = (str, c, z = 56) => k.tag(str, [430, 500], c, { z });
     const path = (a, b, c, q, wd = 14) => { if (q <= 0) return; const A = W(a, .1), B_ = W(b, .1), M = Math.abs(b[0] - a[0]) === 2 ? W([b[0], a[1]], .1) : W([a[0], b[1]], .1); k.path([A, M, B_], c, wd, { k: q }); };
-    const disc = (n, p, c, q, r = 36) => { const v = P(W(p, .1)); k.disc(String(n), v[0], v[1], r, c, { k: q }); };
+    const disc = (n, p, c, q, r = 36) => { const v = P(W(p, .1)); k.disc(String(n), v[0], v[1], r * 1.2, c, { k: q, tc: '#ffffff' }); };
     // the knight's move
     if (t > T.two && t < T.t3) { const q = cl((t - T.two) / Math.max(.7, T.side - T.two + .4)); path([0, 0], [2, 1], 'g', q); disc(1, [1, 0], 'g', cl((t - T.two) / .25), 30); disc(2, [2, 0], 'g', cl((t - T.two - .25) / .25), 30); disc(1, [2, 1], 'b', cl((t - T.side - .2) / .25), 30); }
-    if (t > s.wt(3, 'opposite') && t < T.t5) { const v = P(W([7, 7], .3)); k.tag('here?', [v[0] - 40, v[1] - 100], 'g', { z: 58, k: cl((t - s.wt(3, 'opposite')) / .3) }); }
+    if (t > s.wt(3, 'opposite') && t < s.u[3].e) { const v = P(W([7, 7], .3)); k.tag('here?', [v[0] - 40, v[1] - 100], 'g', { z: 58, k: cl((t - s.wt(3, 'opposite')) / .3) }); }
     // 7 across and 7 up
     if (t > T.t5 && t < T.t6) { const a = s.wt(5, '7'), b = s.wt(5, '7#2'); for (let i = 1; i < 8; i++) { disc(i, [i, 0], 'b', cl((t - a + .2 - i * .09) / .2), 34); disc(i, [7, i], 'r', cl((t - b + .2 - i * .09) / .2), 34); } if (t > s.wt(5, '14') - .1) head('7 + 7 = 14', 'g', 66); }
     // each jump covers three
@@ -265,7 +265,7 @@ F.QQ415 = lesson({
     if (t > T.t7 && t < T.t8) { const n = T.hops.filter(a => t >= a + .36).length, p = T.P7[n]; if (n) { path(T.P7[n - 1], p, 'b', 1, 10); head((p[0] + p[1]) % 2 ? 'light' : 'dark', 'g', 68); } }
     // the run of colours, jump by jump
     if (t > T.t8 && t < T.t10) { if (t < T.t9) for (const p of [[0, 0], [7, 7]]) { const v = P(W(p, .1)); k.pts(N(33, i => [v[0] + 66 * cos(i / 32 * TAU), v[1] + 50 * sin(i / 32 * TAU)]), 'b', 14, { a: cl((t - s.wt(8, 'corners') + .2) / .3) }); if (t > s.wt(8, 'same')) k.tag('dark', [v[0] + (p[0] ? -130 : 130), v[1]], 'w', { z: 50 }); }
-      const g = k.g, ev = s.wt(8, 'even') - .1, no = s.wt(9, '5') - .1, six = s.wt(9, '6') - .1; for (let i = 1; i <= 6; i++) { const x = 540 + (i - 3.5) * 118, y = 372, q = cl((t - T.t8 - .2 - i * .12) / .25); if (q <= 0) continue; g.save(); g.fillStyle = '#fff4dc'; g.fillRect(x - 57, y - 57, 114, 114); g.fillStyle = i % 2 ? '#f6e2b0' : '#9a623c'; g.fillRect(x - 50, y - 50, 100, 100); g.font = '58px Bricolage'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = i % 2 ? INK : '#ffffff'; g.fillText(String(i), x, y + 4); g.restore(); if (i % 2 === 0 && t > ev) k.tick(x, y + 92, 28, 'n', cl((t - ev - i * .06) / .3)); if (i === 5 && t > no) k.cross(x, y, 48, 'r', cl((t - no) / .3), 16); if (i === 6 && t > six) k.pts(N(33, j => [x + 76 * cos(j / 32 * TAU), y + 76 * sin(j / 32 * TAU)]), 'n', 14); } }
+      const g = k.g, ev = s.wt(8, 'even') - .1, no = s.wt(9, '5') - .1, six = s.wt(9, '6') - .1; for (let i = 1; i <= 6; i++) { const x = 540 + (i - 3.5) * 118, y = 590, q = cl((t - T.t8 - .2 - i * .12) / .25); if (q <= 0) continue; g.save(); g.fillStyle = '#fff4dc'; g.fillRect(x - 57, y - 57, 114, 114); g.fillStyle = i % 2 ? '#f6e2b0' : '#9a623c'; g.fillRect(x - 50, y - 50, 100, 100); g.font = '58px Bricolage'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = i % 2 ? INK : '#ffffff'; g.fillText(String(i), x, y + 4); g.restore(); if (i % 2 === 0 && t > ev) k.tick(x, y + 92, 28, 'n', cl((t - ev - i * .06) / .3)); if (i === 5 && t > no) k.cross(x, y, 48, 'r', cl((t - no) / .3), 16); if (i === 6 && t > six) k.pts(N(33, j => [x + 76 * cos(j / 32 * TAU), y + 76 * sin(j / 32 * TAU)]), 'n', 14); } }
     // one way to do it
     if (t > T.j0) { WAY.slice(1).forEach((p, i) => { const q = cl((t - T.j0 - i * T.jg) / Math.min(.42, T.jg * .9)); path(WAY[i], p, i % 2 ? 'b' : 'g', q, 11); if (q >= 1) disc(i + 1, p, i % 2 ? 'b' : 'g', 1, 36); }); }
   },
