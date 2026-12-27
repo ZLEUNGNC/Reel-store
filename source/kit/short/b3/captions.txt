@@ -1,0 +1,120 @@
+7|do not look down|coding quant
+74|somebody's going to be waiting a while|maths consulting
+464|you're lost, but in a clever way|geometry quant
+477|works for finding your keys too|coding quant
+77|just move the box, honestly|geometry quant
+22|the neighbours are going to love this|geometry coding
+374|insurance will not believe you|maths quant
+279|never helping anyone move again|puzzle coding
+208|how to win at sharing|geometry puzzle
+5|you will hate the small plate|puzzle coding
+202|stop wasting your grill|puzzle consulting
+488|somebody's crying after this one|gametheory quant
+367|cats, basically|logic quant
+158|everyone wants it on their street|coding consulting
+78|and one of them still needs a battery|puzzle coding
+89|we should've left earlier|coding consulting
+213|there's always one|logic quant
+337|somebody's getting wet|logic coding
+146|do not volunteer for this|puzzle quant
+17|worst family photo ever|maths quant
+147|a safe, but for snacks|coding puzzle
+479|there's only one way to do it|coding logic
+83|it does this at home too|coding interviewprep
+121|he lied, you just don't know when|logic quant
+289|greedy bear loses|coding interviewprep
+366|happy birthday to nobody|maths quant
+18|the long way round is safer|coding interviewprep
+206|harder than it looks|puzzle coding
+39|you never have to find them|puzzle quant
+343|that's a lot of keys|maths quant
+58|weigh it once, get it right|puzzle quant
+369|saying nothing says a lot|logic quant
+12|awkward party tricks|logic quant
+319|who's watching the corner|puzzle coding
+370|harder than sudoku|puzzle logic
+347|number five always gets left out|maths quant
+163|you'll try it anyway|logic puzzle
+214|big tiles aren't always better|puzzle maths
+15|you know some of these already|puzzle geometry
+447|one move and it's sorted|coding puzzle
+45|start in the wrong place and it costs you|coding interviewprep
+350|the menu is a maths problem|maths consulting
+84|skip the worst bit|coding quant
+263|free money, sort of|trading finance
+397|one more can should do it|puzzle quant
+101|parkour, but with rules|coding interviewprep
+451|check before you buy the house|geometry consulting
+219|the sign was right there|coding puzzle
+245|who's holding the ladder|geometry quant
+376|queue jumping, but fair|coding quant
+358|somewhere it's exactly as cold as here|maths quant
+301|not every road matters|coding quant
+44|this ends friendships|gametheory maths
+293|bedtime is going to be a nightmare|coding interviewprep
+148|pass it down|coding puzzle
+38|the best bit isn't the best deal|coding consulting
+70|one snowdrift and it's over|coding interviewprep
+182|he is not moving|maths consulting
+287|quicker to walk, probably|coding interviewprep
+334|start the rumour here|coding logic
+330|brakes not included|coding interviewprep
+443|follow the flag, not the ant|logic quant
+393|five people are going to be smug|logic quant
+394|leave the bottom ones alone|coding puzzle
+491|someone's kid did this|coding interviewprep
+99|the first line was perfect. that's the problem|coding interviewprep
+425|there's a shortcut|coding puzzle
+433|it was the bracket. it's always the bracket|coding interviewprep
+11|the fifth row does not exist|maths quant
+143|it only goes one way|coding interviewprep
+252|the end is the fun bit|coding puzzle
+498|measure twice, cut twice|coding maths
+407|follow the tickets|logic coding
+416|been here before|coding puzzle
+388|try not to lose count|coding quant
+484|always bring more cash|coding finance
+242|there's more in the sink|coding quant
+72|nobody gets the same buddy twice|maths quant
+454|go first. always go first|gametheory quant
+408|one of them's lying, maybe three|logic coding
+275|you only pay when it goes up|coding interviewprep
+439|wait for the big one|coding puzzle
+281|tall people ruin everything|coding interviewprep
+116|spin it and look again|maths quant
+144|the slow one decides everything|coding consulting
+299|it's not over. it is, though|logic coding
+300|the brisket was a trap|coding consulting
+378|we all have one bad day|trading coding
+468|bring a longer hook|coding puzzle
+273|not the washing|coding interviewprep
+251|only as strong as dave|coding puzzle
+29|spin it and it solves itself|geometry quant
+123|nobody move|maths physics
+459|everyone say cheese|coding geometry
+237|make them go first|gametheory quant
+269|tall books together, please|coding interviewprep
+465|eggs on top|coding consulting
+280|knock knock|coding puzzle
+52|you'll be late whichever way you go|maths coding
+223|plan b costs one more|coding consulting
+181|this is why we elope|coding logic
+286|two birds, one swap|coding interviewprep
+448|somehow you're still not at the front|coding logic
+6|it gets worse every ring|puzzle coding
+327|every plug has a friend|coding logic
+81|don't fix the good one|coding interviewprep
+160|check the bottom of the box|coding puzzle
+476|check both rows|coding interviewprep
+225|one low bit ruins it|coding quant
+361|one of these is chocolate|puzzle quant
+184|skip the small ones|coding puzzle
+154|the seating plan is a lie|coding interviewprep
+312|pit stop maths|coding consulting
+59|elbows in|maths quant
+345|you'll get dizzy before you count them|maths quant
+85|the obvious line isn't the best one|coding geometry
+187|tetris people will get it|coding geometry
+296|cheap flights are never cheap|coding interviewprep
+145|exact change only|coding finance
+190|the best two hours shouldn't share|coding consulting
