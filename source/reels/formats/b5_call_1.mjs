@@ -48,7 +48,7 @@ F.QQ66 = lesson({
     s.row = (G_, i) => (-222 + i * 102 + 12) * G_.ky; s.sfx.push({ n: 'engine', t: w(6, 'finishes'), g: .25 }, { n: 'wrong', t: w(7, 'clashes'), g: .35 }, { n: 'engine', t: w(12, '£47') - .4, g: .25 });
     return t => {
       const Z = frame(s, t), ry = 282 * Z.ky;
-      bars.forEach((o, i) => { const [a, b] = JOB[i], y = s.row(Z, i), fit(o, Z, tx(a), y - 25, tx(b), y + 25); o.rotation.x = .22; let op = 1; if (i === 2 && t > w(10, 'help') && t < w(12)) op = .45; if (i === 4 && t > w(11, 'beat') && t < w(12)) op = .45; if (t > w(12, '£47') && i !== 1 && i !== 3) op = .35; o.op = op; });
+      bars.forEach((o, i) => { const [a, b] = JOB[i], y = s.row(Z, i); fit(o, Z, tx(a), y - 25, tx(b), y + 25); o.rotation.x = .22; let op = 1; if (i === 2 && t > w(10, 'help') && t < w(12)) op = .45; if (i === 4 && t > w(11, 'beat') && t < w(12)) op = .45; if (t > w(12, '£47') && i !== 1 && i !== 3) op = .35; o.op = op; });
       fit(road, Z, -382, ry, 382, ry + 38); dashes.forEach((o, i) => fit(o, Z, -375 + i * 66, ry + 17, -345 + i * 66, ry + 22, .02));
       v.position.set(Z.X(tx(s.van(t)) + 4), Z.Y(ry + 14), .3); v.rotation.y = -.12; v.scale.setScalar(1.05);
       can.visible = t >= joking(s); if (can.visible) { front(can, Z.L, .76, .78 - .02 * sin(t * 2.4), 1.25 * back(cl((t - joking(s) - .05) / .35))); can.rotation.set(.08, -.25, -.08); }

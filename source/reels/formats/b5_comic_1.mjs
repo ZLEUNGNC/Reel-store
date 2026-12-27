@@ -20,7 +20,7 @@ const bounce = (t, t0, h = .25, d = .4) => h * sin(PI * cl((t - t0) / d));
 // ------------------------------------------------------------------ 93 · six people and an ice cream van. The front of the queue is on the left, the ones still to be placed wait on the wall behind
 const Q93 = { a: [7, 0], b: [4, 4], c: [7, 1], d: [5, 0], e: [6, 1], f: [5, 2] }, HS = { 4: .72, 5: .84, 6: .96, 7: 1.08 };
 F.QQ93 = lesson({
-  skin, n: 13, ask: 4, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'day', look: { ...LOOK, bgt: [.36, .70, .95], bgb: [.80, .93, 1] }, post: comic, music: 'funk*.5', cy: [800, 930, 616], y0: 946, rowZ: 52, rowH: 62, chipZ: 44,
+  skin, n: 13, ask: 4, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'day', look: { ...LOOK, bgt: [.36, .70, .95], bgb: [.80, .93, 1] }, post: comic, music: 'funk*.5', cy: [800, 955, 616], y0: 946, rowZ: 52, rowH: 62, chipZ: 44,
   facts: [['2@6', '', '6 people', 'b'], ['3@tall', '', 'ball = height', 'r'], ['3@front', '', 'card = as tall, ahead', 'g']],
   work: [['6@nobody', 'two 7s: front, then {b|1 ahead}'], ['7@second', 'the 6: 1 ahead, so {g|2nd}'], ['9@first', '5s go {g|1st} and {g|3rd}'], ['10@fifth', 'the 4: 4 ahead, so {g|5th}']], answer: ['11@So', '5, 7, 5, 6, 4, 7'],
   cast: { a: person('s3 h:crop/brown t:tee/blue l:navy f:black nomark'), b: person('s6 h:bob/black t:tee/green l:char f:white nomark lash'), c: person('s1 h:curly/ginger t:tee/yellow l:navy f:white nomark'), d: person('s5 h:afro/black t:tee/orange l:char f:white nomark lash'), e: person('s2 h:side/black t:tee/purple l:navy f:black nomark'), f: person('s4 h:pony/brown t:tee/red l:char f:brown nomark lash'), w: person('s2 h:curly/white t:dress/purple l:navy f:black nomark lash hat:beanie/red') },
@@ -62,18 +62,18 @@ F.QQ93 = lesson({
   draw(k) {
     const { g, t, s, on, past, P, at } = k, J = s.J, quip = s.u[s.u.length - 2].s - .45; if (t > quip + .3) return; const near = 1 - cl((t - quip) / .3);
     const head = (key, up = 2.28) => { const p = s.where(key, t), h = HS[Q93[key][0]]; return P([p[0], p[1] + up * h, p[2]]); };
-    if (!past(2)) { const p = P([(-.6 - 2.5) * 1.06, 2.1, .9]); if (past(1)) talk(k, 'ME FIRST!', p[0] + 235, p[1] - 70, p[0], p[1], cl((t - .9) / .3) * cl((J.mix - t) / .3), 54); }
+    if (!past(2)) { const p = P([(-.6 - 2.5) * 1.06, 2.1, .9]); if (past(1)) talk(k, 'ME FIRST!', Math.max(210, p[0] + 235), p[1] - 70, p[0], p[1], cl((t - .9) / .3) * cl((J.mix - t) / .3), 54); }
     // how tall each one is: a ball over the head
     if (t > J.num) Object.keys(Q93).forEach((key, i) => { const p = head(key); const tall = past('6@tallest') && !past(7) && Q93[key][0] === 7; k.disc(String(Q93[key][0]), p[0], p[1], tall ? 44 : 34, tall ? YL : RD, { k: cl((t - J.num - i * .08) / .25), tc: tall ? K_ : WH, a: near }); });
     if (past('3@front') && !past(4)) { const a = P([1.2, .02, 2.2]), b = P([-2.6, .02, 2.2]); k.arrow(a[0], a[1] + 10, b[0], b[1] + 10, 'b', 16, { k: on('3@front', .5), h: 44 }); }
     // the front end
     if (past(4) && !past(6)) { N(6, j => { const p = P([(j - 2.5) * 1.06, .02, 1.3]); k.disc(String(j + 1), p[0], p[1] + 10, 30, WH, { k: cl((t - at(4) - j * .08) / .2), tc: K_ }); }); }
-    if (past(4) && !past(6)) { const p = P([-2.65, .02, 1.3]); k.tag('← FRONT', [p[0] + 60, p[1] + 74], 'b', { k: on(4, .3), z: 46 }); }
+    if (past(4) && !past(5)) { const p = P([-2.65, .02, 1.3]); k.tag('← FRONT', [p[0] + 60, p[1] + 74], 'b', { k: on(4, .3), z: 46 }); }
     // counting the ones ahead who are at least as tall
     const count = (key, t0, t1) => { if (t < t0 || t > t1) return; const ord = s.ev.filter(e => e[0] <= t).pop(); if (!ord) return; const L = ord[1], me = L.indexOf(key); if (me < 0) return; let n = 0; L.slice(0, me).forEach(o => { if (Q93[o][0] < Q93[key][0]) return; n++; const p = s.where(o, t), h = HS[Q93[o][0]], v = P([p[0], p[1] + .2 * h, p[2] + .5]), q = cl((t - t0 - n * .22) / .2); k.disc(String(n), v[0], v[1], 34, GN, { k: q, tc: K_ }); }); const p = s.where(key, t), v = P([p[0], .06, p[2] + .5]); k.pts(N(25, j => P([p[0] + .5 * cos(TAU * j / 24), .03, p[2] + .5 * sin(TAU * j / 24)])), 'g', 9, { a: cl((t - t0) / .2) }); };
     count('c', J.c + .4, at('7') - .1); count('e', J.e + .45, at(8) - .1); count('d', J.d + .5, J.f - .1); count('f', J.f + .5, at(10) - .1); count('b', J.b + .5, at(11) - .1);
-    if (past('6@nobody') && t < J.c) { const p = P([(-2.5) * 1.06, .02, 1.0]); k.tag('0 ahead', [p[0] + 30, p[1]], 'g', { k: on('6@nobody', .25), z: 48 }); }
-    if (t > J.d + .5 && t < J.f) { const p = P([-2.65, .02, 1.0]); k.tag('0 ahead', [p[0] + 30, p[1]], 'g', { k: cl((t - J.d - .5) / .25), z: 48 }); }
+    if (past('6@nobody') && t < J.c) { const p = P([(-2.5) * 1.06, .5, 1.3]); k.tag('0 ahead', [p[0] + 30, p[1]], 'g', { k: on('6@nobody', .25), z: 48 }); }
+    if (t > J.d + .5 && t < J.f) { const p = P([-2.65, .5, 1.3]); k.tag('0 ahead', [p[0] + 30, p[1]], 'g', { k: cl((t - J.d - .5) / .25), z: 48 }); }
     // nobody else's number moves
     if (past('8@nobody') && !past(9)) ['a', 'e', 'c'].forEach((key, i) => { const p = s.where(key, t), h = HS[Q93[key][0]], v = P([p[0] + .3 * h, p[1] + .6 * h, p[2] + .5]); k.tick(v[0], v[1], 28, 'n', cl((t - at('8@nobody') - i * .15) / .25), 14); });
     if (past('8@shorter') && t < J.sq) ['d', 'f', 'b'].forEach((key, i) => { const p = head(key, 1.0); bam(g, '!', p[0] + 46, p[1], 70, YL, { k: back(cl((t - at('8@shorter') - i * .1) / .25)) }); });
