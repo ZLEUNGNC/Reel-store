@@ -27,11 +27,11 @@ const F = {};
 // ------------------------------------------------------------------ 421 · wobbly table. A cafe terrace at sunset: a bumpy floor cut open, two diagonal pairs of legs, a height column for each pair
 const RT = 1.2, FB = .36, FA = .17, LL = 1.55, OR = '#ff8a1f', BL = '#2f7fe0';
 const floorY = (x, z) => { const r = Math.hypot(x, z), a = Math.atan2(z, x), q = Math.min(1, r / RT) ** 2; return FB + q * (FA * cos(2 * a) + .045 * cos(3 * a + 1) + .04 * sin(a)); };
-const floorMesh = () => { const NR = 16, NA = 96, R = 1.62, pos = [], idx = []; for (let i = 0; i <= NR; i++) for (let j = 0; j <= NA; j++) { const r = R * i / NR, a = TAU * j / NA, x = r * cos(a), z = r * sin(a); pos.push(x, floorY(x, z), z); } const id = (i, j) => i * (NA + 1) + j; for (let i = 0; i < NR; i++) for (let j = 0; j < NA; j++) idx.push(id(i, j), id(i, j + 1), id(i + 1, j + 1), id(i, j), id(i + 1, j + 1), id(i + 1, j)); const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setIndex(idx); g.computeVertexNormals();
+const floorMesh = () => { const NR = 16, NA = 96, R = 1.5, pos = [], idx = []; for (let i = 0; i <= NR; i++) for (let j = 0; j <= NA; j++) { const r = R * i / NR, a = TAU * j / NA, x = r * cos(a), z = r * sin(a); pos.push(x, floorY(x, z), z); } const id = (i, j) => i * (NA + 1) + j; for (let i = 0; i < NR; i++) for (let j = 0; j < NA; j++) idx.push(id(i, j), id(i, j + 1), id(i + 1, j + 1), id(i, j), id(i + 1, j + 1), id(i + 1, j)); const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setIndex(idx); g.computeVertexNormals();
   const sp = [], si = []; for (let j = 0; j <= NA; j++) { const a = TAU * j / NA, x = R * cos(a), z = R * sin(a); sp.push(x, floorY(x, z), z, x, -.3, z); } for (let j = 0; j < NA; j++) { const k = j * 2; si.push(k, k + 1, k + 2, k + 2, k + 1, k + 3); } const h = new THREE.BufferGeometry(); h.setAttribute('position', new THREE.Float32BufferAttribute(sp, 3)); h.setIndex(si); h.computeVertexNormals();
   return G(new THREE.Mesh(g, mat('#c9b49a', { smooth: true, side: THREE.DoubleSide })), new THREE.Mesh(h, mat('#8a5a40', { smooth: true, side: THREE.DoubleSide }))); };
 F.QQ421 = lesson({
-  skin: skinOf('90,36,40'), n: 13, ask: 4, feats: ['Brainteasers', 'Logic games', 'Interview questions'], step: 12, mood: 'pastel', look: look([.97, .62, .42], [1, .82, .6]), music: 'waltz*.6', cy: [830, 960, 660], y0: 1000, rowZ: 48, rowH: 64,
+  skin: skinOf('90,36,40'), n: 13, ask: 4, feats: ['Brainteasers', 'Logic games', 'Interview questions'], step: 12, mood: 'pastel', look: look([.97, .62, .42], [1, .82, .6]), music: 'waltz*.6', cy: [820, 960, 625], y0: 1000, rowZ: 48, rowH: 64,
   facts: [['2@3', 'legs down', '3 of 4', 'r'], ['3@steps', 'floor', 'bumpy, no steps', 'g'], ['4@turning', 'you can', 'turn it', 'b']],
   work: [['6@Add', 'add the floor under each pair'], ['7@same', 'same total = steady'], ['8@swapped', 'quarter turn: the pairs swap'], ['10@same', 'in between: {n|exactly equal}']], answer: ['11@yes', 'yes, within a quarter turn'],
   set(s) {
@@ -46,12 +46,12 @@ F.QQ421 = lesson({
     const top = new THREE.Group(), slab = rb(RT * 1.5, .17, RT * 1.5, .07, '#b9773f', .012, 2); slab.rotation.y = PI / 4; top.add(slab); const cup = put(top, cyl(.17, .13, .3, '#fff6e6', .006, 3), -.12, .09, -.1); put(cup, cyl(.13, .13, .03, '#5a3020', .002, 1), 0, .29, 0); put(top, cyl(.3, .3, .05, '#f4788c', .005, 2), -.12, .06, -.1); s.add(top);
     const legs = N(4, k => { const g = new THREE.Group(), wood = cyl(.085, .085, 1, '#8a5030', .004, k + 1), col_ = cyl(.105, .105, 1, k % 2 ? BL : OR, .004, k + 1), foot = ball(.13, '#4a2a1c', .02, k + 2); g.add(wood, col_, foot); s.add(g); return { g, wood, col_, foot }; });
     // the two height columns, each made of the two floor heights under its pair
-    const CX = [-2.02, 2.02], CZ = .5, CB = -.3, SC_ = 1.9;
-    const cols = N(2, p => { put(s, rb(.72, .14, .72, .05, p ? BL : OR, .006, 2 + p), CX[p], CB - .05, CZ); return N(2, j => { const m = rb(.52, 1, .52, .09, j ? (p ? '#7db6f5' : '#ffbd63') : (p ? BL : OR), .006, 3 + j + p * 2); s.add(m); return m; }); });
+    const CX = [-1.9, 1.9], CZ = .5, CB = -.3, SC_ = 1.9;
+    const bases = []; const cols = N(2, p => { const base = put(s, rb(.72, .14, .72, .05, p ? BL : OR, .006, 2 + p), CX[p], CB - .05, CZ); bases.push(base); return N(2, j => { const m = rb(.52, 1, .52, .09, j ? (p ? '#7db6f5' : '#ffbd63') : (p ? BL : OR), .006, 3 + j + p * 2); s.add(m); return m; }); });
     const marble = ball(.15, '#e0453a', .01, 2); s.add(marble);
     const step = rb(.62, .4, .5, .03, '#9a9aa8', .004, 1); s.add(step);
     const arc = N(24, i => { const a = PI / 2 * i / 23, m = ball(.055, '#ffd23f!', 0, 1); m.position.set(1.47 * cos(a), floorY(1.47 * cos(a), 1.47 * sin(a)) + .06, 1.47 * sin(a)); s.add(m); return m; });
-    const me = person({ skin: '#c98a5e', top: '#2c2a3a', hair: '#2a1a16', style: 2, sd: 4 }); put(me, rb(.2, .62, .05, .02, '#f7f3ea', .003, 1), 0, .6, .22); for (const q of [-1, 1]) put(me, ball(.07, '#d8433a', .01, 2), q * .075, .9, .26, 1.2, .8, .6); me.arm(-1, -.36, .72, .42); me.arm(1, .2, .82, .5); for (let i = 0; i < 5; i++) put(me, cyl(.2, .2, .055, i % 2 ? '#e8c27a' : '#b4453a', .004, i + 1), .22, .88 + i * .062, .55); s.add(me);
+    const me = person({ skin: '#c98a5e', top: '#2c2a3a', hair: '#2a1a16', style: 2, sd: 4 }); put(me, rb(.2, .62, .05, .02, '#f7f3ea', .003, 1), 0, .6, .22); for (const q of [-1, 1]) put(me, ball(.07, '#d8433a', .01, 2), q * .075, .9, .26, 1.2, .8, .6); me.arm(-1, -.36, .72, .42); me.arm(1, .2, .82, .5); for (let i = 0; i < 3; i++) { const m = G(); put(m, rb(.36, .36, .035, .03, '#fff6e0', .002, i + 1), 0, 0, 0); const ring = put(m, cyl(.12, .12, .02, '#2f8a5a', .002, 2), 0, 0, .012); ring.rotation.x = PI / 2; const mid = put(m, cyl(.065, .065, .02, '#fff6e0', .001, 3), 0, 0, .022); mid.rotation.x = PI / 2; m.position.set(.06 + i * .17, .98 + .05 * i - .03 * i * i, .5 + i * .04); m.rotation.z = .35 - i * .35; me.add(m); } s.add(me);
     const come = guest(s, null, { obj: me, unit: .68, up: 1.42, x: 540, y: 610, h: 300, roll: -.04, sfx: 'boing' });
     const sg = signIn(s, 'JANE STREET', 'Wobbly table #421', 0, 4.5, .4, 2.3, '#d8433a');
     const T = s.T = { wob: w(2, 'wobbling'), three: w(2, '3'), one: w(2, 'one'), bump: w(3, 'bumpy'), steps: w(3, 'steps'), turning: w(4, 'turning'), pairs: w(6, 'pairs'), corner: w(6, 'corner'), add: w(6, 'Add'), under: w(6, 'under'), same: w(7, 'same'), higher: w(7, 'higher'), turn: w(8, 'turn'), swapped: w(8, 'swapped'), other: w(8, 'other'), jump: w(9, 'jump'), slide: w(9, 'slide'), mid: w(10, 'middle'), eq: w(10, 'same'), yes: w(11, 'yes'), quarter: w(11, 'quarter') };
@@ -61,14 +61,14 @@ F.QQ421 = lesson({
       const SA = F4[0].h + F4[2].h, SB = F4[1].h + F4[3].h, hi = SA >= SB ? 0 : 1, lo = 1 - hi, c = (hi ? SB : SA) / 2, a = F4[lo].h, d = F4[lo + 2].h, sl = (a - d) / 2 + wob * (c - (a + d) / 2); F4[hi].y = F4[hi].h; F4[hi + 2].y = F4[hi + 2].h; F4[lo].y = c + sl; F4[lo + 2].y = c - sl; return { F4, SA, SB, th }; };
     s.colTop = (p, t) => { const q = s.table(t); return CB + .02 + SC_ * (p ? q.SB : q.SA); };
     s.sfx.push({ n: 'thud', t: T.wob + .2, g: .4 }, { n: 'thud', t: T.wob + .7, g: .35 }, { n: 'thud', t: T.wob + 1.2, g: .3 }, { n: 'pop', t: T.three, g: .4 }, { n: 'wrong', t: T.one, g: .2 }, { n: 'swoop', t: T.bump, g: .35 }, { n: 'click', t: T.pairs, g: .6 }, { n: 'slideup', t: T.add, g: .4 }, { n: 'creak', t: T.turn, g: .45 }, { n: 'creak', t: T.slide, g: .45 }, { n: 'ding', t: T.eq, g: .45 });
-    orbit(s, [sg.key, [{ t: 1.0 }, { at: [0, 1.0, 0], az: -18, el: 24, h: 8.6, fov: 28 }, 1.6], [{ t: T.pairs - .4 }, { at: [0, .95, 0], az: -12, el: 27, h: 8.9, fov: 28 }, 1.0]]);
+    orbit(s, [sg.key, [{ t: 1.0 }, { at: [0, 1.0, 0], az: -18, el: 24, h: 7.5, fov: 28 }, 1.6], [{ t: T.pairs - .4 }, { at: [0, .95, 0], az: -12, el: 27, h: 9.5, fov: 28 }, 1.0]]);
     const V = new THREE.Vector3(), M4 = new THREE.Matrix4();
     return t => { sg.tick(t); const { F4, th } = s.table(t);
       const Tp = F4.map(f => V3(f.x, f.y + LL, f.z)); const ex = Tp[0].clone().sub(Tp[2]).normalize(), v = Tp[1].clone().sub(Tp[3]), ez = v.sub(ex.clone().multiplyScalar(v.dot(ex))).normalize(), ey = V.copy(ez).cross(ex); top.quaternion.setFromRotationMatrix(M4.makeBasis(ex, ey, ez)); top.position.copy(Tp[0]).add(Tp[2]).multiplyScalar(.5); top.scale.setScalar(1);
       const col = t >= T.pairs; legs.forEach((L, k) => { const f = F4[k]; L.wood.visible = !col; L.col_.visible = col; for (const m of [L.wood, L.col_]) { m.position.set(f.x, f.y, f.z); m.scale.y = LL; } L.foot.position.set(f.x, f.y + .05, f.z); });
-      cols.forEach((seg, p) => { let y = CB + .02; seg.forEach((m, j) => { const f = F4[p + j * 2], h = SC_ * f.h, q = eio((t - T.add - j * .25 - p * .1) / .6); m.visible = t >= T.add + j * .25 + p * .1; const x = lerp(f.x, CX[p], q), z = lerp(f.z, CZ, q), by = lerp(f.y, y, q) + .7 * sin(PI * q), sc = lerp(.35, 1, q); m.scale.set(sc, h - .015, sc); m.position.set(x, by + h / 2, z); y += h; }); });
+      bases.forEach(b => b.visible = t >= T.add - .2); cols.forEach((seg, p) => { let y = CB + .02; seg.forEach((m, j) => { const f = F4[p + j * 2], h = SC_ * f.h, q = eio((t - T.add - j * .25 - p * .1) / .6); m.visible = t >= T.add + j * .25 + p * .1; const x = lerp(f.x, CX[p], q), z = lerp(f.z, CZ, q), by = lerp(f.y, y, q) + .7 * sin(PI * q), sc = lerp(.35, 1, q); m.scale.set(sc, h - .015, sc); m.position.set(x, by + h / 2, z); y += h; }); });
       const mk = (t - T.bump) / Math.max(1.2, T.steps - T.bump); marble.visible = mk > 0 && t < s.u[3].s; if (marble.visible) { const a = -.3 + mk * 4.2, x = 1.45 * cos(a), z = 1.45 * sin(a); marble.position.set(x, floorY(x, z) + .15, z); }
-      const sk = eo((t - T.steps + .1) / .25) - eio((t - T.steps - .75) / .3); step.visible = sk > .02; step.position.set(.95, floorY(.95, .95) - .25 + .4 * sk, 1.02);
+      const sk = eo((t - T.steps + .35) / .25) - eio((t - s.u[3].s + .1) / .3); step.visible = sk > .02; step.position.set(.95, floorY(.95, .95) - .25 + .4 * sk, 1.02);
       arc.forEach((m, i) => m.visible = t > T.quarter + i * .025);
       const here = come(t); if (here) me.talk(mouth(s, 'w', t)); };
   },
@@ -77,18 +77,18 @@ F.QQ421 = lesson({
     const foot = i => P([F4[i].x, F4[i].y + .1, F4[i].z]);
     if (t > T.three && t < T.bump) { [0, 2, 3].forEach((i, j) => { const p = foot(i); k.disc(String(j + 1), p[0], p[1] + 26, 34, 'n', { k: cl((t - T.three - j * .14) / .2), tc: '#ffffff' }); }); }
     if (t > T.one && t < T.bump) { const e = cl((t - T.one) / .25), f = F4[1], a = P([f.x, f.y, f.z]), b = P([f.x, f.h, f.z]); k.seg(b[0] - 45, b[1], b[0] + 45, b[1], 'r', 8, { a: e }); k.seg(a[0], a[1], b[0], b[1], 'r', 8, { a: e, dash: [12, 10] }); k.tag('in the air', [a[0] - 200, (a[1] + b[1]) / 2], 'r', { k: e, z: 54 }); }
-    if (t > T.steps && t < s.u[3].s) { const p = P([.95, floorY(.95, .95) + .2, 1.3]); k.cross(p[0], p[1], 55, 'r', cl((t - T.steps - .25) / .35)); k.tag('no steps', [p[0], p[1] + 110], 'r', { k: cl((t - T.steps - .25) / .3), z: 52 }); }
+    if (t > T.steps && t < s.u[3].s) { const p = P([.95, floorY(.95, .95) + .2, 1.3]); k.cross(p[0], p[1], 55, 'r', cl((t - T.steps - .15) / .35)); k.tag('no steps', [p[0], p[1] + 110], 'r', { k: cl((t - T.steps - .25) / .3), z: 52 }); }
     // the pairs, corner to corner, drawn over the top of the table
     if (t > T.corner - .1) [0, 1].forEach(p => k.line([F4[p].x, F4[p].y + LL + .12, F4[p].z], [F4[p + 2].x, F4[p + 2].y + LL + .12, F4[p + 2].z], p ? '#2f7fe0' : '#ff8a1f', 12, { k: cl((t - T.corner - p * .25 + .1) / .35) }));
-    if (t > T.add + .7) { const top = p => P([p ? 2.02 : -2.02, s.colTop(p, t), .5]), A = top(0), B = top(1);
+    if (t > T.add + .7) { const top = p => P([p ? 1.9 : -1.9, s.colTop(p, t), .5]), A = top(0), B = top(1);
       const level = Math.abs(q.SA - q.SB) < .012, hi = q.SA > q.SB ? 0 : 1;
       [A, B].forEach((c, p) => k.tag(level ? 'equal' : p === hi ? 'higher' : 'lower', [c[0], c[1] - 52], level ? 'n' : p === hi ? 'g' : 's', { z: 48, k: cl((t - (p ? T.same : T.same) + .3) / .25) }));
-      if (t > s.u[8].s && !level) { const x0 = A[0], x1 = B[0], lo = hi ? A : B, up = hi ? B : A, y = up[1]; k.seg(up[0], y, lo[0], y, 'w', 5, { dash: [16, 12] }); k.seg(lo[0], y, lo[0], lo[1], 'r', 10); if (t < T.mid && !(t > T.jump && t < T.slide)) k.tag('difference', [(x0 + x1) / 2, 365], 'r', { z: 50 }); }
+      if (t > s.u[8].s && !level) { const x0 = A[0], x1 = B[0], lo = hi ? A : B, up = hi ? B : A, y = up[1]; k.seg(up[0], y, lo[0], y, 'w', 5, { dash: [16, 12] }); k.seg(lo[0], y, lo[0], lo[1], 'r', 10); if (t < T.mid && !(t > T.jump && t < T.slide)) k.tag('difference', [(x0 + x1) / 2, P([0, .7, 0])[1]], 'r', { z: 50 }); }
       if (level && t > T.eq) { k.seg(A[0], A[1], lerp(A[0], B[0], eo((t - T.eq) / .4)), lerp(A[1], B[1], eo((t - T.eq) / .4)), 'n', 10, { dash: [22, 14] }); }
       if (level && t > T.eq + .3) F4.forEach((f, i) => { const p = foot(i); k.tick(p[0], p[1] + 30, 24, 'n', cl((t - T.eq - .3 - i * .08) / .25)); }); }
-    if (t > T.turn && t < s.u[8].s - .1) k.tag('quarter turn', [540, 365], 'b', { k: cl((t - T.turn) / .25), z: 58 });
-    if (t > T.jump && t < T.slide && t < s.u[8].e) { const y = 365; k.tag('no sudden jumps', [540, y], 'r', { k: cl((t - T.jump) / .25), z: 50 }); }
-    if (t > T.quarter) k.tag('a quarter turn at most', [540, 365], 'n', { k: cl((t - T.quarter) / .25), z: 54 });
+    if (t > T.turn && t < s.u[8].s - .1) k.tag('quarter turn', [540, P([0, .7, 0])[1]], 'b', { k: cl((t - T.turn) / .25), z: 58 });
+    if (t > T.jump && t < T.slide && t < s.u[8].e) { const y = P([0, .7, 0])[1]; k.tag('no sudden jumps', [540, y], 'r', { k: cl((t - T.jump) / .25), z: 50 }); }
+    if (t > T.quarter) k.tag('a quarter turn at most', [540, P([0, .7, 0])[1]], 'n', { k: cl((t - T.quarter) / .25), z: 54 });
   },
 });
 // ------------------------------------------------------------------ 427 · chocolate with chilli. A bar stood up on a shelf, the two players peeking over it. A bite takes the whole corner, up and to the right, into somebody's mouth
@@ -135,7 +135,7 @@ F.QQ427 = lesson({
     const names = t > T.take && (t < s.u[4].s || (t > T.first - .2 && t < s.u[6].s) || (t > T.pretend && t < s.u[12].s + 2));
     if (names) { const A = head(0), B = head(1), ask = t > T.first - .2 && t < s.u[6].s; k.tag(ask ? '1st?' : t > T.pretend ? 'you, 1st' : 'you', [A[0] + 175, A[1]], 'r', { z: 48, k: cl((t - (ask ? T.first - .2 : T.take)) / .25) }); k.tag(ask ? '2nd?' : t > T.pretend ? 'them, 2nd' : 'them', [B[0] - 175, B[1]], 'b', { z: 48, k: cl((t - (ask ? T.second : T.take + .2)) / .25) }); }
     if (t > T.every && t < s.u[3].s - .3) { const o = at(2, 1); k.arrow(o[0], o[1], o[0], at(2, 2)[1] - 70, 'w', 15, { k: cl((t - T.every) / .4), h: 40 }); k.arrow(o[0], o[1], at(4, 1)[0] + 50, o[1], 'w', 15, { k: cl((t - T.every - .2) / .4), h: 40 }); box(2, 1, 4, 2, 'g'); }
-    if (t > T.lose && t < s.u[4].s) { const p = at(0, 0); k.tag('eat this = lose', [p[0] + 270, p[1]], 'r', { k: cl((t - T.lose) / .25), z: 56 }); k.arrow(p[0] + 130, p[1], p[0] + 85, p[1], 'r', 11, { h: 28 }); }
+    if (t > T.lose && t < s.u[4].s) { const p = at(0, 0); k.tag('eat this = lose', [p[0] + 330, p[1]], 'r', { k: cl((t - T.lose) / .25), z: 56 }); k.arrow(p[0] + 185, p[1], p[0] + 100, p[1], 'r', 11, { h: 28 }); }
     const mid = at(2, 1);
     if (t > T.plan && t < T.prove) k.tag('no simple plan', [mid[0], mid[1]], 'r', { k: cl((t - T.plan) / .25), z: 66 });
     if (t > T.prove && t < s.u[7].s) k.tag('but we can prove who wins', [mid[0], mid[1]], 'n', { k: cl((t - T.prove) / .25), z: 58 });
@@ -151,7 +151,7 @@ F.QQ427 = lesson({
 // ------------------------------------------------------------------ 493 · flipping pancakes. Breakfast: a stack of six on a plate, the bad joins glow red, a spatula slides in and the top turns over
 const PH = .34, PR_ = n => .55 + .2 * n, START = [4, 6, 1, 2, 5, 3], SOL = [5, 4, 6, 3, 5];
 F.QQ493 = lesson({
-  skin: skinOf('30,74,60'), n: 13, ask: 4, feats: ['Quant puzzles', 'Brainteasers', 'Timed OA prep'], step: 12, mood: 'pastel', look: look([.56, .84, .72], [.84, .95, .86]), music: 'quirky*.65', cy: [820, 880, 665], y0: 1000, rowZ: 48, rowH: 62,
+  skin: skinOf('30,74,60'), n: 13, ask: 4, feats: ['Quant puzzles', 'Brainteasers', 'Timed OA prep'], step: 12, mood: 'pastel', look: look([.56, .84, .72], [.84, .95, .86]), music: 'quirky*.65', cy: [820, 850, 640], y0: 1000, rowZ: 48, rowH: 62,
   facts: [['2@6', 'pancakes', '6 sizes', 'g'], ['3@flip', 'a flip', 'all above', 'b'], ['4@fewest', 'goal', 'fewest flips', 'r']],
   work: [['6@4', 'count the bad joins'], ['7@5', 'with the plate: {r|5}'], ['8@one', 'a flip changes only 1 join'], ['9@5', 'so at least {g|5} flips']], answer: ['11@5', '5 flips'],
   set(s) {
@@ -160,11 +160,11 @@ F.QQ493 = lesson({
     put(s, rb(18, .6, 9, .1, '#e9e2d4', .02, 3), 0, -.66, .4); for (let i = -6; i <= 6; i++) put(s, rb(.45, .04, 9, .01, '#e0574e', .004, i + 8), i * .95, -.35, .4);
     put(s, cyl(2.25, 1.75, .18, '#f7f7fb', .008, 2), 0, -.32, 0); put(s, cyl(1.95, 1.95, .03, '#cfe0f4', .004, 3), 0, -.155, 0);
     put(s, cyl(.34, .38, .95, '#c96a1e', .012, 4), 2.3, -.35, -1.5); put(s, cyl(.2, .26, .25, '#e0453a', .008, 2), 2.3, .6, -1.5);
-    const cakes = N(6, i => { const n = i + 1, r = PR_(n), o = new THREE.Group(); put(o, cyl(r - .02, r - .02, PH, '#f0b552', .022, n), 0, -PH / 2, 0); for (const y of [PH / 2 - .02, -PH / 2 - .01]) put(o, cyl(r * .8, r * .8, .035, '#cf8128', .006, n + 2), 0, y, 0); s.add(o); return o; });
+    const cakes = N(6, i => { const n = i + 1, r = PR_(n), o = new THREE.Group(); put(o, cyl(r - .02, r - .02, PH, '#f3c46c', .006, n), 0, -PH / 2, 0); for (const y of [PH / 2 - .025, -PH / 2 - .025]) put(o, cyl(r * .76, r * .76, .05, '#c9782c', 0, n + 2), 0, y, 0); s.add(o); return o; });
     const bands = N(6, i => { const m = cyl(1, 1, 1, '#ff3326!', .004, i + 1); s.add(m); return m; });
     const spat = G(); put(spat, rb(3.3, .05, 1.0, .02, '#dfe6f0', .003, 1), 0, 0, 0); put(spat, rb(1.3, .12, .22, .05, '#3a3a48', .004, 2), 2.25, .03, 0); s.add(spat);
-    const steam = N(9, i => { const m = ball(.09, '#ffffff', .03, i + 1); s.add(m); return m; });
-    const me = person({ skin: '#f6c6a0', top: '#f2a52c', hair: '#a8462a', style: 3, sd: 5 }); me.arm(-1, -.45, .72, .4); me.arm(1, .36, .92, .45); put(me, cyl(.025, .025, .62, '#c9ccd6', .002, 1), .38, .9, .5); put(me, cyl(.34, .34, .12, '#f0b552', .012, 3), .38, 1.5, .5).rotation.x = 1.3; put(me, cyl(.26, .26, .02, '#cf8128', .004, 2), .38, 1.5, .58).rotation.x = 1.3; s.add(me);
+    const steam = N(9, i => { const m = ball(.05, '#ffffff', .01, i + 1); s.add(m); return m; });
+    const me = person({ skin: '#f6c6a0', top: '#f2a52c', hair: '#a8462a', style: 3, sd: 5 }); me.arm(-1, -.45, .72, .4); me.arm(1, .6, .82, .45); put(me, cyl(.025, .025, .5, '#c9ccd6', .002, 1), .62, .78, .5); put(me, cyl(.3, .3, .11, '#c9d4dc', .008, 3), .66, 1.32, .5).rotation.x = 1.3; put(me, cyl(.22, .22, .02, '#93a9bd', .002, 2), .66, 1.32, .575).rotation.x = 1.3; for (let i = 0; i < 6; i++) put(me, ball(.028, '#ffffff', 0, 1), .66 + .2 * cos(i * 1.05), 1.32 + .2 * sin(i * 1.05), .6); s.add(me);
     const come = guest(s, null, { obj: me, unit: .68, up: 1.42, x: 500, y: 620, h: 300, roll: -.04, sfx: 'boing' });
     const sg = signIn(s, 'SIG', 'Flipping pancakes #493', 0, 5.4, .5, 2.4, '#e0453a');
     const T = s.T = { six: w(2, '6'), sizes: w(2, 'sizes'), slide: w(3, 'slide'), flip: w(3, 'flip'), turning: s.u[2].e, pairs: w(6, 'touching'), J: [[1, w(6, '4')], [2, w(6, '6#2')], [4, w(6, '2')], [5, w(6, '5#2')], [6, w(7, 'biggest')]], five: w(7, '5'), one: w(8, 'one'), in8: w(8, 'spatula'), turn8: w(8, 'turns'), need: w(9, '5'), can: w(10, 'can'), ans: w(11, '5') };
@@ -174,16 +174,16 @@ F.QQ493 = lesson({
     s.order = t => { let o = [...START], on = null; for (const f of fl) { if (t >= f.t + f.d) o = [...o.slice(0, f.k).reverse(), ...o.slice(f.k)]; else { if (t >= f.t - .35) on = f; break; } } return { o, on }; };
     s.gap = t => lerp(.035, .2, eio((t - T.pairs + .2) / .5));
     const Y = (j, g) => -.12 + g + (5 - j) * (PH + g) + PH / 2; s.Y = Y;
-    s.cakeAt = (j, t) => { const { on } = s.order(t), g = s.gap(t); let x = 0, y = Y(j, g), a = 0; if (on && j < on.k) { const q = eio((t - on.t) / on.d), th = PI * q, yc = (Y(0, g) + Y(on.k - 1, g)) / 2, dy = y - yc; x = -dy * sin(th); y = yc + dy * cos(th) + 1.55 * sin(th); a = th; } return { x, y, a }; };
+    s.cakeAt = (j, t) => { const { on } = s.order(t), g = s.gap(t); let x = 0, y = Y(j, g), a = 0; if (on && j < on.k) { const q = eio((t - on.t) / on.d), th = PI * q, yc = (Y(0, g) + Y(on.k - 1, g)) / 2, dy = y - yc; x = -dy * sin(th); y = yc + dy * cos(th) + (on.k > 4 ? .5 : .9) * sin(th); a = th; } return { x, y, a }; };
     s.bad = (j, t) => { const { o } = s.order(t); return Math.abs(o[j - 1] - (j < 6 ? o[j] : 7)) !== 1; };
     s.shown = (j, t) => { const e = T.J.find(q => q[0] === j); return e && t >= e[1]; };
     s.sfx.push(...fl.flatMap(f => [{ n: 'slide', t: f.t - .3, g: .3 }, { n: 'whoosh', t: f.t, g: .35 }, { n: 'thud', t: f.t + f.d, g: .3 }]), ...T.J.map(q => ({ n: 'pop', t: q[1], g: .45 })), { n: 'click', t: T.in8, g: .6 });
-    orbit(s, [sg.key, [{ t: 1.0 }, { at: [0, 1.75, 0], az: 0, el: 13, h: 10, fov: 26 }, 1.6]], .15);
+    orbit(s, [sg.key, [{ t: 1.0 }, { at: [0, 1.55, 0], az: 0, el: 13, h: 9.2, fov: 26 }, 1.6], [{ t: T.pairs - 1.4 }, { at: [0, 1.75, 0], az: 0, el: 11, h: 11.2, fov: 26 }, 1.0]], .15);
     return t => { sg.tick(t); const { o, on } = s.order(t), g = s.gap(t);
       o.forEach((n, j) => { const c = cakes[n - 1], p = s.cakeAt(j, t); let hop = 0; const k = (t - T.six - j * .07) / .35; if (k > 0 && k < 1) hop = .25 * sin(PI * k); c.position.set(p.x, p.y + hop, 0); c.rotation.z = p.a; });
       bands.forEach((m, i) => { const j = i + 1, show = s.shown(j, t) && s.bad(j, t) && !(on && j <= on.k); m.visible = show; if (!show) return; const r = j < 6 ? Math.min(PR_(o[j - 1]), PR_(o[j])) : PR_(o[5]); m.scale.set(r + .06, g * .8, r + .06); m.position.set(0, s.Y(j - 1, g) - PH / 2 - g * .9, 0); });
       spat.visible = !!on; if (on) { const inn = eo((t - on.t + .35) / .3) * (1 - eio((t - on.t) / .2)); spat.position.set(5.5 - 5.3 * inn, s.Y(on.k - 1, g) - PH / 2 - g / 2, .1); spat.visible = inn > .02; }
-      const warm = 1 - eio((t - T.one) / 2); steam.forEach((m, i) => { const k = (t * .45 + i / 9) % 1; m.visible = warm > 0 && !on && t < s.u[5].s; m.position.set(-.45 + (i % 3) * .45 + .12 * sin(t * 2 + i), s.Y(0, g) + .35 + k * .8, 0); m.scale.setScalar(Math.max(.01, warm * sin(PI * k))); });
+      const warm = 1 - eio((t - T.one) / 2); steam.forEach((m, i) => { const k = (t * .45 + i / 9) % 1; m.visible = warm > 0 && !on && t < s.u[5].s; m.position.set(-.45 + (i % 3) * .45 + .12 * sin(t * 2 + i), s.Y(0, g) + .35 + k * .8, 0); const z = Math.max(.01, warm * sin(PI * k)); m.scale.set(z * .7, z * 2.4, z * .7); });
       const here = come(t); if (here) me.talk(mouth(s, 'c', t)); };
   },
   draw(k) {
