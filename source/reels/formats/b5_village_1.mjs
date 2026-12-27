@@ -92,7 +92,7 @@ const foot = (p, [a, b]) => { const dx = b[0] - a[0], dz = b[1] - a[1], u = ((p[
 F.QQ438 = lesson({
   skin: skin('224,243,232'), n: 13, ask: 4, feats: ['Quant puzzles', 'Brainteasers', 'Interview questions'], mood: 'day', look: { sun: [.6, .7, .38], key: [1.3, 1.12, .82], sky: [.46, .58, .7], ground: [.34, .42, .36], bgt: [.55, .76, .82], bgb: [.9, .96, .84], bloom: .05, vig: .08, sat: 1.14, ao: .85, blur: 0 }, music: 'folk*.4', cy: [790, 1000, 660], y0: 992,
   facts: [['2@triangle', 'forest', 'triangle', 'n'], ['2@2', 'each side', '2 km', 'b'], ['3@add', 'total', 'smallest', 'r']],
-  cast: { w: ['s4 h:mop/brown t:puffer/#d0342a l:navy f:brown hat:beanie/#ffd23f nomark', -30, 0, 0, { to: 'cam', arm: 'read' }] }, acts: { 12: 'w:worry+read', 13: 'w:think+shrug' },
+  cast: { w: ['s4 h:mop/brown t:puffer/#d0342a l:navy f:brown hat:beanie/#ffd23f nomark', -30, 0, 0, { to: 'cam', arm: 'read' }] }, acts: { 12: 'w:worry+hold', 13: 'w:think+hold' },
   work: [['6@3', '3 triangles = the forest'], ['8@areas', '½ × 2 × ({b|a}+{g|b}+{p|c}) = area'], ['9@always', 'so {b|a}+{g|b}+{p|c} never changes'], ['10@height', '= the height = ', '10@1.73', '{n|1.73 km}']], answer: ['11@matter', 'Anywhere: 1.73 km'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o, add = (...o) => s.add(...o), r = rng('pines'), qp = s.u[11].s;
@@ -114,6 +114,7 @@ F.QQ438 = lesson({
     const seg = TC.map(c => { const m = B(.5, .16, 1, c, 0, 0, 0); add(m); return m; });
     const bd = G(plate('WINTON', 'Lost in a triangle #438', 3.4, 2.1, { bg: '#123a34', c: '#ffffff', c2: '#ffe08a', frame: '#8a5f3c', res: 420, d: .1, fz: .068 }), ...posts(1.3, 2)); bd.at(0, 2.3, 7.6); add(bd);
     const gs = guest(s, 'w', { h: 200, y: 580, x: 540 });
+    const map = G(B(.66, .46, .02, '#fff1c8', 0, -.23, 0), ...[-.11, .11].map(x => B(.008, .46, .006, '#d8c08a', x, -.23, .013)), rod([-.26, -.14, .018], [-.04, .02, .018], .012, '#2f8a55'), rod([-.04, .02, .018], [.12, -.06, .018], .012, '#2f8a55'), rod([.12, -.06, .018], [.24, .13, .018], .012, '#2f8a55'), S(.04, '#e0342a', .24, .13, .03, 1)); add(map);
     // ---- where the walker stands. Barycentric points, moved between at these times
     const stops = [[.45, .3, .25, 0], [.2, .55, .25, w(4, 'Where')], [.3, .2, .5, w(4, 'total')], [.45, .3, .25, w(5)], [.62, .16, .22, w(8, 'wherever') - .3], [.2, .5, .3, w(8, 'wherever') + .55], [.3, .2, .5, w(9, 'roads')], [.55, .3, .15, w(9, '3')], [.2, .25, .55, w(9, 'always') + .25], [0, 0, 1, w(10, 'height') - .7], [.55, .2, .25, w(11)], [.15, .65, .2, w(11, 'matter')], [.34, .33, .33, w(11, 'stand')]];
     const where = t => { let p = bary(...stops[0].slice(0, 3)); for (let i = 1; i < stops.length; i++) { const q = eio((t - stops[i][3]) / .7); if (q <= 0) continue; const b = bary(...stops[i].slice(0, 3)); p = [lerp(p[0], b[0], q), lerp(p[1], b[1], q)]; } return p; };
@@ -123,7 +124,7 @@ F.QQ438 = lesson({
     orbit(s, [[{ t: 0 }, O([0, 2.3, 7.6], 6, 4.0, 30), 0], [{ t: 1.0 }, O([0, .1, .05], 62, 9.7, 14), 1.8], ['4+-.3', O([0, .1, .05], 63, 9.8, 14), .9], [{ t: qp - .7 }, O([-.15, .3, -.2], 40, 10.5, 22), .9]], .12);
     s.sfx.push({ n: 'pop', t: w(3, 'You'), g: .4 }, { n: 'slide', t: stackA, g: .35 }, { n: 'slide', t: stackB, g: .35 }, { n: 'ding', t: w(10, '1.73'), g: .4 }, { n: 'pop', t: w(11, 'stand') + .7, g: .4 });
     return t => {
-      lens(s, t); sink(bd, t, 2.3, 4.4); gs(t);
+      lens(s, t); sink(bd, t, 2.3, 4.4); const gk = gs(t); map.visible = gk > 0; if (gk > 0) { const rt = s.P.w.root; rt.updateMatrixWorld(true); map.position.set(0, .93, .42).applyMatrix4(rt.matrixWorld); map.quaternion.copy(rt.quaternion); map.scale.copy(rt.scale); }
       const p = where(t); man.position.set(p[0], .02 + .12 * abs(sin(t * 8)) * (Math.hypot(...where(t + .06).map((v, i) => v - p[i])) > .01 ? 1 : 0), p[1]); man.visible = t >= w(3, 'You') - .2 && t < qp - .1; man.scale.setScalar(1.15 * Math.max(.01, back(cl((t - w(3, 'You') + .2) / .4))));
       roads.forEach((m, i) => { const on = (a, b) => t >= a && t < b; m.visible = on(w(2, 'road') + i * .3, w(3) - .1) || on(w(7, 'road') - .1 + i * .18, w(7, 'height') - .1) || on(w(9, 'roads') - .1, w(9, '3') - .1); });
       const b = barOn(t); tray.visible = b > 0; let z = VB[1];
@@ -148,7 +149,7 @@ F.QQ438 = lesson({
     if (past('3@You+-.1') && t < w(3, 'shortest')) card(k, P([p[0], 1.3, p[1]]), [['you', 50]], 'r', { k: on('3@You', .3), dy: -30 });
     if (past('4@stand+-.1') && t < s.M.s) card(k, P([p[0], 1.3, p[1]]), [['stand where?', 50]], 'r', { k: on('4@stand', .3), dy: -30, a: 1 - cl((t - s.M.s + .3) / .3) });
     const b = K.barOn(t);
-    if (b > .9) { const a = G3([BARX, VB[1]], .2), top = G3([BARX, VB[1] - HT], .2); if (t < w(4)) card(k, [a[0] - 14, a[1]], [['total', 46]], 'r', { k: cl((b - .9) * 10), dx: -80, dy: -20 }); else { k.seg(top[0] - 70, top[1], top[0] + 50, top[1], 'r', 9, { dash: [16, 10] }); card(k, [a[0] - 14, a[1]], [[past('10@1.73+-.1') ? '1.73 km' : 'total', 46]], past('10@1.73+-.1') ? 'n' : 'r', { dx: -90, dy: -20 }); if (past('9@always+.3')) card(k, top, [['same', 46]], 'r', { k: on('9@always+.3', .3), dy: -46, dx: -75 }); } }
+    if (b > .9) { const a = G3([BARX, VB[1]], .2), top = G3([BARX, VB[1] - HT], .2); if (t < w(4)) card(k, [a[0] - 14, a[1]], [['total', 46]], 'r', { k: cl((b - .9) * 10), dx: -80, dy: -20 }); else { k.seg(top[0] - 70, top[1], top[0] + 50, top[1], 'r', 9, { dash: [16, 10] }); card(k, [a[0] - 14, a[1]], [[past('10@1.73+-.1') ? '1.73 km' : 'total', 46]], past('10@1.73+-.1') ? 'n' : 'r', { dx: -90, dy: -20 }); if (past('9@always+.3')) card(k, top, [['same', 46]], 'r', { k: on('9@always+.3', .3), dy: 40, dx: -90 }); } }
     if (past('11@stand+.7')) { const v = G3([BARX, VB[1] - HT / 2], .3); k.tick(v[0], v[1], 46, 'n', on('11@stand+.7', .3), 18); }
   },
 });
@@ -186,8 +187,8 @@ F.QQ20 = lesson({
     const house = G(B(.66, .42, .56, '#fff1da'), poly([[-.44, 0], [.44, 0], [0, .38]], .68, '#e0342a', 0, .41, 0), B(.14, .26, .03, '#6b4128', 0, 0, .29), ...[-1, 1].map(q => B(.13, .13, .03, '#ffd072!', q * .2, .18, .29)), B(.1, .28, .1, '#8a4a3a', .18, .55, -.06)); add(house);
     const bd = G(plate('QRT', 'Is your house flooded? #20', 3.4, 2.1, { bg: '#10243f', c: '#ffffff', c2: '#9fd4ff', frame: '#8a5f3c', res: 420, d: .1, fz: .068 }), ...posts(1.3, 2)); bd.at(0, 2.3, 7.6); add(bd);
     const gs = guest(s, 'o', { h: 150, y: 620, x: 540, up: .9 });
-    // the puddle he stands in, his soggy socks and the drips
-    const wet = G(C(.66, .66, .02, '#1d5fb8', 0, -.015, 0, 32), T(.45, .014, '#cfeaff!', 0, .012, 0, 32).rx(PI / 2), T(.6, .012, '#cfeaff!', 0, .012, 0, 40).rx(PI / 2), ...[-1, 1].map(q => C(.12, .13, .3, '#ffffff', q * .11, .05, 0, 12)), ...[-1, 1].map(q => T(.122, .022, '#e0342a', q * .11, .31, 0, 16).rx(PI / 2))); add(wet);
+    // the puddle he stands in (tipped up so it shows), his soggy socks and the drips
+    const wet = G(G(C(.6, .6, .02, '#1d5fb8', 0, -.01, 0, 32), T(.4, .016, '#cfeaff!', 0, .014, 0, 32).rx(PI / 2), T(.55, .014, '#cfeaff!', 0, .014, 0, 40).rx(PI / 2)).at(0, -.02, -.05).rx(.42), ...[-1, 1].flatMap(q => [C(.092, .098, .24, '#ffffff', q * .12, .07, 0, 12), C(.104, .108, .1, '#6fa8e8', q * .12, .04, 0, 12), T(.094, .017, '#e0342a', q * .12, .28, 0, 16).rx(PI / 2)])); add(wet);
     const drips = N(6, () => { const m = S(.035, '#8fd0ff!', 0, 0, 0, 1).sc(.8, 1.5, .8); add(m); return m; });
     const ans = w(10, 'opposite') + .25; s.K = { qp, ans };
     orbit(s, [[{ t: 0 }, O([0, 2.3, 7.6], 6, 4.0, 30), 0], [{ t: 1.0 }, O([.1, .1, .05], 68, 9.5, 12), 1.8], [{ t: qp - .7 }, O([0, .2, -.2], 48, 10.2, 18), .9]], .1);
