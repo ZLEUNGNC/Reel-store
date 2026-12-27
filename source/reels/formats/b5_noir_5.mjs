@@ -12,7 +12,7 @@ const stand = (p, x, y, z, sc, yaw = 0) => { p.root.visible = true; p.root.posit
 
 // ------------------------------------------------------------------ 383 · flip one coin. A chessboard of coins under a vault lamp; the six cuts are six cards over the board
 const SQP = .68, CX = i => (i % 8 - 3.5) * SQP, CZ = i => (Math.floor(i / 8) - 3.5) * SQP;
-const CUTS = [2, 1, 0, 5, 4, 3], KEY = 22, FIX = 42, TRY = 2;     // the key's square, the coin to flip, and a coin that only the second cut counts
+const CUTS = [2, 1, 0, 5, 4, 3], KEY = 22, FIX = 42, TRY = 50;     // the key's square, the coin to flip, and a coin in the second cut's half and not the first's
 const BOARD = (() => { const r = rng('qq383'); const h = N(64, () => r() < .5 ? 1 : 0); const par = () => h.reduce((a, v, i) => v ? a ^ i : a, 0); const c = par() ^ KEY ^ FIX; h[c] ^= 1; return h; })();
 const inCut = (i, b) => (i >> b) & 1;
 const PAR = f => BOARD.reduce((a, v, i) => (v ^ (f && i === FIX ? 1 : 0)) ? a ^ i : a, 0);
@@ -35,7 +35,7 @@ F.QQ383 = lesson({
     const cutLine = [G(B(.1, .1, 5.7, GO + '!')), G(B(5.7, .1, .1, GO + '!'))]; s.add(...cutLine);
     const at0 = [0, 0, 0];
     const k0 = hang(s, 'BLOOMBERG', 'Flip one coin #383', at0, 20, 42);
-    view(s, [k0, cam({ t: .95 }, at0, 22, 48, -16, 34, 1.3), cam({ t: 2.6 }, at0, 20.5, 42, 0, 34, 1.3), cam(5, at0, 21, 46, 0, 34, 1), cam({ t: s.u[6].s - .82 }, at0, 27, 54, 0, 34, 1)], .08);
+    view(s, [k0, cam({ t: .95 }, at0, 22, 48, -16, 34, 1.3), cam({ t: 2.6 }, at0, 20.5, 42, 0, 34, 1.3), cam(5, at0, 21, 46, 0, 34, 1), cam({ t: s.u[6].s - .82 }, at0, 27, 54, 0, 34, 1), cam({ t: s.u[8].s - .6 }, at0, 35.5, 54, 0, 34, 1)], .08);
     const drop = w(2, 'coin', -.45), heads = w(2, 'heads', -.05), tails = w(2, 'tails', -.05), shows = w(3, 'shows', -.1), hide = w(3, 'key', -.2), demo = w(3, 'flip', -.1), walk = w(4, 'walks', -.5), lost = w(4, 'find', -.1);
     const cut = w(7, 'Cut', -.1), half = w(7, 'half#1', -.3), count = w(7, 'count', -.05), odd = w(7, 'odd', -.1), even = w(7, 'even', -.15);
     const six = w(8, '6', -.1), sq = w(8, '64', -.1), one = w(8, 'leaves', .1), find = w(8, 'find', -.1);
@@ -130,38 +130,37 @@ F.QQ383 = lesson({
     }
     // the six cuts, then how few squares are left
     const row = (born, judge) => CUTS.forEach((b, j) => {
-      const t0 = born(j); if (t < t0) return; const x = 540 + (j - 2.5) * 156, y = 330;
-      icon(b, x, y, 46 * Math.max(.3, back(cl((t - t0) / .25))), M.hi === b);
+      const t0 = born(j); if (t < t0) return; const x = 540 + (j - 2.5) * 156, y = 325;
+      icon(b, x, y, 40 * Math.max(.3, back(cl((t - t0) / .25))), M.hi === b);
       if (judge) judge(b, x, y, j);
     });
     if (t > M.six && t < M.before) {
       row(j => M.six + j * M.step);
-      if (t > M.sq) k.tag(M.n >= 6 ? 'only 1 square left' : `${64 >> (M.n || 0)} squares left`, [540, 440], 'g', { z: 54 });
+      if (t > M.sq) k.tag(M.n >= 6 ? 'only 1 square left' : `${64 >> (M.n || 0)} squares left`, [540, 430], 'g', { z: 52 });
     }
     // which of the six answers are wrong
     const flipped = t > M.flip + .27;
     const judge = (b, x, y) => { const bad = inCut(FIX, b) && !flipped, pulse = bad ? (t > M.change && t < M.leave) : (t > M.leave && t < M.leave + .9);
-      if (bad) k.cross(x, y + 100, pulse ? 40 : 28, 'w', cl((t - M.wrong) / .3), 14); else k.tick(x, y + 100, pulse ? 40 : 28, 'g', cl((t - (inCut(FIX, b) ? M.flip + .27 : M.wrong)) / .3), 14); };
-    if (t > M.before && t < M.first) { row(() => M.before, t > M.wrong ? judge : null); if (t > M.change) k.tag(t > M.leave ? 'leave the right ones' : 'change the wrong ones', [540, 500], t > M.leave ? 'g' : 'w', { z: 48 }); }
+      if (bad) k.cross(x, y + 74, pulse ? 34 : 25, 'w', cl((t - M.wrong) / .3), 14); else k.tick(x, y + 74, pulse ? 34 : 25, 'g', cl((t - (inCut(FIX, b) ? M.flip + .27 : M.wrong)) / .3), 14); };
+    if (t > M.before && t < M.first) { row(() => M.before, t > M.wrong ? judge : null); if (t > M.change) k.tag(t > M.leave ? 'leave the right ones' : 'change the wrong ones', [540, 466], t > M.leave ? 'g' : 'w', { z: 48 }); }
     // the example with two cuts
     if (t > M.first && t < M.same) {
       const tried = t > M.flipA + .4;
       [[2, 300, '1st cut', M.first, M.right], [1, 670, '2nd cut', M.second, M.wrong2]].forEach(([b, x, name, t0, tj], j) => {
-        if (t < t0) return; icon(b, x, 392, 50, M.hi === b && t < M.notIn); k.tag(name, [x, 308], 'w', { z: 44 });
-        if (j === 1 && !tried) k.cross(x + 112, 392, 34, 'w', cl((t - tj) / .3), 15); else k.tick(x + 112, 392, 36, 'g', cl((t - (j ? M.flipA + .4 : tj)) / .3), 15);
+        if (t < t0) return; icon(b, x, 388, 40, M.hi === b && t < M.notIn); k.tag(name, [x, 316], 'w', { z: 44 });
+        if (j === 1 && !tried) k.cross(x + 104, 388, 32, 'w', cl((t - tj) / .3), 15); else k.tick(x + 104, 388, 34, 'g', cl((t - (j ? M.flipA + .4 : tj)) / .3), 15);
       });
-      if (t > M.notIn && t < M.flipA + .5) k.tag(t > M.isIn ? 'flip a coin here' : 'not in the 1st half', P([t > M.isIn ? CX(5) + .3 : CX(1) + .3, .5, CZ(34)]), 'g', { z: 52 });
-      if (t > M.only) k.tag('only the 2nd count changes', [540, 500], 'g', { k: on('10@Only', .25), z: 46 });
+      if (t > M.only) k.tag('only the 2nd count changes', [540, 470], 'g', { k: on('10@Only', .25), z: 46 });
+      else if (t > M.notIn) k.tag(t > M.isIn ? 'flip a coin in here' : 'not in the 1st half', [540, 470], 'g', { z: 48 });
     }
     // all six, one square
     if (t > M.same && t < M.cnt6) {
       row(() => M.same, judge);
-      if (t > M.every && t < M.flip) k.tag(M.left === 1 ? 'exactly 1 square' : `${M.left} squares fit`, [540, 500], 'g', { z: 52 });
-      if (flipped) k.tag('all 6 right', [540, 500], 'g', { k: cl((t - M.flip - .27) / .25), z: 56 });
+      if (t > M.every && t < M.flip) k.tag(M.left === 1 ? 'exactly 1 square' : `${M.left} squares fit`, [540, 466], 'g', { z: 52 });
+      if (flipped) k.tag('all 6 right', [540, 466], 'g', { k: cl((t - M.flip - .27) / .25), z: 56 });
     }
     // the friend reads all six
     if (t > M.cnt6 && t < s.gst - .1) row(j => M.cnt6 + j * M.st2 * .2, (b, x, y, j) => { if (t > M.cnt6 + (j + .6) * M.st2) k.tag(inCut(KEY, b) ? 'odd' : 'even', [x, y + 90], 'g', { z: 44 }); });
-    if (past('11@Flip') && !past(12)) k.tag('this one', P([CX(FIX), 1.5, CZ(FIX)]), 'g', { k: on('11@Flip', .25), z: 56 });
     if (t > M.found && !past(14)) k.tag('the key', P([CX(KEY), .5, CZ(KEY) + 1.1]), 'g', { k: cl((t - M.found) / .25), z: 60 });
   },
 });

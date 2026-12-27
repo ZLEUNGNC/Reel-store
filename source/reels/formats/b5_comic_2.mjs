@@ -1,5 +1,6 @@
 // Comic book: a height line at a theme park, a street of wheelie bins, ten hats in a circus ring. Runs on core/lesson.mjs with the comic filter
 import { G, B, R, C, S, T, poly, texq, lathe, tube, N, sin, cos, abs, PI, TAU, cl, lerp, eio, eo, ei, back, rng, shade, THREE } from '../../core/base2.mjs'; import { lesson, orbit, intro, plate, guest, place } from '../../core/lesson.mjs'; import * as SK from '../../core/skins.mjs'; import { comic } from '../../core/filters.mjs'; import { rays, bam } from '../styles/comic.mjs'; import { small } from '../../core/flat.mjs';
+import { mat } from '../../core/gfx.mjs';
 const K_ = '#15121a', WH = '#ffffff', OR = '#ff8a1f', GN = '#3ccf4e', RD = '#ef3329', YL = '#ffd92e'; const LOOK = { sun: [-.45, 1, .8], key: [1.3, 1.26, 1.14], sky: [.62, .64, .72], ground: [.44, .42, .46], bgt: [.98, .82, .28], bgb: [1, .92, .55], bloom: 0, vig: 0, ao: .4, aor: .25, sat: 1.1 };
 const FIN = { ...SK.comic.fin, back: (g, a) => { g.save(); g.globalAlpha = a; g.drawImage(rays('fin', '#ffd92e', '#ffe56a', 600, 860), -60, -60); g.restore(); } };
 const skin = { ...SK.comic, fin: FIN, head: (g, s, y) => { SK.comic.panel(g, 168, y - 40, 744, 78, 'label', K_); small(g, s, 540, y, 42, K_, { font: 'Bang', z: 42, up: 1 }); } };
@@ -40,7 +41,7 @@ F.QQ339 = lesson({
       p1: w(8, '2', -.2), tall: w(8, 'taller', -.1), join: w(8, 'join', -.15), big1: w(8, 'bigger', -.25), p2: w(8, 'shorter', -.3), big2: w(8, 'bigger#2', -.3), end7: s.u[8].s - .1, never: w(9, 'never', -.2), nine: w(10, '9', -.3), ten: w(11, '10', -.1), four: w(11, '4', -.15), yes: w(12, 'yes', -.2) };
     // who is picked out (by place in the line); everybody else is washed out
     s.picked = t => t > J.find && t < J.allUp ? [0, 3, 6] : t > J.same && t < J.allDn ? [0, 1, 2] : t > J.p1 && t < J.p2 ? [1, 4] : t >= J.p2 && t < J.end7 ? [3, 5] : null;
-    const wash = new THREE.Color('#9fb8d0'); const skins = KY.map(key => { const L = []; s.P[key].root.traverse(o => { if (!o.isMesh || Array.isArray(o.material)) return; const d = o.material.clone(); if (d.color) d.color.lerp(wash, .72); if (d.emissive) d.emissive.lerp(wash, .25); L.push([o, o.material, d]); }); return L; });
+    const wash = mat('#9fb8d0'); const skins = KY.map(key => { const L = []; s.P[key].root.traverse(o => { if (!o.isMesh || Array.isArray(o.material)) return; const d = o.material.clone(); d.r = lerp(d.r, wash.r, .8); d.g = lerp(d.g, wash.g, .8); d.b = lerp(d.b, wash.b, .8); L.push([o, o.material, d]); }); return L; });
     const moves = [[J.sA, O0, OA], [J.sB, OA, OB], [J.sW, OB, W9]];
     const chosen = t => t > J.upA && t < J.sB ? [1, 2, 5, 8] : t > J.dnB && t < J.sW ? [9, 7, 4, 1] : t > J.yes && t < s.u[12].s - .5 ? [2, 5, 8, 9] : [];
     const at339 = s.at339 = (r, t) => { let x = X9(O0.indexOf(r)), z = 0, y = 0; for (const [t0, a, b] of moves) if (t >= t0) { const u = cl((t - t0 - r * .025) / .6); x = lerp(X9(a.indexOf(r)), X9(b.indexOf(r)), eio(u)); z = a.indexOf(r) !== b.indexOf(r) ? (b.indexOf(r) > a.indexOf(r) ? .7 : -.6) * sin(PI * u) : 0; y = .15 * sin(PI * u); }
@@ -66,7 +67,7 @@ F.QQ339 = lesson({
     if (t > J.upA && t < J.sB) chain([1, 2, 5, 8], 'n', J.upA);
     if (t > J.dnB && t < J.sW) chain([9, 7, 4, 1], 'r', J.dnB);
     const fly = j => cl((t - J.nine - j * .14) / .45), R = 45;
-    const head = (str, c, q) => k.tag(str, [540, 345], c, { k: q, z: 62 });
+    const head = (str, c, q) => k.tag(str, [540, 326], c, { k: q, z: 62 });
     const mid = j => P(top(W9[j], .02));
     const dot = (j, str, c, q, dy = -56, r = R, a = 1) => { const p = mid(j); k.disc(str, p[0], p[1] + dy, r, c, { k: q, tc: WH, a: a * near }); };
     // one score for everybody
@@ -84,13 +85,13 @@ F.QQ339 = lesson({
     // any two people: the second joins on the end of the first one's line
     const pair = (a, b, c, V, t0, t1, tj, ts) => { if (t < t0 || t >= t1) return; const A = mid(a), Bp = mid(b), y = Math.min(A[1], Bp[1]) - 190;
       if (t > tj) { const q = cl((t - tj) / .5); k.pts(N(Math.max(2, Math.round(24 * q) + 1), i => { const u = i / 24; return [lerp(A[0], Bp[0], u), lerp(A[1] - 110, Bp[1] - 110, u) - 80 * sin(PI * u)]; }), c, 13, { a: near }); if (q >= 1) k.arrow(lerp(A[0], Bp[0], .93), lerp(A[1] - 110, Bp[1] - 110, .93) - 17, Bp[0], Bp[1] - 110, c, 13, { a: near, h: 34 }); }
-      [a, b].forEach((j, i) => dot(j, String(V[j]), c, cl((t - ts - i * .25) / .25), -56, i && t > ts + .5 ? R + 12 : R)); };
+      dot(a, String(V[a]), c, cl((t - tj + .25) / .25)); dot(b, t < ts ? '?' : String(V[b]), c, cl((t - tj - .3) / .25), -56, t > ts ? R + 12 : R); };
     pair(1, 4, 'n', UPS, J.p1, J.p2, J.join, J.big1); pair(3, 5, 'r', DNS, J.p2, J.end7, J.p2 + .5, J.big2);
     if (t > J.p1 && t < J.p2) { if (t > J.big1) head('taller: up is bigger', 'n', cl((t - J.big1) / .25)); else if (t > J.tall) head('second one taller', 'g', cl((t - J.tall) / .25)); else head('pick any 2', 'g', cl((t - J.p1) / .25)); }
     if (t >= J.p2 && t < J.end7) head(t > J.big2 ? 'shorter: down is bigger' : 'second one shorter', t > J.big2 ? 'r' : 'g', 1);
     // both scores together: nobody has the same two
     if (t >= J.end7 && t < s.u[9].s) { N(10, j => { dot(j, String(UPS[j]), 'n', cl((t - J.end7 - j * .03) / .2), -140, 43); dot(j, String(DNS[j]), 'r', cl((t - J.end7 - .1 - j * .03) / .2), -50, 43);
-      const q = t - J.never - j * .11; if (q > 0 && q < .45) { const p = mid(j); k.pts([[p[0] - 49, p[1] - 190], [p[0] + 49, p[1] - 190], [p[0] + 49, p[1] - 2], [p[0] - 49, p[1] - 2]], 'w', 10, { close: 1, a: near }); } }); }
+      const q = t - J.never - j * .11; if (q > 0 && q < .45) { const p = mid(j); k.pts([[p[0] - 49, p[1] - 190], [p[0] + 49, p[1] - 190], [p[0] + 49, p[1] - 2], [p[0] - 49, p[1] - 2]], '#ffd92e', 10, { close: 1, a: near }); } }); }
     // the board: three up scores by three down scores
     if (t > s.u[9].s - .1) { const CW = 172, CH = 108, x0 = 540 - CW * 1.5 + 30, y0 = 352, a = near * cl((t - s.u[9].s + .1) / .3) * (1 - cl((t - at(12) - .1) / .3));
       if (a > 0) { g.save(); g.globalAlpha *= a; g.fillStyle = K_; g.fillRect(x0 - 76, y0 - 58, CW * 3 + 86, CH * 3 + 68); g.fillStyle = WH; g.fillRect(x0 - 68, y0 - 50, CW * 3 + 70, CH * 3 + 52); g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = '46px Bang';

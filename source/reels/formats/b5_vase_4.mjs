@@ -46,7 +46,7 @@ F.QQ437 = lesson({
     const bite = G(C(.15, .15, .05, CM, 0, 0, -.025, 26).rx(PI / 2), T(.14, .016, BK, 0, 0, .03, 26)); bite.children[0].position.set(0, 0, -.025); bite.position.set(.04, 1.14, .5); s.P.m.root.add(bite);
     const him = guest(s, 'm', { x: 540, y: 570, h: 215 });
     const k0 = sign_(s, 'GOLDMAN SACHS', 'Twelve coins #437', 6.4, 1.2, .11), cam = (y, h) => ({ at: [0, y, 0], el: 6, h });
-    orbit(s, [[{ t: 0 }, { at: [0, 6.4, 1.2], h: 6.04 }, 0], [{ t: .95 }, cam(1.15, 10.5), 1.8], [4, cam(1.2, 10.8), 1], ['5+-.3', cam(1.45, 11.6), 1]], .1);
+    orbit(s, [[{ t: 0 }, { at: [0, 6.4, 1.2], h: 6.04 }, 0], [{ t: .95 }, cam(1.15, 10.5), 1.8], [4, cam(1.2, 10.8), 1], ['5+-.3', cam(1.14, 12.3), 1]], .1);
     return t => { him(t); const v = s.tilt(t), a = v * .2; beam.rotation.z = a;
       pans.forEach((p, n) => { const side = n ? 1 : -1, c = panAt(side, v), top = [side * 1.75 * cos(a), 2.62 + side * 1.75 * sin(a), -.2]; p.tray.position.set(c[0], c[1], .02); p.rods.forEach((r, j) => setRod(r, top, [c[0] + (j ? .9 : -.9), c[1] - .04, -.05])); });
       coins.forEach((o, i) => { const p = s.coin(i, t); let y = p[1]; if (i === 3) y -= .14 * sin(PI * cl((t - J.hv) / .7)); if (i === 8) y += .3 * sin(PI * cl((t - J.lt) / .7)); o.position.set(p[0], y, p[2]); o.scale.setScalar(t < 3 ? 1 : 1); }); };
@@ -63,16 +63,16 @@ F.QQ437 = lesson({
     if (past('3@scales') && !past(4)) k.tag('a pair of scales', P([0, 3.15, 0]), 'w', { k: on('3@scales', .3), z: 46 });
     if (past(4) && !past(6)) k.tag('how many weighings?', P([0, 3.2, 0]), 'r', { k: on('4@weighings', .3), z: 46 });
     // every coin, two ways to be wrong
-    if (t > J.h6 && t < J.ways) for (let i = 0; i < 12; i++) { const q = at_(i), r = q[3] * .13; k.disc('H', q[0] - q[3] * .27, q[1] + q[3] * .1, r, BK, { k: cl((t - J.h6 - i * .03) / .2), tc: CR }); k.disc('L', q[0] + q[3] * .27, q[1] + q[3] * .1, r, CR, { k: cl((t - J.l6 - i * .03) / .2), tc: BK }); }
+    if (t > J.h6 && t < J.ways) for (let i = 0; i < 12; i++) { const q = at_(i), r = q[3] * .11; k.disc('H', q[0] - q[3] * .29, q[1] - q[3] * .2, r, BK, { k: cl((t - J.h6 - i * .03) / .2), tc: CR }); k.disc('L', q[0] + q[3] * .29, q[1] - q[3] * .2, r, CR, { k: cl((t - J.l6 - i * .03) / .2), tc: BK }); }
     if (t > J.n24 && t < J.ways) k.tag('24 possible answers', P([0, 1.7, .2]), 'r', { k: cl((t - J.n24) / .3), z: 70 });
     // three ways each time
-    const v = s.tilt(t), WY = P([0, 3.04, 0]);
+    const v = s.tilt(t), WY = P([0, 2.84, 0]);
     if (t > s.wt(7, 'Left') - .05 && t < s.wt(7, '2') - .1) { const str = t < s.wt(7, 'right') ? 'left' : t < s.wt(7, 'level') ? 'right' : 'level'; k.tag(str, WY, 'r', { z: 60 }); }
     const dots = (n, cols, y, q) => { for (let i = 0; i < n; i++) { const c = P([((i % cols) - (cols - 1) / 2) * .26, y - Math.floor(i / cols) * .26, .2]); disc2(g, c[0], c[1], c[3] * .085 * cl(q * (n + 6) - i * .7), BK, CR, 4); } };
     if (t > J.n9 - .4 && t < J.g1) { const q = cl((t - J.n9 + .4) / .8); dots(9, 9, 2.42, q); k.tag('2 weighings: 9 results', P([0, 2.02, .2]), 'w', { k: cl((t - J.n9) / .3), z: 50 }); if (t > J.n9 + .5) k.tag('not enough for 24', P([0, 1.66, .2]), 'r', { k: cl((t - J.n9 - .5) / .3), z: 46 }); }
     if (t > J.n27 - .5 && t < J.g1) { dots(27, 9, 1.34, cl((t - J.n27 + .5) / .8)); if (t > J.n27) k.tag('3 weighings: 27', P([0, .66, .2]), 'r', { k: cl((t - J.n27) / .3), z: 56 }); }
     // weighing 1
-    const HD = P([0, 3.04, 0]);
+    const HD = P([0, 2.84, 0]);
     if (t > J.g1 && t < J.tips - .1) k.tag(past('8@level') ? 'level?' : 'weighing 1: 4 v 4', HD, 'r', { k: on('8@against', .3), z: 50 });
     mark([8, 9, 10, 11], J.left - .5, J.tips - .1);
     if (t > J.left - .4 && t < J.tips - .1) k.tag(t < J.more2 - .3 ? 'fake is down here' : '2 more weighings sort these', P([0, .68, .7]), 'r', { k: cl((t - J.left + .4) / .3), z: 46 });
@@ -97,9 +97,9 @@ F.QQ437 = lesson({
     // weighing 3: 1 against 2, with 6 to the side
     if (t > J.one - .1) { N(12, i => i).forEach(i => { if (![0, 1, 5].includes(i)) grey(i, q_(J.one - .1)); });
       if (t < J.more) { KEEP.forEach((i, n) => paint(i, BLUE, (t - J.one - n * .1) / .25)); k.tag('say it’s 1, 2 or 6', HD, BLUE, { k: q_(J.one), z: 54 }); }
-      else if (t < J.hvr) { k.tag('weigh 1 against 2', HD, 'r', { z: 54 }); paint(5, BLUE); const p = at_(5); k.tag('6 waits', [p[0], p[1] + p[3] * .55], BLUE, { k: q_(J.more + .4), z: 46 }); }
+      else if (t < J.hvr) { k.tag('weigh 1 against 2', HD, 'r', { z: 54 }); paint(5, BLUE); const p = at_(5); k.tag('6 waits', [p[0], p[1] - p[3] * .53], BLUE, { k: q_(J.more + .4), z: 46 }); }
       else if (t < J.lvl) { paint(5, BLUE); paint(0, SRED, q_(J.hvr + .2)); const p = at_(0); ring(k, p[0], p[1], p[3] * .42, p[3] * .42, q_(J.hvr + .35), 11); k.tag('one heavier: that’s the fake', HD, SRED, { k: q_(J.hvr), z: 50 }); }
-      else { paint(5, t > J.six ? SRED : BLUE); const p = at_(5); if (t > J.six) ring(k, p[0], p[1], p[3] * .45, p[3] * .45, q_(J.six), 11); k.tag(t > J.six ? 'level: it’s number 6' : 'level', HD, SRED, { k: q_(J.lvl), z: 54 }); if (t > J.lite) k.tag('6 is light', [p[0] - p[3] * .2, p[1] + p[3] * .62], SRED, { k: q_(J.lite), z: 56 }); } }
+      else { paint(5, t > J.six ? SRED : BLUE); const p = at_(5); if (t > J.six) ring(k, p[0], p[1], p[3] * .45, p[3] * .45, q_(J.six), 11); k.tag(t > J.six ? 'level: it’s number 6' : 'level', HD, SRED, { k: q_(J.lvl), z: 54 }); if (t > J.lite) k.tag('6 is light', [p[0] - p[3] * .2, p[1] - p[3] * .6], SRED, { k: q_(J.lite), z: 56 }); } }
   },
 });
 

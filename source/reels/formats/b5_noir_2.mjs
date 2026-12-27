@@ -132,7 +132,7 @@ F.QQ159 = lesson({
   skin: SK.noir, n: 14, ask: 4, feats: ['Brainteasers', 'Quant puzzles', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'waltz*.55', cy: [800, 905, 645], y0: 992, rowZ: 45, rowH: 62,
   facts: [['2@same', 'hands:', 'identical'], ['4@12', 'count', '12 hours', 'g']],
   cast: { m: ['s2 h:side/brown t:apron/white l:char f:black mo:brown nomark', 0, -30, 0, { to: 'cam', arm: 'pointL' }] }, acts: { 13: 'm:smug+pointL', 14: 'm:happy+pointL' },
-  work: [['6@Go', 'minute = 12 × the hour turn'], ['7@Go', 'swapped: hour = 12 × minute'], ['8@144#2', '144 × hour = hour: ', '9@143#1', '{g|143} laps'], ['10@11', '11 are on top: ', '11@minus', '143 − {g|11}']], answer: ['12@132', '132 times'],
+  work: [['6@Go', 'minute = 12 × the hour turn'], ['7@Go', 'swapped: hour = 12 × minute'], ['8@144#2', '144 − 1 = ', '9@143#1', '{g|143} whole laps'], ['10@11', '11 are on top: ', '11@minus', '143 − {g|11}']], answer: ['12@132', '132 times'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o;
     // the station: tiled wall, platform with its white edge, two posts and a bench
@@ -172,7 +172,7 @@ F.QQ159 = lesson({
     const times = (str, c = 'g') => k.tag(str, [540, C0[1] + 228], c, { z: 52 });
     // one turn of length x laid end to end n times, winding outwards so no piece lies on another
     const R0 = .65, R1 = 1.95, rad = (u, all) => lerp(R0, R1, u / all);
-    const chain = (x, n, shown, w = 12) => { const all = x * n; for (let i = 0; i < n; i++) { const f = cl(shown - i); if (f <= 0) break; const L = N(31, j => { const u = x * (i + f * j / 30); return P(pt(u, rad(u, all))); }); k.pts(L, i % 2 ? 'w' : 'g', w); const e = P(pt(x * i, rad(x * i, all))); k.disc('', e[0], e[1], 9, 'w'); } };
+    const chain = (x, n, shown, w = 12) => { const all = x * n; for (let i = 0; i < n; i++) { const f = cl(shown - i); if (f <= 0) break; const L = N(31, j => { const u = x * (i + f * j / 30); return P(pt(u, rad(u, all))); }); k.pts(L, i % 2 ? '#8a8880' : 'g', w); const e = P(pt(x * i, rad(x * i, all))); k.disc('', e[0], e[1], 9, 'w'); } };
     const spoke = (turn, r, c) => { const a0 = P(pt(turn, 0)), a1 = P(pt(turn, r)); k.seg(a0[0], a0[1], a1[0], a1[1], c, 9); };
     const noon = () => { const a0 = P(pt(0, 0)), a1 = P(pt(0, 2.3)); k.seg(a0[0], a0[1], a1[0], a1[1], 'w', 5, { dash: [14, 14] }); };
     const end = (turn, str) => { const p = P(pt(turn, R1)); k.disc('', p[0], p[1], 22, 'g'); name(turn, str, 'g', 2.4); };

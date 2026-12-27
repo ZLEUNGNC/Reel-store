@@ -190,7 +190,7 @@ F.QQ48 = lesson({
     const tb = [0], td = [0], dur = [0]; const put = (n, t, d = t, q = .35) => { tb[n] = t; td[n] = d; dur[n] = q; };
     put(1, w(8, 'hit'), w(8, 'jumps'), .7); put(2, w(8, 'turns'), w(8, 'straight'), .7); put(3, w(9, 'zigzags')); put(4, w(9, 'zigzags') + .5);
     const a9 = tb[4] + .5, b9 = Math.max(a9 + 1.2, w(9, 'slope') - .1); for (let n = 5; n <= 31; n++) { const t = lerp(a9, b9, (n - 5) / 26); put(n, t, t, (b9 - a9) / 26); }
-    const X = s.my = { tb, td, dur, b9, p: [w(2, 'slides') - .2, w(3, 'bouncy') - .1, w(3, 'slows') + .5], plot: s.u[5].s + .1, ax: w(6, 'heavy'), ay: w(6, 'light'), dot: w(6, 'dot'), ring: w(7, 'So'), ringE: w(7, 'never'), big: w(12, 'Make') - .1, n314: w(12, '314'), back: w(13) - .15, away: s.u[10].s };
+    const X = s.my = { tb, td, dur, b9, p: [w(2, 'slides') - .2, w(3, 'bouncy') - .1, w(3, 'slows') + .5], plot: s.u[5].s + .1, ax: w(6, 'heavy'), ay: w(6, 'light'), dot: w(6, 'dot'), ring: w(7, 'leave'), ringE: w(7, 'circle') + .35, big: w(12, 'Make') - .1, n314: w(12, '314'), back: w(13) - .15, away: s.u[10].s };
     // before the question: a look at the first few bumps, then back to the start
     const Sim = t => { if (t < M.q - .1) { return track([[X.p[0], 0], [X.p[1], SIM[1].T, lin], [w(3, 'slows'), SIM[2].T + .15, lin], [X.p[2] + 1.3, SIM[3].T, lin]])(t); } if (t < tb[1] - 1.2) return 0; let n = 0; while (n < 31 && tb[n + 1] <= t) n++; if (n === 0) return SIM[1].T * cl((t - tb[1] + 1.2) / 1.2); if (n < 31) return lerp(SIM[n].T, SIM[n + 1].T, cl((t - tb[n]) / (tb[n + 1] - tb[n]))); return SIM[31].T + (t - tb[31]) * .35; };
     s.count = t => { let n = 0; while (n < 31 && tb[n + 1] <= t) n++; return n; }; s.dots = t => { let n = 0; while (n < 31 && td[n + 1] <= t) n++; return n; };
@@ -211,7 +211,7 @@ F.QQ48 = lesson({
       const nb = lerp(0, 314, cl((t - X.big - .4) / (X.n314 - X.big - .4))); many.forEach((m_, i) => m_.visible = big && i < nb);
       dot.visible = t >= X.dot && !big; let p = dotAt(phi(nd)), prev = dotAt(phi(Math.max(0, nd - 1))), q = nd ? eio((t - td[nd]) / Math.max(.01, dur[nd])) : 1; const pos = prev.map((v, j) => lerp(v, p[j], q));
       // it can slide round, but never leave
-      if (nd === 0 && t > X.ringE) { const a = PI - 1.1 * sin(PI * cl((t - X.ringE) / 1.5)); pos.splice(0, 3, ...dotAt(a)); } dot.position.set(...pos); dot.scale.setScalar(pop((t - X.dot) / .3)); X.pos = pos;
+      if (nd === 0 && t > X.ringE) { const a = PI - 1.1 * sin(PI * cl((t - X.ringE) / Math.max(.6, tb[1] - X.ringE - .1))); pos.splice(0, 3, ...dotAt(a)); } dot.position.set(...pos); dot.scale.setScalar(pop((t - X.dot) / .3)); X.pos = pos;
       spark.forEach((m_, i) => { const tt = t >= M.q ? n && tb[n] : null, age = tt ? t - tt : 9; m_.visible = age < .16 && t < X.away; if (m_.visible) { const e = SIM[n], x = e.wall ? WX + .02 : WX + e.q1 * U_ + WL, y = e.wall ? .32 : .5, a = i * TAU / 6 + .3, r0 = .15 + age * 2; setRod(m_, [x + r0 * cos(a), y + r0 * sin(a), .7], [x + (r0 + .18) * cos(a), y + (r0 + .18) * sin(a), .7]); } }); };
   },
   draw(k) {
