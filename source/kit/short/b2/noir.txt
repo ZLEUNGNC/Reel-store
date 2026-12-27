@@ -1,0 +1,198 @@
+## 27 A GS | One card left | d=cock
+10 cards are on a table. They go from 1 to 10.
+Pick any 2 of them. Add them together. Then multiply them together, and add that on as well. Write it on a new card, and throw the 2 old ones away.
+Keep doing that, until there's only 1 card left.
+? What number's on it?
+You'd think it depends on which ones you pick. So let's try it. 2 plus 3 is 5. Then 2 times 3 is 6. So the new card says 11.
+Now add 1 to all of them. The 2 and the 3 turn into a 3 and a 4. And the 11 turns into a 12.
+3 times 4 is 12. So really, you're just multiplying. And it doesn't matter what order you do that in.
+So the last card, with 1 added on, is 2 times 3 times 4, all the way up to 11.
+That's 39,916,800. Now take the 1 back off.
+So it always says 39,916,799.
+d: I'm going to need a bigger card.
+## 46 B MS | Splitting the necklace | t=mafia
+2 thieves have stolen a necklace. It's got 10 red stones and 6 blue ones, in any old order.
+They want to share it fairly. That's 5 reds and 3 blues each. But every cut makes it worth less.
+? What's the fewest cuts that always works?
+The necklace is a loop. So 2 cuts gives you 2 pieces. Make them both 8 stones long.
+Now count the reds in your piece. Say you've got too many. Then the other thief hasn't got enough.
+So slide both cuts along by 1 stone. You lose a stone at one end, and you gain one at the other. So the reds can only go up by 1, or down by 1, or stay the same.
+Do that 8 times, and you're holding the other piece. So you've gone from too many to not enough, 1 at a time.
+So somewhere on the way, you had exactly 5. And then the other 3 have to be blue.
+So the answer is 2 cuts.
+t: Can't we just sell it?
+## 94 A PW | One more coat hook | g=frman
+A cloakroom's only got 3 hooks. When they're full, the coat that's been up there the longest goes out to the back.
+Guests keep asking for their coats, in this order. And if a coat isn't on a hook, somebody has to go and get it.
+With 3 hooks, that's 9 trips.
+? How many trips is it with 4 hooks?
+It has to be less than 9, surely. So let's go through it.
+The first 4 coats all need a trip. Then guests 1 and 2 come back, and theirs are already up. So that's 4 trips so far.
+Now it's guest 5. The hooks are full. So coat 1 goes out to the back, because it's been up the longest.
+And who's next? Guest 1. So you go and get it, and coat 2 goes out to the back. And who's next? Guest 2.
+That keeps on happening, right to the very end. So it's 6 more trips.
+So the answer is 10. The extra hook made it worse.
+g: This isn't even my coat.
+## 98 B OM | Keys in the dark | k=liz
+It's pitch black. You've got 8 keys on a ring, and they all feel exactly the same.
+So you're going to put rubber caps on some of them. But the ring can spin round, and it can get flipped over.
+? How many caps do you need, to always know which key's which?
+Try 1 cap. You can find that key. But the ones on either side of it feel the same. If you flip the ring over, they swap.
+Try 2. Wherever you put them, you can flip the ring over, and it feels just like it did before.
+Now try 3. If the gaps between them are all different, there's only one way round that fits.
+So put them on the first, the second and the fourth key. The gaps are 1, 2 and 5.
+Now you can spin it, or flip it, and you can always tell.
+So the answer is 3 caps.
+k: The door's not even locked.
+## 111 A JS | Dodgy dice | d=scot
+Somebody's brought their own dice. And the numbers on them look wrong.
+But every total, from 2 up to 12, comes up exactly as often as it does with normal dice.
+The first one says 1, 2, 2, 3, 3 and 4.
+? What's on the other one?
+Go through it, one total at a time. With normal dice, there's only 1 way to make a 2. So the other dice has exactly one 1 on it.
+There are 2 ways to make a 3. And you've already got them both. It's that 1, with each of these 2s. So it can't have a 2 on it.
+There are 3 ways to make a 4. That 1 goes with both of the 3s. So you need 1 more way, and that has to be a 3.
+Keep going like that, and you get a 4, a 5 and a 6.
+And there's only 1 way to make 12. The biggest number here's a 4. So the last one has to be an 8.
+So it's 1, 3, 4, 5, 6 and 8.
+d: They were like that when I got here.
+## 406 B EY | Change for a pound | b=uncle
+You've got as many coins as you like. {one pee|1p}, {two pee|2p}, {five pee|5p}, {ten pee|10p}, {twenty pee|20p}, {fifty pee|50p}, and £1 coins.
+? How many different ways can you make exactly £1?
+Don't try to write them down. Bring in one kind of coin at a time.
+If you've only got {one pee|1p} coins, there's 1 way to make any price.
+Now bring in the {two pee|2p}. For every price, you either don't use one, or you do. If you don't, it's the same as before. If you do, you just need to make what's left.
+So every number's the old one, plus the one that's 2 places back. That's 51 ways to make £1.
+Then do the same with the {five pee|5p}, and it's 541. With the {ten pee|10p}, it's 2,156.
+Then 4,111, and then 4,562.
+And the last way's just handing over a £1 coin.
+So the answer is 4,563 ways.
+b: Do you take contactless?
+## 159 A DV | Two hands the same | m=grandpa
+The 2 hands on this clock look exactly the same.
+Most of the time, you can still work out which is which. But sometimes you can swap them over, and it's still a real time.
+? How many times does that happen, in 12 hours?
+On a real clock, the minute hand's always gone 12 times as far as the hour hand.
+So if it works both ways round, you can go 12 times as far, and then 12 times as far again, and you're back in the same place.
+12 times 12 is 144. So that's 143 times further than where you started. And that has to be a whole number of laps.
+In 12 hours, that happens 143 times.
+But in 11 of those, the hands are right on top of each other. So there's nothing to mix up.
+143, minus 11.
+So the answer is 132 times.
+m: There's one on the oven.
+## 185 B GR | Who's the famous one? | f=frgirl
+There are 10 people at a party. One of them might be famous. Everybody knows them, but they don't know anybody.
+You can only ask one thing. You pick 2 people, and you ask if the first one knows the second one.
+? How many questions do you need, to be sure?
+Every question knocks somebody out. If the first one does know them, the first one's not famous. If they don't, the second one's not famous.
+So run it like a knockout. After 9 questions, there's only 1 person left.
+But you still have to check them. Does everybody know them? And do they really not know anybody? That's 18 more. So 27.
+But you've already asked some of those. To win a knockout with 10 people, you have to play at least 3 times.
+So that's 3 questions you don't need to ask again.
+So the answer is 24 questions.
+f: I just asked for a selfie.
+## 205 A RB | Nine different answers | p=frwoman
+You and your partner have 4 other couples round for dinner. So there are 10 of you.
+Some people shake hands. But nobody shakes hands with their own partner.
+Then you ask the other 9 how many hands they shook. And they all say a different number.
+? How many hands did your partner shake?
+The most you could shake is 8. So the 9 answers are everything from 0 to 8.
+The one who said 8 shook hands with everybody, except their own partner. So everybody else has shaken at least 1 hand. So their partner must be the one who said 0.
+Now send that couple home, and take 1 off everybody else. The answers go from 0 to 6, and the same thing happens again.
+So 7 and 1 are a couple. Then 6 and 2. Then 5 and 3.
+That only leaves one person. And they said 4.
+So your partner shook 4 hands.
+p: I was doing the washing up.
+## 259 B MV | Settling up | g=cock
+6 people have just finished a card game. 3 of them have won, and 3 of them have lost.
+The winners need £30, £15 and £10. And the losers owe £20, £20 and £15.
+? What's the fewest payments to settle up?
+If a group of people owe each other the right amount, they can always sort it out with 1 payment less than the number of people.
+So if you do all 6 together, that's 5 payments.
+But if you can split them into 2 groups that both work out, you save 1.
+This one owes £15. And this one needs £15. So that's a group of 2, and it takes 1 payment.
+The other 4 work out as well. That's 3 payments. And you can't split them up any more than that.
+1, plus 3.
+So the answer is 4 payments.
+g: I've left my wallet in the car.
+## 304 A AC | Seven cases | b=ibra
+A detective's got 7 cases on her desk. Each one takes a whole day.
+Every file says what it pays, and how many days are left. If it's late, she gets nothing.
+? What's the most she can make?
+None of them can wait longer than 4 days. So she can only ever do 4 of them.
+Don't start with the most urgent one. Start with the one that pays the most. That's £59.
+And do it as late as you can. It's got 2 days left, so put it on day 2. That keeps day 1 free.
+Then the £58 has to go on day 1. And the £41 can wait until day 4.
+Next is the £29. But that has to be done today, and today's taken. So throw it away.
+Then the £10 goes on day 3.
+So she can make £168.
+b: It was the butler, by the way.
+## 305 B IM | First to fifteen | h=german
+9 cards are face up on a table, from 1 to 9.
+2 players take turns to pick one. The first one with 3 cards that add up to 15 wins.
+? If nobody makes a mistake, who wins?
+Put the cards in a square. 2, 7, 6. Then 9, 5, 1. Then 4, 3, 8.
+Now add up any line. Across, down, or corner to corner. They all make 15.
+And there's no other way to make 15 with 3 of these cards.
+So getting to 15 is exactly the same as getting 3 in a row.
+You're not really playing cards. You're playing noughts and crosses.
+And if both players know what they're doing, that always ends in a draw.
+So nobody wins.
+h: I've been counting on my fingers.
+## 340 A AQ | The hidden card | c=mark
+Somebody picks any 5 cards from a pack. Your partner looks at them, and hides one.
+Then they lay the other 4 out in a row. And they don't say a word.
+? How do you always know what the hidden card is?
+There are only 4 suits, and they've got 5 cards. So at least 2 of them are the same suit.
+Your partner hides one of those 2, and puts the other one down first. So now you know the suit.
+Put the 13 cards of that suit in a circle. If your partner hides the right one, it's never more than 6 steps ahead.
+So all you need now is a number from 1 to 6. And there are 3 cards left.
+You can lay out 3 cards in 6 different orders. Small, medium, large means 1. Large, medium, small means 6.
+So start at the first card, and count on that many.
+So the first card's the suit, and the other 3 are the number.
+c: Is this your card?
+## 353 B MI | One light switch | w=southern
+20 prisoners are locked in separate cells. Every day, 1 of them gets taken to a room with a light switch in it.
+It could be anyone, and they can go more than once. If one of them says that everybody's been in, and they're right, they all go free.
+But if they're wrong, nobody ever gets out. And they can only make a plan before it starts.
+? What's the plan?
+Pick 1 person to be the counter. Everybody else gets 1 simple job.
+The first time you walk in and the light's off, turn it on. After that, never touch it again.
+The counter's the only one who ever turns it off. And every time they do, that's 1 more person who's been in.
+Nobody turns it on twice. So nobody gets counted twice.
+When the counter's turned it off 19 times, that's everyone.
+So 1 person counts, and everybody else turns it on once.
+w: Who keeps leaving that light on?
+## 383 A BB | Flip one coin | g=jack
+There's a coin on every square of a chessboard. Some are heads, and some are tails.
+A guard shows you which square a key's hidden under. Then you have to flip exactly 1 coin.
+Your friend walks in, looks at the board, and has to find the key.
+? What's the plan?
+Cut the board in half. Count the heads in one half, and see if it's odd or even. That gives you 1 answer.
+There are 6 ways to cut it up like that. So you get 6 answers. And that's enough to point at any 1 of the 64 squares.
+At the moment, some of those answers are right, and some are wrong.
+But every square's in its own mix of halves. So there's exactly 1 coin that changes all the wrong ones, and leaves the right ones alone. Flip that one.
+Now your friend counts the heads 6 times, and walks straight over to the key.
+So flipping 1 coin is always enough.
+g: Couldn't you just point at it?
+## 417 B KE | Two padlocks | p=priya
+You need to send something valuable to a friend. But if the box isn't locked, somebody's going to open it on the way.
+You've got a padlock and a key. Your friend has a different padlock, with its own key.
+? How do you get it there safely?
+If you lock it, your friend can't open it. And if you post the key, somebody could copy that as well.
+So lock it, and send it anyway. Without the key.
+Your friend can't open it. But they can put their own padlock on, right next to yours. Then they send it back.
+Now you take yours off. It's still safe, because theirs is still on there. So send it again.
+And this time, the only padlock on it is theirs. And they've got the key for that.
+So it goes there, and back, and there again. And it's never once unlocked.
+p: That's 3 lots of postage.
+## 14 B NO | Gloves in the dark | v=miku
+The power's gone out. There's a drawer with 10 pairs of black gloves in it, and 10 pairs of brown ones. And they're all mixed up.
+You need 2 that you can actually wear. The same colour, with 1 left and 1 right.
+? How many do you have to take out, to be sure?
+If they were socks, the answer would be 3. But a glove only fits on one hand.
+So think of the worst luck you could have. You take out a left one. Then another left one. Then another.
+There are 10 black left ones, and 10 brown left ones. So you could be holding 20 gloves, and still not have a pair.
+But now there's nothing in the drawer except right ones. So whatever comes out next has to match.
+So the answer is 21 gloves.
+v: Why have you got 20 pairs of gloves?

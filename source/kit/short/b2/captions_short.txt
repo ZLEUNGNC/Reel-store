@@ -1,0 +1,200 @@
+49|you'd think it makes no difference|maths quant
+243|straight line? no|maths quant
+365|don't try this with library books|physics quant
+382|cheese board interview question|puzzle consulting
+120|the council built a shortcut|gametheory consulting
+323|do not try this near a window|physics quant
+483|nine buttons, one way out|logic coding
+381|three frogs with no reverse gear|puzzle quant
+244|almost everybody says one|geometry quant
+380|never ask a guard what day it is|logic interviewprep
+467|looks easy until the last tile|puzzle quant
+413|ask your mates this one tonight|puzzle finance
+65|this is why i get the bus|probability quant
+129|pack a snack|coding interviewprep
+4|or take the stairs|puzzle interviewprep
+215|say up or down before you watch|physics interviewprep
+197|imagine losing count at 99|logic coding
+131|the obvious plan costs you sixty quid|coding consulting
+209|how fast can you run with a bucket|geometry quant
+234|handbrake. every time.|maths quant
+239|sandbars are not as relaxing as they look|maths trading
+386|two robots, zero signal|logic coding
+210|read the numbers before you step|logic coding
+124|nobody panic|puzzle quant
+246|which barrel are you backing|physics quant
+24|how many cameras would you buy|geometry quant
+48|watch the counter|physics quant
+64|somebody's getting covered in paint|geometry quant
+68|coding interviews have a thing about rain|coding interviewprep
+88|count it once, not three times|maths consulting
+128|six minutes is wrong|physics quant
+207|this bridge does not want you to leave|maths quant
+240|a rectangle isn't the answer|geometry consulting
+257|one island, one tank, good luck|puzzle quant
+363|you're getting swept away whatever you do|maths quant
+400|he's only got a pen and a pole|puzzle coding
+441|there's no pi in the answer|geometry quant
+462|electricians hate this one|physics quant
+472|it never ends, and that's the trick|physics quant
+489|it isn't a triangle|geometry quant
+495|biggest paddling pool on the street|coding interviewprep
+262|find your floor|maths coding
+428|say goodbye to your sea view|coding interviewprep
+16|five cuts, no moving the pieces|geometry quant
+25|two pills each and no labels|logic interviewprep
+26|you only need four of them|maths quant
+43|they always end up the same|puzzle quant
+92|nobody tell the kid on the end|coding interviewprep
+117|who trained this kitchen|puzzle coding
+162|there's always one left out|maths coding
+171|do not grab the big slice|gametheory coding
+276|halving them is a trap|coding interviewprep
+283|gardening, but make it a coding interview|coding interviewprep
+332|a pub game you can't lose if you know this|gametheory quant
+360|wash your hands after this one|logic interviewprep
+398|empty your purse and count|maths consulting
+405|three at a time, no cheating|logic quant
+418|check your fridge|puzzle quant
+421|every café has one of these|maths quant
+427|somebody has to eat the chilli|gametheory quant
+493|pancake day problems|coding quant
+2|plough driver of the year|maths quant
+69|which road would you save|coding interviewprep
+87|he counted them twice|geometry quant
+122|cheapest way to get out of the house|coding consulting
+155|one plough and nine roads|coding consulting
+166|think of an elastic band|coding interviewprep
+170|your parcel is ten stops away|maths coding
+174|where would you put the salt|coding consulting
+183|are we going round in circles|coding interviewprep
+199|we've all been stuck behind this guy|maths coding
+231|build as much as you want, almost|maths quant
+241|don't stop until you have to|coding interviewprep
+302|try it on paper first|puzzle quant
+313|can you hear me now|coding interviewprep
+371|which one would you start at|coding interviewprep
+438|where would you stand|geometry quant
+449|try it without lifting your finger|puzzle consulting
+20|in or out|coding interviewprep
+37|try it with three colours of sweets|logic quant
+40|two bulbs gone and he wants to know which|maths quant
+140|nobody's writing out a thousand codes|maths coding
+151|count them before the lights go out|maths coding
+194|how safe is yours, really|maths coding
+253|your thumb plays chess now|coding quant
+260|send this to someone across the bay|coding interviewprep
+325|keep pressing|logic coding
+333|he bought the top, didn't he|trading coding
+362|mind your step|puzzle quant
+364|cheap lock|maths quant
+387|more than half of them are good. which ones?|coding logic
+389|ten thousand numbers and you want one|coding interviewprep
+396|you can't see it and it won't stop moving|maths quant
+422|does it ever come home|coding interviewprep
+455|which drawer are the good ones in|logic quant
+471|there's always a catch. is there?|trading options
+474|nine percent battery energy|coding interviewprep
+3|there's more than you think|puzzle maths
+31|how much of it is the middle|geometry quant
+76|three wet patches and a mop|coding quant
+165|most people start with the biggest one|puzzle coding
+191|coach parking is a nightmare|puzzle quant
+233|you missed the tilted ones|geometry maths
+247|mind the gap and grab the gold|coding interviewprep
+258|platform alteration, obviously|coding consulting
+303|one more coat|coding interviewprep
+377|leaves on the line|coding logic
+431|someone always runs out of blue|maths quant
+446|how many before the fuse goes|puzzle coding
+450|nobody's allowed to take anybody|chess quant
+456|start counting, i'll wait|maths quant
+494|paint first, cut later|maths quant
+221|all trains are delayed. all of them.|coding interviewprep
+232|count the black ones|geometry quant
+10|people lost weeks of their life to this|puzzle quant
+32|somebody's lying. somebody's always lying.|logic consulting
+67|the council will get to it eventually|maths quant
+90|happy birthday to somebody|coding interviewprep
+93|who was before you|coding interviewprep
+192|don't start with the small one|coding quant
+248|who are you letting in first|maths consulting
+265|one boat and eleven emergencies|coding consulting
+308|excuse me, sorry, excuse me|coding interviewprep
+339|try it with your mates|maths quant
+346|bin day|coding interviewprep
+359|you get one guess and no talking|logic quant
+375|hold on tight|puzzle quant
+414|worst memory in the stadium|coding interviewprep
+473|nobody knows their own colour|logic quant
+487|one guard isn't enough|gametheory quant
+110|you're all fitting in these|coding interviewprep
+164|do not take the 3|gametheory quant
+28|last one across|coding interviewprep
+54|don't add a thirteenth|maths quant
+55|just keep walking|maths quant
+61|it's always in the last place you look|logic quant
+63|you'll get to 8 and then get annoyed|maths quant
+133|getting there is the easy part|coding interviewprep
+161|nine trees, no garden left|puzzle quant
+256|who booked this campsite|coding quant
+268|get your cards out|maths quant
+335|the big jump is a trap|coding interviewprep
+357|try it with a real one|maths quant
+372|get the scissors|geometry interviewprep
+373|every campsite ever|maths consulting
+415|longer than it looks|chess coding
+436|most people miss one|maths interviewprep
+235|check your gauge|maths trading
+126|slowest crash in history|geometry quant
+27|it doesn't matter which two you pick|maths quant
+46|even thieves want it fair|maths quant
+94|one more hook. should help, right?|coding interviewprep
+98|which one's the front door|logic quant
+111|he brought his own dice. of course he did.|probability quant
+406|guess before he starts counting|coding maths
+159|what time do you make it|maths quant
+185|how many people do you have to ask|coding consulting
+205|awkward dinner party|logic quant
+259|who still owes who|coding consulting
+304|every deadline is tomorrow|coding consulting
+305|you already know how to play this|gametheory quant
+340|a card trick with no trick in it|maths quant
+353|twenty prisoners and one switch|logic quant
+383|one flip and that's it|logic coding
+417|no keys in the post please|logic coding
+14|pack your gloves in pairs|probability consulting
+60|everyone's in the wrong seat|maths quant
+62|fifteen days of this|maths consulting
+113|on the scales, please|coding consulting
+114|second place never gets the credit|coding consulting
+211|wedding season|coding quant
+298|getting sixteen fighters in a line|maths quant
+379|it's a mess until you untangle it|puzzle quant
+384|don't trust any of them|logic consulting
+401|eyes closed, no feeling the coins|logic quant
+457|same speed, same arena, one of you is hungry|maths quant
+108|how big does the party need to be|maths quant
+437|one of them's fake|logic quant
+36|call the colour now|logic quant
+320|have your change ready|maths trading
+200|who do you actually know here|maths quant
+466|the washing up can wait|puzzle coding
+402|two jugs and no lines on them|puzzle coding
+66|which jobs would you take|coding interviewprep
+118|every client thinks they're first|consulting maths
+134|how much for your seat|gametheory economics
+136|rent or buy|finance trading
+138|it's not the longest job|consulting projectmanagement
+153|just missed you|coding interviewprep
+180|there's always one person who finds out last|coding interviewprep
+331|the cheap ones aren't cheap|coding finance
+403|did you hear about|maths quant
+410|you've got votes, not power|gametheory consulting
+125|check your teeth before you join|logic quant
+311|who invited who|coding consulting
+71|every wedding ever|coding consulting
+328|gas is not cheap|consulting maths
+310|i'll just get it from the van|coding interviewprep
+115|please don't make me sit on it|coding consulting
+445|three pounds and a dream|finance coding

@@ -1,0 +1,204 @@
+## 16 A JP | Five cuts of cake | k=frgirl
+Here's a cake. You get 5 straight cuts, with a very long knife.
+You can cut at any angle, even sideways. But you can't move the pieces.
+? What's the most pieces you can make?
+The first 3 cuts double it every time. 2, 4, 8. As long as one of them goes sideways.
+You'd think 16 comes next. But the 4th cut can't go through all 8 pieces.
+Look at the knife itself. The first 3 cuts leave 3 lines across the blade. 3 lines split it into 7 parts, so it goes through 7 pieces.
+8 plus 7 is 15.
+The 5th cut gets 4 lines across it. That makes 11 parts, so you get 11 more pieces.
+So the answer is 26 pieces.
+k: It's mostly crumbs now.
+## 25 B HS | Mixed up vitamins | g=grandpa
+Grandad takes one vitamin C and one vitamin D every day.
+Today he tipped 2 of each into his hand. And they all look exactly the same.
+They're the last 4. So he needs them for today and tomorrow.
+? How does he get it right?
+He can't tell which is which. But he doesn't need to.
+Cut every tablet in half.
+Now put one half of each tablet on the left. And put the other halves on the right.
+Each side has 4 halves. 2 of them came from vitamin C tablets, and 2 came from vitamin D.
+2 halves make a whole one. So each side is exactly one C and one D.
+So cut them all in half. One side's for today, and the other's for tomorrow.
+g: I'll just have an orange.
+## 26 A BY | Four weights | b=cock
+You've got a set of scales. And you can pick any 4 weights you like.
+You want to be able to weigh 1 kilo, 2 kilos, 3 kilos, and so on, with no gaps.
+And the weights can go on either side.
+? How high can you go?
+If the weights only went on one side, you'd pick 1, 2, 4 and 8. That gets you up to 15.
+But if a weight goes on the other side, it counts as minus. So each one can add, take away, or stay off. That's 3 choices.
+So go up in threes. 1, 3, 9 and 27.
+Say you want 5. Put the 9 on one side. Then put the 3 and the 1 on the other side, to take away 4.
+The most you can weigh is when they're all on the same side. 1, plus 3, plus 9, plus 27.
+So you can weigh everything up to 40 kilos.
+b: I only need a bag of flour.
+## 43 B TR | Sweets in piles | k=miku
+Here are 15 sweets, all in one pile.
+Every round, you take one sweet from each pile. Then you make a new pile out of the ones you took.
+Then you do it again, and again.
+? What do the piles end up as?
+At first it's just a mess. 14 and 1. Then 13 and 2. Then 12, 2 and 1.
+But there's one set of piles that never changes. 5, 4, 3, 2 and 1.
+Take one from each, and they drop to 4, 3, 2, 1 and nothing.
+And you're holding 5 sweets. So that's your new pile of 5, and you're back where you started.
+And with 15 sweets, you always end up there. It doesn't matter how you start.
+So it's 5, 4, 3, 2, 1.
+k: There were 16 a minute ago.
+## 92 A AM | Biscuits for nine kids | k=priya
+9 kids are sitting in a row. Each of them got a score in a test.
+Everyone gets at least one biscuit. And if you beat the kid next to you, you have to get more than them.
+? What's the fewest biscuits you need?
+Give everyone 1 to start with.
+Now go from left to right. If a kid beat the one on their left, give them 1 more than that kid.
+That's not enough yet. You've only checked one side.
+So go back, from right to left, and do the same thing. Only the first kid changes. They beat the one on their right, so they get 2.
+Now add them all up.
+So the answer is 13 biscuits.
+k: Can I swap mine for crisps?
+## 117 B DL | Five burgers | c=german
+You've got 5 burger orders. Every one goes on the grill first, and then it gets put together.
+There's only 1 grill, and only 1 person putting them together.
+The numbers are how many minutes each bit takes.
+? How fast can you get them all out?
+Do them in the order they came in, and it takes 28 minutes. The person at the end keeps standing around, waiting for the grill.
+So give them something to do as soon as you can. Start with the orders that are quick to grill.
+And finish with the ones that are quick to put together.
+So look for the smallest number on the board. If it's grilling, that order goes first. If it's putting together, it goes last. Then cross it off, and look again.
+Now there's hardly any waiting.
+So they're all out in 24 minutes.
+c: I ordered mine without onions.
+## 162 A FT | Two equal towers | o=frgirl
+You've got 6 blocks. They're 1, 2, 3, 4, 5 and 6 centimetres tall.
+You want to build 2 towers that are exactly the same height. You don't have to use every block.
+? How tall can they be?
+Add up all the blocks, and you get 21.
+That's an odd number. So you can't split it into 2 equal towers. At least one block has to stay out.
+Leave out the smallest one. That leaves you with 20. So the best you could ever get is 10 each.
+And it works. 6 and 4 makes 10. And so does 5, 3 and 2.
+So the answer is 10 centimetres.
+o: I never get picked.
+## 171 B FR | Pizza with friends | f=jack
+A pizza's cut into 6 slices. The numbers are how many bites there are in each one.
+You take a slice first. Then your 2 friends take the ones on either side of it.
+Then you take another one, and they finish it off.
+? What's the most bites you can get?
+You only get 2 slices. So it feels like you should grab the 9.
+But then your friends take the two 8s next to it. All you've got left is a 6. That's 15.
+So don't take the 9. Take this 8 instead. Now your friends have to take the 9, and that tiny one.
+And the other 8's still there.
+8 plus 8 is 16.
+So the answer is 16 bites.
+f: We could've just ordered 2.
+## 276 A NO | Ten strawberries | m=grandpa
+You've got 10 strawberries. Every day, you've got 3 choices.
+You can eat one. Or if it's an even number, you can eat half of them.
+Or if it divides by 3, you can eat two thirds of them.
+? What's the fewest days to finish them?
+Eating half sounds good. 10 becomes 5. But 5 isn't even, and it doesn't divide by 3. So then you have to eat just one, and it ends up taking 5 days.
+Instead, just eat one. That leaves 9.
+9 divides by 3. So eat 6 of them, and now there are 3 left.
+Do it again, and there's 1 left. Then eat that.
+So the answer is 4 days.
+m: They'd gone mouldy by Tuesday.
+## 283 B KP | Three trays of seeds | s=uncle
+You've got 3 trays of seeds to plant, and you can only plant one tray at a time.
+They take 1, 4 and 3 days to plant. After that, they grow on their own, for 2, 3 and 1 days.
+? What's the soonest they can all be grown?
+The planting takes 8 days altogether, whatever order you do it in. You can't change that.
+But the growing's free. It happens on its own, while you're busy planting the next one.
+So plant the slowest grower first. That's this one, which needs 3 days.
+Then the one that needs 2 days. And the quickest one goes last.
+That one's planted on day 8, and it only needs 1 more day.
+So they're all grown by day 9.
+s: I'll come back on day 10.
+## 332 A IM | Brussels sprouts | o=scot
+Here's a pub game called Brussels sprouts. You start with 2 crosses. Each one has 4 loose ends.
+On your turn, join up 2 loose ends, without crossing any lines. Then draw a little bar across your line, which makes 2 new ends.
+If you can't move, you lose.
+? Do you want to go first or second?
+You use up 2 loose ends, and then you make 2 new ones. So there are always 8.
+You're stuck when every space has just one loose end in it. With 8 loose ends, that means 8 spaces.
+You start with 1 space, and 2 separate crosses.
+It takes 1 move to join the crosses together. Then every other move makes 1 more space. That's 7 more.
+So the game always lasts exactly 8 moves, whatever anybody does. And the second player makes the last one.
+So go second.
+o: It's your round, by the way.
+## 360 B BN | Two gloves, three patients | p=frman
+A doctor has to treat 3 patients, one after another. But there are only 2 gloves left. She only needs one hand.
+Nobody can touch anything that's touched somebody else. And that includes the doctor.
+? How can she treat all 3?
+2 gloves have 4 sides. And there are 4 people. So everybody gets one side to themselves.
+Put both gloves on the same hand, one on top of the other. The outside treats the first patient.
+Take the top glove off. The one underneath is still clean, so use that for the second patient.
+Now turn the first glove inside out, and put it back on top.
+The dirty side's on the inside, and the clean side's facing out. That's for the third patient.
+So turn the first glove inside out.
+p: Is there another doctor?
+## 398 A CT | Every price up to 99p | s=cock
+You want to be able to pay any price, from {one pee|1p} to {ninety nine pee|99p}, exactly.
+You can use any normal coins. {ones|1s}, {twos|2s}, {fives|5s}, {tens|10s}, {twenties|20s} and {fifties|50s}.
+? What's the fewest coins you need?
+Start with the small prices. To make everything from 1 to 4, you need at least 3 coins. Two {ones|1s} and a 2 will do it.
+Add a 5, and now you can make everything up to 9.
+Now do exactly the same thing with the tens. Two {tens|10s}, a 20 and a 50.
+Any price is just some tens, and some pennies. So you've got all of them covered.
+That's 4 coins for the pennies, and 4 for the tens.
+So the answer is 8 coins.
+s: It's card only, love.
+## 405 B IB | Seven cups | m=frwoman
+7 cups are upside down on a table.
+On every move, you have to turn over exactly 3 of them.
+? What's the fewest moves to get them all the right way up?
+2 moves only turns over 6 cups. That's not enough for 7.
+3 moves gives you 9 turns. That's 2 more than you need.
+But if you turn the same cup over 3 times, it ends up the right way up. That uses up the 2 extra turns.
+So on every move, turn over this cup, and 2 new ones.
+After 3 moves, that's 6 cups turned once, and this one turned 3 times.
+So the answer is 3 moves.
+m: My tea was under one of those.
+## 418 A WQ | Mouldy strawberries | g=grandpa
+Here's a tray of 25 strawberries.
+A good one goes mouldy if at least 2 of the ones next to it are mouldy.
+? What's the fewest mouldy ones that can ruin the whole tray?
+Look at the edge around the mouldy ones. One strawberry on its own has an edge of 4 sides.
+When a new one goes mouldy, at least 2 of its sides are already touching mould. So at least 2 sides disappear, and at most 2 new ones appear.
+So the edge can never get longer.
+The whole tray has an edge of 20 sides. And each mouldy one you start with only gives you 4. So you need at least 5.
+And 5 is enough. Put them in a diagonal line, and watch.
+So the answer is 5 strawberries.
+g: They're still fine for jam.
+## 421 B JS | Wobbly table | w=frman
+You're in a café, and your square table's wobbling. 3 legs touch the ground, and one doesn't.
+The floor's a bit bumpy, but there aren't any steps in it.
+? Can you always fix it, just by turning the table?
+Look at the legs in pairs, going corner to corner. Add up how high the floor is under each pair.
+If both pairs come to the same total, the table's steady. Right now, this pair's higher.
+Now turn the table a quarter of the way round. The 2 pairs have swapped places. So now it's the other one that's higher.
+The floor's got no steps in it. So the difference can't jump. It has to slide from one to the other.
+And that means somewhere in the middle, they're exactly the same.
+So yes. You never have to turn it more than a quarter of the way.
+w: We've got beer mats for that.
+## 427 A CI | Chocolate with chilli | y=scot
+Here's a bar of chocolate. But the square in the corner has chilli in it.
+You take turns. Pick a square, and eat it, along with everything above it and to the right.
+Whoever has to eat the chilli loses.
+? Who can always win, the first player or the second?
+Nobody's ever found a simple plan for this game. But you can still prove who wins.
+Pretend that the second player has a perfect answer to everything you do.
+So start by eating just this one square, in the far corner. They give you their perfect answer.
+But whatever they pick, it eats that corner square too. So you could have made exactly that move yourself, on your first go.
+So any winning plan they've got, you can steal it before they use it.
+So the first player can always win.
+y: Can I have the chilli one?
+## 493 B SI | Flipping pancakes | c=miku
+Here's a stack of 6 pancakes, all different sizes, in a mess.
+You can slide a spatula under any one of them, and flip everything above it over.
+? What's the fewest flips to get them in order?
+Look at the pancakes that are touching. 4 and 6 shouldn't be together. And neither should 6 and 1, or 2 and 5, or 5 and 3.
+And the one on the plate should be the biggest. So that's 5 bad joins.
+Now, a flip only changes one join. It's the one where the spatula goes in. Everything above it just turns over together.
+So 5 bad joins need at least 5 flips.
+And you can do it in 5.
+So the answer is 5 flips.
+c: They've gone cold now.

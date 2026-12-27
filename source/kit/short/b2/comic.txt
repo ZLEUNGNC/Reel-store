@@ -1,0 +1,187 @@
+## 32 B MK | Hundred suspects | s=frman
+100 people are standing in a line. Some of them are liars, and they always lie. Everyone else always tells the truth.
+The first one says, at least 1 of us is a liar. The second one says, at least 2 of us are liars. And so on, all the way up to 100.
+? How many liars are there?
+Let's try 10 liars. Then at least 1 is true, and so is at least 2. All the way up to at least 10.
+So the first 10 people are telling the truth, and everybody after them is lying.
+But that would make 90 liars. And we said there were 10. So that can't be right.
+Whatever number you try, that many people at the front are honest, and everyone else is a liar.
+So the 2 halves have to be exactly the same size.
+So there are 50 liars.
+s: He told me it was 51.
+## 67 A BN | Five rocks on a road | c=cock
+5 rocks have landed on a patch of road. It's 2 metres by 2 metres.
+They could be anywhere on it. And you can't see where they are.
+? How close together can you be sure that 2 of them are?
+Cut the patch into 4 squares. Each one's 1 metre by 1 metre.
+There are 5 rocks, and only 4 squares. So 2 of the rocks have to be in the same one.
+And the furthest apart they can be in there is from corner to corner. That's 1.41 metres.
+You can't promise any better than that. Put 1 on each corner of the patch, and 1 in the middle. Now none of them are any closer.
+So 2 of them are always within 1.41 metres.
+c: The council said they'd fix that.
+## 90 B JU | Seven balloons, three arrows | k=frgirl
+7 balloons are floating at different heights. Some are long, some are short, and some of them overlap.
+An arrow flies straight across, and it pops every balloon at that height.
+? What's the fewest arrows to pop them all?
+Don't aim for the biggest crowd. Find the balloon with the lowest top.
+Something's got to pop that one. So aim as high up on it as you can. That gives you the best chance of hitting the others as well.
+That gets 3 of them in one go.
+Now do the same with the ones that are left. Find the lowest top, and aim right there. That's 2 more.
+And the last 2 overlap as well. So one more arrow does both of those.
+So the answer is 3 arrows.
+k: It was my birthday.
+## 93 A AM | Back in line | w=frwoman
+6 people were standing in a queue. Now they're all mixed up.
+Each of them remembers 2 things. How tall they are, and how many people in front of them were at least as tall.
+? How do you put them back in order?
+Start with the tallest. There are two 7s. One had nobody in front, and the other one had 1.
+Then add the next tallest. That's the 6, and there was 1 in front. So she goes in second.
+Everybody who's left is shorter than that. So wherever you squeeze them in, nobody else's number changes.
+So the 5 with nobody in front goes first. The other 5 had 2 in front, so she goes in third.
+And the 4 had 4 people in front. So he goes in fifth.
+So it's 5, 7, 5, 6, 4, 7.
+w: Excuse me, I was here first.
+## 192 B OP | Popping balloons | m=liz
+There are 4 balloons in a row. 3, 1, 5 and 8.
+When you pop one, you score its number, times the 2 on either side of it. If there's nothing there, that counts as 1.
+? What's the most you can score?
+If you just pop the smallest one every time, you get 78.
+So think backwards. The last balloon has nothing next to it. So it only scores itself. So leave the 8 until last.
+Just before that, you want something next to the 8. The 3 can go there. That's 3 times 8, which is 24.
+And before that, the 5 can sit between the 3 and the 8. That's 3, times 5, times 8. 120.
+So the 1 was only in the way. Pop that first, for 15.
+15, 120, 24, and 8.
+So the answer is 167.
+m: I've just got the baby to sleep.
+## 248 A DL | Two loos, six people | b=uncle
+6 people need the loo, and there are only 2 of them.
+The numbers are how many minutes each person needs. And you get to choose who goes next.
+You want everybody's time to add up to as little as possible. That's their waiting, and their own turn.
+? What's the smallest total?
+If somebody slow goes first, everyone behind them has to stand there. So let the quick ones go first.
+The 2 and the 3 go in. Then the 4 and the 5. Then the 7 and the 8.
+On the left, they're finished after 2, 6 and 13 minutes. On the right, it's 3, 8 and 16.
+Add them all up, and that's 48.
+The first person's time gets counted 3 times, because there are 2 more people behind them. That's why it should be a small one.
+So the answer is 48 minutes.
+b: I'm the 8.
+## 265 B BA | One lifeboat | c=scot
+A lifeboat gets 11 calls in one day. But there's only 1 boat, and it can only do one job at a time.
+Each bar shows when a job starts, and when it ends.
+? What's the most jobs it can do?
+Don't just take the first one that comes in. And don't look for the shortest.
+Always take the one that finishes first. Then the boat's free again as soon as it can be.
+So the first job's this one, because it's finished by 4. Cross out everything that clashes with it.
+Out of what's left, this one finishes first, at 7. Then cross out everything that clashes with that.
+Then there's one that ends at 11, and one that ends at 16.
+So the answer is 4 jobs.
+c: What about the other 7?
+## 308 A DE | Narrow corridor | g=german
+6 people are stuck in a narrow corridor. They're in the order 5, 1, 4, 2, 6, 3.
+You want them to go from 1 up to 6. But only 2 people who are next to each other can swap places.
+? What's the fewest swaps?
+Look at every pair of people, and count the ones that are the wrong way round.
+The 5 is in front of 4 people that it should be behind. The 4 is in front of 2. And the 6 is in front of 1. That's 7.
+When 2 people swap, it only fixes that one pair. Everybody else is still on the same side of them.
+So you need at least 7 swaps.
+And as long as you always swap 2 that are the wrong way round, every swap counts.
+So the answer is 7 swaps.
+g: Could everybody breathe in, please?
+## 339 B SI | Ten in a line | l=southern
+10 people stand in a line, in any order. They're all different heights.
+You want to find 4 of them who go up in height, from left to right. Or 4 who go down. They don't have to be next to each other.
+? Can you always do it?
+Give everybody 2 scores. The longest line going up that finishes with them. And the longest line going down.
+Now look at any 2 people. If the second one's taller, their up score has to be bigger. If they're shorter, their down score has to be bigger.
+So 2 people can never have the same pair of scores.
+Now pretend that nobody gets to 4. Then every score's a 1, a 2 or a 3. And that only makes 9 different pairs.
+But there are 10 people. So somebody has to have a 4.
+So yes. It always works.
+l: I'm wearing heels, by the way.
+## 346 A BC | Falling bins | m=grandpa
+There are 14 bins in a row. 5 of them get pushed at the same time. The arrows show you which way.
+Each one knocks over the next one a second later. But if a bin gets hit from both sides at once, it stays up.
+? How many are still standing at the end?
+Don't follow every bin. Just look at the gaps between the ones that got pushed.
+On the left, these 2 are falling away from each other. So nothing ever touches the one in between.
+Here, they're falling towards each other, with 3 in the gap. The one in the middle gets hit from both sides. So it stays up.
+And here, there are only 2 in the gap. So they both go over, and there's nobody in the middle.
+Then there are 2 at the end that nobody ever gets to.
+So 4 bins are still standing.
+m: They don't collect until Thursday.
+## 359 B FR | Ten hats, one guess | j=ibra
+10 people each get a hat, with a number from 0 to 9. Some of the numbers might be the same.
+You can see everyone's hat except your own. Then you all guess your own number, at exactly the same time.
+If just 1 of you is right, you all win. And you can make a plan before you start.
+? What's the plan?
+Think about adding up all 10 hats. Nobody knows the total. But you know that it ends in something from 0 to 9.
+That's 10 different endings. And there are 10 of you.
+So the first person pretends that it ends in 0. The next one pretends that it ends in 1. And so on.
+Then you work out what your own hat would have to be, to make that true. And that's what you guess.
+Only one ending's right. But somebody's always got it.
+So everybody picks a different ending.
+j: I just said 7.
+## 375 A HR | Not enough rope | r=jack
+You're on top of a tower that's 200 metres high. And you've got a rope that's 150 metres long.
+There's a hook up here, and another one on a ledge, halfway down. And you've got a knife.
+? How do you get to the bottom?
+You could climb straight down to the ledge. But then most of your rope's still tied to the roof.
+So you need to get some of it back. Cut off 50 metres. Tie one end to the hook, and make a little loop in the other end.
+Now put the long piece halfway through the loop, and climb down both sides of it at once. It's 100 metres, so folded in half, it goes down another 50.
+That gets you to the ledge. Now let go of one side, and pull. The whole 100 metres comes back.
+And that's exactly what you need for the rest.
+So cut off 50, and use the 100 twice.
+r: The lift's working again.
+## 414 B TS | One name, one number | p=mark
+A long line of football fans walks past you, one at a time. More than half of them support the same team.
+But your memory's terrible. You can only remember 1 team, and 1 number.
+? How do you work out which team it is?
+Remember the first person's team, and start at 1.
+If the next person supports the same team, add 1. If they don't, take 1 off.
+And if you're ever down to zero, forget that team, and start again with whoever comes next.
+Every time you take 1 off, 2 fans from different teams are cancelling each other out.
+But more than half of them are on the same side. So there just aren't enough of the others to cancel them all.
+So the team you're left with at the end is always the right one.
+p: I'm only here for the pies.
+## 473 A CS | Red hats and blue hats | b=roblox
+20 people are wearing hats, and they're all red or blue. Nobody knows what colour their own one is. And nobody's allowed to talk.
+They've got to make one line, with all the reds together, and all the blues together.
+? How do they do it?
+They join the line one at a time. And when it's your turn, you can see everybody else's hat.
+So look for the place where the reds stop, and the blues start. Then step into that gap.
+If your hat's red, you're on the end of the reds. If it's blue, you're on the end of the blues. So you're in the right place, and you don't even know why.
+And if everybody in the line's the same colour so far, just stand on the end.
+Then the next person does exactly the same thing.
+So always step in where the colours meet.
+b: Can't I just take mine off?
+## 487 B XT | Catch the thief | o=mafia
+There's a thief loose in the city. The streets make a grid, 5 by 5.
+You take turns. The guards can all move 1 block. Then the thief can move 1 block.
+? How many guards do you need to catch the thief?
+1 guard can never do it. The thief finds a square of 4 corners, and just keeps going round it. Whenever the guard gets close, there's always a safe corner to go to.
+With 2 guards, it's different. One of them gets level with the thief going across, and stays level. The other one does the same going up and down.
+Now if the thief runs, one guard copies, and the other one closes in. If the thief stops, they both get closer.
+So the thief gets pushed towards the edge of the city, and then into a corner.
+So you need 2 guards.
+o: He got on a bus.
+## 110 A KP | Six lifejackets | h=cock
+6 people need a lifejacket. There are 6 of them, all different sizes.
+Each line shows you which ones fit which person.
+? What's the most people you can fit?
+If everybody just grabs the first one that fits them, 4 people get one. And the other 2 get nothing.
+But number 1 took the B, and they could've worn the C instead. So swap them over, and now the B's free for number 6.
+That's 5. So can you do all 6?
+Look at these 3 people. Between them, they only fit 2 of the jackets. So one of them always misses out.
+So the answer is 5 people.
+h: Do they do it in black?
+## 164 B AK | Fighting over pizza | f=miku
+Here are 4 pizza boxes in a row. They've got 3, 9, 1 and 2 slices in them.
+You and your friend take turns. You can only take a box from one of the 2 ends. And you go first.
+? Which box should you take?
+You really want the 9. But you can't get to it yet.
+If you take the 3, then the 9's on the end. And it's your friend's turn. So that's gone.
+So take the 2 instead. It looks like a bad idea. But now, your friend has to take the 3 or the 1.
+And whichever one they take, the 9's on the end. And it's your turn.
+So you finish with 11 slices, and they get 4.
+So take the 2.
+f: I'm not even that hungry.

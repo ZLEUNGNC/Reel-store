@@ -1,0 +1,200 @@
+## 66 A JP | Five delivery jobs |
+You're a delivery driver, and there are 5 jobs going today. Each bar shows when it starts, and when it ends.
+You can only do one at a time. And the number shows how much it pays.
+? What's the most you can make?
+s: I'd always take the one that finishes first. That gets me 3 jobs, and £42.
+l: But then you miss the big one. It clashes with 2 of yours.
+l: So go through them in the order they finish. Every time, you either skip the job, or you take it, and add on the best you could've made before it started.
+s: So after the first job, the best is 15. The second one clashes with it. But 30 beats 15.
+l: The £10 one clashes with the 30. So it doesn't help.
+s: Then the £17 one starts after that. 30 plus 17 is 47. And the last one can't beat it.
+So the answer is £47.
+s: Does that include petrol?
+## 118 B BB | Four angry clients |
+4 clients are waiting for you to finish a job. Each job takes a few hours. And every hour that somebody waits, it costs you money.
+? What order should you do them in?
+s: I'd do the quickest ones first. That costs me £90.
+l: But C's costing you £5 an hour. You don't want that one hanging around.
+s: So I should do the most expensive one first?
+l: Not quite. You want both. So take what it costs an hour, and divide it by how long it takes.
+l: D comes out at 1. C's 0.83. {Ay|A} is 0.75. And B's only 0.5.
+s: So do the big numbers first. That's D, C, {ay|A}, B.
+l: If you swap any 2 that are next to each other, it only gets worse.
+So it's D, C, {ay|A}, then B. And that costs £82.
+s: I'm client B, by the way.
+## 134 A GS | Give up your seat |
+A flight's overbooked. The airline needs 5 people to give up their seats.
+Everybody writes down how much money they'd want. And the 5 lowest numbers get picked.
+? How do you get everyone to tell the truth?
+s: If you just pay me what I write down, I'm not going to be honest. I'd be happy with £100. But I'd put 200, and hope for the best.
+l: So don't pay people their own number. Pay all 5 of them the sixth lowest one.
+s: So what I write decides if I get picked. But it doesn't change what I get paid.
+l: If you write too much, you could miss out on money that you'd have been happy with.
+l: And if you write too little, you could get stuck with less than you wanted.
+s: So I might as well just tell the truth.
+So pay all of them the lowest number that didn't get picked.
+s: I'd do it for a meal deal.
+## 136 B OP | Rent it or buy it |
+Your heating's broken. You can rent a heater for £10 a day, or you can buy one for £100.
+But nobody can tell you how long it's going to take to fix.
+? When should you stop renting, and buy one?
+s: If I buy one today, and it's fixed tomorrow, I've paid 10 times too much.
+l: And if you just keep renting, it could go on forever.
+l: So rent one for 9 days. If it's still broken on day 10, buy one.
+s: And if it gets fixed before that, I've paid the lowest price I could've.
+l: The worst that can happen is that it gets fixed just after you've bought it. You've paid 90 to rent, and then 100 to buy.
+s: That's 190. And I could've just paid 100.
+l: So you never pay more than 1.9 times too much. And no other plan can promise you better than that.
+So rent for 9 days, and buy one on day 10.
+s: I'll just put a coat on.
+## 138 A DV | Getting ready for a party |
+There are 8 jobs to do before a party. But some of them can't start until another one's finished.
+The arrows show you what has to wait. And the numbers are how many minutes each one takes.
+? If you've got as many people as you like, how fast can it be done?
+s: If I do it all on my own, it's 50 minutes. With loads of people, isn't it just the longest job? That's 8.
+l: But F can't start until D's finished. And D has to wait for C. And C has to wait for {ay|A}.
+s: So those 4 have to go one after another. It doesn't matter how many people you've got.
+l: 3, plus 4, plus 8, plus 8. That's 23 minutes.
+s: What about all the other ones?
+l: They fit in around it. No other line of jobs takes longer than that.
+So the answer is 23 minutes.
+s: I've blown up 1 balloon.
+## 153 B GR | Three friends, one clock |
+3 friends keep walking past the same clock. These are the minutes when each of them goes past.
+You want to stand there, and see all 3 of them.
+? What's the shortest time you could be there for?
+s: I could try every mix of 3 times. But there are 80 of them.
+l: So just start with the first time in each list. 4, 0 and 5. To see all of those, you'd have to be there from 0 to 5.
+l: Now, the only way to make that shorter is to move the earliest one. So cross out the 0, and use the next one along.
+s: That's 9. So now it's from 4 to 9. That's 5 minutes again. And now the 4's the earliest, so I move that one.
+l: Just keep going. You always move whichever one's furthest behind.
+s: And when you get to 20, 22 and 24, that's only 4 minutes. Nothing beats that.
+So the answer is 4 minutes.
+s: Or I could just ring them.
+## 180 A UB | Who never finds out? |
+{Ay|A} knows a secret. And if you're in a meeting with somebody who knows it, you find out as well.
+Here are all the meetings today, and what time they are.
+? Who never finds out?
+s: Everybody's joined up to somebody. So I'd say that they all find out.
+l: But it matters what order they're in. So go through it, 1 hour at a time.
+l: At 1 o'clock, {ay|A} tells B. E and F have a meeting as well. But neither of them knows anything yet.
+s: At 2 o'clock, B tells C. And D has a meeting with E. But they still don't know.
+l: At 3 o'clock, C tells D. And at 4 o'clock, {ay|A} tells F.
+s: So both of E's meetings were too early.
+So the answer is E.
+l: Nobody tells me anything.
+## 331 B BN | Fair pay |
+You need to hire 3 of these 5 people. Each of them packs a different number of boxes. And they've all got a lowest price.
+But the pay has to be fair. So everybody gets the same amount for every box.
+? What's the least you can pay?
+s: The 2 fastest ones only want £2 each. So I'm having both of them.
+l: But now you need a third one. And whoever that is sets the price for everybody.
+l: The best one packs 3 boxes, and wants £4. That's £1.33 a box.
+s: So now I've got to pay the fast ones £1.33 a box as well. And they do 10 each.
+l: Yes. But the other 2 want at least £7 for 1 box. That would be a lot worse.
+s: So that's 23 boxes, at £1.33 each.
+So the answer is £30.67.
+s: Can I be one of the slow ones?
+## 403 A KE | Gossip on the phone |
+6 friends each know a different bit of gossip.
+When 2 of them are on the phone, they tell each other everything they know.
+? What's the fewest calls, until everybody knows everything?
+s: They could all ring me, one after another. That's 5 calls. Then I ring 4 of them back. So that's 9.
+l: You can do it in less. Pick 4 people to be in the middle. The other 2 ring in first. That's 2 calls.
+l: Now {ay|A} rings B, and C rings D. Then {ay|A} rings C, and B rings D. So that's 4 calls, and all 4 of them know everything.
+s: Then you just need to ring the other 2 back. That's 2 more.
+l: 2, plus 4, plus 2. And it's been proved that you can't do it in any less.
+So the answer is 8 calls.
+s: Or just start a group chat.
+## 410 B MS | Who's really in charge? |
+4 flatmates are having a vote. One of them's got 4 votes. The others have 3, 2 and 1. And you need 6 to win.
+? How much power does each of them really have?
+s: There are 10 votes. So isn't it just 40 percent, 30, 20 and 10?
+l: It's not about how many votes you've got. It's about how often you're the one who makes the difference.
+l: So let's say they come in one at a time, and add their votes to the pile. Whoever gets it up to 6 is the one with the power.
+s: There are 24 different orders they could come in.
+l: The one with 4 votes does it 10 times. The 3 does it 6 times. And so does the 2. The 1 only does it twice.
+s: So having 3 votes is no better than having 2.
+So out of 24, it's 10, 6, 6 and 2.
+s: I'm still not doing the bins.
+## 125 A JU | Food on your face |
+There are 20 people on a call. 3 of them have got food on their face. You can see everybody else's face, but you can't see your own.
+Somebody says that at least 1 person's got food on their face. Then every minute, anyone who's sure that it's them turns their camera off.
+? When do the cameras go off?
+s: Let's say it was only 1 person. They can't see food on anybody else. So it has to be them. Their camera goes off in the first minute.
+l: Now say it's 2 people. They can each see 1. And they think that one's about to turn their camera off. But nobody does.
+s: So now they both know. There must be another one, and it's me. So they both go off in the second minute.
+l: With 3 people, it's the same again. Each of them can see 2. They wait for those 2 to go in the second minute. And nothing happens.
+So all 3 cameras go off in the third minute.
+l: You could've just told me.
+## 311 B SI | Don't invite the boss |
+You're having a party, and you're inviting people from work. This shows you who's whose boss.
+But nobody comes if their own boss is going to be there.
+? What's the most people you can invite?
+s: I'd do it by row. Invite one row, skip the next one, and so on. That gets me 5 people.
+l: You can do better. Start with the people who aren't anybody's boss. They only cause trouble for 1 person each.
+s: There are 5 of those. So I'll invite all of them.
+l: So now their bosses can't come. That's these 3.
+s: And that only leaves the big boss, at the top.
+l: And nobody who works for them directly is coming. So they can come as well.
+So the answer is 6 people.
+s: Who invited the boss?
+## 71 A BR | Two tables |
+You've got 8 guests, and 2 tables. But some of them refuse to sit together.
+Every line joins 2 people who can't be at the same table.
+? Can you find everybody a seat?
+s: Just pick somebody, and start. Ann goes on the red table. So Bo and Fay have to go on the blue one.
+l: So Cy and Ed both have to be red. And then Di has to be blue.
+s: Gus can't sit with Cy, so he's blue. And Hal can't sit with Ed, so he's blue as well.
+l: But look. Gus and Hal can't sit together either.
+s: What if I start with somebody else?
+l: It won't help. There's a loop with 7 people in it. The colours have to swap all the way round. And that never works with an odd number.
+So no. You need another table.
+l: I'll just eat in the car.
+## 328 B MI | Cheapest barbecue |
+You're doing a barbecue. In the first hour, people want 3 burgers. Then it's 2, then 4, then 1.
+The grill only fits 3 at a time, and they take an hour. It costs £2 for every hour it's on. And it costs £1 an hour to keep a burger warm.
+? What's the cheapest way to do it?
+s: I'd try to turn the grill off for an hour. That saves me £2.
+l: You can't. That's 10 burgers. And if it's only on for 3 hours, you can only make 9.
+s: So it's on for all 4 hours. That's £8. Then I just cook what people want.
+l: But look at the third hour. They want 4, and you can only make 3.
+s: So I make an extra one the hour before, and I keep it warm. That's £1.
+So the answer is £9.
+s: Who wants the old one?
+## 310 A TR | Trips to the van |
+You're fixing a kitchen. You need these tools, in this order. But you can only have 3 of them with you.
+If you need one that you haven't got, you have to go back to the van. And if your hands are full, you have to leave one there.
+? What's the fewest trips?
+s: B, C and {ay|A} all need a trip. That's 3. Then I'm fine, until I need D.
+l: So now you've got to give one up. Which one?
+s: The one I haven't used for the longest time. That's B.
+l: That's the wrong way to look. Don't look back. Look at what's coming up.
+l: You're about to need {ay|A}, and then B. It's C that you won't need for ages. So give up C.
+s: So D is trip number 4. Then I've got everything, until I need C again. That's 5.
+l: If you'd given up B, it would've been 7.
+So the answer is 5 trips.
+s: I've left the van keys at home.
+## 115 B SC | Packing for a flight |
+You're packing for a flight. Each bag can only hold 10 kilos.
+You've got 7 things to take. They weigh 2, 5, 4, 7, 1, 3 and 8 kilos.
+? What's the fewest bags you need?
+s: I'd just start putting them in, in that order. If one doesn't fit, I open a new bag. That takes me 4 bags.
+l: Add them all up first. It's 30 kilos. So you need at least 3 bags. And if you do it in 3, every bag has to be completely full.
+l: So start with the big ones. They're the hardest to fit in.
+s: The 8 needs a 2. And the 7 needs a 3.
+l: And what's left is 5, 4 and 1. That's exactly 10.
+So the answer is 3 bags.
+s: What have you got that weighs 8 kilos?
+## 445 B AM | Three pounds to start |
+You've got £3. And there are 7 projects you can do. For each one, you need to have some money first. Then it pays you some more.
+You don't spend the money. You just have to show that you've got it. But you've only got time for 3 projects.
+? What's the most you can end up with?
+s: I want the one that pays £9. But you need to have £9 already, and I've only got 3.
+l: So look at the ones you can do. There's only 1. It pays 4. So now you've got 7.
+s: So now I can do more of them. The best one pays 6. That makes 13.
+l: And now you can do the big one. That's 9 more.
+s: So I just keep taking the best one I'm allowed to do.
+l: It never hurts. The more you've got, the more there is to choose from.
+So the answer is £22.
+s: Where do I get the first £3?

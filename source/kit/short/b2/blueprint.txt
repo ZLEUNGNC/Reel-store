@@ -1,0 +1,199 @@
+## 24 A HR | Cameras in the gallery | g=uncle
+A gallery has 12 walls, and it can be any shape you like.
+A camera can turn all the way round, but it can't see through walls.
+? How many cameras are always enough?
+Cut the room into triangles, from corner to corner. A camera in the corner of a triangle can see all of it.
+Now colour the corners with 3 colours, so that every triangle has one of each. You can always do that.
+Pick one colour, and put a camera on every corner that's that colour. Now there's a camera in every triangle.
+There are 12 corners and 3 colours. So one of the colours is used 4 times at most.
+And some rooms really do need 4. In this one, no camera can see into 2 spikes at once.
+So 4 cameras are always enough.
+g: Nobody watches them anyway.
+## 48 B JS | Bumps and pi | k=miku
+A heavy block slides towards a light one, and there's a wall behind it.
+The heavy one weighs 100 times as much. Every bump is perfectly bouncy, and nothing slows down.
+? How many bumps are there altogether?
+Plot the 2 speeds as one dot. No energy ever gets lost, so the dot always stays on this circle.
+Every bump makes the dot jump somewhere new on the circle. And it always uses up the same size of piece.
+When one block's 100 times heavier, each jump uses up about a fifth of the radius.
+The whole way round a circle is 2 pi times the radius. That's 6.28. So there's room for 31 jumps.
+31. Those are the first 2 digits of pi. Make it 10,000 times heavier, and you get 314.
+So the answer is 31 bumps.
+k: I've got a bit of a headache.
+## 64 A MA | Paint tin on a ladder | p=cock
+A 4 metre ladder's leaning on a wall. There's a tin of paint on the middle rung.
+The bottom slips, and the ladder slides all the way down to the floor.
+? How far does the tin travel?
+Draw a line from the tin to the corner, where the wall meets the floor.
+The ladder, the wall and the floor make a triangle. Double it, and you get a rectangle.
+The ladder's one diagonal of the rectangle. And both diagonals are the same length, and they cross in the middle.
+So the tin's always 2 metres from the corner, wherever the ladder is.
+Always the same distance from one point. That's a circle. And it goes a quarter of the way round.
+So it travels 3.14 metres. Exactly pi.
+p: That was magnolia.
+## 68 B GS | Rain on the roof | b=southern
+Here are 12 blocks in a row, seen from the side. The numbers are how tall they are.
+It rains, and the water gets stuck in the dips.
+? How many squares of water stay?
+Don't try to do it one puddle at a time. Look at one column.
+Water runs off the lower side. So find the tallest block to the left, and the tallest one to the right. The water only comes up to the shorter of the two.
+Now do that for every column, and take away the block that's already there.
+The first dip holds 1. The big one in the middle holds 1, then 2, then 1.
+And there's 1 more near the end. That's 6.
+So 6 squares of water stay.
+b: I only came to clean the gutters.
+## 88 A PW | Overlapping covers | c=german
+4 sheets get thrown over a car park, to keep the hail off.
+They cover 24, 30, 12 and 12 square metres. That's 78 altogether.
+But some of them overlap.
+? How much ground is really covered?
+Wherever 2 sheets overlap, you've counted that bit twice. So take the overlaps off.
+There are 4 of them. 6, 3, 3 and 2. That's 14, so you're down to 64.
+But look at this one square. 3 sheets cover it.
+You counted it 3 times, and then you took it off 3 times. So now you're not counting it at all.
+Put it back. 64 plus 1 is 65.
+So 65 square metres are covered.
+c: Mine's the one with the dents.
+## 128 B WI | Draining the bath | m=grandpa
+You pull the plug on a full bath. It takes 12 minutes to empty.
+The deeper the water is, the faster it drains.
+? How long until it's half empty?
+It isn't 6 minutes. It drains fastest at the start, when it's deepest.
+As it empties, the speed drops steadily, all the way down to zero.
+That's just like throwing a ball straight up. It slows down steadily until it stops at the top.
+So how much is left goes with the time that's left, squared.
+Half the water means the time left is 12 divided by the square root of 2. That's 8.5 minutes still to go.
+So it's half empty after just 3.5 minutes.
+m: I was still in there.
+## 207 A P7 | Stretchy bridge | w=mark
+You're walking across a bridge that's 100 metres long. You do 1 metre a minute.
+But every minute, the whole bridge stretches by another 100 metres.
+? Do you ever get to the other side?
+It looks hopeless. You do 1 metre, and the end moves 100 metres further away.
+But the bridge stretches behind you as well, and it carries you along. So don't think in metres. Think about what fraction of the bridge you've done.
+In the first minute, you do a hundredth of it. Now it's twice as long, so in the second minute you do half as much. Then a third as much. Then a quarter.
+1, plus a half, plus a third, plus a quarter. It grows slower and slower, but it never stops growing.
+So one day it gets to 100, and you're across. It just takes a number of minutes with 44 digits.
+So yes. You always get there in the end.
+w: I might be a bit late.
+## 240 B BR | Fence and a wall | s=liz
+You've got 100 metres of fence, and one very long, straight wall.
+You want to fence off as much land as you can. And the wall can be one of the sides.
+? What shape gives you the most land?
+Most people go for a rectangle. The best one gives you 1,250 square metres.
+Now pretend the wall's a mirror. You've got a loop of 200 metres, with twice the land in it.
+And if you've got a closed loop, nothing holds more than a circle.
+So the best shape is half a circle, with the wall along the flat side.
+That's 1,592 square metres. A quarter more than the rectangle, with the same fence.
+So the answer is a semicircle.
+s: Where's the gate?
+## 257 A DE | Round the world | p=pro
+A plane's tank only gets it halfway round the world. And there's only one island where it can refuel.
+But planes can pass fuel to each other in the air.
+You want one plane to get all the way round. And every plane has to land safely.
+? What's the fewest planes you need?
+3 planes take off together. An eighth of the way round, the first helper fills up the other 2, and flies home.
+A quarter of the way round, the second helper fills up the main plane, and flies home too.
+Now the main plane's on its own, with a full tank. That gets it to three quarters of the way round.
+By then, the helpers have refuelled. They fly out the other way to meet it, and share their fuel to bring it home.
+With only 1 helper, there's always a gap in the middle that nobody can reach.
+So the answer is 3 planes.
+p: I've only got peanuts for half of that.
+## 363 B IM | Swept downstream | d=uncle
+A river's 30 metres wide, and it flows at 2 metres a second.
+You can only swim at 1. So you're getting swept downstream, whatever you do.
+? Which way should you swim, to get swept the least?
+Swim straight across, and it takes 30 seconds. You get swept 60 metres.
+Now draw it. The river moves you 2 to the right. Then your swimming adds 1, in any direction you like. So you end up somewhere on this circle.
+You want the steepest line from the start to the circle. That's the one that just touches the edge.
+And that happens when you aim 30 degrees upstream.
+It takes a bit longer, but now you only get swept 52 metres.
+So aim 30 degrees upstream.
+d: You could use the bridge.
+## 400 A BB | Marks on a pole | t=german
+You've got a 13 metre pole, and you want to put marks on it.
+You need to be able to measure every whole number of metres, from 1 to 13, between 2 of the marks.
+? What's the fewest marks you need, counting both ends?
+Every pair of marks measures one distance.
+5 marks only make 10 pairs. That's not enough for 13 lengths.
+6 marks make 15 pairs. So that could work, with 2 to spare.
+Put them at 0, 1, 2, 6, 10 and 13.
+Now tick them off. 1, 2, 3, 4, 5, all the way up to 13. They're all there.
+So the answer is 6 marks.
+t: They do sell tape measures.
+## 441 B CS | Two pipes crossing | p=cock
+2 round pipes cross at right angles. They're both 1 metre wide.
+? How much space is inside both of them?
+It's a strange shape. So cut it into thin, flat slices.
+Slice through one pipe, and you get a strip. Slice through both, and where the strips cross, you get a square.
+Now put a ball inside it. Every slice of the ball is a circle, and it fits exactly inside the square.
+A square's always 4 over pi times bigger than the circle inside it. And that's true for every slice. So the whole shape's 4 over pi times bigger than the ball.
+Multiply it out, and the pi disappears.
+So it's exactly two thirds of a cubic metre.
+p: That's 90 quid, please.
+## 462 A XT | Cube of wire | e=scot
+Here's a cube made out of wire. Each edge is 1 ohm.
+Electricity goes in at one corner, and comes out at the opposite one.
+? What's the resistance between them?
+From the first corner, there are 3 ways to go, and they're all the same. So a third of the current goes down each one.
+Then each of those splits in 2. So the 6 edges in the middle get a sixth each.
+Then they join back up. 3 edges, with a third each.
+Every path from one corner to the other goes through 3 edges. So add them up. A third, a sixth, and a third.
+That's 5 sixths.
+So the resistance is 5 sixths of an ohm.
+e: I wouldn't touch that.
+## 472 B TS | Endless ladder of wire | e=jack
+Here's a ladder made of wire, and it goes on forever.
+Every piece is 1 ohm. That's each rung, and each bit of rail in between.
+? What's the resistance between the first 2 ends?
+Call the answer R. Now cut off the first section.
+The ladder goes on forever. So what's left is exactly the same as what you started with. It's R as well.
+So swap everything after the first rung for one resistor, called R.
+Now it's easy. The 2 rails are 2 ohms. Then you add the rung, side by side with R.
+That gives you a small equation, and only one answer's bigger than zero. 1 plus the square root of 3.
+So the resistance is 2.73 ohms.
+e: I'm going to need more wire.
+## 489 A MQ | Falling ladder | m=mark
+A 5 metre ladder's standing straight up against a wall.
+The bottom slides out, and it comes all the way down until it's flat on the floor.
+? How much area does it sweep through?
+You might think it's a triangle, 5 by 5. That would be 12.5 square metres.
+But freeze it at every angle, and draw them all. The edge isn't straight. It curves in.
+It's the same curve you get when a small wheel rolls round the inside of a big one, 4 times its size.
+And that curve always covers three eighths of the big circle. You've got a quarter of it.
+Three eighths, of a quarter, of 78.5 is about 7.4.
+So it sweeps through 7.4 square metres.
+m: I'd nearly finished up there.
+## 495 B AM | Water between posts | g=frman
+Here are 9 posts in a row, 1 metre apart. The numbers are how tall they are.
+Pick 2 of them, and fill the gap in between with water. It only goes as high as the shorter one.
+? What's the most water you can hold?
+You could check all 36 pairs. Or you could start with the 2 on the ends.
+They're 8 metres apart. But the left one's only 1 metre high. So that's just 8.
+Now move one of them in. Always move the shorter one, because that's the one holding you back.
+So the 1 moves along to the 8. Now they're 7 metres apart, and 7 high. That's 49.
+Keep going until they meet, and nothing beats it.
+So the answer is 49 square metres.
+g: I only wanted a paddling pool.
+## 262 A CT | No number nine | l=ibra
+The man who owns this building hates the number 9. So he skips every floor that has a 9 in it.
+After 8 comes 10. After 88 comes 100.
+? What number is on the 1,000th floor?
+Without the 9, there are only 9 digits left. 0 to 8.
+So this building doesn't count in tens. It counts in nines.
+In nines, the columns are worth 729, 81, 9 and 1.
+1,000 is 1 lot of 729, 3 lots of 81, 3 lots of 9, and 1 left over.
+1, 3, 3, 1.
+So the 1,000th floor says {one thousand, three hundred and thirty one|1,331}.
+l: What did 9 ever do to him?
+## 428 B KE | City skyline | o=frwoman
+5 towers are standing in a row, and some of them are in front of others.
+The sun goes down, and all you can see is one black outline.
+? How many times does the outline change height?
+Every tower has a left edge and a right edge. So that's 10 edges.
+But some of them are hidden. So sweep across from left to right, and look for them.
+This tower starts behind a taller one. So you never see that edge.
+This one ends behind a taller one. And this one starts behind one. That's 3 hidden edges.
+10 minus 3 is 7.
+So the outline changes 7 times.
+o: I used to have a sea view.

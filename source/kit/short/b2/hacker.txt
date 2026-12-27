@@ -1,0 +1,197 @@
+## 37 B DR | One colour door | d=cock
+A door only opens when all 45 lights are the same colour. Right now there are 13 red, 15 green and 17 blue.
+You can pick any 2 lights that are different colours. Then they both change to the third colour.
+? Can you ever get the door open?
+For one colour to win, the other 2 have to run out at exactly the same time. So just before the end, there has to be the same number of each.
+So watch the gap between 2 colours. Pick a red and a green, and they both lose 1. The gap doesn't move.
+But pick a red and a blue. Red loses 1, and green gains 2. So the gap moves by 3.
+That's all that can ever happen. A gap stays the same, or it moves by 3.
+Right now, the gaps are 2, 2 and 4. If you go up or down in threes, you can never land on zero.
+So no. The door never opens.
+d: Have you tried the handle?
+## 40 A GR | Two missing bulbs | v=jack
+There are 100 bulbs, numbered 1 to 100. But 2 of them are missing.
+Add up all the numbers you've got left, and you get 5,000. Add up their squares, and you get 337,050.
+? Which 2 are missing?
+All 100 numbers should add up to 5,050. So the missing ones add up to 50.
+And all the squares should add up to 338,350. So the missing squares add up to 1,300.
+Now have a guess. If they were both 25, the squares would only make 1,250. That's 50 short.
+So pull them apart. If one goes up by 5, and the other goes down by 5, that adds 5 times 5, twice. And that's 50.
+25 minus 5, and 25 plus 5.
+So it's 20 and 30.
+v: I've got a spare in the van.
+## 140 B TR | Code number 1,000 | g=liz
+A door code uses the numbers 1 to 7, once each.
+You've got a list of every possible code, with the smallest one first. And the right one's number 1,000 on the list.
+? What's the code?
+Don't write out the list. Skip through it in blocks.
+If a code starts with 1, there are 720 ways to finish it. So the first 720 codes all start with 1. That's not far enough.
+So yours starts with 2. And it's number 280 in that block.
+Now do the same with the second number. This time, each block's 120 codes long. You skip 1 and 3, and you land on 4.
+After that, the blocks are 24 long, then 6, then 2. And every time, you just skip the ones you don't need.
+So the code is 2, 4, 3, 6, 5, 7, 1.
+g: Mine's just 1, 2, 3, 4.
+## 151 A CS | Blown fuse | m=grandpa
+There are 10 lights in a row. Each one can be on or off.
+But if 2 lights next to each other are both on, the fuse blows.
+? How many safe ways are there to set them?
+Start small. With 1 light, there are 2 safe ways. With 2 lights, there are 3.
+Now add another light on the end. If it's off, anything that was safe before is still safe. So that's 3 ways.
+If it's on, the one next to it has to be off. So you go back 2 lights, and count those. That's 2 ways.
+So every number's just the last 2 added together. 2 and 3 make 5. 3 and 5 make 8.
+Keep going until you've got 10 lights. 13, 21, 34, 55, 89, 144.
+So there are 144 safe ways.
+m: I'd just leave them all off.
+## 194 B XT | Unlock patterns | f=frgirl
+This phone's got 9 dots. To unlock it, you join up at least 4 of them.
+You can't use a dot twice. And you can't jump over a dot, unless you've already used it.
+? How many different patterns are there?
+You could count from every dot, one at a time. But turn the phone round, and all 4 corners look the same. And so do all 4 sides.
+So there are really only 3 places to start. A corner, a side, and the middle.
+Now let a computer try every path. If you start in a corner, there are 38,042 patterns.
+If you start on a side, there are 43,176. And from the middle, there are 64,240.
+4 corners, 4 sides and 1 middle.
+So there are 389,112 patterns.
+f: Mine's just a letter L.
+## 253 A SP | Knight on a keypad | t=uncle
+You're typing a code, but your thumb can only move like a knight in chess. 2 keys one way, and 1 to the side.
+You can start on any key. And the code has to be 7 numbers long.
+? How many different codes can you type?
+Don't try to list them. Just write a number on every key, for how many codes could end there.
+After 1 key, that's 1 each. So 10 codes altogether.
+Now jump. Every key adds up the numbers on all the keys that can reach it. And nothing can reach the 5, so that one goes to zero.
+That makes 20. Then do it again, and you get 46.
+Then 104, then 240, then 544.
+One more jump, and that's 7 numbers. So the answer is 1,256.
+t: Can't I just use my face?
+## 260 B OP | Message by torch | s=scot
+You're sending a message with a torch. It's got S 5 times, O 3 times and H twice. And it's got E and L once each.
+Each letter gets its own code, made of short and long flashes. And no code can be the start of another one.
+? What's the fewest flashes you need for the whole message?
+The letters you use the most should get the shortest codes. So the ones you use the least can go at the bottom.
+Join up E and L first. Between them, you use those twice. Now join that to H. That makes 4.
+Join that to O, and you've got 7. Then join that to S, and you've got all 12.
+Every time you join 2 things together, everything underneath gets 1 flash longer. So just add up the totals. 2, 4, 7 and 12.
+So the answer is 25 flashes.
+s: You could've just shouted.
+## 325 A BB | Rows and columns | e=southern
+There are 16 lights, and they're all on. When you press one, its whole row and its whole column flip over.
+So anything that's on goes off. But anything that's off comes back on.
+? Can you turn them all off?
+Press one, and 7 of them go off. Press another one, and some of those come straight back on.
+So stop thinking about what each press does. Just pick one light, and count how many times it gets flipped.
+If that's an odd number, it ends up off.
+Now press every light once. This one gets flipped by itself, by the 3 others in its row, and by the 3 others in its column.
+That's 7. And 7's odd.
+And it's exactly the same for all the others.
+So yes. Just press every light once.
+e: There's a main switch, you know.
+## 333 B CI | Two trades | t=mafia
+Here's the price of a share over 10 days.
+You're allowed to buy and sell twice. But you've got to sell the first time before you can buy again.
+? What's the most money you can make?
+If you only did it once, you'd buy at £1, and sell at £19. That makes 18.
+To do it twice, cut the chart in half. You do one trade on the left of the cut, and one on the right.
+So try every place you could cut it. If you cut it too early, you miss the big climb. If you cut it too late, there's nothing left on the right.
+Cut it here, after the big climb. You make 18 on the left. Then you buy at £2, and sell at £18. That's another 16.
+And no other cut beats that.
+So the most you can make is £34.
+t: I bought at 19.
+## 362 A AK | Hidden sensor | b=mark
+There's a sensor hidden under this floor. It's 2 squares long, and it could be going across or down.
+You can only test one square at a time.
+? How many squares do you have to test, to be sure you find it?
+Colour the floor like a chessboard. Wherever the sensor is, it covers one dark square and one light one.
+So if you test all the light ones, you can't miss it. And there are 12 of those.
+Can you do it in 11? Cover the floor in pairs of squares. You can fit 12 pairs, with 1 square left over.
+The sensor could be sitting under any of those pairs. So every pair needs at least 1 test. That's 12 again.
+So the answer is 12 squares.
+b: Found it. With my foot.
+## 364 B VI | Broken lock | p=cock
+This lock has 3 dials, and each one goes from 1 to 8.
+But it's broken. It opens as long as any 2 of the dials are right.
+? How many codes do you need to try, to be sure it opens?
+You could ignore the last dial, and try everything on the other 2. That's 64 codes.
+But split the numbers in half. 1 to 4, and 5 to 8. There are 3 dials, and only 2 halves. So at least 2 of the right numbers are in the same half.
+So let's say 2 of them are low. Pick any 2 low numbers, and there's always 1 low number for the last dial that makes them add up to a multiple of 4.
+Try all of the low codes that do that, and you must get those 2 dials right. There are only 16 of them.
+Then do the same thing with the high half. That's 16 more. And it's been proved that you can't do it in less.
+So the answer is 32 codes.
+p: There's bolt cutters in the shed.
+## 387 A HR | Good chip, bad chip | c=mark
+You've got 9 computer chips, and more than half of them are good.
+Any chip can test another one. A good chip always tells the truth. A bad one says whatever it likes.
+? How do you find one that's definitely good?
+Make a pile. Put 1 chip down. Then let the one on top test the next one.
+If it says that one's good, put it on top of the pile. If it says it's bad, throw them both away.
+When you throw 2 away, at least 1 of them really was bad. So you never lose more good ones than bad ones.
+So by the end, there has to be at least 1 good chip somewhere in the pile.
+And good chips tell the truth. So the one on top of it is good, and the one on top of that. All the way up.
+So it's always the one on top.
+c: Can I have salt and vinegar on mine?
+## 389 B GO | Is it in the grid? | u=german
+Here's a grid of numbers, 100 across and 100 down. They get bigger along every row, and bigger down every column.
+You want to know if 47 is in there. But you can only look at one number at a time.
+? What's the most you'd ever have to look at?
+There are 10,000 numbers. But start in the top right corner. That's the biggest one in its row, and the smallest one in its column.
+If it's too big, everything under it is even bigger. So cross out the whole column, and move left.
+If it's too small, everything to the left is even smaller. So cross out the whole row, and move down.
+Every time you look, you lose a whole row or a whole column. There are 200 of those.
+And by the last look, there's only 1 row and 1 column left. So that one look finishes them both.
+So the most is 199.
+u: Have you tried control F?
+## 396 A JU | Find the submarine | s=ibra
+A submarine's hiding somewhere on an endless line. Every minute, it moves the same number of steps.
+You don't know where it started, how far it moves, or which way it's going. And every minute, you can check one spot.
+? Can you be sure you'll find it?
+There are endless places it could have started. And there are endless speeds. So it sounds hopeless.
+But put them all in one big grid. Where it started goes along the top, and how fast it moves goes down the side.
+Now start in the middle, and go round in a spiral, numbering the boxes. Every box gets a number in the end.
+On minute 1, pretend it's box 1. Work out where that submarine would be by now, and check there. On minute 2, do box 2.
+The real one's in there somewhere. If it's box 500, then on minute 500, you're looking right at it.
+So yes. You always find it.
+s: It's been parked outside since Tuesday.
+## 422 B JP | Same nine steps | r=roblox
+A robot's stuck doing the same 9 instructions, over and over again, forever.
+Forward 3. Turn left. Forward 1. Turn right. Forward 2. Turn left. 
+? Does it wander off, or does it always stay close to home?
+It doesn't finish where it started. So you'd think it would drift further and further away.
+But look at which way it's facing. Left, then right, then left. So every time round, it ends up turned a quarter to the left.
+So the second time, it makes exactly the same trip, but sideways. And the third time, it's the exact opposite of the first. So those 2 cancel out.
+Then the fourth one cancels out the second.
+So after 4 times round, it's back home again.
+So it always stays close to home.
+r: You missed a bit.
+## 455 A FR | Dead batteries | o=frwoman
+You've got 8 batteries. 4 of them work, 4 of them are dead, and they all look the same.
+Your torch takes 2 of them. And it only comes on if they're both good.
+? How many goes do you need, to be sure you get some light?
+There are 28 different pairs. But you don't need to try them all.
+Split the batteries into 3 groups. 3, 3 and 2.
+There are 4 good ones, and only 3 groups. So at least one group has 2 good ones in it.
+So only try pairs from inside the same group. That's 3 goes here, 3 goes here, and 1 go here. 7.
+And 6 goes isn't enough. Whatever you try, there's a way to pick 4 good ones that you never put together.
+So the answer is 7 goes.
+o: Take the ones out of the remote.
+## 471 B MA | Free money | b=mafia
+A share costs £100 today. And there are 2 kinds of ticket for sale.
+One of them lets you buy the share for £100, a year from now. That ticket costs £10.
+The other one lets you sell the share for £100, a year from now. That one's only £7.
+? How do you make money without taking any risk?
+Buy the share, and buy the ticket that lets you sell it. That's £107.
+Now sell somebody else the £10 ticket. So altogether, you've only spent 97.
+If the price goes up, they use their ticket, and they buy your share for £100. If it goes down, you use yours, and you sell it for £100.
+So whatever happens, you get £100 back.
+So that's £3, for nothing.
+b: So why isn't everybody doing it?
+## 474 A IB | Nine units of battery | k=miku
+This keypad's nearly out of battery. It's got 9 units left, and every number you press uses some of them up.
+The small number on each key is how much it uses. And you've got to use exactly 9.
+? What's the biggest number you can type?
+A longer number always beats a shorter one. So you want as many digits as you can get.
+The cheapest keys cost 2. 4 of those makes 8, and 5 would be too many. So the most you can have is 4 digits.
+But that leaves 1 unit over. So swap one of them for a key that costs 3.
+The best key for 2 units is a 7. And the only one that costs 3 is a 2.
+So put the big ones at the front. 7, 7, 7, 2.
+So the answer is 7,772.
+k: Has anyone got a charger?

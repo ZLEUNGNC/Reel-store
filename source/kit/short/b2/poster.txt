@@ -1,0 +1,195 @@
+## 3 B GS | Triangles on the floor | t=german
+This floor's covered in small triangles. There are 5 of them along every side.
+But if you look, there are bigger triangles in there as well.
+? How many triangles are there altogether?
+Start with the ones that point up. There are 15 small ones.
+Then go up a size. There are 10 of those, then 6, then 3, and then the whole floor. That's 35.
+Now for the ones everybody forgets. The ones that point down.
+There are 10 small ones. And there are 3 that are one size bigger. Any bigger than that, and they won't fit.
+So that's 13 more. 35 plus 13.
+So the answer is 48 triangles.
+t: I'd have gone with carpet.
+## 31 A MK | Tile in the middle | c=uncle
+Here's a triangular tile. Somebody's drawn a line from each corner, to a point a third of the way along the opposite side.
+That leaves a small triangle in the middle.
+? How much of the tile does it cover?
+Take that small triangle, and make copies of it. Put them all the way round it.
+Some of them stick out over the edge of the tile. And there are some gaps as well.
+But look at one side. The bit that sticks out is exactly the same shape as the gap. So cut it off, spin it round, and it fits.
+Do that on all 3 sides, and the whole tile's covered.
+Now count them. There's 1 in the middle, and 6 round the outside. 7 altogether.
+So it's exactly one seventh.
+c: That's the one that's cracked.
+## 76 B HS | Mopping the floor | m=frman
+Some of the tiles on this floor are wet.
+One push of the mop dries a whole row, or a whole column.
+? What's the fewest pushes to dry them all?
+Go for the busiest lines first. This row's got 3 wet ones. And so has this column.
+That only leaves these 2. And they're both in the same column. So that's 3 pushes.
+Could you do it with 2? Look at these 3 tiles.
+None of them share a row, and none of them share a column. So one push can never dry 2 of them.
+So you need at least 1 push for each of them.
+So the answer is 3 pushes.
+m: Or you could just open a window.
+## 165 A KP | Six square tiles | f=jack
+A floor's 11 metres by 13 metres.
+You want to cover it with square tiles. They can all be different sizes, but only whole metres.
+? What's the fewest tiles you can use?
+Most people start with the biggest one that fits. That's 11 by 11. But then you're left with a thin strip, and it takes 7 more tiles to fill it. So that's 8.
+So start smaller. Put a 7 next to a 6. 7 and 6 is exactly 13.
+There are 4 metres left under the 7. So put two 4s in there.
+And there are 5 metres left under the 6. So that's a 5.
+Now there's just one tiny gap in the middle. And it's exactly 1 by 1.
+So the answer is 6 tiles.
+f: Who's cutting all of those?
+## 191 B BY | Coaches in a car park | d=cock
+Here's a car park with 100 spaces, 10 by 10.
+A coach takes up 4 spaces in a row, across or down.
+? Can you fit in exactly 25 coaches?
+25 times 4 is 100. So it sounds like it should be fine.
+But paint the spaces in diagonal stripes, using 4 colours, always in the same order.
+Now, wherever you park a coach, it covers 1 of each colour.
+So 25 coaches would need exactly 25 of each colour.
+But count them up. There are 25, 26, 25 and 24. There's one too many of one colour, and not enough of another.
+So no. You can't do it.
+d: I'll just park across the entrance.
+## 233 A UB | Squares on dots | k=miku
+Here are 25 dots, in 5 rows of 5.
+You make a square by joining up 4 of them. And it's allowed to be tilted.
+? How many different squares can you make?
+Start with the straight ones. 16 small ones, then 9, then 4, then the big one. That's 30.
+Most people stop there. But every tilted square fits exactly inside a straight one, with its corners on the edges.
+A square that's 2 wide has 1 tilted one inside it. If it's 3 wide, there are 2 of them. And the big one's got 3.
+There are 9 that are 2 wide. So that's 9. There are 4 that are 3 wide. So that's 8. And the big one gives you 3.
+That's 20 more. 30 plus 20.
+So the answer is 50 squares.
+k: I can see a duck.
+## 247 B FT | Changing trains | v=frwoman
+Here are 2 train lines. Every stop's got some gold at it, and the numbers are how much.
+The lines cross at the 4, and at the 8. Those are the only places you can change trains.
+? What's the most gold you can collect?
+You don't have to check every route. Just look at one piece at a time, between the places where they cross.
+Before the 4, the top line has 2, and the bottom line has nothing. So start at the top.
+Between the 4 and the 8, the top line has 5, and the bottom has 6. So change at the 4.
+After the 8, the top line has 10, and the bottom has 9. So change back again.
+That's 2, 4, 6, 8 and 10.
+So the answer is 30.
+v: There's a replacement bus today.
+## 258 A CT | How many platforms? | s=southern
+7 trains are coming into the station this morning. Each one gets in, waits for a bit, and then leaves.
+Each bar shows when a train's at the station.
+? How many platforms do you need, so that nobody has to wait outside?
+It doesn't matter which train goes where. It only matters how many of them are here at the same time.
+So run a line across the morning, and count how many bars it's touching.
+When a train comes in, that's 1 more. When a train leaves, that's 1 less.
+Most of the time, it's 1 or 2. Then here, just before the middle train goes, it's 3.
+And it gets to 3 once more. But it never gets to 4.
+So you need 3 platforms.
+s: They'll all be late anyway.
+## 303 B BA | Painting over it | p=scot
+You've got to paint these 7 panels. Red, blue, red, green, red, blue, red.
+In one go, you can paint as many as you like in a row, all in one colour. And you can paint over what's already there.
+? What's the fewest goes you need?
+If you do them one by one, it's 7. But you're allowed to paint over things.
+So do the whole lot in red first. That's 1 go, and 4 panels are already done.
+Then blue, green, and blue. That's 4 goes.
+Can you do it in 3? Count the edges, where the colour changes. There are 6 in the middle, and 1 at each end. That's 8.
+But one go only ever makes 2 edges. One where you start, and one where you stop.
+So the answer is 4 goes.
+p: I'm not doing the other side.
+## 377 A DB | Stuck in the siding | g=ibra
+4 train wagons turn up in the wrong order. First it's 2, then 4, then 1, then 3.
+There's one siding you can use, and it's a dead end. So whatever goes in last has to come out first.
+You need them to leave in order. 1, 2, 3, 4.
+? Can you do it?
+Number 1 has to leave first. So the 2 and the 4 have to go into the siding, and wait.
+The 2 goes in first. Then the 4 goes in behind it.
+Now the 1 can go straight through. And the next one you need is the 2.
+But the 2's at the back, and the 4's in the way.
+There was never anywhere else for the 4 to go.
+So no. It can't be done.
+g: Can't you just swap the numbers over?
+## 431 B JS | Only two colours | b=priya
+Draw as many straight lines as you like across a map. They cut it up into fields.
+You've got 2 colours. And if 2 fields share an edge, they can't be the same colour.
+? Can you always do it?
+With 1 line, it's easy. One side's red, and the other side's blue.
+Now add another line. It cuts some of the fields in half. So now there's red next to red, and blue next to blue.
+So pick one side of the new line, and swap every colour on that side.
+Now it's different all the way along the new line. And everything else was fine before, and it's still fine after you swap it.
+So you can add another one, and do the same thing again. It works every time.
+So yes. 2 colours are always enough.
+b: I've only got green.
+## 446 A BR | Spotlights | e=grandpa
+Here's a floor that's 8 squares by 8. You want to put spotlights on it.
+Each one shines along its diagonals, in all 4 directions. And no spotlight's allowed to shine on another one.
+? How many can you fit?
+Look at the diagonals that go this way. There are 15 of them. And each one can only have 1 spotlight on it.
+So you'd think it's 15. But the first one and the last one are just a single square, in opposite corners.
+And those 2 corners shine right at each other. So you can only use one of them. That brings it down to 14.
+And you can really do it. Put 8 along the top, and 6 along the bottom.
+So the answer is 14 spotlights.
+e: Who's paying for the electric?
+## 450 B TS | Knights on a chessboard | h=liz
+You're putting knights on a chessboard. And none of them can be able to take each other.
+? How many can you fit on?
+A knight always lands on the other colour. If it's on a white square, it can only take something on a black one.
+So put a knight on every white square, and they're all safe. That's 32.
+Can you fit any more? Cut the board into 8 boxes, like these.
+In every box, the squares go together in pairs. The 2 squares in a pair are exactly one jump apart.
+So you can only ever use 1 from each pair. That's 4 in every box.
+And there are 8 boxes. So it can't be more than 32.
+So the answer is 32 knights.
+h: That's a lot of horses.
+## 456 A WQ | Rectangles in a window | w=cock
+Here's a window with 64 panes, 8 by 8.
+You can draw any rectangle you like, as long as it goes along the lines. It could be 1 pane, or the whole window.
+? How many different rectangles are there?
+Don't try to count them one size at a time. You'll be here all day.
+Every rectangle has a left side and a right side. There are 9 lines going down, and you need to pick 2 of them. That's 36 ways.
+And it needs a top and a bottom. There are 9 lines going across, and you pick 2 of those. That's 36 as well.
+Any sides go with any top and bottom. So it's 36 times 36.
+So there are 1,296 rectangles.
+w: I charge by the pane.
+## 494 B P7 | Painted cube | a=mark
+You paint the outside of a big cube, and then you cut it up into little ones.
+Some of the little ones have paint on just one side. And the ones from the inside don't have any.
+? How big is the cube, if there are the same number of each?
+The clean ones make a smaller cube, right in the middle. It's 2 less each way, because you lose a layer on both sides.
+And the ones with one painted side sit right on top of its 6 faces.
+So say the inside's 3 wide. That's 27 clean ones. But 6 faces, with 9 on each, is 54.
+Make it bigger, and the clean ones catch up. If it's 6 wide, there are 6 layers of 36. And there are 6 faces of 36.
+So the inside's 6 wide. Add 1 on each side, and the big one's 8.
+So the answer is 8 by 8 by 8.
+a: You could've painted them after.
+## 221 B JP | Nobody can move | c=frgirl
+6 trains are stuck at a station. Every one of them's waiting for another one to move first.
+Each arrow shows you which one it's waiting for.
+? Which trains are never going to move?
+Just pick a train, and follow the arrows. Start with number 1.
+1's waiting for 3. 3's waiting for 5. 5's waiting for 2. And 2 is waiting for 1.
+So you're back where you started. All 4 of them are waiting for each other, so nobody can go first.
+Now look at the other 2. 4 is waiting for 2, and 2's stuck in the loop.
+And 6 is waiting for 4.
+So it's all 6 of them. They're stuck forever.
+c: We're sorry for any inconvenience.
+## 232 A MQ | Making a football | l=mark
+A football's made out of pentagons and hexagons. And there are always 3 pieces meeting at every corner.
+? How many pentagons does it need?
+Try making one with just hexagons. 3 of them fit together perfectly flat. So however many you use, it never turns into a ball.
+A pentagon has smaller corners. So when you put one in, there's a gap. And when you close the gap, it bends.
+It's 12 degrees short at each corner. A pentagon has 5 corners, so that's 60 degrees of bend.
+And to close up any ball, you always need the same amount of bend. It's 720 degrees.
+720 divided by 60 is 12. It doesn't matter how many hexagons there are.
+So it always needs exactly 12.
+l: It's flat anyway.
+## 10 B OP | Fifteen and fourteen | r=scot
+Here's a sliding puzzle. Everything's in the right place, except that the 14 and the 15 are the wrong way round.
+? Can you slide them back into order?
+Every time you slide a tile, it swaps places with the gap. So let's count the swaps.
+Now colour the squares like a chessboard. Every time you slide something, the gap moves onto the other colour.
+The gap has to end up back in the corner, where it started. That's the same colour. So it takes an even number of swaps.
+But all you want to do is swap 2 tiles. That's 1 swap. And 1's an odd number.
+And an even number of swaps can never do the same job as an odd number.
+So no. It's impossible.
+r: You can get them out with a spoon.

@@ -1,0 +1,202 @@
+## 2 A AC | Snow plough routes | d=cock
+A snow plough has to get from one corner of town to the opposite one. It's 6 blocks across, and 6 blocks down.
+It only ever goes right, or down.
+But one junction's blocked. It's 2 blocks across, and 3 down.
+? How many routes are left?
+Forget about the blocked junction for a minute. Every route's 12 blocks long, and 6 of them go right. That gives you 924 routes.
+Now count the ones that go through the blocked junction. There are 10 ways to get to it.
+And from there, there are 35 ways to finish.
+10 times 35 is 350. So that's 350 routes you can't use.
+924 minus 350 is 574.
+So there are 574 routes left.
+d: I'll just wait for it to melt.
+## 69 B BC | Flooded roads | v=uncle
+10 villages are joined up by 12 roads.
+There's a flood coming, and it's going to close one of them.
+? How many roads would cut somebody off?
+You don't have to test every road. Just look for loops.
+If a road's part of a loop, losing it doesn't matter. You can go round the other way.
+So colour in the loops. There's one here, one here, and one here. That's 9 roads that don't matter.
+What's left isn't in any loop. So there's only one way across.
+There's this one, this one, and this one.
+So the answer is 3 roads.
+v: We're used to it, to be fair.
+## 87 A MK | Posts in a field | f=southern
+A farmer's field has 5 corners. And there's a post on every whole metre, in both directions.
+The field's 74 square metres, and there are 22 posts on the edge of it.
+? How many posts are inside the field?
+You could count them. But there's a lovely shortcut.
+Give every post its own square metre of grass. The ones inside the field get a whole square.
+The ones on the edge are only half in. So 22 of those count as 11.
+But the corners are pointier than that, so they get a bit less. And all together, the corners always lose exactly 1.
+So 74 is the posts inside, plus 11, minus 1.
+So there are 64 posts inside.
+f: I got 63. I'll go again.
+## 122 B RB | Clearing the snow | v=frwoman
+7 villages are snowed in. The council can clear any road, but each one costs money.
+The numbers are how many thousands of pounds.
+Every village has to be able to get to all the others.
+? What's the cheapest way to do it?
+7 villages only need 6 roads. Any more than that, and you've paid for a loop.
+So be greedy. Clear the cheapest road first. Then the next cheapest.
+Keep going. But if a road joins 2 villages that can already reach each other, skip it.
+That gives you 1, 2, 4, 4, 6 and 9.
+Add them up, and that's 26.
+So it costs £26,000.
+v: We're always the last ones to get done.
+## 155 A DE | Every road in the village | d=cock
+A snow plough has to clear every road in the village, and then go back to where it started.
+There are 9 roads, and they add up to 47 kilometres.
+? What's the shortest trip?
+47 would be perfect. But that only works if every junction has an even number of roads. One to come in on, and one to go out on.
+4 of these junctions are odd. So the plough has to drive over some roads twice.
+You need to join the odd ones up in pairs, with as little extra driving as you can.
+These 2 are 4 kilometres apart. And these 2 are 11. No other way of pairing them beats that.
+47, plus 4, plus 11 is 62.
+So the shortest trip is 62 kilometres.
+d: It's started snowing again.
+## 166 B P7 | Fence round the fires | f=scot
+8 fires have started in an orchard.
+You want one fence that goes round all of them. And you want it to be as short as possible.
+? Where should the fence go?
+Pretend there's a nail in the ground at every fire. Now stretch a big elastic band round the lot, and let go.
+It snaps tight. And that's the shortest fence there is.
+You can find it without an elastic band. Start at the lowest fire, and walk round the outside, always turning the same way.
+If you'd ever have to turn back, that fire's on the inside. So skip it.
+You only need 5 corners. And the whole fence is 19.6 metres.
+So it goes round the outside, like an elastic band.
+f: We've got water, you know.
+## 170 B GO | Five parcels | c=jack
+You've got 5 parcels to deliver. Each one has to be picked up, and then dropped off.
+So that's 10 stops.
+? How many different orders can you do them in?
+Forget the rule for a minute. 10 stops can go in over 3.6 million different orders.
+Now look at just one parcel. In half of those orders, you pick it up first. In the other half, you'd be dropping it off before you've got it.
+So that one parcel cuts the number in half.
+And so does every other parcel. So you halve it 5 times.
+That's the same as dividing by 32.
+So the answer is 113,400.
+c: I'll just follow the sat nav.
+## 174 A BO | Two salt depots | v=german
+7 houses are on one long road. The numbers are how many kilometres along it they are.
+You can put 2 salt depots anywhere on the road. And every house uses the nearest one.
+? What's the smallest the total distance can be?
+Start with just one depot, and some houses. The best place for it isn't the average. It's the house in the middle.
+If you move it away from there, you get further from more houses than you get closer to.
+So now you just have to choose where to split the road. There's a big gap between 10 and 20. So split it there.
+In the first group, the middle house is at 7. All the distances add up to 14.
+The other 2 houses are only 2 kilometres apart. So that's 2 more.
+So the answer is 16 kilometres.
+v: I've got some in the kitchen.
+## 183 B HR | Where does the loop start? | p=liz
+You're driving down a one way road. And at some point, it turns into a loop.
+You don't know where the loop starts, or how long it is. And you can't leave any marks.
+But you've got 2 cars.
+? How do you find where the loop starts?
+Send them both off together. One of them drives twice as fast as the other.
+Once they're both in the loop, the fast one catches up with the slow one. Stop them where they meet.
+The fast one's driven exactly twice as far. So the extra bit is a whole number of laps.
+And that means the start of the loop is just as far from here as it is from the start of the road, give or take a few laps.
+So put one car back at the beginning, and drive them both at the same speed.
+They meet exactly where the loop starts.
+p: Haven't we passed that tree already?
+## 199 B DB | Stuck behind a tractor | t=southern
+A tractor's doing 10 metres a second on a country road, and nobody can overtake.
+3 cars are coming up behind it. They're 40, 60 and 90 metres back.
+They're doing 18, 14 and 20 metres a second.
+? How long until they're all stuck behind the tractor?
+Start with the car at the front. It gains 8 metres every second. So it's stuck after 5 seconds.
+The second car's slower. It only gains 4 metres a second, and it's got 60 to make up. That's 15 seconds.
+The last car's the fastest. On its own, it would catch the tractor in 9 seconds.
+But it can't overtake. It reaches the second car after 5 seconds, and then it's stuck at that speed.
+So everyone's waiting for the slow one.
+So it takes 15 seconds.
+t: Lovely day for it.
+## 231 A MG | No triangles | c=german
+There are 10 villages. You want to build as many roads between them as you can.
+But there's one rule. You can't have 3 villages that are all joined to each other.
+? What's the most roads you can build?
+Split the villages into 2 groups. And only build roads from one group to the other.
+Now you can't get a triangle. If you pick any 3 villages, 2 of them have to be in the same group. And those 2 aren't joined.
+With 5 on each side, every village on the left joins up with all 5 on the right. That's 25 roads.
+If you split them 4 and 6, you only get 24. And 3 and 7 gives you 21.
+It's been proved that you can't beat it.
+So the answer is 25 roads.
+c: We've got the money for 2.
+## 241 B AK | Six petrol stations | k=frgirl
+You're 100 kilometres from home, and you've got enough petrol for 18.
+There are 6 petrol stations on the way. The numbers are how many kilometres each one gives you.
+? What's the fewest stops you need?
+You don't have to decide in advance. Just keep driving, and remember every station you go past.
+When you run out, pretend that you stopped at the best one.
+You run out at 18. You've only passed one station, and it's worth 30. So now you can get to 48.
+By then you've passed a 15 and a 32. Use the 32. Now you can get to 80.
+Then you've got a 25 and a 26. Use the 26. That's 106, so you're home.
+So the answer is 3 stops.
+k: I still need the toilet.
+## 302 A EY | Three houses, nine pipes | h=grandpa
+3 houses each need water, gas and electricity. So that's 9 pipes.
+And none of the pipes can cross.
+? Can you do it?
+You can get 8 of them in without any trouble. It's always the last one that won't fit.
+Here's why. Every loop of pipes goes house, supply, house, supply. So the smallest loop has 4 sides.
+9 pipes have 2 sides each. So that's 18 sides. And if every space uses at least 4, you can't have more than 4 spaces.
+But Euler worked out that 6 buildings and 9 pipes always make 5 spaces.
+You need 5, and you can only have 4.
+So no. It can't be done on flat ground.
+h: I'll stick with candles.
+## 313 B SC | Radio mast | h=uncle
+8 mountain huts are joined up by 7 trails.
+You can put a radio mast on one of them. Then somebody has to walk the news to all the others.
+? Which hut should get the mast?
+You want the hut where the longest walk's as short as possible. So don't guess the middle. Peel it, like an onion.
+Take away every hut that's at the end of a trail.
+Now some new ones are at the end. So take those away as well.
+And then do it one more time.
+There's one hut left, right in the middle. And from there, nobody's more than 3 trails away.
+So the mast goes on hut 2.
+h: I still can't get a signal.
+## 371 A SP | Running on empty | a=cock
+You're on a ring road with an empty tank. But there are 4 petrol stations.
+They've got 4, 8, 7 and 3 litres in them. And the roads between them use up 7, 5, 4 and 5.
+? Which one should you start at?
+Add it up first. There are 22 litres of petrol, and the whole ring only uses 21. So there's enough, if you start in the right place.
+Now pretend that your tank's allowed to go below zero. Start at the first station, and drive all the way round.
+You get 4, and you use 7. So you're at minus 3.
+Then zero. Then plus 3. Then plus 1. So the lowest you ever get is right here.
+If you start just after the lowest point, you never run out.
+So start at the second station.
+a: Pump 2's out of order.
+## 438 B WI | Lost in a triangle | h=frman
+You're in a forest shaped like a triangle, with a road along every side. Each side's 2 kilometres long.
+You measure the shortest way from you to each of the 3 roads. Then you add them up.
+? Where should you stand to make the total as small as possible?
+Draw a line from you to each corner. Now the forest's cut into 3 triangles.
+Each one has a road along the bottom, and its height is your distance to that road.
+Put them together, and they cover the whole forest. So all their areas have to add up to the same thing, wherever you are.
+All the roads are the same length. So the 3 distances always add up to the same thing as well.
+It's the height of the whole forest. 1.73 kilometres.
+So it doesn't matter where you stand.
+h: So which way's the car park?
+## 449 A OW | Gritting every street | r=frwoman
+A gritter has to go down every street in this village exactly once.
+There are 5 junctions, and 8 streets.
+? Where does it have to start?
+Every time it goes through a junction, it uses up 2 streets. One to come in, and one to go out.
+So if a junction has an odd number of streets, there's always one left over. That can only be where you start, or where you finish.
+So count them. 2 at the top. 4 at each of these.
+But the 2 at the bottom have got 3 each. So one of them's the start, and the other one's the end.
+And here's a way that works.
+So it has to start at one of the bottom corners.
+r: You missed our drive.
+## 20 B QR | Is your house flooded? | o=mark
+Everything outside this line is under water. Everything inside it is dry.
+But the line's so twisty that you can't tell which side your house is on.
+? Is your house wet or dry?
+You could follow the line all the way round with your finger. But there's a much quicker way.
+Draw a straight line from your house, right off the edge of the map.
+Every time it crosses the edge of the flood, you swap. From wet to dry, or from dry to wet.
+So count the crossings. 1, 2, 3, 4, 5.
+Off the map, it's wet. And 5's an odd number. So your house has to be the opposite.
+So your house is dry.
+o: It doesn't feel very dry.

@@ -1,0 +1,183 @@
+## 28 A DB | Melting lake | w=frman
+This lake's frozen over. But every day, one more square of ice melts. The numbers show you which day.
+You need to walk from the top to the bottom. You can go up, down or sideways, but not diagonally.
+? What's the last day you can still get across?
+You could check every day, one after another. But it's much easier to go backwards.
+Start at the end, when nearly everything's melted. Now put the squares back, one at a time.
+Every time you put one back, it joins on to any ice that's next to it.
+So just keep going, until there's one piece that touches the top and the bottom.
+And that happens when you put back number 6. So on day 6, that square melts, and you're stuck.
+So the answer is day 5.
+w: Or you could just walk round it.
+## 54 B GO | Twelve lights in a ring | l=scot
+Here are 12 lights in a ring. They're all off.
+If you touch one, it switches. But so do the 2 on either side of it.
+? What's the fewest touches to get them all on?
+Every touch switches 3 lights. There are 12 of them. So you need at least 4 touches.
+And 4 is enough. Just touch every third light. Then every one of them gets switched exactly once.
+But add one more light, and it all goes wrong.
+With 13, whatever you do to one light, you have to do to the one 3 places along. And if you go round in threes, you end up on every single light.
+So you'd have to touch all 13.
+But with 12 lights, it's just 4 touches.
+l: Hurry up, I'm on a ladder.
+## 55 A JS | Lost in the fog | d=german
+You're lost in thick fog. There's a long, straight road exactly 1 kilometre away. But you've got no idea which way.
+? What's the shortest walk that's sure to find it?
+Walk out 1 kilometre, and then go all the way round in a circle. Wherever the road is, you'd hit it. That's 7.28 kilometres.
+But you can do better. You don't need to go all the way round. And you don't need to go straight out.
+So head out a bit further, at an angle. Then cut back in until you're touching the circle.
+Then follow it for just over half the way round. And then leave it, in a straight line, for 1 more kilometre.
+Now try the road at every angle. It always crosses your path.
+So the answer is 6.4 kilometres.
+d: I can hear traffic.
+## 61 B QR | Ghost behind a door | g=priya
+There's a ghost behind one of these 10 doors. You can open 1 door every minute.
+If it isn't there, it moves to one of the doors right next to it. And it always has to move.
+? How many doors do you need to open, to be sure you catch it?
+Every time it moves, it goes from an even door to an odd one, or the other way round.
+So let's say it starts behind an even door. Open number 2, then 3, then 4, all the way up to 9.
+It can never slip past you, because it's never on the door right next to yours. So you push it all the way to the end, and catch it.
+And if you didn't catch it? Then it started behind an odd door. So go back the other way. 9, 8, 7, all the way to 2.
+That's 8 doors there, and 8 doors back.
+So the answer is 16 doors.
+g: It's behind you.
+## 63 A P7 | Red and green lights | m=grandpa
+You're making a string of lights, and each one's red or green.
+There's only one rule. You can't have 3 lights of the same colour with equal gaps between them.
+? How long can you make it?
+8 lights works. 2 reds, 2 greens, 2 reds, 2 greens. You can check every set of 3.
+Now try to add number 9. If it's red, then 1, 5 and 9 are all red. And the gaps are the same.
+If it's green, then 7, 8 and 9 are all green.
+Maybe you just started with the wrong 8. But there are only 512 ways to colour 9 lights. And if you check them all, every single one breaks the rule.
+So the longest you can make it is 8.
+m: Just get the ones that flash.
+## 133 B VI | There and back | f=frwoman
+You need to cross a river, and then come back again. There are 4 bits of ice you can jump on.
+But each one sinks when you jump off it. So you can only use it once.
+? How far do you need to be able to jump?
+If you use them all on the way there, there's nothing left to come back on.
+So share them out. Use every other one on the way there, and use the ones that you skipped on the way back.
+Then the longest jump you ever have to do is 5 metres.
+Can you do any better? Look at the first bit of ice. You can only use it one way.
+So on the other trip, you have to jump straight over it. And that's 5 metres, whatever you do.
+So the answer is 5 metres.
+f: Why am I coming back?
+## 161 A MG | Nine trees, ten rows | t=uncle
+You've got 9 trees to plant. And you want as many straight rows of 3 as you can get.
+A tree's allowed to be in more than one row.
+? How many rows can you make?
+Put them in a square, 3 by 3. That's 3 rows across, 3 rows down, and 2 diagonals. So that's 8.
+Now try this. Take these 2 trees from the sides, and move them in, towards the middle.
+You lose the 2 rows down the sides.
+But look what lines up. There's one here, and here, and here, and here. That's 4 new ones.
+So 8, minus 2, plus 4.
+So the answer is 10 rows.
+t: Who's watering all of those?
+## 256 B DR | Eight campfires | s=cock
+You're putting 8 campfires on a grid. It's 8 squares by 8.
+No 2 of them can be in the same row, or the same column, or on the same diagonal.
+? How many ways can you do it?
+There are more than 4 billion ways to put 8 fires on 64 squares. You can't check all of those.
+But there has to be exactly 1 in every row. So go down the grid, one row at a time.
+Put the first one in the corner. Then find the first safe square in the next row. Then the next.
+When you get to a row with no safe squares, go back up, and move the last one along.
+That way, you skip nearly everything. You only ever have to look at about 2,000 layouts.
+So the answer is 92 ways.
+s: Has anyone brought any matches?
+## 268 A CI | Square neighbours | v=liz
+Here are 15 cards, numbered from 1 to 15.
+You've got to put them in a line, so that any 2 next to each other add up to a square number. That's 4, 9, 16 or 25.
+? What order do they go in?
+Don't start guessing. Draw a line between any 2 cards that are allowed to be next to each other.
+Now look at the 8. The only thing it can go next to is the 1. And the 9 can only go next to the 7.
+If you've only got 1 neighbour, you have to be on the end. So those are your 2 ends.
+Now just follow the lines. 8, 1, 15, 10, 6, 3, 13.
+Then 12, 4, 5, 11, 14, 2, 7 and 9.
+So that's the only way to do it, unless you go backwards.
+v: There's one under the sofa.
+## 335 B HS | Stepping stones | h=southern
+There are 8 stones in a row. The number on each one's the furthest you can jump from there.
+? What's the fewest jumps to get to the last stone?
+You'd think you should always jump as far as you can. From the first stone, that's 2. But then you land on a 1. And after that, it's another 1.
+So don't look at how far you can jump. Look at how far you could get with the jump after that.
+So only jump 1, onto the 3. From there, you can get all the way to the 4.
+And from the 4, you can get straight to the end.
+Can you do it in 2? With 2 jumps, the 4 is the furthest you can ever get.
+So the answer is 3 jumps.
+h: My socks are soaking.
+## 357 A OW | Crumpled up map | r=jack
+Take a map of a park. Screw it up into a ball, and drop it on the ground, anywhere in the park.
+? Is there always a point on the map that's right above the place it shows?
+Start with a flat map. It shows the whole park. So somewhere on it, there's the exact bit of ground that it's lying on.
+Draw a box round that bit. It's a tiny copy of the map. And inside that, there's an even tinier one.
+They get smaller and smaller, and they all close in on one point. And that point's exactly where it says it is.
+Now screw the map up. As long as you don't tear it, nothing gets pulled apart from the bits next to it.
+And a mathematician called Brouwer proved that there's always at least 1 point that doesn't move.
+So yes. There's always one.
+r: We're still lost, though.
+## 372 B SC | Cut out a cube | k=frgirl
+You want to cut out one piece of paper, and fold it into a cube. So it needs 6 squares, joined along the edges.
+There are 35 different shapes you can make with 6 squares.
+? How many of them fold up into a cube?
+Get rid of the bad ones first. If there are 5 in a row, 2 of them end up on top of each other. And if there's a block of 4, it doesn't fold up at all.
+Now take the ones with 4 in a row. That wraps round the sides, so you just need a lid and a bottom. That gives you 6 shapes.
+If the longest row's 3, there are 4 more that work.
+And if it's only 2, there's just 1. It looks like a staircase.
+6, plus 4, plus 1.
+So the answer is 11.
+k: I'm out of sticky tape.
+## 373 A CT | How many tents? | c=mark
+Here's a campsite. It's 8 squares by 8, and each tent takes up 1 square.
+But no 2 tents can touch. Not even at the corners.
+? How many tents can you fit in?
+Every tent blocks the squares all the way round it. So you want them to share those gaps as much as they can.
+Cut the field into blocks, 2 squares by 2.
+All 4 squares in a block touch each other. So you can never have more than 1 tent in a block.
+And there are 16 blocks. So 16's the most you could ever have.
+Can you really do it? Put every tent in the top left corner of its block. Now none of them touch.
+So the answer is 16 tents.
+c: We're next to the toilets again.
+## 415 B MA | Corner to corner | h=grandpa
+A knight's in the corner of a chessboard. It jumps 2 squares one way, and 1 square to the side.
+? How many jumps does it take to get to the opposite corner?
+That corner's 7 squares across, and 7 squares up. So altogether, that's 14.
+Every jump only covers 3 of those. So 4 jumps gets you 12. That's not enough. So you need at least 5.
+But look at the colours. Every time it jumps, it lands on the other colour.
+And these 2 corners are the same colour. So it has to be an even number of jumps.
+So 5's no good. It has to be 6.
+And here's one way to do it.
+So the answer is 6 jumps.
+h: That horse needs a sit down.
+## 436 A UB | Evenly spaced | p=miku
+5 stones are in a row, all the same distance apart.
+You want to pick 3 or more of them. But the gaps between the ones you pick all have to be the same.
+? How many ways can you do it?
+Start with stones that are next to each other. There are 3 ways to pick 3 in a row.
+There are 2 ways to pick 4. And there's 1 way to pick all 5.
+That's 6. And that's where most people stop.
+But the gaps can be bigger. Skip one each time, and you get the first, the third and the fifth.
+Skip 2 each time, and you run out of stones.
+So the answer is 7 ways.
+p: I just wanted to cross.
+## 235 B JP | Running out of air | d=ibra
+A diver's 20 metres down. Her gauge says she's got 3 minutes of air left.
+She can go up 10 metres a minute. But when she gets to 5 metres, she has to stop, and wait there for 3 minutes.
+? Does she make it?
+2 minutes going up, and 3 minutes waiting. That's 5 minutes, and she's only got 3. So it doesn't look good.
+But the deeper you are, the more air you use. At 20 metres, it's 3 times as much as it is at the top. So her 3 minutes are really worth 9.
+Going up, it drops from 3 times as much, to the normal amount. So that's 2 on average, for 2 minutes. That uses 4.
+Where she stops, it's 1.5 times as much. For 3 minutes, that's 4.5.
+So she needs 8.5. And she's got 9.
+So yes. She makes it, but only just.
+d: I've left my phone down there.
+## 126 B IM | Three robots | r=roblox
+3 robots are standing at the corners of a triangle, 6 metres apart.
+Each one walks straight at the next one, at 1 metre a second. And they keep turning, so they're always facing each other.
+? How long until they bump into each other?
+They go round in a spiral. So it looks like you need to work out the length of the curve. But you don't.
+They're all doing the same thing. So they always make a perfect triangle. It just spins, and gets smaller.
+So only look at 1 side. The robot at the back is closing the gap by 1 metre a second.
+And the one in front isn't walking straight away from it. It's cutting across, and it comes back half a metre a second.
+So the gap shrinks by 1.5 metres a second. And 6 divided by 1.5 is 4.
+So the answer is 4 seconds.
+r: Sorry. Sorry. Sorry.

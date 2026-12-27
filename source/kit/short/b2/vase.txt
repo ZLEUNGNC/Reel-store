@@ -1,0 +1,192 @@
+## 60 A SC | Wrong name cards | g=frwoman
+10 people sit down at a round table. Everybody's got a name card in front of them. And every single one's wrong.
+But the top of the table spins round.
+? Can you always spin it so that at least 2 of the cards are right?
+Everybody's card is on the table somewhere. So there's exactly 1 spin that brings it round to them.
+There are 10 people. So that's 10 matches, shared out between all the different ways you can turn it.
+There are 10 ways to turn it. But the way it is now, nobody's got the right card. So that one doesn't get any.
+So all 10 matches have to go into the other 9.
+And that means one of them has to get at least 2.
+So yes. You always can.
+g: Can't we just swap seats?
+## 62 B FT | Everybody fights everybody | w=mafia
+There are 16 wrestlers. Everybody has to fight everybody else once.
+There's plenty of room, so they can all fight at the same time. But nobody fights more than once a day.
+? How many days does it take?
+Everyone has 15 people to fight. So it can't be less than 15 days.
+But can you really do it in 15? Put 1 wrestler in the middle, and the other 15 in a circle.
+The one in the middle fights whoever's at the top. And everyone else fights the person straight across from them.
+The next day, turn the circle round by 1 place. Now everybody's got someone new.
+Keep turning it. After 15 days, you've gone all the way round, and nobody's had the same fight twice.
+So the answer is 15 days.
+w: Do we get a day off?
+## 113 A DR | Heaviest and lightest | w=scot
+There are 10 wrestlers. You want to know who's the heaviest, and who's the lightest.
+You've got a giant pair of scales. All it does is tell you which of 2 people is heavier.
+? What's the fewest goes you need?
+It takes 9 goes to find the heaviest. And if you do it all again for the lightest, that's 18.
+But put them in pairs first. That's 5 goes.
+The heaviest has to be one of the 5 who went down. And the lightest has to be one of the 5 who went up.
+So find the heaviest out of those 5. That's 4 goes. Then find the lightest out of the other 5. That's 4 more.
+5, plus 4, plus 4.
+So the answer is 13 goes.
+w: I've just had a big lunch.
+## 114 B WI | Second fastest | r=frman
+16 runners are in a knockout. They race in pairs, and the faster one always wins.
+After 15 races, you know who's the fastest.
+? How many more races do you need, to find the second fastest?
+It might not be the one who lost the final. The 2 best runners could've met in the first round.
+But the second fastest can only ever lose to the fastest. So just look at who the winner beat.
+The winner ran 4 races. So there are only 4 people it could be.
+Everybody else lost to somebody who isn't the winner. So they're out.
+Now have a little knockout with just those 4. That takes 3 races.
+So the answer is 3 more races.
+r: I pulled a hamstring.
+## 211 A PW | Nobody runs off | u=uncle
+4 men and 4 women want to get married. And everyone's got a list of who they like, in order.
+You want to pair them up so that nobody runs off. That means there can't be 2 people who'd both rather be with each other.
+? Can you always do it?
+Let the men go first. Each of them asks the woman at the top of his list.
+Each woman says maybe to the one she likes the best. And she says no to all the others.
+If you get a no, you ask the next one on your list. And she's allowed to change her mind, if she likes you better.
+Keep going, until nobody's left on their own.
+Now say one of the men would rather be with somebody else. Then he's already asked her. And she turned him down for someone she liked more.
+So nobody can run off, because the other one would never agree.
+So yes. It always works.
+u: I'm only here for the cake.
+## 298 B MG | Beat the one behind you | f=ibra
+16 fighters have all fought each other once. And there weren't any draws.
+You want to line them up, so that everyone's beaten the person standing right behind them.
+? Can you always do it?
+It's not as easy as it sounds. The red one can beat the blue one, and the blue one can beat the green one. And then the green one beats the red one.
+So build the line one person at a time. Say you've got a line that works. Here's the next fighter.
+Walk down from the front, until you get to somebody that they beat. And squeeze them in right there.
+They beat the one behind them. And the one in front beat them, or you'd have stopped sooner.
+And if they never beat anybody, they just go on the end.
+So yes. There's always a place for the next one.
+f: I let him win.
+## 379 A MS | Swapping horses | h=cock
+2 white horses are on the top corners, and 2 black horses are on the bottom ones. There are 9 squares altogether.
+They move like knights in chess. 2 squares one way, and 1 to the side. And they can only land on an empty square.
+? How many moves does it take to swap the colours over?
+Nobody can ever get to the square in the middle. So there are only 8 to use.
+Now draw a line for every jump you can make. It looks like a complete mess.
+But untangle it, and it's just one big ring. So all a horse can do is go one way round it, or the other.
+And they can't get past each other. So they all have to go round the same way, until the colours have swapped.
+That's 4 jumps each. And there are 4 horses.
+So the answer is 16 moves.
+h: Nobody asked the horses.
+## 384 B BO | Three guards | c=german
+3 guards are standing at a gate. Each one always tells the truth, or always lies.
+The first one says, the second one's a liar. The second one says, the other 2 are the same as each other.
+? Is the third one honest, or a liar?
+You can't work out the first 2. But you don't need to. Just try it both ways.
+Say the first one's honest. Then the second one's a liar. So the other 2 aren't the same. So the third one's a liar.
+Now say the first one's lying. Then the second one's honest. So the other 2 are the same. So the third one's lying as well.
+You get the same answer both times.
+So the third one's a liar.
+c: No, I'm not.
+## 401 A DL | Coins on a spinning table | b=frgirl
+There are 4 coins on a round table, in a square. And you're wearing a blindfold.
+Every turn, you can flip as many of them as you like. Then somebody spins the table, so you don't know which one's which.
+If they're ever all the same way up, a bell rings, and you win.
+? How many turns do you need, to be certain you'll win?
+You can't aim. So there are only 3 things to try. Flip 2 opposite ones. Flip 2 that are next to each other. Or flip 1.
+Start with 2 opposite ones. Then 2 next to each other. Then 2 opposite ones again. If there were 2 heads and 2 tails, that always gets it.
+If the bell still hasn't gone, there must be 3 one way up, and 1 the other way. So flip any 1 of them.
+If that doesn't do it, now there are 2 of each. So do the same 3 turns again.
+3, plus 1, plus 3.
+So the answer is 7 turns.
+b: I'm going to be sick.
+## 457 B MV | Lion in the arena | y=jack
+You're in a round arena with a lion. You both run at exactly the same speed. And neither of you ever gets tired.
+? Can the lion always catch you?
+For years, people thought that it could. If you run round the edge, the lion stays on the inside, and cuts you off.
+So don't go to the edge. Look at the lion, and run off sideways, at a right angle to it.
+Whichever way it comes at you, it's got further to go than you have. So it can't catch you on that run.
+Then stop. Look at the lion again, and do the same thing. But make every run a bit shorter than the last one.
+If you get the lengths right, you can keep going forever. And you never get as far as the wall.
+So it gets closer, and closer, and closer. But it never gets there.
+So no. You can always get away.
+y: I don't think the lion knows that.
+## 108 A EY | Friends or strangers | g=southern
+You're having a party. Any 2 people either know each other, or they don't.
+You want to be sure that there are 3 people who all know each other. Or 3 people who've never met.
+? How many people do you need?
+5 isn't enough. Stand them in a ring, where everybody only knows the 2 people next to them. There aren't 3 friends. And there aren't 3 strangers.
+So try 6. Pick any one of them. There are 5 other people. So there are at least 3 that they know, or at least 3 that they don't.
+Say it's 3 that they know. If any 2 of those know each other, that makes 3 friends.
+But if none of those 3 know each other, then that's 3 strangers.
+And it works just the same the other way round. So you can't get away from it.
+So the answer is 6 people.
+g: I don't know anyone here.
+## 437 B GS | Twelve coins | m=grandpa
+Here are 12 coins, and one of them's a fake. It's too heavy or too light, but you don't know which.
+You've got a pair of scales.
+? How many weighings do you need, to find the fake, and say if it's heavy or light?
+There are 12 coins, and each one could be heavy or light. So there are 24 possible answers.
+Every weighing can go 3 ways. Left, right, or level. So 2 weighings only gives you 9 results. But 3 gives you 27.
+Start with 4 against 4. If it's level, the fake's one of the 4 you left out.
+If it tips, keep some of them where they are, swap some over, and take some off. Then weigh them again.
+If it tips the same way, it's one you didn't move. If it tips the other way, it's one you swapped. And if it's level, it's one you took off.
+Now it's only 1 of 3, at the most. And 1 more weighing finds it.
+So the answer is 3 weighings.
+m: They all taste the same to me.
+## 36 A RB | Last stone in the jar | b=mark
+There are 20 blue stones and 13 red ones in a jar.
+Take out any 2. If they're the same colour, put back a blue one. If they're different, put back a red one.
+Every time, there's 1 less in the jar. So keep going, until there's only 1 left.
+? What colour is it?
+It looks like it's all down to luck. But try only counting the red ones.
+Take out 2 blues, and nothing happens to the reds. Take out 1 of each, and the red goes straight back in. So nothing happens then, either.
+The only time you lose any is when you take out 2 reds. And then they both go.
+So it's 13, then 11, then 9. It's always an odd number.
+And zero isn't odd. So you can never run out of reds.
+So the last one's always red.
+b: I had money on blue.
+## 320 B KE | Change for the ferry | f=uncle
+A ferry costs £1. 6 people have got a £1 coin. The other 6 have only got a £2 coin, so they need change.
+But the ferryman starts the day with no money at all.
+? How many ways can the 2 kinds of people line up, so that he always has change?
+Draw it as a path. It goes up when somebody pays with £1. And it goes down when somebody needs change.
+There are 924 paths altogether. But you've got to throw out all the ones that go under the water.
+So take a bad one. Find the first place where it goes under. And flip everything after that upside down.
+Now it always finishes 2 below where it should. And there are exactly 792 ways to get there.
+So 792 of the paths were bad. 924, minus 792.
+So the answer is 132 ways.
+f: Do you take card?
+## 200 A AC | Sixty wedding guests | g=liz
+There are 60 guests at a wedding. Some of them know each other, and some of them don't.
+So everybody counts how many of the other guests they know.
+? Do 2 of them always get the same number?
+You could know nobody, or you could know all 59. So that's 60 different numbers, for 60 guests. It looks like everybody could get a different one.
+But look at the person who got 59. They know everyone in the room.
+So everybody knows at least 1 person. And that means nobody can get a zero.
+So you can never have a zero and a 59 at the same wedding.
+That only leaves 59 numbers, for 60 guests.
+So yes. 2 of them always match.
+g: I only know the groom.
+## 466 B AQ | Eight plates, four spots | w=frman
+There are 8 plates in a stack, with the biggest one at the bottom. And you need to move them all to another spot.
+You can only move 1 at a time. And a big one can never go on top of a small one.
+With 3 spots to use, it takes 255 moves.
+? How many does it take with 4 spots?
+Don't move them all in one go. Split the stack in half.
+Get the top 4 out of the way first. You've got all 4 spots to use, so that only takes 9 moves.
+Now move the bottom 4. They've only got 3 spots, so that takes 15.
+Then bring the top 4 back again. That's another 9.
+9, plus 15, plus 9.
+So the answer is 33 moves.
+w: They were fine where they were.
+## 402 B BY | Seven litres | v=priya
+You've got 2 jugs. One holds 11 litres, and the other one holds 12. There aren't any lines on them.
+Every time you fill one up, tip one out, or pour one into the other, that's 1 step.
+? How many steps does it take to get exactly 7 litres?
+Fill the small one, and pour it into the big one. Now there's only room for 1 more litre in there.
+So fill the small one again, and top up the big one. That leaves you with 10. That was 4 steps.
+Now tip out the big one, and pour the 10 in. Fill the small one again, and top it up. This time it takes 2. So now you've got 9.
+So every 4 steps, you lose 1 more litre.
+Do it again, and you've got 8. And again, and you've got 7.
+That's 4 lots of 4.
+So the answer is 16 steps.
+v: What's wrong with 11?

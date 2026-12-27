@@ -1,0 +1,1318 @@
+[
+{
+"id": "QQ24",
+"style": "blueprint",
+"cta": "A",
+"firm": "HUDSON RIVER TRADING",
+"title": "Cameras in the gallery #24"
+},
+{
+"id": "QQ48",
+"style": "blueprint",
+"cta": "B",
+"firm": "JANE STREET",
+"title": "Bumps and pi #48"
+},
+{
+"id": "QQ64",
+"style": "blueprint",
+"cta": "A",
+"firm": "MAKO",
+"title": "Paint tin on a ladder #64"
+},
+{
+"id": "QQ68",
+"style": "blueprint",
+"cta": "B",
+"firm": "GOLDMAN SACHS",
+"title": "Rain on the roof #68"
+},
+{
+"id": "QQ88",
+"style": "blueprint",
+"cta": "A",
+"firm": "PWC",
+"title": "Overlapping covers #88"
+},
+{
+"id": "QQ128",
+"style": "blueprint",
+"cta": "B",
+"firm": "WINTON",
+"title": "Draining the bath #128"
+},
+{
+"id": "QQ207",
+"style": "blueprint",
+"cta": "A",
+"firm": "POINT72",
+"title": "Stretchy bridge #207"
+},
+{
+"id": "QQ240",
+"style": "blueprint",
+"cta": "B",
+"firm": "BLACKROCK",
+"title": "Fence and a wall #240"
+},
+{
+"id": "QQ257",
+"style": "blueprint",
+"cta": "A",
+"firm": "D. E. SHAW",
+"title": "Round the world #257"
+},
+{
+"id": "QQ363",
+"style": "blueprint",
+"cta": "B",
+"firm": "IMC TRADING",
+"title": "Swept downstream #363"
+},
+{
+"id": "QQ400",
+"style": "blueprint",
+"cta": "A",
+"firm": "BLOOMBERG",
+"title": "Marks on a pole #400"
+},
+{
+"id": "QQ441",
+"style": "blueprint",
+"cta": "B",
+"firm": "CITADEL SECURITIES",
+"title": "Two pipes crossing #441"
+},
+{
+"id": "QQ462",
+"style": "blueprint",
+"cta": "A",
+"firm": "XTX MARKETS",
+"title": "Cube of wire #462"
+},
+{
+"id": "QQ472",
+"style": "blueprint",
+"cta": "B",
+"firm": "TWO SIGMA",
+"title": "Endless ladder of wire #472"
+},
+{
+"id": "QQ489",
+"style": "blueprint",
+"cta": "A",
+"firm": "MACQUARIE",
+"title": "Falling ladder #489"
+},
+{
+"id": "QQ495",
+"style": "blueprint",
+"cta": "B",
+"firm": "AMAZON",
+"title": "Water between posts #495"
+},
+{
+"id": "QQ262",
+"style": "blueprint",
+"cta": "A",
+"firm": "CITI",
+"title": "No number nine #262"
+},
+{
+"id": "QQ428",
+"style": "blueprint",
+"cta": "B",
+"firm": "KEARNEY",
+"title": "City skyline #428"
+},
+{
+"id": "QQ66",
+"style": "call",
+"cta": "A",
+"firm": "JPMORGAN CHASE",
+"title": "Five delivery jobs #66"
+},
+{
+"id": "QQ118",
+"style": "call",
+"cta": "B",
+"firm": "BLOOMBERG",
+"title": "Four angry clients #118"
+},
+{
+"id": "QQ134",
+"style": "call",
+"cta": "A",
+"firm": "GOLDMAN SACHS",
+"title": "Give up your seat #134"
+},
+{
+"id": "QQ136",
+"style": "call",
+"cta": "B",
+"firm": "OPTIVER",
+"title": "Rent it or buy it #136"
+},
+{
+"id": "QQ138",
+"style": "call",
+"cta": "A",
+"firm": "DA VINCI",
+"title": "Getting ready for a party #138"
+},
+{
+"id": "QQ153",
+"style": "call",
+"cta": "B",
+"firm": "G-RESEARCH",
+"title": "Three friends, one clock #153"
+},
+{
+"id": "QQ180",
+"style": "call",
+"cta": "A",
+"firm": "UBS",
+"title": "Who never finds out? #180"
+},
+{
+"id": "QQ331",
+"style": "call",
+"cta": "B",
+"firm": "BNP PARIBAS",
+"title": "Fair pay #331"
+},
+{
+"id": "QQ403",
+"style": "call",
+"cta": "A",
+"firm": "KEARNEY",
+"title": "Gossip on the phone #403"
+},
+{
+"id": "QQ410",
+"style": "call",
+"cta": "B",
+"firm": "MORGAN STANLEY",
+"title": "Who's really in charge? #410"
+},
+{
+"id": "QQ125",
+"style": "call",
+"cta": "A",
+"firm": "JUMP TRADING",
+"title": "Food on your face #125"
+},
+{
+"id": "QQ311",
+"style": "call",
+"cta": "B",
+"firm": "SIG",
+"title": "Don't invite the boss #311"
+},
+{
+"id": "QQ71",
+"style": "call",
+"cta": "A",
+"firm": "BLACKROCK",
+"title": "Two tables #71"
+},
+{
+"id": "QQ328",
+"style": "call",
+"cta": "B",
+"firm": "MILLENNIUM",
+"title": "Cheapest barbecue #328"
+},
+{
+"id": "QQ310",
+"style": "call",
+"cta": "A",
+"firm": "TOWER RESEARCH CAPITAL",
+"title": "Trips to the van #310"
+},
+{
+"id": "QQ115",
+"style": "call",
+"cta": "B",
+"firm": "STANDARD CHARTERED",
+"title": "Packing for a flight #115"
+},
+{
+"id": "QQ445",
+"style": "call",
+"cta": "B",
+"firm": "AMAZON",
+"title": "Three pounds to start #445"
+},
+{
+"id": "QQ16",
+"style": "clay",
+"cta": "A",
+"firm": "JPMORGAN CHASE",
+"title": "Five cuts of cake #16"
+},
+{
+"id": "QQ25",
+"style": "clay",
+"cta": "B",
+"firm": "HSBC",
+"title": "Mixed up vitamins #25"
+},
+{
+"id": "QQ26",
+"style": "clay",
+"cta": "A",
+"firm": "BARCLAYS",
+"title": "Four weights #26"
+},
+{
+"id": "QQ43",
+"style": "clay",
+"cta": "B",
+"firm": "TOWER RESEARCH CAPITAL",
+"title": "Sweets in piles #43"
+},
+{
+"id": "QQ92",
+"style": "clay",
+"cta": "A",
+"firm": "AMAZON",
+"title": "Biscuits for nine kids #92"
+},
+{
+"id": "QQ117",
+"style": "clay",
+"cta": "B",
+"firm": "DELOITTE",
+"title": "Five burgers #117"
+},
+{
+"id": "QQ162",
+"style": "clay",
+"cta": "A",
+"firm": "FLOW TRADERS",
+"title": "Two equal towers #162"
+},
+{
+"id": "QQ171",
+"style": "clay",
+"cta": "B",
+"firm": "FIVE RINGS",
+"title": "Pizza with friends #171"
+},
+{
+"id": "QQ276",
+"style": "clay",
+"cta": "A",
+"firm": "NOMURA",
+"title": "Ten strawberries #276"
+},
+{
+"id": "QQ283",
+"style": "clay",
+"cta": "B",
+"firm": "KPMG",
+"title": "Three trays of seeds #283"
+},
+{
+"id": "QQ332",
+"style": "clay",
+"cta": "A",
+"firm": "IMC TRADING",
+"title": "Brussels sprouts #332"
+},
+{
+"id": "QQ360",
+"style": "clay",
+"cta": "B",
+"firm": "BNP PARIBAS",
+"title": "Two gloves, three patients #360"
+},
+{
+"id": "QQ398",
+"style": "clay",
+"cta": "A",
+"firm": "CITI",
+"title": "Every price up to 99p #398"
+},
+{
+"id": "QQ405",
+"style": "clay",
+"cta": "B",
+"firm": "IBM",
+"title": "Seven cups #405"
+},
+{
+"id": "QQ418",
+"style": "clay",
+"cta": "A",
+"firm": "WORLDQUANT",
+"title": "Mouldy strawberries #418"
+},
+{
+"id": "QQ421",
+"style": "clay",
+"cta": "B",
+"firm": "JANE STREET",
+"title": "Wobbly table #421"
+},
+{
+"id": "QQ427",
+"style": "clay",
+"cta": "A",
+"firm": "CITADEL",
+"title": "Chocolate with chilli #427"
+},
+{
+"id": "QQ493",
+"style": "clay",
+"cta": "B",
+"firm": "SIG",
+"title": "Flipping pancakes #493"
+},
+{
+"id": "QQ32",
+"style": "comic",
+"cta": "B",
+"firm": "MCKINSEY COMPANY",
+"title": "Hundred suspects #32"
+},
+{
+"id": "QQ67",
+"style": "comic",
+"cta": "A",
+"firm": "BNP PARIBAS",
+"title": "Five rocks on a road #67"
+},
+{
+"id": "QQ90",
+"style": "comic",
+"cta": "B",
+"firm": "JUMP TRADING",
+"title": "Seven balloons, three arrows #90"
+},
+{
+"id": "QQ93",
+"style": "comic",
+"cta": "A",
+"firm": "AMAZON",
+"title": "Back in line #93"
+},
+{
+"id": "QQ192",
+"style": "comic",
+"cta": "B",
+"firm": "OPTIVER",
+"title": "Popping balloons #192"
+},
+{
+"id": "QQ248",
+"style": "comic",
+"cta": "A",
+"firm": "DELOITTE",
+"title": "Two loos, six people #248"
+},
+{
+"id": "QQ265",
+"style": "comic",
+"cta": "B",
+"firm": "BAIN COMPANY",
+"title": "One lifeboat #265"
+},
+{
+"id": "QQ308",
+"style": "comic",
+"cta": "A",
+"firm": "D. E. SHAW",
+"title": "Narrow corridor #308"
+},
+{
+"id": "QQ339",
+"style": "comic",
+"cta": "B",
+"firm": "SIG",
+"title": "Ten in a line #339"
+},
+{
+"id": "QQ346",
+"style": "comic",
+"cta": "A",
+"firm": "BCG",
+"title": "Falling bins #346"
+},
+{
+"id": "QQ359",
+"style": "comic",
+"cta": "B",
+"firm": "FIVE RINGS",
+"title": "Ten hats, one guess #359"
+},
+{
+"id": "QQ375",
+"style": "comic",
+"cta": "A",
+"firm": "HUDSON RIVER TRADING",
+"title": "Not enough rope #375"
+},
+{
+"id": "QQ414",
+"style": "comic",
+"cta": "B",
+"firm": "TWO SIGMA",
+"title": "One name, one number #414"
+},
+{
+"id": "QQ473",
+"style": "comic",
+"cta": "A",
+"firm": "CITADEL SECURITIES",
+"title": "Red hats and blue hats #473"
+},
+{
+"id": "QQ487",
+"style": "comic",
+"cta": "B",
+"firm": "XTX MARKETS",
+"title": "Catch the thief #487"
+},
+{
+"id": "QQ110",
+"style": "comic",
+"cta": "A",
+"firm": "KPMG",
+"title": "Six lifejackets #110"
+},
+{
+"id": "QQ164",
+"style": "comic",
+"cta": "B",
+"firm": "AKUNA CAPITAL",
+"title": "Fighting over pizza #164"
+},
+{
+"id": "QQ37",
+"style": "hacker",
+"cta": "B",
+"firm": "DRW",
+"title": "One colour door #37"
+},
+{
+"id": "QQ40",
+"style": "hacker",
+"cta": "A",
+"firm": "G-RESEARCH",
+"title": "Two missing bulbs #40"
+},
+{
+"id": "QQ140",
+"style": "hacker",
+"cta": "B",
+"firm": "TOWER RESEARCH CAPITAL",
+"title": "Code number 1,000 #140"
+},
+{
+"id": "QQ151",
+"style": "hacker",
+"cta": "A",
+"firm": "CITADEL SECURITIES",
+"title": "Blown fuse #151"
+},
+{
+"id": "QQ194",
+"style": "hacker",
+"cta": "B",
+"firm": "XTX MARKETS",
+"title": "Unlock patterns #194"
+},
+{
+"id": "QQ253",
+"style": "hacker",
+"cta": "A",
+"firm": "SQUAREPOINT CAPITAL",
+"title": "Knight on a keypad #253"
+},
+{
+"id": "QQ260",
+"style": "hacker",
+"cta": "B",
+"firm": "OPTIVER",
+"title": "Message by torch #260"
+},
+{
+"id": "QQ325",
+"style": "hacker",
+"cta": "A",
+"firm": "BLOOMBERG",
+"title": "Rows and columns #325"
+},
+{
+"id": "QQ333",
+"style": "hacker",
+"cta": "B",
+"firm": "CITADEL",
+"title": "Two trades #333"
+},
+{
+"id": "QQ362",
+"style": "hacker",
+"cta": "A",
+"firm": "AKUNA CAPITAL",
+"title": "Hidden sensor #362"
+},
+{
+"id": "QQ364",
+"style": "hacker",
+"cta": "B",
+"firm": "VIRTU FINANCIAL",
+"title": "Broken lock #364"
+},
+{
+"id": "QQ387",
+"style": "hacker",
+"cta": "A",
+"firm": "HUDSON RIVER TRADING",
+"title": "Good chip, bad chip #387"
+},
+{
+"id": "QQ389",
+"style": "hacker",
+"cta": "B",
+"firm": "GOOGLE",
+"title": "Is it in the grid? #389"
+},
+{
+"id": "QQ396",
+"style": "hacker",
+"cta": "A",
+"firm": "JUMP TRADING",
+"title": "Find the submarine #396"
+},
+{
+"id": "QQ422",
+"style": "hacker",
+"cta": "B",
+"firm": "JPMORGAN CHASE",
+"title": "Same nine steps #422"
+},
+{
+"id": "QQ455",
+"style": "hacker",
+"cta": "A",
+"firm": "FIVE RINGS",
+"title": "Dead batteries #455"
+},
+{
+"id": "QQ471",
+"style": "hacker",
+"cta": "B",
+"firm": "MAKO",
+"title": "Free money #471"
+},
+{
+"id": "QQ474",
+"style": "hacker",
+"cta": "A",
+"firm": "IBM",
+"title": "Nine units of battery #474"
+},
+{
+"id": "QQ27",
+"style": "noir",
+"cta": "A",
+"firm": "GOLDMAN SACHS",
+"title": "One card left #27"
+},
+{
+"id": "QQ46",
+"style": "noir",
+"cta": "B",
+"firm": "MORGAN STANLEY",
+"title": "Splitting the necklace #46"
+},
+{
+"id": "QQ94",
+"style": "noir",
+"cta": "A",
+"firm": "PWC",
+"title": "One more coat hook #94"
+},
+{
+"id": "QQ98",
+"style": "noir",
+"cta": "B",
+"firm": "OLD MISSION",
+"title": "Keys in the dark #98"
+},
+{
+"id": "QQ111",
+"style": "noir",
+"cta": "A",
+"firm": "JANE STREET",
+"title": "Dodgy dice #111"
+},
+{
+"id": "QQ406",
+"style": "noir",
+"cta": "B",
+"firm": "EY",
+"title": "Change for a pound #406"
+},
+{
+"id": "QQ159",
+"style": "noir",
+"cta": "A",
+"firm": "DA VINCI",
+"title": "Two hands the same #159"
+},
+{
+"id": "QQ185",
+"style": "noir",
+"cta": "B",
+"firm": "G-RESEARCH",
+"title": "Who's the famous one? #185"
+},
+{
+"id": "QQ205",
+"style": "noir",
+"cta": "A",
+"firm": "ROLAND BERGER",
+"title": "Nine different answers #205"
+},
+{
+"id": "QQ259",
+"style": "noir",
+"cta": "B",
+"firm": "MAVEN SECURITIES",
+"title": "Settling up #259"
+},
+{
+"id": "QQ304",
+"style": "noir",
+"cta": "A",
+"firm": "ACCENTURE",
+"title": "Seven cases #304"
+},
+{
+"id": "QQ305",
+"style": "noir",
+"cta": "B",
+"firm": "IMC TRADING",
+"title": "First to fifteen #305"
+},
+{
+"id": "QQ340",
+"style": "noir",
+"cta": "A",
+"firm": "AQR",
+"title": "The hidden card #340"
+},
+{
+"id": "QQ353",
+"style": "noir",
+"cta": "B",
+"firm": "MILLENNIUM",
+"title": "One light switch #353"
+},
+{
+"id": "QQ383",
+"style": "noir",
+"cta": "A",
+"firm": "BLOOMBERG",
+"title": "Flip one coin #383"
+},
+{
+"id": "QQ417",
+"style": "noir",
+"cta": "B",
+"firm": "KEARNEY",
+"title": "Two padlocks #417"
+},
+{
+"id": "QQ14",
+"style": "noir",
+"cta": "B",
+"firm": "NOMURA",
+"title": "Gloves in the dark #14"
+},
+{
+"id": "QQ65",
+"style": "normal",
+"cta": "A",
+"firm": "TWO SIGMA",
+"title": "Parking by the cliff #65"
+},
+{
+"id": "QQ129",
+"style": "normal",
+"cta": "A",
+"firm": "GOOGLE",
+"title": "Rising water #129"
+},
+{
+"id": "QQ4",
+"style": "normal",
+"cta": "A",
+"firm": "HSBC",
+"title": "Broken lift #4"
+},
+{
+"id": "QQ215",
+"style": "normal",
+"cta": "A",
+"firm": "MORGAN STANLEY",
+"title": "Anchor overboard #215"
+},
+{
+"id": "QQ197",
+"style": "normal",
+"cta": "A",
+"firm": "CITADEL",
+"title": "Endless train #197"
+},
+{
+"id": "QQ131",
+"style": "normal",
+"cta": "B",
+"firm": "BCG",
+"title": "Overloaded boat #131"
+},
+{
+"id": "QQ209",
+"style": "normal",
+"cta": "B",
+"firm": "QRT",
+"title": "Tent on fire #209"
+},
+{
+"id": "QQ234",
+"style": "normal",
+"cta": "B",
+"firm": "OPTIVER",
+"title": "Runaway car #234"
+},
+{
+"id": "QQ239",
+"style": "normal",
+"cta": "B",
+"firm": "FLOW TRADERS",
+"title": "Tide coming in #239"
+},
+{
+"id": "QQ386",
+"style": "normal",
+"cta": "B",
+"firm": "GOOGLE",
+"title": "Lost robots #386"
+},
+{
+"id": "QQ210",
+"style": "normal",
+"cta": "B",
+"firm": "AMAZON",
+"title": "Cracked planks #210"
+},
+{
+"id": "QQ124",
+"style": "normal",
+"cta": "B",
+"firm": "SIG",
+"title": "Panic on the river bank #124"
+},
+{
+"id": "QQ246",
+"style": "normal",
+"cta": "B",
+"firm": "JUMP TRADING",
+"title": "Barrel race #246"
+},
+{
+"id": "QQ28",
+"style": "paper",
+"cta": "A",
+"firm": "DEUTSCHE BANK",
+"title": "Melting lake #28"
+},
+{
+"id": "QQ54",
+"style": "paper",
+"cta": "B",
+"firm": "GOOGLE",
+"title": "Twelve lights in a ring #54"
+},
+{
+"id": "QQ55",
+"style": "paper",
+"cta": "A",
+"firm": "JANE STREET",
+"title": "Lost in the fog #55"
+},
+{
+"id": "QQ61",
+"style": "paper",
+"cta": "B",
+"firm": "QRT",
+"title": "Ghost behind a door #61"
+},
+{
+"id": "QQ63",
+"style": "paper",
+"cta": "A",
+"firm": "POINT72",
+"title": "Red and green lights #63"
+},
+{
+"id": "QQ133",
+"style": "paper",
+"cta": "B",
+"firm": "VIRTU FINANCIAL",
+"title": "There and back #133"
+},
+{
+"id": "QQ161",
+"style": "paper",
+"cta": "A",
+"firm": "MAN GROUP",
+"title": "Nine trees, ten rows #161"
+},
+{
+"id": "QQ256",
+"style": "paper",
+"cta": "B",
+"firm": "DRW",
+"title": "Eight campfires #256"
+},
+{
+"id": "QQ268",
+"style": "paper",
+"cta": "A",
+"firm": "CITADEL",
+"title": "Square neighbours #268"
+},
+{
+"id": "QQ335",
+"style": "paper",
+"cta": "B",
+"firm": "HSBC",
+"title": "Stepping stones #335"
+},
+{
+"id": "QQ357",
+"style": "paper",
+"cta": "A",
+"firm": "OLIVER WYMAN",
+"title": "Crumpled up map #357"
+},
+{
+"id": "QQ372",
+"style": "paper",
+"cta": "B",
+"firm": "STANDARD CHARTERED",
+"title": "Cut out a cube #372"
+},
+{
+"id": "QQ373",
+"style": "paper",
+"cta": "A",
+"firm": "CITI",
+"title": "How many tents? #373"
+},
+{
+"id": "QQ415",
+"style": "paper",
+"cta": "B",
+"firm": "MAKO",
+"title": "Corner to corner #415"
+},
+{
+"id": "QQ436",
+"style": "paper",
+"cta": "A",
+"firm": "UBS",
+"title": "Evenly spaced #436"
+},
+{
+"id": "QQ235",
+"style": "paper",
+"cta": "B",
+"firm": "JPMORGAN CHASE",
+"title": "Running out of air #235"
+},
+{
+"id": "QQ126",
+"style": "paper",
+"cta": "B",
+"firm": "IMC TRADING",
+"title": "Three robots #126"
+},
+{
+"id": "QQ3",
+"style": "poster",
+"cta": "B",
+"firm": "GOLDMAN SACHS",
+"title": "Triangles on the floor #3"
+},
+{
+"id": "QQ31",
+"style": "poster",
+"cta": "A",
+"firm": "MCKINSEY COMPANY",
+"title": "Tile in the middle #31"
+},
+{
+"id": "QQ76",
+"style": "poster",
+"cta": "B",
+"firm": "HSBC",
+"title": "Mopping the floor #76"
+},
+{
+"id": "QQ165",
+"style": "poster",
+"cta": "A",
+"firm": "KPMG",
+"title": "Six square tiles #165"
+},
+{
+"id": "QQ191",
+"style": "poster",
+"cta": "B",
+"firm": "BARCLAYS",
+"title": "Coaches in a car park #191"
+},
+{
+"id": "QQ233",
+"style": "poster",
+"cta": "A",
+"firm": "UBS",
+"title": "Squares on dots #233"
+},
+{
+"id": "QQ247",
+"style": "poster",
+"cta": "B",
+"firm": "FLOW TRADERS",
+"title": "Changing trains #247"
+},
+{
+"id": "QQ258",
+"style": "poster",
+"cta": "A",
+"firm": "CITI",
+"title": "How many platforms? #258"
+},
+{
+"id": "QQ303",
+"style": "poster",
+"cta": "B",
+"firm": "BAIN COMPANY",
+"title": "Painting over it #303"
+},
+{
+"id": "QQ377",
+"style": "poster",
+"cta": "A",
+"firm": "DEUTSCHE BANK",
+"title": "Stuck in the siding #377"
+},
+{
+"id": "QQ431",
+"style": "poster",
+"cta": "B",
+"firm": "JANE STREET",
+"title": "Only two colours #431"
+},
+{
+"id": "QQ446",
+"style": "poster",
+"cta": "A",
+"firm": "BLACKROCK",
+"title": "Spotlights #446"
+},
+{
+"id": "QQ450",
+"style": "poster",
+"cta": "B",
+"firm": "TWO SIGMA",
+"title": "Knights on a chessboard #450"
+},
+{
+"id": "QQ456",
+"style": "poster",
+"cta": "A",
+"firm": "WORLDQUANT",
+"title": "Rectangles in a window #456"
+},
+{
+"id": "QQ494",
+"style": "poster",
+"cta": "B",
+"firm": "POINT72",
+"title": "Painted cube #494"
+},
+{
+"id": "QQ221",
+"style": "poster",
+"cta": "B",
+"firm": "JPMORGAN CHASE",
+"title": "Nobody can move #221"
+},
+{
+"id": "QQ232",
+"style": "poster",
+"cta": "A",
+"firm": "MACQUARIE",
+"title": "Making a football #232"
+},
+{
+"id": "QQ10",
+"style": "poster",
+"cta": "B",
+"firm": "OPTIVER",
+"title": "Fifteen and fourteen #10"
+},
+{
+"id": "QQ60",
+"style": "vase",
+"cta": "A",
+"firm": "STANDARD CHARTERED",
+"title": "Wrong name cards #60"
+},
+{
+"id": "QQ62",
+"style": "vase",
+"cta": "B",
+"firm": "FLOW TRADERS",
+"title": "Everybody fights everybody #62"
+},
+{
+"id": "QQ113",
+"style": "vase",
+"cta": "A",
+"firm": "DRW",
+"title": "Heaviest and lightest #113"
+},
+{
+"id": "QQ114",
+"style": "vase",
+"cta": "B",
+"firm": "WINTON",
+"title": "Second fastest #114"
+},
+{
+"id": "QQ211",
+"style": "vase",
+"cta": "A",
+"firm": "PWC",
+"title": "Nobody runs off #211"
+},
+{
+"id": "QQ298",
+"style": "vase",
+"cta": "B",
+"firm": "MAN GROUP",
+"title": "Beat the one behind you #298"
+},
+{
+"id": "QQ379",
+"style": "vase",
+"cta": "A",
+"firm": "MORGAN STANLEY",
+"title": "Swapping horses #379"
+},
+{
+"id": "QQ384",
+"style": "vase",
+"cta": "B",
+"firm": "BANK OF AMERICA",
+"title": "Three guards #384"
+},
+{
+"id": "QQ401",
+"style": "vase",
+"cta": "A",
+"firm": "DELOITTE",
+"title": "Coins on a spinning table #401"
+},
+{
+"id": "QQ457",
+"style": "vase",
+"cta": "B",
+"firm": "MAVEN SECURITIES",
+"title": "Lion in the arena #457"
+},
+{
+"id": "QQ108",
+"style": "vase",
+"cta": "A",
+"firm": "EY",
+"title": "Friends or strangers #108"
+},
+{
+"id": "QQ437",
+"style": "vase",
+"cta": "B",
+"firm": "GOLDMAN SACHS",
+"title": "Twelve coins #437"
+},
+{
+"id": "QQ36",
+"style": "vase",
+"cta": "A",
+"firm": "ROLAND BERGER",
+"title": "Last stone in the jar #36"
+},
+{
+"id": "QQ320",
+"style": "vase",
+"cta": "B",
+"firm": "KEARNEY",
+"title": "Change for the ferry #320"
+},
+{
+"id": "QQ200",
+"style": "vase",
+"cta": "A",
+"firm": "ACCENTURE",
+"title": "Sixty wedding guests #200"
+},
+{
+"id": "QQ466",
+"style": "vase",
+"cta": "B",
+"firm": "AQR",
+"title": "Eight plates, four spots #466"
+},
+{
+"id": "QQ402",
+"style": "vase",
+"cta": "B",
+"firm": "BARCLAYS",
+"title": "Seven litres #402"
+},
+{
+"id": "QQ2",
+"style": "village",
+"cta": "A",
+"firm": "ACCENTURE",
+"title": "Snow plough routes #2"
+},
+{
+"id": "QQ69",
+"style": "village",
+"cta": "B",
+"firm": "BCG",
+"title": "Flooded roads #69"
+},
+{
+"id": "QQ87",
+"style": "village",
+"cta": "A",
+"firm": "MCKINSEY COMPANY",
+"title": "Posts in a field #87"
+},
+{
+"id": "QQ122",
+"style": "village",
+"cta": "B",
+"firm": "ROLAND BERGER",
+"title": "Clearing the snow #122"
+},
+{
+"id": "QQ155",
+"style": "village",
+"cta": "A",
+"firm": "D. E. SHAW",
+"title": "Every road in the village #155"
+},
+{
+"id": "QQ166",
+"style": "village",
+"cta": "B",
+"firm": "POINT72",
+"title": "Fence round the fires #166"
+},
+{
+"id": "QQ170",
+"style": "village",
+"cta": "B",
+"firm": "GOOGLE",
+"title": "Five parcels #170"
+},
+{
+"id": "QQ174",
+"style": "village",
+"cta": "A",
+"firm": "BANK OF AMERICA",
+"title": "Two salt depots #174"
+},
+{
+"id": "QQ183",
+"style": "village",
+"cta": "B",
+"firm": "HUDSON RIVER TRADING",
+"title": "Where does the loop start? #183"
+},
+{
+"id": "QQ199",
+"style": "village",
+"cta": "B",
+"firm": "DEUTSCHE BANK",
+"title": "Stuck behind a tractor #199"
+},
+{
+"id": "QQ231",
+"style": "village",
+"cta": "A",
+"firm": "MAN GROUP",
+"title": "No triangles #231"
+},
+{
+"id": "QQ241",
+"style": "village",
+"cta": "B",
+"firm": "AKUNA CAPITAL",
+"title": "Six petrol stations #241"
+},
+{
+"id": "QQ302",
+"style": "village",
+"cta": "A",
+"firm": "EY",
+"title": "Three houses, nine pipes #302"
+},
+{
+"id": "QQ313",
+"style": "village",
+"cta": "B",
+"firm": "STANDARD CHARTERED",
+"title": "Radio mast #313"
+},
+{
+"id": "QQ371",
+"style": "village",
+"cta": "A",
+"firm": "SQUAREPOINT CAPITAL",
+"title": "Running on empty #371"
+},
+{
+"id": "QQ438",
+"style": "village",
+"cta": "B",
+"firm": "WINTON",
+"title": "Lost in a triangle #438"
+},
+{
+"id": "QQ449",
+"style": "village",
+"cta": "A",
+"firm": "OLIVER WYMAN",
+"title": "Gritting every street #449"
+},
+{
+"id": "QQ20",
+"style": "village",
+"cta": "B",
+"firm": "QRT",
+"title": "Is your house flooded? #20"
+}
+]
