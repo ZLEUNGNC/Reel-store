@@ -117,7 +117,7 @@ F.QQ495 = lesson({
     if (past('2@1') && !past(3)) k.dim([0, -.3, .9], [1, -.3, .9], '1 m', 'b', { k: on('2@1', .4), z: 54, dy: 62, a: 1 - on(3, .2) });
     // ---- two posts, filled to the shorter one
     if (past('3@Pick') && !past(4)) { const a = 1 - on(4, .2); for (const i of [2, 5]) k.line([i, 0, .2], top(i), 'g', 14, { k: on(i === 2 ? '3@Pick' : '3@2', .35), a }); if (past('3@shorter')) { k.line([2, 4 * U, .2], [6.4, 4 * U, .2], 'r', 7, { k: on('3@shorter', .4), a, dash: [18, 14] }); k.tag('stops at the shorter one', [4.2, 7.3 * U, 0], 'r', { k: on('3@shorter', .3), a, z: 50 }); } }
-    if (past('4@most') && !past(6)) k.tag('most water?', [4, 7.6 * U, 0], 'g', { k: on('4@most', .3), a: 1 - cl((t - s.M.s) / .3), z: 62 + 4 * sin(t * 4) });
+    if (past('4@most') && !past(6)) k.tag('most water?', [3.5, 8.45 * U, 0], 'g', { k: on('4@most', .3), a: 1 - cl((t - s.M.s) / .3), z: 56 + 3 * sin(t * 4) });
     if (!past(6)) return;
     // ---- 36 pairs, or start at the ends
     const a6 = fade(at('6@36') - .1, at('6@Or'), .2); if (a6 > 0) { let n = 0; for (let i = 0; i < 9; i++) for (let j = i + 1; j < 9; j++) { const q_ = cl((t - at('6@36') - n++ * .02) / .2); if (q_ <= 0) continue; const h = Math.min(HS[i], HS[j]) * U; k.line([i, h - (n % 5) * .05, .2], [j, h - (n % 5) * .05, .2], n % 2 ? 'g' : 'b', 3.5, { k: q_, a: a6 * .85, casing: null }); } k.tag('36 pairs', [3.5, 7.4 * U, 0], 'g', { k: on('6@36', .3), a: a6, z: 64 }); }
@@ -130,7 +130,7 @@ F.QQ495 = lesson({
     if (past('8@move') && !past(9 + '@Now')) { const hop = eio((t - X.t9) / .5), x = lerp(0, 1, hop), p = P([x, lerp(HS[0], HS[1], hop) * U, 0]), bob = 8 * sin(t * 7); k.arrow(p[0], p[1] - 190 + bob, p[0], p[1] - 92 + bob, 'g', 14, { k: on('8@move', .3), h: 36 }); k.tag('shorter', [p[0] + 70, p[1] - 215], 'r', { k: on('8@shorter', .3), a: 1 - cl((t - X.t9) / .3), z: 50 }); const a0 = P(top(0)), a1 = P(top(1)); k.arrow(a0[0] + 8, a0[1] - 100, a1[0] + 10, a1[1] + 70, 'g', 8, { k: on('8@one#2', .4), a: 1 - cl((t - X.t9 - .2) / .3), h: 26, dash: [16, 12] }); }
     if (past('9@49') && !past(10)) k.tag('7 × 7 = 49', [4.7, 6.4 * U, .3], 'g', { k: on('9@49', .3), z: 70 });
     // ---- the rest of the way in, the best one kept
-    if (past(10) && t < X.t10b) { if (q) k.tag(`${q.b - q.a} × ${q.h} = ${(q.b - q.a) * q.h}`, [4.4, 6.6 * U, .3], 'w', { z: 60 }); }
+    if (past(10) && t < X.t10b) { if (q) k.tag(`${q.b - q.a} × ${q.h} = ${(q.b - q.a) * q.h}`, [4.4, 7.7 * U, .3], 'w', { z: 60 }); }
     if (past('7@8#2')) { const best = past('9@49') ? '49' : '8'; k.tag('best: ' + best, [3.5, 8.45 * U, 0], 'n', { k: on('7@8#2+.3', .3), z: 58, a: 1 - cl((t - at(12) + .4) / .3) }); }
     // ---- 49 square metres, counted
     if (past('11@49') && !past(12)) { const a = on('11@49', .5); for (let i = 1; i <= 8; i++) k.line([i, 0, .2], [i, 7 * U, .2], 'w', 3.5, { k: a, casing: null }); for (let j = 1; j <= 7; j++) k.line([1, j * U, .2], [8, j * U, .2], 'w', 3.5, { k: a, casing: null }); k.tag('49 m²', [4.5, 3.6 * U, .3], 'g', { k: on('11@square', .3), z: 84 }); }

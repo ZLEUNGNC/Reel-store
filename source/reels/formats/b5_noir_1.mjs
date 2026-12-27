@@ -174,7 +174,7 @@ F.QQ94 = lesson({
     const { t, s, on, past, P } = k, M = s.T, four = t > M.t5 + .1; const hx = i => four ? (i - 1.5) * 1.42 : (i - 1) * 1.8; const top = P([0, HY + .35, 0])[1], bot = P([0, -.29, 0])[1];
     // the order the guests ask in
     const a3 = k.at('3@Guests'), a3e = k.at('3@order'); const cur = [...s.seen].reverse().find(e => t >= e.t - .05 && e.four === (four ? 1 : 0));
-    if (t > a3) for (let i = 0; i < 12; i++) { const at_ = lerp(a3, a3e, i / 11); const x = 92 + i * 81.5; const now = cur && cur.i === i && t < cur.t + 1.6, const e = cur && i <= cur.i ? [...s.seen].reverse().find(v => v.i === i && v.four === cur.four && t >= v.t - .05) : null; k.disc(String(ASK[i]), x, top - 58, now ? 41 : 35, e ? (e.miss ? 'g' : 's') : 'w', { k: cl((t - at_) / .2) }); }
+    if (t > a3) for (let i = 0; i < 12; i++) { const at_ = lerp(a3, a3e, i / 11); const x = 92 + i * 81.5; const now = cur && cur.i === i && t < cur.t + 1.6; const e = cur && i <= cur.i ? [...s.seen].reverse().find(v => v.i === i && v.four === cur.four && t >= v.t - .05) : null; k.disc(String(ASK[i]), x, top - 58, now ? 41 : 35, e ? (e.miss ? 'g' : 's') : 'w', { k: cl((t - at_) / .2) }); }
     k.tag('the back', P([-2.55, .85, 0]), 'w', { k: cl((t - 2.2) / .3), z: 34 });
     if (past('2@3') && t < s.u[2].s) for (let i = 0; i < 3; i++) { const c = P([hx(i), HY, .2]); k.disc(String(i + 1), c[0], c[1] - 66, 34, 'g', { k: cl((t - k.at('2@3') - i * .15) / .2) }); }
     if (past('2@longest') && t < s.u[2].s - .1) k.tag('oldest goes out', [540, top - 130], 'g', { k: on('2@longest', .2), z: 46 });

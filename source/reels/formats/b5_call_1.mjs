@@ -17,7 +17,7 @@ const app = (k, L) => { const { g, s, t, S } = k; g.save(); g.fillStyle = '#0d12
 const slide = (k, L, c, bg) => { const { g, s, t } = k, q = eio((t - .95) / .9), a = 1 - cl((t - 1.75) / .35); if (a <= 0) return; const x = lerp(0, L.x, q), y = lerp(0, L.y, q), w = lerp(1080, L.w, q), h = lerp(1920, L.h, q); g.save(); g.globalAlpha *= a; g.fillStyle = bg; g.beginPath(); g.roundRect(x, y, w, h, 26 * q); g.fill(); const bw = Math.min(w * .8, h * .8), bh = bw * .52; board(g, s, x + w / 2 - bw / 2, y + h * .43 - bh / 2, bw, bh, c, { font: 'InterX', fz: .085, lw: .92, lh: .46, ly: .34, ty: .8 }); g.restore(); };
 // everything in the shared picture is measured in pixels from the middle of that window, y down
 const U = v => v / PU;
-const stage = (s, wall) => { people(s); s.add(Q(12, 14, wall, 0, 0, -2.5)); view(s, [[{ t: 0 }, [0, 0, DZ], [0, 0, 0], 34, 0]], 0); };
+const stage = (s, wall) => { people(s); s.add(Q(12, 14, wall + '!', 0, 0, -2.5)); view(s, [[{ t: 0 }, [0, 0, DZ], [0, 0, 0], 34, 0]], 0); };
 // where the window is now. ky stretches heights while the window is still tall
 const geo = (s, t) => { const L = layout(s, t, 968), c = wp(L.cx, L.cy), ky = 1 + .5 * cl((L.h - 658) / 496); return { L, c, ky, X: v => c[0] + U(v), Y: v => c[1] - U(v), W: (x, y) => [L.cx + x, L.cy + y] }; };
 const frame = (s, t) => { const G_ = geo(s, t); pose(s, t, G_.L); if (bigK(s, t)) s.TL[1][1].scale.x *= .86; return G_; };
@@ -48,7 +48,7 @@ F.QQ66 = lesson({
     s.row = (G_, i) => (-222 + i * 102 + 12) * G_.ky; s.sfx.push({ n: 'engine', t: w(6, 'finishes'), g: .25 }, { n: 'wrong', t: w(7, 'clashes'), g: .35 }, { n: 'engine', t: w(12, '£47') - .4, g: .25 });
     return t => {
       const Z = frame(s, t), ry = 282 * Z.ky;
-      bars.forEach((o, i) => { const [a, b] = JOB[i], y = s.row(Z, i), g = i === 0 ? 1 : eo((t - 2.0 - i * .1) / .4); fit(o, Z, tx(a), y - 25, tx(a) + (tx(b) - tx(a)) * Math.max(.05, t < 2 ? 1 : lerp(.05, 1, eo((t - w(2, 'bar') - i * .12) / .5))), y + 25); o.rotation.x = .22; let op = 1; if (i === 2 && t > w(10, 'help') && t < w(12)) op = .45; if (i === 4 && t > w(11, 'beat') && t < w(12)) op = .45; if (t > w(12, '£47') && i !== 1 && i !== 3) op = .35; o.op = op; });
+      bars.forEach((o, i) => { const [a, b] = JOB[i], y = s.row(Z, i), fit(o, Z, tx(a), y - 25, tx(b), y + 25); o.rotation.x = .22; let op = 1; if (i === 2 && t > w(10, 'help') && t < w(12)) op = .45; if (i === 4 && t > w(11, 'beat') && t < w(12)) op = .45; if (t > w(12, '£47') && i !== 1 && i !== 3) op = .35; o.op = op; });
       fit(road, Z, -382, ry, 382, ry + 38); dashes.forEach((o, i) => fit(o, Z, -375 + i * 66, ry + 17, -345 + i * 66, ry + 22, .02));
       v.position.set(Z.X(tx(s.van(t)) + 4), Z.Y(ry + 14), .3); v.rotation.y = -.12; v.scale.setScalar(1.05);
       can.visible = t >= joking(s); if (can.visible) { front(can, Z.L, .76, .78 - .02 * sin(t * 2.4), 1.25 * back(cl((t - joking(s) - .05) / .35))); can.rotation.set(.08, -.25, -.08); }
@@ -99,7 +99,7 @@ F.QQ118 = lesson({
     // [when, order from the top, 0 = all side by side / 1 = one after another]
     const Kf = [[0, 'ABCD', 0], [w(3, 'What') , 'CADB', 0], [w(3, 'do'), 'BDAC', 0], [w(4) - .1, 'ABCD', 0], [w(5, 'quickest'), 'DBAC', 1], [w(7, 'most'), 'CADB', 1], [w(8, 'take') - .2, 'ABCD', 0], [w(10, 'D') - .2, 'DCAB', 1], [w(11, 'swap'), 'CDAB', 1], [w(11, '2') + .15, 'DACB', 1], [w(11, 'next') + .2, 'DCBA', 1], [w(11, 'worse') + .25, 'DCAB', 1]];
     s.kf = t => { let i = 0; while (i + 1 < Kf.length && t >= Kf[i + 1][0]) i++; const a = Kf[Math.max(0, i - 1)], b = Kf[i], e = i ? eio((t - b[0]) / .42) : 1; return { a, b, e }; };
-    s.st = (G_, t) => { const { a, b, e } = s.kf(t), A = costs(a[1]), B_ = costs(b[1]); return [...CK].map(q => { const y = lerp(a[1].indexOf(q), b[1].indexOf(q), e), at_ = lerp(A[q].at * a[2], B_[q].at * b[2], e); return { y: (-185 + y * 133 + 4) * G_.ky, at: at_ }; }); };
+    s.st = (G_, t) => { const { a, b, e } = s.kf(t), A = costs(a[1]), B_ = costs(b[1]); return [...CK].map(q => { const y = lerp(a[1].indexOf(q), b[1].indexOf(q), e), at_ = lerp(A[q].at * a[2], B_[q].at * b[2], e); return { y: (-164 + y * 132 + 4) * G_.ky, at: at_ }; }); };
     s.sfx.push({ n: 'coin', t: w(2, 'money'), g: .4 }, { n: 'slide', t: w(5, 'quickest'), g: .4 }, { n: 'slide', t: w(7, 'most'), g: .35 }, { n: 'slide', t: w(10, 'D') - .2, g: .4 }, ...['swap', '2', 'next'].map((q, i) => ({ n: 'swoop', t: w(11, q) + i * .1, g: .3 })));
     return t => {
       const Z = frame(s, t), st = s.st(Z, t), J = joking(s);
@@ -134,9 +134,9 @@ F.QQ118 = lesson({
   },
 });
 // ------------------------------------------------------------------ 134 · overbooked. Ten passengers, each a column as tall as the money they ask for, sorted cheapest first
-const OTH = [40, 70, 90, 120, 150, 180, 220, 260, 300], LOW = [30, 45, 55, 70, 80, 180, 220, 260, 300], SCR = [6, 1, 4, 8, 3, 0, 9, 5, 2, 7], VY = 1.12, CW = 72, BASE = 215, colX = slot => -324 + slot * CW;
+const OTH = [40, 70, 90, 120, 150, 180, 220, 260, 300], LOW = [30, 45, 55, 70, 80, 180, 220, 260, 300], SCR = [6, 1, 4, 8, 3, 0, 9, 5, 2, 7], VY = 1.25, CW = 72, BASE = 215, colX = slot => -324 + slot * CW;
 const head = (skin, hair, shirt) => G(C(.1, .15, .2, shirt, 0, -.34, 0, 10), S(.12, skin, 0, -.02, 0, 1), S(.125, hair, 0, .03, -.02, 1).sc(1, .75, 1));
-const plane = () => { const o = G(C(.3, .3, 2.5, '#eef2fa', 0, -1.25, 0, 20).rz(-PI / 2), S(.3, '#eef2fa', 1.25, 0, 0, 2).sc(1.5, 1, 1), poly([[-1.25, .3], [-1.75, .2], [-1.95, .02], [-1.25, -.3]], .2, '#eef2fa', 0, 0, -.1), poly([[-1.2, .2], [-1.75, .85], [-1.95, .85], [-1.7, .15]], .08, '#e8605a', 0, 0, -.04), poly([[.25, -.1], [-.55, -.75], [-.85, -.75], [-.4, -.1]], .08, '#9fb2d8', 0, 0, .3), B(2.6, .05, .02, '#e8605a', 0, -.14, .31), poly([[1.3, .2], [1.55, .12], [1.62, .0], [1.3, .02]], .05, '#38507a', 0, 0, .26)); o.add(...N(10, i => D(.075, '#38507a', -1.02 + i * .22, .07, .31, 16))); return o; };
+const plane = () => { const o = G(C(.3, .3, 2.5, '#eef2fa', 0, 0, 0, 20).rz(-PI / 2).at(-1.25, 0, 0), S(.3, '#eef2fa', 1.25, 0, 0, 2).sc(1.5, 1, 1), poly([[-1.25, .3], [-1.75, .2], [-1.95, .02], [-1.25, -.3]], .2, '#eef2fa', 0, 0, -.1), poly([[-1.2, .2], [-1.75, .85], [-1.95, .85], [-1.7, .15]], .08, '#e8605a', 0, 0, -.04), poly([[.25, -.1], [-.55, -.75], [-.85, -.75], [-.4, -.1]], .08, '#9fb2d8', 0, 0, .3), B(2.6, .05, .02, '#e8605a', 0, -.14, .31), poly([[1.3, .2], [1.55, .12], [1.62, .0], [1.3, .02]], .05, '#38507a', 0, 0, .26)); o.add(...N(10, i => D(.075, '#38507a', -1.02 + i * .22, .07, .31, 16))); return o; };
 const meal = () => G(G(poly([[-.42, -.3], [.42, -.3], [.42, .34]], .2, '#f2d9a0', 0, 0, -.1), poly([[-.3, -.24], [.36, -.24], [.36, .22]], .04, '#5cb870', 0, 0, .11), poly([[-.12, -.2], [.32, -.2], [.32, .1]], .04, '#e8605a', 0, 0, .14)).at(-.62, 0, 0), G(C(.17, .17, .62, '#ff8a2a', 0, -.34, 0, 16), C(.075, .15, .16, '#ffb060', 0, .28, 0, 14), C(.08, .08, .07, '#ffffff', 0, .44, 0, 12), B(.3, .22, .02, '#ffffff', 0, -.2, .17)).at(.06, .04, 0), G(R(.5, .66, .16, '#2a6ae8', 0, -.33, 0, .09), texq(.44, .3, (g, w, h) => word(g, 'CRISPS', w / 2, h / 2, h * .42, '#ffe066'), 0, 0, .1, 0, { cut: true, res: 500, glow: 1 })).at(.72, 0, 0));
 F.QQ134 = lesson({
   skin: SK.call, n: 14, ask: 4, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'office', look: LOOK, music: 'spy*.5', cy: [960, 960, 960], y0: 968,
@@ -168,7 +168,7 @@ F.QQ134 = lesson({
     const me = S_.slot[9], mx = colX(me);
     if (t > 2.3) {
       if (past('2@5') && t < w(3)) k.tag('5 must give up seats', W(0, 120 * ky), 'r', { z: 52, k: on('2@5', .3), a: 1 - cl((t - w(3) + .2) / .2) });
-      for (let i = 0; i < 10; i++) if (t > w(3, 'how')) k.tag(String(Math.round(S_.val[i] / 5) * 5), W(colX(S_.slot[i]), Y(S_.val[i] * raise) - 24), i === 9 ? 'b' : 'w', { z: 30, k: cl((t - w(3, 'how') - SCR[i] * .06) / .25) });
+      for (let i = 0; i < 10; i++) if (t > w(3, 'how')) k.tag(String(Math.round(S_.val[i] / 5) * 5), W(colX(S_.slot[i]), Y(S_.val[i] * raise) - 24), i === 9 ? 'b' : 'w', { z: 33, k: cl((t - w(3, 'how') - SCR[i] * .06) / .25) });
       k.tag('you', W(mx, base + 100), 'b', { z: 38, k: cl((t - 2.4) / .3) });
     }
     const line = (v, c, a, x0 = -362, x1 = colX(4) + 34, wd = 8, dash) => { if (a <= 0) return; const [p, y] = W(x0, Y(v)), [q] = W(x1, 0); k.seg(p, y, q, y, c, wd, { a, dash }); };
@@ -181,7 +181,7 @@ F.QQ134 = lesson({
     if (t > w(8, 'decides') - .4 && t < w(9)) k.tag(me < 4.5 ? 'you: picked' : 'you: not picked', W(120, Y(300) - 50), me < 4.5 ? 'n' : 'r', { z: 46, k: on('8@picked', .3) });
     const gap = (v0, v1, str, a, side) => { if (a <= 0) return; const [x0, y0] = W(mx - 31, Y(v1)), [x1, y1] = W(mx + 31, Y(v0)); box2(k, x0, y0, x1, y1, 'r', 6, a, 'rgba(255,70,80,.45)'); k.tag(str, W(Math.min(245, Math.max(-245, mx + side)), Y(v1) - 92), 'r', { z: 44, k: a }); };
     if (t > w(9, 'miss') && t < w(10)) gap(100, 150, 'missed out!', on('9@miss', .3), 0);
-    if (t > w(10, 'stuck') && t < w(11)) gap(80, 100, 'stuck with £80', on('10@stuck', .3), 90);
+    if (t > w(10, 'stuck') && t < w(11)) gap(80, 100, 'stuck with £80', on('10@stuck', .3), 140);
     if (t > w(11, 'truth') - .1 && t < w(12)) { k.tick(...W(mx, Y(100) - 90), 34, 'n', on('11@truth', .35)); }
     slide(k, L, '#ffffff', '#1d4f8f');
   },
@@ -208,7 +208,7 @@ F.QQ136 = lesson({
       const Z = frame(s, t), ky = Z.ky, fl = FL * ky, u = 19.5 * ky, P_ = s.pile(t), big = 1 - eio((t - w(6) + .35) / .5);
       // the three things, big at first, then small at the sides
       const put = (o, x0, y0, sc0, x1, y1, sc1, q = 1) => { o.position.set(Z.X(lerp(x1, x0, big)), Z.Y(lerp(y1, y0, big) * ky), 0); o.scale.setScalar(Math.max(.001, lerp(sc1, sc0, big) * q)); o.visible = q > 0; };
-      put(rad, 0, -170, 2.2, -292, 150, .7); rad.rotation.z = .03 * sin(t * 40) * span(t, w(2, 'broken'), w(2, 'broken') + .5, .1); put(rent, -185, 85, 1.75, -292, -40, .72, back(cl((t - w(2, 'rent') + .1) / .35))); put(buy, 185, 85, 1.75, 318, 45, .7, back(cl((t - w(2, 'buy') + .1) / .35)));
+      put(rad, 0, -50, 1.55, -292, 150, .7); rad.rotation.z = .03 * sin(t * 40) * span(t, w(2, 'broken'), w(2, 'broken') + .5, .1); put(rent, -185, 145, 1.4, -292, -40, .72, back(cl((t - w(2, 'rent') + .1) / .35))); put(buy, 185, 145, 1.4, 318, 45, .7, back(cl((t - w(2, 'buy') + .1) / .35)));
       flakes.forEach(o => { const [x, p, v] = o.k; o.position.set(Z.X(x + 14 * sin(t + p * 9)), Z.Y((((p + t * .07 * v) % 1) - .5) * Z.L.h), -.9); });
       fit(floor, Z, -382, fl, 382, fl + 16); const mk = 1 - big;
       notes.forEach((o, i) => { const q = cl(P_.r - i); fit(o, Z, XY - 74, fl - (i + 1) * u + 3 - (1 - q) * 30, XY + 74, fl - i * u - (1 - q) * 30); if (q <= 0 || mk < .5) o.visible = false; o.rotation.x = .2; });
@@ -222,10 +222,10 @@ F.QQ136 = lesson({
     const { g, t, s, past, at, on } = k, G_ = geo(s, t), { L, W, ky } = G_; app(k, L); const w = (n, q, o = 0) => s.wt(n, q) + o, P_ = s.pile(t), fl = FL * ky, u = 19.5 * ky, dy = -262 * ky;
     const big = 1 - eio((t - w(6) + .35) / .5);
     if (t > 2.2) {
-      if (t < w(6)) { const a = 1 - cl((t - w(6) + .4) / .2); if (past('2@broken')) k.tag('broken', W(0, -62 * ky), 'r', { z: 48, k: on('2@broken', .3), a }); if (past('2@rent')) k.tag('rent: £10 a day', W(-185, 222 * ky), 'b', { z: 46, k: on('2@£10', .3), a }); if (past('2@buy')) k.tag('buy: £100', W(185, 222 * ky), 'g', { z: 46, k: on('2@£100', .3), a }); }
+      if (t < w(6)) { const a = 1 - cl((t - w(6) + .4) / .2); if (past('2@broken')) k.tag('broken', W(0, -40 * ky), 'r', { z: 48, k: on('2@broken', .3), a }); if (past('2@rent')) k.tag('rent: £10 a day', W(-185, 258 * ky), 'b', { z: 46, k: on('2@£10', .3), a }); if (past('2@buy')) k.tag('buy: £100', W(185, 258 * ky), 'g', { z: 46, k: on('2@£100', .3), a }); }
       // days, and the one it gets fixed on
       if (past('3@nobody')) { for (let i = 0; i < 10; i++) { const [x, y] = W(-324 + i * 72, dy); g.save(); g.globalAlpha *= cl((t - w(3, 'nobody') - i * .07 - .1) / .2); word(g, String(i + 1), x, y + 2, 36, '#16223c'); g.restore(); } if (t < w(6)) { const d = [6, 2, 8, 4, 9, 1, 7][Math.floor(Math.max(0, t - w(3, 'how')) * 3) % 7]; const [x, y] = W(-324 + d * 72, dy); box2(k, x - 36, y - 36, x + 36, y + 36, 'g', 8, on('3@how', .2)); k.tag('fixed on day ?', W(0, dy + 76), 'g', { z: 44, k: on('3@long', .3) }); } }
-      const fix = (d, str, q) => { const [x, y] = W(-324 + (d - 1) * 72, dy); box2(k, x - 36, y - 36, x + 36, y + 36, 'n', 9, q); k.tag(str, [Math.max(L.cx - 250, Math.min(L.cx + 230, x)), y + 70], 'n', { z: 40, k: q }); };
+      const fix = (d, str, q) => { const [x, y] = W(-324 + (d - 1) * 72, dy); box2(k, x - 36, y - 36, x + 36, y + 36, 'n', 9, q); k.tag(str, [Math.max(L.cx - 250, Math.min(L.cx + 150, x)), y + 70], 'n', { z: 40, k: q }); };
       if (t > w(6, 'fixed') && t < w(7)) fix(2, 'fixed tomorrow', on('6@fixed', .3));
       if (t > w(9, 'fixed') - .3 && t < w(10)) fix(5, 'fixed: day 5', on('9@fixed', .3));
       if (t > w(10, 'fixed') + .4 && t < w(13)) fix(10, 'fixed just after you buy', cl((t - w(10, 'fixed') - .4) / .3));
@@ -238,7 +238,7 @@ F.QQ136 = lesson({
     if (t > w(7, 'forever') - .2 && t < w(8)) { k.arrow(...W(XY - 112, fl - 40), ...W(XY - 112, dy + 110), 'r', 12, { k: on('7@forever', .5) }); k.tag('forever?', W(XB, fl - 12 * u), 'r', { z: 48, k: on('7@forever', .3) }); }
     if (t > w(9, 'lowest') && t < w(10)) k.tag('same: best price', W(45, fl - 9 * u), 'n', { z: 46, k: on('9@lowest', .3) });
     if (t > w(10, '90') && t < w(13)) { k.tag('£90 rent', W(XY - 185, fl - 4.5 * u), 'b', { z: 40, k: on('10@90', .3) }); if (past('10@then')) k.tag('£100 buy', W(XY - 185, fl - 14 * u), 'g', { z: 40, k: on('10@then', .3) }); }
-    if (past('12@1.9') && t < w(14) - .1) k.tag('1.9× at most', W(205, fl - 14 * u), 'g', { z: 54, k: on('12@1.9', .3) });
+    if (past('12@1.9') && t < w(14) - .1) k.tag('1.9× at most', W(205, fl - 16 * u), 'g', { z: 54, k: on('12@1.9', .3) });
     slide(k, L, '#ffffff', '#c9521b');
   },
 });
