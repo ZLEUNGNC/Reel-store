@@ -196,7 +196,7 @@ F.QQ48 = lesson({
     s.count = t => { let n = 0; while (n < 31 && tb[n + 1] <= t) n++; return n; }; s.dots = t => { let n = 0; while (n < 31 && td[n + 1] <= t) n++; return n; };
     s.sfx.push(...tb.slice(1).map((t, i) => ({ n: 'click', t, g: i < 6 ? .5 : .22 })), { n: 'thud', t: X.p[1], g: .4 }, { n: 'pop', t: X.dot, g: .5 }, { n: 'whoosh', t: X.ring, g: .3 }, { n: 'ding', t: b9, g: .4 }, { n: 'slideup', t: X.big + .4, g: .3 }, { n: 'ding', t: X.n314, g: .4 });
     const sg = G(PL('JANE STREET', 'Bumps and pi #48'), ...[-1.35, 1.35].map(x => box(.3, .3, .3, '#2a6fd8', x, -1.19, 0, .016)), box(4.4, .1, .6, '#12479a', 0, -1.3, 0));
-    const near = { at: [-.1, .8, 0], az: -9, el: 12, h: 14, fov: 24 }, wide = { at: [0, 2.35, 0], az: 9, el: 7, h: 14.1, fov: 18 };
+    const near = { at: [-.1, .8, 0], az: -9, el: 12, h: 14, fov: 24 }, wide = { at: [0, 2.72, 0], az: 9, el: 7, h: 14.1, fov: 18 };
     orbit(s, [front(s, sg, [0, 1.4, 0], 4, 6), [{ t: 1.05 }, near, 1.6], ['3', { ...near, az: 6, h: 13.6 }, 3], ['6+-.7', wide, 1.3], ['8', { ...wide, az: 3, h: 13.8 }, 1.4], ['12', { ...wide, az: -7 }, 1.5], [{ t: s.u[s.u.length - 2].s - .5 }, { at: [-2.35, .4, .2], az: 16, el: 8, h: 6.6, fov: 24 }, .9]], .2);
     s.labA = t => 1 - cl((t - s.u[s.u.length - 2].s + .5) / .3);
     return t => { const end = s.u[s.u.length - 2].s - .5, T_ = Sim(t), [q1, q2] = at48(T_); let xl = WX + q1 * U_, xh = WX + q2 * U_ + WL; if (t >= end) { xl = -2.35; xh = 2.6; } if (t >= X.away && t < end) { const d = 2.3 * cl((t - X.away) / (s.u[10].e - X.away)); xh = -.45 + d; xl = -2.5 + d * .478; } light.position.set(xl + WL / 2, 0, .2); heavy.position.set(Math.min(xh + WH_ / 2, 3.1), 0, 0);
@@ -221,7 +221,7 @@ F.QQ48 = lesson({
     // the two speeds, and the dot they make
     if (t < l8) { if (t >= X.ax) k.tag('heavy speed →', [RD + .35, CY, .1], 'b', { z: 44, k: fade(X.ax), al: 'right', dx: 60, dy: 52 }); if (t >= X.ay) k.tag('light speed ↑', [0, CY + RD - .2, .1], 'g', { z: 44, k: fade(X.ay), al: 'left', dx: 20 }); }
     if (t >= X.ax && t < l8) { const q = eio((t - X.ax - .2) / .8); k.line([0, CY, .1], [-RD * q, CY, .1], 'b', 14); }
-    if (t >= X.ay && t < X.ringE) k.disc('0', ...P([0, CY, .15]), 28, 'g', { k: fade(X.ay + .2) });
+    if (t >= X.ay && t < X.ringE) k.disc('', P([0, CY, .15])[0], P([0, CY, .15])[1], 17, 'g', { k: fade(X.ay + .2) });
     if (t >= X.dot && t < X.ring) { k.tag('start', dotAt(PI), 'w', { z: 48, k: fade(X.dot + .2), dx: -20, dy: -66 }); }
     if (t >= X.ax && t < l8) { const h = P([WX + 2.5 * U_ + WL, .62, .65]); k.arrow(h[0] - 6, h[1], h[0] - 120, h[1], 'b', 16, { k: fade(X.ax), h: 40 }); if (t >= X.ay) k.tag('still', [-2.3, 1.05, .3], 'g', { z: 46, k: fade(X.ay) }); }
     // the circle draws itself round

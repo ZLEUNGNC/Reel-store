@@ -155,7 +155,7 @@ const GAME = (() => { const ARM = .55, OUT = .27, lines = [], ends = [], moves =
 const SPACES = (() => { const C = clearMap(GAME.lines), lab_ = new Uint8Array(GNX * GNY), out = []; let n = 0; for (let s0 = 0; s0 < GNX * GNY; s0++) { if (lab_[s0] || C[s0] < .06) continue; n++; const Q = [s0]; lab_[s0] = n; let size = 0, best = s0; while (Q.length) { const u = Q.pop(); size++; if (C[u] > C[best]) best = u; const x = u % GNX; for (const v of [x ? u - 1 : -1, x < GNX - 1 ? u + 1 : -1, u - GNX, u + GNX]) if (v >= 0 && v < GNX * GNY && !lab_[v] && C[v] >= .06) { lab_[v] = n; Q.push(v); } } if (size > 20) out.push([GX0 + (best % GNX) * GD, GY0 + ((best / GNX) | 0) * GD]); } return out.sort((a, b) => a[0] - b[0]); })();
 const W3 = (p, y = .15) => [p[0] + .28, y, -(p[1] - .05)];
 // ---- 332: the spaces after 0..8 moves. A space keeps its number when it is cut; the new piece takes the number of the move
-const SOFT = ['#4f7f9c', '#e58f8a', '#efb566', '#d9cf6a', '#c49ae0', '#7fc4d6', '#f0a0c8', '#a9a4ee'];
+const SOFT = ['#3d6c85', '#e58f8a', '#efb566', '#d9cf6a', '#c49ae0', '#7fc4d6', '#f0a0c8', '#a9a4ee'];
 const HOME = { two: [GAME.moves[2].i, GAME.moves[2].j], pair: 0, end: 0, alone: 0 };
 let R332; const spaces332 = () => { if (R332) return R332; const out = []; let prev = null;
   for (let k = 0; k <= 8; k++) { const C = clearMap(GAME.lines.slice(0, 8 + 3 * k)), L = new Int16Array(GNX * GNY), comps = [];
@@ -165,7 +165,7 @@ let R332; const spaces332 = () => { if (R332) return R332; const out = []; let p
     for (const c of big) for (const u of c.cells.slice()) for (const v of [u - 1, u + 1, u - GNX, u + GNX]) if (v >= 0 && v < GNX * GNY && !L[v] && C[v] >= .015) { L[v] = c.id; c.cells.push(v); }
     for (const c of big) c.old = prev ? prev.L[c.cells.find(u => prev.L[u]) ?? 0] : 0;
     if (!prev) big.forEach(c => c.n = 1); else for (const p of prev.big) { const kids = big.filter(c => c.old === p.id).sort((a, b) => (b.cells.includes(0) - a.cells.includes(0)) || b.cells.length - a.cells.length); kids.forEach((c, i) => c.n = i ? k : p.n); }
-    for (const c of big) { let best = c.cells[0]; const score = u => Math.min(C[u], .42) - .02 * Math.hypot(GX0 + (u % GNX) * GD, GY0 + ((u / GNX) | 0) * GD); for (const u of c.cells) if (score(u) > score(best)) best = u; c.at = [GX0 + (best % GNX) * GD, GY0 + ((best / GNX) | 0) * GD];
+    for (const c of big) { let best = c.cells[0]; const score = u => c.n === 1 ? Math.min(C[u], .35) - .5 * Math.hypot(GX0 + (u % GNX) * GD - 1.9, GY0 + ((u / GNX) | 0) * GD - 1.45) : Math.min(C[u], .42) - .02 * Math.hypot(GX0 + (u % GNX) * GD, GY0 + ((u / GNX) | 0) * GD); for (const u of c.cells) if (score(u) > score(best)) best = u; c.at = [GX0 + (best % GNX) * GD, GY0 + ((best / GNX) | 0) * GD];
       const S_ = [...c.cells].sort((a, b) => a - b); c.runs = []; for (let i = 0; i < S_.length;) { let j = i; while (j + 1 < S_.length && S_[j + 1] === S_[j] + 1 && S_[j + 1] % GNX) j++; c.runs.push([GX0 + (S_[i] % GNX) * GD, GX0 + (S_[j] % GNX) * GD, GY0 + ((S_[i] / GNX) | 0) * GD]); i = j + 1; } }
     prev = { L, big }; out.push(big);
   }
@@ -208,13 +208,13 @@ F.QQ332 = lesson({
     s.sfx.push({ n: 'pop', t: T.two, g: .5 }, ...showB.map(q => ({ n: 'slide', t: q.a, g: .25 })), ...showC.map(q => ({ n: 'pop', t: q.bar, g: .35 })), { n: 'slide', t: T.join, g: .3 }, { n: 'wrong', t: T.nocross + .2, g: .25 }, { n: 'wrong', t: T.own, g: .25 }, { n: 'swoop', t: T.clear, g: .4 }, ...[T.m1, T.m3, T.m5, T.m7].map(x => ({ n: 'tick', t: x, g: .5 })), { n: 'coin', t: T.m8, g: .5 });
     // every space after every number of moves, as a flat sheet of soft colour on the cloth
     const R_ = s.my.R = spaces332();
-    const fills = R_.map(st => st.map(q => { const pos = [], nor = []; for (const [x0, x1, y] of q.runs) { const A = W3([x0 - GD / 2, y - GD / 2], 0), B_ = W3([x1 + GD / 2, y + GD / 2], 0); for (const [x, z] of [[A[0], A[2]], [B_[0], A[2]], [B_[0], B_[2]], [A[0], A[2]], [B_[0], B_[2]], [A[0], B_[2]]]) { pos.push(x, 0, z); nor.push(0, 1, 0); } } const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3)); const m = new THREE.Mesh(g, mat(SOFT[q.n - 1], { smooth: true, ds: true })); m.position.y = -.066; m.visible = false; s.add(m); return m; }));
+    const fills = R_.map(st => st.map(q => { const pos = [], nor = []; for (const [x0, x1, y] of q.runs) { const A = W3([x0 - GD / 2, y - GD / 2], 0), B_ = W3([x1 + GD / 2, y + GD / 2], 0); A[0] = Math.max(-3.02, Math.min(3.02, A[0])); B_[0] = Math.max(-3.02, Math.min(3.02, B_[0])); for (const [x, z] of [[A[0], A[2]], [B_[0], A[2]], [B_[0], B_[2]], [A[0], A[2]], [B_[0], B_[2]], [A[0], B_[2]]]) { pos.push(x, 0, z); nor.push(0, 1, 0); } } const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3)); const m = new THREE.Mesh(g, mat(SOFT[q.n - 1], { smooth: true, ds: true })); m.position.y = -.05; m.visible = false; s.add(m); return m; }));
     // which spaces are coloured right now: [moves made, space number, when it came]
     s.my.lit = t => { const st = s.my.state(t), done = st.filter(q => q.b > .9).length;
       if (t < s.u[7].s || t >= T.deal - .05) return [];
       if (t < T.clear) { if (t > T.pair && t < T.stops - .1) return done < 3 ? [[2, HOME.pair, T.pair]] : []; if (t > T.shut && t < T.eight - .05) return [[8, HOME.alone, T.shut]]; if (t >= T.eight - .05) return N(8, i => [8, i + 1, T.eight + i * .09]).filter(q => t >= q[2]); return []; }
       if (t < T.start) return [];
-      const k = Math.max(1, done); return R_[k].map(q => [k, q.n, q.n === 1 ? T.start : showC[q.n - 1].bar + .2]); };
+      const k = done; return R_[k].map(q => [k, q.n, q.n === 1 ? T.start : showC[q.n - 1].bar + .2]); };
     // the other player, whose round it is not
     const mate = person({ skin: '#c98a5e', top: '#7a4fb0', hair: '#2a1a16', style: 2, sd: 3 }); put(mate, ball(.14, '#2a1a16', .06, 2), 0, 1.22, .24, 1.5, .5, .8); mate.arm(-1, -.42, .9, .42); mate.arm(1, .34, .75, .45); put(mate, cyl(.15, .12, .36, '#e8f4f8', .004, 2), -.42, .95, .46); put(mate, cyl(.125, .12, .05, '#e99b25', .003, 2), -.42, .97, .46); mate.lips.position.z = .34; s.add(mate);
     const come = guest(s, null, { obj: mate, unit: .68, up: 1.42, x: 540, y: 610, h: 295, roll: -.05, sfx: 'boing' });

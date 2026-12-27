@@ -247,7 +247,7 @@ F.QQ320 = lesson({
       k.tag('924 paths', P([0, 2.3, .2]), 'w', { k: cl((t - J.all) / .3), z: 66 }); if (past('7@throw')) k.tag('under water: out', P([0, .15, .2]), 'r', { k: on('7@throw', .3), z: 56 }); return; }
     // ---- one bad one, flipped after the first dip
     const bl = levels(BAD), fq = eio((t - J.flip) / 1.1) * (1 - eio((t - J.fb) / 1)), fl = bl.map((v, i) => i <= 3 ? v : lerp(v, -2 - v, fq)); const dr = cl((t - J.bad + .2) / .7) * 12;
-    if (fq > 0) line(bl, '#d9d0c0', 7, 12, .75, [16, 14]);
+    if (fq > 0 && !(past('9@instead') && t < s.wt(10, 'flip'))) line(bl, '#d9d0c0', 7, 12, .75, [16, 14]);
     line(fl, BK, 11, dr); if (fq > 0) line(fl.slice(), 'r', 11, 12, 0); if (t > J.flip) { const Q_ = fl.slice(3).map((v, i) => pt(i + 3, v)); k.pts(Q_, 'r', 11, { casing: CR }); }
     // the flipped path as 12 separate steps: 5 up, 7 down, in any order
     const UP = '#1f5fbf', DOWN = '#c4230d', FLIP = BAD.slice(0, 3) + [...BAD.slice(3)].map(c => c === 'U' ? 'D' : 'U').join('');

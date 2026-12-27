@@ -204,7 +204,7 @@ F.QQ159 = lesson({
       times(t > T_.laps ? 'other 143: whole laps' : t > T_.once ? 'gone once already' : '144 × the hour hand', t > T_.laps ? 'w' : 'g'); }
     if (t > T_.l0 && !past(10)) times(`${Math.min(143, Math.floor(cl((t - T_.l0) / 1.6) * 143))} places`);
     // strike out the 11 where the hands sit on top of each other
-    if (past('10@11') && t < s.wt(11, 'minus', .3)) N(11, i => { const t0 = T_.x0 + i * 2.6 / 11; if (t > t0) { const p = P(pt(i / 11, CR_ + .24)); k.cross(p[0], p[1], 20, 'w', cl((t - t0) / .2), 9); } });
+    if (past('10@11') && t < s.wt(11, 'minus') + .3) N(11, i => { const t0 = T_.x0 + i * 2.6 / 11; if (t > t0) { const p = P(pt(i / 11, CR_ + .24)); k.cross(p[0], p[1], 20, 'w', cl((t - t0) / .2), 9); } });
     if (past(10) && t < T_.quip) { if (past('10@top') && !past(11)) times('nothing to mix up', 'w'); else if (past('12@132')) times('132 times'); else if (past('11@minus')) times('143 − 11', 'w'); else if (past('10@11')) times(`${Math.min(11, 1 + Math.floor(cl((t - T_.x0) / 2.6) * 11))} on top`, 'w'); }
   },
 });
