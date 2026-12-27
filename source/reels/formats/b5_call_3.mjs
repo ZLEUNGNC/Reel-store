@@ -89,7 +89,7 @@ F.QQ403 = lesson({
 // ------------------------------------------------------------------ 410 · the vote. A see-saw with a 6-high stone on one side; flatmates' votes pile up on the other till it tips. Then all 24 orders, sorted by who tipped it
 const V = [4, 3, 2, 1], VC = ['#ff5d6c', '#ffb02e', '#39b8ff', '#43d675'], BX4 = [-282, -94, 94, 282], UNIT = 32;
 const PERM = (() => { const out = [], go = (a, r) => r.length ? r.forEach(x => go([...a, x], r.filter(y => y !== x))) : out.push(a); go([], [0, 1, 2, 3]); return out.map(o => { let sum = 0, piv = -1; for (const i of o) { sum += V[i]; if (sum >= 6) { piv = i; break; } } return { o, piv }; }); })();
-const strip = ({ o, piv }) => { const g = G(); let x = -50; for (const i of o) { const wd = V[i] * 10; if (i === piv) g.add(B(U(wd + 5), U(52), .02, '#ffffff!', U(x + wd / 2), -U(26), -.02)); g.add(B(U(wd - 2), U(42), .05, i === piv ? VC[i] + '!' : shade(VC[i], .42), U(x + wd / 2), -U(21), 0)); x += wd; } return g; };
+const strip = ({ o, piv }) => { const g = G(); let x = -84; for (const i of o) { const wd = V[i] * 16.8; if (i === piv) g.add(B(U(wd + 3), U(38), .02, '#ffffff!', U(x + wd / 2), -U(19), -.02)); g.add(B(U(wd - 3), U(30), .05, i === piv ? VC[i] + '!' : shade(VC[i], .42), U(x + wd / 2), -U(15), 0)); x += wd; } return g; };
 const vblock = i => { const n = V[i], o = G(); N(n, j => o.add(R(U(146), U(UNIT - 3), .3, VC[i], 0, U(j * UNIT), 0, .02))); o.add(label(String(n), 60, Math.min(56, n * UNIT + 8), '#ffffff', 0, n * UNIT / 2, .17)); return o; };
 const binBag = (sz = 1) => G(C(.62, .5, 1.25, '#7f8ba3', 0, -.62, 0, 14), C(.67, .67, .12, '#5d6880', 0, .63, 0, 14), S(.5, '#23262f', -.12, .9, 0, 1).sc(1.1, .9, .8), S(.36, '#2d313c', .3, .98, .05, 1), C(.1, .1, .42, '#e8403a', -.38, 1.02, .2, 10).rz(.6), C(.09, .09, .38, '#39b8ff', .42, 1.08, .15, 10).rz(-.7), poly([[-.16, 0], [.16, 0], [0, .34]], .05, '#ffd23f', .05, 1.18, .25), label('BINS', 130, 60, '#ffffff', 0, -2, .66)).sc(sz);
 const rcast = { r0: ['s1 h:curly/ginger t:tee/red l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }], r1: ['s4 h:quiff/black t:shirt/yellow l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }], r2: ['s6 h:bob/brown t:turtle/blue l:navy nomark lash', 0, 0, 0, { to: 'cam', nolook: 1 }], r3: ['s3 h:side/blond t:tee/green l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }] };
@@ -106,12 +106,11 @@ F.QQ410 = lesson({
     const beam = R(U(590), U(18), .3, '#c9a06a', 0, -U(9), -.05, .03), foot = poly([[-U(48), 0], [U(48), 0], [0, U(54)]], .3, '#8b93a8'), stone = G(R(U(150), U(6 * UNIT - 8), .28, '#9aa3b8', 0, 0, 0, .05), label('6', 120, 96, '#1a2030', 0, 118, .16), label('TO WIN', 130, 34, '#1a2030', 0, 46, .16));
     const bin = binBag(.55), strips = PERM.map(strip), big = binBag(.92); s.add(...busts, ...pips.flat(), ...blocks, beam, foot, stone, bin, ...strips, big);
     // who steps on and when. Three goes: the 1 tipping it, then the 4 tipping it
-    const G1 = [[w(6, 'about#2') - .05, 1], [w(6, 'often') - .05, 2], [w(6, 'makes') - .1, 3]], G2 = [[w(7, 'come') - .1, 1], [w(7, 'add') - .1, 2], [w(7, 'Whoever') - .05, 0]];
-    s.goes = [{ a: s.u[5].s - .3, b: s.u[6].s - .25, list: G1 }, { a: s.u[6].s - .25, b: s.u[7].s - .2, list: G2 }];
+    const G1 = [[w(6, 'often') - .75, 1], [w(6, 'often') - .1, 2], [w(6, 'makes') - .3, 3]], G2 = [[w(7, 'come') - .1, 1], [w(7, 'add') - .1, 2], [w(7, 'Whoever') - .05, 0]];
+    s.goes = [{ a: s.u[5].s - .3, b: s.u[6].s - .05, list: G1 }, { a: s.u[6].s - .05, b: s.u[7].s - .2, list: G2 }];
     // where each strip goes: first a 6 by 4 grid, then a column under whoever tipped it
-    const count = [0, 0, 0, 0]; const spot = PERM.map((p, i) => { const n = count[p.piv]++; return { g: [-305 + (i % 6) * 122, -18 + Math.floor(i / 6) * 92], c: [BX4[p.piv] + (n % 2 ? 45 : -45), -5 + Math.floor(n / 2) * 60], n }; });
+    const count = [0, 0, 0, 0]; const spot = PERM.map((p, i) => { const n = count[p.piv]++; return { g: [BX4[i % 4], -30 + Math.floor(i / 4) * 62], c: [BX4[p.piv], -26 + n * 36], n }; });
     s.T4 = { grid: s.u[7].s - .2, sort: s.u[8].s - .25, say: [w(9, '4'), w(9, '3'), w(9, '2'), w(9, '1')] };
-    if (process.env.DBG) console.log(JSON.stringify(s.goes), s.u.map(u => u.s.toFixed(1)).join(" "));
     for (const g of s.goes) for (const [t] of g.list) s.sfx.push({ n: 'thud', t: t + .45, g: .45 }); s.sfx.push({ n: 'pop', t: w(2, '4'), g: .4 }, { n: 'thud', t: w(2, '6') + .2, g: .5 }, { n: 'swish', t: s.T4.grid + .1, g: .5 }, { n: 'slide', t: s.T4.sort + .1, g: .5 }, ...s.T4.say.map(t => ({ n: 'coin', t, g: .35 })));
     return t => {
       const Z = frame(s, t), ky = Z.ky, T_ = s.T4;
@@ -126,7 +125,7 @@ F.QQ410 = lesson({
       blocks.forEach((o, i) => { if (!used[i]) o.visible = false; });
       const bq = cl((t - w(2, 'vote') + .1) / .3) * (1 - cl((t - s.u[5].s + .4) / .25)); bin.visible = bq > 0; bin.position.set(Z.X(0), Z.Y(96 * ky), 0); bin.scale.setScalar(.6 * Math.max(.01, back(bq)));
       // the 24 orders
-      strips.forEach((o, i) => { const q = cl((t - T_.grid - .15 - i * .045) / .25); o.visible = q > 0; if (!o.visible) return; const P_ = PERM[i], m = eio((t - T_.sort - .012 * i) / .6), a = spot[i].g, b = spot[i].c, named = t >= T_.say[P_.piv], same = t > w(10, '3') - .1 && t < s.u[10].s - .2 && (P_.piv === 1 || P_.piv === 2); o.position.set(Z.X(lerp(a[0], b[0], m)), Z.Y(lerp(a[1], b[1], m) * ky) + (same ? .06 * sin(t * 9) : 0), 0); const sz = lerp(1.08, .84, m) * (m >= 1 && !named ? .8 : 1) * Math.max(.01, back(q)); o.scale.set(sz, sz * lerp(1, 1.12, m), 1); });
+      strips.forEach((o, i) => { const q = cl((t - T_.grid - .15 - i * .045) / .25); o.visible = q > 0; if (!o.visible) return; const P_ = PERM[i], m = eio((t - T_.sort - .012 * i) / .6), a = spot[i].g, b = spot[i].c, named = t >= T_.say[P_.piv], same = t > w(10, '3') - .1 && t < s.u[10].s - .2 && (P_.piv === 1 || P_.piv === 2); o.position.set(Z.X(lerp(a[0], b[0], m)), Z.Y(lerp(a[1], b[1], m) * ky) + (same ? .06 * sin(t * 9) : 0), 0); const sz = (m >= 1 && !named ? .82 : 1) * Math.max(.01, back(q)); o.scale.set(sz, sz * lerp(1.3, 1, m), 1); });
       const j = cl((t - joking(s) - .35) / .35); big.visible = j > 0; if (j > 0) front(big, Z.L, .5, .86, .92 * back(j));
     };
   },
@@ -135,10 +134,10 @@ F.QQ410 = lesson({
     if (t < joking(s) + .3) {
       if (t > w(2, 'vote') && t < s.u[5].s - .3) k.tag('vote: bins', W(0, 170 * ky), 'w', { k: cl((t - w(2, 'vote')) / .3), z: 44 });
       if (past('3@power') && t < s.u[4].s - .2) BX4.forEach((x, i) => k.tag('power?', W(x, -70 * ky), 'p', { k: cl((t - w(3, 'power') - i * .1) / .3), z: 44 }));
-      if (t >= w(5, '10') - .1 && t < s.u[5].s + 1) { const off = 1 - cl((t - w(6, 'about#2') + .1) / .25); if (t < w(5, '40') - .1) k.tag('10 votes', W(0, -70 * ky), 'w', { k: on('5@10', .3), z: 56 }); ['40', '30', '20', '10'].forEach((n, i) => { const at = w(5, i === 3 ? '10#2' : n); if (t < at - .05) return; k.tag(n + '%?', W(BX4[i], -70 * ky), 'w', { k: cl((t - at) / .25), z: 48, a: off }); if (t > w(6, 'votes') - .1) { const [x, y] = W(BX4[i], -70 * ky); k.cross(x, y, 34, 'r', cl((t - w(6, 'votes') + .1) / .3) * off, 11); } }); }
+      if (t >= w(5, '10') - .1 && t < s.u[5].s + 1) { const off = 1 - cl((t - w(6, 'often') + .8) / .25); if (t < w(5, '40') - .1) k.tag('10 votes', W(0, -70 * ky), 'w', { k: on('5@10', .3), z: 56 }); ['40', '30', '20', '10'].forEach((n, i) => { const at = w(5, i === 3 ? '10#2' : n); if (t < at - .05) return; k.tag(n + '%?', W(BX4[i], -70 * ky), 'w', { k: cl((t - at) / .25), z: 48, a: off }); if (t > w(6, 'votes') - .1) { const [x, y] = W(BX4[i], -70 * ky); k.cross(x, y, 34, 'r', cl((t - w(6, 'votes') + .1) / .3) * off, 11); } }); }
       const go = s.goes.find(g => t >= g.a && t < g.b);
       if (go) { const done = go.list.filter(([at]) => t >= at + .42), sum = done.reduce((a, [, i]) => a + V[i], 0), last = go.list[2]; if (sum) k.tag(`${sum}`, W(200, 262 * ky - sum * UNIT - 58), sum >= 6 ? 'n' : 'w', { z: 58 }); if (t > last[0] + .65) k.tag('tips it!', W(Math.min(282, Math.max(-282, BX4[last[1]])), -100 * ky), 'n', { k: cl((t - last[0] - .65) / .3), z: 48 }); }
-      if (t > T_.grid + .2 && t < T_.sort) k.tag('24 orders', W(0, -75 * ky), 'w', { k: on('8@24', .3), z: 56 });
+      if (t > T_.grid + .2 && t < T_.sort) k.tag('24 orders', W(0, -88 * ky), 'w', { k: on('8@24', .3), z: 56 });
       if (t > T_.sort) BX4.forEach((x, i) => { if (t < T_.say[i]) return; const same = (i === 1 || i === 2) && t > w(10, '3') - .1 && t < s.u[10].s - .2; k.tag(['10', '6', '6', '2'][i], W(x, -75 * ky), same ? 'n' : ['r', 'g', 'b', 'n'][i], { k: cl((t - T_.say[i]) / .3), z: same ? 68 : 58 }); });
       if (t > w(10, 'better') - .2 && t < s.u[10].s - .2) k.tag('=', W(0, -238 * ky), 'n', { k: on('10@better', .3), z: 70 });
     }
@@ -152,7 +151,6 @@ const face = i => { const sk = SKIN[(i * 3 + 1) % 5], hr = HAIR[(i * 2 + (i >> 2
   const bg = R(U(174), U(110), .03, TILE[(i + (i >> 2)) % 5] + '!', 0, -U(55), -.12, .03);
   const head = G(R(U(88), U(80), .12, sk, 0, -U(38), -.06, .07), R(U(96), U(27), .15, hr, 0, U(27), -.06, .04), long && R(U(20), U(70), .1, hr, -U(48), -U(28), -.05, .03), long && R(U(20), U(70), .1, hr, U(48), -U(28), -.05, .03), D(U(6), '#1b1626!', -U(19), U(9), .065, 16), D(U(6), '#1b1626!', U(19), U(9), .065, 16), R(U(28), U(7), .02, '#7a2b2b', 0, -U(24), .05, .01), R(U(60), U(14), .08, ['#ffc64d', '#e8e8f0', '#ff8fb1', '#43d675'][i % 4], 0, -U(55), -.06, .03));
   const dirt = sauce(U(i % 2 ? 24 : -24), -U(12), .08, U(17)), dark = G(R(U(174), U(110), .03, '#05070d!', 0, -U(55), 0, .03), D(U(34), '#3a4258!', -U(4), 0, .04, 32), R(U(34), U(24), .02, '#ffffff!', -U(9), -U(12), .05, .01), poly([[0, 0], [U(17), U(12)], [U(17), -U(12)]], .02, '#ffffff!', U(7), 0, .06), B(U(64), U(8), .02, '#ff4d5e!', 0, -U(4), .08).rz(.75)).at(0, 0, .16); o.add(bg, head, dirt, dark); return Object.assign(o, { bg, head, dirt, dark }); };
-const napkin = () => G(R(.8, .8, .05, '#ffffff', 0, -.4, 0, .04), S(.14, '#ff2a14', .08, .05, .04, 1).sc(1.2, .9, .3), S(.07, '#ffd814', -.14, -.14, .05, 1).sc(1, 1, .3));
 F.QQ125 = lesson({
   skin: SK.call, n: 12, ask: 4, feats: ['Brainteasers', 'Logic games', 'Daily challenges'], mood: 'office', look: LOOK, music: 'lofi*.6', cy: [960, 960, 960], y0: 968,
   facts: [['2@20', 'people', '20', 'g'], ['2@3', 'with food', '3', 'r'], ['3@sure', 'sure it\'s you?', 'camera off', 'b']],
@@ -160,10 +158,10 @@ F.QQ125 = lesson({
   acts: { 1: 'm:smile+rest', 2: 'm:think, s:sus', 3: 'm:smug', 4: 'm:think+chin', 6: 's:smug+rest, m&l:neutral', 7: 'l:sus+chin', 8: 's:happy', 9: 'l:think', 10: 'm:happy, s:happy', 11: 'l:flat+hips, m:shock, s:nerv', 12: 'l:flat+cross, m:cringe, s:sweat' },
   set(s) {
     stage(s, '#10192c', 2); const w = (n, q, o = 0) => s.wt(n, q) + o;
-    const tiles = N(20, i => face(i)), nap = napkin(); s.add(...tiles, nap);
+    const tiles = N(20, i => face(i)); s.add(...tiles);
     // Liz has had sauce on her face the whole call
     const mess = sauce(.115, -.085, .212, .058); let stuck = 0;
-    const E = s.E5 = { one: s.u[5].s - .2, two: s.u[6].s - .2, three: s.u[8].s - .2, off1: w(6, 'off') - .1, off2: w(8, 'off') - .1, off3: w(10, 'off') - .1 };
+    const E = s.E5 = { one: s.u[5].s - .2, two: s.u[6].s - .2, three: s.u[8].s - .2, off1: w(6, 'camera') - .1, off2: w(8, 'go') - .1, off3: w(10, '3') - .1 };
     // who has food, and whose camera is off
     s.food = t => t >= E.one && t < E.two ? [5] : t >= E.two && t < E.three ? [5, 10] : FOOD;
     s.isOff = (i, t) => { if (t >= E.one && t < E.two) return i === 5 && t >= E.off1; if (t >= E.two && t < E.three) return (i === 5 || i === 10) && t >= E.off2; if (t >= E.three) return FOOD.includes(i) && t >= E.off3; return i === 5 && t >= w(3, 'camera') && t < w(3, 'camera') + 1.1; };
@@ -175,7 +173,6 @@ F.QQ125 = lesson({
       tiles.forEach((o, i) => { const q = cl((t - 1.05 - (i % 4 + Math.floor(i / 4)) * .08) / .3); o.visible = q > 0; const [x, y] = s.tpos(i, t); o.position.set(Z.X(x), Z.Y(y), 0); o.scale.setScalar(Math.max(.01, back(q))); o.bg.scale.y = Math.min(1.3, Z.ky);
         const has = fd.includes(i), at = FOOD.includes(i) ? w(2, '3') + FOOD.indexOf(i) * .2 : 0; o.dirt.visible = has && t >= at; if (o.dirt.visible) o.dirt.scale.setScalar(1 + .8 * Math.max(0, 1 - (t - at) / .3));
         const off = s.isOff(i, t); o.dark.visible = off; o.dark.scale.y = Math.min(1.3, Z.ky); });
-      const j = cl((t - joking(s) - .35) / .35); nap.visible = j > 0; if (j > 0) { front(nap, Z.L, .72, .82, back(j)); nap.rotation.z = .2 + .05 * sin(t * 3); }
     };
   },
   draw(k) {
@@ -184,10 +181,9 @@ F.QQ125 = lesson({
       const at = i => W(...s.tpos(i, t)), ring = (i, c, a = 1) => { const [x, y] = at(i), hw = 89, hh = 55 * Math.min(1.3, ky) + 2; if (a > 0) k.pts([[x - hw, y - hh], [x + hw, y - hh], [x + hw, y + hh], [x - hw, y + hh]], c, 8, { close: 1, a, casing: null }); };
       const top = -296 * ky, head = (str, c, a, z = 52) => { if (a > 0) k.tag(str, W(0, top), c, { z, a, k: cl(a * 1.5) }); };
       // you can't see your own
-      { const a = span(t, w(2, 'see') - .1, s.u[2].s - .2); if (a > 0) { ring(5, 'g', a); const [x, y] = at(5); k.tag('?', [x, y], 'g', { k: cl((t - w(2, 'own') + .1) / .25), z: 74, a }); head('the green one is you', 'g', a, 46); } }
+      { const a = span(t, w(2, 'see') - .1, s.u[2].s - .2); if (a > 0) { ring(5, 'g', a); const [x, y] = at(5); k.tag('?', [x, y], 'g', { k: cl((t - w(2, 'own') + .1) / .25), z: 74, a }); head('this one is you', 'g', a, 46); } }
       head('“at least 1 has food!”', 'w', span(t, w(3, 'least') - .2, w(3, 'minute') - .2), 48); head('every minute…', 'w', span(t, w(3, 'minute'), s.u[3].s - .3));
-      head('when do they go off?', 'w', span(t, s.u[3].s, s.u[4].s), 46);
-      const link = (a, b, c, q, off) => { if (q <= 0) return; const A = at(a), B_ = at(b), dx = B_[0] - A[0], dy = B_[1] - A[1], l = Math.hypot(dx, dy), ux = dx / l, uy = dy / l, nx = -uy * off, ny = ux * off; k.arrow(A[0] + ux * 58 + nx, A[1] + uy * 58 + ny, B_[0] - ux * 62 + nx, B_[1] - uy * 62 + ny, c, 9, { k: q }); };
+      const link = (a, b, c, q, off) => { if (q <= 0) return; const A = at(a), B_ = at(b), dx = B_[0] - A[0], dy = B_[1] - A[1], l = Math.hypot(dx, dy), ux = dx / l, uy = dy / l, nx = -uy * off, ny = ux * off; k.arrow(A[0] + ux * 58 + nx, A[1] + uy * 58 + ny, B_[0] - ux * 62 + nx, B_[1] - uy * 62 + ny, c, 13, { k: q }); };
       if (t >= E.one && t < E.two) { ring(5, 'g'); if (t >= w(6, 'see') - .1 && t < E.off1) for (let i = 0; i < 20; i++) if (i !== 5) { const [x, y] = at(i), q = cl((t - w(6, 'see') - i * .03) / .25); k.tick(x + 58, y - 24, 17, 'n', q, 9); } head(t < E.off1 ? (past('6@them') ? 'so it has to be me' : '1 with food') : 'minute 1: off', t < E.off1 ? 'w' : 'g', 1); }
       if (t >= E.two && t < E.three) { ring(5, 'g'); ring(10, 'g'); const a = cl((t - w(7, '1') + .2) / .3) * (1 - cl((t - E.off2) / .2)); link(5, 10, 'g', a, 16); link(10, 5, 'g', a, 16); head(t < w(7, '1') - .2 ? '2 with food' : t < w(7, 'nobody') - .1 ? 'each sees 1' : t < w(8, 'know') - .1 ? 'minute 1: nobody goes' : t < E.off2 ? 'so it’s me too' : 'minute 2: both off', t >= E.off2 ? 'g' : t >= w(7, 'nobody') - .1 && t < w(8, 'know') - .1 ? 'r' : 'w', 1); }
       if (t >= E.three) { FOOD.forEach(i => ring(i, 'g', 1)); const a = cl((t - w(9, '2') + .2) / .3) * (1 - cl((t - E.off3) / .2)); for (const [p, q] of [[5, 10], [10, 16], [16, 5]]) { link(p, q, 'g', a, 14); link(q, p, 'g', a, 14); } head(t < w(9, '2') - .2 ? '3 with food' : t < w(9, 'wait') - .1 ? 'each sees 2' : t < w(9, 'nothing') - .1 ? 'wait for minute 2…' : t < E.off3 ? 'minute 2: nothing' : 'minute 3: all 3 off', t >= E.off3 ? 'g' : t >= w(9, 'nothing') - .1 ? 'r' : 'w', 1); }
