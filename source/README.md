@@ -7,6 +7,8 @@ No text-to-speech is needed: the voice clips and their word timings are already 
 - `READY.txt`: the 173 codes that are in `ready/`, separated by commas
 - `INDEX.md`: every code with its file name, firm, scene line, script line, on-screen label, and whether its merch has been blanked
 
+**Running the factory** (setup, checks, planning, uploading): `kit/`. Start with `bash kit/setup.sh`, then `python3 kit/doctor.py`. The newest state is at the top of `BATCH.md`.
+
 ## Get it
 
 This branch only has the source in it, so it downloads quickly (about 200 MB). The videos are on `main`.

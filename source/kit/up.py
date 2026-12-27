@@ -5,7 +5,7 @@ batch=[];size=0;todo=sys.argv[1:]
 def push():
     global batch,size
     if not batch: return
-    g('add','quant'); c=g('commit','-q','-m','Quant reels: '+' '.join(batch))
+    g('add','--sparse','quant'); c=g('commit','-q','-m','Quant reels: '+' '.join(batch))
     for k in range(5):
         r=g('push','-q','origin','quant-reels')
         if r.returncode==0: print(time.strftime('%H:%M:%S'),'pushed',len(batch),size//10**6,'MB',*batch,flush=True); break
@@ -15,7 +15,7 @@ def push():
 for i in todo:
     p=H[i]; s=os.path.getsize(p); assert s<99.5e6,(i,s)
     if size+s>350e6: push()
-    d='quant/'+os.path.basename(p)
+    os.makedirs("quant",exist_ok=True); d="quant/"+os.path.basename(p)
     if not os.path.exists(d) or os.path.getsize(d)!=s: shutil.copy(p,d)
     batch.append(i); size+=s
 push(); print('ALL DONE',len(todo))

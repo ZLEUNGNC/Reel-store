@@ -2,7 +2,14 @@
 
 ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly over the 11 styles and over two endings, on top of the 25 already made.
 
-**State, 27 Dec 2:55pm (this wins over everything below):**
+**State, 27 Dec 4pm (this wins over everything below):**
+
+- **120 more quant reels for 1 to 3 Jan** (ZL, 3:39pm): 40 a day, 60 with each ending. "do what you need for the 120 except drawing", "use 3 workers only to slow usage". This is batch **b3**. Short scripts in `kit/short/b3/`, checks in `reels/checks/b3_STYLE.py`, scenes in `reels/formats/b6_STYLE_N.mjs`. Finished ones go in `gpu/queue.txt`. Timers at 7pm and midnight carry on with it.
+- "We can fill those slots with sth else": no new mog battles or apple reels needed after they run out (29 and 30 Dec).
+- New tools in `kit/` (setup, doctor, script maker, ship, tracker, planner). They replace the ones that were only in the old workspace. `kit/gen.py` must not be run for b2.
+- A full transfer package for another Claude was made at 4pm. Only one Claude works on this branch at a time.
+
+**27 Dec 2:55pm:**
 
 - **12 reels were rewritten and rebuilt because they were hard to follow** (ZL, 2:18pm: "not enough explanation or the graphics are a bit confusing", like submarine 396, sweets 43 and lifejackets 110, which stay as posted). QQ383 183 159 437 332 128 48 457 339 259 231 320. More steps are said out loud, and the picture shows each step. They're 73 to 99 seconds (he said longer is fine if it's needed). Questions, quips, endings and captions are the same, so A against B isn't affected. The other 149 that weren't scheduled were read and looked at, and left alone.
 - **They're at the end of `gpu/queue.txt` and NOT drawn yet.** The Legion was off. They draw when ZL opens the GPU window (about 5 minutes). Then: fetch from `finished\gpu`, look at eight moments of each, replace them in `quant/` on `quant-reels`, and put the new lengths and "planned, not scheduled" in `tracker.csv`. The videos of these 12 on GitHub now are the OLD ones, so don't add them to Coconut before that.
