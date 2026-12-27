@@ -131,11 +131,11 @@ F.QQ471 = lesson({
         blank.forEach(o => o.visible = false);
         const enter = eio((t - T_.B) / .35); bar.scale.x = Math.max(.01, enter); mark.position.set(-2.95, PY(T_.price(t)), .05);
         const lit1 = t > T_.use && t < T_.dn, lit2 = t > T_.use2 && t < T_.any;
-        sell.visible = buy.visible = true; sell.position.set(-1.0, -1.35, .1); sell.scale.setScalar(.68 * (lit2 ? 1.18 + .03 * sin(t * 9) : 1)); buy.position.set(1.7, 1.55, .1); buy.scale.setScalar(.68 * (lit1 ? 1.18 + .03 * sin(t * 9) : 1));
+        sell.visible = buy.visible = true; sell.position.set(-1.0, -1.35, .1); sell.scale.setScalar(.68 * (lit2 ? 1.18 + .03 * sin(t * 9) : 1)); buy.position.set(1.75, 1.45, .1); buy.scale.setScalar(.6 * (lit1 ? 1.18 + .03 * sin(t * 9) : 1));
         // the share goes over at the line, the money comes back along it, then both reset for the other case
         const go = t < T_.dn ? eio((t - T_.take) / .6) : eio((t - T_.take2) / .6), ret = t < T_.dn ? eio((t - T_.back1) / .6) : eio((t - T_.back2) / .6), w_ = t > T_.any ? 0 : go;
-        share.visible = true; share.scale.setScalar(.65); share.position.set(lerp(-1.0, 1.15, w_), .5, .3);
-        coins.forEach((c, i) => { const q = t > T_.any ? 1 : cl((ret - i * .05) / .75); c.visible = q > 0; c.position.set(lerp(2.0, -1.45 + i * .22, q), .06 + (t > T_.any ? .06 * sin(t * 5 + i) : .5 * sin(PI * q)), .35 + i * .02); });
+        share.visible = true; share.scale.setScalar(.56); share.position.set(lerp(-1.0, 1.15, w_), .46, .3);
+        coins.forEach((c, i) => { const q = t > T_.any ? 1 : cl((ret - i * .05) / .75); c.visible = q > 0; c.position.set(lerp(2.0, -1.45 + i * .22, q), -.05 + (t > T_.any ? .05 * sin(t * 5 + i) : 0), .35 + i * .02); });
       } else {
         share.visible = buy.visible = sell.visible = false; blank.forEach(o => o.visible = false); coins.forEach(c => c.visible = false);
         slabs.forEach((col, j) => col.forEach((o, i) => pop(o, (t - T_.C + .15 - i * .008) / .2))); pop(extra, (t - T_.three) / .35); extra.position.y = .46 + .08 * sin(t * 4);
@@ -154,10 +154,10 @@ F.QQ471 = lesson({
       if (past(8)) { tag('yours', [-1.65, 1.95, .2], 'n', 50); tag('somebody else', [1.75, -1.87, .4], 'w', 46, on('8@somebody', .3)); if (past('8@£10') && t < T_.pay + 1.4) tag('£10 to you', [.1, .25, .7], 'g', 60, on('8@£10', .3)); tag(past('8@97') ? 'you paid £97' : past('8@£10') ? '£107 − £10' : 'you paid £107', [-1.65, -1.85, .5], past('8@97') ? 'g' : 'b', 62); }
     } else if (t < T_.C) {
       const a = cl((t - T_.B - .2) / .3), p = T_.price(t);
-      tag('price', [-2.85, 2.2, .2], 'w', 46, a); tag('£' + Math.round(p), [-2.5 + .12, PY(p), .3], 'w', 52, a);
+      tag('price', [-2.85, 2.05, .2], 'w', 46, a); tag('£' + Math.round(p), [-2.5 + .12, PY(p), .3], 'w', 52, a);
       tag('always £100', [.45, -.42, .4], 'g', past(10) ? 70 : 52, a);
       tag('you', [-1.0, 1.3, .3], 'n', 52, a); tag('them', [2.3, -1.35, .3], 'w', 52, a);
-      if (t > T_.use && t < T_.dn) tag('they use theirs', [-.9, 1.95, .4], 'g', 50, cl((t - T_.use) / .3));
+      if (t > T_.use && t < T_.dn) tag('they use theirs', [-.65, 1.95, .4], 'g', 50, cl((t - T_.use) / .3));
       if (t > T_.use2 && t < T_.any) tag('you use yours', [1.3, -1.7, .4], 'g', 50, cl((t - T_.use2) / .3));
       if (past('10@whatever') && !past(11)) tag('up or down', [-.8, 1.95, .4], 'w', 52, on('10@whatever', .3));
     } else {
