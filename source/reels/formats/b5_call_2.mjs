@@ -1,5 +1,5 @@
 // Video call, sixth batch: QQ138 party jobs, QQ153 three friends and a clock, QQ180 the secret, QQ331 fair pay. Header as in b5_call_1.mjs; the big window goes to whoever says the joke. Runs on core/lesson.mjs
-import { G, B, R, C, S, T, Q, D, poly, texq, N, sin, cos, abs, PI, TAU, cl, lerp, eio, eo, ei, back, rng, shade, rod, THREE, rr } from '../../core/base2.mjs'; import { lesson, view, hs } from '../../core/lesson.mjs'; import * as SK from '../../core/skins.mjs'; import { board } from '../../core/flat.mjs';
+import { G, B, R, C, S, T, Q, D, poly, texq, N, sin, cos, abs, PI, TAU, cl, lerp, eio, eo, ei, back, rng, shade, rod, setRod, THREE, rr } from '../../core/base2.mjs'; import { lesson, view, hs } from '../../core/lesson.mjs'; import * as SK from '../../core/skins.mjs'; import { board } from '../../core/flat.mjs';
 const LOOK = { sun: [-.3, .7, 1], key: [1.08, 1.05, 1.02], sky: [.54, .56, .64], ground: [.38, .36, .38], bgt: [.06, .08, .14], bgb: [.06, .08, .14], bloom: .12, vig: 0, ao: .4, aor: .25, sat: 1.08 }; const F = {}; const WHO = { m: ['Maya', '#ff8fb1'], s: ['Sam', '#6fd3ff'], l: ['Liz', '#8ff0a4'] };
 // the camera never moves, so a point on the screen is a point in the scene. PU pixels = 1 unit at z = 0
 const DZ = 20, PU = 960 / Math.tan(17 * PI / 180) / DZ, wp = (x, y, z = 0) => { const k = (DZ - z) / DZ; return [(x - 540) / PU * k, (960 - y) / PU * k, z]; };
@@ -130,7 +130,7 @@ F.QQ153 = lesson({
     const { a, b, e } = s.kf(t), walking = past('7@first'), vals = i => lerp(LIST[i][a[i]], LIST[i][b[i]], e);
     const flick = past('6@try') && t < w(7); let pick = null;
     if (t > 2.3) {
-      if (past('3@see') && t < w(4)) { wedge(9, 18, 'rgba(255,198,77,.55)', on('3@see', .3)); note(k, W, 'all 3 in here', CX + 100, 100, 'g', on('3@all', .3), 38); }
+      if (past('3@see') && t < w(4)) { wedge(9, 18, 'rgba(255,198,77,.55)', on('3@see', .3)); note(k, W, 'all 3 in here', CX + 190, -304, 'g', on('3@all', .3), 38); }
       if (flick) { const r = rng('mix' + Math.floor((t - w(6)) * 7)); pick = LIST.map(l => l[Math.floor(r() * l.length) % l.length]); wedge(Math.min(...pick), Math.max(...pick), 'rgba(160,140,200,.5)'); }
       if (walking) { const v = [0, 1, 2].map(vals), lo = Math.min(...v), hi = Math.max(...v), q = on('7@from', .5); wedge(lo, lerp(lo, hi, past('8') ? 1 : q), past('11@24') ? 'rgba(79,224,140,.65)' : 'rgba(255,190,60,.6)'); }
       // every time each friend goes past
@@ -213,7 +213,7 @@ const carton = () => G(B(1, 1, .22, '#c98f4e', 0, -.5, 0), B(.2, 1.01, .23, '#e9
 F.QQ331 = lesson({
   skin: SK.call, n: 14, ask: 4, feats: ['Mental maths', 'Interview questions', 'Brainteasers'], mood: 'office', look: LOOK, music: 'funk*.55', cy: [960, 960, 960], y0: 968,
   facts: [['2@3', 'hire', '3 of 5', 'g'], ['3@same', 'pay', 'same for every box', 'b']],
-  work: [['6@2#2', 'take both 10s (they want £2)'], ['8@£1.33', '3rd: £4 ÷ 3 = {g|£1.33} a box'], ['10@£7', 'others: £7+ a box, no'], ['11@23', '{g|23} boxes × £1.33']], answer: ['12@£30.67', '£30.67'],
+  work: [['6@£2', 'take both 10s (they want £2)'], ['8@£1.33', '3rd: £4 ÷ 3 = {g|£1.33} a box'], ['10@£7', 'others: £7+ a box, no'], ['11@23', '{g|23} boxes × £1.33']], answer: ['12@£30.67', '£30.67'],
   cast: { ...cast, p0: ['s5 h:parted/black t:shirt/yellow l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }], p1: ['s2 h:curly/black t:hoodie/purple l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }], p2: ['s3 h:bob/ginger t:turtle/red l:navy nomark lash', 0, 0, 0, { to: 'cam', nolook: 1 }], p3: ['s7 h:crop/brown t:tee/blue l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }], p4: ['s1 h:spiky/ginger t:tee/green l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }] },
   acts: { 1: 'm:smile+rest', 2: 'm:think', 4: 'm:think+chin', 6: 's:smug+point, p2&p3:happy', 7: 'l:sus+chin, s:worry', 8: 'l:happy+rest, p0:happy', 9: 's:shock, p2&p3:love', 10: 'l:flat, p1&p4:sad', 11: 's:think', 12: 'm:happy, p0&p2&p3:happy, p1&p4:sad', 13: 's:happy+show, m&l:sus', 14: 'm:smile, l:laugh, s:smug' },
   set(s) {
