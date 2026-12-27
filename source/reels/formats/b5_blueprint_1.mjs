@@ -130,8 +130,8 @@ F.QQ495 = lesson({
     if (past('8@move') && !past(9 + '@Now')) { const hop = eio((t - X.t9) / .5), x = lerp(0, 1, hop), p = P([x, lerp(HS[0], HS[1], hop) * U, 0]), bob = 8 * sin(t * 7); k.arrow(p[0], p[1] - 190 + bob, p[0], p[1] - 92 + bob, 'g', 14, { k: on('8@move', .3), h: 36 }); k.tag('shorter', [p[0] + 70, p[1] - 215], 'r', { k: on('8@shorter', .3), a: 1 - cl((t - X.t9) / .3), z: 50 }); const a0 = P(top(0)), a1 = P(top(1)); k.arrow(a0[0] + 8, a0[1] - 100, a1[0] + 10, a1[1] + 70, 'g', 8, { k: on('8@one#2', .4), a: 1 - cl((t - X.t9 - .2) / .3), h: 26, dash: [16, 12] }); }
     if (past('9@49') && !past(10)) k.tag('7 × 7 = 49', [4.7, 6.4 * U, .3], 'g', { k: on('9@49', .3), z: 70 });
     // ---- the rest of the way in, the best one kept
-    if (past(10) && t < X.t10b) { if (q) k.tag(`${q.b - q.a} × ${q.h} = ${(q.b - q.a) * q.h}`, [4.4, 8.05 * U, .3], 'w', { z: 60 }); }
-    if (past('7@8#2')) { const best = past('9@49') ? '49' : '8'; k.tag('best: ' + best, [3.5, 9.4 * U, 0], 'n', { k: on('7@8#2+.3', .3), z: 58, a: 1 - cl((t - at(12) + .4) / .3) }); }
+    if (past(10) && t < X.t10b) { if (q) k.tag(`${q.b - q.a} × ${q.h} = ${(q.b - q.a) * q.h}`, [5.6, 6.7 * U, .3], 'w', { z: 60 }); }
+    if (past('7@8#2')) { const best = past('9@49') ? '49' : '8'; k.tag('best: ' + best, [3.5, 8.45 * U, 0], 'n', { k: on('7@8#2+.3', .3), z: 58, a: 1 - cl((t - at(12) + .4) / .3) }); }
     // ---- 49 square metres, counted
     if (past('11@49') && !past(12)) { const a = on('11@49', .5); for (let i = 1; i <= 8; i++) k.line([i, 0, .2], [i, 7 * U, .2], 'w', 3.5, { k: a, casing: null }); for (let j = 1; j <= 7; j++) k.line([1, j * U, .2], [8, j * U, .2], 'w', 3.5, { k: a, casing: null }); k.tag('49 m²', [4.5, 3.6 * U, .3], 'g', { k: on('11@square', .3), z: 84 }); }
   },
