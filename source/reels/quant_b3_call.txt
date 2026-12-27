@@ -1,4 +1,4 @@
-# QQ45 | cutting-him-free-45 | DELOITTE | Cutting him free #45
+# QQ45 | cutting-the-bar-45 | DELOITTE | Cutting the bar #45
 voices m=priya s=sam l=frgirl
 m: Deloitte asked this question in a real interview.
 m: There's a metal bar, {ten|10} centimetres long. You need to cut it in {four|4} places. At {one|1}, {four|4}, {seven|7} and {eight|8}.

@@ -1,4 +1,4 @@
-## 45 A DL | Cutting him free |
+## 45 A DL | Cutting the bar |
 There's a metal bar, 10 centimetres long. You need to cut it in 4 places. At 1, 4, 7 and 8.
 But every cut costs you the length of the piece that you're cutting.
 ? What's the cheapest order to do it in?

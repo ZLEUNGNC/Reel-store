@@ -110,7 +110,7 @@ F.QQ74 = lesson({
     const bs = board(s, 'JPMORGAN CHASE', 'Four boats four roofs #74', 0, 4.6, -7.5, 5.4, 2.8, { bg: '#f7f3ea', c: '#2a1d14', frame: '#5a3a22' });
     // at the end each boat goes to its roof and takes its person off
     const go = w(13, 'answer') - .1, arr = go + 1.3; s.go = go;
-    s.sfx.push({ n: 'splash', t: w(2, 'flood'), g: .35 }, { n: 'engine', t: go, g: .3 }, { n: 'wrong', t: w(8, "isn't"), g: .35 }, { n: 'woof', t: w(14, 'dog'), g: .5 });
+    s.sfx.push({ n: 'splash', t: w(2, 'flood'), g: .35 }, { n: 'engine', t: go, g: .3 }, { n: 'wrong', t: w(8, "isn't"), g: .35 }, { n: 'bark', t: w(14, 'dog'), g: .5 });
     orbit(s, [signKey(0, 4.6, -7.5, 5.4), [{ t: .95 }, { at: [-.1, .2, .55], az: 0, el: 52, h: 16.4, fov: 30 }, 1.8], [{ t: s.u[13].s - .8 }, { at: [2.85, .65, -1.7], az: 0, el: 24, h: 5.2, fov: 30 }, 1.0]], .2);
     return t => {
       bs(t); gl.forEach(([o, x, p]) => { o.position.x = x + .14 * sin(t * .9 + p); });
