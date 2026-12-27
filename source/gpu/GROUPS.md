@@ -34,3 +34,10 @@ Five writers at a time (Sonnet), top to bottom. One new file a group. Prompt for
 | 28 | call | reels/formats/b5_call_5.mjs | QQ310 QQ115 QQ445 | /home/claude/ex/sheet_QQ413.jpg, code in reels/formats/b2_call_a.mjs |
 | 29 | noir | reels/formats/b5_noir_5.mjs | QQ383 QQ417 QQ14 | /home/claude/ex/sheet_QQ244.jpg, code in reels/formats/b2_noir_a.mjs |
 | 30 | vase | reels/formats/b5_vase_5.mjs | QQ200 QQ466 QQ402 | /home/claude/ex/sheet_QQ380.jpg, code in reels/formats/b2_vase_a.mjs |
+
+**Notes for single reels**
+
+- QQ98: show the door and its handle early. For the joke he turns the handle and it just opens.
+- QQ94: the coat clearly isn't his (wrong size, wrong style).
+- QQ375 and QQ192: set the joke up in the picture before it's said, so it makes sense.
+

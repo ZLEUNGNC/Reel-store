@@ -2,7 +2,7 @@
 
 Draws check pictures and finished reels on the graphics card of ZL's laptop (RTX 4060).
 
-**State (27 Dec, 2am):** it runs on the RTX 4060 and matches the old engine (0.25 of 255 at worst). GPU videos go in `finished\gpu`. Quality setting is CQ 23 (19 gave 74 MB for QQ380). Still to do: time it with nothing else running. The old loop does 20 reels in about 12 minutes.
+**State (27 Dec, 3am):** works from end to end. On the RTX 4060 with nothing else running, a check sheet takes about 4 seconds and a finished reel about 23 (127 pictures a second), and it matches the old engine (0.25 of 255 at worst). GPU videos go in `finished\gpu`. Quality setting is CQ 23.
 
 | File | What it does |
 |---|---|
