@@ -4,7 +4,13 @@ ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly 
 
 **State, 27 Dec 4pm (this wins over everything below):**
 
-- **120 more quant reels for 1 to 3 Jan** (ZL, 3:39pm): 40 a day, 60 with each ending. "do what you need for the 120 except drawing", "use 3 workers only to slow usage". This is batch **b3**. Short scripts in `kit/short/b3/`, checks in `reels/checks/b3_STYLE.py`, scenes in `reels/formats/b6_STYLE_N.mjs`. Finished ones go in `gpu/queue.txt`. Timers at 7pm and midnight carry on with it.
+- **120 more quant reels for 1 to 3 Jan** (ZL, 3:39pm): 40 a day, 60 with each ending. "do what you need for the 120 except drawing", "use 3 workers only to slow usage". Batch **b3**. State at 4:25pm:
+  1. **Done:** all 120 scripts (`kit/short/b3/`), every answer checked by code (`reels/checks/b3_a/b/c.py`), captions, a picture idea for each (`reels/IDEAS_b3.md`).
+  2. **Recording on GitHub**, about 10 lines a minute, saved every 150 lines. 1,457 lines, so until about 7pm. If it has stopped with lines missing: `python3 voices/add_quant.py`, commit, push.
+  3. **Scenes:** `kit/GROUPS_b3.md`, 33 groups, 3 writers at a time. They work on estimated timings (`kit/draft.py`) until the voices are in.
+  4. **When clips arrive:** merge, `ONLY=QQ7,.. python3 core/voice.py align`, `python3 kit/heard.py b3`, `python3 kit/ready.py b3` (puts in the real timings). `kit/ship.sh` refuses reels without clips, so ship a group only after that.
+  5. **After every group:** look at every sheet, `kit/ship.sh "QQ.. QQ.." "message"`, tick the group.
+  6. At the end: `python3 kit/tracker.py b3`, `kit/plan.py` for 1 to 3 Jan with 29 unused normal reels plus the gym post. Drawing waits for the Legion.
 - "We can fill those slots with sth else": no new mog battles or apple reels needed after they run out (29 and 30 Dec).
 - New tools in `kit/` (setup, doctor, script maker, ship, tracker, planner). They replace the ones that were only in the old workspace. `kit/gen.py` must not be run for b2.
 - A full transfer package for another Claude was made at 4pm. Only one Claude works on this branch at a time.

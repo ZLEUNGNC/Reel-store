@@ -9,7 +9,8 @@ for i in I:
     F=[f for l in S[i['id']]['lines'] for f in l['files']]
     if all(f'fish_{f}.json' in A for f in F): ok.append(i['id'])
     elif all(f in V for f in F): rec.append(i['id'])
-new=[i for i in ok if not os.path.exists(f'build/timing/{i}.json')]
+draft=lambda i: not os.path.exists(f'build/timing/{i}.json') or json.load(open(f'build/timing/{i}.json')).get('src')==['draft']
+new=[i for i in ok if draft(i)]
 if new:
     subprocess.run(['python3','reels/tools/draftmeta.py',','.join(new)],check=True,capture_output=True)
     for i in new:
