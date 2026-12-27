@@ -1,5 +1,5 @@
 // Reel 334: "Only 1% can pause at the right time". A loop of exactly 100 frames with one winning frame in it, so 1% is true.
-// He rolls through the office on a chair. On frame WIN he fills the outline and the offer shows: comment SIMPLYTK and DM us the screenshot. The outline is made from that frame by core/outline.mjs.
+// He rolls through the office on a chair. On frame WIN he fills the outline and the offer shows: DM us the screenshot. The outline is made from that frame by core/outline.mjs.
 // The loop has no join: he bursts through the doors just after he has rolled past the camera, and everything that moves (him, the doors, the papers, the people, the sound) depends only on how far round the loop we are. The file is exactly one loop.
 import { U, PR, card, OUT, YEL, G, B, R, C, S, T, Q, sign, texq, block, N, sin, cos, abs, PI, TAU, cl, lerp, rng, shade, rod, fuse, rr, stkLogo } from '../core/base2.mjs';
 import { loadImage, createCanvas } from '@napi-rs/canvas'; import fs from 'node:fs'; import { fileURLToPath } from 'node:url';
@@ -53,7 +53,7 @@ export default {
     if (win) {
       txt('YOU DID IT!', 540, 520, 150, YEL); g.save(); g.translate(800, 955); g.rotate(.03); card(g, -236, -322, 472, 644, { r: 40, bg: '#ffffff', bc: OUT, bw: 9, sh: 16, sc: OUT });
       const fit = (str, y, z, c, mw = 412) => { g.font = `${z}px Lilita`; const w = g.measureText(str).width; txt(str, 0, y, w > mw ? z * mw / w : z, c, { o: 0 }); };
-      fit('COMMENT', -268, 56, OUT); fit('SIMPLYTK', -184, 112, '#2f5bff'); fit('AND DM US THE SCREENSHOT', -106, 60, OUT); g.fillStyle = '#d9e2f5'; g.fillRect(-196, -74, 392, 5); fit('FOR A', -42, 42, OUT);
+      fit('DM US', -226, 150, '#2f5bff'); fit('THE SCREENSHOT', -120, 66, OUT); g.fillStyle = '#d9e2f5'; g.fillRect(-196, -74, 392, 5); fit('FOR A', -42, 42, OUT);
       g.font = '86px Bricolage'; const wa = g.measureText('simply').width, wb = g.measureText('tk+').width, sx = -(wa + wb) / 2; txt('simply', sx, 18, 86, OUT, { o: 0, f: 'Bricolage', al: 'left' }); txt('tk+', sx + wa, 18, 86, '#2f5bff', { o: 0, f: 'Bricolage', al: 'left' }); fit('DISCOUNT', 104, 84, OUT);
       g.fillStyle = '#d9e2f5'; g.fillRect(-196, 154, 392, 5); PAID.forEach((q, k) => { const y = 192 + k * 47; g.fillStyle = '#2f5bff'; g.beginPath(); g.arc(-178, y, 17, 0, TAU); g.fill(); g.strokeStyle = '#ffffff'; g.lineWidth = 5; g.lineCap = g.lineJoin = 'round'; g.beginPath(); g.moveTo(-185, y + 1); g.lineTo(-180, y + 6); g.lineTo(-170, y - 6); g.stroke(); txt(q, -150, y + 1, 30, OUT, { o: 0, f: 'InterX', al: 'left' }); }); g.restore();
     } else if (abs(u) <= 4) { const n = abs(u), L = u < 0 ? (n === 1 ? 'SO CLOSE!' : 'ALMOST!') : (n === 1 ? 'JUST MISSED!' : 'TOO LATE!'); g.save(); g.translate(u > 0 ? 770 : 740, 880); g.rotate(-.05); txt(L, 0, 0, u > 0 && n === 1 ? 82 : 108, u < 0 ? '#ffffff' : '#ff6b6b'); txt(`${n} frame${n > 1 ? 's' : ''} off`, 0, 96, 66, '#ffffff'); g.restore(); }
