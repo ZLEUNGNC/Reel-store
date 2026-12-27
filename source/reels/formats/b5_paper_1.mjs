@@ -24,7 +24,7 @@ const lenOf = P => P.slice(1).reduce((a, p, i) => a + Math.hypot(p[0] - P[i][0],
 const along = (P, d) => { const Q = [P[0]]; for (let i = 1; i < P.length; i++) { const L = Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]); if (d <= L) { const f = L ? d / L : 0; Q.push([lerp(P[i - 1][0], P[i][0], f), lerp(P[i - 1][1], P[i][1], f)]); return Q; } d -= L; Q.push(P[i]); } return Q; };
 const firstHit = (P, a) => { const n = [cos(a), sin(a)], v = p => p[0] * n[0] + p[1] * n[1]; for (let i = 1; i < P.length; i++) if (v(P[i]) >= .9995) { const f = cl((.9995 - v(P[i - 1])) / (v(P[i]) - v(P[i - 1]) || 1)); return [lerp(P[i - 1][0], P[i][0], f), lerp(P[i - 1][1], P[i][1], f)]; } return P[P.length - 1]; };
 F.QQ55 = lesson({
-  skin, n: 12, ask: 3, feats: ['Brainteasers', 'Quant puzzles', 'Interview questions'], mood: 'day', look: look([.6, .64, .72], [.76, .78, .82], { key: [1.08, 1.08, 1.1] }), post: paper, music: 'doc*.6', cy: [820, 940, 660], y0: 992, rowZ: 46, rowH: 60,
+  skin, n: 12, ask: 3, feats: ['Brainteasers', 'Quant puzzles', 'Interview questions'], mood: 'day', look: look([.6, .64, .72], [.76, .78, .82], { key: [1.08, 1.08, 1.1] }), post: paper, music: 'doc*.6', cy: [820, 940, 685], y0: 992, rowZ: 46, rowH: 60,
   cast: { d: ['s2 h:side/brown t:puffer/red l:navy f:brown nomark hat:beanie/yellow', 0, 0, 0, { to: 'cam', arm: 'rest' }] },
   acts: { 11: 'd:happy+think' },
   facts: [['2@straight', '', 'a straight road'], ['2@1', '', '1 km away', 'g'], ['2@idea', '', 'which way? no idea', 'r']],
@@ -129,8 +129,8 @@ F.QQ63 = lesson({
     s.sfx.push(...on6.map(t => ({ n: 'click', t, g: .4 })), { n: 'wrong', t: b3 + .5, g: .3 }, { n: 'wrong', t: all7 + .5, g: .3 }, { n: 'wrong', t: all8 + .5, g: .3 }, { n: 'ding', t: chk + 1.2, g: .4 });
     const rest = { at: [0, 0, 0], az: 0, el: 2, fov: 34, h: 14.2 }; orbit(s, keys([0, .2, 0], 2, rest, 14.4, 4, 6), .1);
     const sg = signboard(s, 'POINT72', 'Red and green lights #63', [0, .2, 0], 2);
-    const man = s.P.m.root; const box = G(B(.78, .46, .28, '#d8a060', 0, 0, 0), B(.84, .09, .32, '#b97a35', 0, .46, 0)); const blink = N(7, i => { const o = up(circ(.085, 14), ['#ff4f3c!', '#43d46a!', '#ffd23c!'][i % 3], -.36 + i * .12, .6 + .12 * sin(i * 2.4), .17, .03); box.add(o); return o; }); box.position.set(.34, .28, .4); box.scale.setScalar(.72); man.add(box);
-    const come = guest(s, 'm', { x: 500, y: 640, h: 235 });
+    const man = s.P.m.root; const box = G(B(.78, .46, .28, '#d8a060', 0, 0, 0), B(.84, .09, .32, '#b97a35', 0, .46, 0)); const blink = N(7, i => { const o = up(circ(.085, 14), ['#ff4f3c!', '#43d46a!', '#ffd23c!'][i % 3], -.36 + i * .12, .6 + .12 * sin(i * 2.4), .17, .03); box.add(o); return o; }); box.position.set(.4, .52, .42); box.scale.setScalar(.72); man.add(box);
+    const come = guest(s, 'm', { x: 470, y: 585, h: 235 });
     return t => { sg(t); const q = state(t), grow = eio((t - t7) / .6);
       lamps.forEach((o, i) => { const sw = .05 * sin(t * 1.3 + i * .7); o.visible = i < 8 || (t < bq) || (t > t7); const x = t < s.u[5].s - .1 ? X(i) : lerp(XL(i, 8), X(i), grow); const drop = i === 8 && t > t7 && t < t7 + .6 ? 3 * (1 - eo((t - t7) / .5)) : 0; o.position.set(x, .2 + drop, .05); o.rotation.z = sw * .5;
         let c = q.c[i]; if (t >= s.gst) c = Math.floor(t * 3 + i) % 2 ? 1 + (i % 2) : 0; o.sk.forEach((g, j) => { g.visible = j === c; }); o.halo.visible = c > 0; o.halo.scale.setScalar(.96 + .04 * sin(t * 4 + i)); });
@@ -211,7 +211,7 @@ F.QQ133 = lesson({
     const R = s.u;
     if (t > T.s6 && t < R[6].s - .1) { [[0, 2], [2, 5], [5, 6], [6, 7], [7, 10]].forEach(([a, b], i) => { const at = lerp(T.s6, T.s6e, i / 4); if (abs(b - a) > 1) arc(a, b, 'b', f(at), `${b - a}`); else arc(a, b, 'b', f(at), '1'); });
       if (t > T.fail) { arc(10, 0, 'r', cl((t - T.fail) / .6), '10 m'); const p = P([X(5), 0, 0]); k.cross(p[0], p[1], 60, 'r', cl((t - T.fail - .5) / .3), 18); } }
-    if (t > T.s7 && t < R[8].s - .2) { [[0, 5], [5, 7], [7, 10]].forEach(([a, b], i) => arc(a, b, 'b', f(T.s7 + i * .6), `${b - a} m`)); [[10, 6], [6, 2], [2, 0]].forEach(([a, b], i) => arc(a, b, 'g', f(T.bk + i * .6), `${a - b} m`, true)); 
+    if (t > T.s7 && t < R[8].s + .25) { [[0, 5], [5, 7], [7, 10]].forEach(([a, b], i) => arc(a, b, 'b', f(T.s7 + i * .6), `${b - a} m`)); [[10, 6], [6, 2], [2, 0]].forEach(([a, b], i) => arc(a, b, 'g', f(T.bk + i * .6), `${a - b} m`, true)); 
       if (t > R[7].s) { k.dim([X(0), 1.4, 0], [X(5), 1.4, 0], '', 'r', { k: k.on('8@5', .5), w: 14 }); if (k.past('8@5')) k.tag('longest: 5 m', [540, 345], 'r', { z: 58, k: k.on('8@5', .3) }); } }
     if (t > T.n9 && t < R[11].s - .4) { const p = P([X(2), 0, 0]); const r = 70 + 6 * sin(t * 7); if (t < T.o10 + 1) k.pts(N(29, j => [p[0] + r * .75 * cos(j / 28 * TAU), p[1] + r * sin(j / 28 * TAU)]), 'g', 11, { a: k.on('9@first', .3) }); if (k.past('9@one') && t < T.o10) k.tag('one way only', [p[0] + 60, P([X(2), 1.6, 0])[1]], 'g', { z: 52, k: k.on('9@one', .3) }); }
     if (t > T.o10) { arc(0, 5, 'r', cl((t - T.o10) / .8), '5 m'); if (t > s.wt(10, '5') - .1) k.dim([X(0), -.1, 1.5], [X(5), -.1, 1.5], '5 m, no way round it', 'r', { k: k.on('10@5', .5), z: 48 }); }
@@ -260,7 +260,7 @@ F.QQ256 = lesson({
     const come = guest(s, 's', { x: 420, y: 610, h: 230 });
     return t => { sg(t); const q = state(t), prev = state(t - .18), gone = cl((t - out - .15) / .35), moving = t > t6 && t < t7 || t > g10 && t < g11 + 1.5;
       fires.forEach((o, i) => { const a = prev.spot[i], b = q.spot[i]; let x = b[0], z = b[1]; if (!moving) { const p2 = state(t - .09).spot[i]; x = (a[0] + p2[0] + b[0]) / 3; z = (a[1] + p2[1] + b[1]) / 3; }
-        o.position.set(x, hop(t, w(2, '8') + i * .09, .4, .35), z); const born = back(cl((t - 1.5 - i * .06) / .4)); o.scale.setScalar(Math.max(.01, born * 1.1));
+        o.position.set(x, hop(t, w(2, '8') + i * .09, .4, .35), z); o.visible = !(t > s.u[7].s - .1 && z > Z(7) + .5); const born = back(cl((t - 1.5 - i * .06) / .4)); o.scale.setScalar(Math.max(.01, born * 1.1));
         const f = 1 + .12 * sin(t * 11 + i * 2.1); o.fl.visible = gone < 1; o.fl.scale.set(1 - gone * .8, Math.max(.01, f * (1 - gone)), 1); o.fl.rotation.z = -1.1 * hop(t, out, .5, 1) + .06 * sin(t * 7 + i); o.glow.visible = gone < .5;
         o.smoke.forEach((m, j) => { const age = ((t - out) * .9 + j / 3 + i * .13) % 1; m.visible = gone > .7; m.position.set(.12 * sin(t * 2 + j + i), .15 + age * 1.1, -age * .25); m.scale.setScalar(.4 + age); }); });
       // sparks running out from the first fire: along its row, column and both diagonals
