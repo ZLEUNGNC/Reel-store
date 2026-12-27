@@ -43,13 +43,13 @@ F.QQ60 = lesson({
     // the ten ways to turn it
     for (let i = 0; i < 10; i++) { const q = P(rp(i, .9, .11)), a = cl((t - J.dial - i * .06) / .2); word(g, String(i), q, q[3] * .26, CR, a); if (t > J.ways && t < J.zero - .1) { const lit = cl((t - J.ways - i * .09) / .1) * (1 - cl((t - J.ways - i * .09 - .25) / .15)); if (lit > 0) ring(k, q[0], q[1], q[3] * .3, q[3] * .26, 1, 9 * lit); } }
     { const q = P(rp(0, .9, .11)); if (past('8@nobody\'s')) k.cross(q[0], q[1], q[3] * .2, '#9c1c08', on('8@nobody\'s', .35), 12); }
-    if (t > J.dial + .4 && t < J.pile + 3 && !past(9)) k.tag('10 ways to turn', P([0, .1, 0]), 'w', { k: cl((t - J.dial - .4) / .3), z: 40 });
+    if (t > J.dial + .4 && t < J.pile && !past(9)) k.tag('10 ways to turn', P([0, .1, 0]), 'w', { k: cl((t - J.dial - .4) / .3), z: 40 });
     // the ten matches: one to a card, each flies to the turn that makes it right
     if (t > J.pile) { const seen = {}; const order = [0, 1, 2, 3, 4, 5, 6, 8, 9, 7]; order.forEach((c, m) => { const d = SPIN[c], nth = (seen[d] = (seen[d] || 0) + 1) - 1, t0 = m < 9 ? J.fly + m * .14 : J.last, e = eio((t - t0) / .5);
       const home = P([((m % 4) - 1.5) * .34 + (m > 7 ? .34 : 0), .15, (Math.floor(m / 4) - 1) * .34]), to = P(rp(d, nth ? 1.2 : .88, .12)), r = home[3] * .155, hop = -70 * sin(PI * e); const x = lerp(home[0], to[0], e), y = lerp(home[1], to[1] - (nth ? 0 : to[3] * .2), e) + hop;
       k.disc(String(c + 1), x, y, r, t > t0 + .5 && m === 9 ? 'r' : CR, { k: cl((t - J.pile - m * .05) / .25), tc: m === 9 && t > t0 + .5 ? CR : BK }); });
       if (past('10@2')) { const q = P(rp(5, .9, .11)); ring(k, q[0], q[1], q[3] * .34, q[3] * .3, on('10@2', .35), 13); }
-      if (t < J.fly - .1) k.tag('10 matches', P([0, .15, .66]), 'w', { k: cl((t - J.pile - .3) / .3), z: 42 }); if (past('10@2')) k.tag(past('11@yes') ? '2 right!' : 'turn 5', P([0, .1, 0]), 'r', { k: on('10@2', .35), z: 48 }); }
+      if (!past(8)) k.tag('10 matches', P([0, .15, .66]), 'w', { k: cl((t - J.pile - .3) / .3), z: 42 }); if (past('10@2')) k.tag(past('11@yes') ? '2 right!' : 'turn 5', P([0, .1, 0]), 'r', { k: on('10@2', .35), z: 48 }); }
   },
 });
 // ------------------------------------------------------------------ 62 · sixteen wrestlers. They stand in a block, then one goes to the middle and the circle turns. The red holds stay where they are
@@ -60,7 +60,7 @@ F.QQ62 = lesson({
   skin, n: 13, ask: 4, feats: ['Quant puzzles', 'Logic games', 'Sequences'], mood: 'day', look: LOOK, post: vase(clay), music: 'march*.45', cy: [800, 930, 602], y0: 990, rowH: 62,
   facts: [['2@16', 'wrestlers', '16', 'r'], ['2@else', '', 'everyone fights everyone', 's'], ['3@once', 'fights a day', '1 each']],
   work: [['6@15', '15 to fight: at least {r|15} days'], ['7@middle', '1 in the middle, 15 round him'], ['9@turn', 'turn 1 place: all new pairs'], ['10@15', '15 days, no fight twice']], answer: ['11@15', '15 days'],
-  cast: { w: ['s2 h:bun/black t:tee/black l:black f:brown beard:black nomark', 0, 0, 0, { to: 'cam', arm: 'rest', nolook: 1 }] }, acts: { 12: 'w:tired+droop', 13: 'w:sad+droop' },
+  cast: { w: ['s2 h:buzz/black t:tee/white l:black f:brown beard:black nomark', 0, 0, 0, { to: 'cam', arm: 'rest', nolook: 1 }] }, acts: { 12: 'w:tired+droop', 13: 'w:sad+droop' },
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o; s.add(B(40, .2, 40, '#7d746a', 0, -.45, 0), C(2.75, 2.75, .2, '#c4bbae', 0, -.2, 0, 90), T(2.75, .05, BK, 0, 0, 0, 110).rx(PI / 2), T(2.55, .016, BK, 0, .004, 0, 100).rx(PI / 2));
     const men = N(16, () => { const m = fighter(); s.add(m); return m; });
@@ -69,7 +69,7 @@ F.QQ62 = lesson({
     s.day = t => { if (t < J.run) return eio((t - J.t1) / .8); const u = cl((t - J.run) / (J.end - J.run)) * 13, i = Math.floor(u); return Math.min(14, 1 + i + eio((u - i) / .65)); };
     s.where = (i, t) => { const a = block4(i), m = i === 15 ? eio((t - J.mid) / .8) : eio((t - J.circ - i * .03) / .8); const d = s.day(t), j = i + d; const b = i === 15 ? [0, 0, 0] : slot(j); return [lerp(a[0], b[0], m), 0, lerp(a[2], b[2], m)]; };
     s.sfx.push(...N(16, i => ({ n: 'pop', t: J.in + i * .04, g: .15 })), { n: 'thud', t: J.same, g: .5 }, { n: 'swoop', t: J.mid, g: .4 }, { n: 'swish', t: J.t1, g: .5 }, ...N(13, i => ({ n: 'tick', t: J.run + (J.end - J.run) * i / 13, g: .4 })));
-    const towel = G(...[-1, 1].map(q => R(.11, .36, .05, CM, q * .17, .72, .2, .02)), T(.17, .045, CM, 0, 1.1, .03, 20).rx(PI / 2)); s.P.w.root.add(towel, S(.3, BK, 0, .66, .07, 2).sc(1, .9, .75), T(.27, .045, CM, 0, .56, .07, 26).rx(PI / 2)); const him = guest(s, 'w', { x: 540, y: 565, h: 220 });
+    const towel = G(...[-1, 1].map(q => R(.11, .36, .05, BK, q * .17, .72, .2, .02)), T(.17, .045, BK, 0, 1.1, .03, 20).rx(PI / 2)); s.P.w.root.add(towel, S(.3, BK, 0, .66, .07, 2).sc(1, .9, .75), T(.27, .045, CM, 0, .56, .07, 26).rx(PI / 2)); const him = guest(s, 'w', { x: 540, y: 565, h: 220 });
     const k0 = sign_(s, 'FLOW TRADERS', 'Everybody fights everybody #62', 3.6, 2.6, .1), cam = (el, h) => ({ at: [0, .25, 0], el, h });
     orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.6], h: 6.04 }, 0], [{ t: .95 }, cam(46, 10.6), 1.8], [4, cam(48, 10.8), 1], ['6+-.8', cam(52, 12.2), 1.1]], .12);
     return t => { him(t); const fight = Math.max(cl((t - J.same) / .2) * (1 - cl((t - w(4) + .2) / .3)), 0); men.forEach((m, i) => { const p = s.where(i, t); const b = fight * .06 * abs(sin(t * 9 + (i % 2) * 1.5)); m.position.set(p[0], b, p[2]); m.scale.setScalar(1.28 * pop(t, J.in + i * .04)); }); };
@@ -134,8 +134,8 @@ F.QQ113 = lesson({
     if (t > J.h1 && t < J.pairs - .1) { for (const [t0, t1, lab_, off, best] of [[J.h1, J.h2 - .2, 'heaviest', 0, (a, b) => WT[a] > WT[b] ? a : b], [J.h2, J.h2 + 1.6, 'lightest', 9, (a, b) => WT[a] < WT[b] ? a : b]]) { if (t < t0 || t > (off ? J.pairs : J.h2)) continue; const n = Math.min(9, 1 + Math.floor(9 * cl((t - t0) / (t1 - t0)) * .999)); let c = 0; for (let j = 1; j < n; j++) c = best(c, j); mark(c, 'r', 1, 11); mark(n, BK, 1, 9); k.tag(`goes: ${off + n}`, P([0, 2.75, 0]), 'r', { z: 76 }); k.tag(`find the ${lab_}`, P([0, 2.33, 0]), 'w', { z: 48 }); } }
     if (t > J.go5 && t < J.sort) { for (let p = 0; p < 5; p++) { const q = P([PX[p], PY[p] - .33, .45]); k.disc(String(p + 1), q[0], q[1], 40, CR, { k: cl((t - J.go5 - p * .12) / .25), tc: BK }); } k.tag('5 goes', P([0, 3.05, 0]), 'r', { k: on('7@5', .3), z: 72 }); }
     // two groups
-    if (t > J.sort + .4) { k.tag('went down', P([-1.55, 1.3, 0]), 'w', { k: cl((t - J.sort - .4) / .3), z: 44 }); if (t > J.sortU + .4) k.tag('went up', P([-1.65, 2.95, 0]), 'w', { k: cl((t - J.sortU - .4) / .3), z: 44 }); }
-    for (const [t0, list, best, y, word_] of [[J.a4, H, (a, b) => WT[a] > WT[b] ? a : b, 1.3, 'heaviest'], [J.b4, L, (a, b) => WT[a] < WT[b] ? a : b, 2.95, 'lightest']]) { if (t < t0 + .2) continue; const u = (t - t0 - .3) / .35, n = Math.max(1, Math.min(4, 1 + Math.floor(u))); let c = list[0]; for (let j = 1; j < n; j++) c = best(c, list[j]); if (u < 4) { mark(c, 'r', 1, 10); mark(list[n], BK, 1, 8); } else { c = best(c, list[4]); mark(c, 'r', 1, 13); const p = body(c); k.tag(word_, p, 'r', { dy: -p[3] * .78, k: cl((u - 4) / .8), z: 46 }); } k.tag(`${Math.max(0, Math.min(4, Math.floor(u) + 1))} goes`, P([1.55, y, 0]), 'r', { k: cl((t - t0 - .2) / .3), z: 52 }); }
+    const sum = past('10@5'); if (t > J.sort + .4) { k.tag('went down', P([-1.55, 1.3, 0]), 'w', { k: cl((t - J.sort - .4) / .3), z: 44 }); if (t > J.sortU + .4 && !sum) k.tag('went up', P([-1.65, 2.95, 0]), 'w', { k: cl((t - J.sortU - .4) / .3), z: 44 }); }
+    for (const [t0, list, best, y, word_] of [[J.a4, H, (a, b) => WT[a] > WT[b] ? a : b, 1.3, 'heaviest'], [J.b4, L, (a, b) => WT[a] < WT[b] ? a : b, 2.95, 'lightest']]) { if (t < t0 + .2) continue; const u = (t - t0 - .3) / .35, n = Math.max(1, Math.min(4, 1 + Math.floor(u))); let c = list[0]; for (let j = 1; j < n; j++) c = best(c, list[j]); if (u < 4) { mark(c, 'r', 1, 10); mark(list[n], BK, 1, 8); } else { c = best(c, list[4]); mark(c, 'r', 1, 13); const p = body(c); if (!(sum && word_ === 'lightest')) k.tag(word_, p, 'r', { dy: -p[3] * .78, k: cl((u - 4) / .8), z: 46 }); } if (!(sum && word_ === 'lightest')) k.tag(`${Math.max(0, Math.min(4, Math.floor(u) + 1))} goes`, P([1.55, y, 0]), 'r', { k: cl((t - t0 - .2) / .3), z: 52 }); }
     if (past('10@5')) { const a = [['10@5', '5', 0], ['10@4', '+ 4', 1], ['10@4#2', '+ 4', 2]]; for (const [w_, str, i] of a) if (past(w_) && !past('11@13')) k.tag(str, P([(i - 1) * 1.05, 3.14, 0]), 'r', { k: on(w_, .3), z: 64 }); if (past('11@13')) k.tag('13 goes', P([0, 3.14, 0]), 'r', { k: on('11@13', .3), z: 68 }); }
   },
 });
@@ -149,7 +149,7 @@ F.QQ114 = lesson({
   skin, n: 13, ask: 4, feats: ['Quant puzzles', 'Logic games', 'Mental maths'], mood: 'day', look: LOOK, post: vase(clay), music: 'heist*.45', cy: [800, 925, 610], y0: 990, rowH: 62,
   facts: [['2@16', 'runners', '16', 'r'], ['2@faster', '', 'faster always wins', 's'], ['3@15', 'races so far', '15']],
   work: [['7@beat', 'only the winner can beat him'], ['8@4', 'winner ran {r|4} races: {r|4} names'], ['10@4', 'a knockout of those {r|4}'], ['10@3', '4 runners need {r|3} races']], answer: ['11@3', '3 more races'],
-  cast: { r: ['s2 h:curly/black t:tee/white l:white f:white nomark', 0, 0, 0, { to: 'cam', arm: 'rest', nolook: 1 }] }, acts: { 12: 'r:cry+rub', 13: 'r:sad+rub' },
+  cast: { r: ['s2 h:curly/black t:tee/white l:white f:white nomark', 0, 0, 0, { to: 'cam', arm: 'rest', nolook: 1 }] }, acts: { 12: 'r:cry+droop', 13: 'r:sad+droop' },
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o; s.add(B(40, .2, 40, '#7d746a', 0, -.5, 0));
     // the vase behind: foot, belly, neck and two handles, with a running track round its foot

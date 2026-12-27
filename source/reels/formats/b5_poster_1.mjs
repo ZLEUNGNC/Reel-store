@@ -171,8 +171,8 @@ F.QQ10 = lesson({
     signOn0(s, 'OPTIVER', 'Fifteen and fourteen #10', 0, 0, 1.4);
     orbit(s, [[{ t: 0 }, { at: [0, 0, 0], az: 0, el: 89.9, h: 17, fov: 7 }, 0], [{ t: 1.2 }, tilt(17, 72, [0, 0, .2], 0, 14), 1.3], [{ t: s.u[3].s - .3 }, tilt(17.5, 74, [0, 0, 0], 0, 14), 1], [{ t: s.wt(5) - .3 }, tilt(23.5, 74, [0, 0, -.35], 0, 14), 1], [{ t: X.quip }, tilt(23, 50, [1.3, 0, .8], 0, 22), 1.1]], .08);
     const man = guest(s, 'r', { from: 'right', x: 850, y: 640, h: 290, yaw: -.3, keep: 1 }); paint(s, 'r', WHT);
-    const spoon = G(S(.075, BLK, 0, .34, -.012, 2).sc(1, 1.45, .4), S(.058, YEL, 0, .34, .012, 2).sc(1, 1.45, .4), B(.04, .3, .03, BLK, 0, .0, 0)); spoon.position.set(0, -.02, .06); spoon.rz(.45); spoon.scale.setScalar(2.1); spoon.in(s.P.r.arms[1].grip);
-    return t => { man(t); const { i } = s.gapAt(t), now = s.snaps[i], before = s.snaps[Math.max(0, i - 1)]; const k = i ? eio((t - now.t) / Math.min(.3, .9 * ((s.snaps[i + 1]?.t ?? 1e9) - now.t))) : 1;
+    const spoon = G(S(.075, BLK, 0, .34, -.012, 2).sc(1, 1.45, .4), S(.058, YEL, 0, .34, .012, 2).sc(1, 1.45, .4), B(.04, .3, .03, BLK, 0, .0, 0)); s.add(spoon);
+    return t => { man(t); spoon.visible = t >= s.gst + .3; if (spoon.visible) { const pry = sin(PI * cl((t - X.spoon - .2) / .5)) + sin(PI * cl((t - X.spoon - .55) / .5)); place(s, t, spoon, { x: 610, y: 790 - 30 * pry, h: 420, up: .2, roll: 2.15 - .45 * pry, near: .45 }); } const { i } = s.gapAt(t), now = s.snaps[i], before = s.snaps[Math.max(0, i - 1)]; const k = i ? eio((t - now.t) / Math.min(.3, .9 * ((s.snaps[i + 1]?.t ?? 1e9) - now.t))) : 1;
       const board = t > X.board && t < X.quip + .2;
       ORDER.forEach((n, j) => { const o = tiles[n]; const a = before.pos[n], b = now.pos[n]; let x = PX(lerp(a[1], b[1], k)), z = PX(lerp(a[0], b[0], k)), y = 0, ry = 0, sc = 1; const born = cl((t - .9 - j * .04) / .3); o.visible = born > 0; y += 2 * (1 - eo(born));
           const sel = (n === 14 && t > X.f14) || (n === 15 && t > X.f15); o.show_(sel ? 1 : 0);
