@@ -19,10 +19,10 @@ const span = (o, a, b, k, y) => { o.visible = k > 0; if (k <= 0) return; const d
 
 // ------------------------------------------------------------------ 268 · square neighbours. Fifteen cards in three columns, first in number order, then in a snake
 const PATH = [8, 1, 15, 10, 6, 3, 13, 12, 4, 5, 11, 14, 2, 7, 9];
-const slot = i => { const r = Math.floor(i / 3), c = i % 3; return [(c - 1) * 2.45, (r - 2) * 1.5]; };
+const slot = i => { const r = Math.floor(i / 3), c = i % 3; return [(c - 1) * 2.45, (r - 2) * 1.4]; };
 const snake = i => { const r = Math.floor(i / 3), c = i % 3; return slot(r * 3 + (r % 2 ? 2 - c : c)); };
 F.QQ268 = lesson({
-  skin, n: 13, ask: 4, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'day', look: look([.82, .7, .56], [.9, .8, .64], { key: [1.14, 1.1, 1.04] }), post: paper, music: 'funk*.55', cy: [830, 930, 655], y0: 992, rowZ: 46, rowH: 60,
+  skin, n: 13, ask: 4, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'day', look: look([.82, .7, .56], [.9, .8, .64], { key: [1.14, 1.1, 1.04] }), post: paper, music: 'funk*.55', cy: [830, 930, 645], y0: 992, rowZ: 46, rowH: 60,
   cast: { v: ['s3 h:bun/ginger t:hoodie/yellow l:navy f:white nomark lash', 0, 0, 0, { to: 'cam', arm: 'hold' }] },
   acts: { 12: 'v:shock+hold' },
   facts: [['2@15', '', 'cards 1 to 15'], ['3@next', 'neighbours', 'make a square', 'g'], ['3@4', '', '4, 9, 16, 25', 'b']],
@@ -47,7 +47,7 @@ F.QQ268 = lesson({
     const tb = w(11, 'backwards', -.2);
     s.T = { EX, t8, t1, t9, t7, tEnd, said, tm, tb };
     s.sfx.push(...N(15, i => ({ n: 'paper', t: w(2, '15', -.4) + i * .07, g: .12 })), ...EX.map(e => ({ n: 'ding', t: e.t, g: .25 })), { n: 'slide', t: tm, g: .5 }, ...said.map(t => ({ n: 'click', t, g: .35 })), { n: 'swoosh', t: tb, g: .4 });
-    const rest = { at: [0, 0, 0], az: 0, el: 62, fov: 34, h: 17.8 }; orbit(s, [...keys([0, .2, -1], 62, rest, 15.6, 4, 6), [12 + '+-.6', { ...rest, at: [0, 0, -1.2], h: 19 }, .8]], .1);
+    const rest = { at: [0, 0, -.45], az: 0, el: 62, fov: 34, h: 18.2 }; orbit(s, [...keys([0, .2, -1], 62, rest, 15.6, 4, 6), [12 + '+-.6', { ...rest, at: [0, 0, -1.2], h: 19 }, .8]], .1);
     const sg = signboard(s, 'CITADEL', 'Square neighbours #268', [0, .2, -1], 62);
     const man = s.P.v.root; man.add(G(R(.4, .52, .04, '#fffdf7', 0, 0, 0, .02), up(circ(.11, 20), '#e8442c', 0, .26, .04, .02)).at(0, .5, .5));
     const come = guest(s, 'v', { x: 330, y: 590, h: 185, from: 'left' });
@@ -55,7 +55,7 @@ F.QQ268 = lesson({
     return t => { sg(t);
       const pos = N(15, i => where(i + 1, t));
       card.forEach((c, i) => { const n = i + 1, born = t < 2.0 ? 1 : 1; const dealt = cl((t - w(2, '15', -.4) - i * .07) / .3);
-        const ex = EX.find((e, j) => t >= e.t && t < (EX[j + 1] ? EX[j + 1].t : s.u[2].e + .2) && (e.a === n || e.b === n));
+        const ex = EX.find((e, j) => t >= e.t && t < (EX[j + 1] ? EX[j + 1].t : s.u[2].e - .05) && (e.a === n || e.b === n));
         const walked = t >= said[PATH.indexOf(n)];
         const end = (n === 8 && t >= t8 && t < said[0]) || (n === 9 && t >= t9 && t < said[14]);
         const other = (n === 1 && t >= t1 && t < t9) || (n === 7 && t >= t7 && t < tEnd);
@@ -71,11 +71,11 @@ F.QQ268 = lesson({
     const { t, s, P } = k, T = s.T; if (t < 2.3) return;
     const where = n => { const a = slot(n - 1), b = snake(PATH.indexOf(n)), q = eio((t - T.tm - (n % 5) * .04) / .8); return [lerp(a[0], b[0], q), .2 + sin(PI * q) * .5, lerp(a[1], b[1], q)]; };
     for (let n = 1; n <= 15; n++) { const q = cl((t - s.wt(2, '15') + .4 - (n - 1) * .07 - .1) / .2); if (t < s.wt(2, '15') - .5) k.tag(String(n), where(n), 'w', { z: 72, plain: true }); else if (q > 0) k.tag(String(n), where(n), 'w', { z: 72, plain: true }); }
-    T.EX.forEach((e, j) => { const end = T.EX[j + 1] ? T.EX[j + 1].t : s.u[2].e + .2; if (t >= e.t && t < end) k.tag(e.str, [0, 0, 4.7], 'g', { k: cl((t - e.t) / .25), z: 68 }); });
-    const lone = (n, at, to) => { if (t < at || t >= to) return; const p = P(where(n)); k.tag('only 1 line', [p[0], p[1]], 'r', { k: cl((t - at) / .25), z: 46, dy: -82, dx: n === 9 ? -20 : 0 }); };
+    T.EX.forEach((e, j) => { const end = T.EX[j + 1] ? T.EX[j + 1].t : s.u[2].e - .05; if (t >= e.t && t < end) k.tag(e.str, [0, 0, -3.8], 'g', { k: cl((t - e.t) / .25), z: 68 }); });
+    const lone = (n, at, to) => { if (t < at || t >= to) return; const p = P(where(n)); k.tag('only 1 line', [p[0], p[1]], 'r', { k: cl((t - at) / .25), z: 42, dy: -64, dx: n === 9 ? -20 : 0 }); };
     lone(8, T.t8, T.tEnd); lone(9, T.t9, T.tEnd);
-    if (t >= T.tEnd && t < T.said[0]) [8, 9].forEach(n => { const p = P(where(n)); k.tag('END', [p[0], p[1]], 'r', { k: cl((t - T.tEnd) / .25), z: 56, dy: -84 }); });
-    if (t >= T.tb && t < s.u[11].s) { const a = P(where(9)), b = P(where(8)); k.tag('or backwards', [540, a[1] + 92], 'b', { k: cl((t - T.tb) / .3), z: 52 }); }
+    if (t >= T.tEnd && t < T.said[0]) [8, 9].forEach(n => { const p = P(where(n)); k.tag('END', [p[0], p[1]], 'r', { k: cl((t - T.tEnd) / .25), z: 46, dy: -66 }); });
+    if (t >= T.tb && t < s.u[11].s) { const a = P(where(9)), b = P(where(8)); k.tag('or backwards', [540, 334], 'b', { k: cl((t - T.tb) / .3), z: 52 }); }
   },
 });
 
@@ -85,7 +85,7 @@ const SX = i => (i - 3.5) * 1.17, top = i => J[i] === 1 ? .3 : .68;
 const arc = (a, b, h, n = 24) => N(n + 1, i => { const q = i / n; return [lerp(SX(a), SX(b), q), lerp(top(a), top(b), q) + sin(PI * q) * h, 0]; });
 F.QQ335 = lesson({
   skin, n: 12, ask: 3, feats: ['Quant puzzles', 'Logic games', 'Interview questions'], mood: 'day', look: look([.6, .82, .95], [.86, .93, .9]), post: paper, music: 'folk*.55', cy: [820, 930, 650], y0: 992, rowZ: 46, rowH: 60,
-  cast: { h: ['s2 h:curtain/brown t:puffer/red l:khaki f:brown nomark hat:beanie/yellow', 0, 0, 0, { to: 'cam', arm: 'rest' }] },
+  cast: { h: ['s2 h:curtain/brown t:puffer/red l:navy f:brown nomark hat:beanie/yellow', 0, 0, 0, { to: 'cam', arm: 'rest' }] },
   acts: { 11: 'h:sad+shrug' },
   facts: [['2@8', '', '8 stones'], ['2@furthest', 'number =', 'furthest jump', 'g'], ['3@last', '', 'get to the last one', 'b']],
   work: [['5@land', 'jump far: you land on {r|1, then 1}'], ['6@after', 'look one jump further ahead'], ['7@1', '1 → {g|3}, then on to the {g|4}'], ['9@4', '2 jumps: no further than the 4']], answer: ['10@3', '3 jumps'],
@@ -172,7 +172,7 @@ const sheet = (k, seed) => { const nx = 14, nz = 16, r = rng('crumple' + seed), 
 const nest = n => { let c = [0, 0]; for (let i = 0; i < n; i++) c = [MC[0] + M * c[0], MC[1] + M * c[1]]; return { c, hx: PW * M ** n, hz: PD * M ** n }; };
 F.QQ357 = lesson({
   skin, n: 12, ask: 3, feats: ['Brainteasers', 'Quant puzzles', 'Interview questions'], mood: 'day', look: look([.66, .84, .94], [.84, .92, .86], { key: [1.14, 1.12, 1.06] }), post: paper, music: 'quirky*.55', cy: [830, 920, 660], y0: 992, rowZ: 46, rowH: 60,
-  cast: { r: ['s4 h:mop/brown t:tee/teal l:khaki f:brown nomark hat:bucket/red', 0, 0, 0, { to: 'cam', arm: 'hold' }] },
+  cast: { r: ['s4 h:mop/brown t:tee/teal l:navy f:brown nomark hat:bucket/red', 0, 0, 0, { to: 'cam', arm: 'hold' }] },
   acts: { 11: 'r:sad+hold' },
   facts: [['2@map', '', 'a map of the park'], ['2@ball', '', 'screwed up, dropped', 'g'], ['3@above', 'a point', 'above its place?', 'b']],
   work: [['5@exact', 'the map has a copy of itself'], ['7@close', 'boxes close in on {g|1 point}'], ['8@tear', 'no tear: neighbours stay together'], ['9@Brouwer', 'Brouwer: 1 point stays put']], answer: ['10@yes', 'yes, always'],
@@ -223,12 +223,12 @@ F.QQ357 = lesson({
     const box = (n, c, q, y = .2, wd = 10, dash) => { if (q <= 0) return; const b = nest(n), m = 0; const C_ = [[-1, -1], [1, -1], [1, 1], [-1, 1], [-1, -1]].map(([a, d]) => [b.c[0] + a * b.hx, y, b.c[1] + d * b.hz]); k.path(C_, c, wd, { k: q, dash }); };
     const q3 = s.wt(3, 'point') - .1;
     if (t > q3 && t < s.u[3].s) { const p = P([MC[0] + .1, 2.1, MC[1]]), g = P([MC[0] + .1, -.1, MC[1]]); k.seg(p[0], p[1], g[0], lerp(p[1], g[1], cl((t - q3) / .5)), 'r', 9, { dash: [18, 16] }); k.disc('?', p[0], p[1], 56, 'r', { k: cl((t - q3) / .3), tc: '#ffffff' }); }
-    if (t > s.wt(5, 'whole') - .1 && t < s.u[5].s) k.tag('shows the whole park', P([0, 0, -4.1]), 'w', { k: cl((t - s.wt(5, 'whole') + .1) / .3), z: 52 });
+    if (t > s.wt(5, 'whole') - .1 && t < s.u[5].s) k.tag('shows the whole park', P([0, .3, 2.9]), 'w', { k: cl((t - s.wt(5, 'whole') + .1) / .3), z: 52 });
     const a = s.wt(5, 'exact') - .1; if (t > a && t < s.u[6].s) { box(1, 'r', cl((t - a) / .5), .15, 12, [26, 18]); if (t < s.u[5].s) k.tag('the ground under it', P([MC[0], .3, MC[1] + 2.35]), 'r', { k: cl((t - a - .2) / .3), z: 50 }); }
     if (t > T.tBox && t < T.tc[0] + .3) { box(2, 'g', cl((t - T.tBox) / .5), .2, 14); k.tag('that bit, on the map', P([nest(2).c[0], .3, nest(2).c[1] + 1.45]), 'g', { k: cl((t - T.tBox) / .3), z: 46 }); }
-    if (t >= s.wt(7, 'exactly') - .1 && t < s.u[7].s) { const p = P([STAY[0], 1.45, STAY[1]]); k.tag('says here = is here', [p[0], p[1] - 120], 'g', { k: cl((t - s.wt(7, 'exactly') + .1) / .3), z: 54 }); }
+    if (t >= s.wt(7, 'exactly') - .1 && t < s.u[7].s) { const p = P([STAY[0], 0, STAY[1]]); k.tag('says here = is here', [p[0] - 60, p[1] + 110], 'g', { k: cl((t - s.wt(7, 'exactly') + .1) / .3), z: 54 }); }
     if (t > s.wt(8, 'pulled') - .2 && t < s.u[8].s) k.tag('no rips', P([MC[0], 3.3, MC[1]]), 'b', { k: cl((t - s.wt(8, 'pulled') + .2) / .3), z: 54 });
-    if (t > s.wt(9, 'point') - .1 && t < s.u[10].s) { const p = P([STAY[0], 2.6, STAY[1]]); k.tag('this one stays', [p[0] - 30, p[1] - 90], 'r', { k: cl((t - s.wt(9, 'point') + .1) / .3), z: 54 }); }
+    if (t > s.wt(9, 'point') - .1 && t < s.u[10].s) { const p = P([STAY[0], 0, STAY[1]]); k.tag('this one stays', [p[0] - 40, p[1] + 190], 'r', { k: cl((t - s.wt(9, 'point') + .1) / .3), z: 54 }); }
     if (t > s.wt(10, 'yes') && t < s.u[10].s) { const p = P([STAY[0], 2.6, STAY[1]]); k.tick(p[0] + 100, p[1], 46, 'n', cl((t - s.wt(10, 'yes')) / .35), 18); }
   },
 });
