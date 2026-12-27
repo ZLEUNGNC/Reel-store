@@ -1,0 +1,65 @@
+# QQ7 | rooftop-escape-7 | OPTIVER | Rooftop escape #7
+voices n=calm r=jack
+n: Optiver asked this question in a real interview.
+n: A runner's stuck on a roof in the corner. The helicopter's in the opposite corner.
+n: There are {twenty five|25} roofs, and each number's how high it is. He can step to any roof next door.
+n: Big jumps are dangerous. So he wants the route where the biggest jump is as small as possible.
+n: How big does that jump have to be?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Say he only ever heads towards the helicopter. However he does it, there's a jump of at least {six|6} somewhere.
+n: So let him go backwards as well. Now start with tiny jumps, and slowly allow bigger ones.
+n: With a limit of {one|1}, he can only get to one other roof. With {two|2}, it's still just that one.
+n: But with {three|3}, the way opens up. {seven|7}, {eight|8}, {five|5}, {five|5}, {six|6}, {eight|8}, {eight|8}, {nine|9}. Then {six|6}, {five|5} and {two|2}.
+n: So he goes down the side, along the bottom, and back up in the middle. It's longer. But nothing's ever more than {three|3}.
+n: And {two|2} wasn't enough. So the answer is {three|3}.
+r: I'd have just used the stairs.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ74 | four-boats-four-roofs-74 | JPMORGAN CHASE | Four boats four roofs #74
+voices n=calm d=grandpa
+n: {J P Morgan|JPMorgan} asked this question in a real interview.
+n: There's a flood. {four|4} boats have to pick people up from {four|4} roofs. One boat each.
+n: The numbers show how many minutes it takes each boat to get to each roof.
+n: What's the smallest total you can get?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: You could just let every boat take the nearest roof that's left. That's {two|2}, then {three|3}, then {five|5}, then {four|4}. So it's {fourteen|14}.
+n: Now look at the first boat. The least it can do is {two|2}. The second one can't do better than {three|3}. The third one can do {one|1}. And the last one can do {four|4}.
+n: That adds up to {ten|10}. But boats {two|2} and {three|3} both want roof C. So {ten|10} isn't possible.
+n: Somebody's got to give way. If boat {two|2} gives way, its next best is roof B, which is {four|4}. But that's the one boat {one|1} wanted.
+n: So give roof C to boat {three|3}, for {one|1} minute. Boat {one|1} keeps B, for {two|2}. Boat {four|4} keeps D, for {four|4}. And boat {two|2} takes A, for {six|6}.
+n: {two|2} plus {six|6} plus {one|1} plus {four|4} is {thirteen|13}. That's boat {two|2} going the long way round, so that everybody else gets their best one.
+n: If boat {three|3} gives way instead, it costs at least {four|4} more. So you can't beat it.
+n: So the answer is {thirteen|13} minutes.
+d: Can somebody go back for the dog?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ464 | lost-in-the-fog-464 | SQUAREPOINT CAPITAL | Lost in the fog #464
+voices n=calm w=liz
+n: Squarepoint asked this question in a real interview.
+n: You're lost in thick fog. There's a long, straight road exactly {one|1} kilometre away.
+n: But you've got no idea which direction it's in. You'll only see it when you're standing on it.
+n: What walk always finds the road?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: You can't just pick a direction and keep going. You might be walking away from it.
+n: So think about where the road could be. It's {one|1} kilometre away from where you started, in some direction.
+n: So draw a circle, {one|1} kilometre all the way round you. Wherever the road is, it has to just touch that circle.
+n: So if you walk the whole circle, you have to cross that spot at some point.
+n: So walk {one|1} kilometre, any way you like. Then turn, and go all the way round.
+n: The circle's {two|2} pi, which is {six point two eight|6.28} kilometres. Add on the first {one|1}, and that's {seven point two eight|7.28}, at the very worst.
+n: So the answer is {one|1} kilometre out, then all the way round the circle.
+w: I'd just wait for the fog to go.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ477 | finding-the-door-in-the-dark-477 | HUDSON RIVER TRADING | Finding the door in the dark #477
+voices n=calm m=uncle
+n: Hudson River Trading asked this question in a real interview.
+n: It's completely dark, and you're standing by a very long wall. Somewhere along it, there's a door.
+n: It could be on your left, or on your right. And you don't know how far.
+n: How do you find it without walking miles?
+n: Pause the video, try it yourself, and follow for more problems.
+n: If you pick one side and stick with it, you could walk forever. So you've got to keep turning round.
+n: You could go {one|1} step left, then {two|2} right, then {three|3} left. But if it's far away, all that going back and forth really adds up.
+n: So double it. Go {one|1} step one way, and come back. Then {two|2} the other way, and come back. Then {four|4}. Then {eight|8}.
+n: Say the door's {five|5} steps to your right. Go {one|1} left and back, {two|2} right and back, then {four|4} left and back. Now you're going right again, and this time you're going {eight|8}. So you walk straight into it.
+n: Because it doubles every time, all the walks before add up to less than the next one. So the waste never gets out of hand.
+n: At the very worst, you walk {nine|9} times as far as the door. However far away it is.
+n: So the answer is, keep swapping sides, and double it every time.
+m: There's a light switch, you know.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

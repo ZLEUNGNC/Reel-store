@@ -1,0 +1,65 @@
+# QQ39 | coats-in-the-dark-39 | MAN GROUP | Coats in the dark #39
+voices n=deep c=frman
+n: Man Group asked this question in a real interview.
+n: There are {one thousand|1,000} coats on a rack. And exactly {twenty|20} of them are inside out.
+n: Then the lights go off. You can't see which ones they are, and you can't feel it either.
+n: How do you make {two|2} piles with the same number inside out?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: You'll never find the {twenty|20}. But nobody said you had to find them.
+n: Take any {twenty|20} coats off the rack. That's your second pile.
+n: Say {six|6} of them happen to be inside out. Then there have to be {fourteen|14} left on the rack.
+n: And in your pile, {six|6} are inside out. So the other {fourteen|14} are the right way round.
+n: So now turn every coat in your pile the other way. The {six|6} turn right. And the {fourteen|14} turn inside out.
+n: So that's {fourteen|14} in your pile, and {fourteen|14} on the rack.
+n: And it doesn't matter how many you picked up. The rack's always missing exactly what you've got, so turning them over always matches.
+n: So the answer is, take any {twenty|20}, and turn them all inside out.
+c: Mine's the one with the keys in it.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ343 | the-vault-with-too-many-locks-343 | POINT72 | The vault with too many locks #343
+voices n=deep s=cock
+n: {Point seventy two|Point72} asked this question in a real interview.
+n: There are {five|5} guards, and one vault.
+n: Any {three|3} of them should be able to open it. But if there are only {two|2} of them, they can't.
+n: What's the fewest locks you need?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Pick any {two|2} of the guards. They're not allowed to get in. So there has to be a lock that neither of them can open.
+n: But if anybody else walks up, it's {three|3} guards. And {three|3} can always get in. So everybody else has to have that key.
+n: So that lock belongs to those {two|2}. They're the only ones without the key.
+n: Now pick a different {two|2}. They need a lock they can't open as well. And it can't be the same one, because at least one of these has got that key.
+n: So every pair needs a lock of its own. And with {five|5} guards, there are {ten|10} pairs.
+n: And with {ten|10} locks, it really works. Any {three|3} guards have got every key between them.
+n: So the answer is {ten|10} locks.
+s: I've left mine at home.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ58 | one-go-on-the-scales-58 | GOLDMAN SACHS | One go on the scales #58
+voices n=deep y=mafia
+n: Goldman Sachs asked this question in a real interview.
+n: There are {ten|10} sacks of gold coins. In a real sack, every coin's {ten|10} grams. In a fake one, they're all {nine|9}.
+n: Any number of the sacks could be fake. And you're only allowed to use the scales once.
+n: How do you find every fake sack?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: If you take {one|1} coin from each sack, and it's {three|3} grams short, you know {three|3} of them are fake. But you don't know which ones.
+n: So take a different number from each one. Try {one|1}, {two|2} and {three|3}. If it's {three|3} grams short, it could be the third sack. Or it could be the first {two|2} together.
+n: So you need numbers that never get mixed up like that. So keep doubling. {one|1}, {two|2}, {four|4}, {eight|8}, all the way up to {five hundred and twelve|512}.
+n: Put them all on the scales at once. Say it's {thirteen|13} grams short.
+n: There's only one way to make {thirteen|13} out of those. It's {eight|8}, plus {four|4}, plus {one|1}.
+n: So it's sacks {one|1}, {three|3} and {four|4}. And it works for any number.
+n: So the answer is, double the coins for each sack, and weigh them all together.
+y: Or you could just ask me nicely.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ369 | three-hats-on-the-plank-369 | SIG | Three hats on the plank #369
+voices n=deep b=grandpa
+n: {S I G|SIG} asked this question in a real interview.
+n: {three|3} people are standing in a line on a plank. There were {three|3} white hats and {two|2} black ones. Everybody's got one on, and the last {two|2} hats are gone.
+n: They can only see the hats in front of them. If you know your own colour, you get to say it. If you're wrong, you fall in.
+n: The person at the back says nothing. The one in the middle says nothing.
+n: What colour's the front person's hat?
+n: Pause the video, try it yourself, and follow for more problems.
+n: The one at the front can't see anything at all. But they heard {two|2} people saying nothing. And that's enough.
+n: Start at the back. If they could see {two|2} black hats, they'd know that theirs was white. There are only {two|2} black ones.
+n: They didn't say anything. So the {two|2} in front aren't both black. At least one of them's white.
+n: And the one in the middle's just worked that out as well. If they could see a black hat in front of them, then theirs would have to be the white one.
+n: But they didn't say anything either. So the hat in front of them isn't black.
+n: So the answer is white.
+b: Can we get down now?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

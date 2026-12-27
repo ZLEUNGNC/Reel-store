@@ -53999,6 +53999,5123 @@
 ]
 },
 {
+"id": "QQ77",
+"slug": "ladder-over-the-box-77",
+"firm": "JANE STREET",
+"title": "Ladder over the box #77",
+"voices": {
+"n": "calm",
+"b": "cock"
+},
+"lines": [
+{
+"who": "n",
+"text": "Jane Street asked this question in a real interview.",
+"files": [
+"rp_a27741786252"
+]
+},
+{
+"who": "n",
+"text": "A {five|5} metre ladder's leaning on a wall. There's a box in the way. It's {one|1} metre wide, and {one|1} metre tall.",
+"files": [
+"rp_08ceceacdc01"
+]
+},
+{
+"who": "n",
+"text": "The ladder just touches the corner of the box.",
+"files": [
+"rp_cd5c8aadb03c"
+]
+},
+{
+"who": "n",
+"text": "How high up the wall does it reach?",
+"files": [
+"rp_302fbc2f8622"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"rp_b240a2ac86b4"
+]
+},
+{
+"who": "n",
+"text": "Call the bit past the box x. And call the bit of wall above the box y.",
+"files": [
+"rp_8c068feb481f"
+]
+},
+{
+"who": "n",
+"text": "The {two|2} little triangles are the same shape. So x is to {one|1}, what {one|1} is to y. That means x times y is always {one|1}.",
+"files": [
+"rp_b47a4503fa93"
+]
+},
+{
+"who": "n",
+"text": "Now do Pythagoras on the whole thing. x plus {one|1}, squared. y plus {one|1}, squared. They've got to make {twenty five|25}.",
+"files": [
+"rp_edb0b08252c3"
+]
+},
+{
+"who": "n",
+"text": "Multiply it out, and you only ever see x plus y. So call that s. It turns into s plus {one|1}, squared, is {twenty six|26}.",
+"files": [
+"rp_72ba8ff0021b"
+]
+},
+{
+"who": "n",
+"text": "So s is about {four point one|4.1}. That's x and y added together. And they multiply to {one|1}.",
+"files": [
+"rp_4f48d55bd938"
+]
+},
+{
+"who": "n",
+"text": "So one of them's about {zero point two six|0.26}, and the other one's about {three point eight four|3.84}.",
+"files": [
+"rp_e12460e823df"
+]
+},
+{
+"who": "n",
+"text": "The ladder's steep, so the big one's up the wall. Add on the {one|1} metre for the box.",
+"files": [
+"rp_0f72bee06d47"
+]
+},
+{
+"who": "n",
+"text": "So the answer is about {four point eight four|4.84} metres.",
+"files": [
+"rp_e14ccf21123c"
+]
+},
+{
+"who": "b",
+"text": "Couldn't you just move the box?",
+"files": [
+"cock_45bbc40235b2"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ22",
+"slug": "one-siren-for-five-houses-22",
+"firm": "MILLENNIUM",
+"title": "One siren for five houses #22",
+"voices": {
+"n": "calm",
+"w": "frwoman"
+},
+"lines": [
+{
+"who": "n",
+"text": "Millennium asked this question in a real interview.",
+"files": [
+"rp_89a5f316d14c"
+]
+},
+{
+"who": "n",
+"text": "There are {five|5} houses on a map. You've got one siren, and you want everybody to hear it.",
+"files": [
+"rp_b02c063752d4"
+]
+},
+{
+"who": "n",
+"text": "The sound spreads out in a circle. And a bigger siren costs more.",
+"files": [
+"rp_294fab146e1f"
+]
+},
+{
+"who": "n",
+"text": "What's the smallest circle that covers all {five|5}?",
+"files": [
+"rp_c6fd6a5580aa"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"rp_c5600b347dd7"
+]
+},
+{
+"who": "n",
+"text": "You might put it right in the middle of everything. But that's not quite the best spot.",
+"files": [
+"rp_b11fda95314a"
+]
+},
+{
+"who": "n",
+"text": "Start with a circle that's far too big, and shrink it. It stops when it bumps into a house.",
+"files": [
+"rp_c710bd048c8d"
+]
+},
+{
+"who": "n",
+"text": "Then slide it away from that house, and keep shrinking. Now it bumps into a second one.",
+"files": [
+"rp_7c34ca745a18"
+]
+},
+{
+"who": "n",
+"text": "Keep going. Once there are {three|3} houses on the edge, all the way round it, it's stuck. If you move it any way at all, you lose one of them.",
+"files": [
+"rp_66100c1ba0c6"
+]
+},
+{
+"who": "n",
+"text": "So only the houses on the edge matter. The other {two|2} are inside, and they don't change anything.",
+"files": [
+"rp_a36161e04cab"
+]
+},
+{
+"who": "n",
+"text": "So here, it's the circle that goes through these {three|3}. The middle of it's the same distance from all of them.",
+"files": [
+"rp_8032d205f87b"
+]
+},
+{
+"who": "n",
+"text": "That's {three|3} metres along, and {one point seven|1.7} up. And from there, every one of them's {three point four five|3.45} away.",
+"files": [
+"rp_2b935fc4d44f"
+]
+},
+{
+"who": "n",
+"text": "So the answer is a circle of about {three point four five|3.45} kilometres.",
+"files": [
+"rp_95bc07fe1633"
+]
+},
+{
+"who": "w",
+"text": "Some of us work nights, you know.",
+"files": [
+"frwoman_a344dd024e41"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ374",
+"slug": "fifty-one-dents-374",
+"firm": "QRT",
+"title": "Fifty one dents #374",
+"voices": {
+"n": "calm",
+"o": "grandpa"
+},
+"lines": [
+{
+"who": "n",
+"text": "{Q R T|QRT} asked this question in a real interview.",
+"files": [
+"rp_cd32bea1f3f3"
+]
+},
+{
+"who": "n",
+"text": "Hailstones have hit a car. The bonnet's a square, {one|1} metre on each side. And it's got {fifty one|51} dents.",
+"files": [
+"rp_fa6ce70373cd"
+]
+},
+{
+"who": "n",
+"text": "You've got a round repair cup. It's a seventh of a metre from the middle to the edge.",
+"files": [
+"rp_ced9961bb823"
+]
+},
+{
+"who": "n",
+"text": "Can you always cover {three|3} dents in one go?",
+"files": [
+"rp_246519004c98"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"rp_c5600b347dd7"
+]
+},
+{
+"who": "n",
+"text": "You don't know where any of the dents are. So it sounds impossible to promise.",
+"files": [
+"rp_c5408c8602c3"
+]
+},
+{
+"who": "n",
+"text": "But cut the bonnet up into {twenty five|25} squares. That's {five|5} by {five|5}. Each one's {twenty|20} centimetres wide.",
+"files": [
+"rp_0cf9e60fbf2b"
+]
+},
+{
+"who": "n",
+"text": "Now put the dents in the squares. If every square had {two|2} at the most, that's only {fifty|50} dents.",
+"files": [
+"rp_7ba9de5feeaa"
+]
+},
+{
+"who": "n",
+"text": "But there are {fifty one|51}. So at least one square has to have {three|3} of them in it.",
+"files": [
+"rp_523e3fe9c8f2"
+]
+},
+{
+"who": "n",
+"text": "Now, does the cup cover a whole square? From the middle to the corner is {fourteen point one|14.1} centimetres.",
+"files": [
+"rp_235ce959106b"
+]
+},
+{
+"who": "n",
+"text": "And a seventh of a metre is {fourteen point three|14.3}. So it just about fits over the whole thing.",
+"files": [
+"rp_e1bb7dea7f26"
+]
+},
+{
+"who": "n",
+"text": "So put the cup over that square, and you've got {three|3}.",
+"files": [
+"rp_11f6f81f4f6f"
+]
+},
+{
+"who": "n",
+"text": "So the answer is yes, every time.",
+"files": [
+"rp_de0fc9be8a23"
+]
+},
+{
+"who": "o",
+"text": "I only popped in for some milk.",
+"files": [
+"grandpa_7241df0d1c85"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ279",
+"slug": "forty-boxes-in-a-corner-279",
+"firm": "CITADEL SECURITIES",
+"title": "Forty boxes in a corner #279",
+"voices": {
+"n": "calm",
+"l": "scot"
+},
+"lines": [
+{
+"who": "n",
+"text": "Citadel Securities asked this question in a real interview.",
+"files": [
+"rp_008c5e785d9d"
+]
+},
+{
+"who": "n",
+"text": "You're stacking {forty|40} boxes in the corner of a room. They're all the same cube.",
+"files": [
+"rp_73c3af419336"
+]
+},
+{
+"who": "n",
+"text": "But there's a rule. You can only put a box on top of another one, if all {four|4} sides of the bottom one are touching a wall, or another box.",
+"files": [
+"rp_e754ffc3662c"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest boxes that have to be on the floor?",
+"files": [
+"rp_cc47ea95506a"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"rp_2dc5223adaf7"
+]
+},
+{
+"who": "n",
+"text": "So a box needs to be boxed in, before it can hold anything up.",
+"files": [
+"rp_840d9def1690"
+]
+},
+{
+"who": "n",
+"text": "Start with {one|1} in the corner. To stack on it, you need {two|2} more next to it. That's {three|3} on the floor, and {one|1} on top.",
+"files": [
+"rp_199b2067b84c"
+]
+},
+{
+"who": "n",
+"text": "Every time you add a longer row on the floor, the whole thing goes up by a level.",
+"files": [
+"rp_0e40f399b244"
+]
+},
+{
+"who": "n",
+"text": "With {five|5} rows, that's {one|1}, {two|2}, {three|3}, {four|4} and {five|5}. So there are {fifteen|15} on the floor. Then {ten|10}, then {six|6}, then {three|3}, then {one|1}.",
+"files": [
+"rp_f4c6584250e8"
+]
+},
+{
+"who": "n",
+"text": "That's {thirty five|35} boxes altogether. So you've got {five|5} left over.",
+"files": [
+"rp_26563bb71c7c"
+]
+},
+{
+"who": "n",
+"text": "Put {one|1} more on the floor. That's all it does. Put another one next to it, and now there's room for {one|1} on top. That's {two|2} more boxes.",
+"files": [
+"rp_aa913aa5d0b7"
+]
+},
+{
+"who": "n",
+"text": "A third one lets you add {three|3}. {one|1}, {two|2}, {three|3}. That's {six|6}, which is plenty for the last {five|5}.",
+"files": [
+"rp_9620e4758c08"
+]
+},
+{
+"who": "n",
+"text": "So it's {fifteen|15}, plus {three|3}. The answer is {eighteen|18}.",
+"files": [
+"rp_617107a480b0"
+]
+},
+{
+"who": "l",
+"text": "The light switch is behind there.",
+"files": [
+"scot_5c7debd8243d"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ45",
+"slug": "cutting-him-free-45",
+"firm": "DELOITTE",
+"title": "Cutting him free #45",
+"voices": {
+"m": "priya",
+"s": "sam",
+"l": "frgirl"
+},
+"lines": [
+{
+"who": "m",
+"text": "Deloitte asked this question in a real interview.",
+"files": [
+"priya_1e89036dc155"
+]
+},
+{
+"who": "m",
+"text": "There's a metal bar, {ten|10} centimetres long. You need to cut it in {four|4} places. At {one|1}, {four|4}, {seven|7} and {eight|8}.",
+"files": [
+"priya_48c208f99b35"
+]
+},
+{
+"who": "m",
+"text": "But every cut costs you the length of the piece that you're cutting.",
+"files": [
+"priya_43849d37b1b4"
+]
+},
+{
+"who": "m",
+"text": "What's the cheapest order to do it in?",
+"files": [
+"priya_385e993b291e"
+]
+},
+{
+"who": "m",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"priya_d3ff904f68ad"
+]
+},
+{
+"who": "s",
+"text": "I'd just start at one end, and work along.",
+"files": [
+"sam_606a1491f44a"
+]
+},
+{
+"who": "l",
+"text": "So the first one costs {ten|10}. Then you've still got {nine|9} left. Then {six|6}. Then {three|3}. That's {twenty eight|28}.",
+"files": [
+"frgirl_761622ae7375"
+]
+},
+{
+"who": "s",
+"text": "Is that bad?",
+"files": [
+"sam_12d39f1e5a91"
+]
+},
+{
+"who": "l",
+"text": "You keep on cutting the long bit. You want to get rid of the long bit as soon as you can.",
+"files": [
+"frgirl_9a15a504cdc7"
+]
+},
+{
+"who": "l",
+"text": "So the first cut's always {ten|10}, whatever you do. But if you cut it at {four|4}, you've got a {four|4} and a {six|6}.",
+"files": [
+"frgirl_ccb960b62515"
+]
+},
+{
+"who": "s",
+"text": "And now they're both short.",
+"files": [
+"sam_c8391ae944e3"
+]
+},
+{
+"who": "l",
+"text": "Yeah. So cut the {four|4}, that's {four|4}. Then cut the {six|6} at {seven|7}. That's {six|6}. Then you've got a {three|3} left. That's {three|3}.",
+"files": [
+"frgirl_4cb8967e254a"
+]
+},
+{
+"who": "s",
+"text": "{ten|10}, {four|4}, {six|6} and {three|3}. That's {twenty three|23}.",
+"files": [
+"sam_7703c7db4f33"
+]
+},
+{
+"who": "l",
+"text": "And if you start with any of the other ones, the best you can get's {twenty four|24}.",
+"files": [
+"frgirl_77efb8e685b9"
+]
+},
+{
+"who": "m",
+"text": "So the answer is {twenty three|23}. Cut near the middle first.",
+"files": [
+"priya_ef559aa1b59b"
+]
+},
+{
+"who": "s",
+"text": "I'd have used a longer bar.",
+"files": [
+"sam_7a8ac9e952eb"
+]
+},
+{
+"who": "m",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"priya_a493138d9adb"
+]
+}
+]
+},
+{
+"id": "QQ350",
+"slug": "burgers-or-wraps-350",
+"firm": "NOMURA",
+"title": "Burgers or wraps #350",
+"voices": {
+"m": "priya",
+"s": "sam",
+"l": "frgirl"
+},
+"lines": [
+{
+"who": "m",
+"text": "Nomura asked this question in a real interview.",
+"files": [
+"priya_6ef45a9c0059"
+]
+},
+{
+"who": "m",
+"text": "You're running a food stall. A burger makes you {five pounds|£5}, and a wrap makes you {four pounds|£4}.",
+"files": [
+"priya_281c9cbd1a72"
+]
+},
+{
+"who": "m",
+"text": "A burger needs {two|2} minutes on the grill, and {one|1} minute to put together. A wrap's the other way round.",
+"files": [
+"priya_e0793e5ff825"
+]
+},
+{
+"who": "m",
+"text": "You've got {twenty|20} minutes on the grill, and {sixteen|16} minutes to put things together.",
+"files": [
+"priya_15c44bf2ad29"
+]
+},
+{
+"who": "m",
+"text": "How many of each should you make?",
+"files": [
+"priya_256f90e88b2d"
+]
+},
+{
+"who": "m",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"priya_e4b493966503"
+]
+},
+{
+"who": "s",
+"text": "Burgers make more money. So I'd just do burgers.",
+"files": [
+"sam_f96d8ca2738f"
+]
+},
+{
+"who": "l",
+"text": "Then the grill runs out after {ten|10}. That's {fifty pounds|£50}. And you've got {six|6} minutes of putting together that you never used.",
+"files": [
+"frgirl_f29475e240f2"
+]
+},
+{
+"who": "s",
+"text": "What about just wraps?",
+"files": [
+"sam_52d6c9ae06e8"
+]
+},
+{
+"who": "l",
+"text": "That's {eight|8} of them, and {thirty two pounds|£32}. So that's worse.",
+"files": [
+"frgirl_e420dffe452e"
+]
+},
+{
+"who": "l",
+"text": "So draw it. This line's the grill. And this line's the putting together. You've got to stay underneath both of them.",
+"files": [
+"frgirl_4b5e3ba2dcff"
+]
+},
+{
+"who": "s",
+"text": "So where's the most money?",
+"files": [
+"sam_4630516dec56"
+]
+},
+{
+"who": "l",
+"text": "It's always on a corner. And they cross right here. That's {eight|8} burgers, and {four|4} wraps.",
+"files": [
+"frgirl_0ce0f6af4835"
+]
+},
+{
+"who": "s",
+"text": "So that's {forty pounds|£40} plus {sixteen pounds|£16}.",
+"files": [
+"sam_c8295ded343e"
+]
+},
+{
+"who": "l",
+"text": "And it uses up every minute of both.",
+"files": [
+"frgirl_abc1af670f52"
+]
+},
+{
+"who": "m",
+"text": "So the answer is {eight|8} burgers and {four|4} wraps. That's {fifty six pounds|£56}.",
+"files": [
+"priya_2d424cd00e27"
+]
+},
+{
+"who": "s",
+"text": "What if they want chips?",
+"files": [
+"sam_224228c40e6f"
+]
+},
+{
+"who": "m",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"priya_119140d75381"
+]
+}
+]
+},
+{
+"id": "QQ84",
+"slug": "eight-stretches-of-road-84",
+"firm": "BNP PARIBAS",
+"title": "Eight stretches of road #84",
+"voices": {
+"m": "priya",
+"s": "sam",
+"l": "frgirl"
+},
+"lines": [
+{
+"who": "m",
+"text": "{B N P Paribas|BNP Paribas} asked this question in a real interview.",
+"files": [
+"priya_724fac381366"
+]
+},
+{
+"who": "m",
+"text": "There's a ring road, with {eight|8} stretches. On some of them you pick up fuel, and on some of them you lose it.",
+"files": [
+"priya_d6c34277c8a6"
+]
+},
+{
+"who": "m",
+"text": "You can start anywhere, and stop anywhere. But you can't go round more than once.",
+"files": [
+"priya_66138d230818"
+]
+},
+{
+"who": "m",
+"text": "What's the most fuel you can end up with?",
+"files": [
+"priya_1e68b21adc0a"
+]
+},
+{
+"who": "m",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"priya_330b8d4e72e3"
+]
+},
+{
+"who": "s",
+"text": "I'd start here. {two|2} plus {six|6} is {eight|8}.",
+"files": [
+"sam_d751635fae29"
+]
+},
+{
+"who": "l",
+"text": "But it's a ring. You can go past the end, and carry on from the start.",
+"files": [
+"frgirl_2973587d5bd6"
+]
+},
+{
+"who": "s",
+"text": "That's a lot of different ways to check.",
+"files": [
+"sam_5cb5320adf30"
+]
+},
+{
+"who": "l",
+"text": "So don't look for the best bit. Look for the worst bit.",
+"files": [
+"frgirl_a4115ac530b5"
+]
+},
+{
+"who": "s",
+"text": "Why would I want the worst bit?",
+"files": [
+"sam_e6eb7491e584"
+]
+},
+{
+"who": "l",
+"text": "Because whatever you don't drive is one stretch as well. So if you leave out the worst one, you've driven the best one.",
+"files": [
+"frgirl_79f2d112bb43"
+]
+},
+{
+"who": "s",
+"text": "So the whole ring adds up to {six|6}. And the worst bit is the minus {eight|8}.",
+"files": [
+"sam_adfa4da977f6"
+]
+},
+{
+"who": "l",
+"text": "So start just after it, and go all the way round until you get back to it.",
+"files": [
+"frgirl_514e16bae86c"
+]
+},
+{
+"who": "s",
+"text": "{six|6}, take away minus {eight|8}. So that's {fourteen|14}.",
+"files": [
+"sam_bf0c624bde5a"
+]
+},
+{
+"who": "m",
+"text": "So the answer is {fourteen|14} litres.",
+"files": [
+"priya_9aaff813c1d0"
+]
+},
+{
+"who": "s",
+"text": "I'd still get lost.",
+"files": [
+"sam_2f61773b2875"
+]
+},
+{
+"who": "m",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"priya_a493138d9adb"
+]
+}
+]
+},
+{
+"id": "QQ263",
+"slug": "money-for-nothing-263",
+"firm": "HSBC",
+"title": "Money for nothing #263",
+"voices": {
+"m": "priya",
+"s": "sam",
+"l": "frgirl"
+},
+"lines": [
+{
+"who": "m",
+"text": "{H S B C|HSBC} asked this question in a real interview.",
+"files": [
+"priya_dc586732b86b"
+]
+},
+{
+"who": "m",
+"text": "You've got {one hundred pounds|£100}. Here's what you get if you swap between pounds, euros and dollars. And there's no fee.",
+"files": [
+"priya_5c288bc268fc"
+]
+},
+{
+"who": "m",
+"text": "Is there a way to end up with more than you started with?",
+"files": [
+"priya_9d854cab1273"
+]
+},
+{
+"who": "m",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"priya_acf049de1f65"
+]
+},
+{
+"who": "s",
+"text": "If I go there and back, I always lose a bit.",
+"files": [
+"sam_ddf3c8db9021"
+]
+},
+{
+"who": "l",
+"text": "So don't go straight back. Go round all {three|3} of them.",
+"files": [
+"frgirl_d4b2bcee5c0a"
+]
+},
+{
+"who": "s",
+"text": "Okay. So pounds into dollars. That's {one hundred and twenty four dollars|$124}.",
+"files": [
+"sam_6114ee0f7edd"
+]
+},
+{
+"who": "l",
+"text": "Then dollars into euros. That's about {one hundred and twelve euros|€112}. And back into pounds is {ninety six pounds|£96}.",
+"files": [
+"frgirl_5fd1ea96053d"
+]
+},
+{
+"who": "s",
+"text": "So I've lost {four pounds|£4}.",
+"files": [
+"sam_f430af21063e"
+]
+},
+{
+"who": "l",
+"text": "So go round the other way. Pounds into euros is {one hundred and fifteen euros|€115}.",
+"files": [
+"frgirl_0e369e490f29"
+]
+},
+{
+"who": "s",
+"text": "Then into dollars. That's {one hundred and twenty six dollars fifty|$126.50}.",
+"files": [
+"sam_6da1e48bb8ba"
+]
+},
+{
+"who": "l",
+"text": "And back into pounds. That's {one hundred and one pounds twenty|£101.20}.",
+"files": [
+"frgirl_7adef041b8bd"
+]
+},
+{
+"who": "s",
+"text": "So it depends which way round you go.",
+"files": [
+"sam_6228eace459b"
+]
+},
+{
+"who": "l",
+"text": "Yeah. Just multiply all {three|3} of the numbers together. If you get more than {one|1}, you're making money.",
+"files": [
+"frgirl_a4ff593fbef1"
+]
+},
+{
+"who": "m",
+"text": "So the answer is yes. Pounds, euros, dollars, pounds.",
+"files": [
+"priya_9694da7d6a4d"
+]
+},
+{
+"who": "s",
+"text": "That wouldn't even pay for parking.",
+"files": [
+"sam_8b9ae188056f"
+]
+},
+{
+"who": "m",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"priya_119140d75381"
+]
+}
+]
+},
+{
+"id": "QQ208",
+"slug": "half-a-pizza-208",
+"firm": "GOLDMAN SACHS",
+"title": "Half a pizza #208",
+"voices": {
+"n": "liz",
+"f": "frman"
+},
+"lines": [
+{
+"who": "n",
+"text": "Goldman Sachs asked this question in a real interview.",
+"files": [
+"liz_78c3bf7dccf0"
+]
+},
+{
+"who": "n",
+"text": "Somebody's already cut a slice out of your pizza. It's a rectangle, and they've cut it out at a funny angle.",
+"files": [
+"liz_6da8c8a792a0"
+]
+},
+{
+"who": "n",
+"text": "There are {two|2} of you left. And you're only allowed one straight cut.",
+"files": [
+"liz_243972bf121a"
+]
+},
+{
+"who": "n",
+"text": "How do you share what's left exactly in half?",
+"files": [
+"liz_23b7f6e17f0e"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"liz_209b55bddd03"
+]
+},
+{
+"who": "n",
+"text": "It looks like you'd have to measure everything. But you don't.",
+"files": [
+"liz_b54190eb7f1b"
+]
+},
+{
+"who": "n",
+"text": "Take a whole rectangle. If you cut it through the exact middle, you always get {two|2} halves. It doesn't matter which way the cut's pointing.",
+"files": [
+"liz_14caa3e607f2"
+]
+},
+{
+"who": "n",
+"text": "That's because each side is just the other one, turned round.",
+"files": [
+"liz_e4937260167f"
+]
+},
+{
+"who": "n",
+"text": "And that works for the hole as well. If the cut goes through the middle of the hole, it takes the same amount away from each side.",
+"files": [
+"liz_9f5f2922f262"
+]
+},
+{
+"who": "n",
+"text": "So you need a line that goes through both of the middles. And you can always draw a line through {two|2} points.",
+"files": [
+"liz_4809ce62738e"
+]
+},
+{
+"who": "n",
+"text": "Each of you gets half a pizza, minus half a hole.",
+"files": [
+"liz_ec5cf24a099c"
+]
+},
+{
+"who": "n",
+"text": "And to find the middle, you just join up the corners.",
+"files": [
+"liz_1721a2ecf960"
+]
+},
+{
+"who": "n",
+"text": "So the answer is, cut through the middle of the pizza, and the middle of the hole.",
+"files": [
+"liz_6634bea6f284"
+]
+},
+{
+"who": "f",
+"text": "I had mine in the car.",
+"files": [
+"frman_273bbc7e560c"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"liz_b120f69868cf"
+]
+}
+]
+},
+{
+"id": "QQ5",
+"slug": "five-plates-three-spots-5",
+"firm": "FLOW TRADERS",
+"title": "Five plates three spots #5",
+"voices": {
+"n": "liz",
+"g": "frwoman"
+},
+"lines": [
+{
+"who": "n",
+"text": "Flow Traders asked this question in a real interview.",
+"files": [
+"liz_eaffbc7c9be5"
+]
+},
+{
+"who": "n",
+"text": "There are {five|5} plates stacked up on the left. You need to get them all over to the right.",
+"files": [
+"liz_089bddc28f7e"
+]
+},
+{
+"who": "n",
+"text": "You can only move {one|1} plate at a time. A big one can't go on a small one. And you can only move to the spot next door.",
+"files": [
+"liz_742ad28ddb6a"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest moves?",
+"files": [
+"liz_6e6e486795f0"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"liz_70da4fa7d7f6"
+]
+},
+{
+"who": "n",
+"text": "So a plate can't jump from left to right. It has to stop in the middle.",
+"files": [
+"liz_a9f34608176b"
+]
+},
+{
+"who": "n",
+"text": "Start with {one|1} plate. It goes to the middle, then to the right. That's {two|2} moves.",
+"files": [
+"liz_35e565cc80e4"
+]
+},
+{
+"who": "n",
+"text": "Now {two|2} plates. The big one wants to go to the middle. So the small one has to be all the way over on the right.",
+"files": [
+"liz_6d4950c313fc"
+]
+},
+{
+"who": "n",
+"text": "Then the big one moves. But now the small one's in the way again. So it goes all the way back.",
+"files": [
+"liz_2ef2a2c7e397"
+]
+},
+{
+"who": "n",
+"text": "Then the big one goes to the right, and the small one comes over one last time.",
+"files": [
+"liz_0bc4cae41c4a"
+]
+},
+{
+"who": "n",
+"text": "So every extra plate means you move the whole pile above it {three|3} times. Then you add on {two|2} moves for the big one.",
+"files": [
+"liz_27a752f7df2e"
+]
+},
+{
+"who": "n",
+"text": "So {two|2} turns into {three|3} times {two|2}, plus {two|2}. That's {eight|8}. Then it's {twenty six|26}. Then {eighty|80}.",
+"files": [
+"liz_6fcfd1e7165b"
+]
+},
+{
+"who": "n",
+"text": "And {three|3} times {eighty|80}, plus {two|2}, is {two hundred and forty two|242}.",
+"files": [
+"liz_4de84f8bb8ff"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {two hundred and forty two|242} moves.",
+"files": [
+"liz_8016aff05f30"
+]
+},
+{
+"who": "g",
+"text": "Or you could carry them all at once.",
+"files": [
+"frwoman_b1562c68658f"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"liz_30a5b43636dd"
+]
+}
+]
+},
+{
+"id": "QQ202",
+"slug": "six-burgers-one-grill-202",
+"firm": "OLIVER WYMAN",
+"title": "Six burgers one grill #202",
+"voices": {
+"n": "liz",
+"k": "mark"
+},
+"lines": [
+{
+"who": "n",
+"text": "Oliver Wyman asked this question in a real interview.",
+"files": [
+"liz_32a3226c972f"
+]
+},
+{
+"who": "n",
+"text": "You've got {six|6} burgers to cook. Each side takes {four|4} minutes. And the grill only holds {four|4}.",
+"files": [
+"liz_9652ff607c61"
+]
+},
+{
+"who": "n",
+"text": "What's the fastest you can do all {six|6}?",
+"files": [
+"liz_d4bec16d957f"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"liz_97912c4ad543"
+]
+},
+{
+"who": "n",
+"text": "Most people cook {four|4} of them, and then cook the other {two|2}. That's {eight|8} minutes, and then another {eight|8}. So it's {sixteen|16}.",
+"files": [
+"liz_e214308b7850"
+]
+},
+{
+"who": "n",
+"text": "But look at the second half. There are {two|2} empty spaces on the grill, the whole time.",
+"files": [
+"liz_ca5ff87bbd47"
+]
+},
+{
+"who": "n",
+"text": "So count the sides instead. {six|6} burgers with {two|2} sides each. That's {twelve|12} sides.",
+"files": [
+"liz_f1907efd2542"
+]
+},
+{
+"who": "n",
+"text": "And the grill does {four|4} sides at a time. So it needs at least {three|3} goes. That's {twelve|12} minutes, if you never leave a gap.",
+"files": [
+"liz_b3aca3810aa1"
+]
+},
+{
+"who": "n",
+"text": "And you can do it. First, cook {four|4} of them on one side.",
+"files": [
+"liz_7e6c76d34aa5"
+]
+},
+{
+"who": "n",
+"text": "Then flip {two|2} of them. Take the other {two|2} off, and put the last {two|2} burgers on.",
+"files": [
+"liz_705a531c207b"
+]
+},
+{
+"who": "n",
+"text": "Now {two|2} are finished. So put the half done ones back on, and flip the last {two|2}.",
+"files": [
+"liz_00f9a708ca5f"
+]
+},
+{
+"who": "n",
+"text": "That's {three|3} goes, and the grill's always full.",
+"files": [
+"liz_ec0ebe1dc6a6"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {twelve|12} minutes.",
+"files": [
+"liz_873e434ec868"
+]
+},
+{
+"who": "k",
+"text": "I'm a vegetarian, by the way.",
+"files": [
+"mark_cbe08af037b1"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"liz_b120f69868cf"
+]
+}
+]
+},
+{
+"id": "QQ488",
+"slug": "the-last-biscuits-a-chilli-one-488",
+"firm": "IMC TRADING",
+"title": "The last biscuit's a chilli one #488",
+"voices": {
+"n": "liz",
+"y": "miku"
+},
+"lines": [
+{
+"who": "n",
+"text": "{I M C|IMC} asked this question in a real interview.",
+"files": [
+"liz_0aa4791ab804"
+]
+},
+{
+"who": "n",
+"text": "There are {twenty one|21} biscuits on a plate. And the last one's full of chilli.",
+"files": [
+"liz_aec9feefda16"
+]
+},
+{
+"who": "n",
+"text": "You take turns with a friend. Each go, you have to take {one|1}, {two|2} or {four|4}. Whoever's left with the chilli one loses. And you're going first.",
+"files": [
+"liz_3227da101429"
+]
+},
+{
+"who": "n",
+"text": "How many should you take?",
+"files": [
+"liz_cfaca079d77d"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"liz_209b55bddd03"
+]
+},
+{
+"who": "n",
+"text": "Work backwards. If there's {one|1} left on your go, you've lost.",
+"files": [
+"liz_de07340eeb0a"
+]
+},
+{
+"who": "n",
+"text": "If there are {two|2}, {three|3} or {five|5}, you can take enough to leave just the {one|1}. So those are good for you.",
+"files": [
+"liz_1913128c9c0b"
+]
+},
+{
+"who": "n",
+"text": "But look at {four|4}. If you take {one|1}, they've got {three|3}. If you take {two|2}, they've got {two|2}. And if you take all {four|4}, you eat the chilli. So {four|4}'s bad.",
+"files": [
+"liz_acf40140a8ea"
+]
+},
+{
+"who": "n",
+"text": "So the bad ones are {one|1}, {four|4}, {seven|7}, {ten|10}. They go up in threes.",
+"files": [
+"liz_d4dc07140250"
+]
+},
+{
+"who": "n",
+"text": "And once your friend's on one of those, you can keep them there. If they take {one|1}, you take {two|2}. If they take {two|2}, you take {one|1}. And if they take {four|4}, you take {two|2}.",
+"files": [
+"liz_2ae60127d160"
+]
+},
+{
+"who": "n",
+"text": "Every time, {three|3} go, or {six|6} go. So they're always on a bad one.",
+"files": [
+"liz_4723d9a5e46a"
+]
+},
+{
+"who": "n",
+"text": "Now you've got {twenty one|21}. The next bad one down is {nineteen|19}.",
+"files": [
+"liz_4c531c6b58a4"
+]
+},
+{
+"who": "n",
+"text": "So the answer is, take {two|2}.",
+"files": [
+"liz_de0f558fd8f9"
+]
+},
+{
+"who": "y",
+"text": "Can't we just throw that one away?",
+"files": [
+"miku_807ea37d675e"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"liz_30a5b43636dd"
+]
+}
+]
+},
+{
+"id": "QQ213",
+"slug": "who-blinked-213",
+"firm": "OPTIVER",
+"title": "Who blinked #213",
+"voices": {
+"n": "calm",
+"h": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "Optiver asked this question in a real interview.",
+"files": [
+"rp_cf11f9c963db"
+]
+},
+{
+"who": "n",
+"text": "{twenty|20} people are having their photo taken. {three|3} of them blinked. And they're all really good at logic.",
+"files": [
+"rp_eb2bf3cd8a29"
+]
+},
+{
+"who": "n",
+"text": "Nobody can see their own face. But they can see everybody else's.",
+"files": [
+"rp_b2399599d42b"
+]
+},
+{
+"who": "n",
+"text": "The photographer says, at least one of you blinked. Every time I count, step forward if you're sure it was you.",
+"files": [
+"rp_29fc3dd2bdbd"
+]
+},
+{
+"who": "n",
+"text": "Which count does somebody step forward on?",
+"files": [
+"rp_b40756c20f48"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"rp_b240a2ac86b4"
+]
+},
+{
+"who": "n",
+"text": "Start smaller. Say only {one|1} person blinked. They look round, and everybody else is fine. So it has to be them. They step forward on {one|1}.",
+"files": [
+"rp_940d8f6fab75"
+]
+},
+{
+"who": "n",
+"text": "Now say it's {two|2} people. Each of them can see one blinker. So they both think, if it's just that one, they'll step forward on {one|1}.",
+"files": [
+"rp_5795046dbd64"
+]
+},
+{
+"who": "n",
+"text": "But nobody moves. So there has to be another one. And everybody else looks fine. So it's me. They both step forward on {two|2}.",
+"files": [
+"rp_72628a9b0006"
+]
+},
+{
+"who": "n",
+"text": "Now do it with {three|3}. Each of them can see {two|2} blinkers. If that's all of them, those {two|2} should go on {two|2}.",
+"files": [
+"rp_86eb55a94d04"
+]
+},
+{
+"who": "n",
+"text": "Count {one|1}, nobody moves. Count {two|2}, nobody moves. So all {three|3} of them work it out at the same time.",
+"files": [
+"rp_be3c2c832ebb"
+]
+},
+{
+"who": "n",
+"text": "So the answer is count {three|3}. And all {three|3} of them step forward together.",
+"files": [
+"rp_a404a3d94f7c"
+]
+},
+{
+"who": "h",
+"text": "Couldn't you just take another one?",
+"files": [
+"liz_e81b53438951"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ337",
+"slug": "six-people-six-rafts-337",
+"firm": "XTX MARKETS",
+"title": "Six people six rafts #337",
+"voices": {
+"n": "calm",
+"f": "scot"
+},
+"lines": [
+{
+"who": "n",
+"text": "{X T X|XTX} asked this question in a real interview.",
+"files": [
+"rp_549958175e96"
+]
+},
+{
+"who": "n",
+"text": "There are {six|6} people, and {six|6} rafts. Everybody needs a raft to themselves.",
+"files": [
+"rp_e9bc644b1f8f"
+]
+},
+{
+"who": "n",
+"text": "But they don't trust all of them. The lines show which rafts each person's willing to get on.",
+"files": [
+"rp_f08235f8448c"
+]
+},
+{
+"who": "n",
+"text": "Can everybody get a raft they trust?",
+"files": [
+"rp_b18d69a29eea"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"rp_b240a2ac86b4"
+]
+},
+{
+"who": "n",
+"text": "There's enough rafts for everybody. And everybody trusts at least {two|2} of them. So it sounds fine.",
+"files": [
+"rp_e3b6384b7ac4"
+]
+},
+{
+"who": "n",
+"text": "You could try every single way of doing it. But there's a much quicker way to look at it.",
+"files": [
+"rp_7e2f8aee0704"
+]
+},
+{
+"who": "n",
+"text": "Look at these {three|3} people. A, B and F. And look at which rafts they trust.",
+"files": [
+"rp_e498e2fbf206"
+]
+},
+{
+"who": "n",
+"text": "A trusts {one|1} and {two|2}. B trusts {one|1} and {two|2}. And so does F. That's it.",
+"files": [
+"rp_f89634cadb92"
+]
+},
+{
+"who": "n",
+"text": "So that's {three|3} people, and only {two|2} rafts between them. However you do it, one of them's left standing there.",
+"files": [
+"rp_9d035a063657"
+]
+},
+{
+"who": "n",
+"text": "And it doesn't matter what everybody else does.",
+"files": [
+"rp_35f9ff6acbfd"
+]
+},
+{
+"who": "n",
+"text": "That's always the test. Find any group of people who've got fewer rafts between them than there are people. If there's one like that, it can't work. If there isn't, it always can.",
+"files": [
+"rp_1d2352cec88f"
+]
+},
+{
+"who": "n",
+"text": "So the answer is no.",
+"files": [
+"rp_4d8f038c18c3"
+]
+},
+{
+"who": "f",
+"text": "I don't trust any of them.",
+"files": [
+"scot_bf23096a0a52"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ146",
+"slug": "one-very-hot-tin-146",
+"firm": "JUMP TRADING",
+"title": "One very hot tin #146",
+"voices": {
+"n": "calm",
+"t": "german"
+},
+"lines": [
+{
+"who": "n",
+"text": "Jump Trading asked this question in a real interview.",
+"files": [
+"rp_1aa63075eff3"
+]
+},
+{
+"who": "n",
+"text": "There are {one thousand|1,000} tins of peppers. One of them's got a ghost pepper in it.",
+"files": [
+"rp_1f945ea55338"
+]
+},
+{
+"who": "n",
+"text": "If you taste that one, your face goes red {fifteen|15} minutes later. And you've only got an hour.",
+"files": [
+"rp_c5a96b98550a"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest people you need to find it?",
+"files": [
+"rp_1049fabc7aea"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"rp_c5600b347dd7"
+]
+},
+{
+"who": "n",
+"text": "In an hour, you can do {four|4} rounds of tasting. And everybody can taste a bit of lots of tins at once.",
+"files": [
+"rp_728b782f5679"
+]
+},
+{
+"who": "n",
+"text": "Take one person. Their face could go red after round {one|1}, or {two|2}, or {three|3}, or {four|4}. Or it might never go red.",
+"files": [
+"rp_94033a9fd567"
+]
+},
+{
+"who": "n",
+"text": "So that's {five|5} different things that can happen. So {one|1} person can sort out {five|5} tins. You give them a different tin each round, and leave one out.",
+"files": [
+"rp_eebb651bbbab"
+]
+},
+{
+"who": "n",
+"text": "With {two|2} people, it's {five|5} times {five|5}. So that's a grid of {twenty five|25} tins. One person tells you the row, and the other one tells you the column.",
+"files": [
+"rp_99d5bde7e911"
+]
+},
+{
+"who": "n",
+"text": "With {three|3} people it's {one hundred and twenty five|125}. With {four|4} it's {six hundred and twenty five|625}. That's not enough for {one thousand|1,000}.",
+"files": [
+"rp_b28d41b8c029"
+]
+},
+{
+"who": "n",
+"text": "But with {five|5} people, it's {three thousand, one hundred and twenty five|3,125}. That's plenty.",
+"files": [
+"rp_c5316c487089"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {five|5} people.",
+"files": [
+"rp_805f8fa42967"
+]
+},
+{
+"who": "t",
+"text": "I'll just have the soup.",
+"files": [
+"german_00c8d5376ae3"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ17",
+"slug": "everybody-next-to-everybody-17",
+"firm": "MORGAN STANLEY",
+"title": "Everybody next to everybody #17",
+"voices": {
+"n": "calm",
+"u": "grandpa"
+},
+"lines": [
+{
+"who": "n",
+"text": "Morgan Stanley asked this question in a real interview.",
+"files": [
+"rp_d05b6d0c695f"
+]
+},
+{
+"who": "n",
+"text": "{twenty|20} people are lining up for photos.",
+"files": [
+"rp_ce6ee05f372b"
+]
+},
+{
+"who": "n",
+"text": "Every {two|2} of them have to stand next to each other in at least one photo.",
+"files": [
+"rp_793872a574bf"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest photos you need?",
+"files": [
+"rp_250ea38a84db"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"rp_b240a2ac86b4"
+]
+},
+{
+"who": "n",
+"text": "First, how many pairs are there? Everybody's got {nineteen|19} other people. So that's {twenty|20} times {nineteen|19}, and then halve it. It's {one hundred and ninety|190} pairs.",
+"files": [
+"rp_f6a5ababc8d5"
+]
+},
+{
+"who": "n",
+"text": "And in one photo, there are {nineteen|19} pairs of people standing next to each other. So you need at least {ten|10} photos.",
+"files": [
+"rp_0005cffc277c"
+]
+},
+{
+"who": "n",
+"text": "But can you really do it in {ten|10}, without wasting any?",
+"files": [
+"rp_98fe103fe8c6"
+]
+},
+{
+"who": "n",
+"text": "Put everybody round in a circle. Then draw a zigzag across it. {one|1}, {two|2}, {twenty|20}, {three|3}, {nineteen|19}, and so on.",
+"files": [
+"rp_7322babd8f85"
+]
+},
+{
+"who": "n",
+"text": "Every line in the zigzag is a different pair. That's your first photo.",
+"files": [
+"rp_83590e0c14fa"
+]
+},
+{
+"who": "n",
+"text": "Now turn the whole zigzag round by one place. It's all new pairs. That's photo number {two|2}.",
+"files": [
+"rp_2e0cfb464888"
+]
+},
+{
+"who": "n",
+"text": "Keep turning it. After {ten|10} photos, every pair's been used exactly once.",
+"files": [
+"rp_f6b5017922cb"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {ten|10}.",
+"files": [
+"rp_657818a041c2"
+]
+},
+{
+"who": "u",
+"text": "I've been smiling since number two.",
+"files": [
+"grandpa_eda12d6aa539"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ147",
+"slug": "the-safe-dial-147",
+"firm": "HUDSON RIVER TRADING",
+"title": "The safe dial #147",
+"voices": {
+"n": "calm",
+"p": "mafia"
+},
+"lines": [
+{
+"who": "n",
+"text": "Hudson River Trading asked this question in a real interview.",
+"files": [
+"rp_18703a5abcf3"
+]
+},
+{
+"who": "n",
+"text": "This safe's got a dial with {eight|8} letters on it. S, A, F, E, D, O, O, R. The S is at the top.",
+"files": [
+"rp_551ea28dd8c7"
+]
+},
+{
+"who": "n",
+"text": "Turning it by one letter takes {one|1} second. Pressing it takes {one|1} second. And you can turn it either way.",
+"files": [
+"rp_a2c62dcf0b98"
+]
+},
+{
+"who": "n",
+"text": "What's the fastest way to spell food?",
+"files": [
+"rp_01ac9ce6d4a9"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"rp_2dc5223adaf7"
+]
+},
+{
+"who": "n",
+"text": "There are {two|2} letter Os on there. So you've got to work out which one to use.",
+"files": [
+"rp_13f7bf563b2f"
+]
+},
+{
+"who": "n",
+"text": "First, the F. It's {two|2} turns away. Then you press it. That's {three|3} seconds.",
+"files": [
+"rp_80e5a7574245"
+]
+},
+{
+"who": "n",
+"text": "Now, the nearest O is {three|3} turns further round. The other one's {four|4}. So use the near one. Turn {three|3}, and press. That's {seven|7} seconds.",
+"files": [
+"rp_c1a43ef91d43"
+]
+},
+{
+"who": "n",
+"text": "For the second O, you might go looking for the other one. But you're already on an O. So don't turn it at all. Just press it again. {eight|8}.",
+"files": [
+"rp_32587a0e49e7"
+]
+},
+{
+"who": "n",
+"text": "And the D's right next to you. Turn {one|1}, and press. That's {ten|10}.",
+"files": [
+"rp_4a1b218208d8"
+]
+},
+{
+"who": "n",
+"text": "And look, the O you picked was the one that's next to the D. So it was closer both times.",
+"files": [
+"rp_3d19a4105d8e"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {ten|10} seconds.",
+"files": [
+"rp_9a3a549678df"
+]
+},
+{
+"who": "p",
+"text": "You said it was in the fridge.",
+"files": [
+"mafia_cf74ba9b84e0"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ479",
+"slug": "three-lights-at-a-time-479",
+"firm": "CITADEL",
+"title": "Three lights at a time #479",
+"voices": {
+"n": "calm",
+"q": "jack"
+},
+"lines": [
+{
+"who": "n",
+"text": "Citadel asked this question in a real interview.",
+"files": [
+"rp_6968b17172a8"
+]
+},
+{
+"who": "n",
+"text": "There are {twelve|12} runway lights. Some of them are on, and some of them are off.",
+"files": [
+"rp_3816cadc891d"
+]
+},
+{
+"who": "n",
+"text": "There's a switch for every {three|3} lights in a row. When you press it, all {three|3} of them flip over.",
+"files": [
+"rp_4dcba24484dd"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest presses to get them all on?",
+"files": [
+"rp_9c481aba92c9"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"rp_2dc5223adaf7"
+]
+},
+{
+"who": "n",
+"text": "It looks like there are loads of ways to do it. But there's really only one.",
+"files": [
+"rp_0e383a5ceab5"
+]
+},
+{
+"who": "n",
+"text": "Look at the first light. Only {one|1} switch can touch it. It's already on, so leave that switch alone.",
+"files": [
+"rp_6e5f00898fe5"
+]
+},
+{
+"who": "n",
+"text": "Now the second light's off. The switch that starts here is the only one left that can fix it. So you have to press it.",
+"files": [
+"rp_a7b73199e093"
+]
+},
+{
+"who": "n",
+"text": "That turns on {two|2}, {three|3} and {four|4}. Now you never need to think about them again.",
+"files": [
+"rp_193633c5ef6d"
+]
+},
+{
+"who": "n",
+"text": "Carry on along the row. The next one that's off is {five|5}. So press the one that starts there. It fixes {five|5} and {six|6}, but it breaks {seven|7}.",
+"files": [
+"rp_e50df464a863"
+]
+},
+{
+"who": "n",
+"text": "So now you've got to press the one at {seven|7}. Then {eight|8}. Then {nine|9}.",
+"files": [
+"rp_8436e7de487c"
+]
+},
+{
+"who": "n",
+"text": "Every time, you've got no choice. And now they're all on. If the last {two|2} hadn't matched up, it would've been impossible.",
+"files": [
+"rp_f4b0b7424c35"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {five|5} presses.",
+"files": [
+"rp_e1413204dd17"
+]
+},
+{
+"who": "q",
+"text": "My flight was yesterday.",
+"files": [
+"jack_4ffe82b06c7e"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ83",
+"slug": "vacuum-on-the-table-83",
+"firm": "TWO SIGMA",
+"title": "Vacuum on the table #83",
+"voices": {
+"n": "calm",
+"v": "priya"
+},
+"lines": [
+{
+"who": "n",
+"text": "Two Sigma asked this question in a real interview.",
+"files": [
+"rp_be9287fb3c75"
+]
+},
+{
+"who": "n",
+"text": "There's a robot vacuum on a table. Every tile's got an arrow on it, and it goes wherever the arrow says.",
+"files": [
+"rp_94ae849d809f"
+]
+},
+{
+"who": "n",
+"text": "It starts in this corner. The charger's in the opposite corner.",
+"files": [
+"rp_e584121f38df"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest arrows you need to change?",
+"files": [
+"rp_78d79f902603"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"rp_2dc5223adaf7"
+]
+},
+{
+"who": "n",
+"text": "First, just let it go. Right, down, up. And now it's stuck going round and round between these {two|2}.",
+"files": [
+"rp_b6ac689bc11f"
+]
+},
+{
+"who": "n",
+"text": "So it never gets off the first {three|3} tiles. So you've got to change at least {one|1} of those.",
+"files": [
+"rp_53d292186f47"
+]
+},
+{
+"who": "n",
+"text": "Now look at the other end. Only {two|2} tiles are next to the charger. This one points left. And this one points up. So nothing ever points into it.",
+"files": [
+"rp_19f5bf7f7ad0"
+]
+},
+{
+"who": "n",
+"text": "So you've got to change one of those as well. And they're not the same tiles. So that's at least {two|2}.",
+"files": [
+"rp_d5463fcd3f02"
+]
+},
+{
+"who": "n",
+"text": "Now see if {two|2} is enough. Change this one so it points right.",
+"files": [
+"rp_78bd5615449f"
+]
+},
+{
+"who": "n",
+"text": "Then the arrows take it along to the edge, and down. All on their own. And then change this one, so it points down.",
+"files": [
+"rp_a073be88cc45"
+]
+},
+{
+"who": "n",
+"text": "Right, down, right, right, down, down. And it's there.",
+"files": [
+"rp_4a69dc460a79"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {two|2} arrows.",
+"files": [
+"rp_f4c82c3e95bb"
+]
+},
+{
+"who": "v",
+"text": "It's missed a bit.",
+"files": [
+"priya_33d25ea6bec9"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ121",
+"slug": "sixteen-doors-and-one-lie-121",
+"firm": "D. E. SHAW",
+"title": "Sixteen doors and one lie #121",
+"voices": {
+"n": "calm",
+"g": "german"
+},
+"lines": [
+{
+"who": "n",
+"text": "{D E Shaw|D. E. Shaw} asked this question in a real interview.",
+"files": [
+"rp_c7f46688777f"
+]
+},
+{
+"who": "n",
+"text": "There are {sixteen|16} doors, and the way out's behind one of them. The guard'll answer yes or no questions.",
+"files": [
+"rp_6fa6c18805c3"
+]
+},
+{
+"who": "n",
+"text": "But he's allowed to lie once. And he won't tell you when he's done it.",
+"files": [
+"rp_c7a1ddfbb081"
+]
+},
+{
+"who": "n",
+"text": "How many questions do you need?",
+"files": [
+"rp_e139ccfc752a"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"rp_b240a2ac86b4"
+]
+},
+{
+"who": "n",
+"text": "If he never lied, you'd need {four|4}. Every answer cuts the doors in half. {sixteen|16}, {eight|8}, {four|4}, {two|2}, {one|1}.",
+"files": [
+"rp_4a89f4b3816d"
+]
+},
+{
+"who": "n",
+"text": "You could ask everything {three|3} times, and go with whatever he says most. But that's {twelve|12} questions. You can do a lot better.",
+"files": [
+"rp_83628e0cac69"
+]
+},
+{
+"who": "n",
+"text": "Put your {four|4} answers in these {three|3} circles. Each circle's got {three|3} of them in it.",
+"files": [
+"rp_ce8b3793dec1"
+]
+},
+{
+"who": "n",
+"text": "Now ask {three|3} more questions. One for each circle. Is there an even number of yeses in here?",
+"files": [
+"rp_e54a7ec68bf9"
+]
+},
+{
+"who": "n",
+"text": "If he's told the truth the whole way, all {three|3} circles match. But if one of his answers was a lie, some of them don't.",
+"files": [
+"rp_bd60d77ff207"
+]
+},
+{
+"who": "n",
+"text": "And which circles go wrong tells you exactly which answer it was. This one's in all {three|3}. This one's in just these {two|2}. And this one's only in this circle.",
+"files": [
+"rp_181e81ce57db"
+]
+},
+{
+"who": "n",
+"text": "So you find the lie, and flip it back. And {six|6} can't be enough. There are too many different ways that he could've lied.",
+"files": [
+"rp_1adc10de2cfc"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {four|4} plus {three|3}. It's {seven|7} questions.",
+"files": [
+"rp_6487c5d21169"
+]
+},
+{
+"who": "g",
+"text": "I've only been here a week.",
+"files": [
+"german_844f9be16516"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ39",
+"slug": "coats-in-the-dark-39",
+"firm": "MAN GROUP",
+"title": "Coats in the dark #39",
+"voices": {
+"n": "deep",
+"c": "frman"
+},
+"lines": [
+{
+"who": "n",
+"text": "Man Group asked this question in a real interview.",
+"files": [
+"deep_0856979f13e6"
+]
+},
+{
+"who": "n",
+"text": "There are {one thousand|1,000} coats on a rack. And exactly {twenty|20} of them are inside out.",
+"files": [
+"deep_075e0c8023d4"
+]
+},
+{
+"who": "n",
+"text": "Then the lights go off. You can't see which ones they are, and you can't feel it either.",
+"files": [
+"deep_c272e295a1a4"
+]
+},
+{
+"who": "n",
+"text": "How do you make {two|2} piles with the same number inside out?",
+"files": [
+"deep_ab51013f00e4"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"deep_4da06e997cb3"
+]
+},
+{
+"who": "n",
+"text": "You'll never find the {twenty|20}. But nobody said you had to find them.",
+"files": [
+"deep_66dad61e6d1a"
+]
+},
+{
+"who": "n",
+"text": "Take any {twenty|20} coats off the rack. That's your second pile.",
+"files": [
+"deep_f4ec9c5f609b"
+]
+},
+{
+"who": "n",
+"text": "Say {six|6} of them happen to be inside out. Then there have to be {fourteen|14} left on the rack.",
+"files": [
+"deep_8e019e75ffba"
+]
+},
+{
+"who": "n",
+"text": "And in your pile, {six|6} are inside out. So the other {fourteen|14} are the right way round.",
+"files": [
+"deep_bebfb40bcf2b"
+]
+},
+{
+"who": "n",
+"text": "So now turn every coat in your pile the other way. The {six|6} turn right. And the {fourteen|14} turn inside out.",
+"files": [
+"deep_adbddfca4c56"
+]
+},
+{
+"who": "n",
+"text": "So that's {fourteen|14} in your pile, and {fourteen|14} on the rack.",
+"files": [
+"deep_bae20ac9b616"
+]
+},
+{
+"who": "n",
+"text": "And it doesn't matter how many you picked up. The rack's always missing exactly what you've got, so turning them over always matches.",
+"files": [
+"deep_a648fc188ff8"
+]
+},
+{
+"who": "n",
+"text": "So the answer is, take any {twenty|20}, and turn them all inside out.",
+"files": [
+"deep_c13ba5dfcb71"
+]
+},
+{
+"who": "c",
+"text": "Mine's the one with the keys in it.",
+"files": [
+"frman_b64616156137"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"deep_4a685d7259fc"
+]
+}
+]
+},
+{
+"id": "QQ343",
+"slug": "the-vault-with-too-many-locks-343",
+"firm": "POINT72",
+"title": "The vault with too many locks #343",
+"voices": {
+"n": "deep",
+"s": "cock"
+},
+"lines": [
+{
+"who": "n",
+"text": "{Point seventy two|Point72} asked this question in a real interview.",
+"files": [
+"deep_46bc124df82e"
+]
+},
+{
+"who": "n",
+"text": "There are {five|5} guards, and one vault.",
+"files": [
+"deep_8d12281cffa2"
+]
+},
+{
+"who": "n",
+"text": "Any {three|3} of them should be able to open it. But if there are only {two|2} of them, they can't.",
+"files": [
+"deep_3d01cb85ea49"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest locks you need?",
+"files": [
+"deep_9a0127797c5b"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"deep_4da06e997cb3"
+]
+},
+{
+"who": "n",
+"text": "Pick any {two|2} of the guards. They're not allowed to get in. So there has to be a lock that neither of them can open.",
+"files": [
+"deep_797f85ec0fbc"
+]
+},
+{
+"who": "n",
+"text": "But if anybody else walks up, it's {three|3} guards. And {three|3} can always get in. So everybody else has to have that key.",
+"files": [
+"deep_4dd5df22c69f"
+]
+},
+{
+"who": "n",
+"text": "So that lock belongs to those {two|2}. They're the only ones without the key.",
+"files": [
+"deep_5b10f7613172"
+]
+},
+{
+"who": "n",
+"text": "Now pick a different {two|2}. They need a lock they can't open as well. And it can't be the same one, because at least one of these has got that key.",
+"files": [
+"deep_274c57d109df"
+]
+},
+{
+"who": "n",
+"text": "So every pair needs a lock of its own. And with {five|5} guards, there are {ten|10} pairs.",
+"files": [
+"deep_57893568569a"
+]
+},
+{
+"who": "n",
+"text": "And with {ten|10} locks, it really works. Any {three|3} guards have got every key between them.",
+"files": [
+"deep_4a5f7cb8cdfd"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {ten|10} locks.",
+"files": [
+"deep_f9f5ac1375a6"
+]
+},
+{
+"who": "s",
+"text": "I've left mine at home.",
+"files": [
+"cock_ad66b7f105e8"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"deep_b025d1afc6d7"
+]
+}
+]
+},
+{
+"id": "QQ58",
+"slug": "one-go-on-the-scales-58",
+"firm": "GOLDMAN SACHS",
+"title": "One go on the scales #58",
+"voices": {
+"n": "deep",
+"y": "mafia"
+},
+"lines": [
+{
+"who": "n",
+"text": "Goldman Sachs asked this question in a real interview.",
+"files": [
+"deep_bd162a7a7c14"
+]
+},
+{
+"who": "n",
+"text": "There are {ten|10} sacks of gold coins. In a real sack, every coin's {ten|10} grams. In a fake one, they're all {nine|9}.",
+"files": [
+"deep_23b98be7b7f3"
+]
+},
+{
+"who": "n",
+"text": "Any number of the sacks could be fake. And you're only allowed to use the scales once.",
+"files": [
+"deep_2963f75543cd"
+]
+},
+{
+"who": "n",
+"text": "How do you find every fake sack?",
+"files": [
+"deep_5b1db19220b3"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"deep_58fddbb6b7a6"
+]
+},
+{
+"who": "n",
+"text": "If you take {one|1} coin from each sack, and it's {three|3} grams short, you know {three|3} of them are fake. But you don't know which ones.",
+"files": [
+"deep_94b91df3e120"
+]
+},
+{
+"who": "n",
+"text": "So take a different number from each one. Try {one|1}, {two|2} and {three|3}. If it's {three|3} grams short, it could be the third sack. Or it could be the first {two|2} together.",
+"files": [
+"deep_2a1cab267680"
+]
+},
+{
+"who": "n",
+"text": "So you need numbers that never get mixed up like that. So keep doubling. {one|1}, {two|2}, {four|4}, {eight|8}, all the way up to {five hundred and twelve|512}.",
+"files": [
+"deep_1b3f8c6d435b"
+]
+},
+{
+"who": "n",
+"text": "Put them all on the scales at once. Say it's {thirteen|13} grams short.",
+"files": [
+"deep_850445eeeda2"
+]
+},
+{
+"who": "n",
+"text": "There's only one way to make {thirteen|13} out of those. It's {eight|8}, plus {four|4}, plus {one|1}.",
+"files": [
+"deep_7849a1724b1f"
+]
+},
+{
+"who": "n",
+"text": "So it's sacks {one|1}, {three|3} and {four|4}. And it works for any number.",
+"files": [
+"deep_427a6b14fe64"
+]
+},
+{
+"who": "n",
+"text": "So the answer is, double the coins for each sack, and weigh them all together.",
+"files": [
+"deep_f0778d66612f"
+]
+},
+{
+"who": "y",
+"text": "Or you could just ask me nicely.",
+"files": [
+"mafia_274d961860ee"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"deep_4a685d7259fc"
+]
+}
+]
+},
+{
+"id": "QQ369",
+"slug": "three-hats-on-the-plank-369",
+"firm": "SIG",
+"title": "Three hats on the plank #369",
+"voices": {
+"n": "deep",
+"b": "grandpa"
+},
+"lines": [
+{
+"who": "n",
+"text": "{S I G|SIG} asked this question in a real interview.",
+"files": [
+"deep_219b3b43be0b"
+]
+},
+{
+"who": "n",
+"text": "{three|3} people are standing in a line on a plank. There were {three|3} white hats and {two|2} black ones. Everybody's got one on, and the last {two|2} hats are gone.",
+"files": [
+"deep_1895ad20b969"
+]
+},
+{
+"who": "n",
+"text": "They can only see the hats in front of them. If you know your own colour, you get to say it. If you're wrong, you fall in.",
+"files": [
+"deep_50c813a064fa"
+]
+},
+{
+"who": "n",
+"text": "The person at the back says nothing. The one in the middle says nothing.",
+"files": [
+"deep_bfa9ce560ca0"
+]
+},
+{
+"who": "n",
+"text": "What colour's the front person's hat?",
+"files": [
+"deep_ee6709e01a6c"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"deep_440066ec5ca8"
+]
+},
+{
+"who": "n",
+"text": "The one at the front can't see anything at all. But they heard {two|2} people saying nothing. And that's enough.",
+"files": [
+"deep_9538b5013f0c"
+]
+},
+{
+"who": "n",
+"text": "Start at the back. If they could see {two|2} black hats, they'd know that theirs was white. There are only {two|2} black ones.",
+"files": [
+"deep_f3a7f7b1259c"
+]
+},
+{
+"who": "n",
+"text": "They didn't say anything. So the {two|2} in front aren't both black. At least one of them's white.",
+"files": [
+"deep_83b59d7377cb"
+]
+},
+{
+"who": "n",
+"text": "And the one in the middle's just worked that out as well. If they could see a black hat in front of them, then theirs would have to be the white one.",
+"files": [
+"deep_688020697433"
+]
+},
+{
+"who": "n",
+"text": "But they didn't say anything either. So the hat in front of them isn't black.",
+"files": [
+"deep_e9a2cffc067d"
+]
+},
+{
+"who": "n",
+"text": "So the answer is white.",
+"files": [
+"deep_c8b73683fdeb"
+]
+},
+{
+"who": "b",
+"text": "Can we get down now?",
+"files": [
+"grandpa_3724f7e30e1a"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"deep_b025d1afc6d7"
+]
+}
+]
+},
+{
+"id": "QQ7",
+"slug": "rooftop-escape-7",
+"firm": "OPTIVER",
+"title": "Rooftop escape #7",
+"voices": {
+"n": "calm",
+"r": "jack"
+},
+"lines": [
+{
+"who": "n",
+"text": "Optiver asked this question in a real interview.",
+"files": [
+"rp_cf11f9c963db"
+]
+},
+{
+"who": "n",
+"text": "A runner's stuck on a roof in the corner. The helicopter's in the opposite corner.",
+"files": [
+"rp_d654f5ae0719"
+]
+},
+{
+"who": "n",
+"text": "There are {twenty five|25} roofs, and each number's how high it is. He can step to any roof next door.",
+"files": [
+"rp_3b0961c4e13f"
+]
+},
+{
+"who": "n",
+"text": "Big jumps are dangerous. So he wants the route where the biggest jump is as small as possible.",
+"files": [
+"rp_6e11eb7c4643"
+]
+},
+{
+"who": "n",
+"text": "How big does that jump have to be?",
+"files": [
+"rp_a4d783b3f370"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"rp_2dc5223adaf7"
+]
+},
+{
+"who": "n",
+"text": "Say he only ever heads towards the helicopter. However he does it, there's a jump of at least {six|6} somewhere.",
+"files": [
+"rp_d26eb9bce6b9"
+]
+},
+{
+"who": "n",
+"text": "So let him go backwards as well. Now start with tiny jumps, and slowly allow bigger ones.",
+"files": [
+"rp_46e89e9aabdd"
+]
+},
+{
+"who": "n",
+"text": "With a limit of {one|1}, he can only get to one other roof. With {two|2}, it's still just that one.",
+"files": [
+"rp_8807441b0c9a"
+]
+},
+{
+"who": "n",
+"text": "But with {three|3}, the way opens up. {seven|7}, {eight|8}, {five|5}, {five|5}, {six|6}, {eight|8}, {eight|8}, {nine|9}. Then {six|6}, {five|5} and {two|2}.",
+"files": [
+"rp_29ec8f1aef63"
+]
+},
+{
+"who": "n",
+"text": "So he goes down the side, along the bottom, and back up in the middle. It's longer. But nothing's ever more than {three|3}.",
+"files": [
+"rp_e18663d6f816"
+]
+},
+{
+"who": "n",
+"text": "And {two|2} wasn't enough. So the answer is {three|3}.",
+"files": [
+"rp_08f860353b4e"
+]
+},
+{
+"who": "r",
+"text": "I'd have just used the stairs.",
+"files": [
+"jack_ad987fa9cf76"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ74",
+"slug": "four-boats-four-roofs-74",
+"firm": "JPMORGAN CHASE",
+"title": "Four boats four roofs #74",
+"voices": {
+"n": "calm",
+"d": "grandpa"
+},
+"lines": [
+{
+"who": "n",
+"text": "{J P Morgan|JPMorgan} asked this question in a real interview.",
+"files": [
+"rp_5b5b653098e3"
+]
+},
+{
+"who": "n",
+"text": "There's a flood. {four|4} boats have to pick people up from {four|4} roofs. One boat each.",
+"files": [
+"rp_e03991b0fa30"
+]
+},
+{
+"who": "n",
+"text": "The numbers show how many minutes it takes each boat to get to each roof.",
+"files": [
+"rp_17c576c171d6"
+]
+},
+{
+"who": "n",
+"text": "What's the smallest total you can get?",
+"files": [
+"rp_3625e538433d"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"rp_c5600b347dd7"
+]
+},
+{
+"who": "n",
+"text": "You could just let every boat take the nearest roof that's left. That's {two|2}, then {three|3}, then {five|5}, then {four|4}. So it's {fourteen|14}.",
+"files": [
+"rp_cd1a1134b53b"
+]
+},
+{
+"who": "n",
+"text": "Now look at the first boat. The least it can do is {two|2}. The second one can't do better than {three|3}. The third one can do {one|1}. And the last one can do {four|4}.",
+"files": [
+"rp_431b63871459"
+]
+},
+{
+"who": "n",
+"text": "That adds up to {ten|10}. But boats {two|2} and {three|3} both want roof C. So {ten|10} isn't possible.",
+"files": [
+"rp_5c2d3ed46531"
+]
+},
+{
+"who": "n",
+"text": "Somebody's got to give way. If boat {two|2} gives way, its next best is roof B, which is {four|4}. But that's the one boat {one|1} wanted.",
+"files": [
+"rp_3728a7856237"
+]
+},
+{
+"who": "n",
+"text": "So give roof C to boat {three|3}, for {one|1} minute. Boat {one|1} keeps B, for {two|2}. Boat {four|4} keeps D, for {four|4}. And boat {two|2} takes A, for {six|6}.",
+"files": [
+"rp_f50442d683de"
+]
+},
+{
+"who": "n",
+"text": "{two|2} plus {six|6} plus {one|1} plus {four|4} is {thirteen|13}. That's boat {two|2} going the long way round, so that everybody else gets their best one.",
+"files": [
+"rp_985d65c69053"
+]
+},
+{
+"who": "n",
+"text": "If boat {three|3} gives way instead, it costs at least {four|4} more. So you can't beat it.",
+"files": [
+"rp_d98bd10d5a11"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {thirteen|13} minutes.",
+"files": [
+"rp_495f14c6687c"
+]
+},
+{
+"who": "d",
+"text": "Can somebody go back for the dog?",
+"files": [
+"grandpa_b3cd9f109310"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ464",
+"slug": "lost-in-the-fog-464",
+"firm": "SQUAREPOINT CAPITAL",
+"title": "Lost in the fog #464",
+"voices": {
+"n": "calm",
+"w": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "Squarepoint asked this question in a real interview.",
+"files": [
+"rp_c82a3541483c"
+]
+},
+{
+"who": "n",
+"text": "You're lost in thick fog. There's a long, straight road exactly {one|1} kilometre away.",
+"files": [
+"rp_881b963cca13"
+]
+},
+{
+"who": "n",
+"text": "But you've got no idea which direction it's in. You'll only see it when you're standing on it.",
+"files": [
+"rp_86a2ef1d3b62"
+]
+},
+{
+"who": "n",
+"text": "What walk always finds the road?",
+"files": [
+"rp_5d4b11d45326"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "You can't just pick a direction and keep going. You might be walking away from it.",
+"files": [
+"rp_cecd0e20ea7a"
+]
+},
+{
+"who": "n",
+"text": "So think about where the road could be. It's {one|1} kilometre away from where you started, in some direction.",
+"files": [
+"rp_7425cee45b04"
+]
+},
+{
+"who": "n",
+"text": "So draw a circle, {one|1} kilometre all the way round you. Wherever the road is, it has to just touch that circle.",
+"files": [
+"rp_2614979ee69a"
+]
+},
+{
+"who": "n",
+"text": "So if you walk the whole circle, you have to cross that spot at some point.",
+"files": [
+"rp_38e391d0938c"
+]
+},
+{
+"who": "n",
+"text": "So walk {one|1} kilometre, any way you like. Then turn, and go all the way round.",
+"files": [
+"rp_9d4162b48b3d"
+]
+},
+{
+"who": "n",
+"text": "The circle's {two|2} pi, which is {six point two eight|6.28} kilometres. Add on the first {one|1}, and that's {seven point two eight|7.28}, at the very worst.",
+"files": [
+"rp_d612f689f8b6"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {one|1} kilometre out, then all the way round the circle.",
+"files": [
+"rp_86a3ee10847e"
+]
+},
+{
+"who": "w",
+"text": "I'd just wait for the fog to go.",
+"files": [
+"liz_5b8b92d140b6"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ477",
+"slug": "finding-the-door-in-the-dark-477",
+"firm": "HUDSON RIVER TRADING",
+"title": "Finding the door in the dark #477",
+"voices": {
+"n": "calm",
+"m": "uncle"
+},
+"lines": [
+{
+"who": "n",
+"text": "Hudson River Trading asked this question in a real interview.",
+"files": [
+"rp_18703a5abcf3"
+]
+},
+{
+"who": "n",
+"text": "It's completely dark, and you're standing by a very long wall. Somewhere along it, there's a door.",
+"files": [
+"rp_5f98f7dc7b3a"
+]
+},
+{
+"who": "n",
+"text": "It could be on your left, or on your right. And you don't know how far.",
+"files": [
+"rp_5715d4a61743"
+]
+},
+{
+"who": "n",
+"text": "How do you find it without walking miles?",
+"files": [
+"rp_90bab8a8d7cd"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"rp_b240a2ac86b4"
+]
+},
+{
+"who": "n",
+"text": "If you pick one side and stick with it, you could walk forever. So you've got to keep turning round.",
+"files": [
+"rp_2351c9bfd588"
+]
+},
+{
+"who": "n",
+"text": "You could go {one|1} step left, then {two|2} right, then {three|3} left. But if it's far away, all that going back and forth really adds up.",
+"files": [
+"rp_587e44425474"
+]
+},
+{
+"who": "n",
+"text": "So double it. Go {one|1} step one way, and come back. Then {two|2} the other way, and come back. Then {four|4}. Then {eight|8}.",
+"files": [
+"rp_41d4d104f560"
+]
+},
+{
+"who": "n",
+"text": "Say the door's {five|5} steps to your right. Go {one|1} left and back, {two|2} right and back, then {four|4} left and back. Now you're going right again, and this time you're going {eight|8}. So you walk straight into it.",
+"files": [
+"rp_14c914d99cd8"
+]
+},
+{
+"who": "n",
+"text": "Because it doubles every time, all the walks before add up to less than the next one. So the waste never gets out of hand.",
+"files": [
+"rp_37e638a77350"
+]
+},
+{
+"who": "n",
+"text": "At the very worst, you walk {nine|9} times as far as the door. However far away it is.",
+"files": [
+"rp_266337135bb4"
+]
+},
+{
+"who": "n",
+"text": "So the answer is, keep swapping sides, and double it every time.",
+"files": [
+"rp_c9c965dfe6b3"
+]
+},
+{
+"who": "m",
+"text": "There's a light switch, you know.",
+"files": [
+"uncle_b103ece7d50c"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ289",
+"slug": "berries-before-dark-289",
+"firm": "BAIN COMPANY",
+"title": "Berries before dark #289",
+"voices": {
+"n": "calm",
+"b": "scot"
+},
+"lines": [
+{
+"who": "n",
+"text": "Bain asked this question in a real interview.",
+"files": [
+"rp_2311366350e3"
+]
+},
+{
+"who": "n",
+"text": "A bear's standing at {five|5} on a path. There are {three|3} berry bushes. One's got {eight|8} berries, one's got {three|3}, and one's got {six|6}.",
+"files": [
+"rp_d79337f5c282"
+]
+},
+{
+"who": "n",
+"text": "It's getting dark. So it can only walk {four|4} more steps.",
+"files": [
+"rp_cb360f6a0f42"
+]
+},
+{
+"who": "n",
+"text": "What's the most berries it can get?",
+"files": [
+"rp_90a4cb0a1c96"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"rp_b240a2ac86b4"
+]
+},
+{
+"who": "n",
+"text": "The biggest bush is over on the left, with {eight|8}. It takes {three|3} steps to get there. And with {one|1} step left, there's nothing else it can reach. So that's {eight|8}.",
+"files": [
+"rp_7dce1ee5b707"
+]
+},
+{
+"who": "n",
+"text": "Could it do both sides? If it goes right first, for the {three|3}, that's {one|1} step.",
+"files": [
+"rp_5c1af672deb2"
+]
+},
+{
+"who": "n",
+"text": "Then it has to come all the way back, and carry on to the {eight|8}. That's {four|4} more steps. So it's {five|5} altogether. That's {one|1} too many.",
+"files": [
+"rp_9eb1e406a9f7"
+]
+},
+{
+"who": "n",
+"text": "And that's the thing about turning round. You pay for one of the sides twice.",
+"files": [
+"rp_55c4c0f49b7e"
+]
+},
+{
+"who": "n",
+"text": "So try just going right. {one|1} step gets the {three|3}. Then {two|2} more steps gets the {six|6}.",
+"files": [
+"rp_22cecc1cfcc9"
+]
+},
+{
+"who": "n",
+"text": "That's {nine|9} berries, and it's only used {three|3} steps.",
+"files": [
+"rp_90525a6f99d4"
+]
+},
+{
+"who": "n",
+"text": "So the biggest bush is the one to leave behind.",
+"files": [
+"rp_25f35af7e56a"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {nine|9}.",
+"files": [
+"rp_410c7cc617ef"
+]
+},
+{
+"who": "b",
+"text": "I was going to have those.",
+"files": [
+"scot_3c5802296aa8"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ366",
+"slug": "candles-in-a-power-cut-366",
+"firm": "MAVEN SECURITIES",
+"title": "Candles in a power cut #366",
+"voices": {
+"n": "calm",
+"o": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "Maven asked this question in a real interview.",
+"files": [
+"rp_6bb48f52c722"
+]
+},
+{
+"who": "n",
+"text": "There's a power cut. You've got some candles, and they're all exactly the same.",
+"files": [
+"rp_5fb8f4c07c66"
+]
+},
+{
+"who": "n",
+"text": "On day {one|1}, you burn {one|1} of them for an hour. On day {two|2}, you burn any {two|2} of them. Then {three|3}, and so on. On the last day, you burn all of them.",
+"files": [
+"rp_bfa657d61f6c"
+]
+},
+{
+"who": "n",
+"text": "And they all have to run out at the same time, right at the end.",
+"files": [
+"rp_2486e2fa10c5"
+]
+},
+{
+"who": "n",
+"text": "How many candles does that work for?",
+"files": [
+"rp_fb86ce00df0a"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"rp_c5600b347dd7"
+]
+},
+{
+"who": "n",
+"text": "Try it with {four|4}. The hours are {one|1} plus {two|2} plus {three|3} plus {four|4}. That's {ten|10}. Now share it between {four|4} candles. It's {two|2} and a half hours each.",
+"files": [
+"rp_fe0d74850ce0"
+]
+},
+{
+"who": "n",
+"text": "But you only ever burn them for a whole hour. So {four|4} doesn't work. And it's the same for every even number.",
+"files": [
+"rp_cdb92bfa5d69"
+]
+},
+{
+"who": "n",
+"text": "Now try {five|5}. The hours add up to {fifteen|15}. That's {three|3} hours each. So that could work. But can you really do it?",
+"files": [
+"rp_84c406e6444f"
+]
+},
+{
+"who": "n",
+"text": "Match up the days. On day {one|1}, burn this one. On day {four|4}, burn the other {four|4}. So between them, everybody's had {one|1} hour.",
+"files": [
+"rp_e65cc2abf44d"
+]
+},
+{
+"who": "n",
+"text": "Do the same with days {two|2} and {three|3}. Burn {two|2} of them, and then the other {three|3}. That's another hour each.",
+"files": [
+"rp_4ca37a5423c9"
+]
+},
+{
+"who": "n",
+"text": "Then on day {five|5}, they all burn together. So that's {three|3} hours each, and they all go out.",
+"files": [
+"rp_698d7640e939"
+]
+},
+{
+"who": "n",
+"text": "And that works for any odd number.",
+"files": [
+"rp_fb91f17856d7"
+]
+},
+{
+"who": "n",
+"text": "So the answer is, only odd numbers.",
+"files": [
+"rp_6f8cb5aaf584"
+]
+},
+{
+"who": "o",
+"text": "Where did you put the matches?",
+"files": [
+"liz_9374b640aeb2"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ18",
+"slug": "crossing-the-ice-18",
+"firm": "WINTON",
+"title": "Crossing the ice #18",
+"voices": {
+"n": "calm",
+"p": "cock"
+},
+"lines": [
+{
+"who": "n",
+"text": "Winton asked this question in a real interview.",
+"files": [
+"rp_242cac2ac8a8"
+]
+},
+{
+"who": "n",
+"text": "A fox wants to get across a frozen lake, from corner to corner. It can go up, down, left or right.",
+"files": [
+"rp_364e56b858b4"
+]
+},
+{
+"who": "n",
+"text": "The number on each square's how risky it is. And you add up every square it steps on.",
+"files": [
+"rp_f76f552baefb"
+]
+},
+{
+"who": "n",
+"text": "What's the lowest total it can get?",
+"files": [
+"rp_28799d0554e9"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"rp_c5600b347dd7"
+]
+},
+{
+"who": "n",
+"text": "The obvious thing is to only ever go right and down. The best you can do like that's {twenty|20}.",
+"files": [
+"rp_918f58f9c2bb"
+]
+},
+{
+"who": "n",
+"text": "That's because there's a wall of nines. You have to step on one of them.",
+"files": [
+"rp_db2ba5defb28"
+]
+},
+{
+"who": "n",
+"text": "So look for a gap in the nines. There's one here, in the fourth row. But the only way in is from the other side.",
+"files": [
+"rp_18cd25852827"
+]
+},
+{
+"who": "n",
+"text": "So let it go the long way round. {two|2}, {one|1}, {one|1}, and then a {three|3}.",
+"files": [
+"rp_0c591917c596"
+]
+},
+{
+"who": "n",
+"text": "Down {one|1}, and down {one|1} again. And now it goes backwards, onto the {two|2}.",
+"files": [
+"rp_852ece0caacf"
+]
+},
+{
+"who": "n",
+"text": "Then down through the gap, for {one|1}. Then {one|1}, {two|2}, and {one|1}. And it's across.",
+"files": [
+"rp_cedb4b727f63"
+]
+},
+{
+"who": "n",
+"text": "That's {eleven|11} squares instead of {nine|9}. But it adds up to {sixteen|16}.",
+"files": [
+"rp_e281bb289a59"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {sixteen|16}.",
+"files": [
+"rp_975ad7d5799d"
+]
+},
+{
+"who": "p",
+"text": "I'd have just gone round it.",
+"files": [
+"cock_6c9b7e58c08b"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ206",
+"slug": "stepping-stones-206",
+"firm": "FIVE RINGS",
+"title": "Stepping stones #206",
+"voices": {
+"n": "calm",
+"d": "miku"
+},
+"lines": [
+{
+"who": "n",
+"text": "Five Rings asked this question in a real interview.",
+"files": [
+"rp_27f641a88274"
+]
+},
+{
+"who": "n",
+"text": "There are {five|5} stones in a river. They're at {three|3}, {four|4}, {five|5}, {six|6} and {ten|10}.",
+"files": [
+"rp_8746c5a574e1"
+]
+},
+{
+"who": "n",
+"text": "You can pick up a stone from either end, and drop it in any gap. But it's not allowed to still be on the end when you've moved it.",
+"files": [
+"rp_14f8acf38c8c"
+]
+},
+{
+"who": "n",
+"text": "You're done when all {five|5} of them are in a row.",
+"files": [
+"rp_2dff0095268a"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest moves?",
+"files": [
+"rp_777eee87a93a"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"rp_c5600b347dd7"
+]
+},
+{
+"who": "n",
+"text": "It looks like it only takes {one|1}. There are already {four|4} in a row. So just put the {ten|10} down at {seven|7}.",
+"files": [
+"rp_b9d8ff3b3cdb"
+]
+},
+{
+"who": "n",
+"text": "But then it's still on the end. So that's not allowed.",
+"files": [
+"rp_5b77fd11ee00"
+]
+},
+{
+"who": "n",
+"text": "So you can't fix it in {one|1}. Move a different one first. Pick up the {three|3}, and drop it at {eight|8}.",
+"files": [
+"rp_a6b3efe38590"
+]
+},
+{
+"who": "n",
+"text": "Now the {ten|10}'s still out here on the end. And there's a gap at {seven|7}, with stones on both sides of it.",
+"files": [
+"rp_a906e1680bce"
+]
+},
+{
+"who": "n",
+"text": "So pick up the {ten|10}, and drop it in there. Now it's in the middle, so it's fine.",
+"files": [
+"rp_e37635cb633d"
+]
+},
+{
+"who": "n",
+"text": "{four|4}, {five|5}, {six|6}, {seven|7}, {eight|8}. That's {five|5} in a row.",
+"files": [
+"rp_0cba577b73cf"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {two|2} moves.",
+"files": [
+"rp_42199f2b3395"
+]
+},
+{
+"who": "d",
+"text": "Those are for sitting on.",
+"files": [
+"miku_384e2182d8b1"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ163",
+"slug": "mopping-the-floor-163",
+"firm": "JPMORGAN CHASE",
+"title": "Mopping the floor #163",
+"voices": {
+"n": "calm",
+"m": "frwoman"
+},
+"lines": [
+{
+"who": "n",
+"text": "{J P Morgan|JPMorgan} asked this question in a real interview.",
+"files": [
+"rp_5b5b653098e3"
+]
+},
+{
+"who": "n",
+"text": "This floor's got {sixteen|16} tiles. It's {four|4} by {four|4}. You start in one corner, and you've got to finish in the opposite one.",
+"files": [
+"rp_6b3b85574ac0"
+]
+},
+{
+"who": "n",
+"text": "You want to mop every tile exactly once. And you can't go diagonally.",
+"files": [
+"rp_433ce1adc616"
+]
+},
+{
+"who": "n",
+"text": "Can it be done?",
+"files": [
+"rp_14787639ded3"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"rp_2dc5223adaf7"
+]
+},
+{
+"who": "n",
+"text": "You could try it. And you'd always end up with one tile left over, or you finish in the wrong place.",
+"files": [
+"rp_f825d524167d"
+]
+},
+{
+"who": "n",
+"text": "So here's why. Colour the tiles in, like a chessboard.",
+"files": [
+"rp_3b5969aee2d2"
+]
+},
+{
+"who": "n",
+"text": "Every step takes you from a dark tile to a light one. Or from a light one to a dark one. It's always the other colour.",
+"files": [
+"rp_503787e68fe4"
+]
+},
+{
+"who": "n",
+"text": "You start on a dark one. So that's tile {one|1}. Tile {two|2}'s light. Tile {three|3}'s dark. So all of the odd ones are dark, and all of the even ones are light.",
+"files": [
+"rp_eba43a0b3acc"
+]
+},
+{
+"who": "n",
+"text": "There are {sixteen|16} tiles. So the last one you mop is number {sixteen|16}. That has to be a light one.",
+"files": [
+"rp_361d58f09fb8"
+]
+},
+{
+"who": "n",
+"text": "But look at the opposite corner. It's dark.",
+"files": [
+"rp_a3d7eaabba72"
+]
+},
+{
+"who": "n",
+"text": "So you can never finish there. It doesn't matter which way you go.",
+"files": [
+"rp_35ff5f1144b5"
+]
+},
+{
+"who": "n",
+"text": "So the answer is no.",
+"files": [
+"rp_4d8f038c18c3"
+]
+},
+{
+"who": "m",
+"text": "Who's walked on it?",
+"files": [
+"frwoman_ec09e0de7f1b"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ214",
+"slug": "square-tiles-only-214",
+"firm": "BARCLAYS",
+"title": "Square tiles only #214",
+"voices": {
+"n": "calm",
+"l": "uncle"
+},
+"lines": [
+{
+"who": "n",
+"text": "Barclays asked this question in a real interview.",
+"files": [
+"rp_e2fe94815db7"
+]
+},
+{
+"who": "n",
+"text": "This floor's {eleven|11} by {thirteen|13}. And you're only allowed to use square tiles. They can be any size you want.",
+"files": [
+"rp_5441060e8dcf"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest tiles you can cover it with?",
+"files": [
+"rp_9e531009bdf6"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"rp_c5600b347dd7"
+]
+},
+{
+"who": "n",
+"text": "The obvious thing is to start with the biggest square you can. That's {eleven|11} by {eleven|11}.",
+"files": [
+"rp_710119168cf9"
+]
+},
+{
+"who": "n",
+"text": "But now you've got a thin strip left, and it's only {two|2} wide. So you need five {two|2} by {two|2}s, and then {two|2} tiny ones.",
+"files": [
+"rp_38f17504447b"
+]
+},
+{
+"who": "n",
+"text": "That's {eight|8} tiles. So being greedy leaves you with an awkward gap.",
+"files": [
+"rp_1b246480d4a7"
+]
+},
+{
+"who": "n",
+"text": "So start with a smaller one. Put a {seven|7} by {seven|7} in the corner. And a {six|6} by {six|6} next to it. That's {thirteen|13} all the way across.",
+"files": [
+"rp_27d484422cfa"
+]
+},
+{
+"who": "n",
+"text": "Under the {seven|7}, there's room for two {four|4} by {four|4}s, side by side. And under the {six|6}, there's a {five|5} by {five|5}.",
+"files": [
+"rp_47de26c32da8"
+]
+},
+{
+"who": "n",
+"text": "There's one tiny gap left, right in the middle. And that's just {one|1} tile.",
+"files": [
+"rp_b0311c8274c4"
+]
+},
+{
+"who": "n",
+"text": "So that's {six|6}. And if you try every way of doing it with {five|5}, it never fits.",
+"files": [
+"rp_fca28d818c62"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {six|6} tiles.",
+"files": [
+"rp_eb5ee424c8ca"
+]
+},
+{
+"who": "l",
+"text": "I've only brought round ones.",
+"files": [
+"uncle_1f5e3feff6b2"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ15",
+"slug": "five-squares-15",
+"firm": "MAKO",
+"title": "Five squares #15",
+"voices": {
+"n": "calm",
+"c": "cock"
+},
+"lines": [
+{
+"who": "n",
+"text": "Mako asked this question in a real interview.",
+"files": [
+"rp_1abf5b62eb34"
+]
+},
+{
+"who": "n",
+"text": "Take {five|5} square tiles, and stick them together, edge to edge.",
+"files": [
+"rp_fa4e4479a18e"
+]
+},
+{
+"who": "n",
+"text": "If you can turn a shape round, or flip it over, to get another one, they count as the same.",
+"files": [
+"rp_50875b6714ab"
+]
+},
+{
+"who": "n",
+"text": "How many different shapes can you make?",
+"files": [
+"rp_fb149f17eb9f"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"rp_2dc5223adaf7"
+]
+},
+{
+"who": "n",
+"text": "If you just start drawing them, you'll miss one. So build them up instead.",
+"files": [
+"rp_b821d1ac3643"
+]
+},
+{
+"who": "n",
+"text": "With {one|1} square, there's {one|1} shape. With {two|2}, there's still only {one|1}. With {three|3}, there are {two|2}. A line, and a corner.",
+"files": [
+"rp_1367ecb21ed8"
+]
+},
+{
+"who": "n",
+"text": "Now stick a fourth square on those, everywhere it'll go. Throw away the ones that match. You get {five|5} shapes. You might know them from a certain game with falling blocks.",
+"files": [
+"rp_da51c813c102"
+]
+},
+{
+"who": "n",
+"text": "Now do it one more time. Take each of those {five|5}, and put a square on every edge.",
+"files": [
+"rp_d017d7ecf3f4"
+]
+},
+{
+"who": "n",
+"text": "You get lots of them. But most of them are the same shape, turned round. So cross those out.",
+"files": [
+"rp_8f15bf3e2685"
+]
+},
+{
+"who": "n",
+"text": "And there are {twelve|12} left. And you know you haven't missed any, because every {five|5} has to come from a {four|4}.",
+"files": [
+"rp_b07439f5a2ea"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {twelve|12}.",
+"files": [
+"rp_0c9be0d2b8e0"
+]
+},
+{
+"who": "c",
+"text": "That one looks like my nan's sofa.",
+"files": [
+"cock_9f534c56d5d7"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ447",
+"slug": "boats-round-the-pier-447",
+"firm": "CITI",
+"title": "Boats round the pier #447",
+"voices": {
+"n": "calm",
+"a": "scot"
+},
+"lines": [
+{
+"who": "n",
+"text": "Citi asked this question in a real interview.",
+"files": [
+"rp_370768dc0374"
+]
+},
+{
+"who": "n",
+"text": "There are {ten|10} berths round a pier, in a ring. {six|6} of them have got a boat in, and {four|4} of them are empty.",
+"files": [
+"rp_98ed08183611"
+]
+},
+{
+"who": "n",
+"text": "You want all the boats next to each other, with no gaps. In one move, you can swap any {two|2} berths.",
+"files": [
+"rp_d0429d281d5a"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest moves?",
+"files": [
+"rp_777eee87a93a"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"rp_2dc5223adaf7"
+]
+},
+{
+"who": "n",
+"text": "Don't think about moving the boats. Think about where they're going to end up.",
+"files": [
+"rp_dd8add0a8c60"
+]
+},
+{
+"who": "n",
+"text": "There are {six|6} boats. So they'll end up in {six|6} berths in a row. So put a frame round {six|6} of them.",
+"files": [
+"rp_16c851247bb5"
+]
+},
+{
+"who": "n",
+"text": "Any gap inside the frame needs filling. And there's always a boat outside that can fill it. So that's {one|1} move for every gap.",
+"files": [
+"rp_639c83f44f75"
+]
+},
+{
+"who": "n",
+"text": "In this one, there are {three|3} gaps. So that's {three|3} moves. Now slide the frame round. This one's got {two|2}.",
+"files": [
+"rp_64f9787a4661"
+]
+},
+{
+"who": "n",
+"text": "It's a ring, so don't stop at the end. Keep going round.",
+"files": [
+"rp_670060255946"
+]
+},
+{
+"who": "n",
+"text": "And here, there's only {one|1} gap in it. Take the boat that's outside, and put it in there.",
+"files": [
+"rp_dbfe7795c20d"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {one|1} move.",
+"files": [
+"rp_c0948fb4f402"
+]
+},
+{
+"who": "a",
+"text": "Which one of you scratched mine?",
+"files": [
+"scot_571dd0765316"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ12",
+"slug": "nine-different-answers-12",
+"firm": "DEUTSCHE BANK",
+"title": "Nine different answers #12",
+"voices": {
+"n": "calm",
+"w": "southern"
+},
+"lines": [
+{
+"who": "n",
+"text": "Deutsche Bank asked this question in a real interview.",
+"files": [
+"rp_dd5931193ee4"
+]
+},
+{
+"who": "n",
+"text": "You and your partner have {four|4} other couples round for a party. People shake hands. But nobody shakes hands with their own partner.",
+"files": [
+"rp_7eecccaa3800"
+]
+},
+{
+"who": "n",
+"text": "Then you ask the other {nine|9} people how many hands they shook. And you get {nine|9} different answers.",
+"files": [
+"rp_1411c9fcd3c0"
+]
+},
+{
+"who": "n",
+"text": "How many hands did your partner shake?",
+"files": [
+"rp_95347d9491d9"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more puzzles.",
+"files": [
+"rp_77b6b0f8ccdd"
+]
+},
+{
+"who": "n",
+"text": "The most anybody can shake is {eight|8}. So the {nine|9} answers have to be {zero|0}, {one|1}, {two|2}, all the way up to {eight|8}.",
+"files": [
+"rp_96d10a3ae979"
+]
+},
+{
+"who": "n",
+"text": "Look at the person who said {eight|8}. They shook hands with everybody, except their own partner.",
+"files": [
+"rp_72ba486c6f31"
+]
+},
+{
+"who": "n",
+"text": "So nobody else can be the {zero|0}. So the {eight|8} and the {zero|0} have to be a couple.",
+"files": [
+"rp_a3924c906ddb"
+]
+},
+{
+"who": "n",
+"text": "Now send them both home. Everybody who's left has lost {one|1} handshake. The one with the {eight|8}.",
+"files": [
+"rp_ea852b9325c0"
+]
+},
+{
+"who": "n",
+"text": "So now the {seven|7} has shaken everybody that's left. So it's the same thing again. The {seven|7} and the {one|1} are a couple. And then it's {six|6} and {two|2}. Then {five|5} and {three|3}.",
+"files": [
+"rp_7256d8a811d5"
+]
+},
+{
+"who": "n",
+"text": "That's the {four|4} couples gone. The only one left is the {four|4}. And that has to be your partner.",
+"files": [
+"rp_75d06939ed5f"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {four|4}.",
+"files": [
+"rp_3835850d807b"
+]
+},
+{
+"who": "w",
+"text": "I only wanted a sit down.",
+"files": [
+"southern_1da155be5086"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ319",
+"slug": "guards-who-see-everything-319",
+"firm": "AKUNA CAPITAL",
+"title": "Guards who see everything #319",
+"voices": {
+"n": "calm",
+"k": "mafia"
+},
+"lines": [
+{
+"who": "n",
+"text": "Akuna asked this question in a real interview.",
+"files": [
+"rp_9d4ce5a9f7e6"
+]
+},
+{
+"who": "n",
+"text": "Here's a courtyard. It's {eight|8} squares by {eight|8}. You're putting guards in it, and they have to cover every square.",
+"files": [
+"rp_5157e8bf055a"
+]
+},
+{
+"who": "n",
+"text": "A guard can see in a straight line, as far as it goes. Up, down, sideways, and along the diagonals. Just like a queen in chess.",
+"files": [
+"rp_1b68233571b7"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest guards you need?",
+"files": [
+"rp_4cc590fb44d5"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"rp_2dc5223adaf7"
+]
+},
+{
+"who": "n",
+"text": "Put {one|1} in the middle. That covers {twenty eight|28} of the {sixty four|64} squares. In a corner, it's only {twenty two|22}. So the middle's the best place to be.",
+"files": [
+"rp_f001042a1e93"
+]
+},
+{
+"who": "n",
+"text": "So you'd think that {three|3} would do it. {three|3} times {twenty eight|28} is more than {sixty four|64}. But their lines keep crossing, and they cover the same squares twice.",
+"files": [
+"rp_8f606f8c7a3b"
+]
+},
+{
+"who": "n",
+"text": "With {four|4} of them, you can get really close. The best you can ever do is {sixty two|62}. There are always at least {two|2} squares that nobody's watching.",
+"files": [
+"rp_e4ee6c3bc6d5"
+]
+},
+{
+"who": "n",
+"text": "So it has to be at least {five|5}. And here's a really neat way to do it.",
+"files": [
+"rp_28ea74b98875"
+]
+},
+{
+"who": "n",
+"text": "Put them all on one diagonal. {one|1} in the corner. Skip one. Then {three|3} in the middle. Skip one, and then {one|1} more.",
+"files": [
+"rp_42e1b1a81d88"
+]
+},
+{
+"who": "n",
+"text": "Every row, every column, and every diagonal that's left gets covered.",
+"files": [
+"rp_abe7aabeafe6"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {five|5} guards.",
+"files": [
+"rp_b24c0e441dbc"
+]
+},
+{
+"who": "k",
+"text": "What about behind the pillar?",
+"files": [
+"mafia_27b1dd0e51d8"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ370",
+"slug": "eight-jars-in-a-row-370",
+"firm": "DRW",
+"title": "Eight jars in a row #370",
+"voices": {
+"n": "calm",
+"e": "miku"
+},
+"lines": [
+{
+"who": "n",
+"text": "{D R W|DRW} asked this question in a real interview.",
+"files": [
+"rp_3411670aa9de"
+]
+},
+{
+"who": "n",
+"text": "There are {eight|8} jars. {two|2} of them have a {one|1} on. {two|2} have a {two|2}. {two|2} have a {three|3}. And {two|2} have a {four|4}.",
+"files": [
+"rp_afd7ec9fcda5"
+]
+},
+{
+"who": "n",
+"text": "The {one|1}s need exactly {one|1} jar in between them. The {two|2}s need {two|2} jars. The {three|3}s need {three|3}. And the {four|4}s need {four|4}.",
+"files": [
+"rp_91bdb889f6fa"
+]
+},
+{
+"who": "n",
+"text": "Can you put them all in one row?",
+"files": [
+"rp_54dbbb8f1a6e"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"rp_c5600b347dd7"
+]
+},
+{
+"who": "n",
+"text": "Start with the {four|4}s. They're the hardest ones to fit. They need {four|4} jars in between, so they take up {six|6} places.",
+"files": [
+"rp_f9f16bcd6270"
+]
+},
+{
+"who": "n",
+"text": "Try them in the first place, and the sixth.",
+"files": [
+"rp_7d344a61dd82"
+]
+},
+{
+"who": "n",
+"text": "Now the {three|3}s need to be {four|4} places apart. So they could go in the third and the seventh. Or in the fourth and the eighth.",
+"files": [
+"rp_16b0502291a3"
+]
+},
+{
+"who": "n",
+"text": "Try the fourth and the eighth. That leaves places {two|2}, {three|3}, {five|5} and {seven|7}. The {two|2}s fit in {two|2} and {five|5}. But now the {one|1}s are stuck with {three|3} and {seven|7}, and that's too far apart.",
+"files": [
+"rp_0d0e8202d3de"
+]
+},
+{
+"who": "n",
+"text": "So go back, and put the {three|3}s in the third and the seventh. That leaves {two|2}, {four|4}, {five|5} and {eight|8}.",
+"files": [
+"rp_5112b0314b66"
+]
+},
+{
+"who": "n",
+"text": "The {two|2}s go in {five|5} and {eight|8}. And the {one|1}s go in {two|2} and {four|4}. And everything fits.",
+"files": [
+"rp_d1b32fce1b87"
+]
+},
+{
+"who": "n",
+"text": "So the answer is yes. {four|4}, {one|1}, {three|3}, {one|1}, {two|2}, {four|4}, {three|3}, {two|2}.",
+"files": [
+"rp_ad14a998f558"
+]
+},
+{
+"who": "n",
+"text": "And if you try all of the other ways, that's the only one, apart from reading it backwards.",
+"files": [
+"rp_26555594703a"
+]
+},
+{
+"who": "e",
+"text": "Which one's got the olives in?",
+"files": [
+"miku_31ceb1bdfae8"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"rp_622a22097922"
+]
+}
+]
+},
+{
+"id": "QQ347",
+"slug": "two-shelters-347",
+"firm": "VIRTU FINANCIAL",
+"title": "Two shelters #347",
+"voices": {
+"n": "calm",
+"j": "scot"
+},
+"lines": [
+{
+"who": "n",
+"text": "Virtu asked this question in a real interview.",
+"files": [
+"rp_b7c70bfa1512"
+]
+},
+{
+"who": "n",
+"text": "People turn up with numbers. {one|1}, {two|2}, {three|3}, {four|4}, and so on. You've got to put each one in shelter A, or shelter B.",
+"files": [
+"rp_4adbc5c3ad15"
+]
+},
+{
+"who": "n",
+"text": "But there's one rule. You can't have {two|2} numbers in the same shelter as what they add up to. And you can count the same number twice. So {one|1} and {two|2} can't go together, because {one|1} plus {one|1} is {two|2}.",
+"files": [
+"rp_106fd3982848"
+]
+},
+{
+"who": "n",
+"text": "How many people can you fit in?",
+"files": [
+"rp_64c2aaae3a44"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"rp_2dc5223adaf7"
+]
+},
+{
+"who": "n",
+"text": "Put the {one|1} in shelter A. So the {two|2} has to go in B.",
+"files": [
+"rp_3c01116141c8"
+]
+},
+{
+"who": "n",
+"text": "Now, {two|2} plus {two|2} is {four|4}. So the {four|4} can't go in B. It has to go in A, with the {one|1}.",
+"files": [
+"rp_0479109f5252"
+]
+},
+{
+"who": "n",
+"text": "And now look at the {three|3}. In A, {one|1} plus {three|3} is {four|4}. So that's not allowed. So the {three|3} goes in B, with the {two|2}.",
+"files": [
+"rp_ab5eef1a1c58"
+]
+},
+{
+"who": "n",
+"text": "So that's {four|4} people, and it's fine. And you never had a choice.",
+"files": [
+"rp_aeeba3704714"
+]
+},
+{
+"who": "n",
+"text": "Now number {five|5} turns up. In shelter A, {one|1} plus {four|4} is {five|5}. In shelter B, {two|2} plus {three|3} is {five|5}.",
+"files": [
+"rp_c6d6f3bbc9a0"
+]
+},
+{
+"who": "n",
+"text": "So there's nowhere for them to go.",
+"files": [
+"rp_07a6be4b56be"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {four|4} people.",
+"files": [
+"rp_342ac0272930"
+]
+},
+{
+"who": "j",
+"text": "I'm number five.",
+"files": [
+"scot_9d4437ece52f"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_90a179cbd158"
+]
+}
+]
+},
+{
+"id": "QQ367",
+"slug": "the-cat-in-five-boxes-367",
+"firm": "JANE STREET",
+"title": "The cat in five boxes #367",
+"voices": {
+"n": "priya",
+"a": "cock"
+},
+"lines": [
+{
+"who": "n",
+"text": "Jane Street asked this question in a real interview.",
+"files": [
+"priya_057f051dbea8"
+]
+},
+{
+"who": "n",
+"text": "There's a cat hiding in one of these {five|5} boxes. Every night, it moves to the box next door. It always moves.",
+"files": [
+"priya_b3ee17461e82"
+]
+},
+{
+"who": "n",
+"text": "And every day, you're allowed to look in one box.",
+"files": [
+"priya_322dcf5a1258"
+]
+},
+{
+"who": "n",
+"text": "How do you make sure you catch it?",
+"files": [
+"priya_acb491111265"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more puzzles.",
+"files": [
+"priya_acf049de1f65"
+]
+},
+{
+"who": "n",
+"text": "If you keep looking in the same box, it could go back and forth past you forever.",
+"files": [
+"priya_712c456e1ebb"
+]
+},
+{
+"who": "n",
+"text": "So paint the boxes. The odd ones are red, and the even ones are blue. Every night, the cat swaps colour.",
+"files": [
+"priya_e4cac903c6a6"
+]
+},
+{
+"who": "n",
+"text": "Say it starts on a blue one. So it's in {two|2} or {four|4}. Look in {two|2}. If it's not there, it was in {four|4}. So tonight, it goes to {three|3} or {five|5}.",
+"files": [
+"priya_0d29b970eade"
+]
+},
+{
+"who": "n",
+"text": "Look in {three|3}. Not there? Then it was in {five|5}. So it has to go to {four|4}. Look in {four|4}, and you've got it.",
+"files": [
+"priya_07ad166ccba9"
+]
+},
+{
+"who": "n",
+"text": "So {two|2}, {three|3}, {four|4} always catches a cat that started on blue.",
+"files": [
+"priya_90c378bad17f"
+]
+},
+{
+"who": "n",
+"text": "And if you haven't got it by now, it must've started on red. But {three|3} nights have gone by, so it's swapped {three|3} times. So now it's on blue.",
+"files": [
+"priya_fd2a22927b18"
+]
+},
+{
+"who": "n",
+"text": "So just do the same thing again. {two|2}, {three|3}, {four|4}.",
+"files": [
+"priya_4d7e3bde47bb"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {two|2}, {three|3}, {four|4}, then {two|2}, {three|3}, {four|4}. That's {six|6} days.",
+"files": [
+"priya_11561214565a"
+]
+},
+{
+"who": "a",
+"text": "I'd have just opened a tin of tuna.",
+"files": [
+"cock_e75f3812f102"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"priya_a493138d9adb"
+]
+}
+]
+},
+{
+"id": "QQ158",
+"slug": "where-to-put-the-depot-158",
+"firm": "MCKINSEY COMPANY",
+"title": "Where to put the depot #158",
+"voices": {
+"n": "priya",
+"f": "grandpa"
+},
+"lines": [
+{
+"who": "n",
+"text": "McKinsey asked this question in a real interview.",
+"files": [
+"priya_50bd9ec44ed1"
+]
+},
+{
+"who": "n",
+"text": "There are {eight|8} villages, joined up by roads. You're putting a snowplough depot in one of them.",
+"files": [
+"priya_733d2428d14f"
+]
+},
+{
+"who": "n",
+"text": "You want it to be as close as possible to everybody. So you add up how many roads away each village is.",
+"files": [
+"priya_a8ff8ef8f921"
+]
+},
+{
+"who": "n",
+"text": "Which village should it go in?",
+"files": [
+"priya_723cc324139a"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"priya_e4b493966503"
+]
+},
+{
+"who": "n",
+"text": "Village {one|1} looks like it's right in the middle. If you put it there, the total's {fourteen|14}.",
+"files": [
+"priya_64b5222ecdfa"
+]
+},
+{
+"who": "n",
+"text": "But don't check all {eight|8} of them. Just try moving it down one road, to village {two|2}.",
+"files": [
+"priya_e741eadc339e"
+]
+},
+{
+"who": "n",
+"text": "Look at which side everybody's on. These {five|5} villages all get one road closer. And these {three|3} all get one road further away.",
+"files": [
+"priya_39d62f1bca4b"
+]
+},
+{
+"who": "n",
+"text": "So the total goes down by {five|5}, and up by {three|3}. That's {twelve|12}.",
+"files": [
+"priya_a2dca8b36042"
+]
+},
+{
+"who": "n",
+"text": "So always move towards the bigger half. It can only get better.",
+"files": [
+"priya_999372f3faa7"
+]
+},
+{
+"who": "n",
+"text": "Now try moving it again, to village {five|5}. That's only {three|3} villages closer, and {five|5} further away. So that's worse. And so is village {four|4}.",
+"files": [
+"priya_249f3650b910"
+]
+},
+{
+"who": "n",
+"text": "So there's nowhere left to go. Every road out of here leads to the smaller half.",
+"files": [
+"priya_03cca80c47c6"
+]
+},
+{
+"who": "n",
+"text": "So the answer is village {two|2}, with a total of {twelve|12}.",
+"files": [
+"priya_4e2488d2432a"
+]
+},
+{
+"who": "f",
+"text": "They still won't do our street.",
+"files": [
+"grandpa_6d7791f60536"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"priya_119140d75381"
+]
+}
+]
+},
+{
+"id": "QQ78",
+"slug": "fewest-smoke-alarms-78",
+"firm": "TOWER RESEARCH CAPITAL",
+"title": "Fewest smoke alarms #78",
+"voices": {
+"n": "priya",
+"s": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "Tower Research asked this question in a real interview.",
+"files": [
+"priya_5b14a30408e8"
+]
+},
+{
+"who": "n",
+"text": "This house has got {eleven|11} rooms. The lines are the doors between them.",
+"files": [
+"priya_77487938c4a9"
+]
+},
+{
+"who": "n",
+"text": "If a smoke alarm goes off, you can hear it in that room, and in every room next door.",
+"files": [
+"priya_c6e0e664952d"
+]
+},
+{
+"who": "n",
+"text": "What's the fewest alarms, so that every room hears one?",
+"files": [
+"priya_a290088546b1"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, put your answer in the comments, and follow for more problems.",
+"files": [
+"priya_e4b493966503"
+]
+},
+{
+"who": "n",
+"text": "You could put one everywhere. But that's {eleven|11} alarms, and nobody wants that.",
+"files": [
+"priya_338b7c5ed61d"
+]
+},
+{
+"who": "n",
+"text": "So look at the rooms with the most doors. They've got {three|3} each. So an alarm in there covers {four|4} rooms. That's the best that any of them can do.",
+"files": [
+"priya_697dfc862619"
+]
+},
+{
+"who": "n",
+"text": "So {two|2} alarms can cover {eight|8} rooms at the most. And there are {eleven|11}. So you need at least {three|3}.",
+"files": [
+"priya_0c1a48adbe65"
+]
+},
+{
+"who": "n",
+"text": "Now, can {three|3} really do it? Put one in room {four|4}. That covers {three|3}, {four|4}, {five|5} and {ten|10}.",
+"files": [
+"priya_22f7012e4e18"
+]
+},
+{
+"who": "n",
+"text": "Put one in room {eight|8}. That covers {seven|7}, {eight|8}, {one|1} and {eleven|11}. So there are only {three|3} rooms left. {two|2}, {six|6} and {nine|9}.",
+"files": [
+"priya_79d6c01591b3"
+]
+},
+{
+"who": "n",
+"text": "And room {nine|9}'s got a door to both of the other ones. So put the last one in there.",
+"files": [
+"priya_6888d6ac4cdc"
+]
+},
+{
+"who": "n",
+"text": "Every room's covered. And none of them are covered twice.",
+"files": [
+"priya_9393f59973d2"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {three|3} alarms.",
+"files": [
+"priya_c3f13aa0a703"
+]
+},
+{
+"who": "s",
+"text": "One of those needs a new battery.",
+"files": [
+"liz_d5546f88372e"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"priya_a493138d9adb"
+]
+}
+]
+},
+{
+"id": "QQ89",
+"slug": "getting-everyone-to-the-hill-89",
+"firm": "BLACKROCK",
+"title": "Getting everyone to the hill #89",
+"voices": {
+"n": "priya",
+"t": "southern"
+},
+"lines": [
+{
+"who": "n",
+"text": "BlackRock asked this question in a real interview.",
+"files": [
+"priya_e0ee026da660"
+]
+},
+{
+"who": "n",
+"text": "A village is flooding. Everybody's got to drive up to the hill. And all of the tracks only go one way.",
+"files": [
+"priya_fa68b34dc6bd"
+]
+},
+{
+"who": "n",
+"text": "The numbers are how many cars can use each one, every minute.",
+"files": [
+"priya_b0ee22e975f1"
+]
+},
+{
+"who": "n",
+"text": "How many cars a minute can get to the hill?",
+"files": [
+"priya_7928b704b7a0"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"priya_d3ff904f68ad"
+]
+},
+{
+"who": "n",
+"text": "Start at the village. There are {three|3} tracks going out. {fifteen|15}, {fourteen|14} and {seven|7}. So that's {thirty six|36} cars a minute leaving. Sounds great.",
+"files": [
+"priya_446b9d1d0eb8"
+]
+},
+{
+"who": "n",
+"text": "But don't look at where they leave. Look at where they arrive.",
+"files": [
+"priya_ab1642aab816"
+]
+},
+{
+"who": "n",
+"text": "There are only {two|2} tracks that go up to the hill. This one takes {seven|7}. And this one takes {three|3}.",
+"files": [
+"priya_143cf7fcab40"
+]
+},
+{
+"who": "n",
+"text": "So however many cars set off, only {ten|10} a minute can ever get in. The rest of them are stuck in a queue at the bridge.",
+"files": [
+"priya_57fd9b5f03c0"
+]
+},
+{
+"who": "n",
+"text": "And you can really get {ten|10}. Send {seven|7} straight there. And send {three|3} round through here.",
+"files": [
+"priya_518a9c48a935"
+]
+},
+{
+"who": "n",
+"text": "It's always like that. Find the narrowest cut between the start and the end, and that's your answer. Nothing else matters.",
+"files": [
+"priya_6e6ff96904a5"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {ten|10} cars a minute.",
+"files": [
+"priya_bc42aa6b0f2b"
+]
+},
+{
+"who": "t",
+"text": "I told you we should've left at six.",
+"files": [
+"southern_988446bc4927"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.",
+"files": [
+"priya_119140d75381"
+]
+}
+]
+},
+{
 "id": "901",
 "slug": "only-knows-about-ram-pumps",
 "firm": "Jane Street",

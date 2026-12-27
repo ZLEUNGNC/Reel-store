@@ -1,0 +1,77 @@
+# QQ45 | cutting-him-free-45 | DELOITTE | Cutting him free #45
+voices m=priya s=sam l=frgirl
+m: Deloitte asked this question in a real interview.
+m: There's a metal bar, {ten|10} centimetres long. You need to cut it in {four|4} places. At {one|1}, {four|4}, {seven|7} and {eight|8}.
+m: But every cut costs you the length of the piece that you're cutting.
+m: What's the cheapest order to do it in?
+m: Pause the video, try it yourself, and follow for more problems.
+s: I'd just start at one end, and work along.
+l: So the first one costs {ten|10}. Then you've still got {nine|9} left. Then {six|6}. Then {three|3}. That's {twenty eight|28}.
+s: Is that bad?
+l: You keep on cutting the long bit. You want to get rid of the long bit as soon as you can.
+l: So the first cut's always {ten|10}, whatever you do. But if you cut it at {four|4}, you've got a {four|4} and a {six|6}.
+s: And now they're both short.
+l: Yeah. So cut the {four|4}, that's {four|4}. Then cut the {six|6} at {seven|7}. That's {six|6}. Then you've got a {three|3} left. That's {three|3}.
+s: {ten|10}, {four|4}, {six|6} and {three|3}. That's {twenty three|23}.
+l: And if you start with any of the other ones, the best you can get's {twenty four|24}.
+m: So the answer is {twenty three|23}. Cut near the middle first.
+s: I'd have used a longer bar.
+m: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ350 | burgers-or-wraps-350 | NOMURA | Burgers or wraps #350
+voices m=priya s=sam l=frgirl
+m: Nomura asked this question in a real interview.
+m: You're running a food stall. A burger makes you {five pounds|£5}, and a wrap makes you {four pounds|£4}.
+m: A burger needs {two|2} minutes on the grill, and {one|1} minute to put together. A wrap's the other way round.
+m: You've got {twenty|20} minutes on the grill, and {sixteen|16} minutes to put things together.
+m: How many of each should you make?
+m: Pause the video, put your answer in the comments, and follow for more problems.
+s: Burgers make more money. So I'd just do burgers.
+l: Then the grill runs out after {ten|10}. That's {fifty pounds|£50}. And you've got {six|6} minutes of putting together that you never used.
+s: What about just wraps?
+l: That's {eight|8} of them, and {thirty two pounds|£32}. So that's worse.
+l: So draw it. This line's the grill. And this line's the putting together. You've got to stay underneath both of them.
+s: So where's the most money?
+l: It's always on a corner. And they cross right here. That's {eight|8} burgers, and {four|4} wraps.
+s: So that's {forty pounds|£40} plus {sixteen pounds|£16}.
+l: And it uses up every minute of both.
+m: So the answer is {eight|8} burgers and {four|4} wraps. That's {fifty six pounds|£56}.
+s: What if they want chips?
+m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ84 | eight-stretches-of-road-84 | BNP PARIBAS | Eight stretches of road #84
+voices m=priya s=sam l=frgirl
+m: {B N P Paribas|BNP Paribas} asked this question in a real interview.
+m: There's a ring road, with {eight|8} stretches. On some of them you pick up fuel, and on some of them you lose it.
+m: You can start anywhere, and stop anywhere. But you can't go round more than once.
+m: What's the most fuel you can end up with?
+m: Pause the video, put your answer in the comments, and follow for more puzzles.
+s: I'd start here. {two|2} plus {six|6} is {eight|8}.
+l: But it's a ring. You can go past the end, and carry on from the start.
+s: That's a lot of different ways to check.
+l: So don't look for the best bit. Look for the worst bit.
+s: Why would I want the worst bit?
+l: Because whatever you don't drive is one stretch as well. So if you leave out the worst one, you've driven the best one.
+s: So the whole ring adds up to {six|6}. And the worst bit is the minus {eight|8}.
+l: So start just after it, and go all the way round until you get back to it.
+s: {six|6}, take away minus {eight|8}. So that's {fourteen|14}.
+m: So the answer is {fourteen|14} litres.
+s: I'd still get lost.
+m: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ263 | money-for-nothing-263 | HSBC | Money for nothing #263
+voices m=priya s=sam l=frgirl
+m: {H S B C|HSBC} asked this question in a real interview.
+m: You've got {one hundred pounds|£100}. Here's what you get if you swap between pounds, euros and dollars. And there's no fee.
+m: Is there a way to end up with more than you started with?
+m: Pause the video, try it yourself, and follow for more puzzles.
+s: If I go there and back, I always lose a bit.
+l: So don't go straight back. Go round all {three|3} of them.
+s: Okay. So pounds into dollars. That's {one hundred and twenty four dollars|$124}.
+l: Then dollars into euros. That's about {one hundred and twelve euros|€112}. And back into pounds is {ninety six pounds|£96}.
+s: So I've lost {four pounds|£4}.
+l: So go round the other way. Pounds into euros is {one hundred and fifteen euros|€115}.
+s: Then into dollars. That's {one hundred and twenty six dollars fifty|$126.50}.
+l: And back into pounds. That's {one hundred and one pounds twenty|£101.20}.
+s: So it depends which way round you go.
+l: Yeah. Just multiply all {three|3} of the numbers together. If you get more than {one|1}, you're making money.
+m: So the answer is yes. Pounds, euros, dollars, pounds.
+s: That wouldn't even pay for parking.
+m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

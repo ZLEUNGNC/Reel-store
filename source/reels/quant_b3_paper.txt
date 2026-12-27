@@ -1,0 +1,69 @@
+# QQ289 | berries-before-dark-289 | BAIN COMPANY | Berries before dark #289
+voices n=calm b=scot
+n: Bain asked this question in a real interview.
+n: A bear's standing at {five|5} on a path. There are {three|3} berry bushes. One's got {eight|8} berries, one's got {three|3}, and one's got {six|6}.
+n: It's getting dark. So it can only walk {four|4} more steps.
+n: What's the most berries it can get?
+n: Pause the video, try it yourself, and follow for more problems.
+n: The biggest bush is over on the left, with {eight|8}. It takes {three|3} steps to get there. And with {one|1} step left, there's nothing else it can reach. So that's {eight|8}.
+n: Could it do both sides? If it goes right first, for the {three|3}, that's {one|1} step.
+n: Then it has to come all the way back, and carry on to the {eight|8}. That's {four|4} more steps. So it's {five|5} altogether. That's {one|1} too many.
+n: And that's the thing about turning round. You pay for one of the sides twice.
+n: So try just going right. {one|1} step gets the {three|3}. Then {two|2} more steps gets the {six|6}.
+n: That's {nine|9} berries, and it's only used {three|3} steps.
+n: So the biggest bush is the one to leave behind.
+n: So the answer is {nine|9}.
+b: I was going to have those.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ366 | candles-in-a-power-cut-366 | MAVEN SECURITIES | Candles in a power cut #366
+voices n=calm o=liz
+n: Maven asked this question in a real interview.
+n: There's a power cut. You've got some candles, and they're all exactly the same.
+n: On day {one|1}, you burn {one|1} of them for an hour. On day {two|2}, you burn any {two|2} of them. Then {three|3}, and so on. On the last day, you burn all of them.
+n: And they all have to run out at the same time, right at the end.
+n: How many candles does that work for?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Try it with {four|4}. The hours are {one|1} plus {two|2} plus {three|3} plus {four|4}. That's {ten|10}. Now share it between {four|4} candles. It's {two|2} and a half hours each.
+n: But you only ever burn them for a whole hour. So {four|4} doesn't work. And it's the same for every even number.
+n: Now try {five|5}. The hours add up to {fifteen|15}. That's {three|3} hours each. So that could work. But can you really do it?
+n: Match up the days. On day {one|1}, burn this one. On day {four|4}, burn the other {four|4}. So between them, everybody's had {one|1} hour.
+n: Do the same with days {two|2} and {three|3}. Burn {two|2} of them, and then the other {three|3}. That's another hour each.
+n: Then on day {five|5}, they all burn together. So that's {three|3} hours each, and they all go out.
+n: And that works for any odd number.
+n: So the answer is, only odd numbers.
+o: Where did you put the matches?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ18 | crossing-the-ice-18 | WINTON | Crossing the ice #18
+voices n=calm p=cock
+n: Winton asked this question in a real interview.
+n: A fox wants to get across a frozen lake, from corner to corner. It can go up, down, left or right.
+n: The number on each square's how risky it is. And you add up every square it steps on.
+n: What's the lowest total it can get?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: The obvious thing is to only ever go right and down. The best you can do like that's {twenty|20}.
+n: That's because there's a wall of nines. You have to step on one of them.
+n: So look for a gap in the nines. There's one here, in the fourth row. But the only way in is from the other side.
+n: So let it go the long way round. {two|2}, {one|1}, {one|1}, and then a {three|3}.
+n: Down {one|1}, and down {one|1} again. And now it goes backwards, onto the {two|2}.
+n: Then down through the gap, for {one|1}. Then {one|1}, {two|2}, and {one|1}. And it's across.
+n: That's {eleven|11} squares instead of {nine|9}. But it adds up to {sixteen|16}.
+n: So the answer is {sixteen|16}.
+p: I'd have just gone round it.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ206 | stepping-stones-206 | FIVE RINGS | Stepping stones #206
+voices n=calm d=miku
+n: Five Rings asked this question in a real interview.
+n: There are {five|5} stones in a river. They're at {three|3}, {four|4}, {five|5}, {six|6} and {ten|10}.
+n: You can pick up a stone from either end, and drop it in any gap. But it's not allowed to still be on the end when you've moved it.
+n: You're done when all {five|5} of them are in a row.
+n: What's the fewest moves?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: It looks like it only takes {one|1}. There are already {four|4} in a row. So just put the {ten|10} down at {seven|7}.
+n: But then it's still on the end. So that's not allowed.
+n: So you can't fix it in {one|1}. Move a different one first. Pick up the {three|3}, and drop it at {eight|8}.
+n: Now the {ten|10}'s still out here on the end. And there's a gap at {seven|7}, with stones on both sides of it.
+n: So pick up the {ten|10}, and drop it in there. Now it's in the middle, so it's fine.
+n: {four|4}, {five|5}, {six|6}, {seven|7}, {eight|8}. That's {five|5} in a row.
+n: So the answer is {two|2} moves.
+d: Those are for sitting on.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

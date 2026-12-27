@@ -1,0 +1,49 @@
+## 12 B DB | Nine different answers | w=southern
+You and your partner have 4 other couples round for a party. People shake hands. But nobody shakes hands with their own partner.
+Then you ask the other 9 people how many hands they shook. And you get 9 different answers.
+? How many hands did your partner shake?
+The most anybody can shake is 8. So the 9 answers have to be 0, 1, 2, all the way up to 8.
+Look at the person who said 8. They shook hands with everybody, except their own partner.
+So nobody else can be the 0. So the 8 and the 0 have to be a couple.
+Now send them both home. Everybody who's left has lost 1 handshake. The one with the 8.
+So now the 7 has shaken everybody that's left. So it's the same thing again. The 7 and the 1 are a couple. And then it's 6 and 2. Then 5 and 3.
+That's the 4 couples gone. The only one left is the 4. And that has to be your partner.
+So the answer is 4.
+w: I only wanted a sit down.
+## 319 A AK | Guards who see everything | k=mafia
+Here's a courtyard. It's 8 squares by 8. You're putting guards in it, and they have to cover every square.
+A guard can see in a straight line, as far as it goes. Up, down, sideways, and along the diagonals. Just like a queen in chess.
+? What's the fewest guards you need?
+Put 1 in the middle. That covers 28 of the 64 squares. In a corner, it's only 22. So the middle's the best place to be.
+So you'd think that 3 would do it. 3 times 28 is more than 64. But their lines keep crossing, and they cover the same squares twice.
+With 4 of them, you can get really close. The best you can ever do is 62. There are always at least 2 squares that nobody's watching.
+So it has to be at least 5. And here's a really neat way to do it.
+Put them all on one diagonal. 1 in the corner. Skip one. Then 3 in the middle. Skip one, and then 1 more.
+Every row, every column, and every diagonal that's left gets covered.
+So the answer is 5 guards.
+k: What about behind the pillar?
+## 370 B DR | Eight jars in a row | e=miku
+There are 8 jars. 2 of them have a 1 on. 2 have a 2. 2 have a 3. And 2 have a 4.
+The 1s need exactly 1 jar in between them. The 2s need 2 jars. The 3s need 3. And the 4s need 4.
+? Can you put them all in one row?
+Start with the 4s. They're the hardest ones to fit. They need 4 jars in between, so they take up 6 places.
+Try them in the first place, and the sixth.
+Now the 3s need to be 4 places apart. So they could go in the third and the seventh. Or in the fourth and the eighth.
+Try the fourth and the eighth. That leaves places 2, 3, 5 and 7. The 2s fit in 2 and 5. But now the 1s are stuck with 3 and 7, and that's too far apart.
+So go back, and put the 3s in the third and the seventh. That leaves 2, 4, 5 and 8.
+The 2s go in 5 and 8. And the 1s go in 2 and 4. And everything fits.
+So the answer is yes. 4, 1, 3, 1, 2, 4, 3, 2.
+And if you try all of the other ways, that's the only one, apart from reading it backwards.
+e: Which one's got the olives in?
+## 347 A VI | Two shelters | j=scot
+People turn up with numbers. 1, 2, 3, 4, and so on. You've got to put each one in shelter A, or shelter B.
+But there's one rule. You can't have 2 numbers in the same shelter as what they add up to. And you can count the same number twice. So 1 and 2 can't go together, because 1 plus 1 is 2.
+? How many people can you fit in?
+Put the 1 in shelter A. So the 2 has to go in B.
+Now, 2 plus 2 is 4. So the 4 can't go in B. It has to go in A, with the 1.
+And now look at the 3. In A, 1 plus 3 is 4. So that's not allowed. So the 3 goes in B, with the 2.
+So that's 4 people, and it's fine. And you never had a choice.
+Now number 5 turns up. In shelter A, 1 plus 4 is 5. In shelter B, 2 plus 3 is 5.
+So there's nowhere for them to go.
+So the answer is 4 people.
+j: I'm number five.

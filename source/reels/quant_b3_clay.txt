@@ -1,0 +1,69 @@
+# QQ208 | half-a-pizza-208 | GOLDMAN SACHS | Half a pizza #208
+voices n=liz f=frman
+n: Goldman Sachs asked this question in a real interview.
+n: Somebody's already cut a slice out of your pizza. It's a rectangle, and they've cut it out at a funny angle.
+n: There are {two|2} of you left. And you're only allowed one straight cut.
+n: How do you share what's left exactly in half?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: It looks like you'd have to measure everything. But you don't.
+n: Take a whole rectangle. If you cut it through the exact middle, you always get {two|2} halves. It doesn't matter which way the cut's pointing.
+n: That's because each side is just the other one, turned round.
+n: And that works for the hole as well. If the cut goes through the middle of the hole, it takes the same amount away from each side.
+n: So you need a line that goes through both of the middles. And you can always draw a line through {two|2} points.
+n: Each of you gets half a pizza, minus half a hole.
+n: And to find the middle, you just join up the corners.
+n: So the answer is, cut through the middle of the pizza, and the middle of the hole.
+f: I had mine in the car.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ5 | five-plates-three-spots-5 | FLOW TRADERS | Five plates three spots #5
+voices n=liz g=frwoman
+n: Flow Traders asked this question in a real interview.
+n: There are {five|5} plates stacked up on the left. You need to get them all over to the right.
+n: You can only move {one|1} plate at a time. A big one can't go on a small one. And you can only move to the spot next door.
+n: What's the fewest moves?
+n: Pause the video, try it yourself, and follow for more problems.
+n: So a plate can't jump from left to right. It has to stop in the middle.
+n: Start with {one|1} plate. It goes to the middle, then to the right. That's {two|2} moves.
+n: Now {two|2} plates. The big one wants to go to the middle. So the small one has to be all the way over on the right.
+n: Then the big one moves. But now the small one's in the way again. So it goes all the way back.
+n: Then the big one goes to the right, and the small one comes over one last time.
+n: So every extra plate means you move the whole pile above it {three|3} times. Then you add on {two|2} moves for the big one.
+n: So {two|2} turns into {three|3} times {two|2}, plus {two|2}. That's {eight|8}. Then it's {twenty six|26}. Then {eighty|80}.
+n: And {three|3} times {eighty|80}, plus {two|2}, is {two hundred and forty two|242}.
+n: So the answer is {two hundred and forty two|242} moves.
+g: Or you could carry them all at once.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ202 | six-burgers-one-grill-202 | OLIVER WYMAN | Six burgers one grill #202
+voices n=liz k=mark
+n: Oliver Wyman asked this question in a real interview.
+n: You've got {six|6} burgers to cook. Each side takes {four|4} minutes. And the grill only holds {four|4}.
+n: What's the fastest you can do all {six|6}?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Most people cook {four|4} of them, and then cook the other {two|2}. That's {eight|8} minutes, and then another {eight|8}. So it's {sixteen|16}.
+n: But look at the second half. There are {two|2} empty spaces on the grill, the whole time.
+n: So count the sides instead. {six|6} burgers with {two|2} sides each. That's {twelve|12} sides.
+n: And the grill does {four|4} sides at a time. So it needs at least {three|3} goes. That's {twelve|12} minutes, if you never leave a gap.
+n: And you can do it. First, cook {four|4} of them on one side.
+n: Then flip {two|2} of them. Take the other {two|2} off, and put the last {two|2} burgers on.
+n: Now {two|2} are finished. So put the half done ones back on, and flip the last {two|2}.
+n: That's {three|3} goes, and the grill's always full.
+n: So the answer is {twelve|12} minutes.
+k: I'm a vegetarian, by the way.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ488 | the-last-biscuits-a-chilli-one-488 | IMC TRADING | The last biscuit's a chilli one #488
+voices n=liz y=miku
+n: {I M C|IMC} asked this question in a real interview.
+n: There are {twenty one|21} biscuits on a plate. And the last one's full of chilli.
+n: You take turns with a friend. Each go, you have to take {one|1}, {two|2} or {four|4}. Whoever's left with the chilli one loses. And you're going first.
+n: How many should you take?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Work backwards. If there's {one|1} left on your go, you've lost.
+n: If there are {two|2}, {three|3} or {five|5}, you can take enough to leave just the {one|1}. So those are good for you.
+n: But look at {four|4}. If you take {one|1}, they've got {three|3}. If you take {two|2}, they've got {two|2}. And if you take all {four|4}, you eat the chilli. So {four|4}'s bad.
+n: So the bad ones are {one|1}, {four|4}, {seven|7}, {ten|10}. They go up in threes.
+n: And once your friend's on one of those, you can keep them there. If they take {one|1}, you take {two|2}. If they take {two|2}, you take {one|1}. And if they take {four|4}, you take {two|2}.
+n: Every time, {three|3} go, or {six|6} go. So they're always on a bad one.
+n: Now you've got {twenty one|21}. The next bad one down is {nineteen|19}.
+n: So the answer is, take {two|2}.
+y: Can't we just throw that one away?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

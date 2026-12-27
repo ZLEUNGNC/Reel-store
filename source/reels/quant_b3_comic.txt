@@ -1,0 +1,66 @@
+# QQ213 | who-blinked-213 | OPTIVER | Who blinked #213
+voices n=calm h=liz
+n: Optiver asked this question in a real interview.
+n: {twenty|20} people are having their photo taken. {three|3} of them blinked. And they're all really good at logic.
+n: Nobody can see their own face. But they can see everybody else's.
+n: The photographer says, at least one of you blinked. Every time I count, step forward if you're sure it was you.
+n: Which count does somebody step forward on?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Start smaller. Say only {one|1} person blinked. They look round, and everybody else is fine. So it has to be them. They step forward on {one|1}.
+n: Now say it's {two|2} people. Each of them can see one blinker. So they both think, if it's just that one, they'll step forward on {one|1}.
+n: But nobody moves. So there has to be another one. And everybody else looks fine. So it's me. They both step forward on {two|2}.
+n: Now do it with {three|3}. Each of them can see {two|2} blinkers. If that's all of them, those {two|2} should go on {two|2}.
+n: Count {one|1}, nobody moves. Count {two|2}, nobody moves. So all {three|3} of them work it out at the same time.
+n: So the answer is count {three|3}. And all {three|3} of them step forward together.
+h: Couldn't you just take another one?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ337 | six-people-six-rafts-337 | XTX MARKETS | Six people six rafts #337
+voices n=calm f=scot
+n: {X T X|XTX} asked this question in a real interview.
+n: There are {six|6} people, and {six|6} rafts. Everybody needs a raft to themselves.
+n: But they don't trust all of them. The lines show which rafts each person's willing to get on.
+n: Can everybody get a raft they trust?
+n: Pause the video, try it yourself, and follow for more problems.
+n: There's enough rafts for everybody. And everybody trusts at least {two|2} of them. So it sounds fine.
+n: You could try every single way of doing it. But there's a much quicker way to look at it.
+n: Look at these {three|3} people. A, B and F. And look at which rafts they trust.
+n: A trusts {one|1} and {two|2}. B trusts {one|1} and {two|2}. And so does F. That's it.
+n: So that's {three|3} people, and only {two|2} rafts between them. However you do it, one of them's left standing there.
+n: And it doesn't matter what everybody else does.
+n: That's always the test. Find any group of people who've got fewer rafts between them than there are people. If there's one like that, it can't work. If there isn't, it always can.
+n: So the answer is no.
+f: I don't trust any of them.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ146 | one-very-hot-tin-146 | JUMP TRADING | One very hot tin #146
+voices n=calm t=german
+n: Jump Trading asked this question in a real interview.
+n: There are {one thousand|1,000} tins of peppers. One of them's got a ghost pepper in it.
+n: If you taste that one, your face goes red {fifteen|15} minutes later. And you've only got an hour.
+n: What's the fewest people you need to find it?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: In an hour, you can do {four|4} rounds of tasting. And everybody can taste a bit of lots of tins at once.
+n: Take one person. Their face could go red after round {one|1}, or {two|2}, or {three|3}, or {four|4}. Or it might never go red.
+n: So that's {five|5} different things that can happen. So {one|1} person can sort out {five|5} tins. You give them a different tin each round, and leave one out.
+n: With {two|2} people, it's {five|5} times {five|5}. So that's a grid of {twenty five|25} tins. One person tells you the row, and the other one tells you the column.
+n: With {three|3} people it's {one hundred and twenty five|125}. With {four|4} it's {six hundred and twenty five|625}. That's not enough for {one thousand|1,000}.
+n: But with {five|5} people, it's {three thousand, one hundred and twenty five|3,125}. That's plenty.
+n: So the answer is {five|5} people.
+t: I'll just have the soup.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ17 | everybody-next-to-everybody-17 | MORGAN STANLEY | Everybody next to everybody #17
+voices n=calm u=grandpa
+n: Morgan Stanley asked this question in a real interview.
+n: {twenty|20} people are lining up for photos.
+n: Every {two|2} of them have to stand next to each other in at least one photo.
+n: What's the fewest photos you need?
+n: Pause the video, try it yourself, and follow for more problems.
+n: First, how many pairs are there? Everybody's got {nineteen|19} other people. So that's {twenty|20} times {nineteen|19}, and then halve it. It's {one hundred and ninety|190} pairs.
+n: And in one photo, there are {nineteen|19} pairs of people standing next to each other. So you need at least {ten|10} photos.
+n: But can you really do it in {ten|10}, without wasting any?
+n: Put everybody round in a circle. Then draw a zigzag across it. {one|1}, {two|2}, {twenty|20}, {three|3}, {nineteen|19}, and so on.
+n: Every line in the zigzag is a different pair. That's your first photo.
+n: Now turn the whole zigzag round by one place. It's all new pairs. That's photo number {two|2}.
+n: Keep turning it. After {ten|10} photos, every pair's been used exactly once.
+n: So the answer is {ten|10}.
+u: I've been smiling since number two.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

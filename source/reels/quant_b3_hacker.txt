@@ -1,0 +1,67 @@
+# QQ147 | the-safe-dial-147 | HUDSON RIVER TRADING | The safe dial #147
+voices n=calm p=mafia
+n: Hudson River Trading asked this question in a real interview.
+n: This safe's got a dial with {eight|8} letters on it. S, A, F, E, D, O, O, R. The S is at the top.
+n: Turning it by one letter takes {one|1} second. Pressing it takes {one|1} second. And you can turn it either way.
+n: What's the fastest way to spell food?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: There are {two|2} letter Os on there. So you've got to work out which one to use.
+n: First, the F. It's {two|2} turns away. Then you press it. That's {three|3} seconds.
+n: Now, the nearest O is {three|3} turns further round. The other one's {four|4}. So use the near one. Turn {three|3}, and press. That's {seven|7} seconds.
+n: For the second O, you might go looking for the other one. But you're already on an O. So don't turn it at all. Just press it again. {eight|8}.
+n: And the D's right next to you. Turn {one|1}, and press. That's {ten|10}.
+n: And look, the O you picked was the one that's next to the D. So it was closer both times.
+n: So the answer is {ten|10} seconds.
+p: You said it was in the fridge.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ479 | three-lights-at-a-time-479 | CITADEL | Three lights at a time #479
+voices n=calm q=jack
+n: Citadel asked this question in a real interview.
+n: There are {twelve|12} runway lights. Some of them are on, and some of them are off.
+n: There's a switch for every {three|3} lights in a row. When you press it, all {three|3} of them flip over.
+n: What's the fewest presses to get them all on?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: It looks like there are loads of ways to do it. But there's really only one.
+n: Look at the first light. Only {one|1} switch can touch it. It's already on, so leave that switch alone.
+n: Now the second light's off. The switch that starts here is the only one left that can fix it. So you have to press it.
+n: That turns on {two|2}, {three|3} and {four|4}. Now you never need to think about them again.
+n: Carry on along the row. The next one that's off is {five|5}. So press the one that starts there. It fixes {five|5} and {six|6}, but it breaks {seven|7}.
+n: So now you've got to press the one at {seven|7}. Then {eight|8}. Then {nine|9}.
+n: Every time, you've got no choice. And now they're all on. If the last {two|2} hadn't matched up, it would've been impossible.
+n: So the answer is {five|5} presses.
+q: My flight was yesterday.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ83 | vacuum-on-the-table-83 | TWO SIGMA | Vacuum on the table #83
+voices n=calm v=priya
+n: Two Sigma asked this question in a real interview.
+n: There's a robot vacuum on a table. Every tile's got an arrow on it, and it goes wherever the arrow says.
+n: It starts in this corner. The charger's in the opposite corner.
+n: What's the fewest arrows you need to change?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: First, just let it go. Right, down, up. And now it's stuck going round and round between these {two|2}.
+n: So it never gets off the first {three|3} tiles. So you've got to change at least {one|1} of those.
+n: Now look at the other end. Only {two|2} tiles are next to the charger. This one points left. And this one points up. So nothing ever points into it.
+n: So you've got to change one of those as well. And they're not the same tiles. So that's at least {two|2}.
+n: Now see if {two|2} is enough. Change this one so it points right.
+n: Then the arrows take it along to the edge, and down. All on their own. And then change this one, so it points down.
+n: Right, down, right, right, down, down. And it's there.
+n: So the answer is {two|2} arrows.
+v: It's missed a bit.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ121 | sixteen-doors-and-one-lie-121 | D. E. SHAW | Sixteen doors and one lie #121
+voices n=calm g=german
+n: {D E Shaw|D. E. Shaw} asked this question in a real interview.
+n: There are {sixteen|16} doors, and the way out's behind one of them. The guard'll answer yes or no questions.
+n: But he's allowed to lie once. And he won't tell you when he's done it.
+n: How many questions do you need?
+n: Pause the video, try it yourself, and follow for more problems.
+n: If he never lied, you'd need {four|4}. Every answer cuts the doors in half. {sixteen|16}, {eight|8}, {four|4}, {two|2}, {one|1}.
+n: You could ask everything {three|3} times, and go with whatever he says most. But that's {twelve|12} questions. You can do a lot better.
+n: Put your {four|4} answers in these {three|3} circles. Each circle's got {three|3} of them in it.
+n: Now ask {three|3} more questions. One for each circle. Is there an even number of yeses in here?
+n: If he's told the truth the whole way, all {three|3} circles match. But if one of his answers was a lie, some of them don't.
+n: And which circles go wrong tells you exactly which answer it was. This one's in all {three|3}. This one's in just these {two|2}. And this one's only in this circle.
+n: So you find the lie, and flip it back. And {six|6} can't be enough. There are too many different ways that he could've lied.
+n: So the answer is {four|4} plus {three|3}. It's {seven|7} questions.
+g: I've only been here a week.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

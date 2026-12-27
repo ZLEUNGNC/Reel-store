@@ -1,0 +1,68 @@
+# QQ77 | ladder-over-the-box-77 | JANE STREET | Ladder over the box #77
+voices n=calm b=cock
+n: Jane Street asked this question in a real interview.
+n: A {five|5} metre ladder's leaning on a wall. There's a box in the way. It's {one|1} metre wide, and {one|1} metre tall.
+n: The ladder just touches the corner of the box.
+n: How high up the wall does it reach?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Call the bit past the box x. And call the bit of wall above the box y.
+n: The {two|2} little triangles are the same shape. So x is to {one|1}, what {one|1} is to y. That means x times y is always {one|1}.
+n: Now do Pythagoras on the whole thing. x plus {one|1}, squared. y plus {one|1}, squared. They've got to make {twenty five|25}.
+n: Multiply it out, and you only ever see x plus y. So call that s. It turns into s plus {one|1}, squared, is {twenty six|26}.
+n: So s is about {four point one|4.1}. That's x and y added together. And they multiply to {one|1}.
+n: So one of them's about {zero point two six|0.26}, and the other one's about {three point eight four|3.84}.
+n: The ladder's steep, so the big one's up the wall. Add on the {one|1} metre for the box.
+n: So the answer is about {four point eight four|4.84} metres.
+b: Couldn't you just move the box?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ22 | one-siren-for-five-houses-22 | MILLENNIUM | One siren for five houses #22
+voices n=calm w=frwoman
+n: Millennium asked this question in a real interview.
+n: There are {five|5} houses on a map. You've got one siren, and you want everybody to hear it.
+n: The sound spreads out in a circle. And a bigger siren costs more.
+n: What's the smallest circle that covers all {five|5}?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: You might put it right in the middle of everything. But that's not quite the best spot.
+n: Start with a circle that's far too big, and shrink it. It stops when it bumps into a house.
+n: Then slide it away from that house, and keep shrinking. Now it bumps into a second one.
+n: Keep going. Once there are {three|3} houses on the edge, all the way round it, it's stuck. If you move it any way at all, you lose one of them.
+n: So only the houses on the edge matter. The other {two|2} are inside, and they don't change anything.
+n: So here, it's the circle that goes through these {three|3}. The middle of it's the same distance from all of them.
+n: That's {three|3} metres along, and {one point seven|1.7} up. And from there, every one of them's {three point four five|3.45} away.
+n: So the answer is a circle of about {three point four five|3.45} kilometres.
+w: Some of us work nights, you know.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ374 | fifty-one-dents-374 | QRT | Fifty one dents #374
+voices n=calm o=grandpa
+n: {Q R T|QRT} asked this question in a real interview.
+n: Hailstones have hit a car. The bonnet's a square, {one|1} metre on each side. And it's got {fifty one|51} dents.
+n: You've got a round repair cup. It's a seventh of a metre from the middle to the edge.
+n: Can you always cover {three|3} dents in one go?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: You don't know where any of the dents are. So it sounds impossible to promise.
+n: But cut the bonnet up into {twenty five|25} squares. That's {five|5} by {five|5}. Each one's {twenty|20} centimetres wide.
+n: Now put the dents in the squares. If every square had {two|2} at the most, that's only {fifty|50} dents.
+n: But there are {fifty one|51}. So at least one square has to have {three|3} of them in it.
+n: Now, does the cup cover a whole square? From the middle to the corner is {fourteen point one|14.1} centimetres.
+n: And a seventh of a metre is {fourteen point three|14.3}. So it just about fits over the whole thing.
+n: So put the cup over that square, and you've got {three|3}.
+n: So the answer is yes, every time.
+o: I only popped in for some milk.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ279 | forty-boxes-in-a-corner-279 | CITADEL SECURITIES | Forty boxes in a corner #279
+voices n=calm l=scot
+n: Citadel Securities asked this question in a real interview.
+n: You're stacking {forty|40} boxes in the corner of a room. They're all the same cube.
+n: But there's a rule. You can only put a box on top of another one, if all {four|4} sides of the bottom one are touching a wall, or another box.
+n: What's the fewest boxes that have to be on the floor?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: So a box needs to be boxed in, before it can hold anything up.
+n: Start with {one|1} in the corner. To stack on it, you need {two|2} more next to it. That's {three|3} on the floor, and {one|1} on top.
+n: Every time you add a longer row on the floor, the whole thing goes up by a level.
+n: With {five|5} rows, that's {one|1}, {two|2}, {three|3}, {four|4} and {five|5}. So there are {fifteen|15} on the floor. Then {ten|10}, then {six|6}, then {three|3}, then {one|1}.
+n: That's {thirty five|35} boxes altogether. So you've got {five|5} left over.
+n: Put {one|1} more on the floor. That's all it does. Put another one next to it, and now there's room for {one|1} on top. That's {two|2} more boxes.
+n: A third one lets you add {three|3}. {one|1}, {two|2}, {three|3}. That's {six|6}, which is plenty for the last {five|5}.
+n: So it's {fifteen|15}, plus {three|3}. The answer is {eighteen|18}.
+l: The light switch is behind there.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

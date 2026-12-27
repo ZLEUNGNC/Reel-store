@@ -1,0 +1,51 @@
+## 147 A HR | The safe dial | p=mafia
+This safe's got a dial with 8 letters on it. S, A, F, E, D, O, O, R. The S is at the top.
+Turning it by one letter takes 1 second. Pressing it takes 1 second. And you can turn it either way.
+? What's the fastest way to spell food?
+There are 2 letter Os on there. So you've got to work out which one to use.
+First, the F. It's 2 turns away. Then you press it. That's 3 seconds.
+Now, the nearest O is 3 turns further round. The other one's 4. So use the near one. Turn 3, and press. That's 7 seconds.
+For the second O, you might go looking for the other one. But you're already on an O. So don't turn it at all. Just press it again. 8.
+And the D's right next to you. Turn 1, and press. That's 10.
+And look, the O you picked was the one that's next to the D. So it was closer both times.
+So the answer is 10 seconds.
+p: You said it was in the fridge.
+## 479 B CI | Three lights at a time | q=jack
+There are 12 runway lights. Some of them are on, and some of them are off.
+There's a switch for every 3 lights in a row. When you press it, all 3 of them flip over.
+? What's the fewest presses to get them all on?
+It looks like there are loads of ways to do it. But there's really only one.
+Look at the first light. Only 1 switch can touch it. It's already on, so leave that switch alone.
+Now the second light's off. The switch that starts here is the only one left that can fix it. So you have to press it.
+That turns on 2, 3 and 4. Now you never need to think about them again.
+Carry on along the row. The next one that's off is 5. So press the one that starts there. It fixes 5 and 6, but it breaks 7.
+So now you've got to press the one at 7. Then 8. Then 9.
+Every time, you've got no choice. And now they're all on. If the last 2 hadn't matched up, it would've been impossible.
+So the answer is 5 presses.
+q: My flight was yesterday.
+## 83 A TS | Vacuum on the table | v=priya
+There's a robot vacuum on a table. Every tile's got an arrow on it, and it goes wherever the arrow says.
+It starts in this corner. The charger's in the opposite corner.
+? What's the fewest arrows you need to change?
+First, just let it go. Right, down, up. And now it's stuck going round and round between these 2.
+So it never gets off the first 3 tiles. So you've got to change at least 1 of those.
+Now look at the other end. Only 2 tiles are next to the charger. This one points left. And this one points up. So nothing ever points into it.
+So you've got to change one of those as well. And they're not the same tiles. So that's at least 2.
+Now see if 2 is enough. Change this one so it points right.
+Then the arrows take it along to the edge, and down. All on their own. And then change this one, so it points down.
+Right, down, right, right, down, down. And it's there.
+So the answer is 2 arrows.
+v: It's missed a bit.
+## 121 B DE | Sixteen doors and one lie | g=german
+There are 16 doors, and the way out's behind one of them. The guard'll answer yes or no questions.
+But he's allowed to lie once. And he won't tell you when he's done it.
+? How many questions do you need?
+If he never lied, you'd need 4. Every answer cuts the doors in half. 16, 8, 4, 2, 1.
+You could ask everything 3 times, and go with whatever he says most. But that's 12 questions. You can do a lot better.
+Put your 4 answers in these 3 circles. Each circle's got 3 of them in it.
+Now ask 3 more questions. One for each circle. Is there an even number of yeses in here?
+If he's told the truth the whole way, all 3 circles match. But if one of his answers was a lie, some of them don't.
+And which circles go wrong tells you exactly which answer it was. This one's in all 3. This one's in just these 2. And this one's only in this circle.
+So you find the lie, and flip it back. And 6 can't be enough. There are too many different ways that he could've lied.
+So the answer is 4 plus 3. It's 7 questions.
+g: I've only been here a week.

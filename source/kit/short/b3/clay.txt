@@ -1,0 +1,53 @@
+## 208 A GS | Half a pizza | f=frman
+Somebody's already cut a slice out of your pizza. It's a rectangle, and they've cut it out at a funny angle.
+There are 2 of you left. And you're only allowed one straight cut.
+? How do you share what's left exactly in half?
+It looks like you'd have to measure everything. But you don't.
+Take a whole rectangle. If you cut it through the exact middle, you always get 2 halves. It doesn't matter which way the cut's pointing.
+That's because each side is just the other one, turned round.
+And that works for the hole as well. If the cut goes through the middle of the hole, it takes the same amount away from each side.
+So you need a line that goes through both of the middles. And you can always draw a line through 2 points.
+Each of you gets half a pizza, minus half a hole.
+And to find the middle, you just join up the corners.
+So the answer is, cut through the middle of the pizza, and the middle of the hole.
+f: I had mine in the car.
+## 5 B FT | Five plates three spots | g=frwoman
+There are 5 plates stacked up on the left. You need to get them all over to the right.
+You can only move 1 plate at a time. A big one can't go on a small one. And you can only move to the spot next door.
+? What's the fewest moves?
+So a plate can't jump from left to right. It has to stop in the middle.
+Start with 1 plate. It goes to the middle, then to the right. That's 2 moves.
+Now 2 plates. The big one wants to go to the middle. So the small one has to be all the way over on the right.
+Then the big one moves. But now the small one's in the way again. So it goes all the way back.
+Then the big one goes to the right, and the small one comes over one last time.
+So every extra plate means you move the whole pile above it 3 times. Then you add on 2 moves for the big one.
+So 2 turns into 3 times 2, plus 2. That's 8. Then it's 26. Then 80.
+And 3 times 80, plus 2, is 242.
+So the answer is 242 moves.
+g: Or you could carry them all at once.
+## 202 A OW | Six burgers one grill | k=mark
+You've got 6 burgers to cook. Each side takes 4 minutes. And the grill only holds 4.
+? What's the fastest you can do all 6?
+Most people cook 4 of them, and then cook the other 2. That's 8 minutes, and then another 8. So it's 16.
+But look at the second half. There are 2 empty spaces on the grill, the whole time.
+So count the sides instead. 6 burgers with 2 sides each. That's 12 sides.
+And the grill does 4 sides at a time. So it needs at least 3 goes. That's 12 minutes, if you never leave a gap.
+And you can do it. First, cook 4 of them on one side.
+Then flip 2 of them. Take the other 2 off, and put the last 2 burgers on.
+Now 2 are finished. So put the half done ones back on, and flip the last 2.
+That's 3 goes, and the grill's always full.
+So the answer is 12 minutes.
+k: I'm a vegetarian, by the way.
+## 488 B IM | The last biscuit's a chilli one | y=miku
+There are 21 biscuits on a plate. And the last one's full of chilli.
+You take turns with a friend. Each go, you have to take 1, 2 or 4. Whoever's left with the chilli one loses. And you're going first.
+? How many should you take?
+Work backwards. If there's 1 left on your go, you've lost.
+If there are 2, 3 or 5, you can take enough to leave just the 1. So those are good for you.
+But look at 4. If you take 1, they've got 3. If you take 2, they've got 2. And if you take all 4, you eat the chilli. So 4's bad.
+So the bad ones are 1, 4, 7, 10. They go up in threes.
+And once your friend's on one of those, you can keep them there. If they take 1, you take 2. If they take 2, you take 1. And if they take 4, you take 2.
+Every time, 3 go, or 6 go. So they're always on a bad one.
+Now you've got 21. The next bad one down is 19.
+So the answer is, take 2.
+y: Can't we just throw that one away?

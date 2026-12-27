@@ -1,0 +1,65 @@
+# QQ163 | mopping-the-floor-163 | JPMORGAN CHASE | Mopping the floor #163
+voices n=calm m=frwoman
+n: {J P Morgan|JPMorgan} asked this question in a real interview.
+n: This floor's got {sixteen|16} tiles. It's {four|4} by {four|4}. You start in one corner, and you've got to finish in the opposite one.
+n: You want to mop every tile exactly once. And you can't go diagonally.
+n: Can it be done?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: You could try it. And you'd always end up with one tile left over, or you finish in the wrong place.
+n: So here's why. Colour the tiles in, like a chessboard.
+n: Every step takes you from a dark tile to a light one. Or from a light one to a dark one. It's always the other colour.
+n: You start on a dark one. So that's tile {one|1}. Tile {two|2}'s light. Tile {three|3}'s dark. So all of the odd ones are dark, and all of the even ones are light.
+n: There are {sixteen|16} tiles. So the last one you mop is number {sixteen|16}. That has to be a light one.
+n: But look at the opposite corner. It's dark.
+n: So you can never finish there. It doesn't matter which way you go.
+n: So the answer is no.
+m: Who's walked on it?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ214 | square-tiles-only-214 | BARCLAYS | Square tiles only #214
+voices n=calm l=uncle
+n: Barclays asked this question in a real interview.
+n: This floor's {eleven|11} by {thirteen|13}. And you're only allowed to use square tiles. They can be any size you want.
+n: What's the fewest tiles you can cover it with?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: The obvious thing is to start with the biggest square you can. That's {eleven|11} by {eleven|11}.
+n: But now you've got a thin strip left, and it's only {two|2} wide. So you need five {two|2} by {two|2}s, and then {two|2} tiny ones.
+n: That's {eight|8} tiles. So being greedy leaves you with an awkward gap.
+n: So start with a smaller one. Put a {seven|7} by {seven|7} in the corner. And a {six|6} by {six|6} next to it. That's {thirteen|13} all the way across.
+n: Under the {seven|7}, there's room for two {four|4} by {four|4}s, side by side. And under the {six|6}, there's a {five|5} by {five|5}.
+n: There's one tiny gap left, right in the middle. And that's just {one|1} tile.
+n: So that's {six|6}. And if you try every way of doing it with {five|5}, it never fits.
+n: So the answer is {six|6} tiles.
+l: I've only brought round ones.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ15 | five-squares-15 | MAKO | Five squares #15
+voices n=calm c=cock
+n: Mako asked this question in a real interview.
+n: Take {five|5} square tiles, and stick them together, edge to edge.
+n: If you can turn a shape round, or flip it over, to get another one, they count as the same.
+n: How many different shapes can you make?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: If you just start drawing them, you'll miss one. So build them up instead.
+n: With {one|1} square, there's {one|1} shape. With {two|2}, there's still only {one|1}. With {three|3}, there are {two|2}. A line, and a corner.
+n: Now stick a fourth square on those, everywhere it'll go. Throw away the ones that match. You get {five|5} shapes. You might know them from a certain game with falling blocks.
+n: Now do it one more time. Take each of those {five|5}, and put a square on every edge.
+n: You get lots of them. But most of them are the same shape, turned round. So cross those out.
+n: And there are {twelve|12} left. And you know you haven't missed any, because every {five|5} has to come from a {four|4}.
+n: So the answer is {twelve|12}.
+c: That one looks like my nan's sofa.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ447 | boats-round-the-pier-447 | CITI | Boats round the pier #447
+voices n=calm a=scot
+n: Citi asked this question in a real interview.
+n: There are {ten|10} berths round a pier, in a ring. {six|6} of them have got a boat in, and {four|4} of them are empty.
+n: You want all the boats next to each other, with no gaps. In one move, you can swap any {two|2} berths.
+n: What's the fewest moves?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Don't think about moving the boats. Think about where they're going to end up.
+n: There are {six|6} boats. So they'll end up in {six|6} berths in a row. So put a frame round {six|6} of them.
+n: Any gap inside the frame needs filling. And there's always a boat outside that can fill it. So that's {one|1} move for every gap.
+n: In this one, there are {three|3} gaps. So that's {three|3} moves. Now slide the frame round. This one's got {two|2}.
+n: It's a ring, so don't stop at the end. Keep going round.
+n: And here, there's only {one|1} gap in it. Take the boat that's outside, and put it in there.
+n: So the answer is {one|1} move.
+a: Which one of you scratched mine?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

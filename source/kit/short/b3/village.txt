@@ -1,0 +1,51 @@
+## 367 A JS | The cat in five boxes | a=cock
+There's a cat hiding in one of these 5 boxes. Every night, it moves to the box next door. It always moves.
+And every day, you're allowed to look in one box.
+? How do you make sure you catch it?
+If you keep looking in the same box, it could go back and forth past you forever.
+So paint the boxes. The odd ones are red, and the even ones are blue. Every night, the cat swaps colour.
+Say it starts on a blue one. So it's in 2 or 4. Look in 2. If it's not there, it was in 4. So tonight, it goes to 3 or 5.
+Look in 3. Not there? Then it was in 5. So it has to go to 4. Look in 4, and you've got it.
+So 2, 3, 4 always catches a cat that started on blue.
+And if you haven't got it by now, it must've started on red. But 3 nights have gone by, so it's swapped 3 times. So now it's on blue.
+So just do the same thing again. 2, 3, 4.
+So the answer is 2, 3, 4, then 2, 3, 4. That's 6 days.
+a: I'd have just opened a tin of tuna.
+## 158 B MK | Where to put the depot | f=grandpa
+There are 8 villages, joined up by roads. You're putting a snowplough depot in one of them.
+You want it to be as close as possible to everybody. So you add up how many roads away each village is.
+? Which village should it go in?
+Village 1 looks like it's right in the middle. If you put it there, the total's 14.
+But don't check all 8 of them. Just try moving it down one road, to village 2.
+Look at which side everybody's on. These 5 villages all get one road closer. And these 3 all get one road further away.
+So the total goes down by 5, and up by 3. That's 12.
+So always move towards the bigger half. It can only get better.
+Now try moving it again, to village 5. That's only 3 villages closer, and 5 further away. So that's worse. And so is village 4.
+So there's nowhere left to go. Every road out of here leads to the smaller half.
+So the answer is village 2, with a total of 12.
+f: They still won't do our street.
+## 78 A TR | Fewest smoke alarms | s=liz
+This house has got 11 rooms. The lines are the doors between them.
+If a smoke alarm goes off, you can hear it in that room, and in every room next door.
+? What's the fewest alarms, so that every room hears one?
+You could put one everywhere. But that's 11 alarms, and nobody wants that.
+So look at the rooms with the most doors. They've got 3 each. So an alarm in there covers 4 rooms. That's the best that any of them can do.
+So 2 alarms can cover 8 rooms at the most. And there are 11. So you need at least 3.
+Now, can 3 really do it? Put one in room 4. That covers 3, 4, 5 and 10.
+Put one in room 8. That covers 7, 8, 1 and 11. So there are only 3 rooms left. 2, 6 and 9.
+And room 9's got a door to both of the other ones. So put the last one in there.
+Every room's covered. And none of them are covered twice.
+So the answer is 3 alarms.
+s: One of those needs a new battery.
+## 89 B BR | Getting everyone to the hill | t=southern
+A village is flooding. Everybody's got to drive up to the hill. And all of the tracks only go one way.
+The numbers are how many cars can use each one, every minute.
+? How many cars a minute can get to the hill?
+Start at the village. There are 3 tracks going out. 15, 14 and 7. So that's 36 cars a minute leaving. Sounds great.
+But don't look at where they leave. Look at where they arrive.
+There are only 2 tracks that go up to the hill. This one takes 7. And this one takes 3.
+So however many cars set off, only 10 a minute can ever get in. The rest of them are stuck in a queue at the bridge.
+And you can really get 10. Send 7 straight there. And send 3 round through here.
+It's always like that. Find the narrowest cut between the start and the end, and that's your answer. Nothing else matters.
+So the answer is 10 cars a minute.
+t: I told you we should've left at six.

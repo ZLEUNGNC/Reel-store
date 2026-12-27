@@ -1,0 +1,65 @@
+# QQ12 | nine-different-answers-12 | DEUTSCHE BANK | Nine different answers #12
+voices n=calm w=southern
+n: Deutsche Bank asked this question in a real interview.
+n: You and your partner have {four|4} other couples round for a party. People shake hands. But nobody shakes hands with their own partner.
+n: Then you ask the other {nine|9} people how many hands they shook. And you get {nine|9} different answers.
+n: How many hands did your partner shake?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: The most anybody can shake is {eight|8}. So the {nine|9} answers have to be {zero|0}, {one|1}, {two|2}, all the way up to {eight|8}.
+n: Look at the person who said {eight|8}. They shook hands with everybody, except their own partner.
+n: So nobody else can be the {zero|0}. So the {eight|8} and the {zero|0} have to be a couple.
+n: Now send them both home. Everybody who's left has lost {one|1} handshake. The one with the {eight|8}.
+n: So now the {seven|7} has shaken everybody that's left. So it's the same thing again. The {seven|7} and the {one|1} are a couple. And then it's {six|6} and {two|2}. Then {five|5} and {three|3}.
+n: That's the {four|4} couples gone. The only one left is the {four|4}. And that has to be your partner.
+n: So the answer is {four|4}.
+w: I only wanted a sit down.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ319 | guards-who-see-everything-319 | AKUNA CAPITAL | Guards who see everything #319
+voices n=calm k=mafia
+n: Akuna asked this question in a real interview.
+n: Here's a courtyard. It's {eight|8} squares by {eight|8}. You're putting guards in it, and they have to cover every square.
+n: A guard can see in a straight line, as far as it goes. Up, down, sideways, and along the diagonals. Just like a queen in chess.
+n: What's the fewest guards you need?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Put {one|1} in the middle. That covers {twenty eight|28} of the {sixty four|64} squares. In a corner, it's only {twenty two|22}. So the middle's the best place to be.
+n: So you'd think that {three|3} would do it. {three|3} times {twenty eight|28} is more than {sixty four|64}. But their lines keep crossing, and they cover the same squares twice.
+n: With {four|4} of them, you can get really close. The best you can ever do is {sixty two|62}. There are always at least {two|2} squares that nobody's watching.
+n: So it has to be at least {five|5}. And here's a really neat way to do it.
+n: Put them all on one diagonal. {one|1} in the corner. Skip one. Then {three|3} in the middle. Skip one, and then {one|1} more.
+n: Every row, every column, and every diagonal that's left gets covered.
+n: So the answer is {five|5} guards.
+k: What about behind the pillar?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ370 | eight-jars-in-a-row-370 | DRW | Eight jars in a row #370
+voices n=calm e=miku
+n: {D R W|DRW} asked this question in a real interview.
+n: There are {eight|8} jars. {two|2} of them have a {one|1} on. {two|2} have a {two|2}. {two|2} have a {three|3}. And {two|2} have a {four|4}.
+n: The {one|1}s need exactly {one|1} jar in between them. The {two|2}s need {two|2} jars. The {three|3}s need {three|3}. And the {four|4}s need {four|4}.
+n: Can you put them all in one row?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Start with the {four|4}s. They're the hardest ones to fit. They need {four|4} jars in between, so they take up {six|6} places.
+n: Try them in the first place, and the sixth.
+n: Now the {three|3}s need to be {four|4} places apart. So they could go in the third and the seventh. Or in the fourth and the eighth.
+n: Try the fourth and the eighth. That leaves places {two|2}, {three|3}, {five|5} and {seven|7}. The {two|2}s fit in {two|2} and {five|5}. But now the {one|1}s are stuck with {three|3} and {seven|7}, and that's too far apart.
+n: So go back, and put the {three|3}s in the third and the seventh. That leaves {two|2}, {four|4}, {five|5} and {eight|8}.
+n: The {two|2}s go in {five|5} and {eight|8}. And the {one|1}s go in {two|2} and {four|4}. And everything fits.
+n: So the answer is yes. {four|4}, {one|1}, {three|3}, {one|1}, {two|2}, {four|4}, {three|3}, {two|2}.
+n: And if you try all of the other ways, that's the only one, apart from reading it backwards.
+e: Which one's got the olives in?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ347 | two-shelters-347 | VIRTU FINANCIAL | Two shelters #347
+voices n=calm j=scot
+n: Virtu asked this question in a real interview.
+n: People turn up with numbers. {one|1}, {two|2}, {three|3}, {four|4}, and so on. You've got to put each one in shelter A, or shelter B.
+n: But there's one rule. You can't have {two|2} numbers in the same shelter as what they add up to. And you can count the same number twice. So {one|1} and {two|2} can't go together, because {one|1} plus {one|1} is {two|2}.
+n: How many people can you fit in?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Put the {one|1} in shelter A. So the {two|2} has to go in B.
+n: Now, {two|2} plus {two|2} is {four|4}. So the {four|4} can't go in B. It has to go in A, with the {one|1}.
+n: And now look at the {three|3}. In A, {one|1} plus {three|3} is {four|4}. So that's not allowed. So the {three|3} goes in B, with the {two|2}.
+n: So that's {four|4} people, and it's fine. And you never had a choice.
+n: Now number {five|5} turns up. In shelter A, {one|1} plus {four|4} is {five|5}. In shelter B, {two|2} plus {three|3} is {five|5}.
+n: So there's nowhere for them to go.
+n: So the answer is {four|4} people.
+j: I'm number five.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

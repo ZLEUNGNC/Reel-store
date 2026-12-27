@@ -1,0 +1,61 @@
+## 45 A DL | Cutting him free |
+There's a metal bar, 10 centimetres long. You need to cut it in 4 places. At 1, 4, 7 and 8.
+But every cut costs you the length of the piece that you're cutting.
+? What's the cheapest order to do it in?
+s: I'd just start at one end, and work along.
+l: So the first one costs 10. Then you've still got 9 left. Then 6. Then 3. That's 28.
+s: Is that bad?
+l: You keep on cutting the long bit. You want to get rid of the long bit as soon as you can.
+l: So the first cut's always 10, whatever you do. But if you cut it at 4, you've got a 4 and a 6.
+s: And now they're both short.
+l: Yeah. So cut the 4, that's 4. Then cut the 6 at 7. That's 6. Then you've got a 3 left. That's 3.
+s: 10, 4, 6 and 3. That's 23.
+l: And if you start with any of the other ones, the best you can get's 24.
+So the answer is 23. Cut near the middle first.
+s: I'd have used a longer bar.
+## 350 B NO | Burgers or wraps |
+You're running a food stall. A burger makes you £5, and a wrap makes you £4.
+A burger needs 2 minutes on the grill, and 1 minute to put together. A wrap's the other way round.
+You've got 20 minutes on the grill, and 16 minutes to put things together.
+? How many of each should you make?
+s: Burgers make more money. So I'd just do burgers.
+l: Then the grill runs out after 10. That's £50. And you've got 6 minutes of putting together that you never used.
+s: What about just wraps?
+l: That's 8 of them, and £32. So that's worse.
+l: So draw it. This line's the grill. And this line's the putting together. You've got to stay underneath both of them.
+s: So where's the most money?
+l: It's always on a corner. And they cross right here. That's 8 burgers, and 4 wraps.
+s: So that's £40 plus £16.
+l: And it uses up every minute of both.
+So the answer is 8 burgers and 4 wraps. That's £56.
+s: What if they want chips?
+## 84 A BN | Eight stretches of road |
+There's a ring road, with 8 stretches. On some of them you pick up fuel, and on some of them you lose it.
+You can start anywhere, and stop anywhere. But you can't go round more than once.
+? What's the most fuel you can end up with?
+s: I'd start here. 2 plus 6 is 8.
+l: But it's a ring. You can go past the end, and carry on from the start.
+s: That's a lot of different ways to check.
+l: So don't look for the best bit. Look for the worst bit.
+s: Why would I want the worst bit?
+l: Because whatever you don't drive is one stretch as well. So if you leave out the worst one, you've driven the best one.
+s: So the whole ring adds up to 6. And the worst bit is the minus 8.
+l: So start just after it, and go all the way round until you get back to it.
+s: 6, take away minus 8. So that's 14.
+So the answer is 14 litres.
+s: I'd still get lost.
+## 263 B HS | Money for nothing |
+You've got £100. Here's what you get if you swap between pounds, euros and dollars. And there's no fee.
+? Is there a way to end up with more than you started with?
+s: If I go there and back, I always lose a bit.
+l: So don't go straight back. Go round all 3 of them.
+s: Okay. So pounds into dollars. That's $124.
+l: Then dollars into euros. That's about €112. And back into pounds is £96.
+s: So I've lost £4.
+l: So go round the other way. Pounds into euros is €115.
+s: Then into dollars. That's $126.50.
+l: And back into pounds. That's £101.20.
+s: So it depends which way round you go.
+l: Yeah. Just multiply all 3 of the numbers together. If you get more than 1, you're making money.
+So the answer is yes. Pounds, euros, dollars, pounds.
+s: That wouldn't even pay for parking.

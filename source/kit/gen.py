@@ -20,14 +20,15 @@ def o(n): a = w(n).split(' '); a[-1] = ORD.get(a[-1]) or (a[-1][:-1] + 'ieth' if
 def num(t):
     keep = []; t = re.sub(r'\{[^}]*\}', lambda m: keep.append(m.group(0)) or f'\x00{chr(97 + len(keep) - 1)}\x00', t)
     def f(m):
-        s = m.group(0); po = s.startswith('£'); q = s.lstrip('£').replace(',', '')
+        s = m.group(0); po = {'£': 'pound', '$': 'dollar', '€': 'euro'}.get(s[0]); q = s.lstrip('£$€').replace(',', '')
         x = re.match(r'(\d+)(st|nd|rd|th)$', q)
         if x: return '{%s|%s}' % (o(int(x.group(1))), s)
         if '.' in q: a, b = q.split('.'); z = w(int(a)) + ' point ' + ' '.join(ONE[int(c)] for c in b)
         else: z = w(int(q))
-        if po: z += ' pound' if q == '1' else ' pounds'
+        if po: z += ' ' + po + ('' if q == '1' else 's') if not re.fullmatch(r'\d+\.\d\d', q) else ''
+        if po and re.fullmatch(r'\d+\.\d\d', q): z = w(int(q[:-3])) + ' ' + po + 's ' + w(int(q[-2:]))
         return '{%s|%s}' % (z, s)
-    t = re.sub(r'£?\d[\d,]*(?:\.\d+)?(?:st|nd|rd|th)?(?<!,)', f, t)
+    t = re.sub(r'[£$€]?\d[\d,]*(?:\.\d+)?(?:st|nd|rd|th)?(?<!,)', f, t)
     return re.sub('\x00(.)\x00', lambda m: keep[ord(m.group(1)) - 97], t)
 def conv(path):
     st = os.path.basename(path)[:-4]; out = []; cur = None; info = []

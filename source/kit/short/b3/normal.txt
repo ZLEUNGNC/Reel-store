@@ -1,0 +1,49 @@
+## 7 A OP | Rooftop escape | r=jack
+A runner's stuck on a roof in the corner. The helicopter's in the opposite corner.
+There are 25 roofs, and each number's how high it is. He can step to any roof next door.
+Big jumps are dangerous. So he wants the route where the biggest jump is as small as possible.
+? How big does that jump have to be?
+Say he only ever heads towards the helicopter. However he does it, there's a jump of at least 6 somewhere.
+So let him go backwards as well. Now start with tiny jumps, and slowly allow bigger ones.
+With a limit of 1, he can only get to one other roof. With 2, it's still just that one.
+But with 3, the way opens up. 7, 8, 5, 5, 6, 8, 8, 9. Then 6, 5 and 2.
+So he goes down the side, along the bottom, and back up in the middle. It's longer. But nothing's ever more than 3.
+And 2 wasn't enough. So the answer is 3.
+r: I'd have just used the stairs.
+## 74 B JP | Four boats four roofs | d=grandpa
+There's a flood. 4 boats have to pick people up from 4 roofs. One boat each.
+The numbers show how many minutes it takes each boat to get to each roof.
+? What's the smallest total you can get?
+You could just let every boat take the nearest roof that's left. That's 2, then 3, then 5, then 4. So it's 14.
+Now look at the first boat. The least it can do is 2. The second one can't do better than 3. The third one can do 1. And the last one can do 4.
+That adds up to 10. But boats 2 and 3 both want roof C. So 10 isn't possible.
+Somebody's got to give way. If boat 2 gives way, its next best is roof B, which is 4. But that's the one boat 1 wanted.
+So give roof C to boat 3, for 1 minute. Boat 1 keeps B, for 2. Boat 4 keeps D, for 4. And boat 2 takes A, for 6.
+2 plus 6 plus 1 plus 4 is 13. That's boat 2 going the long way round, so that everybody else gets their best one.
+If boat 3 gives way instead, it costs at least 4 more. So you can't beat it.
+So the answer is 13 minutes.
+d: Can somebody go back for the dog?
+## 464 A SP | Lost in the fog | w=liz
+You're lost in thick fog. There's a long, straight road exactly 1 kilometre away.
+But you've got no idea which direction it's in. You'll only see it when you're standing on it.
+? What walk always finds the road?
+You can't just pick a direction and keep going. You might be walking away from it.
+So think about where the road could be. It's 1 kilometre away from where you started, in some direction.
+So draw a circle, 1 kilometre all the way round you. Wherever the road is, it has to just touch that circle.
+So if you walk the whole circle, you have to cross that spot at some point.
+So walk 1 kilometre, any way you like. Then turn, and go all the way round.
+The circle's 2 pi, which is 6.28 kilometres. Add on the first 1, and that's 7.28, at the very worst.
+So the answer is 1 kilometre out, then all the way round the circle.
+w: I'd just wait for the fog to go.
+## 477 B HR | Finding the door in the dark | m=uncle
+It's completely dark, and you're standing by a very long wall. Somewhere along it, there's a door.
+It could be on your left, or on your right. And you don't know how far.
+? How do you find it without walking miles?
+If you pick one side and stick with it, you could walk forever. So you've got to keep turning round.
+You could go 1 step left, then 2 right, then 3 left. But if it's far away, all that going back and forth really adds up.
+So double it. Go 1 step one way, and come back. Then 2 the other way, and come back. Then 4. Then 8.
+Say the door's 5 steps to your right. Go 1 left and back, 2 right and back, then 4 left and back. Now you're going right again, and this time you're going 8. So you walk straight into it.
+Because it doubles every time, all the walks before add up to less than the next one. So the waste never gets out of hand.
+At the very worst, you walk 9 times as far as the door. However far away it is.
+So the answer is, keep swapping sides, and double it every time.
+m: There's a light switch, you know.

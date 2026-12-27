@@ -1,0 +1,52 @@
+## 77 A JS | Ladder over the box | b=cock
+A 5 metre ladder's leaning on a wall. There's a box in the way. It's 1 metre wide, and 1 metre tall.
+The ladder just touches the corner of the box.
+? How high up the wall does it reach?
+Call the bit past the box x. And call the bit of wall above the box y.
+The 2 little triangles are the same shape. So x is to 1, what 1 is to y. That means x times y is always 1.
+Now do Pythagoras on the whole thing. x plus 1, squared. y plus 1, squared. They've got to make 25.
+Multiply it out, and you only ever see x plus y. So call that s. It turns into s plus 1, squared, is 26.
+So s is about 4.1. That's x and y added together. And they multiply to 1.
+So one of them's about 0.26, and the other one's about 3.84.
+The ladder's steep, so the big one's up the wall. Add on the 1 metre for the box.
+So the answer is about 4.84 metres.
+b: Couldn't you just move the box?
+## 22 B MI | One siren for five houses | w=frwoman
+There are 5 houses on a map. You've got one siren, and you want everybody to hear it.
+The sound spreads out in a circle. And a bigger siren costs more.
+? What's the smallest circle that covers all 5?
+You might put it right in the middle of everything. But that's not quite the best spot.
+Start with a circle that's far too big, and shrink it. It stops when it bumps into a house.
+Then slide it away from that house, and keep shrinking. Now it bumps into a second one.
+Keep going. Once there are 3 houses on the edge, all the way round it, it's stuck. If you move it any way at all, you lose one of them.
+So only the houses on the edge matter. The other 2 are inside, and they don't change anything.
+So here, it's the circle that goes through these 3. The middle of it's the same distance from all of them.
+That's 3 metres along, and 1.7 up. And from there, every one of them's 3.45 away.
+So the answer is a circle of about 3.45 kilometres.
+w: Some of us work nights, you know.
+## 374 A QR | Fifty one dents | o=grandpa
+Hailstones have hit a car. The bonnet's a square, 1 metre on each side. And it's got 51 dents.
+You've got a round repair cup. It's a seventh of a metre from the middle to the edge.
+? Can you always cover 3 dents in one go?
+You don't know where any of the dents are. So it sounds impossible to promise.
+But cut the bonnet up into 25 squares. That's 5 by 5. Each one's 20 centimetres wide.
+Now put the dents in the squares. If every square had 2 at the most, that's only 50 dents.
+But there are 51. So at least one square has to have 3 of them in it.
+Now, does the cup cover a whole square? From the middle to the corner is 14.1 centimetres.
+And a seventh of a metre is 14.3. So it just about fits over the whole thing.
+So put the cup over that square, and you've got 3.
+So the answer is yes, every time.
+o: I only popped in for some milk.
+## 279 B CS | Forty boxes in a corner | l=scot
+You're stacking 40 boxes in the corner of a room. They're all the same cube.
+But there's a rule. You can only put a box on top of another one, if all 4 sides of the bottom one are touching a wall, or another box.
+? What's the fewest boxes that have to be on the floor?
+So a box needs to be boxed in, before it can hold anything up.
+Start with 1 in the corner. To stack on it, you need 2 more next to it. That's 3 on the floor, and 1 on top.
+Every time you add a longer row on the floor, the whole thing goes up by a level.
+With 5 rows, that's 1, 2, 3, 4 and 5. So there are 15 on the floor. Then 10, then 6, then 3, then 1.
+That's 35 boxes altogether. So you've got 5 left over.
+Put 1 more on the floor. That's all it does. Put another one next to it, and now there's room for 1 on top. That's 2 more boxes.
+A third one lets you add 3. 1, 2, 3. That's 6, which is plenty for the last 5.
+So it's 15, plus 3. The answer is 18.
+l: The light switch is behind there.

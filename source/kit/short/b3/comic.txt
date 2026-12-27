@@ -1,0 +1,50 @@
+## 213 A OP | Who blinked | h=liz
+20 people are having their photo taken. 3 of them blinked. And they're all really good at logic.
+Nobody can see their own face. But they can see everybody else's.
+The photographer says, at least one of you blinked. Every time I count, step forward if you're sure it was you.
+? Which count does somebody step forward on?
+Start smaller. Say only 1 person blinked. They look round, and everybody else is fine. So it has to be them. They step forward on 1.
+Now say it's 2 people. Each of them can see one blinker. So they both think, if it's just that one, they'll step forward on 1.
+But nobody moves. So there has to be another one. And everybody else looks fine. So it's me. They both step forward on 2.
+Now do it with 3. Each of them can see 2 blinkers. If that's all of them, those 2 should go on 2.
+Count 1, nobody moves. Count 2, nobody moves. So all 3 of them work it out at the same time.
+So the answer is count 3. And all 3 of them step forward together.
+h: Couldn't you just take another one?
+## 337 B XT | Six people six rafts | f=scot
+There are 6 people, and 6 rafts. Everybody needs a raft to themselves.
+But they don't trust all of them. The lines show which rafts each person's willing to get on.
+? Can everybody get a raft they trust?
+There's enough rafts for everybody. And everybody trusts at least 2 of them. So it sounds fine.
+You could try every single way of doing it. But there's a much quicker way to look at it.
+Look at these 3 people. A, B and F. And look at which rafts they trust.
+A trusts 1 and 2. B trusts 1 and 2. And so does F. That's it.
+So that's 3 people, and only 2 rafts between them. However you do it, one of them's left standing there.
+And it doesn't matter what everybody else does.
+That's always the test. Find any group of people who've got fewer rafts between them than there are people. If there's one like that, it can't work. If there isn't, it always can.
+So the answer is no.
+f: I don't trust any of them.
+## 146 A JU | One very hot tin | t=german
+There are 1,000 tins of peppers. One of them's got a ghost pepper in it.
+If you taste that one, your face goes red 15 minutes later. And you've only got an hour.
+? What's the fewest people you need to find it?
+In an hour, you can do 4 rounds of tasting. And everybody can taste a bit of lots of tins at once.
+Take one person. Their face could go red after round 1, or 2, or 3, or 4. Or it might never go red.
+So that's 5 different things that can happen. So 1 person can sort out 5 tins. You give them a different tin each round, and leave one out.
+With 2 people, it's 5 times 5. So that's a grid of 25 tins. One person tells you the row, and the other one tells you the column.
+With 3 people it's 125. With 4 it's 625. That's not enough for 1,000.
+But with 5 people, it's 3,125. That's plenty.
+So the answer is 5 people.
+t: I'll just have the soup.
+## 17 B MS | Everybody next to everybody | u=grandpa
+20 people are lining up for photos.
+Every 2 of them have to stand next to each other in at least one photo.
+? What's the fewest photos you need?
+First, how many pairs are there? Everybody's got 19 other people. So that's 20 times 19, and then halve it. It's 190 pairs.
+And in one photo, there are 19 pairs of people standing next to each other. So you need at least 10 photos.
+But can you really do it in 10, without wasting any?
+Put everybody round in a circle. Then draw a zigzag across it. 1, 2, 20, 3, 19, and so on.
+Every line in the zigzag is a different pair. That's your first photo.
+Now turn the whole zigzag round by one place. It's all new pairs. That's photo number 2.
+Keep turning it. After 10 photos, every pair's been used exactly once.
+So the answer is 10.
+u: I've been smiling since number two.

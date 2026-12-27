@@ -1,0 +1,53 @@
+## 289 A BA | Berries before dark | b=scot
+A bear's standing at 5 on a path. There are 3 berry bushes. One's got 8 berries, one's got 3, and one's got 6.
+It's getting dark. So it can only walk 4 more steps.
+? What's the most berries it can get?
+The biggest bush is over on the left, with 8. It takes 3 steps to get there. And with 1 step left, there's nothing else it can reach. So that's 8.
+Could it do both sides? If it goes right first, for the 3, that's 1 step.
+Then it has to come all the way back, and carry on to the 8. That's 4 more steps. So it's 5 altogether. That's 1 too many.
+And that's the thing about turning round. You pay for one of the sides twice.
+So try just going right. 1 step gets the 3. Then 2 more steps gets the 6.
+That's 9 berries, and it's only used 3 steps.
+So the biggest bush is the one to leave behind.
+So the answer is 9.
+b: I was going to have those.
+## 366 B MV | Candles in a power cut | o=liz
+There's a power cut. You've got some candles, and they're all exactly the same.
+On day 1, you burn 1 of them for an hour. On day 2, you burn any 2 of them. Then 3, and so on. On the last day, you burn all of them.
+And they all have to run out at the same time, right at the end.
+? How many candles does that work for?
+Try it with 4. The hours are 1 plus 2 plus 3 plus 4. That's 10. Now share it between 4 candles. It's 2 and a half hours each.
+But you only ever burn them for a whole hour. So 4 doesn't work. And it's the same for every even number.
+Now try 5. The hours add up to 15. That's 3 hours each. So that could work. But can you really do it?
+Match up the days. On day 1, burn this one. On day 4, burn the other 4. So between them, everybody's had 1 hour.
+Do the same with days 2 and 3. Burn 2 of them, and then the other 3. That's another hour each.
+Then on day 5, they all burn together. So that's 3 hours each, and they all go out.
+And that works for any odd number.
+So the answer is, only odd numbers.
+o: Where did you put the matches?
+## 18 A WI | Crossing the ice | p=cock
+A fox wants to get across a frozen lake, from corner to corner. It can go up, down, left or right.
+The number on each square's how risky it is. And you add up every square it steps on.
+? What's the lowest total it can get?
+The obvious thing is to only ever go right and down. The best you can do like that's 20.
+That's because there's a wall of nines. You have to step on one of them.
+So look for a gap in the nines. There's one here, in the fourth row. But the only way in is from the other side.
+So let it go the long way round. 2, 1, 1, and then a 3.
+Down 1, and down 1 again. And now it goes backwards, onto the 2.
+Then down through the gap, for 1. Then 1, 2, and 1. And it's across.
+That's 11 squares instead of 9. But it adds up to 16.
+So the answer is 16.
+p: I'd have just gone round it.
+## 206 B FR | Stepping stones | d=miku
+There are 5 stones in a river. They're at 3, 4, 5, 6 and 10.
+You can pick up a stone from either end, and drop it in any gap. But it's not allowed to still be on the end when you've moved it.
+You're done when all 5 of them are in a row.
+? What's the fewest moves?
+It looks like it only takes 1. There are already 4 in a row. So just put the 10 down at 7.
+But then it's still on the end. So that's not allowed.
+So you can't fix it in 1. Move a different one first. Pick up the 3, and drop it at 8.
+Now the 10's still out here on the end. And there's a gap at 7, with stones on both sides of it.
+So pick up the 10, and drop it in there. Now it's in the middle, so it's fine.
+4, 5, 6, 7, 8. That's 5 in a row.
+So the answer is 2 moves.
+d: Those are for sitting on.

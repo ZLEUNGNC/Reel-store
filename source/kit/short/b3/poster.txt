@@ -1,0 +1,49 @@
+## 163 A JP | Mopping the floor | m=frwoman
+This floor's got 16 tiles. It's 4 by 4. You start in one corner, and you've got to finish in the opposite one.
+You want to mop every tile exactly once. And you can't go diagonally.
+? Can it be done?
+You could try it. And you'd always end up with one tile left over, or you finish in the wrong place.
+So here's why. Colour the tiles in, like a chessboard.
+Every step takes you from a dark tile to a light one. Or from a light one to a dark one. It's always the other colour.
+You start on a dark one. So that's tile 1. Tile 2's light. Tile 3's dark. So all of the odd ones are dark, and all of the even ones are light.
+There are 16 tiles. So the last one you mop is number 16. That has to be a light one.
+But look at the opposite corner. It's dark.
+So you can never finish there. It doesn't matter which way you go.
+So the answer is no.
+m: Who's walked on it?
+## 214 B BY | Square tiles only | l=uncle
+This floor's 11 by 13. And you're only allowed to use square tiles. They can be any size you want.
+? What's the fewest tiles you can cover it with?
+The obvious thing is to start with the biggest square you can. That's 11 by 11.
+But now you've got a thin strip left, and it's only 2 wide. So you need five 2 by 2s, and then 2 tiny ones.
+That's 8 tiles. So being greedy leaves you with an awkward gap.
+So start with a smaller one. Put a 7 by 7 in the corner. And a 6 by 6 next to it. That's 13 all the way across.
+Under the 7, there's room for two 4 by 4s, side by side. And under the 6, there's a 5 by 5.
+There's one tiny gap left, right in the middle. And that's just 1 tile.
+So that's 6. And if you try every way of doing it with 5, it never fits.
+So the answer is 6 tiles.
+l: I've only brought round ones.
+## 15 A MA | Five squares | c=cock
+Take 5 square tiles, and stick them together, edge to edge.
+If you can turn a shape round, or flip it over, to get another one, they count as the same.
+? How many different shapes can you make?
+If you just start drawing them, you'll miss one. So build them up instead.
+With 1 square, there's 1 shape. With 2, there's still only 1. With 3, there are 2. A line, and a corner.
+Now stick a fourth square on those, everywhere it'll go. Throw away the ones that match. You get 5 shapes. You might know them from a certain game with falling blocks.
+Now do it one more time. Take each of those 5, and put a square on every edge.
+You get lots of them. But most of them are the same shape, turned round. So cross those out.
+And there are 12 left. And you know you haven't missed any, because every 5 has to come from a 4.
+So the answer is 12.
+c: That one looks like my nan's sofa.
+## 447 B CT | Boats round the pier | a=scot
+There are 10 berths round a pier, in a ring. 6 of them have got a boat in, and 4 of them are empty.
+You want all the boats next to each other, with no gaps. In one move, you can swap any 2 berths.
+? What's the fewest moves?
+Don't think about moving the boats. Think about where they're going to end up.
+There are 6 boats. So they'll end up in 6 berths in a row. So put a frame round 6 of them.
+Any gap inside the frame needs filling. And there's always a boat outside that can fill it. So that's 1 move for every gap.
+In this one, there are 3 gaps. So that's 3 moves. Now slide the frame round. This one's got 2.
+It's a ring, so don't stop at the end. Keep going round.
+And here, there's only 1 gap in it. Take the boat that's outside, and put it in there.
+So the answer is 1 move.
+a: Which one of you scratched mine?
