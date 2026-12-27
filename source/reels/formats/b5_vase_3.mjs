@@ -89,7 +89,7 @@ F.QQ401 = lesson({
 // ------------------------------------------------------------------ 457 · an arena seen from above. The man runs at a right angle to the lion, each run shorter than the last
 const RA = 2.6, ME = .75 / 1, CH = (() => { const L = k => 1.25 / k, m = [[.75, 0]], u = [], lp = [[-.95, .45]]; let l = [...lp[0]]; const K_ = 60;
   for (let k = 0; k < K_; k++) { const a = m[k], dx = a[0] - l[0], dz = a[1] - l[1], d = Math.hypot(dx, dz) || 1; let v = [-dz / d, dx / d]; if (v[0] * a[0] + v[1] * a[1] > 0) v = [-v[0], -v[1]]; u.push(v); const len = L(k + 1);
-    for (let i = 1; i <= 20; i++) { const p = [a[0] + v[0] * len * i / 20, a[1] + v[1] * len * i / 20], ex = p[0] - l[0], ez = p[1] - l[1], e = Math.hypot(ex, ez) || 1, step = Math.min(len / 20, e); l = [l[0] + ex / e * step, l[1] + ez / e * step]; lp.push([...l]); }
+    for (let i = 1; i <= 20; i++) { const p = [a[0] + v[0] * len, a[1] + v[1] * len], ex = p[0] - l[0], ez = p[1] - l[1], e = Math.hypot(ex, ez) || 1, step = Math.min(len / 20, e); l = [l[0] + ex / e * step, l[1] + ez / e * step]; lp.push([...l]); }
     m.push([a[0] + v[0] * len, a[1] + v[1] * len]); }
   const man = p => { const k = Math.min(K_ - 1, Math.floor(p)), f = p - k; return [lerp(m[k][0], m[k + 1][0], f), lerp(m[k][1], m[k + 1][1], f)]; };
   const lion = p => { const q = p * 20, i = Math.min(K_ * 20 - 1, Math.floor(q)), f = q - i; return [lerp(lp[i][0], lp[i + 1][0], f), lerp(lp[i][1], lp[i + 1][1], f)]; };
@@ -117,6 +117,7 @@ F.QQ457 = lesson({
     const prog = s.prog = t => { let v = 0; for (const [a, b, d, lin] of KP.slice(1)) { if (t < a) break; const u = cl((t - a) / d); v = lerp(v, b, lin ? u : eio(u)); } return v; };
     const circle = (a, r) => [r * cos(a), -r * sin(a)], front = (a, r) => [r * cos(a), r * sin(a)];
     const edge = s.edge = t => (PI / 2) * cl((t - J.run) / (J.cut + .25 - J.run));
+    const small = t => 1 - .38 * eio((t - s.wt(6) + .2) / .8) * (1 - eio((t - s.wt(12) + .2) / .8));
     // where each of them is
     const where = s.where = t => { const run = a => (.95 * (a - 0)); let m, l, mv = 0;
       const a = run(Math.min(t, J.q)); m = circle(a, 1.9); l = circle(a - 1.15, 1.9);
@@ -124,21 +125,24 @@ F.QQ457 = lesson({
       const k1 = eio((t - J.q) / .9); m = go(m, CH.m[0], k1); l = go(l, [-1.3, .2], k1);
       const k2 = eio((t - J.ppl) / Math.max(.6, J.run - J.ppl - .1)); m = go(m, front(0, 2.25), k2); l = go(l, [0, 0], k2);
       if (t >= J.run) { const th = edge(t); m = front(th, 2.25); l = front(th, 2.25 * sin(th) - 1.25 * eio((th - .9) / .6)); }
-      const k3 = eio((t - s.wt(6) + .1) / .8); if (k3 > 0) { const p = prog(t), cm = CH.man(p), cp = CH.lion(p), dx = cp[0] - cm[0], dz = cp[1] - cm[1], d = Math.hypot(dx, dz) || 1, fl = lerp(lerp(1.5, 1.8, cl(p - 1)), 1.4, cl((t - J.c1) / (J.end - J.c1))), v = Math.max(d, fl), far_ = cl((p - 1.5) / 1.5), ex = lerp(dx / d, -1, far_), ez = lerp(dz / d, .25, far_), e = Math.hypot(ex, ez) || 1; let lt = [cm[0] + ex / e * v, cm[1] + ez / e * v]; const hold = 1 - eio((t - J.same2) / .6); if (hold > 0) { const a0 = CH.lion(0), b0 = CH.man(1), h = Math.hypot(b0[0] - a0[0], b0[1] - a0[1]), f = CH.L(1) * cl(p) / h; lt = go(lt, [lerp(a0[0], b0[0], f), lerp(a0[1], b0[1], f)], hold); } m = go(m, cm, k3); l = go(l, lt, k3); }
-      return [m, l]; };
+      // from here the lion's nose is the point that's measured, and its body is behind it
+      const k3 = eio((t - s.wt(6) + .1) / .8); let n = l, h = [m[0] - l[0], m[1] - l[1]]; if (k3 > 0) { const p = prog(t), cm = CH.man(p); let q = CH.lion(p), aim = go(go(CH.man(0), CH.man(1), eio((t - J.go + .15) / .4)), CH.man(2), eio((t - J.same2 + .15) / .4));
+        if (t > J.short - .2) { const g_ = lerp(lerp(1.3, .42, eio((t - J.c1) / (J.never - J.c1))), .95, eio((t - s.wt(12) + .2) / .8)); q = [cm[0] - .97 * g_, cm[1] + .243 * g_]; aim = cm; }
+        const dx = aim[0] - q[0], dz = aim[1] - q[1], d = Math.hypot(dx, dz) || 1, R_ = .78 * small(t); h = [dx / d, dz / d]; m = go(m, cm, k3); l = go(l, [q[0] - h[0] * R_, q[1] - h[1] * R_], k3); n = go(n, q, k3); }
+      return [m, l, n, h]; };
     s.sfx.push({ n: 'pop', t: J.lion, g: .4 }, { n: 'wrong', t: J.cut + .25, g: .4 }, { n: 'swish', t: J.go, g: .5 }, ...[J.same2, J.third - .2, J.quarter - .2].map(t => ({ n: 'swish', t, g: .4 })), ...N(10, i => ({ n: 'tick', t: J.grow + i * .25, g: .3 })));
     const li2 = lionFig(); li2.jaw.scale.setScalar(1); li2.hd.add(poly([[-.22, 0], [.22, 0], [0, -.34]], .03, CM, 0, -.17, .2), ...[-1, 1].map(q => S(.02, BK, q * .06, -.25, .235, 1))); s.add(li2);
     const him = guest(s, 'y', { x: 340, y: 560, h: 205 });
     const k0 = sign_(s, 'MAVEN SECURITIES', 'Lion in the arena #457', 4.0, 2.2, .075), cam = (x, z, h, el = 58) => ({ at: [x, 0, z], el, h });
     const [mc, lc] = where(J.never - .2);
     orbit(s, [[{ t: 0 }, { at: [0, 4.0, 2.2], h: 6.04 }, 0], [{ t: .95 }, cam(0, 0, 12.2), 1.8], [4, cam(0, 0, 13), 1], ['5+-.3', cam(.2, .2, 12), 1.1], ['6+-.3', cam(-.1, -.78, 7.8), 1], [8, cam(0, -.95, 9), 1], [9, cam(0, 0, 11.6, 68), 1], ['9@shorter', cam(.35, -.55, 6.2, 66), 1.1], [11, cam((mc[0] + lc[0]) / 2, (mc[1] + lc[1]) / 2, 7.4, 60), 1.4], [12, cam(0, 0, 12.6, 62), 1]], .1);
-    return t => { const k = him(t); const [m, l] = where(t), [m0, l0] = where(t - .08), [m1, l1] = where(t + .08);
+    return t => { const k = him(t); const [m, l, , hd] = where(t), [m0, l0] = where(t - .08), [m1, l1] = where(t + .08);
       const face = (o, p, a, b, look, ph) => { const vx = b[0] - a[0], vz = b[1] - a[1], v = Math.hypot(vx, vz), sp = cl(v / .12); o.position.set(p[0], 0, p[1]); o.rotation.y = v > .015 ? Math.atan2(vx, vz) : Math.atan2(look[0] - p[0], look[1] - p[1]); o.legs.forEach((g_, i) => g_.rotation.x = sp * .7 * sin(t * 13 + (i % 3 ? PI : 0) + ph)); return sp; };
-      face(man, m, m0, m1, l, 0); face(lion, l, l0, l1, m, 1); const q = pop(t, .9), small = 1 - .38 * eio((t - s.wt(6) + .2) / .8) * (1 - eio((t - s.wt(12) + .2) / .8)); man.scale.setScalar(1.3 * q * small); lion.scale.setScalar(1.15 * pop(t, J.lion - .5) * small); man.visible = k < .5; lion.visible = k < .5 && !(t > J.short - .2 && t < J.c1 - .5); lion.tail.rotation.y = .5 * sin(t * 3);
+      face(man, m, m0, m1, l, 0); face(lion, l, l0, l1, m, 1); if (t > s.wt(6) + .7) lion.rotation.y = Math.atan2(hd[0], hd[1]); const q = pop(t, .9); man.scale.setScalar(1.3 * q * small(t)); lion.scale.setScalar(1.15 * pop(t, J.lion - .5) * small(t)); man.visible = k < .5; lion.visible = k < .5 && !(t > J.short - .2 && t < J.c1 - .5); lion.tail.rotation.y = .5 * sin(t * 3);
       li2.visible = k > 0; if (k > 0) { place(s, t, li2, { x: lerp(1300, 805, k), y: 610, h: 200, unit: .5, up: .55, yaw: -.4, near: .57 }); li2.jaw.position.y = -.12 - .03 * (1 + sin(t * 5)); } };
   },
   draw(k) {
-    const { g, t, s, on, past, P, at } = k, J = s.J, p = s.prog(t), [m, l] = s.where(t), Mm = P(at3(m, 1.05)), Ll = P(at3(l, 1.0));
+    const { g, t, s, on, past, P, at } = k, J = s.J, p = s.prog(t), [m, l, n_] = s.where(t), Mm = P(at3(m, 1.05)), Ll = P(at3(l, 1.0));
     const flat_ = (q, y = .03) => at3(q, y);
     if (t > J.lion && !past(4)) { k.tag('you', Mm, 'w', { dy: -45, k: on('2@lion', .3), z: 46 }); k.tag('lion', Ll, 'w', { dy: -45, k: on('2@lion', .3), z: 46 }); }
     if (t > J.same && !past(3)) k.tag('same speed', P([0, .1, 0]), 'r', { k: on('2@same', .3), z: 58 });
@@ -163,7 +167,7 @@ F.QQ457 = lesson({
     // the runs so far, each with its size
     if (past(8) && p > 0 && !past(10)) { const n = Math.ceil(p); for (let i = 0; i < n; i++) k.line(flat_(CH.m[i]), flat_(i + 1 <= p ? CH.m[i + 1] : m), 'r', 11, { casing: CR });
       for (let i = 0; i <= n && i < 5; i++) { const q = P(flat_(CH.m[i])); if (i <= p + .02) disc2(g, q[0], q[1], 11, BK, CR, 4); }
-      if (t > J.look2 && t < J.nearer) k.line(flat_(m, .4), flat_(l, .4), BK, 7, { dash: [16, 14], casing: CR });
+      if (t > J.look2 && t < J.nearer) k.line(flat_(m, .06), flat_(n_, .06), BK, 7, { dash: [16, 14], casing: CR });
       if (t > J.nearer && t < J.short) { const r0 = Math.hypot(...m), u = [m[0] / r0, m[1] / r0]; const a = P(flat_(m)), b = P(flat_([u[0] * RA, u[1] * RA])); k.path(N(61, i => [r0 * cos(i * TAU / 60), .03, r0 * sin(i * TAU / 60)]), BK, 6, { k: q_(J.nearer), dash: [14, 14], casing: CR }); k.arrow(a[0], a[1], b[0], b[1], 'r', 12, { k: q_(J.nearer), h: 32 }); k.tag('closer to the wall', [540, 860], 'r', { k: q_(J.nearer), z: 56 }); }
       if (t > J.short) { const cen = [.8, -.62]; [[0, J.short + .5, '1'], [1, J.half, '1/2'], [2, J.third, '1/3'], [3, J.quarter, '1/4']].forEach(([i, a, str]) => { if (t < a) return; const c = mid(CH.m[i], CH.m[i + 1]), o = P(flat_(cen)), dx = c[0] - o[0], dy = c[1] - o[1], d = Math.hypot(dx, dy) || 1, far = i ? 78 : 66; k.tag(str, [c[0] + dx / d * far, c[1] + dy / d * far], 'r', { k: q_(a), z: 58 }); }); } }
     // all the runs end to end, and the little steps they take you towards the wall
@@ -176,7 +180,7 @@ F.QQ457 = lesson({
         g.save(); g.globalAlpha *= c; g.strokeStyle = BK; g.lineWidth = 7; g.setLineDash([14, 14]); g.beginPath(); g.moveTo(70, 735); g.lineTo(940, 735); g.stroke(); g.restore(); box(940, 685, 70, 100, BK); word(g, 'wall', [975, 818], 40, BK, c); word(g, 'you', [96, 818], 40, BK, c);
         let y = 70; for (let i = 2; i <= 14; i++) { const w = 578 * (1 / (i * i)) / .645, e = cl((t - (i === 2 ? J.bit + .2 : J.shr + (i - 3) * .16)) / .2); if (e <= 0) break; box(y, 706, w * e, 58, i % 2 ? '#9c1c08' : '#c4230d'); y += w; }
         if (t > J.nog) { k.arrow(y + 14, 736, 926, 736, 'r', 9, { k: q_(J.nog), h: 26 }); k.tag('never there', [(y + 940) / 2, 828], 'r', { k: q_(J.nog), z: 52 }); } } }
-    if (past(11) && !past(12)) { k.line(flat_(m, .45), flat_(l, .45), 'r', 12); k.tag('closer...', [540, 370], 'r', { k: on('11@closer', .3), z: 62 }); if (past('11@never')) k.tag('never there', P(at3(m, 0)), 'w', { dy: 170, k: on('11@never', .3), z: 60 }); }
+    if (past(11) && !past(12)) { k.line(flat_(m, .3), flat_(n_, .3), 'r', 12); k.tag('closer...', [540, 370], 'r', { k: on('11@closer', .3), z: 62 }); if (past('11@never')) k.tag('never there', P(at3(m, 0)), 'w', { dy: 170, k: on('11@never', .3), z: 60 }); }
   },
 });
 // ------------------------------------------------------------------ 108 · a great painted plate on the wall of a party. Black line = they know each other, cream dashes = never met

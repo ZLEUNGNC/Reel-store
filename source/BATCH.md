@@ -2,7 +2,17 @@
 
 ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly over the 11 styles and over two endings, on top of the 25 already made.
 
-**State, 27 Dec 9:10am (this wins over everything below):**
+**State, 27 Dec 3:15pm (this wins over everything below):**
+
+- **12 reels were rewritten and rebuilt because they were hard to follow** (ZL, 2:18pm: "not enough explanation or the graphics are a bit confusing", like submarine 396, sweets 43 and lifejackets 110, which stay as posted). QQ383 183 159 437 332 128 48 457 339 259 231 320. More steps are said out loud, and the picture shows each step. They're 73 to 99 seconds (he said longer is fine if it's needed). Questions, quips, endings and captions are the same, so A against B isn't affected. The other 149 that weren't scheduled were read and looked at, and left alone.
+- **They're at the end of `gpu/queue.txt` and NOT drawn yet.** The Legion was off. They draw when ZL opens the GPU window (about 5 minutes). Then: fetch from `finished\gpu`, look at eight moments of each, replace them in `quant/` on `quant-reels`, and put the new lengths and "planned, not scheduled" in `tracker.csv`. The videos of these 12 on GitHub now are the OLD ones, so don't add them to Coconut before that.
+- **The plan has all 12 on 31 Dec**, traded for reels with the same ending. 40 quant and 10 normal a day still holds, no firm twice in a row.
+- **Ram pump:** 904 is scheduled today at 17:30 (B05 gym came out). 902 on the 28th 17:30, 905 on the 29th 17:30, 901 on the 30th 11:15, 903 on the 31st 12:30. All five are on Coconut.
+- Amazon quant reels are all on the 31st.
+- 28 to 31 Dec is still NOT scheduled. ZL has been asked and hasn't said.
+- What makes a reel hard to follow, for next time: a step the voice skips ("so it's 132"), a rule stated without why, more than one thing moving or lit at once, a label on top of the thing it's about, and a figure that jumps to a place it didn't walk to.
+
+**27 Dec 9:10am:**
 
 - **All 200 are drawn, checked and on GitHub**, branch `quant-reels`: `quant/` has all 225 videos, with `captions.txt` and `tracker.csv` (113 A, 112 B, posted times and links).
 - Of the last 18, six had something hidden or overlapping (QQ401 457 108 126 402 36). Fixed and drawn again.
