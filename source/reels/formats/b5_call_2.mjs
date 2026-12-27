@@ -17,6 +17,19 @@ const app = (k, L) => { const { g, s, t, S } = k; g.save(); g.fillStyle = '#0d12
 const slide = (k, L, c, bg) => { const { g, s, t } = k, q = eio((t - .95) / .9), a = 1 - cl((t - 1.75) / .35); if (a <= 0) return; const x = lerp(0, L.x, q), y = lerp(0, L.y, q), w = lerp(1080, L.w, q), h = lerp(1920, L.h, q); g.save(); g.globalAlpha *= a; g.fillStyle = bg; g.beginPath(); g.roundRect(x, y, w, h, 26 * q); g.fill(); const bw = Math.min(w * .8, h * .8), bh = bw * .52; board(g, s, x + w / 2 - bw / 2, y + h * .43 - bh / 2, bw, bh, c, { font: 'InterX', fz: .085, lw: .92, lh: .46, ly: .34, ty: .8 }); g.restore(); };
 // everything in the shared picture is measured in pixels from the middle of that window, y down
 const U = v => v / PU;
+const stage = (s, wall, jk = 's') => { s.JK = jk; people(s); s.add(Q(12, 14, wall + '!', 0, 0, -2.5)); view(s, [[{ t: 0 }, [0, 0, DZ], [0, 0, 0], 34, 0]], 0); };
+// where the window is now. ky stretches heights while the window is still tall
+const geo = (s, t) => { const L = layout(s, t, 968), c = wp(L.cx, L.cy), ky = 1 + .5 * cl((L.h - 658) / 496); return { L, c, ky, X: v => c[0] + U(v), Y: v => c[1] - U(v), W: (x, y) => [L.cx + x, L.cy + y] }; };
+const frame = (s, t) => { const G_ = geo(s, t); pose(s, t, G_.L); if (bigK(s, t)) s.TL['msl'.indexOf(s.JK)][1].scale.x *= .86; return G_; };
+// a block given by its edges, in window pixels
+const slab = (c, d = .12) => G(B(1, 1, d, c, 0, -.5, 0));
+const fit = (o, Z, x0, y0, x1, y1, z = 0) => { o.visible = x1 - x0 > 1 && y1 - y0 > 1; o.position.set(Z.X((x0 + x1) / 2), Z.Y((y0 + y1) / 2), z); o.scale.set(U(x1 - x0), U(y1 - y0), 1); };
+// something held up in front of Sam in the big window
+const front = (o, L, fx, fy, sz = 1, z = 7) => { o.position.set(...wp(L.x + 764 * fx, L.y + L.h * fy, z)); o.scale.setScalar(sz * (DZ - z) / DZ); };
+const joking = s => s.u[s.u.length - 2].s - .3;
+const word = (g, str, x, y, z, c, font = 'InterX') => { g.font = `${z}px ${font}`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = c; g.fillText(str, x, y); };
+const box2 = (k, x0, y0, x1, y1, c, w = 8, a = 1, fill) => k.pts([[x0, y0], [x1, y0], [x1, y1], [x0, y1]], c, w, { close: 1, a, fill, casing: null });
+const span = (t, a, b, d = .25) => cl((t - a) / d) * (1 - cl((t - b) / d));
 const hide = p => { p.legs.forEach(l => { l.up.visible = l.lo.visible = l.ft.visible = false; }); p.hips.children.forEach(m => { if (m.isMesh) m.visible = false; }); };
 const bust = (p, Z, x, y, sc, z = .1) => { p.root.scale.setScalar(sc); p.root.position.set(Z.X(x), Z.Y(y) - 1.42 * sc, z); };
 const disc3 = (c, r, d = .05) => C(r, r, d, c, 0, 0, 0, 40).rx(PI / 2);
@@ -146,7 +159,7 @@ F.QQ180 = lesson({
   skin: SK.call, n: 14, ask: 4, feats: ['Logic games', 'Brainteasers', 'Interview questions'], mood: 'office', look: LOOK, music: 'heist*.55', cy: [960, 960, 960], y0: 968,
   facts: [['2@secret', 'secret', 'only A', 'g'], ['2@meeting', 'meet someone who knows', 'you know', 'b']],
   work: [['8@tells', '1:00   A tells {g|B}'], ['9@tells', '2:00   B tells {g|C}'], ['10@tells', '3:00   C tells {g|D}'], ['10@tells#2', '4:00   A tells {g|F}']], answer: ['12@E', 'E never finds out'],
-  cast: { ...cast, pA: ['s5 h:parted/black t:shirt/yellow l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }], pB: ['s2 h:crop/brown t:tee/teal l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }], pC: ['s3 h:bob/ginger t:turtle/red l:navy nomark lash', 0, 0, 0, { to: 'cam', nolook: 1 }], pD: ['s7 h:curly/black t:hoodie/purple l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }], pE: ['s1 h:spiky/blonde t:tee/blue l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }], pF: ['s4 h:pony/black t:tee/green l:navy nomark lash', 0, 0, 0, { to: 'cam', nolook: 1 }] },
+  cast: { ...cast, pA: ['s5 h:parted/black t:shirt/yellow l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }], pB: ['s2 h:crop/brown t:tee/teal l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }], pC: ['s3 h:bob/ginger t:turtle/red l:navy nomark lash', 0, 0, 0, { to: 'cam', nolook: 1 }], pD: ['s7 h:curly/black t:hoodie/purple l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }], pE: ['s1 h:spiky/ginger t:tee/blue l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }], pF: ['s4 h:pony/black t:tee/green l:navy nomark lash', 0, 0, 0, { to: 'cam', nolook: 1 }] },
   acts: { 1: 'm:smile+rest', 2: 'pA:smug', 4: 'm:think+chin', 6: 's:happy+show', 7: 'l:sus+chin', 8: 'pB:shock@tells, l:happy+rest', 9: 'pC:shock@tells, pD:neutral', 10: 'pD:shock@tells, pF:shock@tells#2', 11: 'pE:sad, s:think', 12: 'm:happy, pE:sad', 13: 'l:sad+cross, m&s:neutral', 14: 'm:smile, l:flat, s:laugh' },
   set(s) {
     stage(s, '#2c2c58', 'l'); const w = (n, q, o = 0) => s.wt(n, q) + o; const who = [...PPL].map(q => s.P['p' + q]); who.forEach(hide);
@@ -201,7 +214,7 @@ F.QQ331 = lesson({
   skin: SK.call, n: 14, ask: 4, feats: ['Mental maths', 'Interview questions', 'Brainteasers'], mood: 'office', look: LOOK, music: 'funk*.55', cy: [960, 960, 960], y0: 968,
   facts: [['2@3', 'hire', '3 of 5', 'g'], ['3@same', 'pay', 'same for every box', 'b']],
   work: [['6@2#2', 'take both 10s (they want £2)'], ['8@£1.33', '3rd: £4 ÷ 3 = {g|£1.33} a box'], ['10@£7', 'others: £7+ a box, no'], ['11@23', '{g|23} boxes × £1.33']], answer: ['12@£30.67', '£30.67'],
-  cast: { ...cast, p0: ['s5 h:parted/black t:shirt/yellow l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }], p1: ['s2 h:curly/black t:hoodie/purple l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }], p2: ['s3 h:bob/ginger t:turtle/red l:navy nomark lash', 0, 0, 0, { to: 'cam', nolook: 1 }], p3: ['s7 h:crop/brown t:tee/blue l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }], p4: ['s1 h:spiky/blonde t:tee/green l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }] },
+  cast: { ...cast, p0: ['s5 h:parted/black t:shirt/yellow l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }], p1: ['s2 h:curly/black t:hoodie/purple l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }], p2: ['s3 h:bob/ginger t:turtle/red l:navy nomark lash', 0, 0, 0, { to: 'cam', nolook: 1 }], p3: ['s7 h:crop/brown t:tee/blue l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }], p4: ['s1 h:spiky/ginger t:tee/green l:navy nomark', 0, 0, 0, { to: 'cam', nolook: 1 }] },
   acts: { 1: 'm:smile+rest', 2: 'm:think', 4: 'm:think+chin', 6: 's:smug+point, p2&p3:happy', 7: 'l:sus+chin, s:worry', 8: 'l:happy+rest, p0:happy', 9: 's:shock, p2&p3:love', 10: 'l:flat, p1&p4:sad', 11: 's:think', 12: 'm:happy, p0&p2&p3:happy, p1&p4:sad', 13: 's:happy+show, m&l:sus', 14: 'm:smile, l:laugh, s:smug' },
   set(s) {
     stage(s, '#24384f'); const w = (n, q, o = 0) => s.wt(n, q) + o; const who = N(5, i => s.P['p' + i]); who.forEach(hide);

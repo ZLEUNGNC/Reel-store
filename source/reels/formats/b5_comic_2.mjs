@@ -146,7 +146,7 @@ F.QQ346 = lesson({
     mark(2, 'safe', J.g1 + 1.1, during(7)); mark(5, 'safe', at('8@stays'), during(8));
     if (t > J.g2 + 1 && t < at('8@stays')) { const p = P([BX(5), 2.05, 0]); k.arrow(p[0] - 150, p[1], p[0] - 30, p[1], 'r', 16, { k: on('8@hit', .3) }); k.arrow(p[0] + 150, p[1], p[0] + 30, p[1], 'r', 16, { k: on('8@hit', .3) }); }
     // count the ones still up
-    if (t > J.count - 1) [2, 5, 12, 13].forEach((i, n) => { const p = P([BX(i), 1.95, 0]); k.disc(String(n + 1), p[0], p[1] - 16, 36, YL, { k: cl((t - J.count + .9 - n * .22) / .2), tc: K_, a: near }); });
+    const c0 = Math.max(J.count - .9, s.u[10].s + .9); if (t > c0) [2, 5, 12, 13].forEach((i, n) => { const p = P([BX(i), 1.95, 0]); k.disc(String(n + 1), p[0], p[1] - 16, 36, YL, { k: cl((t - c0 - n * .18) / .2), tc: K_, a: near }); });
   },
 });
 
