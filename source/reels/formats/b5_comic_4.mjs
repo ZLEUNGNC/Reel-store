@@ -192,7 +192,7 @@ F.QQ164 = lesson({
     if (past('8@bad') && t < J.has) { const p = box(3, 1.3, -.5); k.tag('looks bad…', [Math.max(190, p[0]), p[1] - 30], 'r', { k: on('8@bad', .3), z: 46 }); }
     if (t > J.has && t < J.a) { ring(0, RD, cl((t - J.has) / .3)); ring(2, RD, cl((t - J.or1) / .3)); }
     if (t > J.mid && t < J.f3) { point(1, GN, cl((t - J.mid) / .3)); if (t > J.you) { const p = P([0, TY, 1.45]); bam(g, 'YOUR TURN', p[0] + 60, p[1], 80, YL, { k: back(cl((t - J.you) / .3)) }); } }
-    const total = (str, x, c, q) => { if (q <= 0) return; const p = P([x, TY, .35]); k.tag(str, [p[0], p[1]], c, { k: q, z: 58 }); };
+    const total = (str, x, c, q) => { if (q <= 0) return; const p = P([x, TY, .35]); k.tag(str, [p[0], p[1] - 60], c, { k: q, z: 58 }); };
     if (past('10@11')) total('YOU: 11', -1.15, 'b', on('10@11', .3)); if (past('10@4')) total('THEM: 4', 1.15, 'r', on('10@4', .3));
   },
 });

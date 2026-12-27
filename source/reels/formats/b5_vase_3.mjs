@@ -129,12 +129,12 @@ F.QQ457 = lesson({
     const li2 = lionFig(); li2.jaw.scale.setScalar(1); li2.hd.add(poly([[-.22, 0], [.22, 0], [0, -.34]], .03, CM, 0, -.17, .2), ...[-1, 1].map(q => S(.02, BK, q * .06, -.25, .235, 1))); s.add(li2);
     const him = guest(s, 'y', { x: 340, y: 560, h: 205 });
     const k0 = sign_(s, 'MAVEN SECURITIES', 'Lion in the arena #457', 4.0, 2.2, .075), cam = (x, z, h, el = 58) => ({ at: [x, 0, z], el, h });
-    const mc = CH.man(52);
-    orbit(s, [[{ t: 0 }, { at: [0, 4.0, 2.2], h: 6.04 }, 0], [{ t: .95 }, cam(0, 0, 12.2), 1.8], [4, cam(0, 0, 13), 1], ['5+-.3', cam(.2, .2, 12), 1.1], ['6+-.3', cam(.1, .1, 9.2), 1], [8, cam(0, .1, 10), 1], [9, cam(0, 0, 13, 68), 1.1], [10, cam(mc[0], mc[1], 7.2, 55), 1.6], [11, cam(0, 0, 12.6, 62), 1]], .1);
+    const mc = CH.man(45), lc = CH.lion(45), side = Math.atan2(-(lc[1] - mc[1]), lc[0] - mc[0]) * 180 / PI, az = side > 90 ? side - 180 : side < -90 ? side + 180 : side;
+    orbit(s, [[{ t: 0 }, { at: [0, 4.0, 2.2], h: 6.04 }, 0], [{ t: .95 }, cam(0, 0, 12.2), 1.8], [4, cam(0, 0, 13), 1], ['5+-.3', cam(.2, .2, 12), 1.1], ['6+-.3', cam(.1, .1, 9.2), 1], [8, cam(0, .1, 10), 1], [9, cam(0, 0, 13, 68), 1.1], [10, { ...cam(mc[0], mc[1], 7.6, 62), az }, 1.6], [11, cam(0, 0, 12.6, 62), 1]], .1);
     return t => { const k = him(t); const [m, l] = where(t), [m0, l0] = where(t - .08), [m1, l1] = where(t + .08);
       const face = (o, p, a, b, look, ph) => { const vx = b[0] - a[0], vz = b[1] - a[1], v = Math.hypot(vx, vz), sp = cl(v / .12); o.position.set(p[0], 0, p[1]); o.rotation.y = v > .015 ? Math.atan2(vx, vz) : Math.atan2(look[0] - p[0], look[1] - p[1]); o.legs.forEach((g_, i) => g_.rotation.x = sp * .7 * sin(t * 13 + (i % 3 ? PI : 0) + ph)); return sp; };
-      face(man, m, m0, m1, l, 0); face(lion, l, l0, l1, m, 1); const q = pop(t, .9); man.scale.setScalar(1.3 * q); lion.scale.setScalar(1.35 * pop(t, J.lion - .5)); man.visible = lion.visible = k < .5; lion.tail.rotation.y = .5 * sin(t * 3);
-      li2.visible = k > 0; if (k > 0) { place(s, t, li2, { x: lerp(1300, 805, k), y: 610, h: 200, unit: .5, up: .55, yaw: -.7, near: .57 }); li2.jaw.position.y = -.12 - .03 * (1 + sin(t * 5)); } };
+      face(man, m, m0, m1, l, 0); face(lion, l, l0, l1, m, 1); const q = pop(t, .9); man.scale.setScalar(1.3 * q); lion.scale.setScalar(1.15 * pop(t, J.lion - .5)); man.visible = lion.visible = k < .5; lion.tail.rotation.y = .5 * sin(t * 3);
+      li2.visible = k > 0; if (k > 0) { place(s, t, li2, { x: lerp(1300, 805, k), y: 610, h: 200, unit: .5, up: .55, yaw: -.4, near: .57 }); li2.jaw.position.y = -.12 - .03 * (1 + sin(t * 5)); } };
   },
   draw(k) {
     const { g, t, s, on, past, P, at } = k, J = s.J, p = s.prog(t), [m, l] = s.where(t), Mm = P(at3(m, 1.05)), Ll = P(at3(l, 1.0));
