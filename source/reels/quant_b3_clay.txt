@@ -143,7 +143,7 @@ n: If you go first, can you win?
 n: Pause the video, try it yourself, and follow for more problems.
 n: Work backwards. If you leave your friend with {one|1} and {two|2}, they're stuck. Whatever they do, you can take the rest.
 n: So {one|1} and {two|2} is a bad one to be left with. What's the next one?
-n: It's {three|3} and {five|5}. Whatever you do from there, you can never get to {one|1} and {two|2}. But your friend always can.
+n: It's {three|3} and {five|5}. Whatever you do from there, your friend can put you on {one|1} and {two|2}, or just win straight away.
 n: And there's a pattern. The gaps go up by {one|1} every time. {one|1} and {two|2}. {three|3} and {five|5}. {four|4} and {seven|7}. {six|6} and {ten|10}.
 n: And you always start with the smallest number that hasn't been used yet.
 n: So the next one starts with {eight|8}. And the gap's {five|5}. So it's {eight|8} and {thirteen|13}.

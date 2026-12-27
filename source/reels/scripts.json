@@ -54176,9 +54176,9 @@
 },
 {
 "who": "n",
-"text": "Then slide it away from that house, and keep shrinking. Now it bumps into a second one.",
+"text": "Then slide it towards that house, and keep shrinking. Now it bumps into a second one.",
 "files": [
-"rp_7c34ca745a18"
+"rp_d705c54f5be0"
 ]
 },
 {
@@ -57734,9 +57734,9 @@
 },
 {
 "who": "n",
-"text": "It's {three|3} and {five|5}. Whatever you do from there, you can never get to {one|1} and {two|2}. But your friend always can.",
+"text": "It's {three|3} and {five|5}. Whatever you do from there, your friend can put you on {one|1} and {two|2}, or just win straight away.",
 "files": [
-"liz_f91c47d8e88d"
+"liz_8de97ac4d507"
 ]
 },
 {

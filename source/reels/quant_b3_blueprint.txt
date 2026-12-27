@@ -24,7 +24,7 @@ n: What's the smallest circle that covers all {five|5}?
 n: Pause the video, put your answer in the comments, and follow for more problems.
 n: You might put it right in the middle of everything. But that's not quite the best spot.
 n: Start with a circle that's far too big, and shrink it. It stops when it bumps into a house.
-n: Then slide it away from that house, and keep shrinking. Now it bumps into a second one.
+n: Then slide it towards that house, and keep shrinking. Now it bumps into a second one.
 n: Keep going. Once there are {three|3} houses on the edge, all the way round it, it's stuck. If you move it any way at all, you lose one of them.
 n: So only the houses on the edge matter. The other {two|2} are inside, and they don't change anything.
 n: So here, it's the circle that goes through these {three|3}. The middle of it's the same distance from all of them.
