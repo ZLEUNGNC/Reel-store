@@ -134,7 +134,7 @@ F.QQ124 = lesson({
     { const a = span(k.at('2@3'), k.at('3') - .1); if (a > 0) { k.tag('rescuers', P([-2.15, 2.5, BANK]), 'g', { k: a, a, z: 52 }); k.tag('panickers', P([2.15, 2.5, BANK]), 'r', { k: cl((t - k.at('2@panicking')) / .3), a, z: 52 }); } }
     { const a = span(k.at('3@2'), k.at('3@row')); if (a > 0) k.tag('2 seats', P([-2.4, .3, Z.boatAt(t)]), 'b', { k: a, a, z: 52 }); }
     { const a = span(k.at('4@rescuers') + .45, k.at('5') - .2); if (a > 0) { k.tag('2 panickers', P([1.6, 2.6, -BANK]), 'r', { k: a, a, z: 52 }); k.tag('1 rescuer', P([-2.3, 2.6, -BANK]), 'g', { k: a, a, z: 52 }); } }
-    { const a = span(k.at('7@gets'), k.at('8') - .5); if (a > 0) k.tag('+1 across', P([2.6, 1.9, -BANK]), 'n', { k: a, a, z: 56 }); }
+    { const a = span(k.at('7@gets'), k.at('8') - .5); if (a > 0) k.tag('+1 across', P([2.6, .5, -BANK + 1]), 'n', { k: a, a, z: 56 }); }
     // the count
     const n = Z.count(t); if (n) { const a = 1 - cl((t - k.at('11') + .1) / .3), p = P([-2.55, 0, 0]); g.save(); g.globalAlpha *= a; k.tag(`crossing ${n}`, p, n === 6 && t < k.at('10') ? 'r' : 'w', { z: 54 }); g.restore(); }
     { const a = span(k.at('9@One') + .2, k.at('10') - .1); if (a > 0) k.tag('1 of each back', P([2.75, .1, 0]), 'r', { k: a, a, z: 48 }); }
