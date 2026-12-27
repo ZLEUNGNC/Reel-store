@@ -9,7 +9,7 @@ ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly 
 - **The plan has all 12 on 31 Dec**, traded for reels with the same ending. 40 quant and 10 normal a day still holds, no firm twice in a row.
 - **Ram pump:** 904 is scheduled today at 17:30 (B05 gym came out). 902 on the 28th 17:30, 905 on the 29th 17:30, 901 on the 30th 11:15, 903 on the 31st 12:30. All five are on Coconut.
 - Amazon quant reels are all on the 31st.
-- 28 to 31 Dec is still NOT scheduled. ZL has been asked and hasn't said.
+- 28 Dec is scheduled (50 posts, 8:45 to 21:00). 29 to 31 Dec is NOT: ZL said "Schedule tmrs", so ask before each day.
 - What makes a reel hard to follow, for next time: a step the voice skips ("so it's 132"), a rule stated without why, more than one thing moving or lit at once, a label on top of the thing it's about, and a figure that jumps to a place it didn't walk to.
 
 **27 Dec 9:10am:**
