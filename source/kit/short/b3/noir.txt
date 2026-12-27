@@ -8,7 +8,7 @@ Say 6 of them happen to be inside out. Then there have to be 14 left on the rack
 And in your pile, 6 are inside out. So the other 14 are the right way round.
 So now turn every coat in your pile the other way. The 6 turn right. And the 14 turn inside out.
 So that's 14 in your pile, and 14 on the rack.
-And it doesn't matter how many you picked up. The rack's always missing exactly what you've got, so turning them over always matches.
+And it doesn't matter how many inside out ones you picked up. The rack's always missing exactly what you've got, so turning them over always matches.
 So the answer is, take any 20, and turn them all inside out.
 c: Mine's the one with the keys in it.
 ## 343 A P7 | The vault with too many locks | s=cock

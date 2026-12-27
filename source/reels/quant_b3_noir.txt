@@ -11,7 +11,7 @@ n: Say {six|6} of them happen to be inside out. Then there have to be {fourteen|
 n: And in your pile, {six|6} are inside out. So the other {fourteen|14} are the right way round.
 n: So now turn every coat in your pile the other way. The {six|6} turn right. And the {fourteen|14} turn inside out.
 n: So that's {fourteen|14} in your pile, and {fourteen|14} on the rack.
-n: And it doesn't matter how many you picked up. The rack's always missing exactly what you've got, so turning them over always matches.
+n: And it doesn't matter how many inside out ones you picked up. The rack's always missing exactly what you've got, so turning them over always matches.
 n: So the answer is, take any {twenty|20}, and turn them all inside out.
 c: Mine's the one with the keys in it.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
