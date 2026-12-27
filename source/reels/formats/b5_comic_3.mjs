@@ -49,12 +49,12 @@ F.QQ375 = lesson({
     const MV = [[J.go, ROOF, HANG, .35], [J.go + .35, HANG, [.45, 3, .45], 1.0], [J.go + 1.35, [.45, 3, .45], LEDGE, .3], [J.back, LEDGE, ROOF, .5], [J.climb, ROOF, HANG, .4], [J.climb + .4, HANG, [.45, 3, .45], 1.5], [J.climb + 1.9, [.45, 3, .45], LEDGE, .35], [J.down, LEDGE, [2.0, 2.3, .45], .4], [J.down + .4, [2.0, 2.3, .45], BOT, 1.3]];
     const man = s.man = t => { let p = ROOF; for (const [t0, a, b, d] of MV) if (t >= t0) p = jump(a, b, (t - t0) / d, abs(a[0] - b[0]) > .7 ? .35 : 0); return p; };
     intro(s, sign_('HUDSON RIVER TRADING', 'Not enough rope #375'), 0, 3.6, 2.4);
-    orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.4], h: 5.84, el: 4 }, 0], [{ t: .95 }, cam(-.45, 3.75, 128, 3), 1.8], ['4+-.45', cam(-.3, 3.75, 112, 3), 1], [{ t: s.u[5].s - .82 }, cam(1.15, 4.85, 160, 2), .9], [{ t: J.tie2 - .2 }, cam(-.2, 3.45, 90, 2), 1], [{ t: gst - .1 }, cam(-2.15, 6.75, 250, 3), .9]], .15);
+    orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.4], h: 5.84, el: 4 }, 0], [{ t: .95 }, cam(-.45, 3.75, 128, 3), 1.8], ['4+-.45', cam(-.3, 3.75, 112, 3), 1], [{ t: s.u[5].s - .82 }, cam(1.35, 5.2, 135, 2), .9], [{ t: J.tie2 - .2 }, cam(-.2, 3.3, 88, 2), 1], [{ t: gst - .1 }, cam(-2.15, 6.75, 250, 3), .9]], .15);
     s.sfx.push({ n: 'slidedown', t: J.r150, g: .5 }, { n: 'pop', t: J.hk1, g: .5 }, { n: 'pop', t: J.hk2, g: .5 }, { n: 'slide', t: J.go, g: .5 }, { n: 'wrong', t: J.stuck, g: .35 }, { n: 'swoop', t: J.back, g: .4 }, { n: 'swish', t: J.cut, g: .8 }, { n: 'pop', t: J.loop, g: .5 }, { n: 'slide', t: J.thread, g: .5 }, { n: 'slide', t: J.climb, g: .5 }, { n: 'whoosh', t: J.pull, g: .6 }, { n: 'slide', t: J.down, g: .5 }, { n: 'ding', t: J.twice, g: .4 }, { n: 'ding', t: gst + .5, g: .7 }, { n: 'slide', t: gst + .6, g: .5 });
     return t => {
       const p = man(t); const c = s.P.c.root; c.position.set(...p); c.rotation.y = 0;
       const open = eio((t - gst - .5) / .7); doorL.position.x = -.255 - .42 * open; doorR.position.x = .255 + .42 * open; doorL.scale.x = doorR.scale.x = 1 - .75 * open; doorL.position.z = doorR.position.z = .43;
-      sOut.visible = t < gst + .5; sOk.visible = !sOut.visible; sOk.scale.setScalar(Math.max(.001, back(cl((t - gst - .5) / .35))));
+      sOut.visible = t < gst + .5 && !(t > s.u[5].s - .8 && t < gst - .1); sOk.visible = t >= gst + .5; sOk.scale.setScalar(Math.max(.001, back(cl((t - gst - .5) / .35))));
       const e = s.P.e.root; e.visible = t >= gst; e.position.set(-1.55, 6, .25);
       const chop = sin(PI * cl((t - J.cut) / .4)); knife.visible = t > J.knife && t < J.tie + .6; const kn = t < J.cut - .3 ? [-.35, 6.75, .5] : [.55, 4.5 - .35 * chop + .15, .6]; knife.position.set(...kn); knife.rotation.z = t < J.cut - .3 ? .5 : -.9 * chop; knife.scale.setScalar(Math.max(.001, back(cl((t - J.knife) / .35)) * 1.15));
     };
@@ -66,6 +66,7 @@ F.QQ375 = lesson({
     const lab = (str, x, y, c, q, z = 56, a = 1) => { const p = P(pt(x, y)); k.tag(str, [p[0], p[1]], c, { k: q, z, a: a * near }); };
     const ring = (x, y, q, a = 1) => { if (q <= 0) return; k.pts(N(25, i => P(pt(x + .34 * cos(TAU * i / 24), y + .34 * sin(TAU * i / 24)))), RD, 9, { a: q * a * near }); };
     const bar = (x, y0, y1, str, c, q, a = 1, side = 0) => { if (q <= 0) return; k.dim(pt(x, y0), pt(x, lerp(y0, y1, eo(q))), '', c, { w: 11, a: a * near }); lab(str, x + side, (y0 + y1) / 2, c, cl(q * 1.5 - .4), 56, a); };
+    if (t > 2.4 && t < at(6) - .8) { const p = P([-2.75, 7.45, .04]); k.tag('LIFT BROKEN', [p[0], p[1] - 4], 'r', { k: cl((t - 2.4) / .3), z: 46 }); }
     // ---- the facts, and they stay while you think
     const pre = 1 - cl((t - at(6) + .5) / .3);
     if (past('2@200') && pre > 0) bar(-3.85, 6, 0, '200 m', 'w', on('2@200', .6), pre, .05);
@@ -115,7 +116,7 @@ F.QQ414 = lesson({
     s.add(...[-6.3, 6.3].map(x => G(C(.1, .14, 6.2, '#c9ccd4', 0, 0, 0, 8), B(1.3, .8, .2, '#3a3f55', 0, 6.2, 0), ...N(6, i => S(.14, '#fff6c0!', -.4 + (i % 3) * .4, 6.42 + (i / 3 | 0) * .34, .14, 1))).at(x, 0, -4)));
     s.add(G(B(1.6, 1.0, .7, '#f4f1ec', 0, 0, 0), ...N(6, i => B(.3, .07, .9, i % 2 ? RD : WH, -.75 + i * .3, 2.0, .1).rx(.3)), ...[-1, 1].map(q => C(.04, .04, 2, '#8a8f9c', q * .75, 0, -.3, 8)), card('PIES', 1.1, .46, YL).at(0, .55, .37)).at(6.0, 0, -.6));
     // the steward's box, up where they can see the line
-    s.add(B(1.6, .18, 1.1, '#f3e3c3', -3.7, 2.82, -1.2), ...[-1, 1].map(q => C(.07, .07, 2.85, '#3a3f55', -3.7 + q * .65, 0, -1.2, 8)), B(9.6, .55, .8, '#c9ccd4', 0, 0, -.6));
+    s.add(B(1.6, .18, 1.1, '#f3e3c3', -3.7, 2.52, -1.2), ...[-1, 1].map(q => C(.07, .07, 2.55, '#3a3f55', -3.7 + q * .65, 0, -1.2, 8)), B(9.6, .55, .8, '#c9ccd4', 0, 0, -.6));
     s.P.s.root.scale.setScalar(1.2);
     const fans = TEAMS.map((tm, i) => { const f = fanFig(TC[tm], i); s.add(f); return f; });
     const slot = s.slot = i => (i - 4) * .95;
@@ -124,7 +125,7 @@ F.QQ414 = lesson({
     // what the steward holds, from each moment on: [time, team, number]
     s.mem = [[T0[0] + .25, 'B', 1], [w(7, 'add', -.05), 'B', 2], [w(7, 'take', -.05), 'B', 1], [w(8, 'zero', -.05), 'B', 0], [J.forget, null, 0], [T0[4] + .3, 'R', 1], [T0[5] + .2, 'R', 0], [T0[6] + .2, 'R', 1], [T0[7] + .2, 'R', 0], [T0[8] + .2, 'R', 1]];
     const q = guest(s, 'p', { x: 560, y: 600, h: 230, from: 'right', keep: 1 }), gst = s.u[s.u.length - 2].s - .45; J.q = gst;
-    const pie = G(C(.27, .2, .14, '#c98a3a', 0, 0, 0, 16), C(.29, .29, .05, '#e8b45a', 0, .13, 0, 16), ...N(12, i => S(.055, '#f3cf80', .27 * cos(TAU * i / 12), .19, .27 * sin(TAU * i / 12), 1)), ...[-1, 0, 1].map(q => B(.12, .02, .03, '#7a3f1c', q * .1, .185, 0).ry(.8)), C(.33, .3, .03, '#c9ccd4', 0, -.02, 0, 16)).at(0, .86, .5).rx(.25); s.P.p.root.add(pie);
+    const pie = G(C(.34, .24, .16, '#c9ccd4', 0, -.06, 0, 18), C(.31, .31, .06, '#c98a3a', 0, .09, 0, 18), S(.3, '#eaa63e', 0, .13, 0, 2).sc(1, .5, 1), T(.3, .035, '#f3c56a', 0, .16, 0, 18).rx(PI / 2), ...[-1, 0, 1].map(q => B(.035, .03, .16, '#7a2a1c', q * .09, .27, 0).ry(q * .4))).at(0, .84, .52).rx(.5); s.P.p.root.add(pie);
     intro(s, sign_('TWO SIGMA', 'One name, one number #414'), 0, 3.7, 2.4);
     orbit(s, [[{ t: 0 }, { at: [0, 3.7, 2.4], h: 5.84, el: 6 }, 0], [{ t: .95 }, cam(0, 2.55, 118, 8), 1.8], ['4+-.45', cam(0, 2.5, 116, 8), 1], [{ t: s.u[5].s - .82 }, cam(0, 2.45, 118, 8), .7]], .12);
     s.sfx.push({ n: 'whoosh', t: J.walk, g: .4 }, ...T0.map(t => ({ n: 'swoop', t, g: .4 })), ...s.mem.map(m => ({ n: 'pop', t: m[0], g: .45 })), { n: 'wrong', t: J.canc, g: .3 }, { n: 'ding', t: J.right, g: .5 });
@@ -134,7 +135,7 @@ F.QQ414 = lesson({
         const step = cur === i ? eio((t - T0[i]) / .3) : i < 8 && cur === i + 1 ? 1 - eio((t - T0[i + 1]) / .3) : 0;
         const red = TEAMS[i] === 'R' && t > J.half ? sin(PI * cl((t - J.half - i * .04) / .45)) * .35 : 0; const won = i === 8 && t > J.win ? eio((t - J.win) / .35) : 0;
         f.position.set(x, (i % 2 ? .55 : 0) + red + (u < 1 ? .09 * abs(sin(t * 10 + i)) : 0) + .1 * sin(PI * cl(step)), (i % 2 ? -.55 : .2) + .7 * step + .7 * won); f.scale.setScalar(1.3 + .12 * won); });
-      s.P.s.root.position.set(-3.7, 3.0, -1.1);
+      s.P.s.root.position.set(-3.7, 2.7, -1.1);
       if (t >= gst) q(t); else s.P.p.root.visible = false;
     };
   },
@@ -150,13 +151,13 @@ F.QQ414 = lesson({
       const pop = 1 + .25 * sin(PI * cl((t - mt) / .3)); const team = m && m[1];
       g.save(); g.translate(-W / 4, .24 * u); if (team) { g.scale(pop, pop); g.fillStyle = K_; g.fillRect(-.93 * u, -.46 * u, 1.86 * u, .92 * u); g.fillStyle = TC[team]; g.fillRect(-.86 * u, -.39 * u, 1.72 * u, .78 * u); g.fillStyle = team === 'Y' ? K_ : WH; g.font = `${.56 * u}px Bang`; g.fillText(TN[team], 0, .04 * u); } else { g.fillStyle = '#9a9aac'; g.font = `${.9 * u}px Bang`; g.fillText('?', 0, 0); } g.restore();
       g.save(); g.translate(W / 4, .24 * u); g.scale(pop, pop); g.fillStyle = m ? (m[2] ? K_ : RD) : '#9a9aac'; g.font = `${1.05 * u}px Bang`; g.fillText(m ? String(m[2]) : '?', 0, 0); g.restore(); g.restore(); }
-    if (past('2@you') && !past('3@remember')) { const p = P([-3.7, 5.35, -1.1]); k.tag('YOU', [p[0], p[1]], 'w', { k: on('2@you', .3), z: 60, a: near }); }
+    if (past('2@you') && !past('3@remember')) { const p = P([-3.7, 5.05, -1.1]); k.tag('YOU', [p[0], p[1]], 'w', { k: on('2@you', .3), z: 60, a: near }); }
     if (past('2@half') && !past(3)) { const p = P([.6, 3.2, 0]); bam(g, '5 OF 9 ARE RED', p[0], p[1], 84, YL, { k: back(on('2@half', .35)) * near }); }
     if (past(4) && !past(6)) { const p = P([.6, 2.9, 0]); bam(g, 'WHICH TEAM?', p[0], p[1], 92, YL, { k: back(on(4, .35)) * near }); }
     // the one being counted
     J.T.forEach((t0, i) => { const t1 = i < 8 ? J.T[i + 1] : J.enough; if (t < t0 || t >= t1 || (t > J.canc - .6 && t < J.rest) || t > J.enough) return; const p = F_(i, i % 2 ? 3.05 : 2.6, i % 2 ? .15 : .9); k.arrow(p[0], p[1] - 66, p[0], p[1] + 8, RD, 14, { k: cl((t - t0) / .25), a: near, h: 34 }); });
     // cancelled in pairs: a bracket under the two, then a cross through each
-    const pair = (a, b, t0, row) => { const q = cl((t - t0) / .35); if (q <= 0) return; const p = F_(a, -.08, .2), r = F_(b, -.08, .2), y = p[1] + 24 + row * 28; k.pts([[p[0], p[1] + 6], [p[0], y], [lerp(p[0], r[0], q), y], ...(q >= 1 ? [[r[0], r[1] + 6]] : [])], RD, 9, { a: near }); [a, b].forEach(i => { const c_ = F_(i, i % 2 ? 1.45 : .9, i % 2 ? -.25 : .5); k.cross(c_[0], c_[1], 36, WH, q * near, 16); }); };
+    const pair = (a, b, t0, row) => { const q = cl((t - t0) / .35); if (q <= 0) return; const p = F_(a, .3, .2), r = F_(b, .3, .2), y = p[1] + 12 + row * 22; k.pts([[p[0], p[1] + 6], [p[0], y], [lerp(p[0], r[0], q), y], ...(q >= 1 ? [[r[0], r[1] + 6]] : [])], RD, 9, { a: near }); [a, b].forEach(i => { const c_ = F_(i, i % 2 ? 1.45 : .9, i % 2 ? -.25 : .5); k.cross(c_[0], c_[1], 36, WH, q * near, 16); }); };
     pair(0, 2, J.canc, 0); pair(1, 3, J.canc + .35, 1); pair(4, 5, J.T[5] + .25, 0); pair(6, 7, J.T[7] + .25, 0);
     if (past('10@enough') && t < J.win) { const p = P([.6, 2.9, 0]); bam(g, '5 REDS v 4 OTHERS', p[0], p[1], 80, YL, { k: back(on('10@enough', .35)) * near }); }
     if (t > J.win) { const p = F_(8, 1.1, .9); k.pts(N(33, j => { const A = TAU * j / 32; return [p[0] + 92 * cos(A), p[1] + 150 * sin(A)]; }), GN, 14, { a: cl((t - J.win) / .3) * near }); if (t > J.right) { const q = P([.6, 2.9, 0]); k.tick(q[0] - 190, q[1], 40, GN, on('11@right', .3), 18); bam(g, 'REDS!', q[0] + 20, q[1], 120, YL, { k: back(on('11@right', .3)) * near }); } }
@@ -204,10 +205,10 @@ F.QQ473 = lesson({
     const off = w(12, 'take', -.1), his = hatM(HAT.R); s.P.q.root.add(his); J.off = off;
     intro(s, sign_('CITADEL SECURITIES', 'Red hats and blue hats #473'), 0, 3.6, 2.6);
     const t9 = s.u[8].s - .2;
-    orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.6], h: 5.84, el: 8 }, 0], [{ t: .95 }, cam(0, 2.55, 128, 10), 1.8], ['4+-.45', cam(0, 2.55, 124, 10), 1], [{ t: s.u[5].s - .82 }, cam(0, .65, 220, 9), .9], [{ t: J.next - .25 }, cam(0, 2.4, 102, 9), .8], [{ t: s.u[10].s - .1 }, cam(0, 1.15, 104, 8), .7]], .12);
+    orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.6], h: 5.84, el: 8 }, 0], [{ t: .95 }, cam(0, 2.55, 128, 10), 1.8], ['4+-.45', cam(0, 2.55, 124, 10), 1], [{ t: s.u[5].s - .4 }, cam(0, .65, 220, 9), .9], [{ t: J.next - .25 }, cam(0, 2.4, 102, 9), .8], [{ t: s.u[10].s - .1 }, cam(0, 1.15, 104, 8), .7]], .12);
     s.sfx.push({ n: 'whoosh', t: J.in, g: .3 }, { n: 'swoop', t: J.goal, g: .4 }, ...JT.slice(0, 6).map(t => ({ n: 'pop', t, g: .5 })), ...[6, 9, 12, 15, 18].map(i => ({ n: 'pop', t: JT[i], g: .4 })), { n: 'swoop', t: J.turn, g: .5 }, { n: 'slide', t: J.step, g: .5 }, { n: 'ding', t: J.right, g: .4 }, { n: 'swoop', t: J.end, g: .5 }, { n: 'pop', t: off + .3, g: .7 });
     return t => {
-      const demo = t > s.u[5].s - .75 && t < J.next + .4, solo = t > J.same && t < J.next + .1, gone = t > s.u[10].s - .4;
+      const demo = t > J.join + .25 && t < J.next + .4, solo = t > J.same && t < J.next + .1, gone = t > s.u[10].s - .4;
       benches.forEach(b => b.visible = !demo && !gone);
       PP.forEach((o, i) => { let p = where(i, t); const inLine = i === 5 ? t >= J.turn : t >= JT[i]; let vis = inLine || (!demo && !gone); if (t < J.join - .3) vis = true;
         if (solo && COL[i] === 'B' && i !== 5) vis = false;
@@ -229,7 +230,7 @@ F.QQ473 = lesson({
     if (t > J.goal + .5 && t < J.unline) { const q = cl((t - J.goal - .5) / .3), a = P([-2.4, -.35, .45]), b = P([2.4, -.35, .45]); k.tag('all reds', [a[0], a[1] + 20], 'r', { k: q, z: 62 }); k.tag('all blues', [b[0], b[1] + 20], 'b', { k: q, z: 62 }); }
     if (past(4) && !past(6) && t > J.unline + .3) { const p = P([0, 1.0, .45]); bam(g, 'HOW?', p[0], p[1], 190, YL, { k: back(cl((t - J.unline - .3) / .3)) * near }); }
     // your turn
-    if (t > J.turn + .3 && t < J.step) { const p = head(5, -1.55); k.tag('YOU', [p[0], p[1] + 24], 'w', { k: cl((t - J.turn - .3) / .3), z: 60 }); }
+    if (t > J.turn + .3 && t < J.stop) { const p = head(5, -1.55); k.tag('YOU', [p[0], p[1] + 24], 'w', { k: cl((t - J.turn - .3) / .3), z: 60 }); }
     if (t > J.see && t < J.stop) { const e = head(5, -.2); ORDERS[5].forEach((i, j) => { const p = head(i, -.02); k.seg(e[0], e[1], lerp(e[0], p[0], cl((t - J.see - j * .08) / .25)), lerp(e[1], p[1], cl((t - J.see - j * .08) / .25)), YL, 9, { dash: [20, 16] }); }); }
     const group = (c, str, y, q, n = 6) => { if (q <= 0) return; const L = ORDERS[n].filter(i => COL[i] === c); const xs = L.map(i => s.xNow(i, t)); const a = P([Math.min(...xs) - .36, y, .45]), b = P([Math.max(...xs) + .36, y, .45]); k.pts([[a[0], a[1] - 18], [a[0], a[1]], [b[0], b[1]], [b[0], b[1] - 18]], HAT[c], 14, { a: q }); k.tag(str, [Math.max(250, Math.min(830, (a[0] + b[0]) / 2)), a[1] + 50], c === 'R' ? 'r' : 'b', { k: q, z: 58 }); };
     const gap = () => (s.xNow(ORDERS[5].filter(i => COL[i] === 'R').pop(), t) + s.xNow(ORDERS[5].find(i => COL[i] === 'B'), t)) / 2;
