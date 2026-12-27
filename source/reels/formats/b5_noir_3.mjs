@@ -136,7 +136,7 @@ const CASES = [[4, 6], [2, 59], [1, 29], [1, 58], [4, 41], [4, 10], [1, 7]];
 const FW = 1.16, FH = 1.0, SX = i => -1.95 + i * 1.3, slot = d => [SX(d - 1), 2.75], HOMEF = i => i < 4 ? [SX(i), 1.36] : [SX(i - 4), .25];
 const file = (pay, days, gold) => { const bg = gold ? GO : '#e4e2da'; return G(B(FW, FH, .05, gold ? '#8f6512' : '#8a8a8a', 0, -FH / 2, -.03), B(.46, .14, .05, gold ? '#8f6512' : '#8a8a8a', -.3, FH / 2 - .02, -.03), face(FW - .06, FH - .06, bg, [['£' + pay, .36, .46], [days + (days > 1 ? ' days' : ' day'), .78, .25, '#0a0a0a', 'Type']], 320).at(0, 0, .024)); };
 F.QQ304 = lesson({
-  skin: SK.noir, n: 14, ask: 4, feats: ['Logic games', 'Quant puzzles', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'spy*.6', cy: [830, 900, 690], y0: 992, rowZ: 45, rowH: 63,
+  skin: SK.noir, n: 14, ask: 4, feats: ['Logic games', 'Quant puzzles', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'spy*.6', cy: [830, 942, 690], y0: 992, rowZ: 45, rowH: 63,
   facts: [['2@7', '', '7 cases'], ['2@day', 'each:', '1 day'], ['3@nothing', 'late:', '£0', 'g']],
   cast: { b: ['s2 h:quiff/black t:shirt/white l:char f:black mo:black nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }] }, acts: { 13: 'b:smug+point', 14: 'b:grin+rest' },
   work: [['6@4', '4 days, so only 4 cases'], ['7@most', 'best pay first, ', '8@late', 'as late as it can'], ['9@£58', '£58 on day 1, ', '9@£41', '£41 on day 4'], ['10@throw', '£29: no room. ', '11@£10', '£10 on day 3']], answer: ['12@£168', 'she can make £168'],
