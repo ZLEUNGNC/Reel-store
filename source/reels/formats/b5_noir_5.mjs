@@ -146,12 +146,12 @@ F.QQ383 = lesson({
     // the example with two cuts
     if (t > M.first && t < M.same) {
       const tried = t > M.flipA + .4;
-      [[2, 370, '1st cut', M.first, M.right], [1, 710, '2nd cut', M.second, M.wrong2]].forEach(([b, x, name, t0, tj], j) => {
-        if (t < t0) return; icon(b, x, 405, 52, M.hi === b && t < M.notIn); k.tag(name, [x, 318], 'w', { z: 44 });
-        if (j === 1 && !tried) k.cross(x, 505, 34, 'w', cl((t - tj) / .3), 15); else k.tick(x, 505, 36, 'g', cl((t - (j ? M.flipA + .4 : tj)) / .3), 15);
+      [[2, 300, '1st cut', M.first, M.right], [1, 670, '2nd cut', M.second, M.wrong2]].forEach(([b, x, name, t0, tj], j) => {
+        if (t < t0) return; icon(b, x, 392, 50, M.hi === b && t < M.notIn); k.tag(name, [x, 308], 'w', { z: 44 });
+        if (j === 1 && !tried) k.cross(x + 112, 392, 34, 'w', cl((t - tj) / .3), 15); else k.tick(x + 112, 392, 36, 'g', cl((t - (j ? M.flipA + .4 : tj)) / .3), 15);
       });
-      if (t > M.notIn && t < M.flipA + .5) k.tag(t > M.isIn ? 'flip a coin here' : 'not in the 1st half', P([CX(t > M.isIn ? 18 : 1) + .3, .5, CZ(34)]), 'g', { z: 52 });
-      if (t > M.only) k.tag('only the 2nd count changes', [540, 590], 'g', { k: on('10@Only', .25), z: 46 });
+      if (t > M.notIn && t < M.flipA + .5) k.tag(t > M.isIn ? 'flip a coin here' : 'not in the 1st half', P([t > M.isIn ? CX(5) + .3 : CX(1) + .3, .5, CZ(34)]), 'g', { z: 52 });
+      if (t > M.only) k.tag('only the 2nd count changes', [540, 500], 'g', { k: on('10@Only', .25), z: 46 });
     }
     // all six, one square
     if (t > M.same && t < M.cnt6) {

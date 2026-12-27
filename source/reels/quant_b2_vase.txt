@@ -143,7 +143,7 @@ n: Pause the video, try it yourself, and follow for more problems.
 n: For years, people thought that it could. If you run round the edge, the lion stays on the inside, and cuts you off.
 n: So don't go to the edge. Look at the lion, and run off sideways, at a right angle to it. Pick the side that's nearer the middle.
 n: Say you run {four|4} metres. The lion has to go those {four|4} metres as well, and close the gap that was already there. So it can't catch you on that run.
-n: Then stop. Look at the lion again, and do the same thing.
+n: Then stop. Work out where the lion is now, and do the same thing.
 n: But every run takes you a tiny bit closer to the wall. So make each one shorter than the last. Half as long, then a third, then a quarter.
 n: A half, plus a third, plus a quarter never stops growing. So you can keep running forever. But the bit that takes you to the wall shrinks so fast that you never get there.
 n: So it gets closer, and closer, and closer. But it never gets there.

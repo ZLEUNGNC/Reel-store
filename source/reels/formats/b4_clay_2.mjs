@@ -172,8 +172,8 @@ let R332; const spaces332 = () => { if (R332) return R332; const out = []; let p
   const spaceOf = (k, e) => { for (let r = .12; r < .5; r += .04) { const p = [e.p[0] + e.d[0] * r, e.p[1] + e.d[1] * r], u = gid(p); const c = out[k].find(c => c.cells.includes(u)); if (c) return c.n; } return 1; };
   HOME.pair = spaceOf(2, GAME.ends[HOME.two[0]]);
   const used = new Set(GAME.moves.flatMap(m => [m.i, m.j])), loose = GAME.ends.map((e, i) => i).filter(i => !used.has(i));
-  // the end shown shut in: one in a small closed space near the middle
-  const c = loose.map(i => ({ i, n: spaceOf(8, GAME.ends[i]) })).filter(q => q.n > 1).sort((a, b) => Math.hypot(...GAME.ends[a.i].p) - Math.hypot(...GAME.ends[b.i].p))[0]; HOME.end = c.i; HOME.alone = c.n;
+  // the end shown shut in: the one in the biggest closed space, so the space can be seen
+  const c = loose.map(i => ({ i, n: spaceOf(8, GAME.ends[i]) })).filter(q => q.n > 1).sort((a, b) => out[8].find(c => c.n === b.n).cells.length - out[8].find(c => c.n === a.n).cells.length)[0]; HOME.end = c.i; HOME.alone = c.n;
   if (process.env.STYLE_DEBUG) console.log('332 spaces per move', out.map(o => o.length).join(), 'ends', loose.map(i => spaceOf(8, GAME.ends[i])).join(), 'pair', HOME.two.map(i => spaceOf(2, GAME.ends[i])).join());
   return R332 = out; };
 F.QQ332 = lesson({
@@ -245,7 +245,7 @@ F.QQ332 = lesson({
     else if (t < s.u[3].s) { if (t > T.nocross && t < T.bar - .1) { const a = P(W3([0, -.6], .3)), b = P(W3([0, 2.1], .3)), q = cl((t - T.nocross) / .25); k.seg(a[0], a[1], lerp(a[0], b[0], q), lerp(a[1], b[1], q), 'r', 14, { dash: [30, 24] }); const x = P(W3([0, GAME.moves[0].M[1] + .0], .3)); const hit = GAME.moves[0].P.reduce((m, p) => abs(p[0]) < abs(m[0]) ? p : m, GAME.moves[0].P[0]); const h = P(W3(hit, .3)); k.cross(h[0], h[1], 50, 'r', cl((t - T.nocross - .2) / .25), 18); head('no crossing', 'r'); } else if (t > T.neu) head('2 new ends', 'n'); else if (t > T.bar) head('add a little bar', 'b'); else if (t > T.join) head('join 2 loose ends', 'g'); }
     else if (t < s.u[4].s) { if (t > T.lose) head("can't move? you lose", 'r'); }
     else if (t < s.u[5].s) { if (t > T.first) { const a = P([-2.15, 1.3, 1.85]); k.tag('go 1st?', [a[0] + 60, a[1] - 40], 'r', { z: 56 }); } if (t > T.second) { const b = P([2.15, 1.3, 1.85]); k.tag('go 2nd?', [b[0] - 60, b[1] - 40], 'n', { z: 56 }); } }
-    else if (t < T.clear) { if (t < s.u[6].s - .1) return; nums();
+    else if (t < T.clear) { if (t < s.u[6].s - .1) return; if (t >= T.eight - .05) nums();
       if (t < s.u[7].s) head(`loose ends: ${loose}`, 'g');
       else if (t < T.stops - .1) { if (t > T.pair) { if (t < T.still + .1) HOME.two.forEach(i => ring(endP(i), 'w')); head(t > T.still ? 'same space: join them' : '2 ends in the same space', 'g'); } }
       else if (t < T.shut) head('keep joining...', 'g');

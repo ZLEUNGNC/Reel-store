@@ -211,7 +211,7 @@ F.QQ128 = lesson({
       [w(6, '6') - .5, 0], [w(6, '6') + .35, 6, lin], [w(6, 'drains') - .15, 6], [w(6, 'drains') + .3, 0], [s.u[6].s + .1, 0], [w(7, 'zero'), 12, lin], [w(8) - .02, 12], [w(8) + .5, 0],
       [w(9, 'left') - .2, 0], [w(9, 'left') + .5, 3], [w(9, 'smaller') - .1, 3], [w(9, 'end') + .2, 8], [w(9, 'half') - .3, 8], [w(9, 'half') + .3, 6], [w(10, 'half#3'), 6], [w(10, '8.5') + .2, half]]);
     const k0 = front(s, firm('WINTON', 'Draining the bath #128'), [-.4, 1.6, .5], 0, 5, 8);
-    orbit(s, [k0, [{ t: 1.05 }, { at: [-.35, 1.75, 0], az: 0, el: 6, h: 14.8, fov: 16 }, 1.6], ['7+-.2', { at: [BM, 3.3, 0], az: 0, el: 4, h: 21.8, fov: 16 }, 1.0], ['12+-.5', { at: [BM + .1, 2.55, .3], az: 8, el: 9, h: 10.2, fov: 24 }, 1.0]], .1);
+    orbit(s, [k0, [{ t: 1.05 }, { at: [-.35, 1.75, 0], az: 0, el: 6, h: 14.8, fov: 16 }, 1.6], ['7+-.2', { at: [BM, 3.8, 0], az: 0, el: 4, h: 21.8, fov: 16 }, 1.0], ['12+-.5', { at: [BM + .1, 2.55, .3], az: 8, el: 9, h: 10.2, fov: 24 }, 1.0]], .1);
     s.labA = t => 1 - cl((t - w(12) + .5) / .3);
     s.sfx.push({ n: 'pop', t: w(2, 'pull'), g: .6 }, { n: 'splash', t: w(2, 'pull') + .2, g: .35 }, { n: 'wrong', t: w(6, '6') + .5, g: .35 }, { n: 'slideup', t: w(7, 'draw'), g: .4 }, { n: 'pop', t: w(10, 'quarter'), g: .4 }, { n: 'tick', t: w(10, '8.5'), g: .5 });
     s.X = { half };
@@ -227,7 +227,7 @@ F.QQ128 = lesson({
     const { t, s, on, past, P, at, g } = k, X = s.X, tau = s.tau(t), d = BH * Math.pow(1 - tau / 12, 2), Y = y => P([BM, .06 + y, .55])[1], xl = P([BX0 + .1, 0, .55])[0], xr = P([BX1 - .1, 0, .55])[0], cx = (xl + xr) / 2;
     const dash = (y, c, a = 1, x0 = xl, x1 = xr) => k.seg(x0, y, x1, y, c, 6, { dash: [18, 14], a, casing: null });
     // ---- the clock: minutes gone
-    if (past('2@12') && !past(7)) {
+    if (past('2@12') && !past(7) && !(t >= s.M.q && t < s.u[5].s)) {
       const ck = on('2@12', .35), x = 292, y = 382, r = 84, ang = m => -PI / 2 + m / 12 * TAU; g.save(); g.globalAlpha *= ck; g.fillStyle = '#0a2f68'; g.strokeStyle = '#ffffff'; g.lineWidth = 7; g.beginPath(); g.arc(x, y, r, 0, TAU); g.fill(); g.stroke();
       const sector = (a, b, c) => { if (b <= a) return; g.fillStyle = c; g.beginPath(); g.moveTo(x, y); g.arc(x, y, r - 9, ang(a), ang(b)); g.closePath(); g.fill(); };
       sector(0, tau, 'rgba(143,227,255,.75)');
@@ -243,9 +243,9 @@ F.QQ128 = lesson({
     if (past('6@drains') && !past(7)) { const y = Y(d); k.arrow(cx, y + 14, cx, y + 190, 'g', 22, { k: on('6@fastest', .35), h: 52 }); k.tag('fastest', [cx, y - 52], 'g', { k: on('6@fastest', .3), z: 66 }); }
     // ---- the graph: speed up the side, 12 minutes along. The space under the line is the water
     if (past(7) && !past(12)) {
-      const x0 = 190, x1 = 930, y0 = 540, H = 236, gx = m => x0 + m / 12 * (x1 - x0), gy = m => y0 - H * (1 - m / 12), a = on(7, .3), half = X.half;
+      const x0 = 190, x1 = 930, y0 = 560, H = 215, gx = m => x0 + m / 12 * (x1 - x0), gy = m => y0 - H * (1 - m / 12), a = on(7, .3), half = X.half;
       const fill = (pts, c, al = 1) => k.pts(pts, c, 0, { a: al, close: 1, fill: c, casing: null });
-      box2(k, (x0 + x1) / 2, (y0 + 298) / 2 + 16, x1 - x0 + 110, y0 - 298 + 112, 'rgba(8,38,92,.92)', '#6fa8e8', a, 3);
+      box2(k, (x0 + x1) / 2, (y0 + 390) / 2, x1 - x0 + 110, y0 - 390 + 180, 'rgba(8,38,92,.92)', '#6fa8e8', a, 3);
       k.arrow(x0, y0, x0, y0 - H - 30, 'w', 6, { a, h: 24 }); k.arrow(x0, y0, x1 + 40, y0, 'w', 6, { a, h: 24 });
       txt(k, 'speed', x0 + 90, y0 - H - 14, 46, 'w', a);
       // under the line

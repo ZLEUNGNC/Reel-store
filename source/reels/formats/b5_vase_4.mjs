@@ -46,7 +46,7 @@ F.QQ437 = lesson({
     const bite = G(C(.15, .15, .05, CM, 0, 0, -.025, 26).rx(PI / 2), T(.14, .016, BK, 0, 0, .03, 26)); bite.children[0].position.set(0, 0, -.025); bite.position.set(.04, 1.14, .5); s.P.m.root.add(bite);
     const him = guest(s, 'm', { x: 540, y: 570, h: 215 });
     const k0 = sign_(s, 'GOLDMAN SACHS', 'Twelve coins #437', 6.4, 1.2, .11), cam = (y, h) => ({ at: [0, y, 0], el: 6, h });
-    orbit(s, [[{ t: 0 }, { at: [0, 6.4, 1.2], h: 6.04 }, 0], [{ t: .95 }, cam(1.15, 10.5), 1.8], [4, cam(1.2, 10.8), 1]], .1);
+    orbit(s, [[{ t: 0 }, { at: [0, 6.4, 1.2], h: 6.04 }, 0], [{ t: .95 }, cam(1.15, 10.5), 1.8], [4, cam(1.2, 10.8), 1], ['5+-.3', cam(1.45, 11.6), 1]], .1);
     return t => { him(t); const v = s.tilt(t), a = v * .2; beam.rotation.z = a;
       pans.forEach((p, n) => { const side = n ? 1 : -1, c = panAt(side, v), top = [side * 1.75 * cos(a), 2.62 + side * 1.75 * sin(a), -.2]; p.tray.position.set(c[0], c[1], .02); p.rods.forEach((r, j) => setRod(r, top, [c[0] + (j ? .9 : -.9), c[1] - .04, -.05])); });
       coins.forEach((o, i) => { const p = s.coin(i, t); let y = p[1]; if (i === 3) y -= .14 * sin(PI * cl((t - J.hv) / .7)); if (i === 8) y += .3 * sin(PI * cl((t - J.lt) / .7)); o.position.set(p[0], y, p[2]); o.scale.setScalar(t < 3 ? 1 : 1); }); };
@@ -63,16 +63,16 @@ F.QQ437 = lesson({
     if (past('3@scales') && !past(4)) k.tag('a pair of scales', P([0, 3.15, 0]), 'w', { k: on('3@scales', .3), z: 46 });
     if (past(4) && !past(6)) k.tag('how many weighings?', P([0, 3.2, 0]), 'r', { k: on('4@weighings', .3), z: 46 });
     // every coin, two ways to be wrong
-    if (t > J.h6 && t < J.ways) for (let i = 0; i < 12; i++) { const q = at_(i), r = q[3] * .13; k.disc('H', q[0] - q[3] * .27, q[1] + q[3] * .2, r, BK, { k: cl((t - J.h6 - i * .03) / .2), tc: CR }); k.disc('L', q[0] + q[3] * .27, q[1] + q[3] * .2, r, CR, { k: cl((t - J.l6 - i * .03) / .2), tc: BK }); }
+    if (t > J.h6 && t < J.ways) for (let i = 0; i < 12; i++) { const q = at_(i), r = q[3] * .13; k.disc('H', q[0] - q[3] * .27, q[1] + q[3] * .1, r, BK, { k: cl((t - J.h6 - i * .03) / .2), tc: CR }); k.disc('L', q[0] + q[3] * .27, q[1] + q[3] * .1, r, CR, { k: cl((t - J.l6 - i * .03) / .2), tc: BK }); }
     if (t > J.n24 && t < J.ways) k.tag('24 possible answers', P([0, 1.7, .2]), 'r', { k: cl((t - J.n24) / .3), z: 70 });
     // three ways each time
-    const v = s.tilt(t), WY = P([0, 3.22, 0]);
+    const v = s.tilt(t), WY = P([0, 3.04, 0]);
     if (t > s.wt(7, 'Left') - .05 && t < s.wt(7, '2') - .1) { const str = t < s.wt(7, 'right') ? 'left' : t < s.wt(7, 'level') ? 'right' : 'level'; k.tag(str, WY, 'r', { z: 60 }); }
     const dots = (n, cols, y, q) => { for (let i = 0; i < n; i++) { const c = P([((i % cols) - (cols - 1) / 2) * .26, y - Math.floor(i / cols) * .26, .2]); disc2(g, c[0], c[1], c[3] * .085 * cl(q * (n + 6) - i * .7), BK, CR, 4); } };
-    if (t > J.n9 - .4 && t < J.g1) { const q = cl((t - J.n9 + .4) / .8); dots(9, 9, 2.12, q); k.tag('2 weighings: 9 results', P([0, 1.72, .2]), 'w', { k: cl((t - J.n9) / .3), z: 50 }); if (t > J.n9 + .5) k.tag('not enough for 24', P([0, 1.34, .2]), 'r', { k: cl((t - J.n9 - .5) / .3), z: 46 }); }
-    if (t > J.n27 - .5 && t < J.g1) { dots(27, 9, .95, cl((t - J.n27 + .5) / .8)); if (t > J.n27) k.tag('3 weighings: 27', P([0, 0.12, .7]), 'r', { k: cl((t - J.n27) / .3), z: 56 }); }
+    if (t > J.n9 - .4 && t < J.g1) { const q = cl((t - J.n9 + .4) / .8); dots(9, 9, 2.42, q); k.tag('2 weighings: 9 results', P([0, 2.02, .2]), 'w', { k: cl((t - J.n9) / .3), z: 50 }); if (t > J.n9 + .5) k.tag('not enough for 24', P([0, 1.66, .2]), 'r', { k: cl((t - J.n9 - .5) / .3), z: 46 }); }
+    if (t > J.n27 - .5 && t < J.g1) { dots(27, 9, 1.34, cl((t - J.n27 + .5) / .8)); if (t > J.n27) k.tag('3 weighings: 27', P([0, .66, .2]), 'r', { k: cl((t - J.n27) / .3), z: 56 }); }
     // weighing 1
-    const HD = P([0, 3.22, 0]);
+    const HD = P([0, 3.04, 0]);
     if (t > J.g1 && t < J.tips - .1) k.tag(past('8@level') ? 'level?' : 'weighing 1: 4 v 4', HD, 'r', { k: on('8@against', .3), z: 50 });
     mark([8, 9, 10, 11], J.left - .5, J.tips - .1);
     if (t > J.left - .4 && t < J.tips - .1) k.tag(t < J.more2 - .3 ? 'fake is down here' : '2 more weighings sort these', P([0, .68, .7]), 'r', { k: cl((t - J.left + .4) / .3), z: 46 });
@@ -247,8 +247,8 @@ F.QQ320 = lesson({
       k.tag('924 paths', P([0, 2.3, .2]), 'w', { k: cl((t - J.all) / .3), z: 66 }); if (past('7@throw')) k.tag('under water: out', P([0, .15, .2]), 'r', { k: on('7@throw', .3), z: 56 }); return; }
     // ---- one bad one, flipped after the first dip
     const bl = levels(BAD), fq = eio((t - J.flip) / 1.1) * (1 - eio((t - J.fb) / 1)), fl = bl.map((v, i) => i <= 3 ? v : lerp(v, -2 - v, fq)); const dr = cl((t - J.bad + .2) / .7) * 12;
-    if (fq > 0 && !(past('9@instead') && t < s.wt(10, 'flip'))) line(bl, '#d9d0c0', 7, 12, .75, [16, 14]);
-    line(fl, BK, 11, dr); if (fq > 0) line(fl.slice(), 'r', 11, 12, 0); if (t > J.flip) { const Q_ = fl.slice(3).map((v, i) => pt(i + 3, v)); k.pts(Q_, 'r', 11, { casing: CR }); }
+    const steps = past('9@instead') && t < J.fb - .05, clear = steps || past('11@132'); if (fq > 0 && !clear) line(bl, '#d9d0c0', 7, 12, .75, [16, 14]);
+    if (!clear) line(fl, BK, 11, dr); if (t > J.flip && !clear) { const Q_ = fl.slice(3).map((v, i) => pt(i + 3, v)); k.pts(Q_, 'r', 11, { casing: CR }); }
     // the flipped path as 12 separate steps: 5 up, 7 down, in any order
     const UP = '#1f5fbf', DOWN = '#c4230d', FLIP = BAD.slice(0, 3) + [...BAD.slice(3)].map(c => c === 'U' ? 'D' : 'U').join('');
     if (t > J.inst && t < J.fb - .05) {
@@ -262,14 +262,14 @@ F.QQ320 = lesson({
       for (let i = 0; i < 12; i++) { const e = cl((t - J.inst - i * .045) / .2); if (e <= 0) continue; const x = 105 + i * 79, on_ = lit(i), up_ = order[i] === 'U', n = [...order.slice(0, i + 1)].filter(v => v === order[i]).length, z = back(e) * (on_ > 0 && on_ < 1 ? 1.2 : 1);
         g.save(); g.translate(x, y); g.scale(z, z); g.fillStyle = on_ > 0 ? (up_ ? UP : DOWN) : CR; g.strokeStyle = BK; g.lineWidth = 5; g.beginPath(); g.roundRect(-35, -52, 70, 104, 10); g.fill(); g.stroke(); g.fillStyle = on_ > 0 ? CR : BK; g.beginPath(); const d = up_ ? 1 : -1; g.moveTo(0, -34 * d); g.lineTo(20, -8 * d); g.lineTo(8, -8 * d); g.lineTo(8, 14 * d); g.lineTo(-8, 14 * d); g.lineTo(-8, -8 * d); g.lineTo(-20, -8 * d); g.closePath(); g.fill(); g.restore(); if (on_ >= 1 && shown && t < J.n792) word(g, String(n), [x, y + (up_ ? 33 : -31)], 34, CR); }
       const ty = P([0, 2.55, .1])[1];
-      if (t < J.five - .05) { k.tag('6 up, 6 down', [540, ty], 'w', { k: cl((t - J.inst) / .3), z: 60 }); if (t > J.inst + .9) k.seg(360, ty, 720, ty, 'r', 11, { a: cl((t - J.inst - .9) / .2) }); }
+      if (t < J.five - .05) { k.tag('6 up, 6 down', [540, ty], 'w', { k: cl((t - J.inst) / .3), z: 60 }); if (t > J.inst + .9) k.seg(360, ty + 4, 720, ty + 4, 'r', 6, { a: cl((t - J.inst - .9) / .2) }); }
       else if (t < J.n792) { k.tag('5 up', [t > J.sev ? 350 : 540, ty], UP, { k: cl((t - J.five) / .3), z: 68 }); if (t > J.sev) k.tag('7 down', [730, ty], DOWN, { k: cl((t - J.sev) / .3), z: 68 }); }
       else k.tag('792 ways to order them', [540, ty], 'r', { k: cl((t - J.n792) / .3), z: 58 });
     }
     if (t > J.fb - .05 && !past('10@792')) { const q = P([0, 2.3, .2]); k.tag(t < J.again ? 'flip it back' : 'a bad path again', q, 'r', { k: cl((t - J.fb + .05) / .3), z: 60 }); }
     if (past('10@792') && !past('10@minus')) k.tag('792 bad paths', P([0, 2.3, .2]), 'r', { k: on('10@792', .3), z: 62 });
     const sink = cl((t - J.under) / .6); if (t < J.flip) { const x = Math.min(3, cl((t - J.first + .7) / (J.under - J.first + .7)) * 3), p = along(bl, x); boat(p[0], p[1], unit * .6); }
-    if (t > J.under - .1) { const p = pt(3, -1); ring(k, p[0], p[1], 40, 40, (t - J.under + .1) / .3, 12); if (t < J.fin) k.tag('goes under here', [p[0] + 40, p[1] + 90], 'r', { k: cl((t - J.under) / .3), z: 48, al: 'center' }); }
+    if (t > J.under - .1 && !clear) { const p = pt(3, -1); ring(k, p[0], p[1], 40, 40, (t - J.under + .1) / .3, 12); if (t < J.fin) k.tag('goes under here', [p[0] + 40, p[1] + 90], 'r', { k: cl((t - J.under) / .3), z: 48, al: 'center' }); }
     if (past('8@flip') && !past('9@finishes')) k.tag('flip the rest', P([.9, 2.1, .2]), 'r', { k: on('8@flip', .3), z: 56 });
     if (t > J.fin - .1 && t < J.fb) { const e = pt(12, -2); disc2(g, e[0], e[1], 17, RED, CR, 5); if (past('9@2')) { const z = pt(12, 0); k.seg(z[0], z[1], e[0], e[1], 'r', 8); k.tag('2 below', [e[0] - 90, e[1] + 75], 'r', { k: on('9@2', .3), z: 56 }); } }
     if (past('10@minus') && !past('11@132')) k.tag('924 − 792', P([0, 2.12, .2]), 'w', { k: on('10@minus', .3), z: 70 });

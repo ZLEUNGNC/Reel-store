@@ -196,8 +196,8 @@ F.QQ48 = lesson({
     s.count = t => { let n = 0; while (n < 31 && tb[n + 1] <= t) n++; return n; }; s.dots = t => { let n = 0; while (n < 31 && td[n + 1] <= t) n++; return n; };
     s.sfx.push(...tb.slice(1).map((t, i) => ({ n: 'click', t, g: i < 6 ? .5 : .22 })), { n: 'thud', t: X.p[1], g: .4 }, { n: 'pop', t: X.dot, g: .5 }, { n: 'whoosh', t: X.ring, g: .3 }, { n: 'ding', t: b9, g: .4 }, { n: 'slideup', t: X.big + .4, g: .3 }, { n: 'ding', t: X.n314, g: .4 });
     const sg = G(PL('JANE STREET', 'Bumps and pi #48'), ...[-1.35, 1.35].map(x => box(.3, .3, .3, '#2a6fd8', x, -1.19, 0, .016)), box(4.4, .1, .6, '#12479a', 0, -1.3, 0));
-    const near = { at: [-.1, .8, 0], az: -9, el: 12, h: 14, fov: 24 }, wide = { at: [0, 2.72, 0], az: 9, el: 7, h: 14.1, fov: 18 };
-    orbit(s, [front(s, sg, [0, 1.4, 0], 4, 6), [{ t: 1.05 }, near, 1.6], ['3', { ...near, az: 6, h: 13.6 }, 3], ['6+-.7', wide, 1.3], ['8', { ...wide, az: 3, h: 13.8 }, 1.4], ['12', { ...wide, az: -7 }, 1.5], [{ t: s.u[s.u.length - 2].s - .5 }, { at: [-2.35, .4, .2], az: 16, el: 8, h: 6.6, fov: 24 }, .9]], .2);
+    const near = { at: [-.1, .8, 0], az: -9, el: 12, h: 14, fov: 24 }, wide = { at: [0, 2.45, 0], az: 9, el: 7, h: 14.8, fov: 18 };
+    orbit(s, [front(s, sg, [0, 1.4, 0], 4, 6), [{ t: 1.05 }, near, 1.6], ['3', { ...near, az: 6, h: 13.6 }, 3], ['6+-.7', wide, 1.3], ['8', { ...wide, az: 3, h: 14.6 }, 1.4], ['12', { ...wide, az: -7 }, 1.5], [{ t: s.u[s.u.length - 2].s - .5 }, { at: [-2.35, .4, .2], az: 16, el: 8, h: 6.6, fov: 24 }, .9]], .2);
     s.labA = t => 1 - cl((t - s.u[s.u.length - 2].s + .5) / .3);
     return t => { const end = s.u[s.u.length - 2].s - .5, T_ = Sim(t), [q1, q2] = at48(T_); let xl = WX + q1 * U_, xh = WX + q2 * U_ + WL; if (t >= end) { xl = -2.35; xh = 2.6; } if (t >= X.away && t < end) { const d = 2.3 * cl((t - X.away) / (s.u[10].e - X.away)); xh = -.45 + d; xl = -2.5 + d * .478; } light.position.set(xl + WL / 2, 0, .2); heavy.position.set(Math.min(xh + WH_ / 2, 3.1), 0, 0);
       const big = t >= X.big && t < X.back; f100.visible = !big; f10k.visible = big; heavy.scale.setScalar(big ? 1 + .12 * eio((t - X.big) / .5) : 1);
