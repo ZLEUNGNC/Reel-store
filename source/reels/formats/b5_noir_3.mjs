@@ -122,7 +122,7 @@ F.QQ259 = lesson({
     // one fewer payment than people
     if (past('6@group') && t < s.wt(7)) { N(6, j => { const p = j < 3 ? P([CX[j], WY + 1.2, WZ + .5]) : P([CX[j - 3], 1.0, LZ + .5]); k.disc(String(j + 1), p[0], p[1], 36, 'w', { k: cl((t - at('6@group') - j * .12) / .25) }); }); if (past('6@1')) k.tag('6 people: 5 payments', P([0, 1.75, 0]), 'g', { k: on('6@1', .25), z: 52 }); }
     // all six as one lot
-    if (past(7) && t < s.wt(8)) { const a = at('7@5') - .8; [[0, 0, '£20', .5], [1, 0, '£10', .66], [1, 2, '£10', .66], [2, 2, '£5', .4], [2, 1, '£10', .32]].forEach(([l, w_, str, m], j) => pay(l, w_, str, cl((t - a - j * .2) / .35), 'w', m)); if (past('7@5')) k.tag('5 payments', [540, 385], 'w', { k: on('7@5', .25), z: 54 }); }
+    if (past(7) && t < s.wt(8)) { const a = at('7@5') - .8; [[0, 0, '£20', .5], [1, 0, '£10', .66], [1, 2, '£10', .66], [2, 2, '£5', .4], [2, 1, '£10', .32]].forEach(([l, w_, str, m], j) => pay(l, w_, str, cl((t - a - j * .2) / .35), 'w', m)); [[0, 0, 0], [1, 0, -34], [1, 2, 34], [2, 2, 34], [2, 1, -34]].forEach(([l, w_, dx], j) => { const p = from(l), q_ = to(w_); k.disc(String(j + 1), lerp(p[0], q_[0], .12) + dx, lerp(p[1], q_[1], .12), 30, 'g', { k: cl((t - a - j * .2 - .2) / .25) }); }); }
     if (past('8@split') && !past(9)) { box([[2, 2]], 'g', on('8@split', .3)); box([[0, 0], [1, 1]], 'w', on('8@2', .3)); if (past('8@save')) k.tag('2 groups: save 1', P([0, 1.7, 0]), 'g', { k: on('8@save', .25), z: 52 }); }
     // the pair
     if (past(9)) { const q = cl((t - at('9@owes')) / .25); if (t < s.wt(10)) box([[2, null]], 'g', q); if (past('9@needs') && t < s.wt(10)) box([[null, 2]], 'g', on('9@needs', .25)); pay(2, 2, '£15', cl((t - at('9@group')) / .5), 'g', .5, 13); }
@@ -133,10 +133,10 @@ F.QQ259 = lesson({
 
 // ------------------------------------------------------------------ 304 · seven cases. A detective's office: the files stand in a rack on her desk, four days hang on the wall above
 const CASES = [[4, 6], [2, 59], [1, 29], [1, 58], [4, 41], [4, 10], [1, 7]];
-const FW = 1.16, FH = 1.0, SX = i => -1.95 + i * 1.3, slot = d => [SX(d - 1), 2.95], HOMEF = i => i < 4 ? [SX(i), 1.38] : [SX(i - 4), .16];
+const FW = 1.16, FH = 1.0, SX = i => -1.95 + i * 1.3, slot = d => [SX(d - 1), 2.75], HOMEF = i => i < 4 ? [SX(i), 1.36] : [SX(i - 4), .25];
 const file = (pay, days, gold) => { const bg = gold ? GO : '#e4e2da'; return G(B(FW, FH, .05, gold ? '#8f6512' : '#8a8a8a', 0, -FH / 2, -.03), B(.46, .14, .05, gold ? '#8f6512' : '#8a8a8a', -.3, FH / 2 - .02, -.03), face(FW - .06, FH - .06, bg, [['£' + pay, .36, .46], [days + (days > 1 ? ' days' : ' day'), .78, .25, '#0a0a0a', 'Type']], 320).at(0, 0, .024)); };
 F.QQ304 = lesson({
-  skin: SK.noir, n: 14, ask: 4, feats: ['Logic games', 'Quant puzzles', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'spy*.6', cy: [830, 900, 708], y0: 992, rowZ: 45, rowH: 63,
+  skin: SK.noir, n: 14, ask: 4, feats: ['Logic games', 'Quant puzzles', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'spy*.6', cy: [830, 900, 690], y0: 992, rowZ: 45, rowH: 63,
   facts: [['2@7', '', '7 cases'], ['2@day', 'each:', '1 day'], ['3@nothing', 'late:', '£0', 'g']],
   cast: { b: ['s2 h:quiff/black t:shirt/white l:char f:black mo:black nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }] }, acts: { 13: 'b:smug+point', 14: 'b:grin+rest' },
   work: [['6@4', '4 days, so only 4 cases'], ['7@most', 'best pay first, ', '8@late', 'as late as it can'], ['9@£58', '£58 on day 1, ', '9@£41', '£41 on day 4'], ['10@throw', '£29: no room. ', '11@£10', '£10 on day 3']], answer: ['12@£168', 'she can make £168'],
@@ -144,20 +144,20 @@ F.QQ304 = lesson({
     const w = (n, q, o = 0) => s.wt(n, q) + o;
     s.add(B(60, .2, 30, '#161616', 0, -2.9, 0), B(30, 14, .2, '#343434', 0, -2.9, -1.3), ...N(24, i => B(.04, 14, .02, '#2a2a2a', -14 + i * 1.2, -2.9, -1.19)));
     // the desk and the two shelves of the rack
-    s.add(B(6.2, .16, 2.0, '#6a6a6a', 0, -.7, .1), ...[-1, 1].map(q => B(.3, 2.1, 1.6, '#3a3a3a', q * 2.8, -2.8, 0)), B(5.4, .09, .42, '#8a8a8a', 0, -.45, 0), B(5.4, .09, .42, '#8a8a8a', 0, .77, -.15), ...[-1, 1].map(q => B(.1, 1.9, .1, '#555555', q * 2.68, -.56, -.3)));
+    s.add(B(6.2, .16, 2.0, '#6a6a6a', 0, -.7, .1), ...[-1, 1].map(q => B(.3, 2.1, 1.6, '#3a3a3a', q * 2.8, -2.8, 0)), B(5.4, .09, .42, '#8a8a8a', 0, -.36, 0), B(5.4, .09, .42, '#8a8a8a', 0, .76, -.15), ...[-1, 1].map(q => B(.1, 1.9, .1, '#555555', q * 2.68, -.56, -.3)));
     // her things
     s.add(G(C(.62, .62, .05, '#8a8a8a', 0, 0, 0, 30), C(.3, .38, .36, '#8a8a8a', 0, .04, 0, 30), C(.385, .39, .1, '#141414', 0, .08, 0, 30)).at(-2.2, -.52, .8), G(T(.26, .035, '#d9d7cf', 0, 0, 0, 30).rx(PI / 2), B(.6, .06, .09, '#222222', .56, -.03, 0)).at(.3, -.48, .85).ry(-.4), C(.19, .17, .4, '#e8e6de', 2.3, -.54, .7, 24));
     // the calendar: four days
     N(4, i => { const [x, y] = slot(i + 1); s.add(G(B(FW + .08, FH + .5, .05, '#141414', 0, -FH / 2 - .04, -.12), face(FW + .02, .34, '#f4f2ea', [['DAY ' + (i + 1), .55, .72]], 300).at(0, FH / 2 + .22, -.06), Q(FW, FH, '#4c4c4c', 0, 0, -.065), S(.05, '#d9d7cf', 0, FH / 2 + .5, -.05, 1)).at(x, y, 0)); });
     const files = CASES.map(([d, p], i) => { const a = file(p, d, false), b = file(p, d, true), o = G(a, b); s.add(o); return { o, a, b }; });
-    const bin = G(C(.42, .34, .72, '#5c5c5c', 0, 0, 0, 28), T(.42, .035, '#d9d7cf', 0, .72, 0, 30).rx(PI / 2), C(.39, .39, .02, '#0a0a0a', 0, .71, 0, 28)); bin.position.set(SX(3), -.36, .05); s.add(bin);
+    const bin = G(C(.42, .34, .72, '#5c5c5c', 0, 0, 0, 28), T(.42, .035, '#d9d7cf', 0, .72, 0, 30).rx(PI / 2), C(.39, .39, .02, '#0a0a0a', 0, .71, 0, 28)); bin.position.set(SX(3), -.27, .05); s.add(bin);
     // the door, off to the right, with light behind it
     const DX = 6.4; s.add(B(2.3, 4.6, .08, '#d9d7cf!', DX, -2.8, -1.16), B(.16, 4.75, .2, '#0c0c0c', DX - 1.22, -2.8, -1.05), B(.16, 4.75, .2, '#0c0c0c', DX + 1.22, -2.8, -1.05), B(2.6, .16, .2, '#0c0c0c', DX, 1.85, -1.05));
     const door = G(B(2.24, 4.55, .08, '#5c5c5c', 1.12, -2.8, 0), B(1.6, 1.5, .03, '#bdbbb3', 1.12, -.1, .06), face(1.5, .4, '#bdbbb3', [['DETECTIVE', .55, .7, '#0a0a0a', 'Type']]).at(1.12, .65, .09), S(.09, GO, 1.95, -.55, .1, 2)); door.position.set(DX - 1.12, 0, -.95); s.add(door);
     const lamp = G(C(.03, .03, 3, '#1a1a1a', 0, .4, 0, 8), C(.14, .7, .45, '#4a4a4a', 0, 0, 0, 30), C(.64, .64, .03, '#ffffff!', 0, -.01, 0, 30)); lamp.position.set(-3.6, 3.6, -.6); s.add(lamp);
     const k0 = intro(s, plate('ACCENTURE', 'Seven cases #304', 3.6, 2.25, SIGN), 0, 2.6, 4.4, { rx: -.2, up: 9 });
     const q0 = s.q0 = s.u[12].s - .5;
-    view(s, [k0, cam({ t: .95 }, [2.6, .8, 0], 20, 10, -16, 34, 1.3), cam({ t: 2.4 }, [0, 1.45, 0], 17.2, 7, 0, 34, 1.3), cam(4, [0, 1.45, 0], 17.4, 7, 0, 34, 1), cam({ t: s.u[4].s - .82 }, [0, 1.45, 0], 18, 7, 0, 34, 1), cam({ t: q0 }, [6.1, .35, -.8], 10.5, 5, -10, 34, .9)], .08);
+    view(s, [k0, cam({ t: .95 }, [2.6, .8, 0], 20, 10, -16, 34, 1.3), cam({ t: 2.4 }, [0, 1.45, 0], 17.2, 7, 0, 34, 1.3), cam(4, [0, 1.45, 0], 17.4, 7, 0, 34, 1), cam({ t: s.u[4].s - .82 }, [0, 1.45, 0], 18.2, 7, 0, 34, 1), cam({ t: q0 }, [6.1, .35, -.8], 10.5, 5, -10, 34, .9)], .08);
     // when each file moves
     const M = s.T = { m: { 1: [w(8, 'put'), 2], 3: [w(9, 'day'), 1], 4: [w(9, 'wait'), 4], 5: [w(11, 'goes'), 3] }, bin: w(10, 'throw') - .05 };
     s.sfx.push(...N(7, i => ({ n: 'paper', t: 1.9 + i * .2, g: .3 })), ...Object.values(M.m).map(m => ({ n: 'swish', t: m[0], g: .35 })), { n: 'paper', t: M.bin, g: .5 }, { n: 'thud', t: M.bin + .7, g: .3 }, { n: 'creak', t: q0 + .15, g: .5 });
@@ -167,7 +167,7 @@ F.QQ304 = lesson({
       files.forEach(({ o, a, b }, i) => { const [hx, hy] = HOMEF(i), q = cl((t - t2 - i * .14) / .3); let x = hx, y = hy + 2.5 * (1 - q) ** 2, z = 0, sc = 1, gold = false; const m = M.m[i];
         if (m) { const e = eio((t - m[0]) / .7), [sx, sy] = slot(m[1]); x = lerp(x, sx, e); y = lerp(y, sy, e); z = .8 * sin(PI * e); gold = t > m[0] - .05; }
         if (i === 1 && t > w(7, '£59') - .1) gold = true;
-        if (i === 2) { const e = cl((t - M.bin) / .75); x = lerp(x, SX(3), e); y = lerp(y, .2, ei(e)) + 1.1 * sin(PI * e); z = .5 * sin(PI * e); sc = 1 - .65 * e; o.rotation.z = -5 * e; if (e >= 1) q > 0 && (sc = .001); }
+        if (i === 2) { const e = cl((t - M.bin) / .75); x = lerp(x, SX(3), e); y = lerp(y, .29, ei(e)) + 1.1 * sin(PI * e); z = .5 * sin(PI * e); sc = 1 - .65 * e; o.rotation.z = -5 * e; if (e >= 1) q > 0 && (sc = .001); }
         o.visible = q > 0 && sc > .01; a.visible = !gold; b.visible = gold; o.position.set(x, y, z); o.scale.setScalar(Math.max(.001, sc)); });
       door.rotation.y = -1.9 * eio((t - q0 - .1) / .5);
       const see = t > q0 - .05, p = s.P.b.root; p.visible = see; p.scale.setScalar(1.9); p.position.set(lerp(DX + 1.2, DX - .15, eo((t - q0 - .3) / .5)), -2.45, -1.0); p.rotation.set(0, -.1, .07 * eo((t - q0 - .5) / .5)); };

@@ -107,10 +107,10 @@ F.QQ410 = lesson({
     const bin = binBag(.55), strips = PERM.map(strip), big = binBag(.92); s.add(...busts, ...pips.flat(), ...blocks, beam, foot, stone, bin, ...strips, big);
     // who steps on and when. Three goes: the 1 tipping it, then the 4 tipping it
     const G1 = [[w(6, 'often') - .75, 1], [w(6, 'often') - .1, 2], [w(6, 'makes') - .3, 3]], G2 = [[w(7, 'come') - .1, 1], [w(7, 'add') - .1, 2], [w(7, 'Whoever') - .05, 0]];
-    s.goes = [{ a: s.u[5].s - .3, b: s.u[6].s - .05, list: G1 }, { a: s.u[6].s - .05, b: s.u[7].s - .2, list: G2 }];
+    s.goes = [{ a: s.u[5].s - .3, b: s.u[6].s - .05, list: G1 }, { a: s.u[6].s - .05, b: s.u[7].s + .05, list: G2 }];
     // where each strip goes: first a 6 by 4 grid, then a column under whoever tipped it
     const count = [0, 0, 0, 0]; const spot = PERM.map((p, i) => { const n = count[p.piv]++; return { g: [BX4[i % 4], -30 + Math.floor(i / 4) * 62], c: [BX4[p.piv], -26 + n * 36], n }; });
-    s.T4 = { grid: s.u[7].s - .2, sort: s.u[8].s - .25, say: [w(9, '4'), w(9, '3'), w(9, '2'), w(9, '1')] };
+    s.T4 = { grid: s.u[7].s - .05, sort: s.u[8].s - .25, say: [w(9, '4'), w(9, '3'), w(9, '2'), w(9, '1')] };
     for (const g of s.goes) for (const [t] of g.list) s.sfx.push({ n: 'thud', t: t + .45, g: .45 }); s.sfx.push({ n: 'pop', t: w(2, '4'), g: .4 }, { n: 'thud', t: w(2, '6') + .2, g: .5 }, { n: 'swish', t: s.T4.grid + .1, g: .5 }, { n: 'slide', t: s.T4.sort + .1, g: .5 }, ...s.T4.say.map(t => ({ n: 'coin', t, g: .35 })));
     return t => {
       const Z = frame(s, t), ky = Z.ky, T_ = s.T4;
