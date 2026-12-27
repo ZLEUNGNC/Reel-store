@@ -238,7 +238,7 @@ F.QQ48 = lesson({
     // one piece is a fifth of the radius
     if (t >= f5 && t < room) { const a = phi(8), m = a - Math.sign(a) * TH, pt = f => [RD * f * cos(m), CY + RD * f * sin(m), .14], q = fade(f5);
       for (let i = 0; i < 5; i++) k.line(pt(i / 5 + .012), pt((i + 1) / 5 - .012), i === 4 ? 'g' : 'w', i === 4 ? 18 : 8, { k: q });
-      if (t < whole) { k.tag('1 piece', dotAt(m), 'g', { z: 46, k: q, dx: -90, dy: m > 0 ? -55 : 55 }); k.tag('≈ radius ÷ 5', pt(.8), 'g', { z: 52, k: fade(f5 + .3), dx: 190, dy: m > 0 ? 45 : -45 }); } }
+      if (t < whole) { k.tag('1 piece', dotAt(m), 'g', { z: 46, k: q, dx: -110, dy: m > 0 ? 10 : -10 }); k.tag('≈ radius ÷ 5', pt(.8), 'g', { z: 52, k: fade(f5 + .3), dx: 190, dy: m > 0 ? 45 : -45 }); } }
     if (t >= whole && t < room) { k.path(N(97, i => { const a = PI / 2 - i * TAU / 96; return [(RD + .2) * cos(a), CY + (RD + .2) * sin(a), .14]; }), 'n', 10, { k: fade(whole, 1.2) }); const q = s.wt(10, '6.28'); k.tag(t < q ? '2π × radius' : '6.28 radiuses', [0, CY - .5, .2], 'n', { z: 56, k: fade(whole + .3) }); }
     if (t >= room && t < X.away) { const p = P([0, CY, .2]); txt(k, String(Math.round(31 * cl((t - room) / (all - room)))), p[0], p[1] - 20, 140, 'g'); txt(k, 'pieces', p[0], p[1] + 80, 50, 'w'); }
     // the heavy one gets away
