@@ -147,7 +147,7 @@ F.QQ183 = lesson({
     if (past('3@long+-.1') && t < w(4)) card(k, mid, [['how long?', 56]], 'r', { k: on('3@long', .3) });
     if (past('3@marks+-.1') && t < w(4)) { const v = pt(1, .2); nope(k, v[0], v[1], 60, on('3@marks', .3)); card(k, [v[0] + 190, v[1]], [['no marks', 50]], 'r', { k: on('3@marks', .3) }); }
     if (past('5@starts+-.2') && t < s.M.s) card(k, [START[0] - 30, START[1]], [['?', 80]], 'r', { k: on('5@starts', .3), a: 1 - cl((t - s.M.s + .3) / .3) });
-    if (past('7@twice+-.1') && t < w(8, 'Stop')) { const a = P((p => [p[0], .9, p[1]])(road183(K.dB(t), .23))), b = P((p => [p[0], .9, p[1]])(road183(K.dA(t), -.23))); card(k, a, [['2×', 54]], 'r', { k: on('7@twice', .3), dy: -20 }); card(k, b, [['1×', 54]], 'b', { k: on('7@twice', .3), dy: 40 }); }
+    if (past('7@twice+-.1') && t < w(8, 'Stop')) { const a = P((p => [p[0], .9, p[1]])(road183(K.dB(t), .23))), b = P((p => [p[0], .9, p[1]])(road183(K.dA(t), -.23))); card(k, [a[0], Math.max(470, a[1] - 20)], [['2×', 54]], 'r', { k: on('7@twice', .3) }); card(k, [b[0], Math.max(560, b[1] + 40)], [['1×', 54]], 'b', { k: on('7@twice', .3) }); }
     // a trail behind each car
     const trail = (d0, d1, off, c, a = 1, wd = 15) => { const e = d1 - .55; if (e > d0 + .05 && a > 0) k.pts(path(d0, e, off), c, wd, { a }); };
     const l9 = w(9) - .2, l10 = K.a0 - .25, l11 = K.g0, side = w(12, 'side') - .1, l13 = w(13) - .1;
