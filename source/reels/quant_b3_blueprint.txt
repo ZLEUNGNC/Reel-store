@@ -132,3 +132,53 @@ n: And if you check every way of drawing the line, there are {one hundred and tw
 n: So the answer is {four|4} roads.
 p: We've got a boat.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ29 | the-raft-with-three-sides-29 | JANE STREET | The raft with three sides #29
+voices n=calm t=scot
+n: Jane Street asked this question in a real interview.
+n: There's a raft, and it's a triangle. All {three|3} sides are the same length.
+n: You're standing somewhere on it. You're {three|3} metres from one corner, {four|4} from another one, and {five|5} from the last one.
+n: How long's each side?
+n: Pause the video, try it yourself, and follow for more problems.
+n: {three|3}, {four|4} and {five|5}. That's a famous right angled triangle. But these {three|3} lines all come out of the same spot. So they don't make a triangle at all.
+n: So make them. Take a copy of the raft, and spin it round one of the corners, by {sixty|60} degrees.
+n: All the sides are the same. So this side lands exactly on top of that one.
+n: Your {three|3} metre line spins as well. The old one and the new one are both {three|3}, with {sixty|60} degrees in between. So that's a little triangle with every side {three|3}.
+n: And now look at what's next to it. This side's {three|3}. This one's {four|4}. And this one's {five|5}. There's your right angle.
+n: So the whole angle here is {sixty|60} plus {ninety|90}. That's {one hundred and fifty|150}.
+n: Now you know {two|2} sides, and the angle in between them. That gives you the last one.
+n: So the answer is about {six point seven seven|6.77} metres.
+t: Which way's the shore?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ123 | keeping-the-raft-level-123 | DRW | Keeping the raft level #123
+voices n=calm w=frwoman
+n: {D R W|DRW} asked this question in a real interview.
+n: {three|3} people are standing on the edge of a round raft. They weigh {sixty|60}, {seventy|70} and {ninety|90} kilos.
+n: Where should they stand, so that it doesn't tip over?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: If they all weighed the same, you'd just space them out evenly. But the heavy one would tip that over.
+n: So think of each person as an arrow. It points out from the middle, and it's as long as they are heavy.
+n: For the raft to be level, all {three|3} of the arrows have to cancel out.
+n: So put them end to end. {sixty|60}, then {seventy|70}, then {ninety|90}. If they cancel out, you get back to where you started. So they've got to make a closed triangle.
+n: And there's only {one|1} triangle with sides of {sixty|60}, {seventy|70} and {ninety|90}.
+n: So now you just read off the angles. The {two|2} lighter ones need to be quite close together. That's {ninety three|93} degrees apart.
+n: Then it's {one hundred and thirty eight|138} on one side of the heavy one, and {one hundred and twenty nine|129} on the other.
+n: So the answer is {ninety three|93}, {one hundred and thirty eight|138} and {one hundred and twenty nine|129} degrees apart.
+w: Nobody sneeze.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ459 | fitting-in-the-selfie-459 | HUDSON RIVER TRADING | Fitting in the selfie #459
+voices n=calm f=frgirl
+n: Hudson River Trading asked this question in a real interview.
+n: You're standing here, taking a photo. Your camera can see a quarter of a circle.
+n: You've got {six|6} friends. One of them's standing right next to you, so they're always in it.
+n: What's the most friends you can fit in one photo?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: It doesn't matter how far away they are. All that matters is the direction.
+n: So draw a line from you to each of them. And write down the angle.
+n: This one's at {zero|0}. These {two|2} are both at {forty five|45}, one behind the other. This one's at {ninety|90}. And this one's at {one hundred and thirty five|135}.
+n: Now spin the camera round, slowly. It covers {ninety|90} degrees. So start it at {zero|0}, and it goes up to {ninety|90}.
+n: That catches {zero|0}, {forty five|45}, {forty five|45} and {ninety|90}. So that's {four|4} of them.
+n: If you spin it on to get the last one, you go from {forty five|45} to {one hundred and thirty five|135}. That's {four|4} as well. You gain one, and you lose one.
+n: So {four|4} is the best you can do. And then add on the one who's right next to you.
+n: So the answer is {five|5} friends.
+f: My eyes were shut.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

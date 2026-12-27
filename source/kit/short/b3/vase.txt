@@ -98,3 +98,42 @@ And it always works like that. You need more than 3 times as many captains as th
 For 2 liars, you need 7. For 3 liars, you need 10. And for 4, you'd need 13.
 There are 10 of them. So the answer is 3 liars.
 o: I'm not one of them.
+## 312 A DE | Changing the wheels | g=mafia
+It's a chariot race, and it's 4 laps. You've got 2 kinds of wheels.
+The first kind does a lap in 2 minutes. But they wear out. Every lap takes 3 times as long as the last one. The other kind starts at 3 minutes, and every lap takes 4 times as long.
+You can stop for new wheels whenever you like. It takes 5 minutes.
+? What's the fastest you can finish?
+Say you never stop. It's 2, then 6, then 18, then 54. That's 80 minutes.
+Say you stop after every lap. Then it's 2 every time. But you've stopped 3 times. So that's 8, plus 15. That's 23.
+So changing them's worth it. But not too often.
+On fresh wheels, the first lap's 2. On old ones, the second lap's 6. That's only 4 more. And stopping costs 5. So do 2 laps before you stop.
+But the third lap would be 18. So definitely stop before that.
+So it's 2 and 6. Stop for 5. Then 2 and 6 again. That's 21.
+And the other wheels are slower on every single lap. So don't bother with them.
+So the answer is 21 minutes.
+g: The horse needs a new wheel as well.
+## 59 B NO | Hands across the table | l=liz
+10 people are sitting round a table. They can shake hands across it. But no 2 handshakes are allowed to cross.
+And some people might not shake hands at all.
+? How many different ways can that happen?
+Start really small. With 1 person, there's just 1 way. With 2 people, they shake, or they don't. So that's 2.
+With 3 people, either nobody does, or 1 of 3 pairs do. So that's 4.
+Now pick 1 person, and look at just them. If they don't shake hands, you can forget about them. So it's the same as a table that's 1 smaller.
+If they do shake somebody's hand, that arm cuts the table in half. And nobody can reach across it.
+So now it's 2 smaller tables. And you already know the answers for those. So you just multiply them together.
+Then add up all of the different people they could've picked.
+So it builds up. 1, 2, 4, 9, 21, 51, 127, 323, 835. And the next one's the one you want.
+So the answer is 2,188 ways.
+l: My hands are wet, by the way.
+## 345 A FT | Seven steps round the ring | o=miku
+There are 6 temples in a ring. You start at one of them, and you take 7 steps. Every step takes you to the temple next door, either way.
+? How many ways are there to finish at the one that's opposite?
+You could write them all out. But there are 128 different walks. So let's just count.
+Put a 1 where you start. That's 1 way of being there. Now take a step. You could've gone left, or right. So those both get a 1.
+For the next step, every temple adds up the 2 on either side of it. So now it's 2 back at the start. And 1 in each of these.
+Do it again. This one gets 3. And the opposite one gets 1 plus 1. That's 2.
+Did you notice that half of them are always empty? After an odd number of steps, you're always an odd number away.
+Keep going. After 5 steps, the opposite one's got 10. After 6, it's empty again. But its 2 neighbours have got 21 each.
+And on the seventh step, it's 21 plus 21.
+So the answer is 42 ways.
+o: I'm so dizzy.

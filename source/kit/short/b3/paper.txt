@@ -101,3 +101,42 @@ And what's left is 2, 2 and 2. They're still joined together. And that makes 6.
 So that's 3 bits, and it took 2 cuts.
 So the answer is 2 cuts.
 s: There's a bird's nest in that one.
+## 160 A IM | Saving the strawberries | w=frgirl
+There are 9 strawberries in a box. The lines show which ones are touching.
+4 of them have gone mouldy. And the mould's going to spread to everything that's touching.
+? You can take out 1 mouldy one. Which one saves the most?
+You might take one out of the biggest bunch. So let's see what happens.
+There are 3 bunches. This one's got 3 in it. This one's got 2. And this one's got 4.
+Look at the bunch of 4. There's a mouldy one at each end. If you take one of them out, the other one still gets everybody. So that saves nothing.
+So you only want a bunch that's got 1 mouldy one in it. Then if you take that out, all of the rest are safe.
+This bunch of 2's only got 1. Take it out, and that saves 1 more. So that's 2 clean ones.
+And this bunch of 3's only got 1 as well. It's on the end. Take it out, and all 3 of them are fine.
+So don't go for the biggest bunch. Go for the biggest one with just 1 problem.
+So the answer is this one. Number 0.
+w: I'd just make jam.
+## 476 B OW | Swapping the ice floes | y=miku
+There are 2 rows of floes, with 4 in each. The numbers are how high they are.
+Each row has to go up, all the way along. And you're allowed to swap the 2 that are opposite each other.
+? What's the fewest swaps?
+The top row goes 1, 3, 5, 4. So it's fine until the end. Then it goes down.
+The bottom one goes 1, 2, 3, 7. That one's already fine.
+So the problem's right here. 5, and then 4. You can fix it by swapping either of them.
+Try swapping the last pair. Now the top one ends in 7. 1, 3, 5, 7. That goes up all the way.
+But you've changed the bottom row as well. So check that. It's 1, 2, 3, 4. That's fine too.
+You always have to check both rows, because every swap changes both of them.
+And 0 swaps doesn't work, because the top row was wrong at the start.
+So the answer is 1 swap.
+y: Mine's melting.
+## 225 A CS | How big is the lake | t=grandpa
+Here are some hills, 5 squares by 5. The numbers are how high they are. Then it rains, and it doesn't stop.
+Water fills up any dip, until it spills over the edge.
+? How much water stays there?
+In the middle, there are 4 low squares, all joined up. 2, 1, 1 and 2. So that's where the lake's going to be.
+Now, how high can the water get? It doesn't matter how tall most of the hills are. All that matters is the lowest gap.
+So walk round the edge of the lake, and look for the lowest one. 7, 7, 6, 8. And right here, there's a 5.
+So as soon as the water gets to 5, it pours out through there. So the top of the lake's at 5.
+And water's always flat. So it's 5 all the way across.
+So now just fill it in. The 2s need 3 each. And the 1s need 4 each.
+3, 4, 4 and 3. That's 14.
+So the answer is 14. One low spot decides the whole thing.
+t: I've left the windows open.

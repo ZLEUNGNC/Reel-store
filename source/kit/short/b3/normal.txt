@@ -98,3 +98,41 @@ Now just go down 2 more. And you're there, in 6.
 The last wet one's in the other direction. If you go for that, you miss both of these.
 So the answer is 6 steps.
 l: There's a sign, you know.
+## 468 A EY | Air in the caves | p=german
+There are 6 caves in a line, joined up by tunnels. There's a tank of air in the first one, and a tank in the last one.
+You've got a long hook. So you can grab a tank from up to 2 caves away. And you've got to finish back where you started.
+? What's the fewest tunnels you need to swim through?
+If you had to touch both of them, you'd swim the whole way there, and the whole way back. That's 10 tunnels.
+But you don't. You can stop 2 caves short of each end.
+So the first tank's done, as long as you get to cave 3. And the last one's done, if you get to cave 4.
+So cross off the caves you never need to go in. That's these 2, and these 2.
+All that's left is cave 3 and cave 4. And there's only 1 tunnel between them.
+So start in cave 3. Hook the first tank. Swim to cave 4. Hook the other one. Then swim back.
+Every tunnel that's left gets used twice. Once to go, and once to come back.
+So the answer is 2 tunnels.
+p: I've brought sandwiches.
+## 273 A BB | Sprinklers along the garden | a=liz
+There's a fire coming. You've got a garden that's 12 metres long, and there's a sprinkler at every metre.
+Each one's got a different reach, on both sides. And some of them are broken.
+? What's the fewest you need to turn on, so the whole garden's wet?
+You might start with the biggest. That's the one at the very end. It covers the first 4 metres. And you need it, because it's the only one that reaches the start.
+So now you're wet up to 4. The next one has to join on. So only look at the ones that start at 4 or before.
+Out of those, pick the one that gets you the furthest. That's this one. It gets you to 7.
+Now do the same thing again. Which ones start at 7 or before? The best one gets you to 9.
+And one more time. This one gets you all the way to 12.
+Every time, you've gone as far as you possibly could. So nobody can do it with fewer.
+So the answer is 4 sprinklers.
+a: That's my washing.
+## 251 B MS | Human chain | s=cock
+There are 6 people on a beach. The numbers are how strong they are. Somebody's in trouble, out in the waves.
+You need to make a chain. It has to have person 4 in it, and it can't have any gaps.
+A chain's only as good as its weakest person. So the score's the weakest one, times how many people there are.
+? What's the best score you can get?
+Start with just person 4. They're a 7. So that's 7 times 1.
+Now add somebody. On one side, there's a 3. On the other side, there's a 4. Always take the stronger one. So that's 4 times 2. That's 8.
+Next, there's a 5 on this side. The weakest one's still 4. So it's 4 times 3. That's 12.
+Now that side's run out. So you've got to let the 3 in. It goes down to 3, but now there are 4 of you. That's 12 again.
+Then there's a 4 behind them. The weakest is still 3, and now there are 5 of you. That's 15.
+The last one's only a 1. That's 1 times 6. So leave them out.
+So the answer is 15.
+s: I can't actually swim.

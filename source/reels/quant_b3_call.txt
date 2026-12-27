@@ -152,3 +152,61 @@ l: And you never got higher than {thirty one|31}.
 m: So the answer is {thirty one|31}. Start on day {one|1}, and stop on day {nine|9}.
 s: What about crossing out Mondays?
 m: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ296 | one-change-only-296 | MORGAN STANLEY | One change only #296
+voices m=priya s=sam l=frgirl
+m: Morgan Stanley asked this question in a real interview.
+m: You're stuck, and you need to fly home. But you're only allowed to change planes once.
+m: The numbers show what each flight costs. And they only go one way.
+m: What's the cheapest way to get there?
+m: Pause the video, put your answer in the comments, and follow for more puzzles.
+s: This way's really cheap. {eighty eight|88}, then {forty three|43}, then {ninety one|91}. That's {two hundred and twenty two pounds|£222}.
+l: But that's {three|3} flights. So that's {two|2} changes.
+s: Oh yeah.
+l: So go step by step. What's the cheapest you can get to each place, with just {one|1} flight?
+s: Well, there are only {two|2} flights from here. {eighty eight pounds|£88} to R, and {one hundred and six pounds|£106} to S.
+l: Now add {one|1} more flight. Which of those goes straight home?
+s: R doesn't. It only goes to P.
+l: And S does. That's {one hundred and eighty four pounds|£184}.
+s: So it's {one hundred and six|106} plus {one hundred and eighty four|184}. That's {two hundred and ninety pounds|£290}.
+l: That's {sixty eight pounds|£68} more than the other one. But it's the only one you're allowed.
+m: So the answer is {two hundred and ninety pounds|£290}.
+s: Can I bring a suitcase?
+m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ145 | paying-exactly-145 | SIG | Paying exactly #145
+voices m=priya s=sam l=frgirl
+m: {S I G|SIG} asked this question in a real interview.
+m: You've got {three|3} coins. A {one pound|£1}, a {five pounds|£5} and a {ten pounds|£10}. You want to be able to pay any amount, from {one pound|£1} to {sixty pounds|£60}, exactly.
+m: And you can add new coins, worth anything you want.
+m: What's the fewest extra coins you need?
+m: Pause the video, try it yourself, and follow for more problems.
+s: I'd just get a load of {one pound|£1}s.
+l: That's a lot of coins. So find the first thing you can't pay for.
+s: I can do {one pound|£1}. I can't do {two pounds|£2}.
+l: So add a {two pounds|£2} coin. Now you can do {one|1}, {two|2} and {three|3}. What's the next one you're missing?
+s: {four pounds|£4}. So I add a {four pounds|£4}.
+l: And now it's everything up to {seven pounds|£7}. And you've already got a {five|5} and a {ten|10}. So that takes you all the way up to {twenty two pounds|£22}.
+s: So the next one's {twenty three pounds|£23}.
+l: Every time you add the one that you're missing, you double how far you can go. So now it's {forty five pounds|£45}.
+s: So then I need a {forty six pounds|£46}. And that's past {sixty|60}.
+m: So the answer is {four|4} coins. {two pounds|£2}, {four pounds|£4}, {twenty three pounds|£23} and {forty six pounds|£46}.
+s: Can I just use my phone?
+m: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ190 | three-busy-shifts-190 | MAKO | Three busy shifts #190
+voices m=priya s=sam l=frgirl
+m: Mako asked this question in a real interview.
+m: Here's how many burgers you sell every hour. You're picking {three|3} shifts. Each one's {two|2} hours long, and they can't overlap.
+m: What's the most burgers you can sell?
+m: Pause the video, put your answer in the comments, and follow for more problems.
+s: The busiest {two|2} hours are the {six|6} and the {seven|7}. So start with that.
+l: That's {thirteen|13}. So what's left?
+s: Then {five|5} and {one|1}. And then {one|1} and {two|2}. So that's {twenty two|22} altogether.
+l: You took the {two|2} best hours, and stuck them in the same shift. So the {five|5} got stuck with the {one|1}.
+s: So what should I do?
+l: Split them up. Put the {seven|7} with the {five|5}. That's {twelve|12}.
+s: And the {six|6} goes with the {two|2}. That's {eight|8}.
+l: And then there's {two|2} and {one|1}, right at the start. That's {three|3}.
+s: {twelve|12}, {eight|8} and {three|3}. That's {twenty three|23}.
+l: So the middle shift got worse. But the other ones got better.
+m: So the answer is {twenty three|23} burgers.
+s: Who's working on their own, then?
+m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

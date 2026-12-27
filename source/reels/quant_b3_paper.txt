@@ -133,3 +133,54 @@ n: So that's {three|3} bits, and it took {two|2} cuts.
 n: So the answer is {two|2} cuts.
 s: There's a bird's nest in that one.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ160 | saving-the-strawberries-160 | IMC TRADING | Saving the strawberries #160
+voices n=calm w=frgirl
+n: {I M C|IMC} asked this question in a real interview.
+n: There are {nine|9} strawberries in a box. The lines show which ones are touching.
+n: {four|4} of them have gone mouldy. And the mould's going to spread to everything that's touching.
+n: You can take out {one|1} mouldy one. Which one saves the most?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: You might take one out of the biggest bunch. So let's see what happens.
+n: There are {three|3} bunches. This one's got {three|3} in it. This one's got {two|2}. And this one's got {four|4}.
+n: Look at the bunch of {four|4}. There's a mouldy one at each end. If you take one of them out, the other one still gets everybody. So that saves nothing.
+n: So you only want a bunch that's got {one|1} mouldy one in it. Then if you take that out, all of the rest are safe.
+n: This bunch of {two|2}'s only got {one|1}. Take it out, and that saves {one|1} more. So that's {two|2} clean ones.
+n: And this bunch of {three|3}'s only got {one|1} as well. It's on the end. Take it out, and all {three|3} of them are fine.
+n: So don't go for the biggest bunch. Go for the biggest one with just {one|1} problem.
+n: So the answer is this one. Number {zero|0}.
+w: I'd just make jam.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ476 | swapping-the-ice-floes-476 | OLIVER WYMAN | Swapping the ice floes #476
+voices n=calm y=miku
+n: Oliver Wyman asked this question in a real interview.
+n: There are {two|2} rows of floes, with {four|4} in each. The numbers are how high they are.
+n: Each row has to go up, all the way along. And you're allowed to swap the {two|2} that are opposite each other.
+n: What's the fewest swaps?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: The top row goes {one|1}, {three|3}, {five|5}, {four|4}. So it's fine until the end. Then it goes down.
+n: The bottom one goes {one|1}, {two|2}, {three|3}, {seven|7}. That one's already fine.
+n: So the problem's right here. {five|5}, and then {four|4}. You can fix it by swapping either of them.
+n: Try swapping the last pair. Now the top one ends in {seven|7}. {one|1}, {three|3}, {five|5}, {seven|7}. That goes up all the way.
+n: But you've changed the bottom row as well. So check that. It's {one|1}, {two|2}, {three|3}, {four|4}. That's fine too.
+n: You always have to check both rows, because every swap changes both of them.
+n: And {zero|0} swaps doesn't work, because the top row was wrong at the start.
+n: So the answer is {one|1} swap.
+y: Mine's melting.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ225 | how-big-is-the-lake-225 | CITADEL SECURITIES | How big is the lake #225
+voices n=calm t=grandpa
+n: Citadel Securities asked this question in a real interview.
+n: Here are some hills, {five|5} squares by {five|5}. The numbers are how high they are. Then it rains, and it doesn't stop.
+n: Water fills up any dip, until it spills over the edge.
+n: How much water stays there?
+n: Pause the video, try it yourself, and follow for more problems.
+n: In the middle, there are {four|4} low squares, all joined up. {two|2}, {one|1}, {one|1} and {two|2}. So that's where the lake's going to be.
+n: Now, how high can the water get? It doesn't matter how tall most of the hills are. All that matters is the lowest gap.
+n: So walk round the edge of the lake, and look for the lowest one. {seven|7}, {seven|7}, {six|6}, {eight|8}. And right here, there's a {five|5}.
+n: So as soon as the water gets to {five|5}, it pours out through there. So the top of the lake's at {five|5}.
+n: And water's always flat. So it's {five|5} all the way across.
+n: So now just fill it in. The {two|2}s need {three|3} each. And the {one|1}s need {four|4} each.
+n: {three|3}, {four|4}, {four|4} and {three|3}. That's {fourteen|14}.
+n: So the answer is {fourteen|14}. One low spot decides the whole thing.
+t: I've left the windows open.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

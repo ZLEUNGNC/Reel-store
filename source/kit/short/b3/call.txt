@@ -120,3 +120,49 @@ s: Then it's minus 6. So stop there.
 l: And you never got higher than 31.
 So the answer is 31. Start on day 1, and stop on day 9.
 s: What about crossing out Mondays?
+## 296 B MS | One change only |
+You're stuck, and you need to fly home. But you're only allowed to change planes once.
+The numbers show what each flight costs. And they only go one way.
+? What's the cheapest way to get there?
+s: This way's really cheap. 88, then 43, then 91. That's £222.
+l: But that's 3 flights. So that's 2 changes.
+s: Oh yeah.
+l: So go step by step. What's the cheapest you can get to each place, with just 1 flight?
+s: Well, there are only 2 flights from here. £88 to R, and £106 to S.
+l: Now add 1 more flight. Which of those goes straight home?
+s: R doesn't. It only goes to P.
+l: And S does. That's £184.
+s: So it's 106 plus 184. That's £290.
+l: That's £68 more than the other one. But it's the only one you're allowed.
+So the answer is £290.
+s: Can I bring a suitcase?
+## 145 A SI | Paying exactly |
+You've got 3 coins. A £1, a £5 and a £10. You want to be able to pay any amount, from £1 to £60, exactly.
+And you can add new coins, worth anything you want.
+? What's the fewest extra coins you need?
+s: I'd just get a load of £1s.
+l: That's a lot of coins. So find the first thing you can't pay for.
+s: I can do £1. I can't do £2.
+l: So add a £2 coin. Now you can do 1, 2 and 3. What's the next one you're missing?
+s: £4. So I add a £4.
+l: And now it's everything up to £7. And you've already got a 5 and a 10. So that takes you all the way up to £22.
+s: So the next one's £23.
+l: Every time you add the one that you're missing, you double how far you can go. So now it's £45.
+s: So then I need a £46. And that's past 60.
+So the answer is 4 coins. £2, £4, £23 and £46.
+s: Can I just use my phone?
+## 190 B MA | Three busy shifts |
+Here's how many burgers you sell every hour. You're picking 3 shifts. Each one's 2 hours long, and they can't overlap.
+? What's the most burgers you can sell?
+s: The busiest 2 hours are the 6 and the 7. So start with that.
+l: That's 13. So what's left?
+s: Then 5 and 1. And then 1 and 2. So that's 22 altogether.
+l: You took the 2 best hours, and stuck them in the same shift. So the 5 got stuck with the 1.
+s: So what should I do?
+l: Split them up. Put the 7 with the 5. That's 12.
+s: And the 6 goes with the 2. That's 8.
+l: And then there's 2 and 1, right at the start. That's 3.
+s: 12, 8 and 3. That's 23.
+l: So the middle shift got worse. But the other ones got better.
+So the answer is 23 burgers.
+s: Who's working on their own, then?

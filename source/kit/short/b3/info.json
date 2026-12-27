@@ -56,6 +56,27 @@
 "title": "Cutting off the flood #301"
 },
 {
+"id": "QQ29",
+"style": "blueprint",
+"cta": "B",
+"firm": "JANE STREET",
+"title": "The raft with three sides #29"
+},
+{
+"id": "QQ123",
+"style": "blueprint",
+"cta": "B",
+"firm": "DRW",
+"title": "Keeping the raft level #123"
+},
+{
+"id": "QQ459",
+"style": "blueprint",
+"cta": "A",
+"firm": "HUDSON RIVER TRADING",
+"title": "Fitting in the selfie #459"
+},
+{
 "id": "QQ45",
 "style": "call",
 "cta": "A",
@@ -110,6 +131,27 @@
 "cta": "A",
 "firm": "BARCLAYS",
 "title": "One bad day forgiven #378"
+},
+{
+"id": "QQ296",
+"style": "call",
+"cta": "B",
+"firm": "MORGAN STANLEY",
+"title": "One change only #296"
+},
+{
+"id": "QQ145",
+"style": "call",
+"cta": "A",
+"firm": "SIG",
+"title": "Paying exactly #145"
+},
+{
+"id": "QQ190",
+"style": "call",
+"cta": "B",
+"firm": "MAKO",
+"title": "Three busy shifts #190"
 },
 {
 "id": "QQ208",
@@ -168,6 +210,27 @@
 "title": "Cutting up a baguette #38"
 },
 {
+"id": "QQ237",
+"style": "clay",
+"cta": "A",
+"firm": "OPTIVER",
+"title": "Two plates of biscuits #237"
+},
+{
+"id": "QQ269",
+"style": "clay",
+"cta": "B",
+"firm": "BAIN COMPANY",
+"title": "Books on the shelf #269"
+},
+{
+"id": "QQ465",
+"style": "clay",
+"cta": "A",
+"firm": "ROLAND BERGER",
+"title": "Three shopping bags #465"
+},
+{
 "id": "QQ213",
 "style": "comic",
 "cta": "A",
@@ -222,6 +285,27 @@
 "cta": "B",
 "firm": "MILLENNIUM",
 "title": "Tidying the plates #394"
+},
+{
+"id": "QQ181",
+"style": "comic",
+"cta": "A",
+"firm": "MAN GROUP",
+"title": "The fussy round table #181"
+},
+{
+"id": "QQ286",
+"style": "comic",
+"cta": "B",
+"firm": "BLACKROCK",
+"title": "Sorting the queue #286"
+},
+{
+"id": "QQ448",
+"style": "comic",
+"cta": "A",
+"firm": "FIVE RINGS",
+"title": "Shuffling the queue #448"
 },
 {
 "id": "QQ147",
@@ -280,6 +364,27 @@
 "title": "One bracket too many #433"
 },
 {
+"id": "QQ6",
+"style": "hacker",
+"cta": "B",
+"firm": "OLD MISSION",
+"title": "Seven rings #6"
+},
+{
+"id": "QQ327",
+"style": "hacker",
+"cta": "A",
+"firm": "AKUNA CAPITAL",
+"title": "Even cables #327"
+},
+{
+"id": "QQ81",
+"style": "hacker",
+"cta": "B",
+"firm": "SQUAREPOINT CAPITAL",
+"title": "One free road #81"
+},
+{
 "id": "QQ39",
 "style": "noir",
 "cta": "B",
@@ -334,6 +439,27 @@
 "cta": "B",
 "firm": "DA VINCI",
 "title": "Three taxis home #484"
+},
+{
+"id": "QQ361",
+"style": "noir",
+"cta": "B",
+"firm": "GOLDMAN SACHS",
+"title": "One odd coin #361"
+},
+{
+"id": "QQ184",
+"style": "noir",
+"cta": "A",
+"firm": "CITADEL",
+"title": "The biggest code #184"
+},
+{
+"id": "QQ154",
+"style": "noir",
+"cta": "B",
+"firm": "JANE STREET",
+"title": "Couples at the table #154"
 },
 {
 "id": "QQ7",
@@ -392,6 +518,27 @@
 "title": "The wet floor #219"
 },
 {
+"id": "QQ468",
+"style": "normal",
+"cta": "A",
+"firm": "EY",
+"title": "Air in the caves #468"
+},
+{
+"id": "QQ273",
+"style": "normal",
+"cta": "A",
+"firm": "BLOOMBERG",
+"title": "Sprinklers along the garden #273"
+},
+{
+"id": "QQ251",
+"style": "normal",
+"cta": "B",
+"firm": "MORGAN STANLEY",
+"title": "Human chain #251"
+},
+{
 "id": "QQ289",
 "style": "paper",
 "cta": "A",
@@ -446,6 +593,27 @@
 "cta": "B",
 "firm": "WINTON",
 "title": "Cutting up the tree #498"
+},
+{
+"id": "QQ160",
+"style": "paper",
+"cta": "A",
+"firm": "IMC TRADING",
+"title": "Saving the strawberries #160"
+},
+{
+"id": "QQ476",
+"style": "paper",
+"cta": "B",
+"firm": "OLIVER WYMAN",
+"title": "Swapping the ice floes #476"
+},
+{
+"id": "QQ225",
+"style": "paper",
+"cta": "A",
+"firm": "CITADEL SECURITIES",
+"title": "How big is the lake #225"
 },
 {
 "id": "QQ163",
@@ -504,6 +672,20 @@
 "title": "How many different racks #116"
 },
 {
+"id": "QQ85",
+"style": "poster",
+"cta": "A",
+"firm": "HSBC",
+"title": "Most rocks on one line #85"
+},
+{
+"id": "QQ187",
+"style": "poster",
+"cta": "B",
+"firm": "DELOITTE",
+"title": "Do they fit perfectly #187"
+},
+{
 "id": "QQ12",
 "style": "vase",
 "cta": "B",
@@ -560,6 +742,27 @@
 "title": "Three liars in ten boats #408"
 },
 {
+"id": "QQ312",
+"style": "vase",
+"cta": "A",
+"firm": "D. E. SHAW",
+"title": "Changing the wheels #312"
+},
+{
+"id": "QQ59",
+"style": "vase",
+"cta": "B",
+"firm": "NOMURA",
+"title": "Hands across the table #59"
+},
+{
+"id": "QQ345",
+"style": "vase",
+"cta": "A",
+"firm": "FLOW TRADERS",
+"title": "Seven steps round the ring #345"
+},
+{
 "id": "QQ367",
 "style": "village",
 "cta": "A",
@@ -614,5 +817,26 @@
 "cta": "B",
 "firm": "AKUNA CAPITAL",
 "title": "Who do you ring first #334"
+},
+{
+"id": "QQ280",
+"style": "village",
+"cta": "B",
+"firm": "KPMG",
+"title": "Knocking on every door #280"
+},
+{
+"id": "QQ52",
+"style": "village",
+"cta": "A",
+"firm": "JPMORGAN CHASE",
+"title": "How many ways across #52"
+},
+{
+"id": "QQ223",
+"style": "village",
+"cta": "B",
+"firm": "WORLDQUANT",
+"title": "The second best roads #223"
 }
 ]

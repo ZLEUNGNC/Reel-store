@@ -134,3 +134,55 @@ n: And a {nine|9}'s best as {three|3} of them. That's {forty two pounds|£42}, a
 n: So the answer is {forty two pounds|£42}.
 b: I only wanted a sandwich.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ237 | two-plates-of-biscuits-237 | OPTIVER | Two plates of biscuits #237
+voices n=liz g=grandpa
+n: Optiver asked this question in a real interview.
+n: There are {two|2} plates. One's got {eight|8} biscuits, and the other one's got {thirteen|13}.
+n: You take turns. You can take as many as you like from one plate. Or you can take the same number from both of them. Whoever takes the last biscuit wins.
+n: If you go first, can you win?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Work backwards. If you leave your friend with {one|1} and {two|2}, they're stuck. Whatever they do, you can take the rest.
+n: So {one|1} and {two|2} is a bad one to be left with. What's the next one?
+n: It's {three|3} and {five|5}. Whatever you do from there, you can never get to {one|1} and {two|2}. But your friend always can.
+n: And there's a pattern. The gaps go up by {one|1} every time. {one|1} and {two|2}. {three|3} and {five|5}. {four|4} and {seven|7}. {six|6} and {ten|10}.
+n: And you always start with the smallest number that hasn't been used yet.
+n: So the next one starts with {eight|8}. And the gap's {five|5}. So it's {eight|8} and {thirteen|13}.
+n: And that's exactly what you've been given. So whatever you do, your friend can put you on another bad one.
+n: So the answer is no. Ask them to go first.
+g: These are a bit stale.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ269 | books-on-the-shelf-269 | BAIN COMPANY | Books on the shelf #269
+voices n=liz r=priya
+n: Bain asked this question in a real interview.
+n: You've got {seven|7} cookbooks, and they have to stay in this order. Each shelf's {four|4} wide.
+n: A shelf has to be as tall as its tallest book.
+n: What's the lowest total height you can get?
+n: Pause the video, try it yourself, and follow for more problems.
+n: The obvious thing is to fill up every shelf, before you start the next one.
+n: So the first shelf gets this one, and this big one. That's {three|3} high. The next shelf gets the other big one, and {two|2} little ones. So that's {three|3} high as well.
+n: Then the last shelf's {two|2}. So that's {eight|8} altogether.
+n: But look what happened. You had {two|2} tall books, and you put them on different shelves. So you paid for the height twice.
+n: So put them together. Leave the first book on its own. That's only {one|1} high.
+n: Then the {two|2} big ones share a shelf. That's {three|3}. They fill it up exactly.
+n: And then all of the little ones go on the last shelf. That's {two|2}.
+n: {one|1}, plus {three|3}, plus {two|2}.
+n: So the answer is {six|6}. And the first shelf's nearly empty.
+r: I only ever use the microwave.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ465 | three-shopping-bags-465 | ROLAND BERGER | Three shopping bags #465
+voices n=liz c=liz
+n: Roland Berger asked this question in a real interview.
+n: Here's your shopping, in the order it came off the till. You're splitting it into {three|3} bags, without changing the order.
+n: The strain on a bag's just the first thing in it, plus the last thing in it.
+n: What's the lowest total strain?
+n: Pause the video, try it yourself, and follow for more problems.
+n: You could try every way of splitting it. But let's look at what really changes.
+n: The very first thing's always the start of a bag. And the very last thing's always the end of one. So those {two|2} always count. That's {one|1} plus {one|1}.
+n: Now make a cut somewhere. The thing before it is the end of one bag. And the thing after it is the start of the next one. So both of those count as well.
+n: So every cut just costs you the {two|2} things on either side of it.
+n: So write down what each cut costs. {five|5}, {six|6}, {seven|7}, {seven|7}, {five|5} and {four|4}.
+n: You need {two|2} cuts. So just take the {two|2} cheapest. That's {four|4} and {five|5}. So that's {nine|9}.
+n: And add on the {two|2} ends. That's {eleven|11}.
+n: So the answer is {eleven|11}.
+c: You forgot the milk.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

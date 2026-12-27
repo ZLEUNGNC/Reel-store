@@ -130,3 +130,36 @@ n: {one|1}, {one|1}, {three|3}, {four|4}, {three|3}, {one|1}, {one|1}.
 n: So the answer is {fourteen|14}.
 b: Is there a purple one?
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ85 | most-rocks-on-one-line-85 | HSBC | Most rocks on one line #85
+voices n=calm s=uncle
+n: {H S B C|HSBC} asked this question in a real interview.
+n: {ten|10} rocks have landed in a field. You're building a fence, and it has to be one straight line.
+n: Every rock that's on the line gets caught.
+n: What's the most rocks you can catch?
+n: Pause the video, try it yourself, and follow for more problems.
+n: The first thing you see is this diagonal. {one|1}, {two|2}, {three|3}. That's {three|3} rocks. But is there anything better?
+n: So pick {one|1} rock, and stand on it. Now look at every other rock, and work out how steep the line to it is.
+n: If {two|2} of them have got the same steepness, they're on the same line.
+n: So try it from this one, in the corner. This one's {one|1} across, and {two|2} up. This one's {two|2} across, and {four|4} up. That's just as steep. And this one's {three|3} across, and {six|6} up. So that's the same again.
+n: So that's {three|3} rocks on one line, plus the one you're standing on.
+n: Do that from every rock, and you never miss anything. And nothing gets more than {four|4}.
+n: So the answer is {four|4} rocks.
+s: My sheep's still going to get out.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ187 | do-they-fit-perfectly-187 | DELOITTE | Do they fit perfectly #187
+voices n=calm b=frwoman
+n: Deloitte asked this question in a real interview.
+n: Here are {five|5} tiles. They're all different sizes.
+n: When you put them down, do they make a perfect rectangle?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: There can't be any gaps, and nothing's allowed to overlap.
+n: First, add up the areas. {four|4}, plus {one|1}, plus {two|2}, plus {one|1}, plus {one|1}. That's {nine|9}. And the outside's {three|3} by {three|3}, so that's {nine|9} as well.
+n: But that's not enough. You could have a gap in one place, and an overlap in another one. And it'd still add up.
+n: So look at the corners. Put a dot on every corner of every tile.
+n: In the middle, when tiles meet up properly, there's always an even number of dots. {two|2} or {four|4}.
+n: There's only {one|1} kind of place where you get a single dot. That's the {four|4} corners on the outside.
+n: So go through and count them. {two|2}, {two|2}, {two|2}, {two|2}. Everything on the inside's got a pair. And there are exactly {four|4} on their own. And they're the right {four|4}.
+n: So the area's right, and the corners are right. If both of them work, it has to be perfect.
+n: So the answer is yes.
+b: Who's doing the grouting?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

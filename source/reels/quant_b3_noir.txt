@@ -110,7 +110,7 @@ n: Every lock that was too small goes on the left. And every lock that was too b
 n: Now take the lock that fitted. Try all of the other keys in it. The small ones go left, and the big ones go right.
 n: So now you've got {two|2} smaller piles. And nothing on the left can ever match anything on the right.
 n: So do the same thing again with each pile. They get smaller really fast.
-n: That's about {twenty two thousand|22,000} goes. It's more than {ten|10} times quicker.
+n: That's about {twenty three thousand|23,000} goes. It's {ten|10} times quicker.
 n: So the answer is, use every match to split up all of the rest.
 l: I normally just kick it.
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
@@ -130,4 +130,54 @@ n: If the {four pounds|£4} one's last, you've lost {six pounds|£6} on the othe
 n: If the {five pounds|£5} one's last, you've lost {three pounds|£3}. So that's {eight pounds|£8}. And if it's the {two pounds|£2} one, it's {nine pounds|£9}.
 n: So the answer is {ten pounds|£10}.
 c: It's card only.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ361 | one-odd-coin-361 | GOLDMAN SACHS | One odd coin #361
+voices n=deep a=frman
+n: Goldman Sachs asked this question in a real interview.
+n: You've got a pile of coins. One of them's fake. It's either too heavy or too light, and you don't know which.
+n: You've got a pair of scales, and you can use them {four|4} times. And you need to know which one it is, and if it's heavy or light.
+n: What's the biggest pile you can do?
+n: Pause the video, try it yourself, and follow for more problems.
+n: The scales can go left, right, or level. So {four|4} goes gives you {three|3} times {three|3} times {three|3} times {three|3}. That's {eighty one|81} different results.
+n: And every coin needs {two|2} of those. One for heavy, and one for light. So you'd think it's about {forty|40}.
+n: Now look at the first go. After that, you've got {three|3} goes left. That's {twenty seven|27} results.
+n: Say it tips to the left. So it's a heavy one on the left, or a light one on the right. You can sort out {twenty seven|27} of those at the most.
+n: But you've got to put the same number on each side. So it has to be even. So it's {thirteen|13} on each side, not {thirteen|13} and a half.
+n: And if it's level, it's one of the ones you left off. In {three|3} goes, you can sort out {thirteen|13} of those.
+n: So that's {thirteen|13}, {thirteen|13} and {thirteen|13}.
+n: So the answer is {thirty nine|39} coins.
+a: They're chocolate.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ184 | the-biggest-code-184 | CITADEL | The biggest code #184
+voices n=deep r=jack
+n: Citadel asked this question in a real interview.
+n: There are {two|2} strips of paper. One says {three|3}, {four|4}, {six|6}, {five|5}. And the other one says {nine|9}, {one|1}, {two|2}, {five|5}, {eight|8}, {three|3}.
+n: You need a {five|5} digit code. You can take numbers off either strip. But each strip has to stay in its own order.
+n: What's the biggest code you can make?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: The first digit matters the most. So get the biggest one that you can. That's the {nine|9}.
+n: Now you want the next biggest. The {eight|8}'s further along the same strip. If you take it, you've got to skip the {one|1}, the {two|2} and the {five|5}. You can't go back for them.
+n: That's fine. They're small. But you need to make sure that you've still got enough numbers left. You need {three|3} more.
+n: There's a {three|3} after the {eight|8}. And there's the whole of the other strip. So that's plenty.
+n: So take the {eight|8}. Now the next biggest thing left is the {six|6}. Skip the {three|3} and the {four|4}, and take it.
+n: Then take the {five|5} that's next to it. And that strip's finished.
+n: And the last one has to be this {three|3}.
+n: So the answer is {nine|9} {eight|8} {six|6} {five|5} {three|3}.
+r: Mine's just my birthday.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ154 | couples-at-the-table-154 | JANE STREET | Couples at the table #154
+voices n=deep p=southern
+n: Jane Street asked this question in a real interview.
+n: {ten|10} people have sat down for dinner, in {five|5} pairs of seats. But most of them aren't sat with their partner.
+n: In one move, {two|2} people can swap seats.
+n: What's the fewest swaps to put every couple together?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: You could try swapping people at random. But let's draw a line between the partners.
+n: Look at the first {two|2} pairs of seats. This one's partner is over here. And the other one's partner is over here as well.
+n: So those {four|4} people are all mixed up with each other, and with nobody else. So swap just {one|1} person across, and both of the couples are fixed.
+n: Then there's another {four|4}, and it's exactly the same. So that's {one|1} more swap.
+n: And the last {two|2} are already sat together. So leave them alone.
+n: And {one|1} swap can only ever move {two|2} people. There are {four|4} couples to fix, and a swap can't fix more than {two|2}.
+n: So the answer is {two|2} swaps.
+p: I was quite enjoying that.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

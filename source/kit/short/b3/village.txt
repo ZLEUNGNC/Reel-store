@@ -99,3 +99,43 @@ Can anybody reach all 7? Look at number 6. Nobody's got their number. So the onl
 So you can't reach everybody with just 1 call.
 So the answer is anybody in the loop. 1, 2 or 3.
 a: Nobody ever rings me.
+## 280 B KP | Knocking on every door | k=scot
+There's a fire in this building, and you've got to warn everybody. There are 7 rooms, and the lines are the doors.
+You can start in any room. And you're allowed to go back through a room you've already been in.
+? What's the fewest doors you need to go through?
+There are 7 rooms. So if you never went back on yourself, it'd be 6 doors.
+But look at rooms D and F. They've only got 1 door each. So if you go in, you've got to come back out the same way.
+And they both open into B. So B's in the middle of everything.
+You can start in one dead end, or you can finish in one. That saves you from coming back out.
+But look at what else is hanging off B. There's A and G over here. They're a little pair. And C and E are another pair. So that's 4 separate bits.
+You can start in one bit, and finish in another one. But for the 2 in the middle, you've got to come back to B again.
+So that's 2 extra doors. 6 plus 2.
+Start with A and G. Then B, C, E. Back to B, then D. Back to B, then F.
+So the answer is 8 doors.
+k: I'm in the bath.
+## 52 A JP | How many ways across | y=frman
+There's a grid of streets. You want to get from this corner to the opposite one. It's 7 blocks each way.
+At every corner, you can go right, up, or diagonally across the block.
+? How many different ways are there?
+If you try to draw them all, you'll be here forever. So just count how many ways there are to get to each corner.
+Along the bottom, there's only 1 way. You just keep going right. And up the side, there's only 1 way as well.
+Now look at this corner. There are 3 ways you could've just come from. From the left, from below, or from the diagonal.
+So add up those 3 numbers. 1, plus 1, plus 1. That's 3.
+The next one's 1 plus 3 plus 1. That's 5. And this one's 5, plus 5, plus 3. That's 13.
+So you never have to draw a single route. You just keep adding up 3 numbers.
+And it gets big really fast. By the time it's 3 blocks each way, it's 63.
+So the answer is 48,639.
+y: There's a bus that goes straight there.
+## 223 B WQ | The second best roads | j=cock
+5 villages need their roads clearing. The numbers are how many kilometres each road is.
+The cheapest way to join everybody up is 13 kilometres. That's 1, 2, 4 and 6. But now one of those roads might be blocked.
+? What's the cheapest one that's different?
+You don't have to start again. Just swap 1 road.
+Take one of the roads that you didn't use. Say it's this one, that's 3 long. If you add it in, you get a loop. A, B and C.
+So now you can take out any other road on that loop, and everybody's still joined up. Take out the longest one. That's the 2.
+So you put in a 3, and took out a 2. That's 1 kilometre more.
+Now try the others. If you add the 5, you make a loop with the 2 and the 4. So take out the 4. That's 1 more as well.
+And if you add the 7, the loop's got a 4 and a 6 in it. So take out the 6. That's 1 more again.
+So whichever one you go for, it only costs 1 extra.
+So the answer is 14 kilometres.
+j: We're the one that's still snowed in.

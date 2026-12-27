@@ -131,3 +131,55 @@ n: {one|1}, {two|2}, {three|3}, {four|4}, {five|5}, {six|6}.
 n: So the answer is {four|4} moves.
 h: They're still dirty.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ181 | the-fussy-round-table-181 | MAN GROUP | The fussy round table #181
+voices n=calm u=scot
+n: Man Group asked this question in a real interview.
+n: There are {eight|8} guests, and you've got one round table. You can use as many of them as you like.
+n: But everybody will only come if they're sat next to their favourite person. The arrows show who that is.
+n: What's the most people you can sit down?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Everybody's got {two|2} neighbours. So they only need {one|1} of those to be their favourite.
+n: Follow the arrows, and look for a loop. {two|2} likes {three|3}. {three|3} likes {four|4}. And {four|4} likes {two|2}. So sit those {three|3} round the table, and they're all happy.
+n: Now try to squeeze somebody else in. Number {five|5} likes number {four|4}. But if they sit next to {four|4}, they've pushed out number {two|2} or number {three|3}. And then somebody's favourite isn't next to them any more.
+n: So if you use a loop, that's it. You can't add anybody.
+n: The only other way is {two|2} people who like each other. That's {zero|0} and {one|1}. They could bring a chain of other people along on each side.
+n: But nobody else likes {zero|0} or {one|1}. So it's just the {two|2} of them.
+n: So {three|3} beats {two|2}.
+n: So the answer is {three|3} people. The other {five|5} can stay at home.
+u: I didn't want to come anyway.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ286 | sorting-the-queue-286 | BLACKROCK | Sorting the queue #286
+voices n=calm e=mark
+n: BlackRock asked this question in a real interview.
+n: {nine|9} people are waiting on stretchers. The reds need to be at the front, then the yellows, then the greens.
+n: In one go, you can swap any {two|2} stretchers.
+n: What's the fewest swaps?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: There are {three|3} of each. So the first {three|3} places are for the reds. The next {three|3} are for the yellows. And the last {three|3} are for the greens.
+n: Now look for the ones that are in the wrong place. Leave the other ones alone.
+n: There's a green in the red part. And there's a yellow in there as well.
+n: The best kind of swap fixes {two|2} people at once. So look for a pair that are in each other's places.
+n: This green's in the red part. And this red's in the green part. So swap them. That's {two|2} fixed, with {one|1} swap.
+n: This yellow's in the red part. And there's a red in the yellow part. Swap them.
+n: And there's {one|1} more pair. A green in the yellow part, and a yellow in the green part.
+n: That's {six|6} people in the wrong place, and every swap fixed {two|2} of them. So you can't beat it.
+n: So the answer is {three|3} swaps.
+e: I'm only here with my wife.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ448 | shuffling-the-queue-448 | FIVE RINGS | Shuffling the queue #448
+voices n=calm b=german
+n: Five Rings asked this question in a real interview.
+n: {six|6} people are waiting in a queue. In one move, you can take either of the first {two|2}, and send them to the back.
+n: You can do that as many times as you like.
+n: Which orders can you end up with?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Say you could only ever move the first person. Then the queue just goes round and round. You'd only get {six|6} different orders.
+n: So what does having {two|2} to pick from change?
+n: Look at the first {two|2}. A and B. If you send A to the back, and then B, they end up in the same order. A, then B.
+n: But if you send B first, and then A, now it's B, then A. So you've swapped them over.
+n: Then send everybody else to the back, one by one. Now the queue's just like it was before. But those {two|2} have swapped.
+n: So you can swap any {two|2} people who are next to each other. And if you can do that, you can sort them into anything you want. One swap at a time.
+n: So that's every single order. {six|6} times {five|5} times {four|4} times {three|3} times {two|2}.
+n: So the answer is all {seven hundred and twenty|720} of them.
+b: I was at the front.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

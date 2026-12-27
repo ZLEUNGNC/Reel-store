@@ -45,3 +45,83 @@
 - **QQ350 Burgers or wraps (call).** Shared picture: graph with burgers across and wraps up, two lines, the shaded area, the corner at 8 and 4. Bars for grill and hands filling up.
 - **QQ84 Eight stretches of road (call).** Shared picture: ring road with 8 coloured arcs and signed numbers, a small car. The minus 8 arc goes dark, the rest lights as one run.
 - **QQ263 Money for nothing (call).** Shared picture: triangle of three coins £ € $ with rate arrows. First way round: 100, 124, 112, 96. The other way: 100, 115, 126.50, 101.20.
+
+## Wave 2
+- **QQ397 Three tanks (normal).** Dunes at dawn, a jeep, cans dropped at 20 km and 53 km. The jeep really drives 5 trips on the first bit, 3 on the next, 1 on the last. Fuel gauge and km bar. Quip: man outside a shut petrol station.
+- **QQ101 Up and then down (normal).** 8 rooftops in a row in evening light, washing lines, height on each. Climb count and fall count appear under each roof as it's the top. Quip: woman holding a peg.
+- **QQ451 Furthest from help (normal).** Town map as a model on a table: 3 stations at (0,0) (8,0) (2,6), ground coloured by nearest. A flame walks to an edge, along it, to the meeting point. Three equal lines, 4.47. Quip: man at his window exactly there.
+- **QQ219 The wet floor (normal).** Hotel lobby 5 by 5 shiny tiles, 3 wet ones with puddles, a person really skids. Step counter. Quip: cleaner next to a yellow sign.
+- **QQ245 Two ladders (blueprint).** Alley front view, crossing at 1 m, heights A and B. The walls slide in and out for 1 m and 1.5 m, with a small table of the sum. Settles at 1.23. Quip: a man at the bottom of one ladder.
+- **QQ376 Four ambulances (blueprint).** 4 lanes from above, 5 gates light one at a time, ambulances numbered 1 to 4 by urgency swap. Then a tree of 2, 4, 8, 16 against 24. Quip: man holding up a thumb.
+- **QQ358 Same temperature (blueprint).** Globe from above, equator ring coloured warm to cool, two walkers opposite each other, a gap graph going from +10 through 0 to -10. Quip: Frenchman under an umbrella.
+- **QQ301 Cutting off the flood (blueprint).** 8 villages, road counts on links. A dotted line circles village 1 (5), then the group 1 2 5 6 (3 and 1). Quip: Scottish man in a rowing boat.
+- **QQ44 A cake for three (clay).** Round cake, three people A B C in three colours. 3 cuts, one trimmed, they take in order C, B, A. Trimmings cut again in small. Quip: B or C with an untouched plate.
+- **QQ293 Chocolate for seven (clay).** 7 kids with ages on tops, stacks of squares growing. First sweep left to right, then right to left, only changed stacks light up. Quip: the smallest one.
+- **QQ148 Evening out the slices (clay).** 3 plates, pizza slices hop at the same moment, a clock. Dotted level at 2. Quip: man looking under a slice.
+- **QQ38 Cutting up a baguette (clay).** Baguette of 9 marked bits, price tags for each length. Whole 29, then 4 4 1 = 39, then 3 3 3 = 42. Quip: man with one slice of cheese.
+- **QQ70 Five important junctions (village).** 11 junctions, four triangles in four colours, snowdrift lands on one at a time and what's cut off goes dark. Quip: woman at a snowed-up door.
+- **QQ182 Where should they meet (village).** Straight snowy road with km posts, 4 ploughs with prices, tug of war arrows left and right whose thickness is the price. Stand at 3, then 2. Quip: driver at km 2 with a flask.
+- **QQ287 Fewest buses (village).** 5 little buses on 5 coloured loops, only the loop being talked about lit. Bus 2, then the shared stop 3 or 8, bus 1, stop 4, bus 5, hospital. Quip: uncle leaning on a taxi.
+- **QQ334 Who do you ring first (village).** 7 cottages in the dark, windows light up as calls arrive. Starting at 6: three lit. Starting in the loop: five lit. Quip: grandpa beside a silent phone.
+- **QQ330 Two buttons (comic).** Tiny car on a number line, dashboard with A and R. Try creeping (6 presses), then overshoot to 7 and come back (5). Quip: the driver, wide-eyed.
+- **QQ443 Ants on a stick (comic).** Ants with little flags. One bump in close-up, flags swap. Then the flags go straight on while ants bounce. Quip: a frog in the pond looking up.
+- **QQ393 Ten hats (comic).** Ten people in five pairs. One pair up close: same hats, first right; different hats, second right. Then all five pairs with one tick each. Quip: one of them.
+- **QQ394 Tidying the plates (comic).** Stack 3 1 4 5 2 6 with numbers on the rims. Bottom two get a frame: stay. Four moves for real. Quip: man with a sponge.
+- **QQ491 Six floors in a row (hacker).** Lift panel, building beside it with a sliding frame of 6 floors. Extra 8 and 9 change to 6 and 7. Quip: man in the lift with a trolley.
+- **QQ99 Making the text fit (hacker).** Terminal with word blocks of the right length on lines of 10, gaps shown and cubed at the end. Greedy 66, then 54. Quip: woman holding a phone.
+- **QQ425 Magic stepping stones (hacker).** 14 numbered stones over a dark drop, matching numbers glow. 1, 2, 13, 14. Quip: girl with wet trainers.
+- **QQ433 One bracket too many (hacker).** Big line of brackets ()())(), a counter walks along and goes to -1. Delete each of the three, results below, two are the same. Quip: man with a mug.
+- **QQ11 Frogs up the beach (paper).** Beach grid with paper frogs, a line of shells. Small jumps for 1 row and 2 rows for real, counts 2 4 8 20. Then squares glow by score, shrinking from the target. Quip: a frog lying down at the bottom.
+- **QQ143 The longest stream (paper).** 4 by 4 paper hills of real height, numbers. Lengths 1, 2, 3, 4 fill in from the lowest up. Then the stream runs 9 6 2 1. Quip: woman with a mop at the bottom.
+- **QQ252 The tallest arch (paper).** Paper viaduct with 10 arches, limits as little flags over 2, 5 and 7. Left to right sweep goes too high at 7, right to left pulls down, then climbs to 4. Quip: lorry driver.
+- **QQ498 Cutting up the tree (paper).** Tree with 5 weighed pieces, joins marked. Numbers that divide 18. Saw cuts twice, three equal piles on scales. Quip: man pointing up at a nest.
+- **QQ407 Five used tickets (noir).** Desk under a lamp, 5 tickets, map with 3 cities. In and out counts by city. London one out, Madrid one in. Quip: woman in dark glasses with a suitcase.
+- **QQ416 Walking in the fog (noir).** Street grid in fog from above, footprints drawing the spiral, compass. Last bit crosses the 4th at 1 step up. Quip: Scottish man under a street lamp.
+- **QQ388 A thousand keys (noir).** Bench with heaps. One key tested on a row of locks: small left, big right. The lock sorts the keys. Piles halve. Counter 250,000 against 23,000. Quip: gangster by a kicked-in door.
+- **QQ484 Three taxis home (noir).** Wet street, 3 taxis with up front and change. A wallet with £8 runs out in the bad order. Then 10. Quip: taxi driver.
+- **QQ242 Stacking the plates (vase).** Painted plates by size with numbers, stacks grow. Then 2, 3 and 6 stand alone in a row. Quip: man at a basin.
+- **QQ72 Fifteen people seven days (vase).** Frieze of 15 numbered walkers in 5 rows of 3, for each day (the week is in the checks). Follow number 1: two new friends a day, tally to 14. Quip: girl rubbing her foot.
+- **QQ454 The first move wins (vase).** Board of six-sided cells, red left to right, black top to bottom. Steal the plan: one spare stone put down, then copies. Quip: grandpa with cards.
+- **QQ408 Three liars in ten boats (vase).** Three ships, two messages that disagree, two versions that look the same. Then four ships with a vote. Then 4, 7, 10 with 1, 2, 3 liars. Quip: a captain winking.
+- **QQ275 Sandbags in layers (poster).** 6 spots, layers laid as long bands. Only the rises light: 3, 1, 2. Quip: man looking behind the wall.
+- **QQ439 Pulling out the blocks (poster).** Row of coloured numbered blocks. Take 2s (9), the lone 4 (1), 3s (9), 1s (4). Score adds up. Quip: girl with a box.
+- **QQ281 Who can you see (poster).** 6 people of real height from the side. Sight lines from the first to each, blocked ones stop at the blocker. Quip: the first one.
+- **QQ116 How many racks (poster).** Ring with 6 cords. Groups by number of reds in rows 1 1 3 4 3 1 1. A copy spins to match and is dropped. Quip: man with a purple cord.
+- **QQ144 Eight jobs (call).** Shared picture: jobs with arrows, two rows of hours filling. The slow plan with a gap, then the good one.
+- **QQ299 Win the league (call).** Shared picture: table with 80, 82, 80, 79 and bars up to 83. 9 wins to hand out, 8 slots, one left over.
+- **QQ300 What should you hire (call).** Shared picture: 4 foods, 4 machines, lines. Earn and spend bars.
+- **QQ378 One bad day (call).** Shared picture: 10 bars up and down, two running totals below. The minus 7 crossed out.
+
+## Wave 3
+- **QQ468 Air in the caves (normal).** Six caves cut open side on, blue water, a diver with a long hook. Outer caves go dim. Quip: man on the bank with sandwiches.
+- **QQ273 Sprinklers (normal).** Garden seen from the side at dusk, glow of fire far off. Each sprinkler's reach as an arc on the ground with a metre rule. Four come on. Quip: woman at a washing line, soaked.
+- **QQ251 Human chain (normal).** Beach with waves, 6 people with strengths on tops, the chain grows, weakest one marked, score beside. Quip: one of them in armbands.
+- **QQ29 The raft with three sides (blueprint).** Triangle raft, lines 3 4 5. A copy spins 60 degrees about a corner, small triangle of 3s appears, right angle marked. Quip: Scot on the raft.
+- **QQ123 Keeping the raft level (blueprint).** Round raft, three people as arrows 60 70 90. Arrows move end to end into a triangle, then go back as angles. Raft tips, then levels. Quip: woman holding her nose.
+- **QQ459 Fitting in the selfie (blueprint).** From above: you, 6 friends, a quarter-circle view turning. Angle on each. Quip: girl with her eyes shut.
+- **QQ237 Two plates of biscuits (clay).** Plates with stacks. Bad pairs line up: 1 2, 3 5, 4 7, 6 10, 8 13 with the gap growing. Quip: grandpa biting one.
+- **QQ269 Books on the shelf (clay).** 7 cookbooks, shelves 4 wide. Full shelves total 8, then 1 3 2 total 6. Heights measured at the side. Quip: girl by a microwave.
+- **QQ465 Three shopping bags (clay).** Shopping in a row with weights, cuts between with their cost, two cheapest glow. Quip: woman at the door.
+- **QQ280 Knocking on every door (village).** Doll's house with 7 rooms and doors, a small person walks, door counter. B in the middle glows. Quip: man in a shower cap.
+- **QQ52 How many ways across (village).** Model town grid, numbers appear on corners, three arrows feed each one. Pull back to 7 by 7. Quip: man at a bus stop.
+- **QQ223 The second best roads (village).** 5 villages, 4 chosen roads cleared. Add one, a loop lights, take the longest out. Three tries, each +1. Quip: man in a snowed-in porch.
+- **QQ181 The fussy round table (comic).** Arrows of who likes who. Loop of 3 sits. 5 squeezes in and pushes someone out. Pair 0 and 1. Quip: Scot at home on the sofa.
+- **QQ286 Sorting the queue (comic).** 9 stretchers with coloured blankets, three zones on the floor. Three swaps. Quip: man in a plastic chair.
+- **QQ448 Shuffling the queue (comic).** 6 people A to F. Send A then B, or B then A. The rest follow. Quip: man at the back.
+- **QQ6 Seven rings (hacker).** Bar with rings as glowing loops. Really do 1, 2 and 3 rings with a counter. Then the row of numbers doubling. Quip: man patting pockets.
+- **QQ327 Even cables (hacker).** 4 boxes with plug counts. Odd ones amber, even ones green. Two cables across, a loop runs round. Quip: uncle with a cable.
+- **QQ81 One free road (hacker).** Network S A B C T with seconds. The best route, boosted to 9. Then S A T with the 20 gone. Quip: man with an envelope.
+- **QQ160 Saving the strawberries (paper).** Three bunches in a paper punnet, mould spreading when tried, then rewound. Quip: girl with a jam jar.
+- **QQ476 Swapping the ice floes (paper).** Two rows of floes at real heights, a penguin or seal. Last pair swaps. Both rows checked. Quip: a small penguin.
+- **QQ225 How big is the lake (paper).** 5 by 5 paper hills. Rain, water rises and pours out at the 5. Water columns counted 3 4 4 3. Quip: grandpa in the rain.
+- **QQ361 One odd coin (noir).** Scales, 81 results as a grid splitting in 27s. 13 left, 13 right, 13 off. Quip: man biting a chocolate coin.
+- **QQ184 The biggest code (noir).** Two paper strips and a safe with 5 windows. Digits fly in, skipped ones go dark. Quip: man at the safe.
+- **QQ154 Couples at the table (noir).** Restaurant, 5 tables of two, threads between partners. Two swaps. Quip: the woman who was moved.
+- **QQ312 Changing the wheels (vase).** Chariot race round an oval, lap times on a tablet: 2 6 18 54, then with stops. Quip: the driver.
+- **QQ59 Hands across the table (vase).** 10 people round a table. One arm cuts the table in two. Small tables 1, 2, 3 for real, then the row of numbers. Quip: woman shaking water off.
+- **QQ345 Seven steps round the ring (vase).** 6 temples, counts on each roof after every step, empty ones dark. Quip: girl spinning.
+- **QQ85 Most rocks on one line (poster).** Field with a grid and 10 rocks. Diagonal of 3, then lines from (1,1) with their steepness, 4 light up. Quip: farmer with a sheep.
+- **QQ187 Do they fit perfectly (poster).** 5 tiles fly in. Areas add to 9. Dots on corners, pairs cancel, 4 left. Quip: woman with a bucket.
+- **QQ296 One change only (call).** Shared picture: airports with one-way prices. The £222 route with 3 hops crossed out, then £290.
+- **QQ145 Paying exactly (call).** Shared picture: bar from 1 to 60 filling, coins added at each gap.
+- **QQ190 Three busy shifts (call).** Shared picture: 8 bars, three frames. The greedy choice 22, then 23.

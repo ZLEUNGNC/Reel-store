@@ -130,3 +130,54 @@ n: For {two|2} liars, you need {seven|7}. For {three|3} liars, you need {ten|10}
 n: There are {ten|10} of them. So the answer is {three|3} liars.
 o: I'm not one of them.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ312 | changing-the-wheels-312 | D. E. SHAW | Changing the wheels #312
+voices n=calm g=mafia
+n: {D E Shaw|D. E. Shaw} asked this question in a real interview.
+n: It's a chariot race, and it's {four|4} laps. You've got {two|2} kinds of wheels.
+n: The first kind does a lap in {two|2} minutes. But they wear out. Every lap takes {three|3} times as long as the last one. The other kind starts at {three|3} minutes, and every lap takes {four|4} times as long.
+n: You can stop for new wheels whenever you like. It takes {five|5} minutes.
+n: What's the fastest you can finish?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Say you never stop. It's {two|2}, then {six|6}, then {eighteen|18}, then {fifty four|54}. That's {eighty|80} minutes.
+n: Say you stop after every lap. Then it's {two|2} every time. But you've stopped {three|3} times. So that's {eight|8}, plus {fifteen|15}. That's {twenty three|23}.
+n: So changing them's worth it. But not too often.
+n: On fresh wheels, the first lap's {two|2}. On old ones, the second lap's {six|6}. That's only {four|4} more. And stopping costs {five|5}. So do {two|2} laps before you stop.
+n: But the third lap would be {eighteen|18}. So definitely stop before that.
+n: So it's {two|2} and {six|6}. Stop for {five|5}. Then {two|2} and {six|6} again. That's {twenty one|21}.
+n: And the other wheels are slower on every single lap. So don't bother with them.
+n: So the answer is {twenty one|21} minutes.
+g: The horse needs a new wheel as well.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ59 | hands-across-the-table-59 | NOMURA | Hands across the table #59
+voices n=calm l=liz
+n: Nomura asked this question in a real interview.
+n: {ten|10} people are sitting round a table. They can shake hands across it. But no {two|2} handshakes are allowed to cross.
+n: And some people might not shake hands at all.
+n: How many different ways can that happen?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Start really small. With {one|1} person, there's just {one|1} way. With {two|2} people, they shake, or they don't. So that's {two|2}.
+n: With {three|3} people, either nobody does, or {one|1} of {three|3} pairs do. So that's {four|4}.
+n: Now pick {one|1} person, and look at just them. If they don't shake hands, you can forget about them. So it's the same as a table that's {one|1} smaller.
+n: If they do shake somebody's hand, that arm cuts the table in half. And nobody can reach across it.
+n: So now it's {two|2} smaller tables. And you already know the answers for those. So you just multiply them together.
+n: Then add up all of the different people they could've picked.
+n: So it builds up. {one|1}, {two|2}, {four|4}, {nine|9}, {twenty one|21}, {fifty one|51}, {one hundred and twenty seven|127}, {three hundred and twenty three|323}, {eight hundred and thirty five|835}. And the next one's the one you want.
+n: So the answer is {two thousand, one hundred and eighty eight|2,188} ways.
+l: My hands are wet, by the way.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ345 | seven-steps-round-the-ring-345 | FLOW TRADERS | Seven steps round the ring #345
+voices n=calm o=miku
+n: Flow Traders asked this question in a real interview.
+n: There are {six|6} temples in a ring. You start at one of them, and you take {seven|7} steps. Every step takes you to the temple next door, either way.
+n: How many ways are there to finish at the one that's opposite?
+n: Pause the video, try it yourself, and follow for more problems.
+n: You could write them all out. But there are {one hundred and twenty eight|128} different walks. So let's just count.
+n: Put a {one|1} where you start. That's {one|1} way of being there. Now take a step. You could've gone left, or right. So those both get a {one|1}.
+n: For the next step, every temple adds up the {two|2} on either side of it. So now it's {two|2} back at the start. And {one|1} in each of these.
+n: Do it again. This one gets {three|3}. And the opposite one gets {one|1} plus {one|1}. That's {two|2}.
+n: Did you notice that half of them are always empty? After an odd number of steps, you're always an odd number away.
+n: Keep going. After {five|5} steps, the opposite one's got {ten|10}. After {six|6}, it's empty again. But its {two|2} neighbours have got {twenty one|21} each.
+n: And on the seventh step, it's {twenty one|21} plus {twenty one|21}.
+n: So the answer is {forty two|42} ways.
+o: I'm so dizzy.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

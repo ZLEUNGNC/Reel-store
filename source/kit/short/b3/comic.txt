@@ -99,3 +99,43 @@ Then the 4 goes in after the 3. And the 5 goes in after the 4.
 1, 2, 3, 4, 5, 6.
 So the answer is 4 moves.
 h: They're still dirty.
+## 181 A MG | The fussy round table | u=scot
+There are 8 guests, and you've got one round table. You can use as many of them as you like.
+But everybody will only come if they're sat next to their favourite person. The arrows show who that is.
+? What's the most people you can sit down?
+Everybody's got 2 neighbours. So they only need 1 of those to be their favourite.
+Follow the arrows, and look for a loop. 2 likes 3. 3 likes 4. And 4 likes 2. So sit those 3 round the table, and they're all happy.
+Now try to squeeze somebody else in. Number 5 likes number 4. But if they sit next to 4, they've pushed out number 2 or number 3. And then somebody's favourite isn't next to them any more.
+So if you use a loop, that's it. You can't add anybody.
+The only other way is 2 people who like each other. That's 0 and 1. They could bring a chain of other people along on each side.
+But nobody else likes 0 or 1. So it's just the 2 of them.
+So 3 beats 2.
+So the answer is 3 people. The other 5 can stay at home.
+u: I didn't want to come anyway.
+## 286 B BR | Sorting the queue | e=mark
+9 people are waiting on stretchers. The reds need to be at the front, then the yellows, then the greens.
+In one go, you can swap any 2 stretchers.
+? What's the fewest swaps?
+There are 3 of each. So the first 3 places are for the reds. The next 3 are for the yellows. And the last 3 are for the greens.
+Now look for the ones that are in the wrong place. Leave the other ones alone.
+There's a green in the red part. And there's a yellow in there as well.
+The best kind of swap fixes 2 people at once. So look for a pair that are in each other's places.
+This green's in the red part. And this red's in the green part. So swap them. That's 2 fixed, with 1 swap.
+This yellow's in the red part. And there's a red in the yellow part. Swap them.
+And there's 1 more pair. A green in the yellow part, and a yellow in the green part.
+That's 6 people in the wrong place, and every swap fixed 2 of them. So you can't beat it.
+So the answer is 3 swaps.
+e: I'm only here with my wife.
+## 448 A FR | Shuffling the queue | b=german
+6 people are waiting in a queue. In one move, you can take either of the first 2, and send them to the back.
+You can do that as many times as you like.
+? Which orders can you end up with?
+Say you could only ever move the first person. Then the queue just goes round and round. You'd only get 6 different orders.
+So what does having 2 to pick from change?
+Look at the first 2. A and B. If you send A to the back, and then B, they end up in the same order. A, then B.
+But if you send B first, and then A, now it's B, then A. So you've swapped them over.
+Then send everybody else to the back, one by one. Now the queue's just like it was before. But those 2 have swapped.
+So you can swap any 2 people who are next to each other. And if you can do that, you can sort them into anything you want. One swap at a time.
+So that's every single order. 6 times 5 times 4 times 3 times 2.
+So the answer is all 720 of them.
+b: I was at the front.

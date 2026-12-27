@@ -100,3 +100,41 @@ So that's 4. It's better than any single village.
 And if you check every way of drawing the line, there are 127 of them, and nothing beats it.
 So the answer is 4 roads.
 p: We've got a boat.
+## 29 B JS | The raft with three sides | t=scot
+There's a raft, and it's a triangle. All 3 sides are the same length.
+You're standing somewhere on it. You're 3 metres from one corner, 4 from another one, and 5 from the last one.
+? How long's each side?
+3, 4 and 5. That's a famous right angled triangle. But these 3 lines all come out of the same spot. So they don't make a triangle at all.
+So make them. Take a copy of the raft, and spin it round one of the corners, by 60 degrees.
+All the sides are the same. So this side lands exactly on top of that one.
+Your 3 metre line spins as well. The old one and the new one are both 3, with 60 degrees in between. So that's a little triangle with every side 3.
+And now look at what's next to it. This side's 3. This one's 4. And this one's 5. There's your right angle.
+So the whole angle here is 60 plus 90. That's 150.
+Now you know 2 sides, and the angle in between them. That gives you the last one.
+So the answer is about 6.77 metres.
+t: Which way's the shore?
+## 123 B DR | Keeping the raft level | w=frwoman
+3 people are standing on the edge of a round raft. They weigh 60, 70 and 90 kilos.
+? Where should they stand, so that it doesn't tip over?
+If they all weighed the same, you'd just space them out evenly. But the heavy one would tip that over.
+So think of each person as an arrow. It points out from the middle, and it's as long as they are heavy.
+For the raft to be level, all 3 of the arrows have to cancel out.
+So put them end to end. 60, then 70, then 90. If they cancel out, you get back to where you started. So they've got to make a closed triangle.
+And there's only 1 triangle with sides of 60, 70 and 90.
+So now you just read off the angles. The 2 lighter ones need to be quite close together. That's 93 degrees apart.
+Then it's 138 on one side of the heavy one, and 129 on the other.
+So the answer is 93, 138 and 129 degrees apart.
+w: Nobody sneeze.
+## 459 A HR | Fitting in the selfie | f=frgirl
+You're standing here, taking a photo. Your camera can see a quarter of a circle.
+You've got 6 friends. One of them's standing right next to you, so they're always in it.
+? What's the most friends you can fit in one photo?
+It doesn't matter how far away they are. All that matters is the direction.
+So draw a line from you to each of them. And write down the angle.
+This one's at 0. These 2 are both at 45, one behind the other. This one's at 90. And this one's at 135.
+Now spin the camera round, slowly. It covers 90 degrees. So start it at 0, and it goes up to 90.
+That catches 0, 45, 45 and 90. So that's 4 of them.
+If you spin it on to get the last one, you go from 45 to 135. That's 4 as well. You gain one, and you lose one.
+So 4 is the best you can do. And then add on the one who's right next to you.
+So the answer is 5 friends.
+f: My eyes were shut.

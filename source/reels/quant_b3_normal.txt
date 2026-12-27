@@ -130,3 +130,53 @@ n: The last wet one's in the other direction. If you go for that, you miss both 
 n: So the answer is {six|6} steps.
 l: There's a sign, you know.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ468 | air-in-the-caves-468 | EY | Air in the caves #468
+voices n=calm p=german
+n: {E Y|EY} asked this question in a real interview.
+n: There are {six|6} caves in a line, joined up by tunnels. There's a tank of air in the first one, and a tank in the last one.
+n: You've got a long hook. So you can grab a tank from up to {two|2} caves away. And you've got to finish back where you started.
+n: What's the fewest tunnels you need to swim through?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: If you had to touch both of them, you'd swim the whole way there, and the whole way back. That's {ten|10} tunnels.
+n: But you don't. You can stop {two|2} caves short of each end.
+n: So the first tank's done, as long as you get to cave {three|3}. And the last one's done, if you get to cave {four|4}.
+n: So cross off the caves you never need to go in. That's these {two|2}, and these {two|2}.
+n: All that's left is cave {three|3} and cave {four|4}. And there's only {one|1} tunnel between them.
+n: So start in cave {three|3}. Hook the first tank. Swim to cave {four|4}. Hook the other one. Then swim back.
+n: Every tunnel that's left gets used twice. Once to go, and once to come back.
+n: So the answer is {two|2} tunnels.
+p: I've brought sandwiches.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ273 | sprinklers-along-the-garden-273 | BLOOMBERG | Sprinklers along the garden #273
+voices n=calm a=liz
+n: Bloomberg asked this question in a real interview.
+n: There's a fire coming. You've got a garden that's {twelve|12} metres long, and there's a sprinkler at every metre.
+n: Each one's got a different reach, on both sides. And some of them are broken.
+n: What's the fewest you need to turn on, so the whole garden's wet?
+n: Pause the video, try it yourself, and follow for more problems.
+n: You might start with the biggest. That's the one at the very end. It covers the first {four|4} metres. And you need it, because it's the only one that reaches the start.
+n: So now you're wet up to {four|4}. The next one has to join on. So only look at the ones that start at {four|4} or before.
+n: Out of those, pick the one that gets you the furthest. That's this one. It gets you to {seven|7}.
+n: Now do the same thing again. Which ones start at {seven|7} or before? The best one gets you to {nine|9}.
+n: And one more time. This one gets you all the way to {twelve|12}.
+n: Every time, you've gone as far as you possibly could. So nobody can do it with fewer.
+n: So the answer is {four|4} sprinklers.
+a: That's my washing.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ251 | human-chain-251 | MORGAN STANLEY | Human chain #251
+voices n=calm s=cock
+n: Morgan Stanley asked this question in a real interview.
+n: There are {six|6} people on a beach. The numbers are how strong they are. Somebody's in trouble, out in the waves.
+n: You need to make a chain. It has to have person {four|4} in it, and it can't have any gaps.
+n: A chain's only as good as its weakest person. So the score's the weakest one, times how many people there are.
+n: What's the best score you can get?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Start with just person {four|4}. They're a {seven|7}. So that's {seven|7} times {one|1}.
+n: Now add somebody. On one side, there's a {three|3}. On the other side, there's a {four|4}. Always take the stronger one. So that's {four|4} times {two|2}. That's {eight|8}.
+n: Next, there's a {five|5} on this side. The weakest one's still {four|4}. So it's {four|4} times {three|3}. That's {twelve|12}.
+n: Now that side's run out. So you've got to let the {three|3} in. It goes down to {three|3}, but now there are {four|4} of you. That's {twelve|12} again.
+n: Then there's a {four|4} behind them. The weakest is still {three|3}, and now there are {five|5} of you. That's {fifteen|15}.
+n: The last one's only a {one|1}. That's {one|1} times {six|6}. So leave them out.
+n: So the answer is {fifteen|15}.
+s: I can't actually swim.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

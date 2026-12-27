@@ -98,3 +98,28 @@ And 4 reds is the same as 2 blues. So that's 3 again. Then 1, and 1.
 1, 1, 3, 4, 3, 1, 1.
 So the answer is 14.
 b: Is there a purple one?
+## 85 A HS | Most rocks on one line | s=uncle
+10 rocks have landed in a field. You're building a fence, and it has to be one straight line.
+Every rock that's on the line gets caught.
+? What's the most rocks you can catch?
+The first thing you see is this diagonal. 1, 2, 3. That's 3 rocks. But is there anything better?
+So pick 1 rock, and stand on it. Now look at every other rock, and work out how steep the line to it is.
+If 2 of them have got the same steepness, they're on the same line.
+So try it from this one, in the corner. This one's 1 across, and 2 up. This one's 2 across, and 4 up. That's just as steep. And this one's 3 across, and 6 up. So that's the same again.
+So that's 3 rocks on one line, plus the one you're standing on.
+Do that from every rock, and you never miss anything. And nothing gets more than 4.
+So the answer is 4 rocks.
+s: My sheep's still going to get out.
+## 187 B DL | Do they fit perfectly | b=frwoman
+Here are 5 tiles. They're all different sizes.
+? When you put them down, do they make a perfect rectangle?
+There can't be any gaps, and nothing's allowed to overlap.
+First, add up the areas. 4, plus 1, plus 2, plus 1, plus 1. That's 9. And the outside's 3 by 3, so that's 9 as well.
+But that's not enough. You could have a gap in one place, and an overlap in another one. And it'd still add up.
+So look at the corners. Put a dot on every corner of every tile.
+In the middle, when tiles meet up properly, there's always an even number of dots. 2 or 4.
+There's only 1 kind of place where you get a single dot. That's the 4 corners on the outside.
+So go through and count them. 2, 2, 2, 2. Everything on the inside's got a pair. And there are exactly 4 on their own. And they're the right 4.
+So the area's right, and the corners are right. If both of them work, it has to be perfect.
+So the answer is yes.
+b: Who's doing the grouting?

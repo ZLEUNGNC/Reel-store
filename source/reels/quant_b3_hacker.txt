@@ -133,3 +133,54 @@ n: And the rest of the line's fine, so you can leave that alone.
 n: So the answer is {two|2} ways.
 r: Have you tried turning it off and on?
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ6 | seven-rings-6 | OLD MISSION | Seven rings #6
+voices n=calm c=scot
+n: Old Mission asked this question in a real interview.
+n: There's a lock with {seven|7} rings on a bar. You need to get them all off.
+n: You can always take the first ring off, or put it back on. But for any other ring, the one just before it has to be on, and all of the ones before that have to be off.
+n: How many moves does it take?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Start small. With {one|1} ring, it's {one|1} move. With {two|2} rings, take the second one off first. Then the first one. That's {two|2}.
+n: Now do {three|3}. To get ring {three|3} off, ring {two|2} has to be on, and ring {one|1} has to be off. So take ring {one|1} off. Then ring {three|3}.
+n: But now ring {one|1} needs to go back on, so that you can move ring {two|2}. So you're undoing the thing you just did.
+n: That's {five|5} moves. And it carries on like that. Every new ring makes you undo nearly everything.
+n: So the numbers go {one|1}, {two|2}, {five|5}, {ten|10}, {twenty one|21}, {forty two|42}.
+n: Look at the pattern. You double it. Then you double it, and add {one|1}. Then you double it again.
+n: So the last one's {forty two|42}, doubled, plus {one|1}.
+n: So the answer is {eighty five|85} moves.
+c: I've lost the key for it now.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ327 | even-cables-327 | AKUNA CAPITAL | Even cables #327
+voices n=calm v=uncle
+n: Akuna asked this question in a real interview.
+n: There are {four|4} boxes. {one|1} and {two|2} are joined up with a cable. And so are {three|3} and {four|4}.
+n: You're allowed to add up to {two|2} more cables. But you can't join the same {two|2} boxes twice.
+n: Can every box have an even number of cables?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Right now, they've all got {one|1}. So they're all odd.
+n: Every cable's got {two|2} ends. So when you add one, it changes {two|2} boxes. An odd one turns even, and an even one turns odd.
+n: There are {four|4} odd boxes. So {one|1} cable can only ever fix {two|2} of them. So you're going to need both.
+n: So pair them up. You can't go from {one|1} to {two|2}, because they're already joined. And you can't go from {three|3} to {four|4}.
+n: So go across. Join {one|1} to {three|3}. Now they've both got {two|2}.
+n: Then join {two|2} to {four|4}. And now they've both got {two|2} as well.
+n: And it makes one big loop. That's not a coincidence. On a loop, there's always one cable coming in, and one going out.
+n: So the answer is yes.
+v: Which one's the wifi?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ81 | one-free-road-81 | SQUAREPOINT CAPITAL | One free road #81
+voices n=calm m=german
+n: Squarepoint asked this question in a real interview.
+n: A message has to get from S to T. The numbers are how many seconds each cable takes.
+n: And you've got one boost. You can use it on {one|1} cable, and that one takes no time at all.
+n: What's the fastest you can do it?
+n: Pause the video, try it yourself, and follow for more problems.
+n: First, forget about the boost. The fastest way's along the bottom. {nine|9}, plus {two|2}, plus {seven|7}. That's {eighteen|18} seconds.
+n: So the obvious thing is to use the boost on that, on the slowest cable. That's the {nine|9}. So now it's {nine|9} seconds.
+n: But that's only the best way, because you didn't have a boost. Now that you've got one, everything changes.
+n: So look at the really bad route. S to A is {four|4}. Then A to T is {twenty|20}. That's {twenty four|24} seconds. You'd never go that way.
+n: But put the boost on the {twenty|20}. And it's gone.
+n: So the whole thing takes {four|4} seconds.
+n: So don't fix the best route. Look for the route that's only got {one|1} thing wrong with it.
+n: So the answer is {four|4} seconds.
+m: I just sent a letter.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

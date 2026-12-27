@@ -102,3 +102,43 @@ A 3's worth £14. A 6 is best as 2 of those. That's £28.
 And a 9's best as 3 of them. That's £42, and there's nothing left over.
 So the answer is £42.
 b: I only wanted a sandwich.
+## 237 A OP | Two plates of biscuits | g=grandpa
+There are 2 plates. One's got 8 biscuits, and the other one's got 13.
+You take turns. You can take as many as you like from one plate. Or you can take the same number from both of them. Whoever takes the last biscuit wins.
+? If you go first, can you win?
+Work backwards. If you leave your friend with 1 and 2, they're stuck. Whatever they do, you can take the rest.
+So 1 and 2 is a bad one to be left with. What's the next one?
+It's 3 and 5. Whatever you do from there, your friend can put you on 1 and 2, or just win straight away.
+And there's a pattern. The gaps go up by 1 every time. 1 and 2. 3 and 5. 4 and 7. 6 and 10.
+And you always start with the smallest number that hasn't been used yet.
+So the next one starts with 8. And the gap's 5. So it's 8 and 13.
+And that's exactly what you've been given. So whatever you do, your friend can put you on another bad one.
+So the answer is no. Ask them to go first.
+g: These are a bit stale.
+## 269 B BA | Books on the shelf | r=priya
+You've got 7 cookbooks, and they have to stay in this order. Each shelf's 4 wide.
+A shelf has to be as tall as its tallest book.
+? What's the lowest total height you can get?
+The obvious thing is to fill up every shelf, before you start the next one.
+So the first shelf gets this one, and this big one. That's 3 high. The next shelf gets the other big one, and 2 little ones. So that's 3 high as well.
+Then the last shelf's 2. So that's 8 altogether.
+But look what happened. You had 2 tall books, and you put them on different shelves. So you paid for the height twice.
+So put them together. Leave the first book on its own. That's only 1 high.
+Then the 2 big ones share a shelf. That's 3. They fill it up exactly.
+And then all of the little ones go on the last shelf. That's 2.
+1, plus 3, plus 2.
+So the answer is 6. And the first shelf's nearly empty.
+r: I only ever use the microwave.
+## 465 A RB | Three shopping bags | c=liz
+Here's your shopping, in the order it came off the till. You're splitting it into 3 bags, without changing the order.
+The strain on a bag's just the first thing in it, plus the last thing in it.
+? What's the lowest total strain?
+You could try every way of splitting it. But let's look at what really changes.
+The very first thing's always the start of a bag. And the very last thing's always the end of one. So those 2 always count. That's 1 plus 1.
+Now make a cut somewhere. The thing before it is the end of one bag. And the thing after it is the start of the next one. So both of those count as well.
+So every cut just costs you the 2 things on either side of it.
+So write down what each cut costs. 5, 6, 7, 7, 5 and 4.
+You need 2 cuts. So just take the 2 cheapest. That's 4 and 5. So that's 9.
+And add on the 2 ends. That's 11.
+So the answer is 11.
+c: You forgot the milk.

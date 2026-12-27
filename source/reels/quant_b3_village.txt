@@ -131,3 +131,55 @@ n: So you can't reach everybody with just {one|1} call.
 n: So the answer is anybody in the loop. {one|1}, {two|2} or {three|3}.
 a: Nobody ever rings me.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ280 | knocking-on-every-door-280 | KPMG | Knocking on every door #280
+voices n=priya k=scot
+n: {K P M G|KPMG} asked this question in a real interview.
+n: There's a fire in this building, and you've got to warn everybody. There are {seven|7} rooms, and the lines are the doors.
+n: You can start in any room. And you're allowed to go back through a room you've already been in.
+n: What's the fewest doors you need to go through?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: There are {seven|7} rooms. So if you never went back on yourself, it'd be {six|6} doors.
+n: But look at rooms D and F. They've only got {one|1} door each. So if you go in, you've got to come back out the same way.
+n: And they both open into B. So B's in the middle of everything.
+n: You can start in one dead end, or you can finish in one. That saves you from coming back out.
+n: But look at what else is hanging off B. There's A and G over here. They're a little pair. And C and E are another pair. So that's {four|4} separate bits.
+n: You can start in one bit, and finish in another one. But for the {two|2} in the middle, you've got to come back to B again.
+n: So that's {two|2} extra doors. {six|6} plus {two|2}.
+n: Start with A and G. Then B, C, E. Back to B, then D. Back to B, then F.
+n: So the answer is {eight|8} doors.
+k: I'm in the bath.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ52 | how-many-ways-across-52 | JPMORGAN CHASE | How many ways across #52
+voices n=priya y=frman
+n: {J P Morgan|JPMorgan} asked this question in a real interview.
+n: There's a grid of streets. You want to get from this corner to the opposite one. It's {seven|7} blocks each way.
+n: At every corner, you can go right, up, or diagonally across the block.
+n: How many different ways are there?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: If you try to draw them all, you'll be here forever. So just count how many ways there are to get to each corner.
+n: Along the bottom, there's only {one|1} way. You just keep going right. And up the side, there's only {one|1} way as well.
+n: Now look at this corner. There are {three|3} ways you could've just come from. From the left, from below, or from the diagonal.
+n: So add up those {three|3} numbers. {one|1}, plus {one|1}, plus {one|1}. That's {three|3}.
+n: The next one's {one|1} plus {three|3} plus {one|1}. That's {five|5}. And this one's {five|5}, plus {five|5}, plus {three|3}. That's {thirteen|13}.
+n: So you never have to draw a single route. You just keep adding up {three|3} numbers.
+n: And it gets big really fast. By the time it's {three|3} blocks each way, it's {sixty three|63}.
+n: So the answer is {forty eight thousand, six hundred and thirty nine|48,639}.
+y: There's a bus that goes straight there.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ223 | the-second-best-roads-223 | WORLDQUANT | The second best roads #223
+voices n=priya j=cock
+n: {World Quant|WorldQuant} asked this question in a real interview.
+n: {five|5} villages need their roads clearing. The numbers are how many kilometres each road is.
+n: The cheapest way to join everybody up is {thirteen|13} kilometres. That's {one|1}, {two|2}, {four|4} and {six|6}. But now one of those roads might be blocked.
+n: What's the cheapest one that's different?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: You don't have to start again. Just swap {one|1} road.
+n: Take one of the roads that you didn't use. Say it's this one, that's {three|3} long. If you add it in, you get a loop. A, B and C.
+n: So now you can take out any other road on that loop, and everybody's still joined up. Take out the longest one. That's the {two|2}.
+n: So you put in a {three|3}, and took out a {two|2}. That's {one|1} kilometre more.
+n: Now try the others. If you add the {five|5}, you make a loop with the {two|2} and the {four|4}. So take out the {four|4}. That's {one|1} more as well.
+n: And if you add the {seven|7}, the loop's got a {four|4} and a {six|6} in it. So take out the {six|6}. That's {one|1} more again.
+n: So whichever one you go for, it only costs {one|1} extra.
+n: So the answer is {fourteen|14} kilometres.
+j: We're the one that's still snowed in.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
