@@ -193,7 +193,7 @@ F.QQ94 = lesson({
 const RC = 2.2; const keyOf = () => G(T(.21, .085, '#d9d7cf', 0, 1.17, 0, 24), B(.14, .6, .09, '#d9d7cf', 0, 1.42, 0), B(.14, .09, .09, '#d9d7cf', .12, 1.72, 0), B(.19, .09, .09, '#d9d7cf', .14, 1.9, 0), R(.2, .18, .14, '#8a8a8a', 0, 1.33, 0, .03));
 const DEG = PI / 4; const UP = i => [sin(i * DEG), cos(i * DEG)];
 F.QQ98 = lesson({
-  skin: SK.noir, n: 13, ask: 4, feats: ['Logic games', 'Brainteasers', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'spy*.6', cy: [850, 960, 725], y0: 992, rowZ: 45, rowH: 63,
+  skin: SK.noir, n: 13, ask: 4, feats: ['Logic games', 'Brainteasers', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'spy*.6', cy: [850, 960, 692], y0: 992, rowZ: 45, rowH: 63,
   facts: [['2@8', '', '8 keys'], ['2@same', 'all feel', 'the same'], ['3@flipped', 'ring can', 'spin and flip', 'g']],
   cast: { k: ['s1 h:bun/grey t:robe/grey l:char f:black lash nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }] }, acts: { 12: 'k:flat+point', 13: 'k:smug+point' },
   work: [['6@feel', '1 cap: its neighbours swap'], ['7@before', '2 caps: a flip looks the same'], ['9@gaps', '3 caps, gaps {g|1, 2, 5}'], ['10@tell', 'all different: only one way']], answer: ['11@3', '3 caps'],
@@ -220,7 +220,7 @@ F.QQ98 = lesson({
     const CAP = [[0, []], [w(3, 'caps'), [0]], [s.u[3].s - .2, []], [w(6, '1', -.1), [0]], [t7 - .1, []], [w(7, '2', -.1), [0, 3]], [w(7, 'Wherever'), [0, 2]], [t8 + .05, []], [w(8, '3', -.1), [0, 1, 3]]];
     s.cap = t => { let v = CAP[0]; for (const c of CAP) if (t >= c[0]) v = c; return v; }; s.T = { t6, t7, t8, f7a, f7b, q0 };
     const turn = w(12, 'door', -.2), open = w(12, 'locked', -.25); s.sfx.push({ n: 'click', t: 1.6, g: .6 }, { n: 'slide', t: w(3, 'spin'), g: .3 }, { n: 'swoop', t: w(6, 'flip'), g: .35 }, { n: 'swoop', t: f7a, g: .35 }, { n: 'swoop', t: f7b, g: .35 }, { n: 'slide', t: w(10, 'spin'), g: .3 }, { n: 'swoop', t: w(10, 'flip'), g: .35 }, ...CAP.filter(c => c[1].length).map(c => ({ n: 'pop', t: c[0], g: .5 })), { n: 'click', t: turn, g: .7 }, { n: 'creak', t: open, g: .6 });
-    view(s, [k0, [{ t: .95 }, [0, RC + .2, 22], [0, RC, 0], 34, 1.6], [{ t: q0 }, [-1.2, 2.2, 14.5], [.55, 1.3, -2.8], 34, .9]], .08);
+    view(s, [k0, [{ t: .95 }, [0, RC + .2, 23], [0, RC, 0], 34, 1.6], [{ t: q0 }, [-1.2, 2.2, 14.5], [.55, 1.3, -2.8], 34, .9]], .08);
     s.labA = t => 1 - cl((t - q0) / .25);
     return t => { const gone = t > q0 + .1; ring.visible = !gone; torch.visible = !gone; ring.position.set(0, RC, 0); ring.quaternion.copy(s.Q(t));
       const [from, on] = s.cap(t); caps.forEach((c, i) => { c.visible = i < on.length; if (!c.visible) return; const [x, y] = UP(on[i]), d = 1 - cl((t - from) / .25); c.position.set(x * 1.17, y * 1.17, d * d * 2); });
@@ -239,8 +239,8 @@ F.QQ98 = lesson({
     // three caps: the gaps between them
     if (t > M.t8 && t < M.q0 && s.cap(t)[1].length === 3) { const keys = [0, 1, 3];
       if (past('9@first') && t < k.at('9@gaps')) ['9@first', '9@second', '9@fourth'].forEach((wd, n) => { if (past(wd)) { const c = kp(keys[n], 2.3); k.disc(String(keys[n] + 1), c[0], c[1], 38, 'g', { k: on(wd, .25) }); } });
-      if (past('9@gaps')) [[0, 1, '1', '9@1'], [1, 3, '2', '9@2'], [3, 8, '5', '9@5']].forEach(([a, b, n, wd]) => { if (!past(wd)) return; const q = on(wd, .3), pts = N(25, j => kp(lerp(a + .14, b - .14, j / 24 * q), 2.16)); k.pts(pts, n === '5' ? 'w' : 'g', 10); const c = kp((a + b) / 2, 2.36); k.disc(n, c[0], c[1], 36, n === '5' ? 'w' : 'g', { k: q }); });
-      if (past('10@Now')) { const c = kp(0, 0); k.tag('key 1', kp(0, .5), 'g', { k: on('10@Now', .2), z: 44 }); } }
+      if (past('9@gaps')) [[0, 1, '1', '9@1'], [1, 3, '2', '9@2'], [3, 8, '5', '9@5']].forEach(([a, b, n, wd]) => { if (!past(wd)) return; const q = on(wd, .3), pts = N(25, j => kp(lerp(a + .14, b - .14, j / 24 * q), 2.12)); k.pts(pts, n === '5' ? 'w' : 'g', 10); const c = kp((a + b) / 2, 2.27); k.disc(n, c[0], c[1], 36, n === '5' ? 'w' : 'g', { k: q }); });
+      if (past('10@Now')) { const c = kp(0, 0); k.tag('key 1', kp(0, .68), 'g', { k: on('10@Now', .2), z: 44 }); } }
   },
 });
 export default F;
