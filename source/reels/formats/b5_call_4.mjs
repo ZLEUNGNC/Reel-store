@@ -20,7 +20,7 @@ const U = v => v / PU;
 const stage = (s, wall) => { people(s); s.add(Q(12, 14, wall + '!', 0, 0, -2.5)); view(s, [[{ t: 0 }, [0, 0, DZ], [0, 0, 0], 34, 0]], 0); };
 // where the window is now. ky stretches heights while the window is still tall
 const geo = (s, t) => { const L = layout(s, t, 968), c = wp(L.cx, L.cy), ky = 1 + .5 * cl((L.h - 658) / 496); return { L, c, ky, X: v => c[0] + U(v), Y: v => c[1] - U(v), W: (x, y) => [L.cx + x, L.cy + y] }; };
-const frame = (s, t) => { const G_ = geo(s, t); pose(s, t, G_.L); if (bigK(s, t)) { const i = s.TL.findIndex(q => q[0] === s.jk); s.TL[i][1].scale.x *= .86; if (i === 2) s.P.l.root.position.y -= .42; else s.P[s.jk].root.position.y -= .36; } hands(s, G_.L); return G_; };
+const frame = (s, t) => { const G_ = geo(s, t); pose(s, t, G_.L); if (bigK(s, t)) { const i = s.TL.findIndex(q => q[0] === s.jk); s.TL[i][1].scale.x *= .86; if (i === 2) s.P.l.root.position.y -= .42; else s.P[s.jk].root.position.y -= s.low || .36; } hands(s, G_.L); return G_; };
 // hands hang lower than their own little window, and would show at the top of the next one down
 const hands = (s, L) => { const v = new THREE.Vector3(); s.TL.forEach(([k], i) => { const p = s.P[k], y0 = wp(0, L.tile(i)[1] + THT + 6)[1]; p.root.updateMatrixWorld(true); p.arms.forEach(a => { a.h.getWorldPosition(v); a.h.visible = k === s.jk && bigK(s, s.t_) > 0 || v.y > y0; }); }); };
 // a block given by its edges, in window pixels
@@ -45,7 +45,7 @@ F.QQ311 = lesson({
   cast: { ...cast, s: ['s2 h:crop/brown t:tee/teal l:navy nomark hat:party', 0, 0, 0, { to: 'cam', nolook: 1 }] },
   acts: { 1: 'm:smile+rest', 2: 'm:happy', 3: 'm:worry', 4: 'm:think+chin', 6: 's:smug+rest, m&l:neutral', 7: 'l:sus+chin, s:worry', 8: 's:happy', 9: 'l:smug', 10: 's:think', 11: 'l:happy+rest', 12: 'm:happy, l:happy, s:happy', 13: 's:shock+rest, m&l:sus', 14: 'm:smile, l:laugh, s:nerv' },
   set(s) {
-    s.jk = 's'; stage(s, '#2b2350'); const w = (n, q, o = 0) => s.wt(n, q) + o;
+    s.jk = 's'; s.low = .62; stage(s, '#2b2350'); const w = (n, q, o = 0) => s.wt(n, q) + o;
     const folk = AT.map((p, i) => guy(['#6c8cff', '#7b8196', '#4fbf7a'], { skin: ['#f0c29a', '#b9784f', '#e8b48a', '#8a5638', '#f3cba6', '#c98d63', '#e8b48a', '#a86c46', '#f0c29a'][i], hair: ['#d8d8de', '#2a1c16', '#7a4a22', '#14100e', '#c9702e', '#2a1c16', '#e0b64a', '#3a2a20', '#14100e'][i], tie: i === 0 ? '#e0383e' : MID_.includes(i) ? '#ffc64d' : null }));
     const hats = AT.map((p, i) => partyHat(['#ff5f8f', '#4fd2ff', '#ff5f8f', '#4fd2ff', '#ff5f8f', '#4fe08c', '#b78bff', '#ffb13d', '#4fd2ff'][i])), halos = AT.map(() => D(U(64), '#ffc64d!', 0, 0, U(-50), 32)), links = AT.map((p, i) => i ? [rod([0, 0, 0], [0, 1, 0], U(5), '#8fa3dd'), rod([0, 0, 0], [0, 1, 0], U(8), '#ff5560!')] : null);
     const balloon = c => G(S(U(30), c, 0, 0, 0, 2).sc(1, 1.2, 1), B(U(3), U(80), U(3), '#c9d2ee', 0, U(-112), 0)), bal = [balloon('#ff5f8f'), balloon('#ffc64d'), balloon('#4fe08c')];
@@ -84,7 +84,7 @@ F.QQ311 = lesson({
   },
 });
 // ------------------------------------------------------------------ 71 · two tables. Eight guests, a line between those who clash, and two tables to colour them by
-const NAME = ['Ann', 'Bo', 'Cy', 'Di', 'Ed', 'Fay', 'Gus', 'Hal'], SEAT = [[0, 238], [-226, 148], [-278, -58], [0, -20], [278, -58], [226, 148], [-126, -232], [126, -232]];
+const NAME = ['Ann', 'Bo', 'Cy', 'Di', 'Ed', 'Fay', 'Gus', 'Hal'], SEAT = [[0, 226], [-226, 140], [-278, -58], [0, -20], [278, -58], [226, 140], [-126, -232], [126, -232]];
 const EDGE = [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5], [5, 0], [2, 6], [6, 7], [7, 4]], LOOP = [0, 5, 4, 7, 6, 2, 1], TAB = ['#7b8196', '#f0525c', '#3f86ff', '#2fbf6a'];
 const table = c => G(C(U(62), U(62), U(14), c, 0, U(8), 0, 28), C(U(64), U(70), U(10), shade(c, .72), 0, 0, 0, 28), C(U(9), U(9), U(46), '#c9d2ee', 0, U(-46), 0, 10), C(U(30), U(36), U(9), '#c9d2ee', 0, U(-52), 0, 20), ...[-1, 1].map(q => C(U(14), U(14), U(5), '#ffffff', U(q * 30), U(23), 0, 18)), C(U(8), U(6), U(26), '#ffe08a', 0, U(23), 0, 10));
 const car = () => { const red = '#e0473f'; return G(R(U(800), U(190), U(40), red, 0, U(-330), 0, U(30)), B(U(800), U(22), U(46), '#ffd9d4', 0, U(-146), 0), ...[-1, 1].map(q => rod([U(q * 385), U(-140), 0], [U(q * 275), U(330), 0], U(26), red)), R(U(610), U(62), U(40), red, 0, U(302), 0, U(28)), R(U(120), U(24), U(46), '#ffffff', U(215), U(-228), 0, U(10)), C(U(34), U(34), U(14), '#fff2b0', U(-300), U(-225), U(30), 20).rx(PI / 2)); };
@@ -124,7 +124,7 @@ F.QQ71 = lesson({
     EDGE.forEach(([a, b], j) => { const q = cl((t - w(3, 'line') + .15 - j * .12) / .3), red = j === 0 && t > w(3, '2') && t < w(3, 'table') + .5; const g_ = loopOn && inLoop(a, b); seg(a, b, red ? 'r' : g_ ? 'g' : '#a9bbf0', red || g_ ? 14 : 9, q, loopOn && !g_ ? .22 : 1); });
     const clash = (a, b, from, to) => { if (t < from || t > to) return; const q = cl((t - from) / .25); seg(a, b, 'r', 17, q); const A = P(a), B_ = P(b); k.cross((A[0] + B_[0]) / 2, (A[1] + B_[1]) / 2, 34, 'r', cl((t - from - .15) / .3), 14); };
     clash(6, 7, w(9, 'Gus'), w(10, 'start')); clash(1, 0, w(11, 'odd'), w(12, 'another'));
-    NAME.forEach((n, i) => { const [x, y] = s.pt(G_, i); k.tag(n, W(x, y + 70 * sz), 'w', { k: cl((t - 2.2 - i * .06) / .25), z: 40 }); });
+    NAME.forEach((n, i) => { const [x, y] = s.pt(G_, i); k.tag(n, W(x, y + 64 * sz), 'w', { k: cl((t - 2.2 - i * .06) / .25), z: 40 }); });
     if (t > w(9, 'together') && t < w(10, 'start')) k.tag('both blue', W(0, -298 * G_.ky), 'r', { k: cl((t - w(9, 'together')) / .25), z: 46 });
     if (t > w(11, '7') && t < w(12, 'another')) LOOP.forEach((i, j) => { const [x, y] = s.pt(G_, i); k.disc(String(j + 1), ...W(x + 46 * sz, y - 40 * sz), 25, 'g', { k: cl((t - w(11, '7') + .1 - j * .1) / .2) }); });
     if (t > w(11, 'odd') && t < w(12, 'another')) k.tag('both red', W(0, 130 * G_.ky), 'r', { k: cl((t - w(11, 'odd')) / .25), z: 46 });

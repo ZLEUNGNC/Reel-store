@@ -123,7 +123,7 @@ F.QQ340 = lesson({
         const toRow = e => { x = lerp(x, (i - 1.5) * 1.18, e); };
         if (t < t6) { if (i === 4) { toHat(eio((t - hide) / .7)); if (t > hide + .7) { back2 = true; y += .72 * eo((t - hide - .75) / .35); } } else toRow(eio((t - lay) / .6)); }
         else { const all = eio((t - t6) / .5); if (i === 4) { x = lerp(0, 2 * 1.14, all); y = lerp(-.03, 1.45, all); back2 = all < .5; toHat(eio((t - hide2) / .7)); if (t > hide2 + .7) { back2 = t < rise; y += .72 * eo((t - hide2 - .75) / .35) + .02; } if (t > rise) { y = lerp(y, -.02, eio((t - rise) / .5)); sc = lerp(.8, 1.05, eio((t - rise) / .5)); z = .3; } } else { x = lerp((i - 1.5) * 1.18, (i - 2) * 1.14, all); toRow(eio((t - first) / .6)); } }
-        o.visible = qd > 0 && cards; q.visible = back2; o.position.set(x, y, z); o.scale.setScalar(sc); });
+        o.visible = qd > 0 && cards && t < s.gst + .2; q.visible = back2; o.position.set(x, y, z); o.scale.setScalar(sc); });
       wheel.forEach(({ o, gold }, i) => { const q = cl((t - circ - i * .04) / .25); o.visible = (inCircle || again) && (again || q > 0); o.scale.setScalar(again ? 1 : Math.max(.01, back(q))); const step = (i - 10 + 13) % 13; let on = i === 10; if (inCircle) on ||= i === 1 && t > w(8, 'right', -.1); if (again) on ||= step >= 1 && step <= 4 && t > hops[step - 1]; gold.visible = on; o.position.z = on ? .12 : 0; });
       orders.forEach(({ o, a, b }, i) => { o.visible = inOrd; o.scale.setScalar(Math.max(.01, back(cl((t - ord - i * .1) / .25)))); const hot = (i === 0 && t > w(10, 'Small', -.1) && t < w(10, 'Large', -.1)) || (i === 5 && t > w(10, 'Large', -.1)); a.visible = !hot; b.visible = hot; });
       quip(t);
@@ -134,7 +134,7 @@ F.QQ340 = lesson({
     const rect = (x0, y0, x1, y1, c, q) => { if (q <= 0) return; const a = p(x0, y1), b = p(x1, y0); k.pts([[a[0], a[1]], [b[0], a[1]], [b[0], b[1]], [a[0], b[1]]], c, 11, { close: 1, a: q }); };
     if (past('3@say') && !past(6)) k.tag('not a word', p(0, 2.5), 'w', { k: on('3@say', .25), z: 50 });
     if (past('6@suits') && t < M.hide2) { if (!past('6@5')) ['s', 'h', 'd', 'c'].forEach((q, i) => k.tag(['spades', 'hearts', 'diamonds', 'clubs'][i], p((i - 1.5) * 1.45, -.1), i === 1 || i === 2 ? 'g' : 'w', { k: cl((t - at('6@suits') - i * .08) / .25), z: 44 }));
-      const q = on('6@same', .3); for (const i of [0, 4]) rect((i - 2) * 1.14 - .55, .7, (i - 2) * 1.14 + .55, 2.2, 'g', q); if (past('6@same')) k.tag('same suit', p(0, 2.55), 'g', { k: q, z: 52 }); }
+      const q = on('6@same', .3); for (const i of [0, 4]) rect((i - 2) * 1.14 - .55, .7, (i - 2) * 1.14 + .55, 2.2, 'g', q); if (past('6@same')) k.tag('same suit', p(0, 2.42), 'g', { k: q, z: 52 }); }
     if (past('7@first') && t < M.circ) { rect(-1.5 * 1.18 - .57, .7, -1.5 * 1.18 + .57, 2.2, 'g', on('7@first', .3)); k.tag('suit', p(-1.77, 2.55), 'g', { k: on('7@suit', .25), z: 52 }); }
     // round the circle
     const arc = (n, c, q, r = 1.17) => { if (q <= 0) return; const pts = N(n * 6 + 1, i => { const a = PI / 2 - (10 + i / 6) * TAU / 13; return [r * cos(a), CY + r * sin(a), .1]; }); k.path(pts, c, 10, { k: q }); };
@@ -143,7 +143,7 @@ F.QQ340 = lesson({
       else k.tag('13 spades', p(0, CY), 'w', { k: cl((t - M.circ - .4) / .25), z: 56 });
       if (past(9) && !past('9@3')) k.tag('need: 1 to 6', p(0, CY - .45), 'w', { k: on('9@need', .25), z: 46 }); if (past('9@3')) k.tag('3 cards left', p(0, CY - .45), 'w', { k: on('9@3', .25), z: 46 }); }
     if (t > M.ord && t < M.back11) { ORDERS.forEach((o, i) => { const v = p(OX(i) - .55, OY(i) - .1), hot = (i === 0 && past('10@Small') && !past('10@Large')) || (i === 5 && past('10@Large')); k.disc(String(i + 1), v[0], v[1], 36, hot ? 'g' : 'w', { k: cl((t - M.ord - i * .1) / .25) }); });
-      if (past('10@Small') && !past('10@Large')) k.tag('small medium large', p(0, 2.55), 'g', { k: on('10@Small', .25), z: 46 }); if (past('10@Large')) k.tag('large medium small', p(0, 2.55), 'g', { k: on('10@Large', .25), z: 46 }); }
+      if (past('10@Small') && !past('10@Large')) k.tag('small medium large', p(0, 2.4), 'g', { k: on('10@Small', .25), z: 46 }); if (past('10@Large')) k.tag('large medium small', p(0, 2.4), 'g', { k: on('10@Large', .25), z: 46 }); }
     if (t > M.back11 && t < M.row12) { arc(4, 'g', cl((t - M.hops[0] + .2) / (M.hops[3] - M.hops[0] + .2))); M.hops.forEach((h, j) => num(j + 1, 'g', cl((t - h) / .2))); k.tag('start: J', p(0, CY + .1), 'w', { k: on('11@start', .25), z: 46 }); if (t > M.hops[3]) k.tag('4 on: the 2', p(0, CY - .4), 'g', { k: cl((t - M.hops[3]) / .25), z: 46 }); }
     if (t > M.row12 + .3 && !past(13)) { if (past('12@first')) { rect(-1.77 - .57, .7, -1.77 + .57, 2.2, 'g', on('12@first', .3)); k.tag('suit', p(-1.77, 2.55), 'g', { k: on('12@suit', .25), z: 52 }); } if (past('12@other')) { rect(-.59 - .57, .7, 1.77 + .57, 2.2, 'w', on('12@other', .3)); k.tag('number: 4', p(.59, 2.55), 'w', { k: on('12@number', .25), z: 52 }); } }
   },

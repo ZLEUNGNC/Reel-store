@@ -53,7 +53,7 @@ F.QQ487 = lesson({
     GA.push([J.catch, 4, .45]); GB.push([J.catch, 3.55, 0]);
     s.TH = TH; s.GA = GA; s.GB = GB; s.sfx.push(...TH.slice(1).map(k => ({ n: 'tick', t: k[0], g: .2 })), { n: 'thud', t: J.catch + .3, g: .5 }, { n: 'horn', t: J.bus + .2, g: .3 });
     const el = 52, k0 = intro(s, sign_('XTX MARKETS', 'Catch the thief #487'), 0, 3.6, 2.6, { rx: -el * PI / 180 });
-    orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.6], h: 5.84, el }, 0], [{ t: .95 }, cam(0, .4, 132, el), 1.8], ['4+-.45', cam(0, .4, 134, el), 1], [{ t: s.u[5].s - .82 }, cam(0, .4, 122, el, .65), .7], [{ t: J.bus - .1 }, cam(-.35, 1.2, 255, 9, 5.2), 1.0]], .1);
+    orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.6], h: 5.84, el }, 0], [{ t: .95 }, cam(0, .4, 132, el), 1.8], ['4+-.45', cam(0, .4, 134, el), 1], [{ t: s.u[5].s - .82 }, cam(0, .4, 121, el, .52), .7], [{ t: J.bus - .1 }, cam(-.35, 1.2, 255, 9, 5.2), 1.0]], .1);
     s.labA = t => 1 - cl((t - J.bus + .1) / .3);
     return t => {
       th.position.set(...way(TH, t)); A.position.set(...way(GA, t)); Bc.position.set(...way(GB, t));
@@ -72,12 +72,12 @@ F.QQ487 = lesson({
     if (past('3@guards') && !past(4)) { if (!past('3@thief')) [s.GA, s.GB].forEach(q => { const p = head(q); k.tag('GUARD', [p[0], p[1]], 'b', { k: on('3@guards', .3), z: 40 }); }); else { const p = head(s.TH); k.tag('then him', [p[0], p[1]], 'r', { k: on('3@thief', .3), z: 44 }); } }
     if (past(4) && !past(6)) { const q = head(s.TH, 2.15); k.disc('?', q[0], q[1], 40, RD, { k: on(4, .3), tc: WH }); }
     if (past('6@square') && t < J.two) { const i0 = J.sq; [[1, 1], [2, 1], [2, 2], [1, 2]].forEach(([i, j], n) => { const p = P([gx(i), .08, gx(j)]); k.disc(String(n + 1), p[0], p[1], 24, YL, { k: cl((t - i0 - n * .12) / .25) }); }); }
-    if (past('6@safe') && t < J.two) { const p = head(s.TH, 2.05); k.tag('SAFE', [p[0], p[1]], 'n', { k: on('6@safe', .3), z: 48 }); }
+    if (past('6@safe') && t < J.two) { const p = head(s.TH, 1.6); k.tag('SAFE', [p[0], p[1]], 'n', { k: on('6@safe', .3), z: 48 }); }
     if (past('7@level') && t < J.run) { const p = head(s.GA, 1.95); k.tag('same across', [p[0], p[1]], 'b', { k: on('7@level', .3), z: 40 }); if (t > J.lvy + .7) { const q = head(s.GB, 1.95); k.tag('same up-down', [Math.max(150, q[0]), q[1]], 'b', { k: cl((t - J.lvy - .7) / .3), z: 40 }); } }
     const lab_ = (keys, str, q, y) => { if (q <= 0) return; const p = head(keys, y); k.tag(str, [Math.min(930, Math.max(150, p[0])), p[1]], 'b', { k: q, z: 42 }); };
     if (past('8@copies') && t < J.stop) { lab_(s.GA, 'copies', on('8@copies', .3)); lab_(s.GB, 'closes in', on('8@closes', .3)); }
     if (past('8@closer') && !past(9)) { lab_(s.GA, 'closer', on('8@closer', .3)); lab_(s.GB, 'closer', on('8@closer', .3)); }
-    if (past('9@corner') && t < J.catch + .2) { const p = P([gx(4), .1, gx(0)]); k.pts(N(33, i => [p[0] + 80 * cos(TAU * i / 32), p[1] - 40 + 104 * sin(TAU * i / 32)]), RD, 12, { a: on('9@corner', .3) }); }
+    if (past('9@corner') && t < J.catch + .2) { const p = P([gx(4), .1, gx(0)]); k.pts(N(33, i => [p[0] + 80 * cos(TAU * i / 32), p[1] - 30 + 84 * sin(TAU * i / 32)]), RD, 12, { a: on('9@corner', .3) }); }
     if (t > J.catch + .3 && !past(11)) { const p = P([gx(3.2), 2.2, gx(0)]); bam(g, 'GOT HIM!', p[0] - 40, p[1], 100, YL, { k: back(cl((t - J.catch - .3) / .3)) }); }
   },
 });
@@ -192,7 +192,7 @@ F.QQ164 = lesson({
     if (past('8@bad') && t < J.has) { const p = box(3, .9, 0); k.tag('looks bad…', [Math.max(190, p[0]), p[1] - 20], 'r', { k: on('8@bad', .3), z: 46 }); }
     if (t > J.has && t < J.a) { ring(0, RD, cl((t - J.has) / .3)); ring(2, RD, cl((t - J.or1) / .3)); }
     if (t > J.mid && t < J.f3) { point(1, GN, cl((t - J.mid) / .3)); if (t > J.you) { const p = P([0, TY, 1.45]); bam(g, 'YOUR TURN', p[0] + 60, p[1], 80, YL, { k: back(cl((t - J.you) / .3)) }); } }
-    const total = (str, x, c, q) => { if (q <= 0) return; const p = P([x, TY, 2.05]); k.tag(str, [p[0], p[1] + 2], c, { k: q, z: 58 }); };
+    const total = (str, x, c, q) => { if (q <= 0) return; const p = P([x, TY, .85]); k.tag(str, [p[0], p[1]], c, { k: q, z: 58 }); };
     if (past('10@11')) total('YOU: 11', -1.15, 'b', on('10@11', .3)); if (past('10@4')) total('THEM: 4', 1.15, 'r', on('10@4', .3));
   },
 });

@@ -13,7 +13,7 @@ const MOVES = [[0, 2], [0, 3], [0]], PLAN = [0, 1, 0, 2, 0, 1, 0];
 const tile = (g, x, y, w, m, { lit = 0, num, a = 1, sz = 1 } = {}) => { if (a <= .01) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.scale(sz, sz); g.fillStyle = lit ? RED : CR; g.strokeStyle = BK; g.lineWidth = 6; g.beginPath(); g.roundRect(-w / 2, -w / 2, w, w, 12); g.fill(); g.stroke();
   for (let p = 0; p < 4; p++) { const q = POS(p), on = MOVES[m].includes(p); g.beginPath(); g.arc(q[0] * w * .3, q[1] * w * .3, w * .15, 0, TAU); g.fillStyle = on ? (lit ? CR : RED) : (lit ? RED : CR); g.fill(); g.lineWidth = 4; g.strokeStyle = lit ? CR : BK; g.stroke(); } g.restore(); if (num) word(g, num, [x, y + w * .82 * sz], 42, BK, a); };
 F.QQ401 = lesson({
-  skin, n: 14, ask: 5, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'day', look: LOOK, post: vase(clay), music: 'quirky*.45', cy: [800, 930, 600], y0: 990, rowH: 62,
+  skin, n: 14, ask: 5, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'day', look: LOOK, post: vase(clay), music: 'quirky*.45', cy: [800, 930, 540], y0: 920, rowH: 56, chipZ: 38,
   facts: [['2@4', 'coins', '4', 'r'], ['2@blindfold', 'you', 'blindfolded', 'r'], ['3@flip', 'each turn', 'flip any, then a spin', 's'], ['4@same', 'win', 'all the same way up']],
   work: [['7@3', 'only {r|3} moves to choose from'], ['8@gets', '2 and 2: these 3 turns do it'], ['9@flip', '3 and 1: flip one, now 2 and 2'], ['11@3', '{r|3} + {r|1} + {r|3}']], answer: ['12@7', '7 turns'],
   cast: { p: ['s2 h:bun/ginger t:robe/white l:white f:brown lash nomark', 0, 0, 0, { to: 'cam', arm: 'rest', nolook: 1 }], b: ['s2 h:bun/ginger t:robe/white l:white f:brown lash nomark', 6, 0, 0, { to: 'cam', arm: 'hold', nolook: 1 }] },
@@ -23,13 +23,13 @@ F.QQ401 = lesson({
     // the wheel: flywheel below, spindle, the turning head with the coins on it
     s.add(C(1.05, 1.15, .2, BK, 0, -1.2, 0, 48), C(.22, .3, 1.35, BK, 0, -1.0, 0, 20), T(1.12, .04, CM, 0, -1.05, 0, 60).rx(PI / 2));
     const head = G(C(1.62, 1.5, .26, '#c4bbae', 0, .2, 0, 70), T(1.6, .045, BK, 0, .46, 0, 90).rx(PI / 2), T(1.42, .016, BK, 0, .462, 0, 80).rx(PI / 2), T(.22, .02, BK, 0, .462, 0, 30).rx(PI / 2), ...N(12, i => S(.055, BK, 1.55 * sin(i * TAU / 12), .33, 1.55 * cos(i * TAU / 12), 1))); s.add(head);
-    const coins = N(4, () => { const o = G(C(.5, .5, .06, CM, 0, 0, 0, 36), C(.5, .5, .06, BK, 0, -.06, 0, 36), T(.4, .028, BK, 0, .066, 0, 36).rx(PI / 2), ...[-1, 1].map(q => S(.075, BK, q * .12, .06, -.04, 1).sc(1, .35, 1)), poly([[-.06, 0], [.06, 0], [0, -.14]], .02, BK).rx(PI / 2).at(0, .08, .15), T(.4, .028, CM, 0, -.066, 0, 36).rx(PI / 2), C(.13, .13, .02, CM, 0, -.08, 0, 20)); s.add(o); return o; });
+    const coins = N(4, () => { const o = G(C(.5, .5, .06, CM, 0, 0, 0, 36), C(.5, .5, .06, BK, 0, -.06, 0, 36), T(.4, .028, BK, 0, .066, 0, 36).rx(PI / 2), T(.4, .028, CM, 0, -.066, 0, 36).rx(PI / 2)); s.add(o); return o; });
     // shelves of pots on the back wall
     const pot = (x, y, z, sc, c, c2) => { const o = G(lathe([[0, 0], [.14, 0], [.27, .16], [.3, .34], [.2, .5], [.1, .58], [.1, .68], [.16, .72]], c, 0, 0, 0, 20), T(.29, .02, c2, 0, .3, 0, 24).rx(PI / 2), ...[-1, 1].map(q => T(.12, .025, c, q * .2, .53, 0, 16))).at(x, y, z); o.scale.setScalar(sc); s.add(o); };
     s.add(B(12, 8, .2, '#a39a8f', 0, -1.4, -3.6), B(7, .14, .5, BK, 0, 1.55, -3.3));
     [[-2.3, 1, BK, CM], [-1.35, .75, CM, BK], [.1, .9, BK, CM], [1.1, .65, CM, BK], [2.25, 1.05, BK, CM]].forEach(([x, sc, c, c2]) => pot(x, 1.69, -3.25, sc, c, c2)); pot(-2.45, -1.2, -1.2, 1.9, BK, CM); pot(2.55, -1.2, -1.9, 1.5, CM, BK);
     // the bell
-    s.add(C(.07, .09, 3.4, BK, 2.02, -1.2, -.9, 12), B(.75, .1, .1, BK, 1.72, 2.1, -.9)); const bell = G(lathe([[.4, -.62], [.33, -.55], [.26, -.3], [.22, -.1], [.12, 0], [0, .02]], '#c4bbae', 0, 0, 0, 24), T(.39, .04, BK, 0, -.6, 0, 30).rx(PI / 2), T(.245, .022, BK, 0, -.27, 0, 30).rx(PI / 2), S(.1, BK, 0, -.66, 0, 1)); bell.position.set(1.45, 2.1, -.9); s.add(bell);
+    s.add(C(.07, .09, 2.9, BK, 2.55, -1.2, -.9, 12), B(.75, .1, .1, BK, 2.25, 1.6, -.9)); const bell = G(lathe([[.4, -.62], [.33, -.55], [.26, -.3], [.22, -.1], [.12, 0], [0, .02]], '#c4bbae', 0, 0, 0, 24), T(.39, .04, BK, 0, -.6, 0, 30).rx(PI / 2), T(.245, .022, BK, 0, -.27, 0, 30).rx(PI / 2), S(.1, BK, 0, -.66, 0, 1)); bell.position.set(2.0, 1.6, -.9); s.add(bell);
     // ---- the turns. Each event: coins that flip (by world position), then quarter turns of the wheel. state = [coin][cream?]
     const J = s.J = { in: w(2, '4'), bf: w(2, 'blindfold'), demo: w(3, 'flip'), spin: w(3, 'spins'), same: w(4, 'same'), bell: w(4, 'bell'), aim: w(7, 'aim'), three: w(7, '3'), opp: w(7, 'opposite'), adj: w(7, 'next'), one: w(7, '1'), t1: w(8, 'Start'), t2: w(8, 'Then'), t3: w(8, 'Then#2'), two: w(8, 'heads', -.3), ring1: w(8, 'gets', .15), reset: w(9, 'If'), odd: w(9, '3'), t4: w(9, 'flip'), even: w(10, '2'), t5: w(10, 'So'), ring2: w(10, 'again', .25), p3: w(11, '3'), p1: w(11, '1'), p3b: w(11, '3#2'), ans: w(12, '7') };
     J.t6 = lerp(J.t5, J.ring2, .34); J.t7 = lerp(J.t5, J.ring2, .68);
@@ -53,34 +53,37 @@ F.QQ401 = lesson({
     s.sfx.push(...ev.filter(e => e.js.length).map(e => ({ n: 'coin', t: e.t + .2, g: .3 })), ...ev.filter(e => e.q).map(e => ({ n: 'whoosh', t: e.t + e.dur, g: .25 })), ...[J.bell, J.ring1, J.ring2].map(t => ({ n: 'ding', t, g: .7 })));
     s.rings = [J.bell, J.ring1, J.ring2];
     s.spinAt = t => { let r = 0, v = 0; for (const e of ev) { if (!e.q) continue; const u = (t - e.t - e.dur) / e.d; r += e.q * eio(u); if (u > 0 && u < 1) v = 1; } return [r, v]; };
-    const init = [1, 0, 0, 1];
+    const init = [1, 0, 0, 1]; s.coinAt = [];
     const band = G(R(.53, .12, .49, BK, 0, -.095, -.012, .03), ...[-1, 1].map(q => B(.07, .24, .03, BK, q * .07, -.27, -.27).rz(q * .3))), band2 = band.clone(); s.P.p.head.add(band); s.P.b.head.add(band2);
-    const jar = G(lathe([[0, 0], [.14, 0], [.25, .13], [.27, .28], [.19, .4], [.22, .46]], BK, 0, 0, 0, 20), T(.265, .022, CM, 0, .24, 0, 24).rx(PI / 2), T(.215, .022, CM, 0, .46, 0, 24).rx(PI / 2)).at(0, .4, .46); s.P.b.root.add(jar);
+    const jar = G(lathe([[0, 0], [.14, 0], [.25, .13], [.27, .28], [.19, .4], [.22, .46]], CM, 0, 0, 0, 20), T(.265, .03, BK, 0, .24, 0, 24).rx(PI / 2), T(.215, .03, BK, 0, .46, 0, 24).rx(PI / 2)).at(0, .4, .46); s.P.b.root.add(jar);
     const her = guest(s, 'b', { x: 540, y: 560, h: 215 });
     const k0 = sign_(s, 'DELOITTE', 'Coins on a spinning table #401', 4.0, 1.2, .075), cam = (y, h) => ({ at: [0, y, -.4], el: 37, h });
-    orbit(s, [[{ t: 0 }, { at: [0, 4.0, 1.2], h: 6.04 }, 0], [{ t: .95 }, cam(.55, 8.2), 1.8], [5, cam(.55, 8.6), 1], ['7+-.8', cam(.5, 9.3), 1.1]], .12);
+    orbit(s, [[{ t: 0 }, { at: [0, 4.0, 1.2], h: 6.04 }, 0], [{ t: .95 }, cam(.55, 8.8), 1.8], [5, cam(.55, 9.2), 1], ['7+-.8', cam(.5, 10.2), 1.1]], .12);
     return t => { her(t); if (t >= s.gst) s.P.b.root.position.x += .05 * sin(t * 2.6);
-      const P_ = s.P.p.root; P_.position.set(-.35, -1.0, -2.15); P_.scale.setScalar(1.55); P_.visible = t < s.gst + .3;
+      const P_ = s.P.p.root; P_.position.set(-2.12, -1.0, -.45); P_.scale.setScalar(1.45); P_.visible = t < s.gst + .3;
       const [r] = s.spinAt(t); head.rotation.y = r * PI / 2;
       coins.forEach((o, j) => { let v = init[j] ? 0 : PI, hop = 0; for (const e of ev) { if (!e.js.includes(j)) continue; const u = cl((t - e.t) / e.dur); v += PI * eio(u); hop += .75 * sin(PI * u); }
-        const a = PI / 4 + (j + r) * PI / 2; o.position.set(.9 * sin(a), .54 + hop, .9 * cos(a)); o.rotation.set(v, 0, 0, 'YXZ'); o.rotation.y = r * PI / 2; o.scale.setScalar(pop(t, J.in + j * .1)); });
+        const a = PI / 4 + (j + r) * PI / 2; o.position.set(.9 * sin(a), .54 + hop, .9 * cos(a)); o.rotation.set(v, 0, 0, 'YXZ'); o.rotation.y = r * PI / 2; o.scale.setScalar(pop(t, J.in + j * .1)); s.coinAt[j] = [o.position.x, o.position.y + .08, o.position.z, cos(v) > 0]; });
       let swing = 0; for (const t0 of s.rings) { const d = t - t0; if (d > 0 && d < 1.6) swing += .5 * sin(d * 13) * (1 - d / 1.6); } bell.rotation.z = swing; };
   },
   draw(k) {
     const { g, t, s, on, past, P, at } = k, J = s.J; const [r, moving] = s.spinAt(t);
-    for (const t0 of s.rings) { const d = t - t0; if (d > 0 && d < 1.6) { const b = P([1.45, 1.75, -.9]), a = 1 - cl((d - 1.1) / .5); for (const q of [-1, 1]) for (let i = 0; i < 2; i++) k.pts(N(9, j => { const an = (q > 0 ? 0 : PI) - .6 + j * .15, rr = b[3] * (.55 + i * .18 + .05 * sin(d * 20)); return [b[0] + rr * cos(an), b[1] + rr * sin(an)]; }), CR, 8, { a, casing: BK }); k.tag(t0 === J.bell ? 'ding!' : 'ding! you win', [b[0] - 110, b[1] + b[3] * .8], 'r', { k: cl(d / .25), a, z: 56 }); } }
+    for (const t0 of s.rings) { const d = t - t0; if (d > 0 && d < 1.6) { const b = P([2.0, 1.25, -.9]), a = 1 - cl((d - 1.1) / .5); for (const q of [-1, 1]) for (let i = 0; i < 2; i++) k.pts(N(9, j => { const an = (q > 0 ? 0 : PI) - .6 + j * .15, rr = b[3] * (.55 + i * .18 + .05 * sin(d * 20)); return [b[0] + rr * cos(an), b[1] + rr * sin(an)]; }), CR, 8, { a, casing: BK }); k.tag(t0 === J.bell ? 'ding!' : 'ding! you win', [b[0] - 110, b[1] + b[3] * .8], 'r', { k: cl(d / .25), a, z: 56 }); } }
+    if (t > J.in) s.coinAt.forEach((c, j) => { if (!c) return; const q = P([c[0], c[1], c[2]]); word(g, c[3] ? 'H' : 'T', q, q[3] * .5, c[3] ? BK : CR, cl((t - J.in - j * .1) / .2)); });
     // the spin, drawn as arrows round the wheel
     if (moving) for (const q of [0, PI]) { const A = N(14, i => { const a = q + r * PI / 2 - 1.2 + i * .09; return [1.95 * sin(a), .4, 1.95 * cos(a)]; }); k.path(A, BK, 11); const a = P(A[12]), b = P(A[13]); k.arrow(a[0], a[1], lerp(a[0], b[0], 2), lerp(a[1], b[1], 2), BK, 11, { h: 34 }); }
-    if (past('2@blindfold') && !past(3)) k.tag('you', P([-.35, 1.85, -2.15]), 'w', { k: on('2@blindfold', .3), z: 52 });
+    if (past('2@blindfold') && !past(3)) k.tag('you', P([-2.12, 1.55, -.45]), 'w', { k: on('2@blindfold', .3), z: 52 });
     // the three moves
-    if (t > J.three && !past(8)) [['across', J.opp], ['next to', J.adj], ['just one', J.one]].forEach(([name, t0], m) => { const x = 540 + (m - 1) * 300, q = cl((t - J.three - m * .1) / .25), lit = t > t0 - .05 && t < t0 + 1.1; tile(g, x, 845, 130, m, { lit, a: q, sz: lit ? 1.1 : 1 }); word(g, name, [x, 938], 46, BK, q); });
+    if (t > J.three && !past(8)) [['across', J.opp], ['next to', J.adj], ['just one', J.one]].forEach(([name, t0], m) => { const x = 540 + (m - 1) * 300, q = cl((t - J.three - m * .1) / .25), lit = t > t0 - .05 && t < t0 + 1.1; tile(g, x, 800, 120, m, { lit, a: q, sz: lit ? 1.1 : 1 }); word(g, name, [x, 884], 44, BK, q); });
     // the seven turns
     if (past(8)) { const T_ = [J.t1, J.t2, J.t3, J.t4, J.t5, J.t6, J.t7]; const out = 1; for (let i = 0; i < 7; i++) { const x = 540 + (i - 3) * 138, a = cl((t - (i < 3 ? T_[i] - .15 : i === 3 ? J.t4 - .15 : T_[i] - .15)) / .2); const lit = (t > T_[i] && t < T_[i] + .9 && !past(11)) || (past('11@3') && i < 3 && !past('11@1')) || (past('11@1') && i === 3 && !past('11@3#2')) || (past('11@3#2') && i > 3 && !past(12)) || past('12@7');
-          if (a <= 0) { k.pts([[x - 55, 795], [x + 55, 795], [x + 55, 905], [x - 55, 905]], BK, 4, { close: 1, casing: null, a: .5, dash: [10, 10] }); continue; } tile(g, x, 845, 116, PLAN[i], { lit, a, num: String(i + 1) }); } }
-    if (t > J.two && t < J.reset) k.tag('2 heads, 2 tails', [540, 745], 'w', { k: cl((t - J.two) / .3), z: 50 });
-    if (t > J.odd && t < J.even) k.tag('3 and 1', [540, 745], 'r', { k: cl((t - J.odd) / .3), z: 58 });
-    if (t > J.even && t < J.ring2) k.tag('now 2 and 2', [540, 745], 'r', { k: cl((t - J.even) / .3), z: 54 });
+          if (a <= 0) { k.pts([[x - 52, 758], [x + 52, 758], [x + 52, 862], [x - 52, 862]], BK, 4, { close: 1, casing: null, a: .5, dash: [10, 10] }); continue; } tile(g, x, 810, 108, PLAN[i], { lit, a, num: String(i + 1) }); } }
+    if (t > J.two && t < J.reset) k.tag('2 heads, 2 tails', [540, 718], 'w', { k: cl((t - J.two) / .3), z: 50 });
+    if (t > J.odd && t < J.even) k.tag('3 and 1', [540, 718], 'r', { k: cl((t - J.odd) / .3), z: 58 });
+    if (t > J.even && t < J.ring2) k.tag('now 2 and 2', [540, 718], 'r', { k: cl((t - J.even) / .3), z: 54 });
   },
+  over(k) { const { t, s } = k; if (t < s.gst + .4) return; const a = cl((t - s.gst - .4) / .3);
+    for (const q of [-1, 1]) k.pts(N(40, i => { const u = i / 39, an = q * (u * 11 + t * 5), r = 12 + 52 * u; return [540 + q * 215 + r * cos(an), 430 + r * sin(an) * .85]; }), BK, 10, { a, casing: CR }); },
 });
 // ------------------------------------------------------------------ 457 · an arena seen from above. The man runs at a right angle to the lion, each run shorter than the last
 const RA = 2.6, ME = .75 / 1, CH = (() => { const L = k => 1.25 / k, m = [[.75, 0]], u = [], lp = [[-.95, .45]]; let l = [...lp[0]]; const K_ = 60;
@@ -93,11 +96,11 @@ const RA = 2.6, ME = .75 / 1, CH = (() => { const L = k => 1.25 / k, m = [[.75, 
 const manFig = () => { const legs = [-1, 1].map(q => G(C(.05, .045, .34, BK, 0, -.34, 0, 10), B(.1, .05, .17, BK, 0, -.35, .04)).at(q * .09, .36, 0)); const arms = [-1, 1].map(q => G(C(.038, .034, .3, BK, 0, -.3, 0, 8)).at(q * .19, .66, 0).rz(q * .35)); const o = G(...legs, ...arms, C(.12, .2, .42, CM, 0, .3, 0, 18), T(.17, .022, BK, 0, .42, 0, 22).rx(PI / 2), S(.15, CM, 0, .87, 0, 2), S(.158, BK, 0, .91, -.035, 2), ...[-1, 1].map(q => S(.025, BK, q * .055, .88, .14, 1))); o.legs = legs; o.arms = arms; return o; };
 const lionFig = () => { const legs = [[-1, 1], [1, 1], [-1, -1], [1, -1]].map(([a, b]) => G(C(.065, .06, .3, BK, 0, -.3, 0, 10), S(.075, BK, 0, -.3, .03, 1)).at(a * .15, .32, b * .24));
   const tail = G(rod([0, 0, 0], [0, .28, -.3], .035, BK), S(.1, BK, 0, .31, -.33, 1)).at(0, .42, -.36);
-  const headG = G(S(.29, BK, 0, 0, -.06, 2).sc(1, 1, .7), ...N(14, i => poly([[-.08, 0], [.08, 0], [0, .17]], .05, i % 2 ? CM : BK, 0, 0, 0).rz(-i * TAU / 14).at(.25 * sin(i * TAU / 14), .25 * cos(i * TAU / 14), -.07)), S(.205, CM, 0, -.01, .09, 2).sc(1, 1, .75), ...[-1, 1].map(q => S(.075, BK, q * .2, .24, 0, 1)), ...[-1, 1].map(q => S(.033, BK, q * .075, .05, .25, 1)), S(.05, BK, 0, -.04, .27, 1).sc(1.3, .8, 1)); headG.position.set(0, .62, .4);
+  const headG = G(S(.3, '#c4bbae', 0, 0, -.06, 2).sc(1, 1, .7), ...N(14, i => poly([[-.085, 0], [.085, 0], [0, .19]], .05, i % 2 ? CM : '#a39a8f', 0, 0, 0).rz(-i * TAU / 14).at(.25 * sin(i * TAU / 14), .25 * cos(i * TAU / 14), -.07)), S(.205, CM, 0, -.01, .09, 2).sc(1, 1, .75), ...[-1, 1].map(q => S(.075, BK, q * .2, .24, 0, 1)), ...[-1, 1].map(q => S(.033, BK, q * .075, .05, .25, 1)), S(.05, BK, 0, -.04, .27, 1).sc(1.3, .8, 1)); headG.position.set(0, .64, .42); headG.rotation.x = -.75;
   const jaw = G(S(.085, BK, 0, -.02, 0, 1).sc(1.1, .5, .8)).at(0, -.12, .23); headG.add(jaw);
   const o = G(...legs, S(.24, BK, 0, .42, 0, 2).sc(.95, .9, 1.75), tail, headG); o.legs = legs; o.tail = tail; o.jaw = jaw; o.hd = headG; return o; };
 F.QQ457 = lesson({
-  skin, n: 13, ask: 3, feats: ['Brainteasers', 'Logic games', 'Quant puzzles'], mood: 'day', look: LOOK, post: vase(clay), music: 'epic*.4', cy: [800, 930, 610], y0: 990, rowH: 62,
+  skin, n: 13, ask: 3, feats: ['Brainteasers', 'Logic games', 'Quant puzzles'], mood: 'day', look: LOOK, post: vase(clay), music: 'epic*.4', cy: [800, 930, 590], y0: 920, rowH: 56, chipZ: 38,
   facts: [['2@lion', 'the arena', 'you and a lion', 'r'], ['2@same', 'speed', 'exactly the same', 'r'], ['2@tired', '', 'neither gets tired', 's']],
   work: [['5@edge', 'round the edge: {r|caught}'], ['6@right', 'run at a {r|right angle} to it'], ['7@further', 'its way is longer: {r|safe}'], ['8@shorter', 'each run shorter than the last']], answer: ['11@no', 'no, you can always get away'],
   cast: { y: ['s2 h:curly/black t:robe/white l:white f:brown beard:black nomark', 6, 0, 0, { to: 'cam', arm: 'rest', nolook: 1 }] }, acts: { 12: 'y:worry+point', 13: 'y:nerv+shrug' },
@@ -111,27 +114,27 @@ F.QQ457 = lesson({
     // p = how many runs have been made
     const KP = [[0, 0], [J.go, 1, Math.max(.6, w(7, 'run', .2) - J.go)], [J.same2, 2, .7], [J.short, 3, .7], [J.short + .8, 4, .7], [J.ever - .9, 30, J.c1 - J.ever + .9, 1], [J.c1, 60, J.end - J.c1, 1]];
     const prog = s.prog = t => { let v = 0; for (const [a, b, d, lin] of KP.slice(1)) { if (t < a) break; const u = cl((t - a) / d); v = lerp(v, b, lin ? u : eio(u)); } return v; };
-    const circle = (a, r) => [r * cos(a), -r * sin(a)];
+    const circle = (a, r) => [r * cos(a), -r * sin(a)], front = (a, r) => [r * cos(a), r * sin(a)];
     const edge = s.edge = t => (PI / 2) * cl((t - J.run) / (J.cut + .25 - J.run));
     // where each of them is
     const where = s.where = t => { const run = a => (.95 * (a - 0)); let m, l, mv = 0;
       const a = run(Math.min(t, J.q)); m = circle(a, 1.9); l = circle(a - 1.15, 1.9);
       const go = (p, q, k) => [lerp(p[0], q[0], k), lerp(p[1], q[1], k)];
       const k1 = eio((t - J.q) / .9); m = go(m, CH.m[0], k1); l = go(l, [-1.3, .2], k1);
-      const k2 = eio((t - J.ppl) / Math.max(.6, J.run - J.ppl - .1)); m = go(m, circle(0, 2.25), k2); l = go(l, [0, 0], k2);
-      if (t >= J.run) { const th = edge(t); m = circle(th, 2.25); l = circle(th, 2.25 * sin(th) - .95 * eio((th - .9) / .6)); }
-      const k3 = eio((t - s.wt(6) + .1) / .8); if (k3 > 0) { const p = prog(t), cm = CH.man(p), cp = CH.lion(p), dx = cp[0] - cm[0], dz = cp[1] - cm[1], d = Math.hypot(dx, dz) || 1, fl = lerp(lerp(.95, 1.45, cl(p - 1)), .9, cl((t - J.c1) / (J.end - J.c1))), v = Math.max(d, fl); m = go(m, cm, k3); l = go(l, [cm[0] + dx / d * v, cm[1] + dz / d * v], k3); }
+      const k2 = eio((t - J.ppl) / Math.max(.6, J.run - J.ppl - .1)); m = go(m, front(0, 2.25), k2); l = go(l, [0, 0], k2);
+      if (t >= J.run) { const th = edge(t); m = front(th, 2.25); l = front(th, 2.25 * sin(th) - 1.25 * eio((th - .9) / .6)); }
+      const k3 = eio((t - s.wt(6) + .1) / .8); if (k3 > 0) { const p = prog(t), cm = CH.man(p), cp = CH.lion(p), dx = cp[0] - cm[0], dz = cp[1] - cm[1], d = Math.hypot(dx, dz) || 1, fl = lerp(lerp(1.25, 1.75, cl(p - 1)), 1.2, cl((t - J.c1) / (J.end - J.c1))), v = Math.max(d, fl); m = go(m, cm, k3); l = go(l, [cm[0] + dx / d * v, cm[1] + dz / d * v], k3); }
       return [m, l]; };
     s.sfx.push({ n: 'pop', t: J.lion, g: .4 }, { n: 'wrong', t: J.cut + .25, g: .4 }, { n: 'swish', t: J.go, g: .5 }, ...[J.same2, J.short, J.short + .8].map(t => ({ n: 'swish', t, g: .4 })), ...N(10, i => ({ n: 'tick', t: J.ever - .9 + i * .3, g: .3 })));
     const li2 = lionFig(); li2.jaw.scale.setScalar(1); li2.hd.add(poly([[-.22, 0], [.22, 0], [0, -.34]], .03, CM, 0, -.17, .2), ...[-1, 1].map(q => S(.02, BK, q * .06, -.25, .235, 1))); s.add(li2);
-    const him = guest(s, 'y', { x: 410, y: 570, h: 215 });
+    const him = guest(s, 'y', { x: 340, y: 560, h: 205 });
     const k0 = sign_(s, 'MAVEN SECURITIES', 'Lion in the arena #457', 4.0, 2.2, .075), cam = (x, z, h, el = 58) => ({ at: [x, 0, z], el, h });
     const mc = CH.man(52);
-    orbit(s, [[{ t: 0 }, { at: [0, 4.0, 2.2], h: 6.04 }, 0], [{ t: .95 }, cam(0, 0, 11.4), 1.8], ['5+-.3', cam(.5, -.4, 10.4), 1.1], ['6+-.3', cam(.1, .1, 8.6), 1], [8, cam(0, .1, 9.4), 1], [9, cam(0, 0, 11.6, 68), 1.1], [10, cam(mc[0], mc[1], 6.4, 55), 1.6], [11, cam(0, 0, 11, 62), 1]], .1);
+    orbit(s, [[{ t: 0 }, { at: [0, 4.0, 2.2], h: 6.04 }, 0], [{ t: .95 }, cam(0, 0, 12.2), 1.8], [4, cam(0, 0, 13), 1], ['5+-.3', cam(.2, .2, 12), 1.1], ['6+-.3', cam(.1, .1, 9.2), 1], [8, cam(0, .1, 10), 1], [9, cam(0, 0, 13, 68), 1.1], [10, cam(mc[0], mc[1], 7.2, 55), 1.6], [11, cam(0, 0, 12.6, 62), 1]], .1);
     return t => { const k = him(t); const [m, l] = where(t), [m0, l0] = where(t - .08), [m1, l1] = where(t + .08);
       const face = (o, p, a, b, look, ph) => { const vx = b[0] - a[0], vz = b[1] - a[1], v = Math.hypot(vx, vz), sp = cl(v / .12); o.position.set(p[0], 0, p[1]); o.rotation.y = v > .015 ? Math.atan2(vx, vz) : Math.atan2(look[0] - p[0], look[1] - p[1]); o.legs.forEach((g_, i) => g_.rotation.x = sp * .7 * sin(t * 13 + (i % 3 ? PI : 0) + ph)); return sp; };
-      face(man, m, m0, m1, l, 0); face(lion, l, l0, l1, m, 1); const q = pop(t, .9); man.scale.setScalar(.92 * q); lion.scale.setScalar(1.05 * pop(t, J.lion - .5)); lion.tail.rotation.y = .5 * sin(t * 3);
-      li2.visible = k > 0; if (k > 0) { place(s, t, li2, { x: lerp(1300, 800, k), y: 640, h: 190, unit: .5, up: .55, yaw: -.35, near: .57 }); li2.jaw.position.y = -.12 - .03 * (1 + sin(t * 5)); } };
+      face(man, m, m0, m1, l, 0); face(lion, l, l0, l1, m, 1); const q = pop(t, .9); man.scale.setScalar(1.3 * q); lion.scale.setScalar(1.35 * pop(t, J.lion - .5)); man.visible = lion.visible = k < .5; lion.tail.rotation.y = .5 * sin(t * 3);
+      li2.visible = k > 0; if (k > 0) { place(s, t, li2, { x: lerp(1300, 805, k), y: 610, h: 200, unit: .5, up: .55, yaw: -.35, near: .57 }); li2.jaw.position.y = -.12 - .03 * (1 + sin(t * 5)); } };
   },
   draw(k) {
     const { g, t, s, on, past, P, at } = k, J = s.J, p = s.prog(t), [m, l] = s.where(t), Mm = P(at3(m, 1.05)), Ll = P(at3(l, 1.0));
@@ -139,8 +142,8 @@ F.QQ457 = lesson({
     if (t > J.lion && !past(4)) { k.tag('you', Mm, 'w', { dy: -45, k: on('2@lion', .3), z: 46 }); k.tag('lion', Ll, 'w', { dy: -45, k: on('2@lion', .3), z: 46 }); }
     if (t > J.same && !past(3)) k.tag('same speed', P([0, .1, 0]), 'r', { k: on('2@same', .3), z: 58 });
     // round the edge
-    if (t > J.run && !past(6)) { const th = s.edge(t), c = q => [q * cos(q), 0]; const arc = N(30, i => { const a = th * i / 29; return [2.25 * cos(a), .03, -2.25 * sin(a)]; }); k.path(arc, BK, 9, { dash: [18, 16], casing: null }); k.path(N(30, i => { const a = th * i / 29, r = 2.25 * sin(a); return [r * cos(a), .03, -r * sin(a)]; }), 'r', 10); k.line([0, .03, 0], flat_(m), CM, 6);
-      if (t > J.cut + .25) { const q = P(at3(m, .6)); ring(k, q[0], q[1], 120, 100, cl((t - J.cut - .25) / .3), 11); k.tag('cut off!', q, 'r', { dy: 150, k: cl((t - J.cut - .25) / .3), z: 60 }); } }
+    if (t > J.run && !past(6)) { const th = s.edge(t), c = q => [q * cos(q), 0]; const arc = N(30, i => { const a = th * i / 29; return [2.25 * cos(a), .03, 2.25 * sin(a)]; }); k.path(arc, BK, 9, { dash: [18, 16], casing: null }); k.path(N(30, i => { const a = th * i / 29, r = 2.25 * sin(a); return [r * cos(a), .03, r * sin(a)]; }), 'r', 10); k.line([0, .03, 0], flat_(m), CM, 6);
+      if (t > J.cut + .25) { const q = P(at3(m, .6)); ring(k, q[0], q[1], 120, 100, cl((t - J.cut - .25) / .3), 11); k.tag('cut off!', q, 'r', { dy: -170, k: cl((t - J.cut - .25) / .3), z: 60 }); } }
     if (t > J.dont && t < J.look) { const q = P([2.6, .2, 0]); k.cross(q[0] - 40, q[1], 55, 'r', cl((t - J.dont) / .3), 15); }
     // the right angle
     const L1 = CH.L(1), end = CH.man(1), m0 = CH.m[0], l0 = CH.lion(0);
@@ -154,20 +157,20 @@ F.QQ457 = lesson({
     if (past(8) && p > 0) { const n = Math.min(60, Math.ceil(p)); for (let i = 0; i < n; i++) k.line(flat_(CH.m[i]), flat_(i + 1 <= p ? CH.m[i + 1] : m), i < 4 ? 'r' : RED, i < 4 ? 10 : 5, { casing: i < 4 ? CR : null });
       if (!past(10)) for (let i = 0; i < Math.min(4, Math.floor(p + .05)); i++) { const q = P(flat_([(CH.m[i][0] + CH.m[i + 1][0]) / 2, (CH.m[i][1] + CH.m[i + 1][1]) / 2])); k.disc(String(i + 1), q[0], q[1], 27, CR, { tc: BK }); }
       if (!past(9)) { if (t > J.look2 && t < J.short + 1.5) k.line(flat_(m, .4), flat_(l, .4), BK, 6, { dash: [16, 14], casing: CR });
-        if (t > J.short) { const q = cl((t - J.short) / .3); [1, 2, 3, 4].forEach((n_, i) => { const y = 760 + i * 58, x = 70, wd = 330 / n_; if (p < i + .9) return; word(g, `run ${n_}`, [x + 55, y], 40, BK, q); k.seg(x + 130, y, x + 130 + wd, y, 'r', 22, { a: q }); }); } } }
-    if (past(9) && !past(10)) { const far = CH.far + .04; if (t > J.wall - 1) { k.path(N(61, i => [far * cos(i * TAU / 60), .03, far * sin(i * TAU / 60)]), BK, 7, { k: cl((t - J.wall + 1) / .8), dash: [18, 14], casing: CR }); const a = P([0, .03, far]), b = P([0, .03, RA]); k.arrow(a[0], a[1], b[0], b[1], 'r', 10, { k: on('9@wall', .3), h: 28 }); k.arrow(b[0], b[1], a[0], a[1], 'r', 10, { k: on('9@wall', .3), h: 28 }); k.tag('never gets to the wall', [540, Math.min(930, b[1] + 60)], 'r', { k: on('9@wall', .3), z: 52 }); }
+        if (t > J.short) { const q = cl((t - J.short) / .3); [1, 2, 3, 4].forEach((n_, i) => { const y = 690 + i * 56, x = 70, wd = 330 / n_; if (p < i + .9) return; k.seg(x - 5, y, x + 470, y, CR, 50, { a: q, casing: null }); word(g, `run ${n_}`, [x + 55, y], 40, BK, q); k.seg(x + 130, y, x + 130 + wd, y, 'r', 22, { a: q }); }); } } }
+    if (past(9) && !past(10)) { const far = CH.far + .04; if (t > J.wall - 1) { k.path(N(61, i => [far * cos(i * TAU / 60), .03, far * sin(i * TAU / 60)]), BK, 7, { k: cl((t - J.wall + 1) / .8), dash: [18, 14], casing: CR }); const a = P([0, .03, far]), b = P([0, .03, RA]); k.arrow(a[0], a[1], b[0], b[1], 'r', 10, { k: on('9@wall', .3), h: 28 }); k.arrow(b[0], b[1], a[0], a[1], 'r', 10, { k: on('9@wall', .3), h: 28 }); k.tag('never gets to the wall', [540, Math.min(870, b[1] + 60)], 'r', { k: on('9@wall', .3), z: 52 }); }
       k.tag(`runs: ${Math.max(1, Math.round(p))}`, [540, 365], 'w', { k: on(9, .3), z: 56 }); }
     if (past(10) && !past(11)) { k.line(flat_(m, .45), flat_(l, .45), 'r', 12); k.tag('closer...', [540, 370], 'r', { k: on('10@closer', .3), z: 62 }); if (past('10@never')) k.tag('never there', P(at3(m, 0)), 'w', { dy: 170, k: on('10@never', .3), z: 60 }); }
   },
 });
 // ------------------------------------------------------------------ 108 · a great painted plate on the wall of a party. Black line = they know each other, cream dashes = never met
-const HEX = i => [1.72 * sin(i * TAU / 6), 1.72 * cos(i * TAU / 6)], PEN = i => [1.72 * sin(i * TAU / 5), 1.72 * cos(i * TAU / 5)];
-const guestFig = i => { const c = i % 2 ? CM : BK, d = i % 2 ? BK : CM; const o = G(poly([[-.27, -.5], [.27, -.5], [.17, .1], [-.17, .1]], .16, BK, 0, 0, -.08), B(.56, .05, .18, CM, 0, -.46, -.08), rod([-.14, -.3, .09], [-.07, .08, .09], .016, CM), rod([.06, -.34, .09], [.04, -.02, .09], .016, CM), S(.19, CM, 0, .31, .02, 2), S(.2, BK, 0, .37, -.06, 2), ...[-1, 1].map(q => S(.027, BK, q * .068, .32, .2, 1)), T(.06, .016, BK, 0, .27, .2, 12, {}, PI).rz(PI));
+const HEX = i => [2.0 * sin(i * TAU / 6), 1.55 * cos(i * TAU / 6)], PEN = i => [1.85 * sin(i * TAU / 5), 1.6 * cos(i * TAU / 5)];
+const guestFig = i => { const c = i % 2 ? CM : BK, d = i % 2 ? BK : CM; const o = G(poly([[-.27, -.5], [.27, -.5], [.17, .1], [-.17, .1]], .16, c, 0, 0, -.08), B(.56, .05, .18, d, 0, -.46, -.08), rod([-.14, -.3, .09], [-.07, .08, .09], .016, d), rod([.06, -.34, .09], [.04, -.02, .09], .016, d), S(.19, CM, 0, .31, .02, 2), S(.2, BK, 0, .37, -.06, 2), ...[-1, 1].map(q => S(.019, BK, q * .068, .32, .205, 1)), T(.06, .016, BK, 0, .27, .2, 12, {}, PI).rz(PI));
   if (i === 0) o.add(T(.17, .035, CM, 0, .46, 0, 20).rx(PI / 2.6)); if (i === 1) o.add(S(.1, BK, 0, .58, -.05, 1)); if (i === 2) o.add(poly([[-.14, 0], [.14, 0], [0, -.26]], .08, BK, 0, .2, .13)); if (i === 3) o.add(...[-1, 1].map(q => S(.09, BK, q * .2, .24, -.02, 1))); if (i === 4) o.add(C(.02, .17, .2, BK, 0, .49, -.02, 16), T(.16, .022, CM, 0, .51, -.02, 20).rx(PI / 2)); if (i === 5) o.add(B(.4, .06, .08, CM, 0, .42, .12), S(.07, BK, .2, .5, 0, 1));
   const cup = G(C(.11, .02, .09, CM, 0, 0, 0, 16), C(.015, .015, .08, CM, 0, -.08, 0, 8), C(.06, .06, .015, CM, 0, -.09, 0, 12), T(.11, .012, BK, 0, .09, 0, 18).rx(PI / 2)); cup.position.set(.24, -.1, .12); o.add(cup, rod([.13, .02, .09], [.23, -.14, .11], .03, BK)); return o; };
 const PAIR = [...N(6, i => N(i, j => [j, i])).flat()];
 F.QQ108 = lesson({
-  skin, n: 13, ask: 4, feats: ['Brainteasers', 'Logic games', 'Probability'], mood: 'day', look: LOOK, post: vase(clay), music: 'folk*.45', cy: [800, 930, 612], y0: 990, rowH: 62,
+  skin, n: 13, ask: 4, feats: ['Brainteasers', 'Logic games', 'Probability'], mood: 'day', look: LOOK, post: vase(clay), music: 'folk*.45', cy: [800, 930, 590], y0: 920, rowH: 56, chipZ: 38,
   facts: [['2@2', 'any 2', 'know each other, or not'], ['3@3', 'want', '3 who all do', 'r'], ['3@Or', 'or', '3 who never met', 'r']],
   work: [['6@friends', '5 in a ring: no 3 either way'], ['7@least', '6: one has {r|3} of the same kind'], ['8@friends', 'any 2 of them know: 3 friends'], ['9@strangers', 'none do: 3 strangers']], answer: ['11@6', '6 people'],
   cast: { g: ['s2 h:long/brown t:robe/white l:white f:brown lash nomark', 6, 0, 0, { to: 'cam', arm: 'hold', nolook: 1 }] }, acts: { 12: 'g:nerv+hold', 13: 'g:sad+hold' },
@@ -176,9 +179,8 @@ F.QQ108 = lesson({
     s.add(C(2.62, 2.62, .2, '#a39a8f', 0, 0, 0, 90).rx(PI / 2).at(0, 0, -.5), T(2.62, .09, BK, 0, 0, -.3, 110), T(2.42, .025, BK, 0, 0, -.28, 100), ...N(48, i => { const a = i * TAU / 48; return B(.13, .13, .03, i % 2 ? BK : CM, 0, -.065, 0).at(2.52 * sin(a), 2.52 * cos(a) - .065, -.27).rz(-a); }));
     // a garland above and wine jars below
     s.add(...N(23, i => { const a = -1.15 + i * .105; return S(.13, i % 2 ? BK : '#c4bbae', 3.0 * sin(a), 3.0 * cos(a), -.5, 1).sc(1, .6, .5).rz(-a + (i % 2 ? .5 : -.5)); }));
-    for (const q of [-1, 1]) { const o = G(lathe([[0, 0], [.2, 0], [.14, .12], [.45, .6], [.42, 1.0], [.17, 1.25], [.15, 1.55], [.24, 1.62]], BK, 0, 0, 0, 24), T(.445, .03, CM, 0, .72, 0, 30).rx(PI / 2), ...[-1, 1].map(e => T(.2, .04, BK, e * .28, 1.33, 0, 18))).at(q * 2.25, -4.0, -.2); s.add(o); }
     const men = N(6, i => { const m = guestFig(i); s.add(m); return m; });
-    const lines = PAIR.map(() => { const solid = rod([0, 0, 0], [0, 1, 0], .042, BK), dash = N(9, () => { const d = rod([0, 0, 0], [0, 1, 0], .048, CM); s.add(d); return d; }); s.add(solid); return { solid, dash }; });
+    const lines = PAIR.map(() => { const solid = rod([0, 0, 0], [0, 1, 0], .042, BK), dash = N(9, () => { const d = rod([0, 0, 0], [0, 1, 0], .062, CM); s.add(d); return d; }); s.add(solid); return { solid, dash }; });
     const J = s.J = { two: w(2, '2'), know: w(2, 'know'), dont: w(2, "don't"), three: w(3, '3'), all: w(3, 'know'), or: w(3, 'Or'), never: w(3, 'never'), how: w(4), five: w(6, '5'), ring: w(6, 'ring', -.2), only: w(6, 'only'), nf: w(6, 'friends'), ns: w(6, 'strangers'), six: w(7, '6'), pick: w(7, 'Pick'), other: w(7, '5'), least: w(7, 'least'), or3: w(7, 'or'), say: w(8, '3'), any: w(8, 'any'), made: w(8, 'friends'), none: w(9, 'none'), str: w(9, 'strangers'), flip: w(10, 'other'), away: w(10, 'away'), ans: w(11, '6') };
     // where everybody stands
     const where = s.where = (i, t) => { const two = [[-1.25, -.3], [1.25, -.3]], tri = [[-1.4, -.85], [1.4, -.85], [0, 1.2]]; const mix = (a, b, k) => [lerp(a[0], b[0], k), lerp(a[1], b[1], k)];
@@ -200,8 +202,8 @@ F.QQ108 = lesson({
     s.sfx.push(...N(6, i => ({ n: 'pop', t: born(i), g: .25 })), ...[J.know, J.all, J.ring, J.other, J.any, J.none, J.flip].map(t => ({ n: 'slide', t, g: .3 })), { n: 'wrong', t: J.nf + .2, g: .3 }, { n: 'bell', t: J.made, g: .35 }, { n: 'bell', t: J.str, g: .35 });
     const her = guest(s, 'g', { x: 540, y: 570, h: 225 }); const cup = G(C(.15, .03, .12, CM, 0, 0, 0, 20), C(.02, .02, .1, CM, 0, -.1, 0, 8), C(.09, .09, .02, CM, 0, -.12, 0, 14), T(.15, .018, BK, 0, .12, 0, 22).rx(PI / 2)).at(0, .72, .46); s.P.g.root.add(cup); s.P.g.head.add(T(.29, .04, CM, 0, .16, 0, 26).rx(PI / 2));
     const k0 = sign_(s, 'EY', 'Friends or strangers #108', 3.7, 2.0, .09), cam = (y, h) => ({ at: [0, y, 0], el: 0, h });
-    orbit(s, [[{ t: 0 }, { at: [0, 3.7, 2.0], h: 6.04 }, 0], [{ t: .95 }, cam(0, 10.8), 1.8], [4, cam(0, 11), 1], ['6+-.8', cam(.05, 12.2), 1.1]], .08);
-    return t => { her(t); men.forEach((m, i) => { const [x, y] = where(i, t); m.position.set(x, y, .05); m.scale.setScalar(1.12 * pop(t, born(i))); m.visible = t > born(i); m.rotation.z = .03 * sin(t * 2 + i * 2); });
+    orbit(s, [[{ t: 0 }, { at: [0, 3.7, 2.0], h: 6.04 }, 0], [{ t: .95 }, cam(0, 10.8), 1.8], [4, cam(0, 11), 1], ['6+-.8', cam(.0, 13.2), 1.1]], .08);
+    return t => { her(t); men.forEach((m, i) => { const [x, y] = where(i, t); m.position.set(x, y, .05); m.scale.setScalar(1.35 * pop(t, born(i))); m.visible = t > born(i); m.rotation.z = .03 * sin(t * 2 + i * 2); });
       PAIR.forEach(([a, b], n) => { const [type, q] = s.edge(a, b, t), A = where(a, t), Bp = where(b, t), P_ = u => [lerp(A[0], Bp[0], u), lerp(A[1], Bp[1], u), -.16]; const L = lines[n]; L.solid.visible = type === 1 && q > 0; if (L.solid.visible) setRod(L.solid, P_(0), P_(q));
         L.dash.forEach((d, i) => { const u0 = (i + .2) / 9, u1 = Math.min(q, (i + .75) / 9); d.visible = type === 2 && u1 > u0; if (d.visible) setRod(d, P_(u0), P_(u1)); }); }); };
   },
@@ -210,21 +212,21 @@ F.QQ108 = lesson({
     const tri = (ids, q, c = 'r', lw = 12) => { if (q <= 0) return; const A = ids.map(pt); for (let i = 0; i < 3; i++) { const a = A[i], b = A[(i + 1) % 3], d = Math.hypot(b[0] - a[0], b[1] - a[1]), e = Math.min(.3, a[3] * .5 / d); k.seg(lerp(a[0], b[0], e), lerp(a[1], b[1], e), lerp(a[0], b[0], lerp(e, 1 - e, cl(q))), lerp(a[1], b[1], lerp(e, 1 - e, cl(q))), c, lw, { casing: CR }); } };
     const mid = () => P([0, 0, 0]);
     if (t > J.know && t < J.three - .3) k.tag(t > J.dont ? 'never met' : 'know each other', P([0, .55, .1]), t > J.dont ? 'r' : 'w', { k: cl((t - J.know) / .3), z: 54 });
-    if (t > J.all && t < J.how) k.tag(t > J.never - .3 ? '3 strangers' : '3 friends', P([0, -1.75, .1]), 'r', { k: cl((t - J.all) / .3), z: 58 });
+    if (t > J.all && t < J.how) k.tag(t > J.never - .3 ? '3 strangers' : '3 friends', P([0, -1.95, .1]), 'r', { k: cl((t - J.all) / .3), z: 58 });
     if (past(4) && !past(6)) k.tag('how many?', P([0, 0, .2]), 'r', { k: on(4, .3), z: 76 });
     // the ring of 5: try every trio, each is mixed
     if (past(6) && t < J.six - .2) { if (t < J.ring) k.tag('5?', mid(), 'r', { k: on('6@5', .3), z: 90 });
       if (t > J.nf - .35) { const L = t < J.ns - .35 ? [[0, 1, 2], [0, 1, 3], [1, 2, 3], [2, 3, 4]] : [[0, 2, 4], [1, 3, 4], [0, 2, 3], [1, 2, 4]], t0 = t < J.ns - .35 ? J.nf - .35 : J.ns - .35, n = Math.min(3, Math.floor((t - t0) / .4)); tri(L[n], 1, 'r', 11); const c = mid(); k.cross(c[0], c[1], 38, 'r', 1, 12); }
-      if (t > J.nf) k.tag(t > J.ns ? 'no 3 friends, no 3 strangers' : 'no 3 friends', P([0, -2.05, .2]), 'r', { k: cl((t - J.nf) / .3), z: 46 }); }
+      if (t > J.nf) k.tag('no 3 friends', [225, 865], 'r', { k: cl((t - J.nf) / .3), z: 46 }); if (t > J.ns) k.tag('no 3 strangers', [840, 865], 'r', { k: cl((t - J.ns) / .3), z: 46 }); }
     // six
     if (t > J.six && t < J.pick) k.tag('6?', mid(), 'r', { k: cl((t - J.six) / .3), z: 90 });
     if (t > J.pick && t < J.flip) { const a = pt(0); ring(k, a[0], a[1], a[3] * .5, a[3] * .66, cl((t - J.pick) / .35), 11); }
     if (t > J.other && t < J.least) for (let i = 1; i < 6; i++) { const a = pt(0), b = pt(i); word(g, String(i), [lerp(a[0], b[0], .66), lerp(a[1], b[1], .66)], 60, CR, cl((t - J.other - i * .08) / .2)); }
-    if (t > J.least && t < J.say) { k.tag('3 they know', P([0, -2.0, .2]), 'r', { k: cl((t - J.least) / .3), z: 54 }); if (t > J.or3) for (const i of [2, 4]) { const a = pt(0), b = pt(i), m = [lerp(a[0], b[0], .55), lerp(a[1], b[1], .55)]; ring(k, m[0], m[1], 40, 40, 1, 7); } }
+    if (t > J.least && t < J.say) { k.tag('3 they know', [240, 865], 'r', { k: cl((t - J.least) / .3), z: 54 }); if (t > J.or3) for (const i of [2, 4]) { const a = pt(0), b = pt(i), m = [lerp(a[0], b[0], .55), lerp(a[1], b[1], .55)]; ring(k, m[0], m[1], 40, 40, 1, 7); } }
     if (t > J.say && t < J.none) for (const i of [1, 3, 5]) { const a = pt(i); ring(k, a[0], a[1], a[3] * .45, a[3] * .6, cl((t - J.say) / .3), 8); }
-    if (t > J.made - .3 && t < J.none) { tri([0, 1, 3], cl((t - J.made + .3) / .4)); k.tag('3 friends', P([0, -2.05, .2]), 'r', { k: cl((t - J.made + .1) / .3), z: 64 }); }
-    if (t > J.str - .3 && t < J.flip) { tri([1, 3, 5], cl((t - J.str + .3) / .4)); k.tag('3 strangers', P([0, -2.05, .2]), 'r', { k: cl((t - J.str + .1) / .3), z: 64 }); }
-    if (t > J.flip + 1.2 && t < s.gst) { tri([0, 3, 5].map(i => i), 0); tri(t > J.flip + 2 ? [1, 3, 5] : [1, 3, 5], 0); tri([0, 1, 5], cl((t - J.flip - 1.2) / .4)); k.tag(past(11) ? '6 is enough' : '3 strangers again', P([0, -2.05, .2]), 'r', { k: cl((t - J.flip - 1.2) / .3), z: 58 }); }
+    if (t > J.made - .3 && t < J.none) { tri([0, 1, 3], cl((t - J.made + .3) / .4)); k.tag('3 friends', [250, 865], 'r', { k: cl((t - J.made + .1) / .3), z: 64 }); }
+    if (t > J.str - .3 && t < J.flip) { tri([1, 3, 5], cl((t - J.str + .3) / .4)); k.tag('3 strangers', [250, 865], 'r', { k: cl((t - J.str + .1) / .3), z: 64 }); }
+    if (t > J.flip + 1.2 && t < s.gst) { tri([0, 3, 5].map(i => i), 0); tri(t > J.flip + 2 ? [1, 3, 5] : [1, 3, 5], 0); tri([0, 1, 5], cl((t - J.flip - 1.2) / .4)); k.tag(past(11) ? '6 is enough' : '3 strangers again', [250, 865], 'r', { k: cl((t - J.flip - 1.2) / .3), z: 58 }); }
   },
 });
 export default F;
