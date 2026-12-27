@@ -49,3 +49,53 @@ And you can really get 10. Send 7 straight there. And send 3 round through here.
 It's always like that. Find the narrowest cut between the start and the end, and that's your answer. Nothing else matters.
 So the answer is 10 cars a minute.
 t: I told you we should've left at six.
+## 70 A GR | Five important junctions | t=frwoman
+There are 11 junctions in this village, joined up by roads.
+If one of them gets snowed in, you can't drive through it. And sometimes, that cuts the village in half.
+? How many of them would do that?
+You could block them all, one at a time. But look for the loops first.
+If you're on a loop, and somebody blocks it, you just go round the other way. So nobody gets cut off.
+There are 4 loops here. 1, 2, 3, 4.
+So the trouble's only where a loop joins on to something else. That's the only way in.
+B's in 2 loops at once. If that one's blocked, J and K are stuck.
+Then there's this road, from C to D. If you block either end, everything on that side's cut off. So that's 2 more.
+And it's the same with this road, from F to G. So that's another 2.
+All of the others are just on a loop, so they don't matter.
+So the answer is 5 junctions.
+t: I haven't left the house since Friday.
+## 182 B AC | Where should they meet | d=scot
+4 snowplough crews are out on the same road. They're at 1, 2, 3 and 5 kilometres.
+They're all driving to one spot to meet up. But some of them cost a lot more to move than others.
+? Where's the cheapest place to meet?
+You might go for the middle of them. That's about 3. But that's £20. The crew at 2 costs £14 a kilometre, and you're making them move.
+So think of it like a tug of war. Everybody's pulling the meeting spot towards them. And how hard they pull is how much they cost.
+Stand at 3. On the left, there's 14, plus 2. That's 16 pulling you that way. On the right, there's only 1. So move left.
+Now stand at 2. On the left, there's only 2. On the right, there's 3 plus 1. That's 4. And the £14 crew's already here, and they don't want to move.
+Neither side's strong enough to shift them. So that's where you stop.
+Now add it up. £2, plus £3, plus £3. That's £8.
+So the answer is 2 kilometres, for £8.
+d: We were already here.
+## 287 A MK | Fewest buses | w=uncle
+You're at stop 6, and you need to get to the hospital. That's at stop 10.
+There are 5 buses. Each one goes round and round its own 4 stops.
+? What's the fewest buses you need to catch?
+Don't look at the stops. Look at the buses. 2 buses are joined up if they share a stop, because that's where you can change.
+Only 1 bus comes here. That's bus 2. So you haven't got a choice for the first one.
+And only 1 bus goes to the hospital. That's bus 5.
+Do they share a stop? Bus 2 goes to 3, 6, 8 and 9. Bus 5 goes to 1, 4, 10 and 12. No, they don't. So 2 buses isn't enough.
+So you need one that joins up with both of them. Bus 1 does. You can get on it at 3 or 8. And it meets bus 5 at stop 4.
+So get on bus 2, change onto bus 1, and then change onto bus 5.
+So the answer is 3 buses.
+w: You could've got a taxi.
+## 334 B AK | Who do you ring first | a=grandpa
+The power's out in the village, and there are 7 people. You need to pass on a message.
+But everybody's only got certain numbers. The arrows show who can ring who.
+? Who should you tell first, to reach the most people?
+You might start with number 6, right at the edge. They ring 5, who rings 4, who rings 7. So that's 3 other people.
+Now look for a loop. 1 rings 2, 2 rings 3, and 3 rings 1 again. So if you tell any one of them, all 3 of them know.
+And number 3's got one more number. They can ring 4. And then 4 rings 7.
+So if you start in the loop, you get everybody in it, and everybody after it. That's 4 other people.
+Can anybody reach all 7? Look at number 6. Nobody's got their number. So the only way that 6 finds out, is if you tell them yourself.
+So you can't reach everybody with just 1 call.
+So the answer is anybody in the loop. 1, 2 or 3.
+a: Nobody ever rings me.

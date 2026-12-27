@@ -50,3 +50,53 @@ Put 1 more on the floor. That's all it does. Put another one next to it, and now
 A third one lets you add 3. 1, 2, 3. That's 6, which is plenty for the last 5.
 So it's 15, plus 3. The answer is 18.
 l: The light switch is behind there.
+## 245 A FR | Two ladders in an alley | m=southern
+There's a narrow alley. There's a 3 metre ladder leaning one way, and a 2 metre ladder leaning the other way.
+They cross over exactly 1 metre above the ground.
+? How wide is the alley?
+Start with where they touch the walls. Call those heights A and B.
+The crossing point's always lower than both of them. And there's a neat rule for how high it is. 1 over A, plus 1 over B, makes 1 over the height.
+So here, they've got to add up to 1. And it doesn't matter how wide the alley is. That's what's so nice about it.
+So now guess a width. Say it's 1 metre. Pythagoras gives you 2.83, and 1.73. Do 1 over each, and you get 0.93. That's not enough.
+Try one and a half. Now the ladders don't reach as high. You get 1.14. That's too much.
+So it's somewhere in between. And every guess cuts it down again.
+It settles on 1.23.
+So the answer is about 1.23 metres.
+m: Who's holding the bottom?
+## 376 B OP | Four ambulances five gates | r=german
+4 ambulances come down 4 lanes, in any old order. You want the most urgent one to come out at the top, then the next, and so on.
+A gate looks at 2 lanes. If they're the wrong way round, it swaps them over.
+? What's the fewest gates that always work?
+Put a gate on the top 2, and a gate on the bottom 2. Now you've got a winner and a loser from each pair.
+Next, compare the 2 winners. Whoever wins that has to be the most urgent one of all. So they're done.
+Now compare the 2 losers. Whoever loses that has to be last. So they're done as well.
+So it's only the 2 in the middle left to sort out. That's 1 more gate. So that's 5.
+Could you do it with 4? There are 24 different orders that they could turn up in.
+And every gate's only got 2 choices. Swap, or don't swap. So 4 gates can only tell 16 orders apart. That's not enough.
+So the answer is 5 gates.
+r: I've only got a sore thumb.
+## 358 A DE | Same temperature on both sides | e=frman
+Take the equator, all the way round the world. Now pick any spot on it, and the spot exactly opposite.
+? Are there always 2 opposite spots with exactly the same temperature?
+It sounds like it'd have to be a huge coincidence. But let's walk round and see.
+Start here. Say it's 30 degrees. And on the other side, it's 20. So you're 10 degrees hotter than your opposite.
+Now both of you walk round the world, at the same speed. So you're always exactly opposite each other.
+Keep an eye on the gap. Right now, it's plus 10.
+When you've gone half way, you've swapped places. Now you're standing on the 20, and they're on the 30. So the gap's minus 10.
+It's gone from plus 10 to minus 10. And temperature doesn't jump. It changes smoothly.
+So somewhere on the way, the gap had to go through 0. And right there, you're both exactly the same.
+So the answer is yes. There's always at least 1 pair.
+e: It's raining on this side.
+## 301 B SI | Cutting off the flood | p=scot
+There are 8 villages, and the numbers show how many roads join them up.
+A flood's coming. If it cuts enough roads, it splits everybody into 2 groups who can't get to each other.
+? What's the fewest roads it has to cut?
+The first thing you'd try is cutting off just one village. Count up the roads. Village 1's got 5, and that's the lowest of them. So that takes 5.
+But you don't have to cut off just one. You can cut off a whole group.
+So draw a line round some of them, and only count the roads that go through the line. The roads inside don't matter.
+Try these 4. 1, 2, 5 and 6. There are loads of roads in there, but they all stay inside.
+Only 2 places go through the line. This one's 3 roads. And this one's 1.
+So that's 4. It's better than any single village.
+And if you check every way of drawing the line, there are 127 of them, and nothing beats it.
+So the answer is 4 roads.
+p: We've got a boat.

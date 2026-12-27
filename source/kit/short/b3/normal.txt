@@ -47,3 +47,54 @@ Because it doubles every time, all the walks before add up to less than the next
 At the very worst, you walk 9 times as far as the door. However far away it is.
 So the answer is, keep swapping sides, and double it every time.
 m: There's a light switch, you know.
+## 397 A CS | Three tanks across the desert | c=grandpa
+You're crossing a desert in a jeep. A full tank gets you 100 kilometres.
+You've got enough fuel for 3 tanks. But the jeep can only carry 1 of them at a time. So you can leave cans of it on the way, and come back for them.
+The next town's 150 kilometres away.
+? Can you make it?
+If you had 2 tanks, you'd have to go out, come back, and go out again. So you drive the first bit of road 3 times.
+So if that burns up 1 whole tank, that bit's a third of 100. That's 33 kilometres. And then you've still got a full tank, right where you need it. So 2 tanks gets you 133.
+Now do it with 3 tanks. There's more to carry, so you drive the very first bit 5 times.
+So you burn 1 tank over 5 trips. That's 20 kilometres. And then you've got 2 tanks left.
+And you already know how far 2 tanks gets you.
+So it's 20, plus 33, plus 100. That's 153.
+So the answer is yes. You make it with 3 kilometres to spare.
+c: It's closed on Mondays.
+## 101 B VI | Up and then down | s=priya
+There are 8 roofs in a row. The numbers are how high they are.
+You're running from left to right. You can skip any roofs you want. But you have to keep going up, and then keep going down.
+? What's the most roofs you can land on?
+You might aim for the highest one. That's 11. But let's check all of them.
+Pick a roof to be your top. Then you need 2 things. The longest climb up to it, and the longest run down from it.
+Take the 10. You can get up to it with 1, 2, 10. That's 3 roofs.
+And going down from it, there's 10, 5, 2, 1. That's 4 roofs. The 10's in both of them, so only count it once. That's 6.
+Now try the 11. The climb's only 1, then 11. But going down's longer. 11, 10, 5, 2, 1. So that's 6 as well.
+And if you do that for all of the others, you never get to 7.
+So the answer is 6 roofs.
+s: My washing's out on that one.
+## 451 A JP | Furthest from help | f=cock
+There are 3 fire stations. When there's a fire, the nearest one always goes.
+You want to find the worst place for a fire, inside this triangle. It's the spot that takes the longest to get to.
+? Where is it?
+Colour in the map, by which station's the nearest. So everybody in here gets this one.
+The line between 2 colours is where it's a tie. You're exactly as far away from both of them.
+If you're in the middle of a colour, you can always get further away from your station. You just walk towards the edge.
+And on a line, you can walk along it, and get further away from both.
+So keep going, until you can't. You end up where all 3 lines meet.
+If you take a step in any direction from here, you're getting closer to one of them.
+On this map, it's 4.47 kilometres from all 3.
+So the answer is, the one spot that's the same distance from every station.
+f: That's where I live.
+## 219 B HR | The wet floor | l=liz
+There's a wet floor, 5 tiles by 5. You're in one corner, and the door's in the opposite one.
+If you step onto a wet tile, you skid. You slide on one more tile, in the same direction.
+? What's the fewest steps to the door?
+On a dry floor, it'd be 8. 4 across, and 4 down. You can't do it in any less than that.
+But skidding's free. You take 1 step, and you move 2 tiles. So you want to hit as many of the wet ones as you can.
+There are 3 of them. But you've got to come at them from the right side.
+So go down 1, first. Now step right. That one's wet, so you slide all the way over here. That's 2 steps.
+Down 1. Then step right again. That's wet as well. So you slide right to the wall. That's 4.
+Now just go down 2 more. And you're there, in 6.
+The last wet one's in the other direction. If you go for that, you miss both of these.
+So the answer is 6 steps.
+l: There's a sign, you know.

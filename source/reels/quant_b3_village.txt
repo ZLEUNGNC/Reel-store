@@ -65,3 +65,69 @@ n: It's always like that. Find the narrowest cut between the start and the end, 
 n: So the answer is {ten|10} cars a minute.
 t: I told you we should've left at six.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ70 | five-important-junctions-70 | G-RESEARCH | Five important junctions #70
+voices n=priya t=frwoman
+n: {G Research|G-Research} asked this question in a real interview.
+n: There are {eleven|11} junctions in this village, joined up by roads.
+n: If one of them gets snowed in, you can't drive through it. And sometimes, that cuts the village in half.
+n: How many of them would do that?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: You could block them all, one at a time. But look for the loops first.
+n: If you're on a loop, and somebody blocks it, you just go round the other way. So nobody gets cut off.
+n: There are {four|4} loops here. {one|1}, {two|2}, {three|3}, {four|4}.
+n: So the trouble's only where a loop joins on to something else. That's the only way in.
+n: B's in {two|2} loops at once. If that one's blocked, J and K are stuck.
+n: Then there's this road, from C to D. If you block either end, everything on that side's cut off. So that's {two|2} more.
+n: And it's the same with this road, from F to G. So that's another {two|2}.
+n: All of the others are just on a loop, so they don't matter.
+n: So the answer is {five|5} junctions.
+t: I haven't left the house since Friday.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ182 | where-should-they-meet-182 | ACCENTURE | Where should they meet #182
+voices n=priya d=scot
+n: Accenture asked this question in a real interview.
+n: {four|4} snowplough crews are out on the same road. They're at {one|1}, {two|2}, {three|3} and {five|5} kilometres.
+n: They're all driving to one spot to meet up. But some of them cost a lot more to move than others.
+n: Where's the cheapest place to meet?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: You might go for the middle of them. That's about {three|3}. But that's {twenty pounds|£20}. The crew at {two|2} costs {fourteen pounds|£14} a kilometre, and you're making them move.
+n: So think of it like a tug of war. Everybody's pulling the meeting spot towards them. And how hard they pull is how much they cost.
+n: Stand at {three|3}. On the left, there's {fourteen|14}, plus {two|2}. That's {sixteen|16} pulling you that way. On the right, there's only {one|1}. So move left.
+n: Now stand at {two|2}. On the left, there's only {two|2}. On the right, there's {three|3} plus {one|1}. That's {four|4}. And the {fourteen pounds|£14} crew's already here, and they don't want to move.
+n: Neither side's strong enough to shift them. So that's where you stop.
+n: Now add it up. {two pounds|£2}, plus {three pounds|£3}, plus {three pounds|£3}. That's {eight pounds|£8}.
+n: So the answer is {two|2} kilometres, for {eight pounds|£8}.
+d: We were already here.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ287 | fewest-buses-287 | MCKINSEY COMPANY | Fewest buses #287
+voices n=priya w=uncle
+n: McKinsey asked this question in a real interview.
+n: You're at stop {six|6}, and you need to get to the hospital. That's at stop {ten|10}.
+n: There are {five|5} buses. Each one goes round and round its own {four|4} stops.
+n: What's the fewest buses you need to catch?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Don't look at the stops. Look at the buses. {two|2} buses are joined up if they share a stop, because that's where you can change.
+n: Only {one|1} bus comes here. That's bus {two|2}. So you haven't got a choice for the first one.
+n: And only {one|1} bus goes to the hospital. That's bus {five|5}.
+n: Do they share a stop? Bus {two|2} goes to {three|3}, {six|6}, {eight|8} and {nine|9}. Bus {five|5} goes to {one|1}, {four|4}, {ten|10} and {twelve|12}. No, they don't. So {two|2} buses isn't enough.
+n: So you need one that joins up with both of them. Bus {one|1} does. You can get on it at {three|3} or {eight|8}. And it meets bus {five|5} at stop {four|4}.
+n: So get on bus {two|2}, change onto bus {one|1}, and then change onto bus {five|5}.
+n: So the answer is {three|3} buses.
+w: You could've got a taxi.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ334 | who-do-you-ring-first-334 | AKUNA CAPITAL | Who do you ring first #334
+voices n=priya a=grandpa
+n: Akuna asked this question in a real interview.
+n: The power's out in the village, and there are {seven|7} people. You need to pass on a message.
+n: But everybody's only got certain numbers. The arrows show who can ring who.
+n: Who should you tell first, to reach the most people?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: You might start with number {six|6}, right at the edge. They ring {five|5}, who rings {four|4}, who rings {seven|7}. So that's {three|3} other people.
+n: Now look for a loop. {one|1} rings {two|2}, {two|2} rings {three|3}, and {three|3} rings {one|1} again. So if you tell any one of them, all {three|3} of them know.
+n: And number {three|3}'s got one more number. They can ring {four|4}. And then {four|4} rings {seven|7}.
+n: So if you start in the loop, you get everybody in it, and everybody after it. That's {four|4} other people.
+n: Can anybody reach all {seven|7}? Look at number {six|6}. Nobody's got their number. So the only way that {six|6} finds out, is if you tell them yourself.
+n: So you can't reach everybody with just {one|1} call.
+n: So the answer is anybody in the loop. {one|1}, {two|2} or {three|3}.
+a: Nobody ever rings me.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

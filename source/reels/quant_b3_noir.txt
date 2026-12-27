@@ -63,3 +63,71 @@ n: But they didn't say anything either. So the hat in front of them isn't black.
 n: So the answer is white.
 b: Can we get down now?
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ407 | five-used-tickets-407 | TWO SIGMA | Five used tickets #407
+voices n=deep t=frwoman
+n: Two Sigma asked this question in a real interview.
+n: You're a detective. You've found {five|5} used plane tickets in a bin. London to Madrid. London to Athens. Madrid to Athens. Athens to London. And Athens to Madrid.
+n: She used every one of them, exactly once. And she started off in London.
+n: Where is she now?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: You'd think you need to work out what order she flew in. But there are {three|3} different orders that fit.
+n: So don't look at the order. Just count the tickets at each city.
+n: Every time you pass through a city, you use {one|1} ticket to land, and {one|1} to take off. So they cancel out.
+n: In Athens, there are {two|2} going in, and {two|2} coming out. So she just passed through.
+n: In London, there's {one|1} going in, and {two|2} coming out. So there's {one|1} extra take off. That's where she started.
+n: And in Madrid, there are {two|2} going in, and only {one|1} coming out. She landed there, one time more than she left.
+n: So whichever way she did it, that's where the trip ends.
+n: So the answer is Madrid.
+t: I just really like airports.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ416 | walking-in-the-fog-416 | KPMG | Walking in the fog #416
+voices n=deep a=scot
+n: {K P M G|KPMG} asked this question in a real interview.
+n: You're lost in thick fog. So you walk in a spiral, and you turn left every time.
+n: You go {one|1} north, {one|1} west, {two|2} south, {two|2} east. Then {three|3} north, {three|3} west, {four|4} south, {two|2} east. And then {three|3} north.
+n: Do you ever cross your own path?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: While every bit's longer than the one {two|2} before it, the spiral keeps growing. You're always on the outside of where you've been. So you can't bump into it.
+n: {one|1}, {one|1}, {two|2}, {two|2}, {three|3}, {three|3}, {four|4}. So far, so good.
+n: But then look at the next one. You went {two|2} east. The last time you went across, it was {three|3}. So that's shorter.
+n: So now you're not on the outside any more. You've stopped underneath your old path.
+n: And then you turn left, and go north. That takes you straight back up into the middle.
+n: {one|1} step up, and there it is. That's where you walked east, right near the start.
+n: So as soon as one bit's too short, you're heading back inside.
+n: So the answer is yes. You cross it on the very last bit.
+a: Haven't I seen you before?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ388 | a-thousand-keys-388 | IMC TRADING | A thousand keys #388
+voices n=deep l=mafia
+n: {I M C|IMC} asked this question in a real interview.
+n: You've got {one thousand|1,000} keys and {one thousand|1,000} locks, and they're all mixed up. Every lock's a slightly different size.
+n: When you try a key, it's either too big, too small, or it fits. You can't tell {two|2} keys apart by looking.
+n: How do you match them up quickly?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: You could take each key, and try locks until one fits. But that's about a quarter of a million goes.
+n: So pick up {one|1} key, and try it in every lock. One of them fits. But you've found out a lot more than that.
+n: Every lock that was too small goes on the left. And every lock that was too big goes on the right.
+n: Now take the lock that fitted. Try all of the other keys in it. The small ones go left, and the big ones go right.
+n: So now you've got {two|2} smaller piles. And nothing on the left can ever match anything on the right.
+n: So do the same thing again with each pile. They get smaller really fast.
+n: That's about {twenty two thousand|22,000} goes. It's more than {ten|10} times quicker.
+n: So the answer is, use every match to split up all of the rest.
+l: I normally just kick it.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ484 | three-taxis-home-484 | DA VINCI | Three taxis home #484
+voices n=deep c=german
+n: Da Vinci asked this question in a real interview.
+n: You've got to take {three|3} taxis to get home. And you don't get to choose what order they come in.
+n: Each one wants cash up front. Then it gives you some of it back at the end. {two pounds|£2}, and you get {one pound|£1} back. {five pounds|£5}, and you get nothing back. And {four pounds|£4}, and you get {two pounds|£2} back.
+n: How much cash do you need, so it always works?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: What it really costs you is {one pound|£1}, {five pounds|£5} and {two pounds|£2}. That's {eight pounds|£8}. So you'd think {eight pounds|£8}'s enough.
+n: And if you're lucky, it is. But try it in a bad order.
+n: Take the {five pounds|£5} one first. Now you've got {three pounds|£3}. Then the {two pounds|£2} one. You get {one pound|£1} back, so you've got {two pounds|£2} left.
+n: And now the last one wants {four pounds|£4} up front. You haven't got it. It doesn't matter that you'd get some of it back.
+n: So think about the worst time. That's when you've already lost money on {two|2} of them, and the one that's left wants a lot up front.
+n: If the {four pounds|£4} one's last, you've lost {six pounds|£6} on the others. Then you need {four pounds|£4}. That's {ten pounds|£10}.
+n: If the {five pounds|£5} one's last, you've lost {three pounds|£3}. So that's {eight pounds|£8}. And if it's the {two pounds|£2} one, it's {nine pounds|£9}.
+n: So the answer is {ten pounds|£10}.
+c: It's card only.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

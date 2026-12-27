@@ -47,3 +47,55 @@ And the one in the middle's just worked that out as well. If they could see a bl
 But they didn't say anything either. So the hat in front of them isn't black.
 So the answer is white.
 b: Can we get down now?
+## 407 A TS | Five used tickets | t=frwoman
+You're a detective. You've found 5 used plane tickets in a bin. London to Madrid. London to Athens. Madrid to Athens. Athens to London. And Athens to Madrid.
+She used every one of them, exactly once. And she started off in London.
+? Where is she now?
+You'd think you need to work out what order she flew in. But there are 3 different orders that fit.
+So don't look at the order. Just count the tickets at each city.
+Every time you pass through a city, you use 1 ticket to land, and 1 to take off. So they cancel out.
+In Athens, there are 2 going in, and 2 coming out. So she just passed through.
+In London, there's 1 going in, and 2 coming out. So there's 1 extra take off. That's where she started.
+And in Madrid, there are 2 going in, and only 1 coming out. She landed there, one time more than she left.
+So whichever way she did it, that's where the trip ends.
+So the answer is Madrid.
+t: I just really like airports.
+## 416 B KP | Walking in the fog | a=scot
+You're lost in thick fog. So you walk in a spiral, and you turn left every time.
+You go 1 north, 1 west, 2 south, 2 east. Then 3 north, 3 west, 4 south, 2 east. And then 3 north.
+? Do you ever cross your own path?
+While every bit's longer than the one 2 before it, the spiral keeps growing. You're always on the outside of where you've been. So you can't bump into it.
+1, 1, 2, 2, 3, 3, 4. So far, so good.
+But then look at the next one. You went 2 east. The last time you went across, it was 3. So that's shorter.
+So now you're not on the outside any more. You've stopped underneath your old path.
+And then you turn left, and go north. That takes you straight back up into the middle.
+1 step up, and there it is. That's where you walked east, right near the start.
+So as soon as one bit's too short, you're heading back inside.
+So the answer is yes. You cross it on the very last bit.
+a: Haven't I seen you before?
+## 388 A IM | A thousand keys | l=mafia
+You've got 1,000 keys and 1,000 locks, and they're all mixed up. Every lock's a slightly different size.
+When you try a key, it's either too big, too small, or it fits. You can't tell 2 keys apart by looking.
+? How do you match them up quickly?
+You could take each key, and try locks until one fits. But that's about a quarter of a million goes.
+So pick up 1 key, and try it in every lock. One of them fits. But you've found out a lot more than that.
+Every lock that was too small goes on the left. And every lock that was too big goes on the right.
+Now take the lock that fitted. Try all of the other keys in it. The small ones go left, and the big ones go right.
+So now you've got 2 smaller piles. And nothing on the left can ever match anything on the right.
+So do the same thing again with each pile. They get smaller really fast.
+That's about 22,000 goes. It's more than 10 times quicker.
+So the answer is, use every match to split up all of the rest.
+l: I normally just kick it.
+## 484 B DV | Three taxis home | c=german
+You've got to take 3 taxis to get home. And you don't get to choose what order they come in.
+Each one wants cash up front. Then it gives you some of it back at the end. £2, and you get £1 back. £5, and you get nothing back. And £4, and you get £2 back.
+? How much cash do you need, so it always works?
+What it really costs you is £1, £5 and £2. That's £8. So you'd think £8's enough.
+And if you're lucky, it is. But try it in a bad order.
+Take the £5 one first. Now you've got £3. Then the £2 one. You get £1 back, so you've got £2 left.
+And now the last one wants £4 up front. You haven't got it. It doesn't matter that you'd get some of it back.
+So think about the worst time. That's when you've already lost money on 2 of them, and the one that's left wants a lot up front.
+If the £4 one's last, you've lost £6 on the others. Then you need £4. That's £10.
+If the £5 one's last, you've lost £3. So that's £8. And if it's the £2 one, it's £9.
+So the answer is £10.
+c: It's card only.

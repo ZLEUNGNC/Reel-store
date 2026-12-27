@@ -67,3 +67,70 @@ n: Now you've got {twenty one|21}. The next bad one down is {nineteen|19}.
 n: So the answer is, take {two|2}.
 y: Can't we just throw that one away?
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ44 | a-cake-for-three-44 | UBS | A cake for three #44
+voices n=liz k=cock
+n: {U B S|UBS} asked this question in a real interview.
+n: {three|3} of you are sharing a cake. And nobody's allowed to end up wishing that they had somebody else's piece.
+n: You haven't got any scales. You've only got a knife, and everybody's own opinion.
+n: How do you cut it?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Get the first person to cut it into {three|3} pieces that they think are all the same. So they'd be happy with any of them.
+n: The second person looks for the biggest one. They trim a bit off, until it's level with the next biggest. Put the trimmings to one side.
+n: Now pick, in the opposite order. The third person goes first. So they can't complain.
+n: Then it's the second person. They made {two|2} that were level, so there's always {one|1} left. And if the trimmed one's still there, they have to take it.
+n: The first person goes last. They always get one that hasn't been trimmed. So that's still a fair third.
+n: Now share out the trimmings the same sort of way. One of them cuts it into {three|3}, and the other {two|2} choose before they do.
+n: That's {five|5} cuts, at the most. And nobody wants to swap.
+n: So the answer is, one cuts, one trims, and the last one picks first.
+k: I'm not that keen on cake.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ293 | chocolate-for-seven-kids-293 | KEARNEY | Chocolate for seven kids #293
+voices n=liz j=liz
+n: Kearney asked this question in a real interview.
+n: {seven|7} kids are sitting in a row. The numbers are how old they are. You're giving out squares of chocolate.
+n: Everybody gets at least {one|1}. And if you're older than the kid next to you, you have to get more than they do.
+n: What's the fewest squares you need?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Start by giving everybody {one|1}. Now go along from left to right. If you're older than the kid on your left, you get {one|1} more than them.
+n: That gives you {one|1}, {one|1}, {two|2}, {one|1}, {one|1}, {two|2}, {three|3}.
+n: But that's only half the job. The first kid's {five|5}, and the one next to them's {three|3}. So they should get more. And you've not checked that way yet.
+n: So go back the other way, from right to left. If you're older than the kid on your right, you need more than they've got.
+n: The second {eight|8}'s older than the {two|2}. So they go up to {two|2}. And so does the very first kid.
+n: The two {eight|8}s are the same age. So there's no rule between them.
+n: Now add it up. {two|2}, {one|1}, {two|2}, {two|2}, {one|1}, {two|2}, {three|3}. That's {thirteen|13}.
+n: So the answer is {thirteen|13} squares.
+j: I'm the one who's allergic to nuts.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ148 | evening-out-the-slices-148 | BCG | Evening out the slices #148
+voices n=liz v=german
+n: {B C G|BCG} asked this question in a real interview.
+n: There are {three|3} plates in a row. They've got {one|1} slice, no slices, and {five|5} slices.
+n: Every second, each plate can pass {one|1} slice to the plate next to it. And they can all do it at the same time.
+n: How fast can you make them equal?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: There are {six|6} slices altogether. So everybody should end up with {two|2}.
+n: The plate on the right's got {five|5}. So it's got {three|3} too many. And it can only get rid of {one|1} a second.
+n: So it has to take at least {three|3} seconds. It doesn't matter how clever you are.
+n: Now see if {three|3}'s enough. Pass {one|1} to the middle. That's {one|1}, {one|1}, {four|4}.
+n: Pass another one. And at the same time, the middle passes one along to the left. That's {two|2}, {one|1}, {three|3}.
+n: Pass the last one. That's {two|2}, {two|2}, {two|2}.
+n: So always look for the plate that's got the most to get rid of. That's your bottleneck.
+n: So the answer is {three|3} seconds.
+v: Who's had the olives?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ38 | cutting-up-a-baguette-38 | MACQUARIE | Cutting up a baguette #38
+voices n=liz b=frman
+n: Macquarie asked this question in a real interview.
+n: You've got a baguette that's {nine|9} pieces long. You can sell it whole, or cut it up. And every length's got its own price.
+n: What's the most money you can make?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: If you sell it whole, you get {twenty nine pounds|£29}. So let's see if you can beat that.
+n: You'd probably look for the best value. A {four|4} costs {nineteen pounds|£19}. That's nearly {five pounds|£5} for every piece. Nothing's better than that.
+n: So cut two {four|4}s. That's {thirty eight pounds|£38}. But now you've got {one|1} piece left over, and that's only worth {one pound|£1}. So it's {thirty nine pounds|£39}.
+n: The best value left you with a rubbish end.
+n: So work it out from the bottom up. What's the most you can get for a {one|1}? Then a {two|2}? Then a {three|3}? Every time, you try all of the first cuts, and add on the best you already found for the rest.
+n: A {three|3}'s worth {fourteen pounds|£14}. A {six|6} is best as {two|2} of those. That's {twenty eight pounds|£28}.
+n: And a {nine|9}'s best as {three|3} of them. That's {forty two pounds|£42}, and there's nothing left over.
+n: So the answer is {forty two pounds|£42}.
+b: I only wanted a sandwich.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

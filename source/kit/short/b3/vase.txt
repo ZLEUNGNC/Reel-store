@@ -47,3 +47,54 @@ Now number 5 turns up. In shelter A, 1 plus 4 is 5. In shelter B, 2 plus 3 is 5.
 So there's nowhere for them to go.
 So the answer is 4 people.
 j: I'm number five.
+## 242 A MG | Stacking the plates | p=frman
+8 plates come out of the wash, one at a time. The sizes are 5, 2, 8, 3, 7, 1, 6, 4.
+A plate can only go on top of a bigger one. Or you can start a new stack.
+? What's the fewest stacks you need?
+Always put a plate on the smallest top that it fits on. That way, you save the big tops for later.
+The 5 starts a stack. The 2 goes on it. The 8 won't fit on that, so it starts a new one.
+The 3 goes on the 8. The 7's too big for both of them. So that's a third stack.
+The 1 goes on the 2. The 6 goes on the 7. And the 4 goes on the 6.
+So that's 3 stacks. But could you have been cleverer, and done it with 2?
+Look at just these ones. 2, 3 and 6. They came out in that order, and each one's bigger than the last.
+So the 3 can never go on the 2. And the 6 can't go on either of them. So those 3 always need a stack each.
+So the answer is 3 stacks.
+p: There's more in the sink.
+## 72 B JU | Fifteen people seven days | k=priya
+15 people go for a walk, every day for a week. Every day, they walk in 5 rows of 3.
+And they want to make sure that nobody's ever in the same row as somebody twice.
+? Can they do it for the whole week?
+Pick 1 person, and follow them. There are 14 other people to walk with.
+Every day, they've got 2 people next to them. So over 7 days, that's 14.
+So they'd have to meet everybody exactly once, with nobody left over. There's no room for a single mistake. And it's got to work for all 15 of them, at the same time.
+So it's really tight. But that doesn't mean it's impossible.
+Here's a week that works. That's Monday. That's Tuesday. And it carries on, all the way to Sunday.
+Now follow this one. It's 2 new people, every single day. And on the last day, they meet the last 2.
+A vicar asked this in 1850. And there are only 7 different ways to do it.
+So the answer is yes.
+k: My feet are killing me.
+## 454 A CI | The first move wins | m=grandpa
+Here's a board game. 2 people take turns putting down a stone, anywhere they want.
+Red's trying to join up the left and the right. Black's trying to join up the top and the bottom.
+? If they both play perfectly, who wins?
+First, somebody always wins. The only way to block the other person all the way across, is to join up your own sides. So it can't be a draw.
+So one of them's got a perfect plan. Say it's whoever goes second.
+Then here's what you do if you're first. Put a stone down anywhere at all, and forget about it. Now pretend that you're the one going second.
+So you just steal their perfect plan, and copy it.
+And what about the extra stone? It can't hurt you. In this game, having one more stone's never a bad thing.
+So now both of them win. And that's impossible. So the second player can't have a perfect plan.
+So it has to be the first player. And the strange thing is, nobody can tell you what the plan is on a big board.
+So the answer is whoever goes first.
+m: Can't we just play cards?
+## 408 B JS | Three liars in ten boats | o=southern
+10 captains are planning a rescue. They can only talk by passing messages. And they all have to agree on 1 plan.
+But some of them might be liars. They can tell different people different things.
+? How many liars can they put up with?
+Start with just 3 captains, and 1 liar. The first one tells you to go left. But the second one says, he told me to go right.
+So somebody's lying. But is it the first one, or the second one? It looks exactly the same to you, either way.
+So 3 captains can't deal with even 1 liar.
+Now try it with 4. You hear left from one of them, right from another one, and left from the last one. So now there are 2 against 1. And you can go with whatever most of them say.
+And it always works like that. You need more than 3 times as many captains as there are liars.
+For 2 liars, you need 7. For 3 liars, you need 10. And for 4, you'd need 13.
+There are 10 of them. So the answer is 3 liars.
+o: I'm not one of them.

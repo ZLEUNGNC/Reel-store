@@ -64,3 +64,70 @@ n: Keep turning it. After {ten|10} photos, every pair's been used exactly once.
 n: So the answer is {ten|10}.
 u: I've been smiling since number two.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ330 | two-buttons-330 | CITADEL | Two buttons #330
+voices n=calm s=frgirl
+n: Citadel asked this question in a real interview.
+n: There's a car with only {two|2} buttons. You're at {zero|0}, and you want to stop at {six|6}.
+n: Button A drives forward by your speed, and then it doubles your speed. Button R turns you round, and sets your speed back to {one|1}.
+n: What's the fewest presses to get to {six|6}?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Your speed starts at {one|1}. So press A. You move {one|1}, and now you're going at {two|2}.
+n: Press it again. You move {two|2}, so you're at {three|3}. And now you're going at {four|4}.
+n: One more A takes you to {seven|7}. And that's gone right past it. So you might want to stop at {three|3}, and creep up slowly.
+n: To do that, you've got to turn round, and then turn round again, just to slow down. That's {two|2} presses, and you haven't moved. Then it's {one|1}, and {two|2}, and you're at {six|6}. That's {six|6} presses.
+n: So go past it instead. Go to {seven|7}. Turn round. Now your speed's {one|1}, so {one|1} more A brings you back to {six|6}.
+n: A, A, A, R, A.
+n: So going too far, and coming back, was faster than being careful.
+n: So the answer is {five|5} presses.
+s: Where are the brakes?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ443 | ants-on-a-stick-443 | TWO SIGMA | Ants on a stick #443
+voices n=calm a=cock
+n: Two Sigma asked this question in a real interview.
+n: There's a stick across a pond. It's {one|1} metre long, and it's covered in ants.
+n: They all walk at {one|1} metre a minute. When {two|2} of them bump into each other, they both turn round. And if they get to the end, they fall in.
+n: How long until they've definitely all fallen off?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: They're all bouncing back and forth. So it looks impossible to keep track of.
+n: But look at just {one|1} bump. {two|2} ants come in, and {two|2} ants go out. They're the same speed, and they're going the same ways as before.
+n: So imagine that they've each got a flag. When they bump, they swap flags. Now watch the flags, and forget about the ants.
+n: The flags never turn round. They just go straight on, as if nothing happened.
+n: So every flag walks in a straight line, all the way to the end. And the longest that can ever take is the whole stick. That's {one|1} metre.
+n: And there's always {one|1} ant for every flag. So when the flags have gone, so have the ants.
+n: So the answer is {one|1} minute.
+a: Is it cold in there?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ393 | ten-hats-393 | DEUTSCHE BANK | Ten hats #393
+voices n=calm g=priya
+n: Deutsche Bank asked this question in a real interview.
+n: {ten|10} people are each wearing a hat. It's either red or blue. They can see everybody else's, but not their own.
+n: They all have to guess their own colour, at exactly the same time. But they're allowed to agree on a plan first.
+n: How many can they guarantee to get right?
+n: Pause the video, try it yourself, and follow for more problems.
+n: If they all just guess, they might all be wrong. So that's no good.
+n: So split up into pairs. Now look at just {two|2} of them.
+n: The first one says, I'll guess that my hat's the same as yours. The second one says, I'll guess that mine's different to yours.
+n: There are only {two|2} things that can happen. Either their hats are the same, so the first one's right. Or they're different, so the second one's right.
+n: So in every pair, exactly {one|1} of them gets it. Every single time.
+n: There are {five|5} pairs. So that's {five|5} people.
+n: And you can't promise any more than that. On average, everybody's only right half of the time.
+n: So the answer is {five|5}.
+g: I'm colour blind, by the way.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ394 | tidying-the-plates-394 | MILLENNIUM | Tidying the plates #394
+voices n=calm h=german
+n: Millennium asked this question in a real interview.
+n: There's a stack of {six|6} plates. From the top, they go {three|3}, {one|1}, {four|4}, {five|5}, {two|2}, {six|6}.
+n: In one move, you can take the top plate, and slide it back in, anywhere you like.
+n: What's the fewest moves to get them in order?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: You can only ever take the top one. So to move a plate, you've got to have moved everything above it first.
+n: So start at the bottom, and look for the ones that are already fine. {six|6} is at the bottom. Then there's {two|2} above it. {two|2} and {six|6} are the right way round. So they can stay where they are.
+n: Now look at the {five|5}, above the {two|2}. It should be underneath. So it has to move.
+n: And if the {five|5} has to move, then so does everything on top of it. That's {five|5}, {four|4}, {one|1} and {three|3}. So it's at least {four|4} moves.
+n: And {four|4}'s enough. Put the {three|3} in between the {two|2} and the {six|6}. Put the {one|1} above the {two|2}.
+n: Then the {four|4} goes in after the {three|3}. And the {five|5} goes in after the {four|4}.
+n: {one|1}, {two|2}, {three|3}, {four|4}, {five|5}, {six|6}.
+n: So the answer is {four|4} moves.
+h: They're still dirty.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

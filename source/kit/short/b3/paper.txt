@@ -51,3 +51,53 @@ So pick up the 10, and drop it in there. Now it's in the middle, so it's fine.
 4, 5, 6, 7, 8. That's 5 in a row.
 So the answer is 2 moves.
 d: Those are for sitting on.
+## 11 A QR | Frogs up the beach | d=scot
+There's a beach full of frogs. There's one on every square, all the way down. And they all want to get up past this line.
+There's only 1 kind of move. A frog jumps over the one next to it, onto an empty square. And the one it jumped over goes home.
+? How far past the line can any of them get?
+To get 1 row up, you need 2 frogs. For 2 rows, you need 4. For 3 rows, it's 8. And for 4 rows, it's 20.
+So for 5 rows, you'd think you just need a lot more frogs. And there are as many as you like.
+But here's the trick. Give every square a score. The one that you're aiming for is worth 1. And every step away from it, the score shrinks, to about 0.62 of what it was.
+That number's picked very carefully. When a frog jumps towards the target, the 2 squares it uses up are worth exactly the same as the one it lands on. Any other jump loses points.
+So the total can never go up.
+Now add up every single square below the line, for a target 5 rows up. It comes to exactly 1. So you'd need every frog on an endless beach, and you can never use all of them.
+So the answer is 4 rows. The fifth one's impossible.
+d: I'm fine down here.
+## 143 B WQ | The longest stream | h=liz
+Here's a hilly field, 4 squares by 4. The number on each square's how high it is.
+Water can run to a square next door. But only if it's lower. It can't go up, and it can't go along the flat.
+? What's the longest path that water can take?
+You could start from every square, and try every way down. But you'd be doing the same bits again and again.
+So start at the bottom instead. The 0's the lowest. Water can't leave it. So write a 1 on it. That's a path of just 1 square.
+Now go up through the heights. For each square, look at the lower ones next to it. Take the longest path you've found, and add 1.
+So this 2 can run into the 1. So that's a path of 2. This 6 runs into the 2. That's 3.
+And the 9 runs into the 6. So that's 4.
+Every square only gets worked out once. And you never have to go back.
+And when they're all filled in, nothing's bigger than 4. 9, 6, 2, 1.
+So the answer is 4 squares.
+h: I've only just mopped that.
+## 252 A SC | The tallest arch | t=cock
+There's a bridge with 10 arches. Next door arches can only be different by 1 metre, at the most.
+The first one's on the ground, so it's 0. Number 2 can't go over 1. Number 5 can't go over 3. And number 7 can't go over 1.
+? How tall can the tallest arch be?
+Start from the left, and go up by 1 every time. 0, 1, 2, 3. Then number 5's got a limit of 3. So it stays at 3. Then it's 4.
+But number 7's only allowed to be 1. So it has to come crashing down. And that's too big a drop.
+So now go back the other way, from number 7. If that one's 1, then number 6 can only be 2. And number 5 can only be 3. So that fits.
+So a low limit pulls down everything on both sides of it.
+Now carry on to the right. Number 8 can be 2. Then 3. And number 10 can be 4.
+There's no limit after 7. So it just keeps on climbing, until you run out of bridge.
+So the answer is 4 metres, right at the end.
+t: My lorry's 4 and a half.
+## 498 B WI | Cutting up the tree | s=german
+A tree's got to come down. It's in 5 pieces, and the numbers are how much they weigh.
+You can cut any of the joins. But when you've finished, every bit has to weigh the same.
+? What's the most cuts you can make?
+Add it all up first. 6, 2, 2, 2 and 6. That's 18.
+So if they're all the same, the weight has to go into 18 exactly. It's 1, 2, 3, 6, 9 or 18.
+And one of the pieces weighs 6 on its own. You can't split that. So nothing can be less than 6.
+So try 6. That'd be 3 bits. Start at the ends, and work inwards.
+This one's 6 already. So cut it off. This one down here's 6 as well. Cut that one off.
+And what's left is 2, 2 and 2. They're still joined together. And that makes 6.
+So that's 3 bits, and it took 2 cuts.
+So the answer is 2 cuts.
+s: There's a bird's nest in that one.

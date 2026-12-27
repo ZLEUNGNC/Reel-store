@@ -47,3 +47,54 @@ It's a ring, so don't stop at the end. Keep going round.
 And here, there's only 1 gap in it. Take the boat that's outside, and put it in there.
 So the answer is 1 move.
 a: Which one of you scratched mine?
+## 275 B MV | Sandbags in layers | r=cock
+Water's coming, and there are 6 spots that need sandbags. They need to be 3, 1, 1, 2, 4 and 2 high.
+In one go, you can lay 1 layer, along as many spots in a row as you like. But you can't skip over any.
+? What's the fewest goes it takes?
+You could do each spot on its own. But that'd be 13 goes.
+So walk along from left to right, and just look at how the height changes.
+The first one needs 3. There's nothing before it. So you've got to start 3 layers here.
+The next one only needs 1. So 2 of them stop, and 1 of them carries on. That doesn't cost you anything.
+Then it's 1 again. It just carries on. Then it goes up to 2. So you've got to start 1 more.
+Then it goes up to 4. So that's 2 more. And then it goes down again, so that's free.
+So you only ever pay when it goes up. 3, plus 1, plus 2.
+So the answer is 6 goes.
+r: It's going round the back.
+## 439 A HS | Pulling out the blocks | f=miku
+Here's a row of coloured blocks. You can pull out any that are the same colour, and next to each other. Then the rest slide together.
+If you take 1, you get 1 point. If you take 2 at once, you get 4. And if you take 3 at once, it's 9. So the big groups are worth a lot more.
+? What's the most points you can get?
+The first thing you see is these three 2s. That's 9 points. So take those.
+And now look what happens. The two 3s slide together. So you could take them now, for 4.
+But wait. There's another 3 over here. And there's only a 4 in the way.
+So take the 4 out first. That's only 1 point. But now all three of the 3s are next to each other.
+So that's another 9.
+And now there are just the two 1s left, one from each end. They've been waiting this whole time. They slide together, and that's 4.
+9, 1, 9 and 4. That's 23.
+So the answer is 23 points.
+f: You've got to put it all back now.
+## 281 B NO | Who can you see | e=liz
+6 people are standing in a line. The numbers are how tall they are. They're all looking to the right.
+You can see somebody, as long as everybody in between is shorter than both of you.
+? How many people can the first one see?
+The first one's a 10. The next one's a 6. There's nobody in between. So that's 1.
+Then there's an 8. The only one in the way's the 6. And that's shorter than both of them. So they can see the 8. That's 2.
+Next, there's a 5. But the 8's in the way, and that's taller than a 5. So the 5's completely hidden.
+Then there's an 11. Everybody in between is shorter than 10. So they can see that one. That's 3.
+And then there's a 9 at the end. But the 11's right in front of it. You can't see past that. So once somebody's taller than you, you can stop looking.
+So you only ever see the ones that are taller than everybody before them.
+So the answer is 3 people. The 6, the 8 and the 11.
+e: Is that my ex?
+## 116 A OM | How many different racks | b=uncle
+There's a round rack with 6 cords hanging on it. Each one's either red or blue. And the rack spins round.
+If you can spin one rack to look the same as another one, they count as the same.
+? How many different racks are there?
+If it didn't spin, it'd be 2 times 2 times 2, and so on. That's 64. But lots of those are the same one, turned round.
+So go through them, by how many reds there are.
+With no reds, there's only 1. With 1 red, it doesn't matter where it goes. You just spin it to the top. So that's 1 as well.
+With 2 reds, it's about how far apart they are. Next to each other, 1 gap, or right across. So that's 3.
+With 3 reds, they could be all together. Or a pair with one on its own, on either side. Or evenly spread out. So that's 4.
+And 4 reds is the same as 2 blues. So that's 3 again. Then 1, and 1.
+1, 1, 3, 4, 3, 1, 1.
+So the answer is 14.
+b: Is there a purple one?

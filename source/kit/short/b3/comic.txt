@@ -48,3 +48,54 @@ Now turn the whole zigzag round by one place. It's all new pairs. That's photo n
 Keep turning it. After 10 photos, every pair's been used exactly once.
 So the answer is 10.
 u: I've been smiling since number two.
+## 330 A CI | Two buttons | s=frgirl
+There's a car with only 2 buttons. You're at 0, and you want to stop at 6.
+Button A drives forward by your speed, and then it doubles your speed. Button R turns you round, and sets your speed back to 1.
+? What's the fewest presses to get to 6?
+Your speed starts at 1. So press A. You move 1, and now you're going at 2.
+Press it again. You move 2, so you're at 3. And now you're going at 4.
+One more A takes you to 7. And that's gone right past it. So you might want to stop at 3, and creep up slowly.
+To do that, you've got to turn round, and then turn round again, just to slow down. That's 2 presses, and you haven't moved. Then it's 1, and 2, and you're at 6. That's 6 presses.
+So go past it instead. Go to 7. Turn round. Now your speed's 1, so 1 more A brings you back to 6.
+A, A, A, R, A.
+So going too far, and coming back, was faster than being careful.
+So the answer is 5 presses.
+s: Where are the brakes?
+## 443 B TS | Ants on a stick | a=cock
+There's a stick across a pond. It's 1 metre long, and it's covered in ants.
+They all walk at 1 metre a minute. When 2 of them bump into each other, they both turn round. And if they get to the end, they fall in.
+? How long until they've definitely all fallen off?
+They're all bouncing back and forth. So it looks impossible to keep track of.
+But look at just 1 bump. 2 ants come in, and 2 ants go out. They're the same speed, and they're going the same ways as before.
+So imagine that they've each got a flag. When they bump, they swap flags. Now watch the flags, and forget about the ants.
+The flags never turn round. They just go straight on, as if nothing happened.
+So every flag walks in a straight line, all the way to the end. And the longest that can ever take is the whole stick. That's 1 metre.
+And there's always 1 ant for every flag. So when the flags have gone, so have the ants.
+So the answer is 1 minute.
+a: Is it cold in there?
+## 393 A DB | Ten hats | g=priya
+10 people are each wearing a hat. It's either red or blue. They can see everybody else's, but not their own.
+They all have to guess their own colour, at exactly the same time. But they're allowed to agree on a plan first.
+? How many can they guarantee to get right?
+If they all just guess, they might all be wrong. So that's no good.
+So split up into pairs. Now look at just 2 of them.
+The first one says, I'll guess that my hat's the same as yours. The second one says, I'll guess that mine's different to yours.
+There are only 2 things that can happen. Either their hats are the same, so the first one's right. Or they're different, so the second one's right.
+So in every pair, exactly 1 of them gets it. Every single time.
+There are 5 pairs. So that's 5 people.
+And you can't promise any more than that. On average, everybody's only right half of the time.
+So the answer is 5.
+g: I'm colour blind, by the way.
+## 394 B MI | Tidying the plates | h=german
+There's a stack of 6 plates. From the top, they go 3, 1, 4, 5, 2, 6.
+In one move, you can take the top plate, and slide it back in, anywhere you like.
+? What's the fewest moves to get them in order?
+You can only ever take the top one. So to move a plate, you've got to have moved everything above it first.
+So start at the bottom, and look for the ones that are already fine. 6 is at the bottom. Then there's 2 above it. 2 and 6 are the right way round. So they can stay where they are.
+Now look at the 5, above the 2. It should be underneath. So it has to move.
+And if the 5 has to move, then so does everything on top of it. That's 5, 4, 1 and 3. So it's at least 4 moves.
+And 4's enough. Put the 3 in between the 2 and the 6. Put the 1 above the 2.
+Then the 4 goes in after the 3. And the 5 goes in after the 4.
+1, 2, 3, 4, 5, 6.
+So the answer is 4 moves.
+h: They're still dirty.

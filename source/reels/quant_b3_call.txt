@@ -75,3 +75,80 @@ l: Yeah. Just multiply all {three|3} of the numbers together. If you get more th
 m: So the answer is yes. Pounds, euros, dollars, pounds.
 s: That wouldn't even pay for parking.
 m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ144 | eight-jobs-two-people-144 | BANK OF AMERICA | Eight jobs two people #144
+voices m=priya s=sam l=frgirl
+m: Bank of America asked this question in a real interview.
+m: There are {eight|8} repair jobs, and there are {two|2} of you. Each job takes an hour.
+m: But some of them have to wait for other ones. The arrows show what has to be finished first.
+m: How fast can you get all {eight|8} of them done?
+m: Pause the video, put your answer in the comments, and follow for more puzzles.
+s: {eight|8} jobs, {two|2} people. So it's {four|4} hours.
+l: Only if you never get stuck waiting. So does it work?
+s: We do {one|1} and {three|3}. Then {two|2} and {four|4}. Then {five|5} and {six|6}.
+l: And now there's only {seven|7} that you can do. Because {eight|8}'s still waiting for it. So somebody's just standing there.
+s: So that's {five|5} hours.
+l: You did the easy ones first. Look at the longest chain. {one|1}, then {seven|7}, then {eight|8}. If you're slow on that one, everybody's slow.
+s: So do {one|1} and {three|3}. Then {seven|7} and {six|6}.
+l: Yeah. Get the long ones out of the way. Then {two|2} and {four|4}. And then {five|5} and {eight|8}.
+s: And nobody's ever standing around.
+m: So the answer is {four|4} hours.
+s: I'll do the ones that are indoors.
+m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ299 | can-you-still-win-the-league-299 | CITI | Can you still win the league #299
+voices m=priya s=sam l=frgirl
+m: Citi asked this question in a real interview.
+m: Your team's got {eighty|80} points, and {three|3} games left. Let's say a win's worth {one|1} point.
+m: The others have got {eighty two|82}, {eighty|80} and {seventy nine|79}. And all of them still have to play each other, {three|3} times each.
+m: Can you still finish top? It's fine if you're level.
+m: Pause the video, try it yourself, and follow for more puzzles.
+s: If we win all {three|3}, we get {eighty three|83}. And nobody's got {eighty three|83} yet. So yeah.
+l: But they're all playing each other. Somebody has to win those games.
+s: So?
+l: So how many can they win, before somebody goes over {eighty three|83}?
+s: The one on {eighty two|82} can only win {one|1}. The one on {eighty|80} can win {three|3}. And the one on {seventy nine|79} can win {four|4}.
+l: So that's {eight|8} wins between them.
+s: And how many games are there?
+l: {three|3} lots of {three|3}. So it's {nine|9}.
+s: So there's {one|1} win that's got nowhere to go.
+l: Yeah. Whoever gets it goes above you.
+m: So the answer is no.
+s: There's always next year.
+m: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ300 | what-should-you-hire-300 | ROLAND BERGER | What should you hire #300
+voices m=priya s=sam l=frgirl
+m: Roland Berger asked this question in a real interview.
+m: You're running a food van. You can sell {four|4} things. But first, you've got to hire the equipment for them.
+m: Brisket makes you {nine pounds|£9}. Pizza's {seven pounds|£7}. Burgers are {five pounds|£5}. And ice cream's {four pounds|£4}. The lines show what each one needs.
+m: What's the most profit you can make?
+m: Pause the video, put your answer in the comments, and follow for more puzzles.
+s: So brisket's the best one. We'll start with that.
+l: It needs the smoker and the grill. That's {six pounds|£6}, plus {three pounds|£3}. So you make {nine|9}, and you spend {nine|9}.
+s: So it's pointless.
+l: On its own, yeah. But now you've got a grill. What else needs a grill?
+s: Burgers. So that's {five pounds|£5}, and we don't have to hire anything.
+l: So the brisket pays for the grill, and the burgers are free money.
+s: What about pizza?
+l: That's {seven|7}, and the oven's {five pounds|£5}. So that's {two|2} more.
+s: And ice cream's {four|4}, but the freezer's {six pounds|£6}. So leave that out.
+m: So the answer is {seven pounds|£7}. That's brisket, burgers and pizza.
+s: I can't cook any of those.
+m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ378 | one-bad-day-forgiven-378 | BARCLAYS | One bad day forgiven #378
+voices m=priya s=sam l=frgirl
+m: Barclays asked this question in a real interview.
+m: Here are your results for {ten|10} days. Some days you made money, and some days you lost it.
+m: You get to pick any run of days, with no gaps. But you're allowed to cross out {one|1} bad day.
+m: What's the best total you can get?
+m: Pause the video, put your answer in the comments, and follow for more problems.
+s: I'd cross out the worst one. That's minus {seven|7}.
+l: That's a good guess. But you don't know if it's the right one, until you know which days you're picking.
+l: So keep {two|2} totals as you go along. One where you haven't crossed anything out. And one where you have.
+s: So the first one goes {four|4}, {seven|7}, {four|4}, {six|6}, {thirteen|13}, {sixteen|16}, {twenty five|25}.
+l: Then you hit the minus {seven|7}. Now the first one drops to {eighteen|18}.
+s: But the second one can cross it out. So it stays on {twenty five|25}.
+l: And then there's a {six|6} after it. So that's {thirty one|31}.
+s: Then it's minus {six|6}. So stop there.
+l: And you never got higher than {thirty one|31}.
+m: So the answer is {thirty one|31}. Start on day {one|1}, and stop on day {nine|9}.
+s: What about crossing out Mondays?
+m: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

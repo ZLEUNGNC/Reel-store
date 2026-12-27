@@ -63,3 +63,70 @@ n: So there's nowhere for them to go.
 n: So the answer is {four|4} people.
 j: I'm number five.
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ242 | stacking-the-plates-242 | MAN GROUP | Stacking the plates #242
+voices n=calm p=frman
+n: Man Group asked this question in a real interview.
+n: {eight|8} plates come out of the wash, one at a time. The sizes are {five|5}, {two|2}, {eight|8}, {three|3}, {seven|7}, {one|1}, {six|6}, {four|4}.
+n: A plate can only go on top of a bigger one. Or you can start a new stack.
+n: What's the fewest stacks you need?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Always put a plate on the smallest top that it fits on. That way, you save the big tops for later.
+n: The {five|5} starts a stack. The {two|2} goes on it. The {eight|8} won't fit on that, so it starts a new one.
+n: The {three|3} goes on the {eight|8}. The {seven|7}'s too big for both of them. So that's a third stack.
+n: The {one|1} goes on the {two|2}. The {six|6} goes on the {seven|7}. And the {four|4} goes on the {six|6}.
+n: So that's {three|3} stacks. But could you have been cleverer, and done it with {two|2}?
+n: Look at just these ones. {two|2}, {three|3} and {six|6}. They came out in that order, and each one's bigger than the last.
+n: So the {three|3} can never go on the {two|2}. And the {six|6} can't go on either of them. So those {three|3} always need a stack each.
+n: So the answer is {three|3} stacks.
+p: There's more in the sink.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ72 | fifteen-people-seven-days-72 | JUMP TRADING | Fifteen people seven days #72
+voices n=calm k=priya
+n: Jump Trading asked this question in a real interview.
+n: {fifteen|15} people go for a walk, every day for a week. Every day, they walk in {five|5} rows of {three|3}.
+n: And they want to make sure that nobody's ever in the same row as somebody twice.
+n: Can they do it for the whole week?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Pick {one|1} person, and follow them. There are {fourteen|14} other people to walk with.
+n: Every day, they've got {two|2} people next to them. So over {seven|7} days, that's {fourteen|14}.
+n: So they'd have to meet everybody exactly once, with nobody left over. There's no room for a single mistake. And it's got to work for all {fifteen|15} of them, at the same time.
+n: So it's really tight. But that doesn't mean it's impossible.
+n: Here's a week that works. That's Monday. That's Tuesday. And it carries on, all the way to Sunday.
+n: Now follow this one. It's {two|2} new people, every single day. And on the last day, they meet the last {two|2}.
+n: A vicar asked this in {one thousand, eight hundred and fifty|1850}. And there are only {seven|7} different ways to do it.
+n: So the answer is yes.
+k: My feet are killing me.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ454 | the-first-move-wins-454 | CITADEL | The first move wins #454
+voices n=calm m=grandpa
+n: Citadel asked this question in a real interview.
+n: Here's a board game. {two|2} people take turns putting down a stone, anywhere they want.
+n: Red's trying to join up the left and the right. Black's trying to join up the top and the bottom.
+n: If they both play perfectly, who wins?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: First, somebody always wins. The only way to block the other person all the way across, is to join up your own sides. So it can't be a draw.
+n: So one of them's got a perfect plan. Say it's whoever goes second.
+n: Then here's what you do if you're first. Put a stone down anywhere at all, and forget about it. Now pretend that you're the one going second.
+n: So you just steal their perfect plan, and copy it.
+n: And what about the extra stone? It can't hurt you. In this game, having one more stone's never a bad thing.
+n: So now both of them win. And that's impossible. So the second player can't have a perfect plan.
+n: So it has to be the first player. And the strange thing is, nobody can tell you what the plan is on a big board.
+n: So the answer is whoever goes first.
+m: Can't we just play cards?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ408 | three-liars-in-ten-boats-408 | JANE STREET | Three liars in ten boats #408
+voices n=calm o=southern
+n: Jane Street asked this question in a real interview.
+n: {ten|10} captains are planning a rescue. They can only talk by passing messages. And they all have to agree on {one|1} plan.
+n: But some of them might be liars. They can tell different people different things.
+n: How many liars can they put up with?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Start with just {three|3} captains, and {one|1} liar. The first one tells you to go left. But the second one says, he told me to go right.
+n: So somebody's lying. But is it the first one, or the second one? It looks exactly the same to you, either way.
+n: So {three|3} captains can't deal with even {one|1} liar.
+n: Now try it with {four|4}. You hear left from one of them, right from another one, and left from the last one. So now there are {two|2} against {one|1}. And you can go with whatever most of them say.
+n: And it always works like that. You need more than {three|3} times as many captains as there are liars.
+n: For {two|2} liars, you need {seven|7}. For {three|3} liars, you need {ten|10}. And for {four|4}, you'd need {thirteen|13}.
+n: There are {ten|10} of them. So the answer is {three|3} liars.
+o: I'm not one of them.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

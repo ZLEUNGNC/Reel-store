@@ -59,3 +59,64 @@ s: So it depends which way round you go.
 l: Yeah. Just multiply all 3 of the numbers together. If you get more than 1, you're making money.
 So the answer is yes. Pounds, euros, dollars, pounds.
 s: That wouldn't even pay for parking.
+## 144 B BO | Eight jobs two people |
+There are 8 repair jobs, and there are 2 of you. Each job takes an hour.
+But some of them have to wait for other ones. The arrows show what has to be finished first.
+? How fast can you get all 8 of them done?
+s: 8 jobs, 2 people. So it's 4 hours.
+l: Only if you never get stuck waiting. So does it work?
+s: We do 1 and 3. Then 2 and 4. Then 5 and 6.
+l: And now there's only 7 that you can do. Because 8's still waiting for it. So somebody's just standing there.
+s: So that's 5 hours.
+l: You did the easy ones first. Look at the longest chain. 1, then 7, then 8. If you're slow on that one, everybody's slow.
+s: So do 1 and 3. Then 7 and 6.
+l: Yeah. Get the long ones out of the way. Then 2 and 4. And then 5 and 8.
+s: And nobody's ever standing around.
+So the answer is 4 hours.
+s: I'll do the ones that are indoors.
+## 299 A CT | Can you still win the league |
+Your team's got 80 points, and 3 games left. Let's say a win's worth 1 point.
+The others have got 82, 80 and 79. And all of them still have to play each other, 3 times each.
+? Can you still finish top? It's fine if you're level.
+s: If we win all 3, we get 83. And nobody's got 83 yet. So yeah.
+l: But they're all playing each other. Somebody has to win those games.
+s: So?
+l: So how many can they win, before somebody goes over 83?
+s: The one on 82 can only win 1. The one on 80 can win 3. And the one on 79 can win 4.
+l: So that's 8 wins between them.
+s: And how many games are there?
+l: 3 lots of 3. So it's 9.
+s: So there's 1 win that's got nowhere to go.
+l: Yeah. Whoever gets it goes above you.
+So the answer is no.
+s: There's always next year.
+## 300 B RB | What should you hire |
+You're running a food van. You can sell 4 things. But first, you've got to hire the equipment for them.
+Brisket makes you £9. Pizza's £7. Burgers are £5. And ice cream's £4. The lines show what each one needs.
+? What's the most profit you can make?
+s: So brisket's the best one. We'll start with that.
+l: It needs the smoker and the grill. That's £6, plus £3. So you make 9, and you spend 9.
+s: So it's pointless.
+l: On its own, yeah. But now you've got a grill. What else needs a grill?
+s: Burgers. So that's £5, and we don't have to hire anything.
+l: So the brisket pays for the grill, and the burgers are free money.
+s: What about pizza?
+l: That's 7, and the oven's £5. So that's 2 more.
+s: And ice cream's 4, but the freezer's £6. So leave that out.
+So the answer is £7. That's brisket, burgers and pizza.
+s: I can't cook any of those.
+## 378 A BY | One bad day forgiven |
+Here are your results for 10 days. Some days you made money, and some days you lost it.
+You get to pick any run of days, with no gaps. But you're allowed to cross out 1 bad day.
+? What's the best total you can get?
+s: I'd cross out the worst one. That's minus 7.
+l: That's a good guess. But you don't know if it's the right one, until you know which days you're picking.
+l: So keep 2 totals as you go along. One where you haven't crossed anything out. And one where you have.
+s: So the first one goes 4, 7, 4, 6, 13, 16, 25.
+l: Then you hit the minus 7. Now the first one drops to 18.
+s: But the second one can cross it out. So it stays on 25.
+l: And then there's a 6 after it. So that's 31.
+s: Then it's minus 6. So stop there.
+l: And you never got higher than 31.
+So the answer is 31. Start on day 1, and stop on day 9.
+s: What about crossing out Mondays?

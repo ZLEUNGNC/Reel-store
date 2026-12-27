@@ -63,3 +63,70 @@ n: At the very worst, you walk {nine|9} times as far as the door. However far aw
 n: So the answer is, keep swapping sides, and double it every time.
 m: There's a light switch, you know.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ397 | three-tanks-across-the-desert-397 | CITADEL SECURITIES | Three tanks across the desert #397
+voices n=calm c=grandpa
+n: Citadel Securities asked this question in a real interview.
+n: You're crossing a desert in a jeep. A full tank gets you {one hundred|100} kilometres.
+n: You've got enough fuel for {three|3} tanks. But the jeep can only carry {one|1} of them at a time. So you can leave cans of it on the way, and come back for them.
+n: The next town's {one hundred and fifty|150} kilometres away.
+n: Can you make it?
+n: Pause the video, try it yourself, and follow for more problems.
+n: If you had {two|2} tanks, you'd have to go out, come back, and go out again. So you drive the first bit of road {three|3} times.
+n: So if that burns up {one|1} whole tank, that bit's a third of {one hundred|100}. That's {thirty three|33} kilometres. And then you've still got a full tank, right where you need it. So {two|2} tanks gets you {one hundred and thirty three|133}.
+n: Now do it with {three|3} tanks. There's more to carry, so you drive the very first bit {five|5} times.
+n: So you burn {one|1} tank over {five|5} trips. That's {twenty|20} kilometres. And then you've got {two|2} tanks left.
+n: And you already know how far {two|2} tanks gets you.
+n: So it's {twenty|20}, plus {thirty three|33}, plus {one hundred|100}. That's {one hundred and fifty three|153}.
+n: So the answer is yes. You make it with {three|3} kilometres to spare.
+c: It's closed on Mondays.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ101 | up-and-then-down-101 | VIRTU FINANCIAL | Up and then down #101
+voices n=calm s=priya
+n: Virtu asked this question in a real interview.
+n: There are {eight|8} roofs in a row. The numbers are how high they are.
+n: You're running from left to right. You can skip any roofs you want. But you have to keep going up, and then keep going down.
+n: What's the most roofs you can land on?
+n: Pause the video, try it yourself, and follow for more problems.
+n: You might aim for the highest one. That's {eleven|11}. But let's check all of them.
+n: Pick a roof to be your top. Then you need {two|2} things. The longest climb up to it, and the longest run down from it.
+n: Take the {ten|10}. You can get up to it with {one|1}, {two|2}, {ten|10}. That's {three|3} roofs.
+n: And going down from it, there's {ten|10}, {five|5}, {two|2}, {one|1}. That's {four|4} roofs. The {ten|10}'s in both of them, so only count it once. That's {six|6}.
+n: Now try the {eleven|11}. The climb's only {one|1}, then {eleven|11}. But going down's longer. {eleven|11}, {ten|10}, {five|5}, {two|2}, {one|1}. So that's {six|6} as well.
+n: And if you do that for all of the others, you never get to {seven|7}.
+n: So the answer is {six|6} roofs.
+s: My washing's out on that one.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ451 | furthest-from-help-451 | JPMORGAN CHASE | Furthest from help #451
+voices n=calm f=cock
+n: {J P Morgan|JPMorgan} asked this question in a real interview.
+n: There are {three|3} fire stations. When there's a fire, the nearest one always goes.
+n: You want to find the worst place for a fire, inside this triangle. It's the spot that takes the longest to get to.
+n: Where is it?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Colour in the map, by which station's the nearest. So everybody in here gets this one.
+n: The line between {two|2} colours is where it's a tie. You're exactly as far away from both of them.
+n: If you're in the middle of a colour, you can always get further away from your station. You just walk towards the edge.
+n: And on a line, you can walk along it, and get further away from both.
+n: So keep going, until you can't. You end up where all {three|3} lines meet.
+n: If you take a step in any direction from here, you're getting closer to one of them.
+n: On this map, it's {four point four seven|4.47} kilometres from all {three|3}.
+n: So the answer is, the one spot that's the same distance from every station.
+f: That's where I live.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ219 | the-wet-floor-219 | HUDSON RIVER TRADING | The wet floor #219
+voices n=calm l=liz
+n: Hudson River Trading asked this question in a real interview.
+n: There's a wet floor, {five|5} tiles by {five|5}. You're in one corner, and the door's in the opposite one.
+n: If you step onto a wet tile, you skid. You slide on one more tile, in the same direction.
+n: What's the fewest steps to the door?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: On a dry floor, it'd be {eight|8}. {four|4} across, and {four|4} down. You can't do it in any less than that.
+n: But skidding's free. You take {one|1} step, and you move {two|2} tiles. So you want to hit as many of the wet ones as you can.
+n: There are {three|3} of them. But you've got to come at them from the right side.
+n: So go down {one|1}, first. Now step right. That one's wet, so you slide all the way over here. That's {two|2} steps.
+n: Down {one|1}. Then step right again. That's wet as well. So you slide right to the wall. That's {four|4}.
+n: Now just go down {two|2} more. And you're there, in {six|6}.
+n: The last wet one's in the other direction. If you go for that, you miss both of these.
+n: So the answer is {six|6} steps.
+l: There's a sign, you know.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

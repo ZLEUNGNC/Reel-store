@@ -49,3 +49,55 @@ And which circles go wrong tells you exactly which answer it was. This one's in 
 So you find the lie, and flip it back. And 6 can't be enough. There are too many different ways that he could've lied.
 So the answer is 4 plus 3. It's 7 questions.
 g: I've only been here a week.
+## 491 A MA | Six floors in a row | m=cock
+Somebody's pressed 6 buttons in a lift. 8, 5, 9, 9, 8 and 4.
+You can change any of them to any floor you want.
+? What's the fewest changes, so they're 6 different floors in a row?
+So at the end, you want something like 4, 5, 6, 7, 8, 9. All different, and no gaps.
+You don't know which 6 floors it's going to be. So make a window that's 6 floors wide, and slide it up the building.
+Everything inside the window that you've already got, you can keep. So the more it catches, the less you've got to change.
+But watch out. There are two 8s, and two 9s. You can only keep 1 of each.
+So the different ones are 4, 5, 8 and 9. Put the window from 4 up to 9. It catches all 4 of them.
+So you keep 4, and you change the other 2. The spare 8 turns into a 6. And the spare 9 turns into a 7.
+And you can't keep more than 4, because you've only got 4 different ones.
+So the answer is 2 changes.
+m: I'm only going up one floor.
+## 99 B QR | Making the text fit | w=liz
+You're typing a message. It's got 9 words, and the screen's only 10 letters wide.
+Any space left over at the end of a line looks ugly. And big gaps are much worse than small ones. So you cube it. The last line's free.
+? What's the lowest score you can get?
+The obvious way is to fit as much as you can on every line.
+The first line's got 1 space left. So has the second. But then the third one's only got 2 short words on it, because the next one's too long. That's 4 spaces left.
+4 cubed is 64. So the total's 66.
+It was so good at the start, that it left itself with a mess.
+So be a bit less greedy. Move one word down from the first line. Now it's got 3 spaces left. That's 27.
+The second line's got 3 left as well. So that's another 27. But now the third line fits perfectly. That's 0.
+So it's 27 plus 27, which is 54. 2 medium gaps are better than 1 huge one.
+And if you try every other way of splitting it up, nothing's lower.
+So the answer is 54.
+w: You could've just rung me.
+## 425 A P7 | Magic stepping stones | t=priya
+There are 14 stones in a row. You're on the first one, and you need to get to the last one.
+You can step to the stone next door. Or you can jump to any other stone with the same number on.
+? What's the fewest moves?
+If you just walk, it's 13 moves. So you want to use those jumps.
+Work outwards from the start. In 1 move, you can get to stone 2. Or you can jump to the other stone with a 3 on. But there isn't one. So it's just stone 2.
+Stone 2's got a 1 on it. Where are the other 1s? There's one here. And there's one right over here, at stone 13.
+So jump to that. That's 2 moves.
+And the last stone's right next to it. So that's 3.
+Could you do it in 2? The only way onto the last stone is from the one next to it, or from the other stone with a 2 on. And you can't get to either of them in 1 move.
+So the answer is 3 moves.
+t: They're all slippery.
+## 433 B FT | One bracket too many | r=jack
+Here's a line of code. It's got some brackets in it, and it won't run.
+Every bracket that opens has to close again. And you can't close one that you haven't opened yet.
+? How many ways can you fix it by deleting just one?
+Go along it, and keep count. Add 1 when it opens, and take 1 away when it closes.
+1, 0, 1, 0. And then minus 1. So that's where it breaks. There's one too many closing ones by here.
+But that doesn't mean it's this one that you have to delete. You could delete any of the closing ones, up to this point.
+There are 3 of them. If you delete the first one, it works. If you delete the second one, it works as well.
+And the third one. But look at it. It's right next to the second one. So whichever of those you delete, you end up with exactly the same thing.
+So there are only 2 different answers.
+And the rest of the line's fine, so you can leave that alone.
+So the answer is 2 ways.
+r: Have you tried turning it off and on?

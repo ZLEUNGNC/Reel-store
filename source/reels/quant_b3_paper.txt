@@ -67,3 +67,69 @@ n: {four|4}, {five|5}, {six|6}, {seven|7}, {eight|8}. That's {five|5} in a row.
 n: So the answer is {two|2} moves.
 d: Those are for sitting on.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ11 | frogs-up-the-beach-11 | QRT | Frogs up the beach #11
+voices n=calm d=scot
+n: {Q R T|QRT} asked this question in a real interview.
+n: There's a beach full of frogs. There's one on every square, all the way down. And they all want to get up past this line.
+n: There's only {one|1} kind of move. A frog jumps over the one next to it, onto an empty square. And the one it jumped over goes home.
+n: How far past the line can any of them get?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: To get {one|1} row up, you need {two|2} frogs. For {two|2} rows, you need {four|4}. For {three|3} rows, it's {eight|8}. And for {four|4} rows, it's {twenty|20}.
+n: So for {five|5} rows, you'd think you just need a lot more frogs. And there are as many as you like.
+n: But here's the trick. Give every square a score. The one that you're aiming for is worth {one|1}. And every step away from it, the score shrinks, to about {zero point six two|0.62} of what it was.
+n: That number's picked very carefully. When a frog jumps towards the target, the {two|2} squares it uses up are worth exactly the same as the one it lands on. Any other jump loses points.
+n: So the total can never go up.
+n: Now add up every single square below the line, for a target {five|5} rows up. It comes to exactly {one|1}. So you'd need every frog on an endless beach, and you can never use all of them.
+n: So the answer is {four|4} rows. The fifth one's impossible.
+d: I'm fine down here.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ143 | the-longest-stream-143 | WORLDQUANT | The longest stream #143
+voices n=calm h=liz
+n: {World Quant|WorldQuant} asked this question in a real interview.
+n: Here's a hilly field, {four|4} squares by {four|4}. The number on each square's how high it is.
+n: Water can run to a square next door. But only if it's lower. It can't go up, and it can't go along the flat.
+n: What's the longest path that water can take?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: You could start from every square, and try every way down. But you'd be doing the same bits again and again.
+n: So start at the bottom instead. The {zero|0}'s the lowest. Water can't leave it. So write a {one|1} on it. That's a path of just {one|1} square.
+n: Now go up through the heights. For each square, look at the lower ones next to it. Take the longest path you've found, and add {one|1}.
+n: So this {two|2} can run into the {one|1}. So that's a path of {two|2}. This {six|6} runs into the {two|2}. That's {three|3}.
+n: And the {nine|9} runs into the {six|6}. So that's {four|4}.
+n: Every square only gets worked out once. And you never have to go back.
+n: And when they're all filled in, nothing's bigger than {four|4}. {nine|9}, {six|6}, {two|2}, {one|1}.
+n: So the answer is {four|4} squares.
+h: I've only just mopped that.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ252 | the-tallest-arch-252 | STANDARD CHARTERED | The tallest arch #252
+voices n=calm t=cock
+n: Standard Chartered asked this question in a real interview.
+n: There's a bridge with {ten|10} arches. Next door arches can only be different by {one|1} metre, at the most.
+n: The first one's on the ground, so it's {zero|0}. Number {two|2} can't go over {one|1}. Number {five|5} can't go over {three|3}. And number {seven|7} can't go over {one|1}.
+n: How tall can the tallest arch be?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Start from the left, and go up by {one|1} every time. {zero|0}, {one|1}, {two|2}, {three|3}. Then number {five|5}'s got a limit of {three|3}. So it stays at {three|3}. Then it's {four|4}.
+n: But number {seven|7}'s only allowed to be {one|1}. So it has to come crashing down. And that's too big a drop.
+n: So now go back the other way, from number {seven|7}. If that one's {one|1}, then number {six|6} can only be {two|2}. And number {five|5} can only be {three|3}. So that fits.
+n: So a low limit pulls down everything on both sides of it.
+n: Now carry on to the right. Number {eight|8} can be {two|2}. Then {three|3}. And number {ten|10} can be {four|4}.
+n: There's no limit after {seven|7}. So it just keeps on climbing, until you run out of bridge.
+n: So the answer is {four|4} metres, right at the end.
+t: My lorry's {four|4} and a half.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ498 | cutting-up-the-tree-498 | WINTON | Cutting up the tree #498
+voices n=calm s=german
+n: Winton asked this question in a real interview.
+n: A tree's got to come down. It's in {five|5} pieces, and the numbers are how much they weigh.
+n: You can cut any of the joins. But when you've finished, every bit has to weigh the same.
+n: What's the most cuts you can make?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Add it all up first. {six|6}, {two|2}, {two|2}, {two|2} and {six|6}. That's {eighteen|18}.
+n: So if they're all the same, the weight has to go into {eighteen|18} exactly. It's {one|1}, {two|2}, {three|3}, {six|6}, {nine|9} or {eighteen|18}.
+n: And one of the pieces weighs {six|6} on its own. You can't split that. So nothing can be less than {six|6}.
+n: So try {six|6}. That'd be {three|3} bits. Start at the ends, and work inwards.
+n: This one's {six|6} already. So cut it off. This one down here's {six|6} as well. Cut that one off.
+n: And what's left is {two|2}, {two|2} and {two|2}. They're still joined together. And that makes {six|6}.
+n: So that's {three|3} bits, and it took {two|2} cuts.
+n: So the answer is {two|2} cuts.
+s: There's a bird's nest in that one.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

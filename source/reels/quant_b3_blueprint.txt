@@ -66,3 +66,69 @@ n: A third one lets you add {three|3}. {one|1}, {two|2}, {three|3}. That's {six|
 n: So it's {fifteen|15}, plus {three|3}. The answer is {eighteen|18}.
 l: The light switch is behind there.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ245 | two-ladders-in-an-alley-245 | FIVE RINGS | Two ladders in an alley #245
+voices n=calm m=southern
+n: Five Rings asked this question in a real interview.
+n: There's a narrow alley. There's a {three|3} metre ladder leaning one way, and a {two|2} metre ladder leaning the other way.
+n: They cross over exactly {one|1} metre above the ground.
+n: How wide is the alley?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Start with where they touch the walls. Call those heights A and B.
+n: The crossing point's always lower than both of them. And there's a neat rule for how high it is. {one|1} over A, plus {one|1} over B, makes {one|1} over the height.
+n: So here, they've got to add up to {one|1}. And it doesn't matter how wide the alley is. That's what's so nice about it.
+n: So now guess a width. Say it's {one|1} metre. Pythagoras gives you {two point eight three|2.83}, and {one point seven three|1.73}. Do {one|1} over each, and you get {zero point nine three|0.93}. That's not enough.
+n: Try one and a half. Now the ladders don't reach as high. You get {one point one four|1.14}. That's too much.
+n: So it's somewhere in between. And every guess cuts it down again.
+n: It settles on {one point two three|1.23}.
+n: So the answer is about {one point two three|1.23} metres.
+m: Who's holding the bottom?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ376 | four-ambulances-five-gates-376 | OPTIVER | Four ambulances five gates #376
+voices n=calm r=german
+n: Optiver asked this question in a real interview.
+n: {four|4} ambulances come down {four|4} lanes, in any old order. You want the most urgent one to come out at the top, then the next, and so on.
+n: A gate looks at {two|2} lanes. If they're the wrong way round, it swaps them over.
+n: What's the fewest gates that always work?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Put a gate on the top {two|2}, and a gate on the bottom {two|2}. Now you've got a winner and a loser from each pair.
+n: Next, compare the {two|2} winners. Whoever wins that has to be the most urgent one of all. So they're done.
+n: Now compare the {two|2} losers. Whoever loses that has to be last. So they're done as well.
+n: So it's only the {two|2} in the middle left to sort out. That's {one|1} more gate. So that's {five|5}.
+n: Could you do it with {four|4}? There are {twenty four|24} different orders that they could turn up in.
+n: And every gate's only got {two|2} choices. Swap, or don't swap. So {four|4} gates can only tell {sixteen|16} orders apart. That's not enough.
+n: So the answer is {five|5} gates.
+r: I've only got a sore thumb.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ358 | same-temperature-on-both-sides-358 | D. E. SHAW | Same temperature on both sides #358
+voices n=calm e=frman
+n: {D E Shaw|D. E. Shaw} asked this question in a real interview.
+n: Take the equator, all the way round the world. Now pick any spot on it, and the spot exactly opposite.
+n: Are there always {two|2} opposite spots with exactly the same temperature?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: It sounds like it'd have to be a huge coincidence. But let's walk round and see.
+n: Start here. Say it's {thirty|30} degrees. And on the other side, it's {twenty|20}. So you're {ten|10} degrees hotter than your opposite.
+n: Now both of you walk round the world, at the same speed. So you're always exactly opposite each other.
+n: Keep an eye on the gap. Right now, it's plus {ten|10}.
+n: When you've gone half way, you've swapped places. Now you're standing on the {twenty|20}, and they're on the {thirty|30}. So the gap's minus {ten|10}.
+n: It's gone from plus {ten|10} to minus {ten|10}. And temperature doesn't jump. It changes smoothly.
+n: So somewhere on the way, the gap had to go through {zero|0}. And right there, you're both exactly the same.
+n: So the answer is yes. There's always at least {one|1} pair.
+e: It's raining on this side.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ301 | cutting-off-the-flood-301 | SIG | Cutting off the flood #301
+voices n=calm p=scot
+n: {S I G|SIG} asked this question in a real interview.
+n: There are {eight|8} villages, and the numbers show how many roads join them up.
+n: A flood's coming. If it cuts enough roads, it splits everybody into {two|2} groups who can't get to each other.
+n: What's the fewest roads it has to cut?
+n: Pause the video, try it yourself, and follow for more problems.
+n: The first thing you'd try is cutting off just one village. Count up the roads. Village {one|1}'s got {five|5}, and that's the lowest of them. So that takes {five|5}.
+n: But you don't have to cut off just one. You can cut off a whole group.
+n: So draw a line round some of them, and only count the roads that go through the line. The roads inside don't matter.
+n: Try these {four|4}. {one|1}, {two|2}, {five|5} and {six|6}. There are loads of roads in there, but they all stay inside.
+n: Only {two|2} places go through the line. This one's {three|3} roads. And this one's {one|1}.
+n: So that's {four|4}. It's better than any single village.
+n: And if you check every way of drawing the line, there are {one hundred and twenty seven|127} of them, and nothing beats it.
+n: So the answer is {four|4} roads.
+p: We've got a boat.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

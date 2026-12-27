@@ -63,3 +63,70 @@ n: And here, there's only {one|1} gap in it. Take the boat that's outside, and p
 n: So the answer is {one|1} move.
 a: Which one of you scratched mine?
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ275 | sandbags-in-layers-275 | MAVEN SECURITIES | Sandbags in layers #275
+voices n=calm r=cock
+n: Maven asked this question in a real interview.
+n: Water's coming, and there are {six|6} spots that need sandbags. They need to be {three|3}, {one|1}, {one|1}, {two|2}, {four|4} and {two|2} high.
+n: In one go, you can lay {one|1} layer, along as many spots in a row as you like. But you can't skip over any.
+n: What's the fewest goes it takes?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: You could do each spot on its own. But that'd be {thirteen|13} goes.
+n: So walk along from left to right, and just look at how the height changes.
+n: The first one needs {three|3}. There's nothing before it. So you've got to start {three|3} layers here.
+n: The next one only needs {one|1}. So {two|2} of them stop, and {one|1} of them carries on. That doesn't cost you anything.
+n: Then it's {one|1} again. It just carries on. Then it goes up to {two|2}. So you've got to start {one|1} more.
+n: Then it goes up to {four|4}. So that's {two|2} more. And then it goes down again, so that's free.
+n: So you only ever pay when it goes up. {three|3}, plus {one|1}, plus {two|2}.
+n: So the answer is {six|6} goes.
+r: It's going round the back.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ439 | pulling-out-the-blocks-439 | HSBC | Pulling out the blocks #439
+voices n=calm f=miku
+n: {H S B C|HSBC} asked this question in a real interview.
+n: Here's a row of coloured blocks. You can pull out any that are the same colour, and next to each other. Then the rest slide together.
+n: If you take {one|1}, you get {one|1} point. If you take {two|2} at once, you get {four|4}. And if you take {three|3} at once, it's {nine|9}. So the big groups are worth a lot more.
+n: What's the most points you can get?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: The first thing you see is these three {two|2}s. That's {nine|9} points. So take those.
+n: And now look what happens. The two {three|3}s slide together. So you could take them now, for {four|4}.
+n: But wait. There's another {three|3} over here. And there's only a {four|4} in the way.
+n: So take the {four|4} out first. That's only {one|1} point. But now all three of the {three|3}s are next to each other.
+n: So that's another {nine|9}.
+n: And now there are just the two {one|1}s left, one from each end. They've been waiting this whole time. They slide together, and that's {four|4}.
+n: {nine|9}, {one|1}, {nine|9} and {four|4}. That's {twenty three|23}.
+n: So the answer is {twenty three|23} points.
+f: You've got to put it all back now.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ281 | who-can-you-see-281 | NOMURA | Who can you see #281
+voices n=calm e=liz
+n: Nomura asked this question in a real interview.
+n: {six|6} people are standing in a line. The numbers are how tall they are. They're all looking to the right.
+n: You can see somebody, as long as everybody in between is shorter than both of you.
+n: How many people can the first one see?
+n: Pause the video, try it yourself, and follow for more problems.
+n: The first one's a {ten|10}. The next one's a {six|6}. There's nobody in between. So that's {one|1}.
+n: Then there's an {eight|8}. The only one in the way's the {six|6}. And that's shorter than both of them. So they can see the {eight|8}. That's {two|2}.
+n: Next, there's a {five|5}. But the {eight|8}'s in the way, and that's taller than a {five|5}. So the {five|5}'s completely hidden.
+n: Then there's an {eleven|11}. Everybody in between is shorter than {ten|10}. So they can see that one. That's {three|3}.
+n: And then there's a {nine|9} at the end. But the {eleven|11}'s right in front of it. You can't see past that. So once somebody's taller than you, you can stop looking.
+n: So you only ever see the ones that are taller than everybody before them.
+n: So the answer is {three|3} people. The {six|6}, the {eight|8} and the {eleven|11}.
+e: Is that my ex?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ116 | how-many-different-racks-116 | OLD MISSION | How many different racks #116
+voices n=calm b=uncle
+n: Old Mission asked this question in a real interview.
+n: There's a round rack with {six|6} cords hanging on it. Each one's either red or blue. And the rack spins round.
+n: If you can spin one rack to look the same as another one, they count as the same.
+n: How many different racks are there?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: If it didn't spin, it'd be {two|2} times {two|2} times {two|2}, and so on. That's {sixty four|64}. But lots of those are the same one, turned round.
+n: So go through them, by how many reds there are.
+n: With no reds, there's only {one|1}. With {one|1} red, it doesn't matter where it goes. You just spin it to the top. So that's {one|1} as well.
+n: With {two|2} reds, it's about how far apart they are. Next to each other, {one|1} gap, or right across. So that's {three|3}.
+n: With {three|3} reds, they could be all together. Or a pair with one on its own, on either side. Or evenly spread out. So that's {four|4}.
+n: And {four|4} reds is the same as {two|2} blues. So that's {three|3} again. Then {one|1}, and {one|1}.
+n: {one|1}, {one|1}, {three|3}, {four|4}, {three|3}, {one|1}, {one|1}.
+n: So the answer is {fourteen|14}.
+b: Is there a purple one?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

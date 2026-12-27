@@ -65,3 +65,71 @@ n: So you find the lie, and flip it back. And {six|6} can't be enough. There are
 n: So the answer is {four|4} plus {three|3}. It's {seven|7} questions.
 g: I've only been here a week.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ491 | six-floors-in-a-row-491 | MAKO | Six floors in a row #491
+voices n=calm m=cock
+n: Mako asked this question in a real interview.
+n: Somebody's pressed {six|6} buttons in a lift. {eight|8}, {five|5}, {nine|9}, {nine|9}, {eight|8} and {four|4}.
+n: You can change any of them to any floor you want.
+n: What's the fewest changes, so they're {six|6} different floors in a row?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: So at the end, you want something like {four|4}, {five|5}, {six|6}, {seven|7}, {eight|8}, {nine|9}. All different, and no gaps.
+n: You don't know which {six|6} floors it's going to be. So make a window that's {six|6} floors wide, and slide it up the building.
+n: Everything inside the window that you've already got, you can keep. So the more it catches, the less you've got to change.
+n: But watch out. There are two {eight|8}s, and two {nine|9}s. You can only keep {one|1} of each.
+n: So the different ones are {four|4}, {five|5}, {eight|8} and {nine|9}. Put the window from {four|4} up to {nine|9}. It catches all {four|4} of them.
+n: So you keep {four|4}, and you change the other {two|2}. The spare {eight|8} turns into a {six|6}. And the spare {nine|9} turns into a {seven|7}.
+n: And you can't keep more than {four|4}, because you've only got {four|4} different ones.
+n: So the answer is {two|2} changes.
+m: I'm only going up one floor.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ99 | making-the-text-fit-99 | QRT | Making the text fit #99
+voices n=calm w=liz
+n: {Q R T|QRT} asked this question in a real interview.
+n: You're typing a message. It's got {nine|9} words, and the screen's only {ten|10} letters wide.
+n: Any space left over at the end of a line looks ugly. And big gaps are much worse than small ones. So you cube it. The last line's free.
+n: What's the lowest score you can get?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: The obvious way is to fit as much as you can on every line.
+n: The first line's got {one|1} space left. So has the second. But then the third one's only got {two|2} short words on it, because the next one's too long. That's {four|4} spaces left.
+n: {four|4} cubed is {sixty four|64}. So the total's {sixty six|66}.
+n: It was so good at the start, that it left itself with a mess.
+n: So be a bit less greedy. Move one word down from the first line. Now it's got {three|3} spaces left. That's {twenty seven|27}.
+n: The second line's got {three|3} left as well. So that's another {twenty seven|27}. But now the third line fits perfectly. That's {zero|0}.
+n: So it's {twenty seven|27} plus {twenty seven|27}, which is {fifty four|54}. {two|2} medium gaps are better than {one|1} huge one.
+n: And if you try every other way of splitting it up, nothing's lower.
+n: So the answer is {fifty four|54}.
+w: You could've just rung me.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ425 | magic-stepping-stones-425 | POINT72 | Magic stepping stones #425
+voices n=calm t=priya
+n: {Point seventy two|Point72} asked this question in a real interview.
+n: There are {fourteen|14} stones in a row. You're on the first one, and you need to get to the last one.
+n: You can step to the stone next door. Or you can jump to any other stone with the same number on.
+n: What's the fewest moves?
+n: Pause the video, try it yourself, and follow for more problems.
+n: If you just walk, it's {thirteen|13} moves. So you want to use those jumps.
+n: Work outwards from the start. In {one|1} move, you can get to stone {two|2}. Or you can jump to the other stone with a {three|3} on. But there isn't one. So it's just stone {two|2}.
+n: Stone {two|2}'s got a {one|1} on it. Where are the other {one|1}s? There's one here. And there's one right over here, at stone {thirteen|13}.
+n: So jump to that. That's {two|2} moves.
+n: And the last stone's right next to it. So that's {three|3}.
+n: Could you do it in {two|2}? The only way onto the last stone is from the one next to it, or from the other stone with a {two|2} on. And you can't get to either of them in {one|1} move.
+n: So the answer is {three|3} moves.
+t: They're all slippery.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ433 | one-bracket-too-many-433 | FLOW TRADERS | One bracket too many #433
+voices n=calm r=jack
+n: Flow Traders asked this question in a real interview.
+n: Here's a line of code. It's got some brackets in it, and it won't run.
+n: Every bracket that opens has to close again. And you can't close one that you haven't opened yet.
+n: How many ways can you fix it by deleting just one?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Go along it, and keep count. Add {one|1} when it opens, and take {one|1} away when it closes.
+n: {one|1}, {zero|0}, {one|1}, {zero|0}. And then minus {one|1}. So that's where it breaks. There's one too many closing ones by here.
+n: But that doesn't mean it's this one that you have to delete. You could delete any of the closing ones, up to this point.
+n: There are {three|3} of them. If you delete the first one, it works. If you delete the second one, it works as well.
+n: And the third one. But look at it. It's right next to the second one. So whichever of those you delete, you end up with exactly the same thing.
+n: So there are only {two|2} different answers.
+n: And the rest of the line's fine, so you can leave that alone.
+n: So the answer is {two|2} ways.
+r: Have you tried turning it off and on?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
