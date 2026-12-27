@@ -2,7 +2,7 @@
 
 ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly over the 11 styles and over two endings, on top of the 25 already made.
 
-**State, 27 Dec 3:15pm (this wins over everything below):**
+**State, 27 Dec 2:55pm (this wins over everything below):**
 
 - **12 reels were rewritten and rebuilt because they were hard to follow** (ZL, 2:18pm: "not enough explanation or the graphics are a bit confusing", like submarine 396, sweets 43 and lifejackets 110, which stay as posted). QQ383 183 159 437 332 128 48 457 339 259 231 320. More steps are said out loud, and the picture shows each step. They're 73 to 99 seconds (he said longer is fine if it's needed). Questions, quips, endings and captions are the same, so A against B isn't affected. The other 149 that weren't scheduled were read and looked at, and left alone.
 - **They're at the end of `gpu/queue.txt` and NOT drawn yet.** The Legion was off. They draw when ZL opens the GPU window (about 5 minutes). Then: fetch from `finished\gpu`, look at eight moments of each, replace them in `quant/` on `quant-reels`, and put the new lengths and "planned, not scheduled" in `tracker.csv`. The videos of these 12 on GitHub now are the OLD ones, so don't add them to Coconut before that.
