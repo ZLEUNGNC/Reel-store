@@ -85,7 +85,7 @@ F.QQ375 = lesson({
       if (t > J.loop) { const q = back(cl((t - J.loop) / .35)); k.pts(N(21, i => P(pt(.45 + .16 * q * cos(TAU * i / 20), cutAt - .14 * q + .16 * q * sin(TAU * i / 20)))), BLU, 12, { casing: K_, a: near }); }
       lab('50 m', -.3, 5.25, BLU, ap, 56, 1 - cl((t - J.pull - .4) / .3) + cl((t - J.cut2) / .3));
       const loopY = cutAt - .28;
-      if (t < J.thread) { const x = lerp(.45, 1.45, eio((t - J.cut) / .5)), y = lerp(0, .35, eio((t - J.cut) / .5)); rope([[x, cutAt - y], [x, 1.5 - y]], ORG); lab('100 m', x + .7, 2.55, ORG, cl((t - J.cut - .3) / .3), 56); }
+      if (t < J.thread) { const x = lerp(.45, 1.45, eio((t - J.cut) / .5)), y = lerp(0, .35, eio((t - J.cut) / .5)); rope([[x, cutAt - y], [x, 1.5 - y]], ORG); lab('100 m', x + .7, 3.25, ORG, cl((t - J.cut - .3) / .3), 56); }
       else if (t < J.pull) { const q = eio((t - J.thread) / .8), a = lerp(1.45, .68, cl(q * 2)), b = lerp(1.45, .22, cl(q * 2)); const e = lerp(1.9, 3.02, cl(q * 2 - .6));
         rope([[b, e], [b, loopY - .2], [.45, loopY], [a, loopY - .2], [a, 3.02]], ORG); if (t > at('8@100') - .1) { lab('50 m', -.35, 3.7, ORG, on('8@100', .3), 56); lab('50 m', 1.35, 3.7, ORG, on('8@folded', .3), 56); } }
       else if (t < J.tie2) { const q = eio((t - J.pull) / .9); const top = lerp(loopY, 3.02, cl(q * 2 - 1)); if (q < .5) rope([[.22, lerp(3.02, loopY - .1, q * 2)], [.22, loopY - .2], [.45, loopY], [.68, loopY - .2], [.68, 3.02]], ORG); else rope([[.68, top + .05], [.95, 3.12], [1.35, 3.05]], ORG); lab('100 m back!', 1.55, 3.7, ORG, on('9@back', .3), 60); }
@@ -204,7 +204,7 @@ F.QQ473 = lesson({
     const off = w(12, 'take', -.1), his = hatM(HAT.R); s.P.q.root.add(his); J.off = off;
     intro(s, sign_('CITADEL SECURITIES', 'Red hats and blue hats #473'), 0, 3.6, 2.6);
     const t9 = s.u[8].s - .2;
-    orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.6], h: 5.84, el: 8 }, 0], [{ t: .95 }, cam(0, 2.55, 128, 10), 1.8], ['4+-.45', cam(0, 2.55, 124, 10), 1], [{ t: s.u[5].s - .82 }, cam(0, 1.15, 220, 9), .9], [{ t: J.next - .25 }, cam(0, 2.4, 102, 9), .8], [{ t: s.u[10].s - .1 }, cam(0, 1.15, 104, 8), .7]], .12);
+    orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.6], h: 5.84, el: 8 }, 0], [{ t: .95 }, cam(0, 2.55, 128, 10), 1.8], ['4+-.45', cam(0, 2.55, 124, 10), 1], [{ t: s.u[5].s - .82 }, cam(0, .85, 220, 9), .9], [{ t: J.next - .25 }, cam(0, 2.4, 102, 9), .8], [{ t: s.u[10].s - .1 }, cam(0, 1.15, 104, 8), .7]], .12);
     s.sfx.push({ n: 'whoosh', t: J.in, g: .3 }, { n: 'swoop', t: J.goal, g: .4 }, ...JT.slice(0, 6).map(t => ({ n: 'pop', t, g: .5 })), ...[6, 9, 12, 15, 18].map(i => ({ n: 'pop', t: JT[i], g: .4 })), { n: 'swoop', t: J.turn, g: .5 }, { n: 'slide', t: J.step, g: .5 }, { n: 'ding', t: J.right, g: .4 }, { n: 'swoop', t: J.end, g: .5 }, { n: 'pop', t: off + .3, g: .7 });
     return t => {
       const demo = t > s.u[5].s - .75 && t < J.next - .15, solo = t > J.same && t < J.next - .15, gone = t > s.u[10].s - .4;
