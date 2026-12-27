@@ -17,10 +17,10 @@ const rails = (i, c = '#e4f1ff') => G(...[-Y, Y].map(y => G(rod([W * (i - 1), y,
 const rung = (x, c = '#e4f1ff') => G(rod([x, -Y, 0], [x, Y, 0], .055, c, 8), res(x, 0, 1));
 F.QQ472 = lesson({
   skin: SK.blueprint, n: 13, ask: 4, feats: ['Quant puzzles', 'Brainteasers', 'Interview questions'], mood: 'night', look: LOOK, music: 'techno*.45', cy: [800, 900, 650], y0: 1002,
-  facts: [['2@forever', 'ladder', 'never ends', 'b'], ['3@1', 'each piece', '1 Ω', 'g'], ['4@2', 'between', 'the first 2 ends', 'r']],
+  facts: [['2@forever', 'ladder', 'endless', 'b'], ['3@1', 'each piece', '1 Ω', 'g'], ['4@2', 'measure', '2 ends', 'r']],
   cast: { e: ['s3 h:mop/brown t:tee/orange l:navy f:black hat:hard/yellow nomark', 0, 3, 0, { look: 'none', arm: 'rest' }] },
   acts: { 11: 'e:worry+hold', 12: 'e:worry+hold+look>cam', 13: 'e:sad+hold+look>cam' },
-  work: [['7@same', "what's left is {g|R} too"], ['9@2', '2 rails = {b|2 Ω}', '9@side', ', then rung ‖ R'], ['10@equation', 'R = 2 + R ÷ (R + 1)'], ['10@bigger', 'R² − 2R − 2 = 0', '10@1', ',  R = {g|1 + √3}']], answer: ['11@2.73', '2.73 ohms'],
+  work: [['7@same', "what's left is {g|R} too"], ['9@2', 'R = {b|2 rails}', '9@side', ' + R ÷ (R + 1)'], ['10@equation', 'R² − 2R − 2 = 0', '10@1', ',  R = {g|1 + √3}']], answer: ['11@2.73', '2.73 ohms'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o, M = s.M;
     s.add(texq(60, 44, paper('#0c3474'), 0, 4, -7, 0, { glow: 1, res: 40 }), texq(130, 22, paper('#0a2b62'), 55, -3.1, 0, 0, { glow: 1, res: 16 }).rx(-PI / 2));
@@ -38,8 +38,8 @@ F.QQ472 = lesson({
     const sign = G(firm('TWO SIGMA', 'Endless ladder of wire #472'), ...[-1, 1].map(q => rod([q * 1.45, .87, 0], [q * 1.45, 8, 0], .025, LN, 6)));
     const X = s.X = { cut: w(6, 'cut'), slide: w(7, 'So') - .1, fit: w(7, 'same'), back: w(8, 'swap') - .45, box: w(8, 'resistor') - .1 };
     s.sfx.push({ n: 'swoop', t: w(2, 'forever'), g: .3 }, { n: 'ding', t: w(3, '1'), g: .3 }, { n: 'beep', t: w(4, 'between'), g: .25 }, { n: 'wrong', t: X.cut, g: .3 }, { n: 'slide', t: X.slide, g: .45 }, { n: 'click', t: X.fit + .1, g: .5 }, { n: 'swoosh', t: X.back, g: .3 }, { n: 'click', t: X.box, g: .45 }, { n: 'beep', t: w(11, '2.73'), g: .3 });
-    const main = { at: [1.55, 0, 0], az: 0, el: 0, h: 12.6, fov: 14 };
-    orbit(s, [front(s, sign, [1.8, 0, 0], -36, 3.4, 6), [{ t: 1.05 }, { at: [3.4, 0, 0], az: -55, el: 17, h: 11, fov: 38 }, 1.4], ['2@forever+-.6', { at: [6.5, 0, 0], az: -72, el: 12, h: 10, fov: 44 }, 1.3], ['3+-.2', { at: [1.6, 0, 0], az: -14, el: 7, h: 12.4, fov: 24 }, 1.3], ['4+-.3', main, 1.1], ['12+-.7', { at: [2.6, .1, 0], az: -34, el: 10, h: 13, fov: 32 }, 1.1]], .2);
+    const main = { at: [1.45, 0, 0], az: 0, el: 0, h: 12.6, fov: 14 };
+    orbit(s, [front(s, sign, [1.8, 0, 0], -36, 3.4, 6), [{ t: 1.05 }, { at: [3.4, 0, 0], az: -55, el: 17, h: 11, fov: 38 }, 1.4], ['2@forever+-.6', { at: [6.5, 0, 0], az: -72, el: 12, h: 10, fov: 44 }, 1.3], ['3+-.2', { at: [1.6, 0, 0], az: -14, el: 7, h: 12.4, fov: 24 }, 1.3], ['4+-.3', main, 1.1], ['12+-.7', { at: [1.5, .1, 0], az: -22, el: 8, h: 14.2, fov: 26 }, 1.1]], .2);
     const own = guest(s, 'e', { from: 'right', x: 790, y: 640, h: 235, roll: -.02 });
     return t => { own(t);
       // cut, pull apart, slide back over the original, then home again
@@ -70,7 +70,7 @@ F.QQ472 = lesson({
     if (past('9@2') && a9 > 0) { for (const y of [-Y, Y]) { k.line([0, y, .25], [W, y, .25], 'b', 18, { k: on('9@2', .4), a: a9 }); k.tag('1', [W * .5, y, .3], 'b', { k: on('9@rails', .3), a: a9, z: 58, dy: y > 0 ? -68 : 70 }); } k.tag('1 + 1 = 2 Ω', [W * .5, 0, .3], 'b', { k: on('9@2#2', .3), a: a9, z: 46 }); }
     if (past('9@rung') && a9 > 0) { k.line([W, -Y, .25], [W, Y, .25], 'g', 18, { k: on('9@rung', .4), a: a9 }); k.tag('1', [W, .8, .3], 'g', { k: on('9@rung', .3), a: a9, z: 58, dx: -46 }); if (past('9@side')) { for (const y of [-Y, Y]) k.line([W, y, .25], [2 * W, y, .25], 'g', 14, { k: on('9@side', .4), a: a9 }); k.line([2 * W, -Y, .5], [2 * W, Y, .5], 'g', 10, { k: on('9@side', .4), a: a9 }); k.tag('side by side', [1.5 * W, Y, 0], 'g', { k: on('9@side', .3), a: a9, z: 52, dy: -84 }); k.tag('R ÷ (R + 1)', [1.5 * W, -Y, 0], 'g', { k: on('9@R', .3), a: a9, z: 56, dy: 92 }); } }
     // ---- two answers, one of them silly
-    const a10 = fade(at('10@equation'), at(12) - .6); if (a10 > 0) { const y = P([0, -Y, 0])[1] + 82, X_ = v => 330 + v * 150; k.arrow(150, y, 930, y, 'w', 7, { a: a10, k: on('10@equation', .6), h: 24 }); k.seg(X_(0), y - 22, X_(0), y + 22, 'w', 7, { a: a10 }); k.tag('0', [X_(0), y - 56], 'w', { a: a10, z: 46, plain: 1 }); if (past('10@only')) { for (const [v, c] of [[1 - Math.sqrt(3), 'r'], [1 + Math.sqrt(3), 'n']]) k.disc('', X_(v), y, 18, c, { k: on('10@only', .3), a: a10 }); k.tag('−0.73', [X_(1 - Math.sqrt(3)), y - 58], 'r', { k: on('10@only', .3), a: a10, z: 46 }); if (past('10@bigger')) k.cross(X_(1 - Math.sqrt(3)), y, 34, 'r', a10 > .5 ? on('10@bigger', .35) : 0, 11); k.tag('1 + √3', [X_(1 + Math.sqrt(3)), y - 60], 'n', { k: on('10@1', .3), a: a10, z: 54 }); } }
+    const a10 = fade(at('10@equation'), at(12) - .6); if (a10 > 0) { const y = P([0, -Y, 0])[1] + 116, X_ = v => 330 + v * 150; k.arrow(150, y, 930, y, 'w', 7, { a: a10, k: on('10@equation', .6), h: 24 }); k.seg(X_(0), y - 22, X_(0), y + 22, 'w', 7, { a: a10 }); k.tag('0', [X_(0), y - 56], 'w', { a: a10, z: 46, plain: 1 }); if (past('10@only')) { for (const [v, c] of [[1 - Math.sqrt(3), 'r'], [1 + Math.sqrt(3), 'n']]) k.disc('', X_(v), y, 18, c, { k: on('10@only', .3), a: a10 }); k.tag('−0.73', [X_(1 - Math.sqrt(3)), y - 58], 'r', { k: on('10@only', .3), a: a10, z: 46 }); if (past('10@bigger')) k.cross(X_(1 - Math.sqrt(3)), y, 34, 'r', a10 > .5 ? on('10@bigger', .35) : 0, 11); k.tag('1 + √3', [X_(1 + Math.sqrt(3)), y - 60], 'n', { k: on('10@1', .3), a: a10, z: 54 }); } }
     if (past('11@2.73') && !past(12)) k.tag('R = 2.73 Ω', [1.6 * W, 0, 0], 'g', { k: on('11@2.73', .3), z: 66 });
   },
 });
@@ -116,7 +116,7 @@ F.QQ495 = lesson({
     HS.forEach((h, i) => { const hot = q && (i === q.a || i === q.b) && past(6); k.tag(String(h), top(i), hot ? 'g' : 'w', { k: cl((t - at('2@numbers') - i * .06) / .3), z: 56, dy: -52 }); });
     if (past('2@1') && !past(3)) k.dim([0, -.3, .9], [1, -.3, .9], '1 m', 'b', { k: on('2@1', .4), z: 54, dy: 62, a: 1 - on(3, .2) });
     // ---- two posts, filled to the shorter one
-    if (past('3@Pick') && !past(4)) { const a = 1 - on(4, .2); for (const i of [2, 5]) k.line([i, 0, .2], top(i), 'g', 14, { k: on(i === 2 ? '3@Pick' : '3@2', .35), a }); if (past('3@shorter')) { k.line([2, 4 * U, .2], [6.4, 4 * U, .2], 'r', 7, { k: on('3@shorter', .4), a, dash: [18, 14] }); k.tag('shorter one', [5, 4 * U, 0], 'r', { k: on('3@shorter', .3), a, z: 50, dx: 190, dy: -6 }); } }
+    if (past('3@Pick') && !past(4)) { const a = 1 - on(4, .2); for (const i of [2, 5]) k.line([i, 0, .2], top(i), 'g', 14, { k: on(i === 2 ? '3@Pick' : '3@2', .35), a }); if (past('3@shorter')) { k.line([2, 4 * U, .2], [6.4, 4 * U, .2], 'r', 7, { k: on('3@shorter', .4), a, dash: [18, 14] }); k.tag('stops at the shorter one', [4.2, 7.3 * U, 0], 'r', { k: on('3@shorter', .3), a, z: 50 }); } }
     if (past('4@most') && !past(6)) k.tag('most water?', [4, 7.6 * U, 0], 'g', { k: on('4@most', .3), a: 1 - cl((t - s.M.s) / .3), z: 62 + 4 * sin(t * 4) });
     if (!past(6)) return;
     // ---- 36 pairs, or start at the ends
@@ -128,7 +128,7 @@ F.QQ495 = lesson({
     if (past('7@just') && !past('8@move')) k.tag('8 × 1 = 8', [4, 3.6 * U, 0], 'b', { k: on('7@8#2', .3), z: 66 });
     // ---- move the shorter one
     if (past('8@move') && !past(9 + '@Now')) { const hop = eio((t - X.t9) / .5), x = lerp(0, 1, hop), p = P([x, lerp(HS[0], HS[1], hop) * U, 0]), bob = 8 * sin(t * 7); k.arrow(p[0], p[1] - 190 + bob, p[0], p[1] - 92 + bob, 'g', 14, { k: on('8@move', .3), h: 36 }); k.tag('shorter', [p[0] + 70, p[1] - 215], 'r', { k: on('8@shorter', .3), a: 1 - cl((t - X.t9) / .3), z: 50 }); const a0 = P(top(0)), a1 = P(top(1)); k.arrow(a0[0] + 8, a0[1] - 100, a1[0] + 10, a1[1] + 70, 'g', 8, { k: on('8@one#2', .4), a: 1 - cl((t - X.t9 - .2) / .3), h: 26, dash: [16, 12] }); }
-    if (past('9@49') && !past(10)) k.tag('7 × 7 = 49', [4.7, 6.1 * U, .3], 'g', { k: on('9@49', .3), z: 70 });
+    if (past('9@49') && !past(10)) k.tag('7 × 7 = 49', [4.7, 6.4 * U, .3], 'g', { k: on('9@49', .3), z: 70 });
     // ---- the rest of the way in, the best one kept
     if (past(10) && t < X.t10b) { if (q) k.tag(`${q.b - q.a} × ${q.h} = ${(q.b - q.a) * q.h}`, [4.4, 6.6 * U, .3], 'w', { z: 60 }); }
     if (past('7@8#2')) { const best = past('9@49') ? '49' : '8'; k.tag('best: ' + best, [3.5, 8.45 * U, 0], 'n', { k: on('7@8#2+.3', .3), z: 58, a: 1 - cl((t - at(12) + .4) / .3) }); }
@@ -161,7 +161,7 @@ F.QQ428 = lesson({
     // her balcony, and the picture of what she used to see
     const rail = G(B(1.7, .09, .5, '#dcebff', 0, -.02, .25), B(1.6, .07, .07, '#ffffff', 0, .76, .42), ...N(9, i => B(.04, .76, .04, '#dcebff', -.76 + i * .19, .05, .42)));
     const view = G(R(.76, .54, .05, '#ffd45e', 0, -.27, 0, .02), texq(.66, .44, (g, A, H) => { g.fillStyle = '#bfe8ff'; g.fillRect(0, 0, A, H); g.fillStyle = '#ffd45e'; g.beginPath(); g.arc(A * .76, H * .25, H * .13, 0, TAU); g.fill(); g.fillStyle = '#1d78d6'; g.fillRect(0, H * .55, A, H * .45); g.strokeStyle = '#ffffff'; g.lineWidth = H * .025; for (let j = 0; j < 3; j++) { g.beginPath(); for (let x = 0; x <= A; x += 4) g.lineTo(x, H * (.66 + j * .12) + sin(x / A * 26 + j) * H * .022); g.stroke(); } g.fillStyle = '#ffffff'; g.beginPath(); g.moveTo(A * .33, H * .2); g.lineTo(A * .33, H * .52); g.lineTo(A * .53, H * .52); g.fill(); g.fillStyle = '#c4483c'; g.beginPath(); g.moveTo(A * .2, H * .55); g.lineTo(A * .56, H * .55); g.lineTo(A * .48, H * .65); g.lineTo(A * .28, H * .65); g.fill(); }, 0, 0, .03, 0, { glow: 1, res: 420 })); view.position.set(0, .9, .56); view.rotation.z = -.05; s.P.o.root.add(rail, view);
-    const sign = G(firm('KEARNEY', 'City skyline #428'), ...[-1, 1].map(q => rod([q * 1.45, .87, 0], [q * 1.45, 8, 0], .025, LN, 6)));
+    const sign = G(firm('KEARNEY', 'City skyline #428'), texq(2.6, .66, (g, A, H) => { g.fillStyle = '#ffffff'; g.fillRect(0, 0, A, H); g.fillStyle = '#0a2f68'; g.font = `${H * .76}px LMB`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('KEARNEY', A / 2, H * .54); }, 0, .23, .05, 0, { glow: 1, res: 300 }), ...[-1, 1].map(q => rod([q * 1.45, .87, 0], [q * 1.45, 8, 0], .025, LN, 6)));
     const night = w(3, 'sun'), X = s.X = { night, xray: w(6) - .15, out: w(11) - .2 };
     s.sweep = track([[w(7, 'sweep') - .1, 0], [w(8, 'This'), 5, eio], [w(9, 'This') - .5, 5], [w(9, 'This'), 9], [w(9, 'this#2') - .5, 9], [w(9, 'this#2'), 19], [w(10) - .1, 19], [w(10, '10') + .5, 27]]);
     s.sfx.push({ n: 'slidedown', t: night, g: .35 }, { n: 'ding', t: w(3, 'black'), g: .3 }, ...N(10, i => ({ n: 'tick', t: w(6, 'Every') + .2 + i * .17, g: .25 })), { n: 'swish', t: w(7, 'sweep'), g: .35 }, { n: 'wrong', t: w(8, 'never'), g: .25 }, { n: 'wrong', t: w(9, 'ends'), g: .25 }, { n: 'wrong', t: w(9, 'this#2') + .1, g: .25 }, { n: 'coin', t: w(10, '7'), g: .4 });
@@ -187,7 +187,7 @@ F.QQ428 = lesson({
     const hidAt = { 2: '8@never', 4: '9@ends', 7: '9@this#2' }, gone = on('10@minus', .6), end = cl((t - X.out) / .3); let num = 0;
     ED.forEach(([x, h, i, hid], j) => { const t0 = at('6@Every') + .2 + j * .17, q_ = cl((t - t0) / .3); if (q_ <= 0) return; const c = hid && past(hidAt[j]) ? 'r' : past(7) && !hid && t > at('10@minus') ? 'n' : 'g'; const al = (hid ? 1 - gone : 1) * (1 - end); if (!hid) num++; if (al <= 0) return; const p0 = pt(x, 0, i), p1 = pt(x, h, i); k.seg(p0[0], p0[1], lerp(p0[0], p1[0], q_), lerp(p0[1], p1[1], q_), c, c === 'r' ? 11 : 9, { a: al, dash: hid && past(hidAt[j]) ? [18, 14] : undefined }); k.disc(String(past('10@7') ? num : j + 1), p1[0], p1[1] - 30, 27, c, { k: q_, a: al });
       if (hid && past(hidAt[j])) k.cross(p1[0], lerp(p1[1], p0[1], .45), 36, 'r', al > .3 ? on(hidAt[j], .35) : 0, 12); });
-    if (past('8@This') && !past(10)) { const [i, h] = past('9@this#2') ? [4, 8] : past('9@This') ? [0, 10] : [2, 12], [a_, b] = TW[i]; k.pts([[a_, 0], [a_, h], [b, h], [b, 0]].map(([x, y]) => pt(x, y, i)), 'w', 7, { dash: [20, 14], casing: null }); const f = past('9@this#2') ? [3, 10] : past('9@This') ? [2, 12] : [1, 15], [c, d] = TW[f[0]]; k.pts([[c, 0], [c, f[1]], [d, f[1]], [d, 0]].map(([x, y]) => pt(x, y, f[0])), 'b', 7, { casing: null }); k.tag(past('9@This') && !past('9@this#2') ? 'ends behind' : 'starts behind', [540, 350], 'r', { z: 56, k: on('8@starts', .3) }); }
+    if (past('8@This') && !past(10)) { const [i, h] = past('9@this#2') ? [4, 8] : past('9@This') ? [0, 10] : [2, 12], [a_, b] = TW[i]; k.pts([[a_, 0], [a_, h], [b, h], [b, 0]].map(([x, y]) => pt(x, y, i)), 'w', 7, { dash: [20, 14], casing: null }); const f = past('9@this#2') ? [3, 10] : past('9@This') ? [2, 12] : [1, 15], [c, d] = TW[f[0]]; k.pts([[c, 0], [c, f[1]], [d, f[1]], [d, 0]].map(([x, y]) => pt(x, y, f[0])), 'b', 7, { casing: null }); k.tag(past('9@This') && !past('9@this#2') ? 'ends behind' : 'starts behind', [838, 390], 'r', { z: 50, k: on('8@starts', .3) }); }
     // the line sweeping across
     if (past('7@sweep') && t < at('10@10') + .5) { const x = s.sweep(t), p0 = P([gx(x), -.1, .8]), p1 = P([gx(x), gy(16), .8]); k.seg(p0[0], p0[1], p1[0], p1[1], 'w', 8, { a: cl((t - at('7@sweep') + .1) / .3) * (1 - cl((t - at('10@10')) / .5)) }); }
     if (past('10@10') && !past(11)) k.tag(past('10@7') ? '7 left' : past('10@minus') ? '10 − 3' : '10 edges', [830, 370], past('10@7') ? 'n' : 'g', { k: on('10@10', .3), z: 68 });
