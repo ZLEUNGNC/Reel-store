@@ -132,7 +132,7 @@ F.QQ159 = lesson({
   skin: SK.noir, n: 14, ask: 4, feats: ['Brainteasers', 'Quant puzzles', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'waltz*.55', cy: [800, 905, 645], y0: 992, rowZ: 45, rowH: 62,
   facts: [['2@same', 'hands:', 'identical'], ['4@12', 'count', '12 hours', 'g']],
   cast: { m: ['s2 h:side/brown t:apron/white l:char f:black mo:brown nomark', 0, -30, 0, { to: 'cam', arm: 'pointL' }] }, acts: { 13: 'm:smug+pointL', 14: 'm:happy+pointL' },
-  work: [['6@12', 'minute goes {g|12 ×} as far'], ['8@144', '12 × 12 = 144, ', '8@143', '{g|143} times on'], ['9@143', 'so {g|143} swaps in 12 hours'], ['10@11', '11 are on top: ', '11@minus', '143 − {g|11}']], answer: ['12@132', '132 times'],
+  work: [['6@Go', 'minute = 12 × the hour turn'], ['7@Go', 'swapped: hour = 12 × minute'], ['8@144#2', '144 × hour = hour: ', '9@143#1', '{g|143} laps'], ['10@11', '11 are on top: ', '11@minus', '143 − {g|11}']], answer: ['12@132', '132 times'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o;
     // the station: tiled wall, platform with its white edge, two posts and a bench
@@ -145,17 +145,16 @@ F.QQ159 = lesson({
     const h1 = hand(), h2 = hand(); h1.position.z = .14; h2.position.z = .22; add(h1, h2, C(.2, .2, .34, GO, 0, 0, 0, 24).rx(PI / 2).at(0, 0, .12));
     const lights = N(143, i => { const o = S(.062, GO + '!', ...pt(i / 143, CR_ + .24, .05), 1), x = S(.15, '#ffffff!', ...pt(i / 143, CR_ + .24, .1), 1); add(o, x); return [o, x]; });
     // where the two hands are, in turns
-    const T_ = s.T = { three: w(3, 'Most', -.2), swapT: w(3, 'sometimes', -.2), sw: w(3, 'swap', 0), ask: w(4, 'How', -.2), twelve: w(6, 'minute', -.2), both: w(7, 'works', -.2), l0: w(9, '143', -.4), x0: w(10, '11', -.1), quip: s.u[12].s - .45 };
+    const T_ = s.T = { three: w(3, 'Most', -.2), swapT: w(3, 'sometimes', -.2), sw: w(3, 'swap', 0), ask: w(4, 'How', -.2), fast: w(6, 'minute', -.1), meas: w(6, 'measure', -.1), go: w(6, 'Go', -.1), there: w(6, "that's", -.1), swap7: w(7, 'swap', -.1), go7: w(7, 'Go', -.1), land: w(7, 'land', -.1), one: w(8, 'one', -.1), other: w(8, 'other', -.15), sq: w(8, '144#1', -.15), far: w(8, '144#2', -.1), back: w(8, 'back', -.1), once: w(9, 'already', -.1), laps: w(9, 'whole', -.3), l0: w(9, '143#2', -.3), x0: w(10, '11', -.1), quip: s.u[12].s - .45 };
     const run = (t0, d) => eio((s.now_ - t0) / d);
     const state = s.state = t => { s.now_ = t; let a = A_, b = B_;
       if (t > T_.three) { a = lerp(a, 0, run(T_.three, .7)); b = lerp(b, .25, run(T_.three, .7)); }
       if (t > T_.swapT) { a = lerp(a, A_, run(T_.swapT, .5)); b = lerp(b, B_, run(T_.swapT, .5)); }
-      if (t > T_.twelve) { const q = run(T_.twelve, .4); a = lerp(a, 0, q); b = lerp(b, 1, q); if (q >= 1) { const e = eio((t - w(6, 'gone', -.1)) / 1.9); a = e / 12; b = 1 + e; } }
-      if (t > T_.both) { const q = run(T_.both, .6); a = lerp(a, A_, q); b = lerp(b % 1, B_, q); }
+      if (t > T_.swap7 && t <= T_.l0) { const q = run(T_.swap7, .8); a = lerp(A_, B_, q); b = lerp(B_, A_, q); }
       if (t > T_.l0) { const q = cl((t - T_.l0) / 1.6); if (q < 1) { const i = Math.floor(q * 142); a = i / 143; b = (12 * a) % 1; } else { a = A_; b = B_; } }
       if (t > T_.x0 && t < w(11, '143', -.1)) { const i = Math.min(10, Math.floor(cl((t - T_.x0) / 2.6) * 11)); a = b = i / 11; }
       return [a, b]; };
-    s.sfx.push({ n: 'tick', t: T_.three + .5, g: .5 }, { n: 'swoop', t: T_.swapT, g: .4 }, { n: 'ding', t: T_.sw, g: .4 }, { n: 'slide', t: w(6, 'gone'), g: .4 }, ...N(8, i => ({ n: 'tick', t: T_.l0 + i * .2, g: .35 })), ...N(11, i => ({ n: 'click', t: T_.x0 + i * 2.6 / 11, g: .35 })));
+    s.sfx.push({ n: 'tick', t: T_.three + .5, g: .5 }, { n: 'swoop', t: T_.swapT, g: .4 }, { n: 'ding', t: T_.sw, g: .4 }, { n: 'slide', t: T_.go, g: .4 }, { n: 'swoop', t: T_.swap7, g: .4 }, { n: 'slide', t: T_.go7, g: .4 }, { n: 'ding', t: T_.land + .2, g: .35 }, ...N(8, i => ({ n: 'tick', t: T_.l0 + i * .2, g: .35 })), ...N(11, i => ({ n: 'click', t: T_.x0 + i * 2.6 / 11, g: .35 })));
     const k0 = intro(s, plate('DA VINCI', 'Two hands the same #159', 4.4, 2.7, { ...SIGN, fz: .08 }), 0, 0, 14);
     view(s, [k0, front({ t: .95 }, 0, 0, 16.5, 1.6, 0), front(4, 0, 0, 18, 1), front(6, 0, 0, 19.4, 1)], .12);
     headTop(s, 'm', C(.24, .24, .22, '#f4f2ea', 0, .3, 0, 24), S(.27, '#f4f2ea', 0, .56, 0, 2).sc(1, .6, 1));
@@ -163,23 +162,49 @@ F.QQ159 = lesson({
     const oven = G(R(1.1, 1.1, .5, '#8a8880', 0, -.55, 0, .05), B(1.0, .28, .04, '#141414', 0, .2, .26), word(.48, .2, '#141414', '4:12', GO, .9, 400).at(0, .34, .29), B(.82, .5, .04, '#1c1c1c', 0, -.42, .26), B(.82, .06, .08, '#e8e6de', 0, .09, .3), ...[-.36, .36].map(x => C(.06, .06, .08, '#e8e6de', x, 0, 0, 16).rx(PI / 2).at(x, .34, .26))); s.add(oven);
     const boss = guest(s, 'm', { x: 330, y: 610, h: 215, yaw: .25 });
     return t => { boss(t); const [a, b] = state(t); h1.rotation.z = -a * TAU; h2.rotation.z = -b * TAU;
-      lights.forEach(([o, x], i) => { const on = t > T_.l0 + i / 143 * 1.6, lap = i % 13 === 0, off = lap && t > T_.x0 + (i / 13) * 2.6 / 11; o.visible = on && !off; x.visible = off && t < w(11, 'minus', .3); });
+      lights.forEach(([o, x], i) => { const on = t > T_.l0 + i / 143 * 1.6, lap = i % 13 === 0, off = lap && t > T_.x0 + (i / 13) * 2.6 / 11; o.visible = on && !off; x.visible = false; });
       const q = cl((t - T_.quip) / .4); oven.visible = q > 0; clock.visible = t < s.gst + .15; if (q > 0) place(s, t, oven, { x: 772 + 500 * (1 - eo(q)), y: 690, h: 390, unit: 1.1, up: 0, yaw: -.2, near: .55 }); };
   },
   draw(k) {
     const { t, s, on, past, P, at } = k, T_ = s.T, [a, b] = s.state(t), C0 = P([0, 0, .4]);
     const arc = (from, len, r, c, w = 12, head) => { if (abs(len) < .004) return; const L = N(61, i => P(pt(from + len * i / 60, r))); k.pts(L, c, w); if (head) { const p = L[60], q = L[57]; k.arrow(q[0], q[1], p[0] + (p[0] - q[0]) * .6, p[1] + (p[1] - q[1]) * .6, c, w); } };
     const name = (turn, str, c, r = 1.75) => k.tag(str, P(pt(turn, r)), c, { z: 46 });
-    const times = (str, c = 'g') => k.tag(str, [540, C0[1] + 210], c, { z: 52 });
-    if (past('2@same') && !past('3@Most')) { const q = on('2@same', .3); for (const x of [a, b]) name(x, 'hand', 'w'); }
+    const times = (str, c = 'g') => k.tag(str, [540, C0[1] + 228], c, { z: 52 });
+    // one turn of length x laid end to end n times, winding outwards so no piece lies on another
+    const R0 = .65, R1 = 1.95, rad = (u, all) => lerp(R0, R1, u / all);
+    const chain = (x, n, shown, w = 12) => { const all = x * n; for (let i = 0; i < n; i++) { const f = cl(shown - i); if (f <= 0) break; const L = N(31, j => { const u = x * (i + f * j / 30); return P(pt(u, rad(u, all))); }); k.pts(L, i % 2 ? 'w' : 'g', w); const e = P(pt(x * i, rad(x * i, all))); k.disc('', e[0], e[1], 9, 'w'); } };
+    const spoke = (turn, r, c) => { const a0 = P(pt(turn, 0)), a1 = P(pt(turn, r)); k.seg(a0[0], a0[1], a1[0], a1[1], c, 9); };
+    const noon = () => { const a0 = P(pt(0, 0)), a1 = P(pt(0, 2.3)); k.seg(a0[0], a0[1], a1[0], a1[1], 'w', 5, { dash: [14, 14] }); };
+    const end = (turn, str) => { const p = P(pt(turn, R1)); k.disc('', p[0], p[1], 22, 'g'); name(turn, str, 'g', 2.4); };
+    if (past('2@same') && !past('3@Most')) { for (const x of [a, b]) name(x, 'hand', 'w'); }
     if (past('3@Most') && !past('3@sometimes')) { name(b, 'hour', 'w'); name(a, 'minute', 'w'); times('swapped: no such time', 'w'); }
     if (past('3@sometimes') && !past(4)) { const sw = past('3@swap'); name(a, sw ? 'minute' : 'hour', sw ? 'w' : 'g'); name(b, sw ? 'hour' : 'minute', sw ? 'g' : 'w'); times(sw ? 'also real: ' + hm(B_) : 'real time: ' + hm(A_)); }
     if (past(4) && !past(6)) times(`${hm(A_)}  or  ${hm(B_)}?`);
-    if (past('6@gone') && !past('7@works')) { arc(0, a, 1.15, 'g', 16); arc(0, b - 1, 2.0, 'w', 10); name(a, 'hour', 'g', 2.55); times('minute: 12 × as far', 'w'); }
-    if (past('7@12') && t < T_.l0) { // twelve times as far, and twelve times as far again
-      const q = on('7@12', .7); arc(0, A_, 1.0, 'g', 14); name(A_, 'A', 'g', 2.4); arc(A_, (B_ - A_) * eio(q), 1.6, 'w', 11, q >= 1); if (q > .6) { name(B_, 'B', 'w', 2.4); name((A_ + B_) / 2, '×12', 'w', .85); } if (past('7@12#2')) { const r = on('7@12#2', .7); arc(B_, (A_ - B_) * eio(r), 2.05, 'g', 11, r >= 1); if (r > .5) name((A_ + B_) / 2, '×12', 'g', 2.55); }
-      if (past('7@back') && !past('8@144')) times('back to A'); if (past('8@144') && !past('8@143')) times('× 144 = same spot'); if (past('8@143')) times(past('8@whole') ? 'extra = whole laps' : '144 − 1 = 143'); }
-    if (t > T_.l0 && !past(10)) times(`${Math.min(143, Math.floor(cl((t - T_.l0) / 1.6) * 143))} times`);
+    // line 6: the hour hand's turn from 12, then twelve of it
+    if (past(6) && t < T_.swap7) {
+      if (t < T_.meas) { name(A_, 'hour', 'g', 2.4); name(B_, 'minute', 'w', 2.4); times('minute: 12 × as fast', 'w'); }
+      else if (t < T_.go) { noon(); spoke(A_, 2.3, 'g'); arc(0, A_ * eio(on('6@measure', .6)), 1.3, 'g', 18, true); name(A_, 'hour', 'g', 2.4); times('from 12 to the hour hand'); }
+      else { const q = cl((t - T_.go) / Math.max(.8, T_.there - T_.go)) * 12; noon(); chain(A_, 12, q); name(A_, 'hour', 'w', 2.4); if (q >= 12) { end(B_, 'minute'); times('12 of them: minute hand'); } else times(`${Math.min(12, Math.floor(q) + 1)} of 12`); }
+    }
+    // line 7: the hands change places, then the same from the other one
+    if (t >= T_.swap7 && !past(8)) {
+      if (t < T_.go7) times('swap the hands', 'w');
+      else { const q = cl((t - T_.go7) / Math.max(.8, T_.land - T_.go7)) * 12; noon(); chain(B_, 12, q, 10); name(B_, 'minute', 'w', 2.4); if (q >= 12) { end(A_, 'hour'); times('12 of them: hour hand'); } else times(`${Math.min(12, Math.floor(q) + 1)} of 12`); }
+    }
+    // line 8: one after the other
+    if (past(8) && !past(9)) {
+      const hop = (x, y, r, c, q) => { let d = (y - x + 1) % 1; if (d > .5) d -= 1; arc(x, d * eio(q), r, c, 14, q >= 1); };
+      if (t > T_.one) { name(A_, 'hour', 'g', 2.4); name(B_, 'minute', 'w', 2.4); hop(A_, B_, 1.75, 'g', cl((t - T_.one) / .5)); name((A_ + B_) / 2, '×12', 'g', 1.2); }
+      if (t > T_.other) { hop(B_, A_, 2.15, 'w', cl((t - T_.other) / .5)); name((A_ + B_) / 2, '×12', 'w', 2.65); }
+      if (t > T_.sq) times(t > T_.back ? 'back on the hour hand' : t > T_.far ? '144 × the hour hand' : '12 × 12 = 144');
+    }
+    // line 9: once is already done, the rest is whole laps
+    if (past(9) && t < T_.l0) { noon(); spoke(A_, 2.3, 'g'); arc(0, A_, 1.3, 'g', 18, true); name(A_, 'hour', 'g', 2.4);
+      if (t > T_.laps) { const q = cl((t - T_.laps) / 1) ; arc(0, q, 2.0, 'w', 12, true); }
+      times(t > T_.laps ? 'other 143: whole laps' : t > T_.once ? 'gone once already' : '144 × the hour hand', t > T_.laps ? 'w' : 'g'); }
+    if (t > T_.l0 && !past(10)) times(`${Math.min(143, Math.floor(cl((t - T_.l0) / 1.6) * 143))} places`);
+    // strike out the 11 where the hands sit on top of each other
+    if (past('10@11') && t < s.wt(11, 'minus', .3)) N(11, i => { const t0 = T_.x0 + i * 2.6 / 11; if (t > t0) { const p = P(pt(i / 11, CR_ + .24)); k.cross(p[0], p[1], 20, 'w', cl((t - t0) / .2), 9); } });
     if (past(10) && t < T_.quip) { if (past('10@top') && !past(11)) times('nothing to mix up', 'w'); else if (past('12@132')) times('132 times'); else if (past('11@minus')) times('143 − 11', 'w'); else if (past('10@11')) times(`${Math.min(11, 1 + Math.floor(cl((t - T_.x0) / 2.6) * 11))} on top`, 'w'); }
   },
 });

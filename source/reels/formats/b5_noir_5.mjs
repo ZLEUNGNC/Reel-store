@@ -12,17 +12,17 @@ const stand = (p, x, y, z, sc, yaw = 0) => { p.root.visible = true; p.root.posit
 
 // ------------------------------------------------------------------ 383 · flip one coin. A chessboard of coins under a vault lamp; the six cuts are six cards over the board
 const SQP = .68, CX = i => (i % 8 - 3.5) * SQP, CZ = i => (Math.floor(i / 8) - 3.5) * SQP;
-const CUTS = [2, 1, 0, 5, 4, 3], KEY = 22, FIX = 42;     // the key's square, and the coin to flip
+const CUTS = [2, 1, 0, 5, 4, 3], KEY = 22, FIX = 42, TRY = 2;     // the key's square, the coin to flip, and a coin that only the second cut counts
 const BOARD = (() => { const r = rng('qq383'); const h = N(64, () => r() < .5 ? 1 : 0); const par = () => h.reduce((a, v, i) => v ? a ^ i : a, 0); const c = par() ^ KEY ^ FIX; h[c] ^= 1; return h; })();
 const inCut = (i, b) => (i >> b) & 1;
 const PAR = f => BOARD.reduce((a, v, i) => (v ^ (f && i === FIX ? 1 : 0)) ? a ^ i : a, 0);
 const coinFace = (letter, bg, fg) => texq(.6, .6, (g, W, H) => { g.fillStyle = bg; g.beginPath(); g.arc(W / 2, H / 2, W * .48, 0, TAU); g.fill(); g.strokeStyle = fg; g.lineWidth = W * .05; g.beginPath(); g.arc(W / 2, H / 2, W * .39, 0, TAU); g.stroke(); words(g, W, H, letter, .54, .58, fg); }, 0, 0, 0, 0, { res: 220, glow: 1, cut: true });
 F.QQ383 = lesson({
-  skin: SK.noir, n: 14, ask: 5, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'spy*.6', cy: [800, 890, 718], y0: 992, rowZ: 45, rowH: 63,
+  skin: SK.noir, n: 15, ask: 5, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'spy*.6', cy: [800, 890, 718], y0: 992, rowZ: 45, rowH: 63,
   facts: [['2@coin', '', '64 coins'], ['3@key', '', '1 key', 'g'], ['3@exactly', 'flip', '1 coin', 'g']],
   cast: { d: ['s4 h:crop/black t:suit/char/white/black l:char f:black mo:black hat:police nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }], f: ['s2 h:curtain/brown t:hoodie/grey l:char f:white nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }] },
-  acts: { 3: 'd:flat+point@shows', 4: 'f:think+chin@looks', 13: 'f:flat+point@point', 14: 'f:smug+shrug' },
-  work: [['7@Count', 'heads in a half: odd or even?'], ['8@6', '6 cuts = {g|6 answers}'], ['10@exactly', '1 coin fixes all the wrong ones'], ['11@6', 'the 6 answers name the {g|square}']], answer: ['12@enough', 'one flip is always enough'],
+  acts: { 3: 'd:flat+point@shows', 4: 'f:think+chin@looks', 14: 'f:flat+point@point', 15: 'f:smug+shrug' },
+  work: [['7@odd', 'odd heads: key in that half'], ['8@leaves', '6 cuts: 64 squares to {g|1}'], ['10@Only', 'one flip changed one count'], ['11@Flip', '1 coin fixes all the wrong ones']], answer: ['13@enough', 'one flip is always enough'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o;
     s.add(B(40, .2, 30, '#0e0e0e', 0, -1.2, 0), R(6.3, .36, 6.3, '#8a8a8a', 0, -.46, 0, .1), B(5.7, .1, 5.7, '#111111', 0, -.14, 0), C(1.2, 1.6, .7, '#3a3a3a', 0, -1.1, 0, 24));
@@ -37,54 +37,72 @@ F.QQ383 = lesson({
     const k0 = hang(s, 'BLOOMBERG', 'Flip one coin #383', at0, 20, 42);
     view(s, [k0, cam({ t: .95 }, at0, 22, 48, -16, 34, 1.3), cam({ t: 2.6 }, at0, 20.5, 42, 0, 34, 1.3), cam(5, at0, 21, 46, 0, 34, 1), cam({ t: s.u[6].s - .82 }, at0, 27, 54, 0, 34, 1)], .08);
     const drop = w(2, 'coin', -.45), heads = w(2, 'heads', -.05), tails = w(2, 'tails', -.05), shows = w(3, 'shows', -.1), hide = w(3, 'key', -.2), demo = w(3, 'flip', -.1), walk = w(4, 'walks', -.5), lost = w(4, 'find', -.1);
-    const cut = w(7, 'Cut', -.1), half = w(7, 'half#2', -.3), count = w(7, 'Count', -.05), odd = w(7, 'odd', -.1), one = w(7, '1', -.1);
-    const six = w(8, '6', -.1), all6 = w(8, '6#2', -.1), any = w(8, 'any', -.2), now = s.u[8].s;
-    const right = w(9, 'right', -.1), wrong = w(9, 'wrong', -.1), every = w(10, 'every', -.1), coin1 = w(10, '1', -.1), flip = w(10, 'Flip', -.05);
-    const cnt6 = w(11, '6', -.5), walk2 = w(11, 'walks', -.1), found = w(11, 'key', -.15);
-    const step = (all6 - six) / 6, st2 = (walk2 - cnt6) / 6;
-    const marks = [13, 50, 29, FIX];
-    s.my = { heads, tails, cut, count, odd, one, six, all6, any, right, wrong, every, coin1, flip, cnt6, walk2, found, step, st2, marks, cur: -1, hi: -1, ncount: 0 };
-    s.sfx.push(...N(8, i => ({ n: 'coin', t: drop + i * .1, g: .18 })), { n: 'coin', t: demo, g: .5 }, { n: 'swish', t: cut, g: .4 }, ...N(6, i => ({ n: 'tick', t: six + i * step, g: .45 })), { n: 'coin', t: flip, g: .7 }, ...N(6, i => ({ n: 'tick', t: cnt6 + i * st2, g: .45 })), { n: 'ding', t: found, g: .45 });
+    const cut = w(7, 'Cut', -.1), half = w(7, 'half#1', -.3), count = w(7, 'count', -.05), odd = w(7, 'odd', -.1), even = w(7, 'even', -.15);
+    const six = w(8, '6', -.1), sq = w(8, '64', -.1), one = w(8, 'leaves', .1), find = w(8, 'find', -.1);
+    const before = s.u[8].s, wrong = w(9, 'wrong', -.2), change = w(9, 'change', -.1), leave = w(9, 'leave', -.1);
+    const first = w(10, 'first', -.3), right = w(10, 'right', -.1), second = w(10, 'second', -.2), wrong2 = w(10, 'wrong', -.1), notIn = w(10, "isn't", -.15), isIn = w(10, 'is', -.1), only = w(10, 'Only', -.1);
+    const flipA = Math.max(isIn + .5, only - .6), same = s.u[10].s, every = w(11, 'every', -.15), none = w(11, 'none', -.15), flip = w(11, 'Flip', -.05);
+    const cnt6 = w(12, '6', -.5), walk2 = w(12, 'walks', -.1), found = w(12, 'key', -.15);
+    const step = Math.max(.12, (sq - six) / 6), st2 = (walk2 - cnt6) / 6, cutStep = Math.max(.2, (one - sq - .2) / 6);
+    s.my = { heads, tails, cut, half, count, odd, even, six, sq, one, find, before, wrong, change, leave, first, right, second, wrong2, notIn, isIn, only, flipA, same, every, none, flip, cnt6, walk2, found, step, st2, cutStep, m: -1, hi: -1, ncount: 0 };
+    s.sfx.push(...N(8, i => ({ n: 'coin', t: drop + i * .1, g: .18 })), { n: 'coin', t: demo, g: .5 }, { n: 'swish', t: cut, g: .4 }, ...N(6, i => ({ n: 'tick', t: six + i * step, g: .45 })), ...N(6, i => ({ n: 'click', t: sq + .2 + i * cutStep, g: .35 })), { n: 'coin', t: flipA, g: .6 }, { n: 'coin', t: flip, g: .7 }, ...N(6, i => ({ n: 'tick', t: cnt6 + i * st2, g: .45 })), { n: 'ding', t: found, g: .45 });
     const quip = guest(s, 'f', { from: 'below', x: 520, y: 600, h: 225 });
     return t => {
       const M = s.my;
-      // which half is being looked at right now
-      let hi = -1, counting = false;
-      if (t > half && t < six) { hi = 2; counting = t > count; }
-      if (t > six && t < all6) hi = CUTS[Math.min(5, Math.floor((t - six) / step))];
-      if (t > cnt6 && t < walk2) { hi = CUTS[Math.min(5, Math.floor((t - cnt6) / st2))]; counting = true; }
+      // which squares are lit right now (null = the whole board)
+      let hi = -1, counting = false, lit = null;
+      const half_ = b => i => !!inCut(i, b);
+      if (t > half && t < six) { hi = 2; counting = t > count && t < even; lit = half_(2); if (t > even && t < even + 1.3) lit = i => !inCut(i, 2); }
+      if (t > six && t < sq) { hi = CUTS[Math.min(5, Math.floor((t - six) / step))]; lit = half_(hi); }
+      // six halvings, one after another, down to the key's square
+      if (t > sq && t < before) { const n = t < sq + .2 ? 0 : Math.min(6, Math.floor((t - sq - .2) / cutStep) + 1); M.n = n; if (n) { lit = i => CUTS.slice(0, n).every(b => inCut(i, b) === inCut(KEY, b)); hi = CUTS[n - 1]; } }
+      // the worked example: first half, second half, the quarter outside one and inside the other
+      if (t > first && t < second) { lit = half_(2); hi = 2; }
+      if (t > second && t < notIn) { lit = half_(1); hi = 1; }
+      if (t > notIn && t < same) { lit = t < isIn ? i => !inCut(i, 2) : i => !inCut(i, 2) && !!inCut(i, 1); hi = t < isIn ? 2 : 1; }
+      // all six: keep the squares in every wrong half, then throw out the ones in a right half
+      if (t > every && t < flip) { const W_ = [1, 5, 3], R_ = [2, 0, 4]; const nw = t < none ? Math.min(3, 1 + Math.floor((t - every) / Math.max(.2, (none - every) / 3))) : 3, nr = t < none ? 0 : Math.min(3, 1 + Math.floor((t - none) / .3)); M.left = 64 >> (nw + nr); lit = i => W_.slice(0, nw).every(b => inCut(i, b)) && R_.slice(0, nr).every(b => !inCut(i, b)); }
+      if (t > cnt6 && t < walk2) { hi = CUTS[Math.min(5, Math.floor((t - cnt6) / st2))]; counting = true; lit = half_(hi); }
       M.hi = hi;
-      const flipped = t > flip + .25;
+      // the try-out coin is flipped and later put back; the real one stays
+      const tried = t > flipA + .27 && t < same + .2, flipped = t > flip + .27;
+      const heads_ = i => BOARD[i] ^ ((flipped && i === FIX) || (tried && i === TRY) ? 1 : 0);
       // the heads in the half, in reading order
-      let got = 0; const inH = N(64, i => i).filter(i => hi >= 0 && inCut(i, hi) && (BOARD[i] ^ (flipped && i === FIX ? 1 : 0)));
-      const nLit = hi === 2 && t < six ? Math.floor(inH.length * cl((t - count) / Math.max(.3, odd - count - .1))) : inH.length;
+      const inH = N(64, i => i).filter(i => hi >= 0 && inCut(i, hi) && heads_(i));
+      const nLit = hi === 2 && t < six ? (t > odd ? inH.length : Math.floor(inH.length * cl((t - count) / Math.max(.3, odd - count - .1)))) : inH.length;
       M.ncount = nLit; M.total = inH.length;
       coins.forEach(({ o, faces }, i) => {
         const q = cl((t - drop - ((i % 8) + Math.floor(i / 8)) * .07) / .35); let y = .06 + 1.6 * (1 - q) ** 2, rx = 0, h = BOARD[i];
         if (BOARD[i] && t > heads && t < heads + .6) y += .3 * sin(PI * cl((t - heads) / .6)); if (!BOARD[i] && t > tails && t < tails + .6) y += .3 * sin(PI * cl((t - tails) / .6));
         // a try-out flip that is put back, then the real one
         if (i === 27) { const a = cl((t - demo) / .45), b = cl((t - demo - .8) / .45), p = a + b; if (p > 0 && p < 2) { rx = p * PI; y += .9 * abs(sin(p * PI)); h = BOARD[i]; rx = p * PI; } }
-        if (i === FIX) { const p = cl((t - flip) / .55); if (p > 0) { y += 1.3 * sin(PI * p); rx = p < 1 ? p * PI : 0; if (p > .5) h = BOARD[i] ^ 1; if (p < 1 && p > .5) rx = p * PI - PI; } }
+        if (i === FIX) { const p = cl((t - flip) / .55); if (p > 0 && p < 1) { y += 1.3 * sin(PI * p); rx = p < .5 ? p * PI : p * PI - PI; } if (p > .5) h = BOARD[i] ^ 1; }
+        if (i === TRY) { for (const t0 of [flipA, same]) { const p = cl((t - t0) / .55); if (p > 0 && p < 1) { y += 1.2 * sin(PI * p); rx = p < .5 ? p * PI : p * PI - PI; } } h = heads_(i); }
         if (i === 27 && rx) { const p = rx / PI; h = (p > .5 && p < 1.5) ? BOARD[i] ^ 1 : BOARD[i]; rx = (p - Math.round(p)) * PI; }
         if (i === KEY) y += .75 * (eio((t - hide) / .3) * (1 - eio((t - hide - .8) / .3)) + eio((t - found) / .45));
-        const dim = hi >= 0 && !inCut(i, hi), gold = !dim && counting && h && inH.indexOf(i) >= 0 && inH.indexOf(i) < nLit;
-        const k = dim ? (h ? 'dh' : 'dt') : gold || (i === FIX && t > flip && t < cnt6) ? (h ? 'gh' : 't') : h ? 'h' : 't';
+        const dim = lit ? !lit(i) : false, gold = !dim && counting && h && inH.indexOf(i) >= 0 && inH.indexOf(i) < nLit;
+        const k = dim ? (h ? 'dh' : 'dt') : gold || (i === FIX && t > flip && t < cnt6) || (i === TRY && t > flipA && t < same) || (!dim && t > sq + .2 + 5 * cutStep && t < before && i === KEY) || (!dim && t > none + .9 && t < flip && i === FIX) ? (h ? 'gh' : 't') : h ? 'h' : 't';
         for (const n in faces) faces[n].visible = n === k;
         o.visible = q > 0; o.position.set(CX(i), y, CZ(i)); o.rotation.x = rx;
       });
-      // the key: shown, slid under its coin, found again
+      // the key: shown, slid under its coin, seen again once only its square is left, found
       const shown = t > shows && t < hide + 1.1, back_ = t > found;
-      key.visible = shown || back_;
+      const peek = t > find && t < before;
+      key.visible = shown || back_ || peek;
       if (shown) { const u = eio((t - hide - .25) / .5); key.position.set(CX(KEY), lerp(1.25 + .08 * sin(t * 3), .02, u), CZ(KEY)); key.scale.setScalar(lerp(1.9, 1, u) * Math.max(.01, back(cl((t - shows) / .35)))); }
+      if (peek) { key.position.set(CX(KEY), .7, CZ(KEY)); key.scale.setScalar(1.5 * Math.max(.01, back(cl((t - find) / .3)))); }
       if (back_) { key.position.set(CX(KEY), .1 + .4 * eo((t - found - .2) / .5), CZ(KEY)); key.scale.setScalar(1.6); }
       // the gold square
       let m = -1; if (t > shows && t < walk) m = KEY;
       if (t > demo - .1 && t < demo + 1.4) m = 27;
-      if (t > any && t < now + .1) m = [9, 36, 61, 18, 47, 4, 55][Math.floor((t - any) / .28) % 7];
-      if (t > every && t < cnt6) m = t < coin1 ? marks[Math.min(2, Math.floor((t - every) / Math.max(.2, (coin1 - every) / 3)))] : FIX;
+      if (t > sq + .2 + 5 * cutStep && t < before) m = KEY;
+      if (t > flipA - .3 && t < same) m = TRY;
+      if (t > none + .9 && t < cnt6) m = FIX;
       if (t > found) m = KEY;
       M.m = m; mark.visible = m >= 0; if (m >= 0) mark.position.set(CX(m), .02, CZ(m));
-      cutLine[0].visible = hi >= 0 ? hi < 3 && hi === 2 : t > cut && t < half; cutLine[1].visible = hi === 5;
+      // the line the board is cut along
+      let cl_ = -1; if (t > cut && t < six) cl_ = 2; else if (t > six && t < before) cl_ = hi; else if (t > first && t < same) cl_ = hi; else if (t > cnt6 && t < walk2) cl_ = hi;
+      cutLine[0].visible = cl_ === 2; cutLine[1].visible = cl_ === 5;
       // guard and friend, standing behind the board until the question is read
       quip(t);
       const d = s.P.d, f = s.P.f; const gone = s.u[5].s - .1;
@@ -100,25 +118,51 @@ F.QQ383 = lesson({
       if (past('3@flip') && !past(4)) k.tag('flip 1', P([CX(27), 1.7, CZ(27)]), 'w', { k: on('3@flip', .25), z: 54 });
       if (past('4@find') && !past(5)) k.tag('where is it?', P([0, .6, 0]), 'g', { k: on('4@find', .25), z: 64 });
     }
-    // the six cuts, each with its answer
-    if (t > M.one && t < s.gst - .1) {
-      const flipped = t > M.flip + .25, par = PAR(flipped);
-      CUTS.forEach((b, j) => {
-        const born = j === 0 ? M.one : M.six + j * M.step; if (t < born) return;
-        const x = 540 + (j - 2.5) * 156, y = 345, r = 33;
-        const lit = M.hi === b || (M.m >= 0 && t > M.every && t < M.cnt6 && inCut(M.m, b));
-        g.save(); g.fillStyle = '#1c1c1c'; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.fillStyle = lit ? '#ffc02e' : '#d9d7cf';
-        if (b < 3) { const wd = 2 * r / 8 * (1 << b); for (let c = 0; c < 8; c++) if (inCut(c, b)) g.fillRect(x - r + c * r / 4, y - r, r / 4 + .5, 2 * r); } else for (let c = 0; c < 8; c++) if (inCut(c * 8, b)) g.fillRect(x - r, y - r + c * r / 4, 2 * r, r / 4 + .5);
-        g.strokeStyle = lit ? '#ffc02e' : '#f4f2ea'; g.lineWidth = lit ? 7 : 3; g.strokeRect(x - r, y - r, 2 * r, 2 * r); g.restore();
-        const wrongOne = inCut(FIX, b), judged = past(9) && !past(11);
-        k.tag(inCut(par, b) ? 'odd' : 'even', [x, y + 72], judged && !(wrongOne && !flipped) ? 'g' : 'w', { k: cl((t - born) / .2), z: 44 });
-        if (judged) { if (wrongOne && !flipped) k.cross(x, y, 30, 'w', cl((t - M.wrong) / .3), 13); else k.tick(x, y, 28, 'g', cl((t - (wrongOne ? M.flip + .25 : M.right)) / .3), 13); }
-      });
+    // a little picture of one cut: the counted half is the pale one
+    const icon = (b, x, y, r, lit) => { g.save(); g.fillStyle = '#1c1c1c'; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.fillStyle = lit ? '#ffc02e' : '#d9d7cf';
+      for (let c = 0; c < 8; c++) if (b < 3) { if (inCut(c, b)) g.fillRect(x - r + c * r / 4, y - r, r / 4 + .5, 2 * r); } else if (inCut(c * 8, b)) g.fillRect(x - r, y - r + c * r / 4, 2 * r, r / 4 + .5);
+      g.strokeStyle = lit ? '#ffc02e' : '#f4f2ea'; g.lineWidth = lit ? 7 : 3; g.strokeRect(x - r, y - r, 2 * r, 2 * r); g.restore(); };
+    // line 7: one cut, one count, what it means
+    if (M.hi === 2 && t > M.count && t < M.six) {
+      const str = t > M.even ? (t < M.even + 1.3 ? 'even: key is over here' : 'odd: key is in this half') : t > M.odd + .7 ? 'odd: key is in this half' : t > M.odd ? `${M.total} heads: ${M.total % 2 ? 'odd' : 'even'}` : `${M.ncount} heads`;
+      const left = t > M.even && t < M.even + 1.3;
+      k.tag(str, [left ? 400 : 640, 345], 'g', { z: 56 });
     }
-    if (M.hi === 2 && t > M.count && t < M.six) k.tag(t > M.odd ? `${M.total} heads: ${M.total % 2 ? 'odd' : 'even'}` : `${M.ncount}`, P([0, .8, 2.2]), 'g', { z: 62 });
-    if (past('8@any') && !past(9)) k.tag('2×2×2×2×2×2 = 64', P([0, .8, 0]), 'g', { k: on('8@any', .25), z: 60 });
-    if (past('10@Flip') && !past(11)) k.tag('this one', P([CX(FIX), 1.5, CZ(FIX)]), 'g', { k: on('10@Flip', .25), z: 56 });
-    if (t > M.found && !past(13)) k.tag('the key', P([CX(KEY), .5, CZ(KEY) + 1.1]), 'g', { k: cl((t - M.found) / .25), z: 60 });
+    // the six cuts, then how few squares are left
+    const row = (born, judge) => CUTS.forEach((b, j) => {
+      const t0 = born(j); if (t < t0) return; const x = 540 + (j - 2.5) * 156, y = 330;
+      icon(b, x, y, 46 * Math.max(.3, back(cl((t - t0) / .25))), M.hi === b);
+      if (judge) judge(b, x, y, j);
+    });
+    if (t > M.six && t < M.before) {
+      row(j => M.six + j * M.step);
+      if (t > M.sq) k.tag(M.n >= 6 ? 'only 1 square left' : `${64 >> (M.n || 0)} squares left`, [540, 440], 'g', { z: 54 });
+    }
+    // which of the six answers are wrong
+    const flipped = t > M.flip + .27;
+    const judge = (b, x, y) => { const bad = inCut(FIX, b) && !flipped, pulse = bad ? (t > M.change && t < M.leave) : (t > M.leave && t < M.leave + .9);
+      if (bad) k.cross(x, y + 100, pulse ? 40 : 28, 'w', cl((t - M.wrong) / .3), 14); else k.tick(x, y + 100, pulse ? 40 : 28, 'g', cl((t - (inCut(FIX, b) ? M.flip + .27 : M.wrong)) / .3), 14); };
+    if (t > M.before && t < M.first) { row(() => M.before, t > M.wrong ? judge : null); if (t > M.change) k.tag(t > M.leave ? 'leave the right ones' : 'change the wrong ones', [540, 500], t > M.leave ? 'g' : 'w', { z: 48 }); }
+    // the example with two cuts
+    if (t > M.first && t < M.same) {
+      const tried = t > M.flipA + .4;
+      [[2, 370, '1st cut', M.first, M.right], [1, 710, '2nd cut', M.second, M.wrong2]].forEach(([b, x, name, t0, tj], j) => {
+        if (t < t0) return; icon(b, x, 335, 56, M.hi === b && t < M.notIn); k.tag(name, [x, 245], 'w', { z: 44 });
+        if (j === 1 && !tried) k.cross(x, 450, 34, 'w', cl((t - tj) / .3), 15); else k.tick(x, 450, 36, 'g', cl((t - (j ? M.flipA + .4 : tj)) / .3), 15);
+      });
+      if (t > M.notIn && t < M.flipA + .5) k.tag(t > M.isIn ? 'flip a coin here' : 'not in the 1st half', P([CX(t > M.isIn ? 18 : 1) + .3, .5, CZ(34)]), 'g', { z: 52 });
+      if (t > M.only) k.tag('only the 2nd count changes', [540, 540], 'g', { k: on('10@Only', .25), z: 46 });
+    }
+    // all six, one square
+    if (t > M.same && t < M.cnt6) {
+      row(() => M.same, judge);
+      if (t > M.every && t < M.flip) k.tag(M.left === 1 ? 'exactly 1 square' : `${M.left} squares fit`, [540, 500], 'g', { z: 52 });
+      if (flipped) k.tag('all 6 right', [540, 500], 'g', { k: cl((t - M.flip - .27) / .25), z: 56 });
+    }
+    // the friend reads all six
+    if (t > M.cnt6 && t < s.gst - .1) row(j => M.cnt6 + j * M.st2 * .2, (b, x, y, j) => { if (t > M.cnt6 + (j + .6) * M.st2) k.tag(inCut(KEY, b) ? 'odd' : 'even', [x, y + 90], 'g', { z: 44 }); });
+    if (past('11@Flip') && !past(12)) k.tag('this one', P([CX(FIX), 1.5, CZ(FIX)]), 'g', { k: on('11@Flip', .25), z: 56 });
+    if (t > M.found && !past(14)) k.tag('the key', P([CX(KEY), .5, CZ(KEY) + 1.1]), 'g', { k: cl((t - M.found) / .25), z: 60 });
   },
 });
 

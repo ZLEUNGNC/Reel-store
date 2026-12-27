@@ -18,35 +18,42 @@ const KY = ['p0', 'p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7', 'p8', 'l'], X9 = j =
 const LOOKS = ['s3 h:crop/brown t:tee/blue l:navy f:black', 's6 h:bob/black t:tee/green l:char f:white lash', 's1 h:spiky/blond t:tee/orange l:navy f:white', 's5 h:afro/black t:tee/yellow l:char f:white', 's2 h:pony/ginger t:tee/purple l:navy f:black lash', 's4 h:side/black t:hoodie/teal l:char f:brown', 's7 h:buzz/black t:tee/red l:navy f:white', 's1 h:curly/brown t:shirt/white l:char f:black', 's3 h:flat/black t:tee/navy l:brown f:white', 's2 h:long/blond t:dress/red l:char f:red lash'];
 const ALL339 = KY.join('&');
 F.QQ339 = lesson({
-  skin, n: 13, ask: 4, feats: ['Brainteasers', 'Quant puzzles', 'Interview questions'], mood: 'day', look: { ...LOOK, bgt: [.36, .72, .96], bgb: [.80, .93, 1] }, post: comic, music: 'funk*.55', cy: [930, 960, 618], y0: 946, rowZ: 52, rowH: 62, chipZ: 44,
+  skin, n: 14, ask: 4, feats: ['Brainteasers', 'Quant puzzles', 'Interview questions'], mood: 'day', look: { ...LOOK, bgt: [.36, .72, .96], bgb: [.80, .93, 1] }, post: comic, music: 'funk*.55', cy: [930, 960, 618], y0: 946, rowZ: 52, rowH: 62, chipZ: 44,
   facts: [['2@10', '', '10 people', 'b'], ['2@different', '', 'all different heights', 'g'], ['3@4', '', '4 going up', 'n'], ['3@down', '', 'or 4 going down', 'r']],
-  work: [['6@2', 'two scores: {n|up} and {r|down}'], ['8@never', 'no two pairs are the same'], ['9@9', 'only 1, 2, 3: just {b|9} pairs'], ['10@10', '{g|10} people, so someone has 4']], answer: ['11@yes', 'Yes, always'],
+  work: [['6@count', 'two scores: {n|up} and {r|down}'], ['9@never', 'no two pairs are the same'], ['10@9', 'only 1, 2, 3: just {b|9} pairs'], ['11@10', '{g|10} people, so someone has 4']], answer: ['12@yes', 'Yes, always'],
   cast: Object.fromEntries(KY.map((k, r) => [k, [LOOKS[r] + ' nomark', X9(W9.indexOf(r)), 0, 0, { to: 'cam', arm: 'rest', nolook: 1 }]])),
-  acts: { 1: `${ALL339}:smile+rest`, 4: `${ALL339}:think+rest`, 6: `${ALL339}:neutral+rest`, 9: `${ALL339}:worry+rest`, 11: `${ALL339}:happy+rest`, 12: 'l:smug+hips+look>cam', 13: 'l:grin+wave+look>cam' },
+  acts: { 1: `${ALL339}:smile+rest`, 4: `${ALL339}:think+rest`, 6: `${ALL339}:neutral+rest`, 10: `${ALL339}:worry+rest`, 12: `${ALL339}:happy+rest`, 13: 'l:smug+hips+look>cam', 14: 'l:grin+wave+look>cam' },
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o;
     // ---- a theme park: the queue for a ride. Grass, a paved strip, a coaster behind, a height board
     s.add(B(80, 1, 90, '#58c46a', 0, -1.3, 14), B(9, .06, 3.4, '#f2d9a8', 0, -.34, .3), B(7.2, .3, 1.5, '#d9a86a', 0, -.3, 0));
+    const park = G(); s.add(park);
     const hump = x => 2.2 + 1.5 * sin(x * .55) + .5 * sin(x * 1.3 + 1), TX = N(41, i => -12 + i * .6);
-    s.add(tube(TX.map(x => [x, hump(x), -6]), .11, RD), tube(TX.map(x => [x, hump(x) + .3, -6]), .05, RD), ...N(15, i => { const x = -10.5 + i * 1.5; return C(.07, .07, hump(x) + .3, WH, x, -.3, -6.1, 6); }));
-    const car = G(R(.8, .45, .5, YL, 0, 0, 0, .14), ...[-.2, .2].map(q => S(.15, '#c98d62', q, .58, 0, 1))); s.add(car);
-    s.add(...[[-5.8, '#ff6f91'], [5.8, '#8a5cd8']].map(([x, c]) => G(C(1.1, 1.1, 1.5, c, 0, -.3, 0, 10), C(0, 1.4, 1.1, WH, 0, 1.2, 0, 10), C(.03, .03, .7, K_, 0, 2.3, 0, 6), poly([[0, 0], [.55, .16], [0, .32]], .03, YL, 0, 2.7, 0)).at(x, 0, -3.2)));
+    park.add(tube(TX.map(x => [x, hump(x), -6]), .11, RD), tube(TX.map(x => [x, hump(x) + .3, -6]), .05, RD), ...N(15, i => { const x = -10.5 + i * 1.5; return C(.07, .07, hump(x) + .3, WH, x, -.3, -6.1, 6); }));
+    const car = G(R(.8, .45, .5, YL, 0, 0, 0, .14), ...[-.2, .2].map(q => S(.15, '#c98d62', q, .58, 0, 1))); park.add(car);
+    park.add(...[[-5.8, '#ff6f91'], [5.8, '#8a5cd8']].map(([x, c]) => G(C(1.1, 1.1, 1.5, c, 0, -.3, 0, 10), C(0, 1.4, 1.1, WH, 0, 1.2, 0, 10), C(.03, .03, .7, K_, 0, 2.3, 0, 6), poly([[0, 0], [.55, .16], [0, .32]], .03, YL, 0, 2.7, 0)).at(x, 0, -3.2)));
     s.add(...N(6, i => S(.6 + (i % 3) * .2, WH, -9 + i * 3.6, 6.4 + (i % 2) * 1.1, -12, 1).sc(1.8, .7, .6)));
     // her heels
     const l = s.P.l.root; [-1, 1].forEach(q => l.add(G(poly([[-.14, .11], [-.14, .02], [-.05, -.01], [.09, -.21], [.15, -HEEL], [.26, -HEEL], [.25, -.18], [.15, -.11], [.07, .08]], .1, RD)).ry(-PI / 2).at(q * .11, 0, 0), C(.04, .014, HEEL + .02, RD, q * .11, -HEEL, -.12, 8)));
     const pads = N(10, () => { const m = G(C(.3, .3, .05, YL, 0, 0, 0, 20)); s.add(m); return m; });
-    const J = s.J = { sA: w(2, 'order', -.3), upA: w(3, '4', -.1), sB: w(3, 'Or', -.15), dnB: w(3, 'down', -.2), sW: s.u[3].s - .1, up: w(6, 'up', -.3), dn: w(6, 'down', -.3), p1: w(7, 'second', -.4), p2: w(7, 'shorter', -.4), end7: s.u[7].s - .1, nine: w(9, '9', -.3), ten: w(10, '10', -.1), four: w(10, '4', -.15), yes: w(11, 'yes', -.2) };
+    const J = s.J = { sA: w(2, 'order', -.3), upA: w(3, '4', -.1), sB: w(3, 'Or', -.15), dnB: w(3, 'down', -.2), sW: s.u[3].s - .1, give: w(6, 'score', -.2), find: w(6, 'Find', -.1), count: w(6, 'count', -.2), sh: w(6, 'shorter', -.2), lead: w(6, 'leading', -.1), three: w(6, '3', -.15), allUp: s.u[6].s - .05, second: w(7, 'second', -.2), same: w(7, 'same', -.1), longest: w(7, 'longest', -.1), allDn: w(7, 'down', -.1),
+      p1: w(8, '2', -.2), tall: w(8, 'taller', -.1), join: w(8, 'join', -.15), big1: w(8, 'bigger', -.25), p2: w(8, 'shorter', -.3), big2: w(8, 'bigger#2', -.3), end7: s.u[8].s - .1, never: w(9, 'never', -.2), nine: w(10, '9', -.3), ten: w(11, '10', -.1), four: w(11, '4', -.15), yes: w(12, 'yes', -.2) };
+    // who is picked out (by place in the line); everybody else is washed out
+    s.picked = t => t > J.find && t < J.allUp ? [0, 3, 6] : t > J.same && t < J.allDn ? [0, 1, 2] : t > J.p1 && t < J.p2 ? [1, 4] : t >= J.p2 && t < J.end7 ? [3, 5] : null;
+    const wash = new THREE.Color('#9fb8d0'); const skins = KY.map(key => { const L = []; s.P[key].root.traverse(o => { if (!o.isMesh || Array.isArray(o.material)) return; const d = o.material.clone(); if (d.color) d.color.lerp(wash, .72); if (d.emissive) d.emissive.lerp(wash, .25); L.push([o, o.material, d]); }); return L; });
     const moves = [[J.sA, O0, OA], [J.sB, OA, OB], [J.sW, OB, W9]];
-    const chosen = t => t > J.upA && t < J.sB ? [1, 2, 5, 8] : t > J.dnB && t < J.sW ? [9, 7, 4, 1] : t > J.yes && t < s.u[11].s - .5 ? [2, 5, 8, 9] : [];
+    const chosen = t => t > J.upA && t < J.sB ? [1, 2, 5, 8] : t > J.dnB && t < J.sW ? [9, 7, 4, 1] : t > J.yes && t < s.u[12].s - .5 ? [2, 5, 8, 9] : [];
     const at339 = s.at339 = (r, t) => { let x = X9(O0.indexOf(r)), z = 0, y = 0; for (const [t0, a, b] of moves) if (t >= t0) { const u = cl((t - t0 - r * .025) / .6); x = lerp(X9(a.indexOf(r)), X9(b.indexOf(r)), eio(u)); z = a.indexOf(r) !== b.indexOf(r) ? (b.indexOf(r) > a.indexOf(r) ? .7 : -.6) * sin(PI * u) : 0; y = .15 * sin(PI * u); }
-      const j = W9.indexOf(r); for (const [t0, t1, pair] of [[J.p1, J.p2, [2, 3]], [J.p2, J.end7, [0, 1]]]) if (pair.includes(j) && t > t0 && t < t1 + .3) z += .55 * eio((t - t0) / .3) * (1 - eio((t - t1) / .3));
+      const j = W9.indexOf(r); for (const [t0, t1, pair] of [[J.p1, J.p2, [1, 4]], [J.p2, J.end7, [3, 5]]]) if (pair.includes(j) && t > t0 && t < t1 + .3) z += .55 * eio((t - t0) / .3) * (1 - eio((t - t1) / .3));
       if (chosen(t).includes(r)) y += .14 * abs(sin((t - J.upA) * 6)); return [x, y, z]; };
     s.chosen = chosen; s.top = (r, t) => { const [x, y, z] = at339(r, t); return [x, y + (r === 9 ? HEEL * SY(9) : 0) + 1.9 * SY(r), z]; };
     const q = guest(s, 'l', { x: 540, y: 440, h: 158, from: 'right', near: .5, yaw: -.45 });
     intro(s, sign_('SIG', 'Ten in a line #339'), 0, 4.2, 2.2);
-    orbit(s, [[{ t: 0 }, { at: [0, 4.2, 2.2], h: 5.84 }, 0], [{ t: .95 }, cam(0, 1.45, 160, 6), 1.7], ['4+-.45', cam(0, 1.5, 158, 6), 1], [{ t: s.u[5].s - .2 }, cam(0, 1.75, 160, 6), 1.1], [{ t: s.u[8].s - .2 }, cam(0, 3.0, 112, 5), 1.1]], .15);
-    s.sfx.push(...moves.map(m => ({ n: 'swoop', t: m[0], g: .45 })), { n: 'pop', t: J.upA, g: .6 }, { n: 'pop', t: J.dnB, g: .6 }, { n: 'slideup', t: J.up, g: .4 }, { n: 'slidedown', t: J.dn, g: .4 }, { n: 'pop', t: J.p1, g: .5 }, { n: 'pop', t: J.p2, g: .5 }, ...N(9, i => ({ n: 'tick', t: J.nine + i * .14, g: .4 })), { n: 'wrong', t: J.ten + .5, g: .4 }, { n: 'ding', t: J.four, g: .6 });
+    orbit(s, [[{ t: 0 }, { at: [0, 4.2, 2.2], h: 5.84 }, 0], [{ t: .95 }, cam(0, 1.45, 160, 6), 1.7], ['4+-.45', cam(0, 1.5, 158, 6), 1], [{ t: s.u[5].s - .2 }, cam(0, 1.75, 160, 6), 1.1], [{ t: s.u[8].s - .2 }, cam(0, 2.0, 150, 6), .8], [{ t: s.u[9].s - .2 }, cam(0, 3.0, 112, 5), 1.1]], .15);
+    s.sfx.push(...moves.map(m => ({ n: 'swoop', t: m[0], g: .45 })), { n: 'pop', t: J.upA, g: .6 }, { n: 'pop', t: J.dnB, g: .6 }, { n: 'slideup', t: J.sh, g: .4 }, { n: 'pop', t: J.three, g: .6 }, { n: 'slidedown', t: J.allDn, g: .4 }, { n: 'pop', t: J.p1, g: .5 }, { n: 'pop', t: J.p2, g: .5 }, ...N(9, i => ({ n: 'tick', t: J.nine + i * .14, g: .4 })), { n: 'wrong', t: J.ten + .5, g: .4 }, { n: 'ding', t: J.four, g: .6 });
     return t => {
+      const sink = eio((t - s.u[5].s + .4) / .8); park.position.y = -11 * sink; park.visible = sink < 1;
+      const who = s.picked(t); skins.forEach((L, r) => { const dim = who && !who.includes(W9.indexOf(r)); L.forEach(([o, m, d]) => o.material = dim ? d : m); });
       car.position.set(-8 + ((t * 2.2) % 16), hump(-8 + ((t * 2.2) % 16)) + .3, -6);
       KY.forEach((key, r) => { const root = s.P[key].root, [x, y, z] = at339(r, t); root.visible = true; root.rotation.set(0, 0, 0); root.scale.set(SX(r), SY(r), SX(r)); root.position.set(x, y + (r === 9 ? HEEL * SY(9) : 0), z); pads[r].visible = chosen(t).includes(r); pads[r].position.set(x, 0, z); });
       if (t >= s.gst) q(t);   // before that she's just the tenth one in the line
@@ -58,29 +65,42 @@ F.QQ339 = lesson({
     const chain = (rs, c, t0, a = 1) => { if (t < t0) return; k.path(rs.map(r => top(r)), c, 13, { k: cl((t - t0) / .6), a: a * near }); rs.forEach((r, i) => { const p = P(top(r)); k.disc(String(i + 1), p[0], p[1] - 44, 32, c, { k: cl((t - t0 - i * .15) / .2), tc: WH, a: a * near }); }); };
     if (t > J.upA && t < J.sB) chain([1, 2, 5, 8], 'n', J.upA);
     if (t > J.dnB && t < J.sW) chain([9, 7, 4, 1], 'r', J.dnB);
-    // two scores over every head, until they go onto the board
-    const UX = j => W9[j]; const fly = j => cl((t - J.nine - j * .14) / .45);
-    if (t > J.up && t < s.u[8].s + .2) { const a = near * (1 - cl((t - s.u[8].s) / .2));
-      N(10, j => { const p = P(top(W9[j], .02)); k.disc(String(DNS[j]), p[0], p[1] - 42, 37, 'r', { k: cl((t - J.dn - j * .1) / .25), tc: WH, a }); k.disc(String(UPS[j]), p[0], p[1] - 122, 37, 'n', { k: cl((t - J.up - j * .1) / .25), tc: WH, a }); }); }
-    // one example line of each
-    if (t > at('6@longest') && t < J.dn + .1) chain([1, 3, 6], 'n', at('6@longest'), .9);
-    if (t > at('6@longest#2') && t < s.u[6].s) chain([5, 4, 3], 'r', at('6@longest#2'), .9);
-    // any two people
-    const pair = (a, b, row, c, t0, t1) => { if (t < t0 || t > t1 + .2) return; const o = near * (1 - cl((t - t1) / .2)), A = P(top(a)), Bp = P(top(b)), y = row === 'up' ? -122 : -42; k.arrow(A[0], A[1] - 182, Bp[0], Bp[1] - 182, c, 12, { k: cl((t - t0) / .4), a: o }); [A, Bp].forEach(p => k.pts(N(25, i => [p[0] + 47 * cos(TAU * i / 24), p[1] + y + 47 * sin(TAU * i / 24)]), 'w', 8, { a: o * cl((t - t0 - .2) / .2) })); };
-    pair(W9[2], W9[3], 'up', 'n', J.p1, J.p2); pair(W9[0], W9[1], 'down', 'r', J.p2, J.end7);
-    if (past('7@bigger') && t < J.p2) k.tag('taller: up goes up', [540, 345], 'n', { k: on('7@bigger', .25), z: 62 });
-    if (past('7@bigger#2') && t < J.end7 + .2) k.tag('shorter: down goes up', [540, 345], 'r', { k: on('7@bigger#2', .25), z: 62 });
-    if (past('8@never') && t < s.u[8].s) N(10, j => { const p = P(top(W9[j], .02)); k.tick(p[0], p[1] - 190, 24, 'n', cl((t - at('8@never') - j * .08) / .2), 12); });
+    const fly = j => cl((t - J.nine - j * .14) / .45), R = 45;
+    const head = (str, c, q) => k.tag(str, [540, 345], c, { k: q, z: 62 });
+    const mid = j => P(top(W9[j], .02));
+    const dot = (j, str, c, q, dy = -56, r = R, a = 1) => { const p = mid(j); k.disc(str, p[0], p[1] + dy, r, c, { k: q, tc: WH, a: a * near }); };
+    // one score for everybody
+    const row = (V, c, t0, t1) => { if (t < t0 || t > t1 + .25) return; N(10, j => dot(j, V ? String(V[j]) : '?', c, cl((t - t0 - j * .03) / .2), -56, R, 1 - cl((t - t1) / .2))); };
+    // one person's score: the line that ends with them, counted
+    const example = (rs, c, t0, times) => { if (t < t0) return; k.path(rs.map(j => top(W9[j], .02)), c, 13, { k: cl((t - t0) / .6), a: near * .9 }); rs.forEach((j, i) => dot(j, String(i + 1), c, cl((t - times[i]) / .25), -56, i === 2 ? R + 14 : R)); };
+    row(null, 'n', J.give, J.find);
+    if (t >= J.find && t < J.allUp) { if (t < J.count) dot(6, '?', 'n', cl((t - J.find) / .25), -56, R + 14); else { example([0, 3, 6], 'n', J.count, [J.sh, J.lead, J.three]); if (t < J.sh) dot(6, '?', 'n', 1, -56, R + 14); } head(t > J.three ? 'up score: 3' : t > J.sh ? '2 shorter lead up' : 'line going up to them', 'n', cl((t - J.find) / .25)); }
+    row(UPS, 'n', J.allUp, J.second);
+    if (t >= J.allUp && t < J.second) head('up scores', 'n', cl((t - J.allUp) / .25));
+    if (t >= J.second && t < J.same) row(null, 'r', J.second, J.same);
+    if (t >= J.same && t < J.allDn) example([0, 1, 2], 'r', J.same, [J.longest - .1, J.longest + .2, J.longest + .5]);
+    row(DNS, 'r', J.allDn, J.p1 - .1);
+    if (t >= J.second && t < J.p1) head(t > J.allDn ? 'down scores' : 'same, but going down', 'r', cl((t - J.second) / .25));
+    // any two people: the second joins on the end of the first one's line
+    const pair = (a, b, c, V, t0, t1, tj, ts) => { if (t < t0 || t >= t1) return; const A = mid(a), Bp = mid(b), y = Math.min(A[1], Bp[1]) - 190;
+      if (t > tj) { const q = cl((t - tj) / .5); k.pts(N(Math.max(2, Math.round(24 * q) + 1), i => { const u = i / 24; return [lerp(A[0], Bp[0], u), lerp(A[1] - 110, Bp[1] - 110, u) - 80 * sin(PI * u)]; }), c, 13, { a: near }); if (q >= 1) k.arrow(lerp(A[0], Bp[0], .93), lerp(A[1] - 110, Bp[1] - 110, .93) - 17, Bp[0], Bp[1] - 110, c, 13, { a: near, h: 34 }); }
+      [a, b].forEach((j, i) => dot(j, String(V[j]), c, cl((t - ts - i * .25) / .25), -56, i && t > ts + .5 ? R + 12 : R)); };
+    pair(1, 4, 'n', UPS, J.p1, J.p2, J.join, J.big1); pair(3, 5, 'r', DNS, J.p2, J.end7, J.p2 + .5, J.big2);
+    if (t > J.p1 && t < J.p2) { if (t > J.big1) head('taller: up is bigger', 'n', cl((t - J.big1) / .25)); else if (t > J.tall) head('second one taller', 'g', cl((t - J.tall) / .25)); else head('pick any 2', 'g', cl((t - J.p1) / .25)); }
+    if (t >= J.p2 && t < J.end7) head(t > J.big2 ? 'shorter: down is bigger' : 'second one shorter', t > J.big2 ? 'r' : 'g', 1);
+    // both scores together: nobody has the same two
+    if (t >= J.end7 && t < s.u[9].s) { N(10, j => { dot(j, String(UPS[j]), 'n', cl((t - J.end7 - j * .03) / .2), -140, 43); dot(j, String(DNS[j]), 'r', cl((t - J.end7 - .1 - j * .03) / .2), -50, 43);
+      const q = t - J.never - j * .11; if (q > 0 && q < .45) { const p = mid(j); k.pts([[p[0] - 49, p[1] - 190], [p[0] + 49, p[1] - 190], [p[0] + 49, p[1] - 2], [p[0] - 49, p[1] - 2]], 'w', 10, { close: 1, a: near }); } }); }
     // the board: three up scores by three down scores
-    if (t > s.u[8].s - .1) { const CW = 168, CH = 100, x0 = 540 - CW * 1.5 + 30, y0 = 352, a = near * cl((t - s.u[8].s + .1) / .3) * (1 - cl((t - at(11) - .1) / .3));
+    if (t > s.u[9].s - .1) { const CW = 172, CH = 108, x0 = 540 - CW * 1.5 + 30, y0 = 352, a = near * cl((t - s.u[9].s + .1) / .3) * (1 - cl((t - at(12) - .1) / .3));
       if (a > 0) { g.save(); g.globalAlpha *= a; g.fillStyle = K_; g.fillRect(x0 - 76, y0 - 58, CW * 3 + 86, CH * 3 + 68); g.fillStyle = WH; g.fillRect(x0 - 68, y0 - 50, CW * 3 + 70, CH * 3 + 52); g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = '46px Bang';
         N(3, i => { g.fillStyle = '#0f8a45'; g.fillText('UP ' + (i + 1), x0 + CW * (i + .5), y0 - 22); g.fillStyle = '#e0211c'; g.fillText(String(i + 1), x0 - 36, y0 + CH * (i + .5)); });
         N(9, c => { const u = c % 3, d = Math.floor(c / 3); g.fillStyle = fly(u * 3 + d) >= 1 ? '#ffe98a' : '#eceef4'; g.fillRect(x0 + CW * u + 5, y0 + CH * d + 5, CW - 10, CH - 10); g.strokeStyle = K_; g.lineWidth = 5; g.strokeRect(x0 + CW * u + 5, y0 + CH * d + 5, CW - 10, CH - 10); }); g.restore(); }
       // each of the first nine flies into their own place
-      N(9, j => { const u = UPS[j] - 1, d = DNS[j] - 1, p = P(top(W9[j], .02)), e = eio(fly(j)), cx = x0 + CW * (u + .5), cyy = y0 + CH * (d + .5); k.disc(String(UPS[j]), lerp(p[0], cx - 36, e), lerp(p[1] - 30, cyy, e), lerp(28, 34, e), 'n', { k: cl((t - s.u[8].s - j * .03) / .2), tc: WH, a }); k.disc(String(DNS[j]), lerp(p[0], cx + 36, e), lerp(p[1] - 88, cyy, e), lerp(28, 34, e), 'r', { k: cl((t - s.u[8].s - j * .03) / .2), tc: WH, a }); });
+      N(9, j => { const u = UPS[j] - 1, d = DNS[j] - 1, p = P(top(W9[j], .02)), e = eio(fly(j)), cx = x0 + CW * (u + .5), cyy = y0 + CH * (d + .5); k.disc(String(UPS[j]), lerp(p[0], cx - 41, e), lerp(p[1] - 140, cyy, e), lerp(43, 40, e), 'n', { tc: WH, a }); k.disc(String(DNS[j]), lerp(p[0], cx + 41, e), lerp(p[1] - 50, cyy, e), lerp(43, 40, e), 'r', { tc: WH, a }); });
       // the tenth person: no place left for her
       const p = P(top(9, .02)), go = eio((t - J.ten - .1) / .5), back_ = eio((t - J.ten - 1) / .4), four = t > J.four; const qx = lerp(lerp(p[0], x0 + CW * 3 - 20, go), p[0], back_), qy = lerp(lerp(p[1] - 50, y0 + CH * 3 + 20, go), p[1] - 50, back_);
-      if (!four) { k.disc('?', qx, qy, 40, 'p', { k: cl((t - s.u[8].s) / .2), tc: WH, a: near }); if (t > J.ten + .55 && t < J.ten + 1.1) k.cross(qx, qy, 46, 'r', cl((t - J.ten - .55) / .25), 16); }
+      if (!four) { k.disc('?', qx, qy, 46, 'p', { k: cl((t - s.u[9].s) / .2), tc: WH, a: near }); if (t > J.ten + .55 && t < J.ten + 1.1) k.cross(qx, qy, 46, 'r', cl((t - J.ten - .55) / .25), 16); }
       else { k.disc('4', p[0], p[1] - 60, 52, 'n', { k: cl((t - J.four) / .25), tc: WH, a: near }); if (t < J.yes) bam(g, 'A 4!', 935, 420, 84, YL, { k: back(cl((t - J.four) / .3)) }); } }
     if (t > J.yes) chain([2, 5, 8, 9], 'n', J.yes);
   },

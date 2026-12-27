@@ -154,10 +154,32 @@ const GAME = (() => { const ARM = .55, OUT = .27, lines = [], ends = [], moves =
 // a point well inside every space on the finished board
 const SPACES = (() => { const C = clearMap(GAME.lines), lab_ = new Uint8Array(GNX * GNY), out = []; let n = 0; for (let s0 = 0; s0 < GNX * GNY; s0++) { if (lab_[s0] || C[s0] < .06) continue; n++; const Q = [s0]; lab_[s0] = n; let size = 0, best = s0; while (Q.length) { const u = Q.pop(); size++; if (C[u] > C[best]) best = u; const x = u % GNX; for (const v of [x ? u - 1 : -1, x < GNX - 1 ? u + 1 : -1, u - GNX, u + GNX]) if (v >= 0 && v < GNX * GNY && !lab_[v] && C[v] >= .06) { lab_[v] = n; Q.push(v); } } if (size > 20) out.push([GX0 + (best % GNX) * GD, GY0 + ((best / GNX) | 0) * GD]); } return out.sort((a, b) => a[0] - b[0]); })();
 const W3 = (p, y = .15) => [p[0] + .28, y, -(p[1] - .05)];
+// ---- 332: the spaces after 0..8 moves. A space keeps its number when it is cut; the new piece takes the number of the move
+const SOFT = ['#4f7f9c', '#e58f8a', '#efb566', '#d9cf6a', '#c49ae0', '#7fc4d6', '#f0a0c8', '#a9a4ee'];
+const HOME = { two: [GAME.moves[2].i, GAME.moves[2].j], pair: 0, end: 0, alone: 0 };
+let R332; const spaces332 = () => { if (R332) return R332; const out = []; let prev = null;
+  for (let k = 0; k <= 8; k++) { const C = clearMap(GAME.lines.slice(0, 8 + 3 * k)), L = new Int16Array(GNX * GNY), comps = [];
+    for (let s0 = 0; s0 < GNX * GNY; s0++) { if (L[s0] || C[s0] < .06) continue; const id = comps.length + 1, cells = [s0]; L[s0] = id; for (let h = 0; h < cells.length; h++) { const u = cells[h], x = u % GNX; for (const v of [x ? u - 1 : -1, x < GNX - 1 ? u + 1 : -1, u - GNX, u + GNX]) if (v >= 0 && v < GNX * GNY && !L[v] && C[v] >= .06) { L[v] = id; cells.push(v); } } comps.push({ id, cells }); }
+    const big = comps.filter(c => c.cells.length > 20);
+    // grow each space one cell towards its walls
+    for (const c of big) for (const u of c.cells.slice()) for (const v of [u - 1, u + 1, u - GNX, u + GNX]) if (v >= 0 && v < GNX * GNY && !L[v] && C[v] >= .015) { L[v] = c.id; c.cells.push(v); }
+    for (const c of big) c.old = prev ? prev.L[c.cells.find(u => prev.L[u]) ?? 0] : 0;
+    if (!prev) big.forEach(c => c.n = 1); else for (const p of prev.big) { const kids = big.filter(c => c.old === p.id).sort((a, b) => (b.cells.includes(0) - a.cells.includes(0)) || b.cells.length - a.cells.length); kids.forEach((c, i) => c.n = i ? k : p.n); }
+    for (const c of big) { let best = c.cells[0]; const score = u => Math.min(C[u], .42) - .02 * Math.hypot(GX0 + (u % GNX) * GD, GY0 + ((u / GNX) | 0) * GD); for (const u of c.cells) if (score(u) > score(best)) best = u; c.at = [GX0 + (best % GNX) * GD, GY0 + ((best / GNX) | 0) * GD];
+      const S_ = [...c.cells].sort((a, b) => a - b); c.runs = []; for (let i = 0; i < S_.length;) { let j = i; while (j + 1 < S_.length && S_[j + 1] === S_[j] + 1 && S_[j + 1] % GNX) j++; c.runs.push([GX0 + (S_[i] % GNX) * GD, GX0 + (S_[j] % GNX) * GD, GY0 + ((S_[i] / GNX) | 0) * GD]); i = j + 1; } }
+    prev = { L, big }; out.push(big);
+  }
+  const spaceOf = (k, e) => { for (let r = .12; r < .5; r += .04) { const p = [e.p[0] + e.d[0] * r, e.p[1] + e.d[1] * r], u = gid(p); const c = out[k].find(c => c.cells.includes(u)); if (c) return c.n; } return 1; };
+  HOME.pair = spaceOf(2, GAME.ends[HOME.two[0]]);
+  const used = new Set(GAME.moves.flatMap(m => [m.i, m.j])), loose = GAME.ends.map((e, i) => i).filter(i => !used.has(i));
+  // the end shown shut in: one in a small closed space near the middle
+  const c = loose.map(i => ({ i, n: spaceOf(8, GAME.ends[i]) })).filter(q => q.n > 1).sort((a, b) => Math.hypot(...GAME.ends[a.i].p) - Math.hypot(...GAME.ends[b.i].p))[0]; HOME.end = c.i; HOME.alone = c.n;
+  if (process.env.STYLE_DEBUG) console.log('332 spaces per move', out.map(o => o.length).join(), 'ends', loose.map(i => spaceOf(8, GAME.ends[i])).join(), 'pair', HOME.two.map(i => spaceOf(2, GAME.ends[i])).join());
+  return R332 = out; };
 F.QQ332 = lesson({
-  skin: skinOf('58,30,16'), n: 14, ask: 5, feats: ['Quant puzzles', 'Logic games', 'Interview questions'], step: 12, mood: 'pastel', look: look([.42, .26, .18], [.56, .36, .24]), music: 'folk*.6', cy: [800, 940, 682], y0: 1000, rowZ: 48, rowH: 62,
+  skin: skinOf('58,30,16'), n: 15, ask: 5, feats: ['Quant puzzles', 'Logic games', 'Interview questions'], step: 12, mood: 'pastel', look: look([.42, .26, .18], [.56, .36, .24]), music: 'folk*.6', cy: [800, 940, 682], y0: 1000, rowZ: 48, rowH: 62,
   facts: [['2@2', 'crosses', '2', 'g'], ['2@4', 'loose ends', '4 each', 'b'], ['3@crossing', 'lines', 'never cross', 'r']],
-  work: [['7@8', 'loose ends: always {g|8}'], ['8@8#2', 'stuck at {b|8 spaces}'], ['10@7', '1 move to join, then 7 more'], ['11@8', 'always {g|8 moves}']], answer: ['12@second', 'go second'],
+  work: [['7@8', 'loose ends: always {g|8}'], ['8@8', 'stops at {b|8 spaces}'], ['11@7', '1 move to join, then 7 more'], ['11@8#2', 'always {g|8 moves}']], answer: ['13@second', 'go second'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o;
     put(s, rb(16, .5, 16, .1, '#8a5430', .02, 3), 0, -.75, 0); for (let i = -6; i <= 6; i++) put(s, rb(.05, .03, 14, .01, '#64391f', .003, 2), i * 1.25 + .4, -.26, 0);
@@ -174,26 +196,38 @@ F.QQ332 = lesson({
     const PC = ['#ee7a4e', '#f4c63c'];
     const mv = GAME.moves.map((m, i) => ({ line: sausage(m.P, PC[i % 2]), bar: m.stubs.map(L => sausage(L, PC[i % 2])) }));
     const ends = GAME.ends.map((e, i) => { const o = sprout(i); o.position.set(...W3(e.p, .17)); return o; });
-    const T = s.T = { two: w(2, '2'), four: w(2, '4'), join: w(3, 'join'), nocross: w(3, 'crossing'), bar: w(3, 'bar'), neu: w(3, 'new'), lose: w(4, 'lose'), first: w(5, 'first'), second: w(5, 'second'), use: w(7, 'use'), make: w(7, 'make'), again: w(7, 'always'), stuck: w(8, 'stuck'), one: w(8, 'one'), eight: w(8, '8#2'), clear: s.u[8].s - .15, start: w(9, '1'), crosses: w(9, 'separate'), j: w(10, 'join'), every: w(10, 'every'), seven: w(10, '7'), exact: w(11, 'exactly'), n8: w(11, '8'), who: w(11, 'whatever'), last: w(11, 'last') };
-    // when each move is drawn, in each of the three showings: the demonstration, the run at it, and the count
+    const T = s.T = { two: w(2, '2'), four: w(2, '4'), join: w(3, 'join'), nocross: w(3, 'crossing'), bar: w(3, 'bar'), neu: w(3, 'new'), lose: w(4, 'lose'), first: w(5, 'first'), second: w(5, 'second'), use: w(7, 'use'), make: w(7, 'make'), again: w(7, 'always'),
+      pair: w(8, '2'), still: w(8, 'join'), stops: w(8, 'stops'), shut: w(8, 'shut'), own: w(8, 'own'), eight: w(8, '8'), clear: s.u[8].s - .15, start: w(9, '1'), crosses: w(9, 'crosses'), j: w(10, '1'), nothing: w(10, 'shut'), every: w(10, 'every'), cuts: w(10, 'cuts'), so: w(11, '1'), seven: w(11, '7'), to8: w(11, '8'), always: w(11, 'always'),
+      deal: s.u[11].s, m1: w(12, '1'), m3: w(12, '3'), m5: w(12, '5'), m7: w(12, '7'), m8: w(12, '8'), left: w(12, 'left'), go: s.u[12].s };
+    // when each move is drawn: the demonstration, the run that fills the spaces, and the slow build from one space
     const showA = [{ a: T.join, d: .9, bar: T.bar }];
-    const showB = [{ a: T.use - .1, d: .6, bar: T.make }, { a: T.again, d: .6, bar: T.again + .65 }, ...N(6, i => { const a = lerp(T.stuck - .1, T.one - .5, i / 5); return { a, d: .25, bar: a + .2 }; })];
-    const showC = [{ a: T.j - .1, d: .55, bar: T.j + .45 }, ...N(7, i => { const a = lerp(T.every, T.seven - .1, i / 6); return { a, d: .3, bar: a + .24 }; })];
-    s.T.B = showB; s.T.Cs = showC;
+    const q5 = N(5, i => { const a = lerp(T.stops - .1, T.shut - .55, i / 4); return { a, d: .24, bar: a + .2 }; });
+    const showB = [{ a: T.use - .1, d: .6, bar: T.make }, { a: T.again, d: .6, bar: T.again + .65 }, { a: T.still - .05, d: .55, bar: T.still + .5 }, ...q5];
+    const showC = [{ a: T.j - .05, d: .7, bar: T.j + .65 }, { a: T.every - .05, d: Math.max(.5, T.cuts - T.every - .25), bar: T.cuts - .1 }, ...N(6, i => { const a = lerp(T.seven - .1, T.to8 - .35, i / 5); return { a, d: .25, bar: a + .2 }; })];
     s.my = { state: t => { const show = t < s.u[5].s ? (t < s.u[3].s - .05 ? showA : []) : t < T.clear ? showB : showC; return GAME.moves.map((m, i) => show[i] ? { k: cl((t - show[i].a) / show[i].d), b: cl((t - show[i].bar) / .25) } : { k: 0, b: 0 }); } };
-    s.sfx.push({ n: 'pop', t: T.two, g: .5 }, ...showB.map(q => ({ n: 'slide', t: q.a, g: .25 })), ...showC.map(q => ({ n: 'pop', t: q.bar, g: .35 })), { n: 'slide', t: T.join, g: .3 }, { n: 'wrong', t: T.nocross + .2, g: .25 }, { n: 'swoop', t: T.clear, g: .4 }, { n: 'coin', t: T.last, g: .4 });
+    s.sfx.push({ n: 'pop', t: T.two, g: .5 }, ...showB.map(q => ({ n: 'slide', t: q.a, g: .25 })), ...showC.map(q => ({ n: 'pop', t: q.bar, g: .35 })), { n: 'slide', t: T.join, g: .3 }, { n: 'wrong', t: T.nocross + .2, g: .25 }, { n: 'wrong', t: T.own, g: .25 }, { n: 'swoop', t: T.clear, g: .4 }, ...[T.m1, T.m3, T.m5, T.m7].map(x => ({ n: 'tick', t: x, g: .5 })), { n: 'coin', t: T.m8, g: .5 });
+    // every space after every number of moves, as a flat sheet of soft colour on the cloth
+    const R_ = s.my.R = spaces332();
+    const fills = R_.map(st => st.map(q => { const pos = [], nor = []; for (const [x0, x1, y] of q.runs) { const A = W3([x0 - GD / 2, y - GD / 2], 0), B_ = W3([x1 + GD / 2, y + GD / 2], 0); for (const [x, z] of [[A[0], A[2]], [B_[0], A[2]], [B_[0], B_[2]], [A[0], A[2]], [B_[0], B_[2]], [A[0], B_[2]]]) { pos.push(x, 0, z); nor.push(0, 1, 0); } } const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3)); const m = new THREE.Mesh(g, mat(SOFT[q.n - 1], { smooth: true, ds: true })); m.position.y = -.066; m.visible = false; s.add(m); return m; }));
+    // which spaces are coloured right now: [moves made, space number, when it came]
+    s.my.lit = t => { const st = s.my.state(t), done = st.filter(q => q.b > .9).length;
+      if (t < s.u[7].s || t >= T.deal - .05) return [];
+      if (t < T.clear) { if (t > T.pair && t < T.stops - .1) return done < 3 ? [[2, HOME.pair, T.pair]] : []; if (t > T.shut && t < T.eight - .05) return [[8, HOME.alone, T.shut]]; if (t >= T.eight - .05) return N(8, i => [8, i + 1, T.eight + i * .09]).filter(q => t >= q[2]); return []; }
+      if (t < T.start) return [];
+      const k = Math.max(1, done); return R_[k].map(q => [k, q.n, q.n === 1 ? T.start : showC[q.n - 1].bar + .2]); };
     // the other player, whose round it is not
     const mate = person({ skin: '#c98a5e', top: '#7a4fb0', hair: '#2a1a16', style: 2, sd: 3 }); put(mate, ball(.14, '#2a1a16', .06, 2), 0, 1.22, .24, 1.5, .5, .8); mate.arm(-1, -.42, .9, .42); mate.arm(1, .34, .75, .45); put(mate, cyl(.15, .12, .36, '#e8f4f8', .004, 2), -.42, .95, .46); put(mate, cyl(.125, .12, .05, '#e99b25', .003, 2), -.42, .97, .46); mate.lips.position.z = .34; s.add(mate);
     const come = guest(s, null, { obj: mate, unit: .68, up: 1.42, x: 540, y: 610, h: 295, roll: -.05, sfx: 'boing' });
     const sg = signIn(s, 'IMC TRADING', 'Brussels sprouts #332', 0, 4.2, 0, 2.4, '#e8603c');
     orbit(s, [sg.key, [{ t: 1.0 }, { at: [0, 0, 0], az: 0, el: 74, h: 11.5, fov: 24 }, 1.8]], .1);
     return t => { sg.tick(t);
+      fills.forEach(st => st.forEach(m => m.visible = false)); for (const [k, n, t0] of s.my.lit(t)) { const q = R_[k].findIndex(r => r.n === n); if (q >= 0 && t >= t0) fills[k][q].visible = true; }
       arms.forEach(f => f(1));
       const st = s.my.state(t), lift = sin(PI * cl((t - T.clear) / .35));
       mv.forEach((m, i) => { m.line(st[i].k); m.bar.forEach(f => f(st[i].b)); });
-      ends.forEach((o, i) => { let on, born = 1; if (i < 8) { on = true; born = i < 8 && t > T.four && t < s.u[2].s ? cl((t - T.four - (i % 4) * .12) / .2) : 1; } else { const m = GAME.ends[i].born; on = st[m].b > .9; } const used = GAME.moves.findIndex(m => m.i === i || m.j === i); if (used >= 0 && st[used].k > .05) on = false; o.visible = on; let sc = born < 1 ? Math.max(.01, back(born)) : 1; if (t > T.one && t < T.clear) sc *= 1 + .3 * abs(sin((t - T.one) * 6)); if (i >= 8 && t < T.clear + .3 && t > s.u[2].s) { const m = GAME.ends[i].born, q = (t < s.u[5].s ? T.neu : null); if (q) sc *= 1 + .4 * sin(PI * cl((t - q) / .4)); } o.scale.setScalar(sc); o.position.y = .17 + (t > T.last && t < T.last + .8 && i >= 22 ? .25 * abs(sin((t - T.last) * 9)) : 0); });
+      ends.forEach((o, i) => { let on, born = 1; if (i < 8) { on = true; born = i < 8 && t > T.four && t < s.u[2].s ? cl((t - T.four - (i % 4) * .12) / .2) : 1; } else { const m = GAME.ends[i].born; on = st[m].b > .9; } const used = GAME.moves.findIndex(m => m.i === i || m.j === i); if (used >= 0 && st[used].k > .05) on = false; o.visible = on; let sc = born < 1 ? Math.max(.01, back(born)) : 1; if ((t > T.pair && t < T.still && HOME.two.includes(i)) || (t > T.shut && t < T.eight && i === HOME.end)) sc *= 1.45 + .2 * sin((t - T.pair) * 8); if (i >= 8 && t < T.clear + .3 && t > s.u[2].s) { const m = GAME.ends[i].born, q = (t < s.u[5].s ? T.neu : null); if (q) sc *= 1 + .4 * sin(PI * cl((t - q) / .4)); } o.scale.setScalar(sc); o.position.y = .17; });
       if (t > T.lose && t < s.u[4].s) { g1.rotation.z = 1.35 * ei((t - T.lose) / .35) * (1 - eio((t - s.u[4].s + .35) / .3)); } else g1.rotation.z = 0;
-      g1.position.y = t > T.first && t < T.second ? .25 * sin(PI * cl((t - T.first) / .5)) : 0; g2.position.y = t > T.second && t < s.u[4].e ? .25 * sin(PI * cl((t - T.second) / .5)) : t > T.last && t < s.u[11].s ? .2 * abs(sin((t - T.last) * 7)) : 0;
+      g1.position.y = t > T.first && t < T.second ? .25 * sin(PI * cl((t - T.first) / .5)) : 0; g2.position.y = t > T.second && t < s.u[4].e ? .25 * sin(PI * cl((t - T.second) / .5)) : t > T.m8 && t < s.u[13].s ? .2 * abs(sin((t - T.m8) * 7)) : 0;
       const inn = eio((t - s.u[3].s + .3) / .5) * (1 - eio((t - s.u[6].s + .4) / .5)); g1.position.x = lerp(-2.55, -2.15, inn); g2.position.x = lerp(2.55, 2.15, inn); g1.position.z = g2.position.z = lerp(3.3, 1.85, inn);
       const here = come(t); if (here) mate.talk(mouth(s, 'o', t));
     };
@@ -202,16 +236,32 @@ F.QQ332 = lesson({
     const { t, s, P } = k, T = s.T, st = s.my.state(t);
     const head = (str, c, z = 62) => k.tag(str, [540, 352], c, { z });
     const done = st.filter(q => q.b > .9).length, loose = 8 - 2 * st.filter(q => q.k > .05).length + 2 * done;
-    const num = (i, p, c, q = 1) => { const v = P(W3(p, .2)); k.disc(String(i), v[0], v[1], 34, c, { k: q, tc: '#ffffff' }); };
+    const num = (str, p, c, q = 1, r = 34, tc = '#ffffff') => { const v = P(W3(p, .2)); k.disc(str, v[0], v[1], r, c, { k: q, tc }); };
+    const ring = (p, c, r = 58) => { const v = P(W3(p, .2)); k.pts(N(33, i => [v[0] + r * cos(TAU * i / 32), v[1] + r * sin(TAU * i / 32)]), c, 11); };
+    const lit = s.my.lit(t), nums = () => lit.forEach(([st_, n, t0]) => { const q = s.my.R[st_].find(r => r.n === n); if (q && t >= t0) num(String(n), q.at, '#2b2233', cl((t - t0) / .2), 38); });
+    const endP = i => GAME.ends[i].p;
     if (t < s.u[1].s) return;
     if (t < s.u[2].s) { if (t > T.four) { let n = 0; GAME.ends.slice(0, 8).forEach((e, i) => { if (t < T.four + (i % 4) * .12) return; const v = P(W3([e.p[0] + e.d[0] * .36, e.p[1] + e.d[1] * .36], .2)); k.disc(String(i % 4 + 1), v[0], v[1], 32, '#fff4e2', { tc: '#54291d' }); n++; }); head('4 loose ends each', 'g'); } else if (t > T.two) head('2 crosses', 'g'); }
     else if (t < s.u[3].s) { if (t > T.nocross && t < T.bar - .1) { const a = P(W3([0, -.6], .3)), b = P(W3([0, 2.1], .3)), q = cl((t - T.nocross) / .25); k.seg(a[0], a[1], lerp(a[0], b[0], q), lerp(a[1], b[1], q), 'r', 14, { dash: [30, 24] }); const x = P(W3([0, GAME.moves[0].M[1] + .0], .3)); const hit = GAME.moves[0].P.reduce((m, p) => abs(p[0]) < abs(m[0]) ? p : m, GAME.moves[0].P[0]); const h = P(W3(hit, .3)); k.cross(h[0], h[1], 50, 'r', cl((t - T.nocross - .2) / .25), 18); head('no crossing', 'r'); } else if (t > T.neu) head('2 new ends', 'n'); else if (t > T.bar) head('add a little bar', 'b'); else if (t > T.join) head('join 2 loose ends', 'g'); }
     else if (t < s.u[4].s) { if (t > T.lose) head("can't move? you lose", 'r'); }
     else if (t < s.u[5].s) { if (t > T.first) { const a = P([-2.15, 1.3, 1.85]); k.tag('go 1st?', [a[0] + 60, a[1] - 40], 'r', { z: 56 }); } if (t > T.second) { const b = P([2.15, 1.3, 1.85]); k.tag('go 2nd?', [b[0] - 60, b[1] - 40], 'n', { z: 56 }); } }
-    else if (t < T.clear) { if (t > s.u[6].s - .1) { if (t < T.eight) head(t > T.one && t > T.stuck ? '1 end in each space' : `loose ends: ${loose}`, 'g'); else { head('8 ends, 8 spaces', 'n'); SPACES.forEach((p, i) => num(i + 1, p, 'b', cl((t - T.eight - i * .07) / .2))); } } }
-    else if (t < s.u[9].s - .05) { if (t > T.start) { head(t < T.crosses ? '1 space' : '1 space, 2 crosses', 'b'); } }
-    else if (t < s.u[10].s - .05) { const sp = Math.max(1, done); head(`moves ${st.filter(q => q.k > .05).length}   spaces ${sp}`, sp === 8 ? 'n' : 'b'); if (done === 8) SPACES.forEach((p, i) => num(i + 1, p, 'b')); }
-    else if (t < s.u[12].s - .4) { const n = t < T.exact ? 0 : Math.min(8, 1 + Math.floor(cl((t - T.exact) / Math.max(.3, T.n8 - T.exact)) * 7.01)); GAME.moves.slice(0, n).forEach((m, i) => num(i + 1, m.M, t > T.last && i === 7 ? 'n' : i % 2 ? 'g' : 'r')); head(t > T.last ? '2nd player moves last' : t > T.who ? 'whatever anybody does' : 'always 8 moves', t > T.last ? 'n' : 'g', 56); }
+    else if (t < T.clear) { if (t < s.u[6].s - .1) return; nums();
+      if (t < s.u[7].s) head(`loose ends: ${loose}`, 'g');
+      else if (t < T.stops - .1) { if (t > T.pair) { if (t < T.still + .1) HOME.two.forEach(i => ring(endP(i), 'w')); head(t > T.still ? 'same space: join them' : '2 ends in the same space', 'g'); } }
+      else if (t < T.shut) head('keep joining...', 'g');
+      else if (t < T.eight - .05) { ring(endP(HOME.end), 'r', 64); head(t > T.own ? 'nothing to join it to' : 'shut in on its own', 'r'); }
+      else head(`spaces ${lit.length} of 8`, 'n'); }
+    else if (t < s.u[9].s - .05) { nums(); if (t > T.start) head('spaces 1 of 8', 'b'); if (t > T.crosses) { [[-1.25, 0], [1.25, 0]].forEach(p => ring(p, 'w', 112)); const a = P(W3([-.55, 0], .2)), b = P(W3([.55, 0], .2)); k.seg(a[0], a[1], b[0], b[1], 'r', 14, { dash: [18, 20] }); k.tag('not joined', [(a[0] + b[0]) / 2, a[1] + 120], 'r', { z: 58 }); } }
+    else if (t < s.u[10].s - .05) { nums(); const sp = Math.max(1, done); head(`spaces ${sp} of 8`, 'b'); const say2 = (str, c) => k.tag(str, [540, 970], c, { z: 54 }); if (t > T.cuts) say2('1 space cut into 2', 'g'); else if (t > T.every) say2('this one closes a loop', 'g'); else if (t > T.nothing) say2('joined, but nothing shut in', 'r'); else if (t > T.j) say2('move 1 joins the crosses', 'w'); }
+    else if (t < T.deal - .05) { nums(); const sp = Math.max(1, done), mv_ = st.filter(q => q.k > .05).length; head(`moves ${mv_}   spaces ${sp} of 8`, sp === 8 ? 'n' : 'b'); if (t > T.so && t < T.seven) k.tag('1 move to join them', [540, 970], 'w', { z: 54 }); else if (t >= T.seven) k.tag(t > T.always ? 'always 8 moves' : '1 to join + 7 more', [540, 970], 'g', { z: 54 }); }
+    else if (t < s.u[14].s - .4 && t < s.u[13].s - .45) {
+      // the eight moves dealt out in turn: a row each
+      const times = [T.m1, lerp(T.m1, T.m3, .55), T.m3, lerp(T.m3, T.m5, .55), T.m5, lerp(T.m5, T.m7, .55), T.m7, T.m8];
+      const rowY = [560, 770], a = cl((t - T.deal) / .3);
+      k.tag('1st player', [540, rowY[0] - 92], 'r', { z: 56, k: a }); k.tag('2nd player', [540, rowY[1] - 92], 'g', { z: 56, k: a });
+      N(8, i => { const who = i % 2, v = P(W3(GAME.moves[i].M, .2)), e = eio((t - times[i] + .05) / .3), last = i === 7; const x = lerp(v[0], 270 + Math.floor(i / 2) * 180, e), y = lerp(v[1], rowY[who], e), r = lerp(36, last && t > T.m8 + .3 ? 76 : 62, e); k.disc(String(i + 1), x, y, r, e < .02 ? '#2b2233' : who ? 'g' : 'r', { k: cl((t - T.deal - i * .05) / .2), tc: '#ffffff' }); });
+      if (t > T.m8 + .3) k.pts(N(33, i => [810 + 94 * cos(TAU * i / 32), rowY[1] + 94 * sin(TAU * i / 32)]), 'w', 12);
+      if (t > T.left) k.tag('no moves left', [540, 915], 'w', { z: 60 }); }
   },
 });
 // ------------------------------------------------------------------ 418 · mouldy strawberries. A punnet tray out on the grass: the edge round the mould is drawn on the tray and counted

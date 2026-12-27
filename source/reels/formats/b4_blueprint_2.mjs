@@ -188,7 +188,7 @@ F.QQ128 = lesson({
   facts: [['2@12', 'full to empty', '12 min', 'b'], ['3@faster', 'deeper', 'drains faster', 'g']],
   cast: { m: ['s2 h:side/white t:stripe/red l:navy f:black bigbeard:white g:round nomark', BM, .1, 0, { to: 'cam', arm: 'rest' }] },
   acts: { 12: 'm:sad+show+hold=plug+look>cam', 13: 'm:pout+show+look>cam' },
-  work: [['7@speed', 'speed falls steadily to {b|0}'], ['9@squared', 'water left goes with (time left)²'], ['10@12', 'half water: left = 12 ÷ √2', '10@8.5', ' = {b|8.5}'], ['11@3.5', '12 − 8.5 = {g|3.5} minutes gone']], answer: ['11@3.5#1', '3.5 minutes'],
+  work: [['7@speed', 'speed falls steadily to {b|0}'], ['8@water', 'area under the line = water'], ['10@quarter', 'half as long: only {r|¼}'], ['10@8.5', 'half the water: {b|8.5} min left']], answer: ['11@3.5', '3.5 minutes'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o, M = s.M; s.add(wallSheet(-4), B(40, .06, 7, '#0f3f8a', 0, -1.06, 0), edge([-14, -1, 2], [14, -1, 2], .03));
     const wall = (a, b) => [rod(a, b, .09, '#ffffff!', 10), S(.09, '#ffffff!', ...a, 1), S(.09, '#ffffff!', ...b, 1)];
@@ -201,7 +201,6 @@ F.QQ128 = lesson({
     const water = B(BX1 - BX0 - .16, 1, .8, '#2f8fe8!', BM, .06, -.05), top = B(BX1 - BX0 - .16, .07, .86, '#bfeaff!', BM, 0, -.05); water.op = .85; s.add(water, top);
     const stream = C(1, 1, .98, '#4fb8ff!', BM, -.98, .5, 12); s.add(stream);
     const plug = G(C(.24, .2, .2, '#ffd45e!', 0, 0, 0, 20), T(.09, .025, '#ffd45e!', 0, .28, 0, 14)); s.add(plug);
-    const ball = S(.3, '#ffd45e!', 0, 0, 0, 2); s.add(ball);
     // at the end: the front of the bath is back on, and somebody is in it
     const frontW = G(R(BX1 - BX0 + .1, 1.85, .35, '#e4f1ff', BM, -.05, 0, .3), R(BX1 - BX0 + .5, .2, .55, '#ffffff!', BM, 1.75, 0, .09), edge([BX0 + .5, .3, .19], [BX1 - .5, .3, .19], .02, '#2a6fd8!'), edge([BX0 + .5, 1.45, .19], [BX1 - .5, 1.45, .19], .02, '#2a6fd8!')).at(0, 0, .75); s.add(frontW);
     const duck = G(S(.24, '#ffd45e!', 0, .2, 0, 2).sc(1.3, .85, 1), S(.16, '#ffd45e!', .16, .48, 0, 2), poly([[0, -.04], [.18, 0], [0, .05]], .12, '#ff8a3a!', .28, .47, 0)).at(BX1 - .65, 1.93, .8); s.add(duck);
@@ -209,19 +208,18 @@ F.QQ128 = lesson({
     // time gone, in minutes, through the whole reel
     const half = 12 * (1 - Math.SQRT1_2);
     s.tau = track([[w(2, 'pull') + .2, 0], [s.u[1].e, 12, lin], [w(3) - .02, 12], [w(3) + .35, 0], [w(3, 'faster') - .5, 0], [s.u[2].e + .1, 9, lin], [w(4) - .02, 9], [w(4) + .5, 0],
-      [w(6, '6') - .5, 0], [w(6, '6') + .35, 6, lin], [w(6, 'drains') - .15, 6], [w(6, 'drains') + .3, 0], [w(7) , 0], [s.u[6].e, 12, lin], [w(8) - .02, 12], [w(8) + .4, 0], [w(8, 'throwing'), 0], [w(8, 'top') + .2, 12, lin],
-      [w(9) - .02, 12], [w(9) + .4, 0], [w(9, 'left') - .2, 0], [w(9, 'left#2') + .1, 6], [w(10) - .02, 6], [w(10, 'water') + .3, half]]);
+      [w(6, '6') - .5, 0], [w(6, '6') + .35, 6, lin], [w(6, 'drains') - .15, 6], [w(6, 'drains') + .3, 0], [s.u[6].s + .1, 0], [w(7, 'zero'), 12, lin], [w(8) - .02, 12], [w(8) + .5, 0],
+      [w(9, 'left') - .2, 0], [w(9, 'left') + .5, 3], [w(9, 'smaller') - .1, 3], [w(9, 'end') + .2, 8], [w(9, 'half') - .3, 8], [w(9, 'half') + .3, 6], [w(10, 'half#3'), 6], [w(10, '8.5') + .2, half]]);
     const k0 = front(s, firm('WINTON', 'Draining the bath #128'), [-.4, 1.6, .5], 0, 5, 8);
-    orbit(s, [k0, [{ t: 1.05 }, { at: [-.35, 1.75, 0], az: 0, el: 6, h: 14.8, fov: 16 }, 1.6], ['12+-.5', { at: [BM + .1, 2.55, .3], az: 8, el: 9, h: 10.2, fov: 24 }, 1.0]], .1);
+    orbit(s, [k0, [{ t: 1.05 }, { at: [-.35, 1.75, 0], az: 0, el: 6, h: 14.8, fov: 16 }, 1.6], ['7+-.2', { at: [BM, 3.3, 0], az: 0, el: 4, h: 21.8, fov: 16 }, 1.0], ['12+-.5', { at: [BM + .1, 2.55, .3], az: 8, el: 9, h: 10.2, fov: 24 }, 1.0]], .1);
     s.labA = t => 1 - cl((t - w(12) + .5) / .3);
-    s.sfx.push({ n: 'pop', t: w(2, 'pull'), g: .6 }, { n: 'splash', t: w(2, 'pull') + .2, g: .35 }, { n: 'wrong', t: w(6, '6') + .5, g: .35 }, { n: 'slideup', t: w(8, 'throwing'), g: .4 }, { n: 'tick', t: w(10, '8.5'), g: .5 });
+    s.sfx.push({ n: 'pop', t: w(2, 'pull'), g: .6 }, { n: 'splash', t: w(2, 'pull') + .2, g: .35 }, { n: 'wrong', t: w(6, '6') + .5, g: .35 }, { n: 'slideup', t: w(7, 'draw'), g: .4 }, { n: 'pop', t: w(10, 'quarter'), g: .4 }, { n: 'tick', t: w(10, '8.5'), g: .5 });
     s.X = { half };
     return t => {
       const tau = s.tau(t), d = BH * Math.pow(1 - tau / 12, 2), me = t > w(12) - .22;
       water.visible = d > .015 && !me; water.scale.y = Math.max(.001, d); top.visible = d > .015 && !me; top.position.y = .06 + d - .035;
       const pulled = t > w(2, 'pull'), flowing = pulled && !me && s.tau(t + .04) > tau + .001 && d > .02; stream.visible = flowing; const r = .04 + .15 * Math.sqrt(d / BH); stream.scale.set(r, 1, r);
       const up = eio((t - w(2, 'pull')) / .35); plug.visible = !me; plug.position.set(BM + lerp(0, 1.15, up), .02 + .28 * sin(PI * up), .55); plug.rotation.z = -.5 * up;
-      const bk = t > w(8, 'throwing') - .25 && t < w(9) - .02; ball.visible = bk; if (bk) ball.position.set(2.7, .06 + BH - d, .3);
       s.P.m.root.visible = me; frontW.visible = me; duck.visible = me; s.p.plug.visible = me; s.P.m.root.scale.setScalar(2.05);
     };
   },
@@ -229,17 +227,13 @@ F.QQ128 = lesson({
     const { t, s, on, past, P, at, g } = k, X = s.X, tau = s.tau(t), d = BH * Math.pow(1 - tau / 12, 2), Y = y => P([BM, .06 + y, .55])[1], xl = P([BX0 + .1, 0, .55])[0], xr = P([BX1 - .1, 0, .55])[0], cx = (xl + xr) / 2;
     const dash = (y, c, a = 1, x0 = xl, x1 = xr) => k.seg(x0, y, x1, y, c, 6, { dash: [18, 14], a, casing: null });
     // ---- the clock: minutes gone
-    if (past('2@12')) {
+    if (past('2@12') && !past(7)) {
       const ck = on('2@12', .35), x = 292, y = 382, r = 84, ang = m => -PI / 2 + m / 12 * TAU; g.save(); g.globalAlpha *= ck; g.fillStyle = '#0a2f68'; g.strokeStyle = '#ffffff'; g.lineWidth = 7; g.beginPath(); g.arc(x, y, r, 0, TAU); g.fill(); g.stroke();
       const sector = (a, b, c) => { if (b <= a) return; g.fillStyle = c; g.beginPath(); g.moveTo(x, y); g.arc(x, y, r - 9, ang(a), ang(b)); g.closePath(); g.fill(); };
-      const ten = past('10@time') && !past(12); sector(0, tau, past(11) ? '#ffd45e' : 'rgba(143,227,255,.75)'); if (ten) sector(X.half, X.half + (12 - X.half) * on('10@time', .6), 'rgba(141,245,189,.6)');
+      sector(0, tau, 'rgba(143,227,255,.75)');
       for (let i = 0; i < 12; i++) { g.lineWidth = i % 3 ? 3 : 6; g.beginPath(); g.moveTo(x + cos(ang(i)) * (r - 18), y + sin(ang(i)) * (r - 18)); g.lineTo(x + cos(ang(i)) * (r - 5), y + sin(ang(i)) * (r - 5)); g.stroke(); }
       g.lineWidth = 9; g.lineCap = 'round'; g.beginPath(); g.moveTo(x, y); g.lineTo(x + cos(ang(tau)) * (r - 20), y + sin(ang(tau)) * (r - 20)); g.stroke(); g.restore();
-      let str = (Math.abs(tau - X.half) < .02 ? '3.5' : String(Math.round(tau))) + ' min', c = 'w';
-      if (past('9@time') && !past(10)) { str = 'left: ' + Math.round(12 - tau) + ' min'; c = 'n'; }
-      if (ten && past('10@8.5')) { str = 'left: 8.5 min'; c = 'n'; } else if (past(10) && !past(11)) { str = 'left: ?'; c = 'n'; }
-      if (past('11@3.5')) { str = 'gone: 3.5 min'; c = 'g'; }
-      k.tag(str, [x + r + 26, y], c, { z: 62, al: 'left', a: ck });
+      k.tag(Math.round(tau) + ' min', [x + r + 26, y], 'w', { z: 62, al: 'left', a: ck });
     }
     // deeper, so faster
     if (past('3@deeper') && !past(4)) { const y = Y(d), L = 40 + 190 * Math.sqrt(d / BH); k.arrow(cx, y + 12, cx, y + 12 + L * .6, 'w', 16, { a: cl(d * 2), h: 40 }); k.tag(tau < 3 ? 'fast' : tau < 6 ? 'slower' : 'slow', [cx, y - 48], 'g', { k: on('3@deeper', .3), z: 62 }); }
@@ -247,18 +241,40 @@ F.QQ128 = lesson({
     // ---- not 6 minutes
     if (past(6) && !past('6@drains')) { dash(Y(BH / 2), 's', 1); k.tag('half', [xr + 70, Y(BH / 2)], 's', { z: 48 }); if (past('6@6')) { k.tag('6 min?', [xr + 150, Y(BH * .82)], 'w', { k: on('6@6', .25), z: 62 }); if (t > at('6@6') + .4) { k.tag('only ¼ left!', [cx, Y(BH / 4) - 56], 'r', { k: cl((t - at('6@6') - .4) / .3), z: 62 }); k.cross(xr + 150, Y(BH * .82), 66, 'r', cl((t - at('6@6') - .5) / .3)); } } }
     if (past('6@drains') && !past(7)) { const y = Y(d); k.arrow(cx, y + 14, cx, y + 190, 'g', 22, { k: on('6@fastest', .35), h: 52 }); k.tag('fastest', [cx, y - 52], 'g', { k: on('6@fastest', .3), z: 66 }); }
-    // ---- the speed, falling in a straight line
-    if (past(7) && !past('8@throwing')) { const x = 860, y0 = Y(0), h = (y0 - Y(BH)), v = 1 - tau / 12, a = on(7, .3); box2(k, x, y0 - h / 2, 92, h, 'rgba(10,47,104,.85)', '#d6efff', a); box2(k, x, y0 - h * v / 2, 76, h * v, '#ffd45e', null, a, 0); txt(k, 'speed', x, y0 + 40, 50, 'w', a); if (past('7@zero')) txt(k, '0', x, y0 - 50, 84, 'g', on('7@zero', .3));
-      for (let m = 2; m <= 12; m += 2) if (tau >= m - .05) k.seg(x - 66, y0 - h * (1 - m / 12), x - 48, y0 - h * (1 - m / 12), 'g', 7, { a }); }
-    // ---- a ball thrown up does the same thing backwards
-    if (past('8@throwing') && !past(9)) { const bx = P([2.7, 0, .3])[0], ytop = Y(BH); dash(ytop, 's', 1, xr, bx + 80); for (let m = 0; m <= 12; m += 2) if (tau >= m - .05) { const dd = BH * (1 - m / 12) ** 2, yb = P([2.7, .06 + BH - dd, .3])[1]; g.save(); g.strokeStyle = '#ffd45e'; g.lineWidth = 5; g.globalAlpha *= .75; g.beginPath(); g.arc(bx, yb, 30, 0, TAU); g.stroke(); g.restore(); k.seg(xr - 46, Y(dd), xr - 4, Y(dd), 'g', 8); }
-      if (past('8@stops')) k.tag('stops', [bx, ytop - 66], 'g', { k: on('8@stops', .3), z: 56 }); }
-    // ---- time left squared
-    if (past(9) && !past(10)) { const a = on('9@how', .3); dash(Y(BH), 's', a); k.tag('12 left: full', [xr + 128, Y(BH)], 's', { a, z: 46 }); if (past('9@squared')) { k.tag('½ the time left', [cx, Y(BH * .74)], 'n', { k: on('9@squared', .3), z: 56 }); k.tag('(½)² = ¼', [cx, Y(BH * .49)], 'w', { k: on('9@squared+.2', .3), z: 66 }); dash(Y(BH / 4), 'g', on('9@squared', .3)); k.tag('¼ the water', [cx, Y(BH / 4) + 2], 'g', { k: on('9@squared+.35', .3), z: 56 }); } }
-    if (past(10) && !past(12)) { const y = Y(BH / 2); dash(y, 'g', on('10@Half', .3)); k.tag('half full', [xr + 115, y], 'g', { k: on('10@Half', .3), z: 54 });
-      if (past('10@square') && !past('11')) k.tag('12 ÷ √2', [cx, Y(BH * .8)], 'b', { k: on('10@square', .3), z: 70 });
-      if (past('10@8.5') && !past(11)) k.tag('= 8.5 to go', [cx, Y(BH * .24)], 'n', { k: on('10@8.5', .3), z: 66 });
-      if (past('11@3.5')) k.tag('3.5 min!', [cx, Y(BH * .8)], 'g', { k: on('11@3.5', .35), z: 88 }); }
+    // ---- the graph: speed up the side, 12 minutes along. The space under the line is the water
+    if (past(7) && !past(12)) {
+      const x0 = 190, x1 = 930, y0 = 540, H = 236, gx = m => x0 + m / 12 * (x1 - x0), gy = m => y0 - H * (1 - m / 12), a = on(7, .3), half = X.half;
+      const fill = (pts, c, al = 1) => k.pts(pts, c, 0, { a: al, close: 1, fill: c, casing: null });
+      box2(k, (x0 + x1) / 2, (y0 + 298) / 2 + 16, x1 - x0 + 110, y0 - 298 + 112, 'rgba(8,38,92,.92)', '#6fa8e8', a, 3);
+      k.arrow(x0, y0, x0, y0 - H - 30, 'w', 6, { a, h: 24 }); k.arrow(x0, y0, x1 + 40, y0, 'w', 6, { a, h: 24 });
+      txt(k, 'speed', x0 + 90, y0 - H - 14, 46, 'w', a);
+      // under the line
+      if (past('8@space')) { const q = past(9) ? 1 : eio(on('8@space', 1.0)), from = past(9) ? tau : 0, to = past(9) ? 12 : 12 * q;
+        if (from > .05) fill([[gx(0), gy(0)], [gx(from), gy(from)], [gx(from), y0], [gx(0), y0]], '#31598f', .7);
+        if (to > from + .02) fill([[gx(from), gy(from)], [gx(to), gy(to)], [gx(to), y0], [gx(from), y0]], '#2f8fe8');
+        if (!past(9) && past('8@water')) k.tag('all the water', [gx(3.4), y0 - 62], 'w', { z: 52, k: on('8@water', .3) }); }
+      // the line itself
+      if (past('7@draw')) { const q = past(8) ? 1 : eio(on('7@draw', .9)); k.seg(gx(0), gy(0), gx(12 * q), gy(12 * q), 'g', 11); }
+      if (!past(8)) { const y = gy(tau); for (let m = 0; m <= 12; m += 2) if (tau >= m - .05) k.disc('', gx(m), gy(m), 11, 'g'); k.seg(gx(tau), y0, gx(tau), y, 'g', 14); k.disc('', gx(tau), y, 18, 'g'); if (past('7@zero')) txt(k, '0', gx(12), y0 - 44, 66, 'g', on('7@zero', .3)); }
+      // a length along the bottom
+      const span = (m0, m1, str, c, q = 1, dx = 0) => { if (q <= 0) return; const y = y0 + 26, p = gx(m0), r = gx(m1); k.seg(p, y, r, y, c, 7, { a: q }); k.seg(p, y - 14, p, y + 14, c, 7, { a: q }); k.seg(r, y - 14, r, y + 14, c, 7, { a: q }); txt(k, str, (p + r) / 2 + dx, y + 36, 50, c, q); };
+      if (past('8@12') && !past('10')) span(0, 12, '12 minutes', 'w', on('8@12', .3));
+      // what's left: a smaller triangle at the right-hand end
+      if (past(9)) { const m = tau; k.pts([[gx(m), gy(m)], [gx(12), y0], [gx(m), y0]], 'w', 6, { close: 1 }); }
+      if (past('9@smaller') && !past('9@half')) k.tag('water left', [gx(10.6), y0 - 135], 'w', { z: 48, k: on('9@smaller', .3) });
+      if (past('9@half') && !past(10)) k.tag('half the water?', [gx(8.6), y0 - 170], 'g', { z: 52, k: on('9@half', .3) });
+      if (past(10) && !past('10@half#3')) {
+        span(6, 12, '6 minutes', 'w', on('10@half', .3));
+        if (past('10@tall') && !past('10@quarter')) { const x = gx(6) - 22; k.seg(x, gy(6), x, y0, 'g', 9); k.seg(x - 14, gy(6), x + 14, gy(6), 'g', 7); k.tag('half as tall', [x - 20, y0 - 62], 'g', { z: 48, al: 'right', k: on('10@tall', .3) }); }
+        if (past('10@quarter')) { const mid = y0 - H / 2, T4 = [[[gx(6), y0], [gx(6), mid], [gx(12), y0]], [[gx(0), y0], [gx(0), mid], [gx(6), y0]], [[gx(0), mid], [gx(6), mid], [gx(6), y0]], [[gx(0), mid], [gx(0), y0 - H], [gx(6), mid]]], cen = [[8, y0 - 36], [2, y0 - 36], [4, mid + 36], [2, mid - 36]];
+          T4.forEach((tr, i) => { const q = on('10@quarter+' + (i * .22), .25); if (q <= 0) return; k.pts(tr, 'w', 6, { a: q, close: 1 }); txt(k, String(i + 1), gx(cen[i][0]), cen[i][1], i ? 52 : 64, i ? 'w' : 'g', 1, q); });
+          k.tag('only ¼', [gx(8.4), y0 - 150], 'r', { z: 58, k: on('10@quarter', .3) }); }
+      }
+      if (past('10@half#3') && !past(11)) { span(tau, 12, past('10@8.5') ? '8.5 minutes' : '?', 'b', 1); if (past('10@8.5')) k.tag('half the water', [gx(8.8), y0 - 160], 'g', { z: 52, k: on('10@8.5', .3) }); }
+      if (past(11)) { span(half, 12, '8.5 min left', 'b', 1); if (past('11@3.5')) span(0, half - .08, '3.5 gone', 'g', on('11@3.5', .35)); }
+    }
+    // the same moment in the bath
+    if (past('9@half') && !past(12)) { const y = Y(BH / 2); dash(y, 'g', on('9@half', .3)); k.tag('half full', [xr + 110, y], 'g', { k: on('9@half', .3), z: 50 }); }
   },
 });
 

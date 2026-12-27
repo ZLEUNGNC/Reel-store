@@ -101,33 +101,66 @@ F.QQ259 = lesson({
     const k0 = intro(s, plate('MAVEN SECURITIES', 'Settling up #259', 3.6, 2.25, { ...SIGN, fz: .09 }), 0, 3.4, 4.4, { rx: -.25, up: 9 });
     const q0 = s.q0 = s.u[12].s - .5;
     view(s, [k0, cam({ t: .95 }, [2.2, 1.6, 0], 20, 14, 14, 34, 1.3), cam({ t: 2.4 }, [0, 1.75, -.3], 17.2, 11, 0, 34, 1.3), cam(4, [0, 1.75, -.3], 17.6, 11, 0, 34, 1), cam({ t: s.u[4].s - .82 }, [0, 1.75, -.3], 18.2, 11, 0, 34, 1), cam({ t: q0 }, [4.6, 1.15, 0], 11.5, 7, -8, 34, .9)], .08);
-    s.sfx.push({ n: 'coin', t: w(3, '£30'), g: .3 }, { n: 'coin', t: w(3, '£20'), g: .3 }, ...N(5, i => ({ n: 'swish', t: w(7, '5') - .8 + i * .2, g: .18 })), { n: 'coin', t: w(9, 'takes'), g: .5 }, { n: 'coin', t: w(10, '3'), g: .5 }, { n: 'whoosh', t: q0, g: .4 });
+    // every payment in the story: [loser, winner, pounds, when it is made]
+    const w6 = [w(6, 'Every', -.1), w(6, 'or', -.1), w(6, 'And', -.1), 0, w(6, 'last', .25)]; w6[3] = w6[2] + .4; w6[2] += 0; if (w6[4] < w6[3] + .4) w6[4] = w6[3] + .4;
+    const A5 = [[0, 0, 20], [1, 0, 10], [1, 2, 10], [2, 2, 5], [2, 1, 10]], S7 = s.u[6].s + .15, D7 = Math.max(.25, (w(7, '5') - S7) / 4);
+    const T_ = s.T = { l6: s.u[5].s, two: w(6, '2', -.15), l7: s.u[6].s, l8: s.u[7].s, split: w(8, 'split', -.2), last: w(8, 'last', -.2), save: w(8, 'save', -.1), l9: s.u[8].s, pay9: w(9, 'takes', -.2), l10: s.u[9].s, owe: w(10, 'owe', -.1), need: w(10, 'need', -.1), three: w(10, '3', -.15), none: w(10, 'none', -.1), l11: s.u[10].s, l13: s.u[12].s };
+    // the stretches of the story, each starting with nothing paid: [from, payments]
+    s.acts5 = [[T_.l6, A5.map((p, i) => [...p, w6[i]])], [T_.l7, A5.map((p, i) => [...p, S7 + i * D7])], [T_.l8, []], [T_.l9, [[2, 2, 15, T_.pay9]]], [T_.l10, [[2, 2, 15, -1], [0, 0, 20, T_.three], [1, 0, 10, T_.three + .55], [1, 1, 10, T_.three + 1.1]]], [T_.none, [[2, 2, 15, -1]]], [T_.l11, [[2, 2, 15, -1], [0, 0, 20, -1], [1, 0, 10, -1], [1, 1, 10, -1]]]];
+    s.book = t => { let cur = null; for (const q of s.acts5) if (t >= q[0]) cur = q; const L = [20, 20, 15], Wn = [30, 10, 15], doneL = [0, 0, 0], doneW = [0, 0, 0]; let now = null, n = 0; if (cur) cur[1].forEach((p, i) => { const [l, v, m, at] = p; if (t < at) return; n = i + 1; L[l] -= m; Wn[v] -= m; if (!L[l]) doneL[l] = at; if (!Wn[v]) doneW[v] = at; if (at >= 0) now = p; }); return { L, W: Wn, doneL, doneW, now, n, all: cur ? cur[1] : [] }; };
+    s.X = (t, i) => lerp(CX[i], [-2.05, -.7, 1.95][i], eio((t - T_.split) / .8));
+    const who = [['a', 'b', 'c'], ['d', 'g', 'f']].map(r => r.map(n => { const m = []; s.P[n].root.traverse(o => { if (o.material) { const M = o.material = o.material.clone(); m.push([M, M.r, M.g, M.b]); } }); return m; }));
+    s.sfx.push({ n: 'coin', t: w(3, '£30'), g: .3 }, { n: 'coin', t: w(3, '£20'), g: .3 }, ...w6.map(t => ({ n: 'coin', t, g: .35 })), ...N(5, i => ({ n: 'coin', t: S7 + i * D7, g: .3 })), { n: 'slide', t: T_.split, g: .4 }, { n: 'coin', t: T_.pay9, g: .5 }, ...N(3, i => ({ n: 'coin', t: T_.three + i * .55, g: .4 })), { n: 'whoosh', t: q0, g: .4 });
     s.labA = t => 1 - cl((t - q0) / .2);
     return t => {
-      ['a', 'b', 'c'].forEach((n, i) => { const p = s.P[n].root; p.visible = true; p.scale.setScalar(.85); p.position.set(CX[i], WY, WZ); });
-      ['d', 'g', 'f'].forEach((n, i) => { const p = s.P[n].root; p.visible = true; const m = n === 'g' ? eio((t - q0) / .7) : 0; p.scale.setScalar(.85 + .25 * m); p.position.set(lerp(CX[i], 3.85, m), .1 * abs(sin(m * PI * 4)), lerp(LZ, 1.0, m)); p.rotation.y = -.12 * m; });
+      const bk = s.book(t);
+      // who is faded: finished people, and whichever group is not being talked about
+      const fade = (row, i) => { let k = 1; const done = row ? bk.doneL[i] : bk.doneW[i]; const paid = row ? !bk.L[i] : !bk.W[i]; if (paid && t < T_.l11) k = lerp(1, .3, cl((t - done - .35) / .3)); if (t > T_.l9 && t < T_.l10 && i !== 2) k = Math.min(k, .3); if (t > T_.l10 && t < T_.l11 && i === 2) k = .3; return k; };
+      who.forEach((r, row) => r.forEach((m, i) => { const k = fade(row, i); for (const [M, r_, g_, b_] of m) { M.r = r_ * k; M.g = g_ * k; M.b = b_ * k; } }));
+      ['a', 'b', 'c'].forEach((n, i) => { const p = s.P[n].root; p.visible = true; p.scale.setScalar(.85); p.position.set(s.X(t, i), WY, WZ); });
+      ['d', 'g', 'f'].forEach((n, i) => { const p = s.P[n].root; p.visible = true; const m = n === 'g' ? eio((t - q0) / .7) : 0; p.scale.setScalar(.85 + .25 * m); p.position.set(lerp(s.X(t, i), 3.85, m), .1 * abs(sin(m * PI * 4)), lerp(LZ, 1.0, m)); p.rotation.y = -.12 * m; });
     };
   },
   draw(k) {
-    const { t, s, on, past, P, at } = k;
-    const wp = i => P([CX[i], WY + 1.72, WZ]), lp = i => P([CX[i], .46, LZ + .4]);
-    const from = i => P([CX[i], 1.5, LZ]), to = i => P([CX[i], WY + .8, WZ + .3]);
-    // who has what
-    [0, 2, 1].forEach((i, j) => { if (past('3@' + WIN[i])) { const p = wp(i); k.tag('+' + WIN[i], p, 'g', { k: cl((t - at('3@' + WIN[i])) / .25), z: 56 }); } });
-    const owe = ['3@£20', '3@£20#2', '3@£15#2']; [0, 1, 2].forEach(i => { if (past(owe[i])) k.tag('−' + LOSE[i], lp(i), 'w', { k: on(owe[i], .25), z: 56 }); });
+    const { t, s, on, past, P, at } = k, T_ = s.T, bk = s.book(t);
+    const X = i => s.X(t, i);
+    const wp = i => P([X(i), WY + 1.72, WZ]), lp = i => P([X(i), .72, LZ + .4]);
+    const from = i => P([X(i), 1.55, LZ]), to = i => P([X(i), WY + .55, WZ + .3]);
+    // the two groups, well apart, each with a frame
+    if (t > T_.split + .5 && t < T_.l11) { const frame = (x0, x1, c, a) => k.pts([P([x0, -.05, LZ]), P([x1, -.05, LZ]), P([x1, WY + 2.02, WZ]), P([x0, WY + 2.02, WZ])], c, 7, { close: 1, a });
+      frame(-2.7, -.05, 'w', t > T_.l9 && t < T_.l10 ? .25 : 1); frame(1.3, 2.6, 'g', t > T_.l10 ? .25 : 1); }
+    // what each one still has to pay or get
+    const owe = ['3@£20', '3@£20#2', '3@£15#2'];
+    [0, 1, 2].forEach(i => {
+      const tag = (row, p, val, str, when_, c) => { if (!past(when_)) return; const faded = (t > T_.l9 && t < T_.l10 && i !== 2) || (t > T_.l10 && t < T_.l11 && i === 2); if (val === 0 && t < T_.l11) { k.disc('', p[0], p[1], 34, 'g'); k.tick(p[0], p[1], 17, 'w', 1, 9); } else if (val && !faded) k.tag(str, p, c, { k: on(when_, .25), z: 52 }); };
+      if (t > T_.l11) return;
+      tag(0, wp(i), bk.W[i], '+£' + bk.W[i], '3@' + WIN[i], 'g'); tag(1, lp(i), bk.L[i], '−£' + bk.L[i], owe[i], 'w');
+    });
     if (past('2@won') && !past(3)) { k.tag('won', P([0, WY + 1.95, WZ]), 'g', { k: on('2@won', .25), z: 60 }); if (past('2@lost')) k.tag('lost', P([0, .5, LZ + .4]), 'w', { k: on('2@lost', .25), z: 60 }); }
-    if (past('4@fewest') && !past(6)) { const q = 'how few?'; k.tag(q, P([0, 1.65, 0]), 'g', { k: on('4@fewest', .25), z: 54 }); }
-    const pay = (l, w_, str, q, c = 'w', m = .5, wd = 10) => { if (q <= 0) return; const a = from(l), b = to(w_); k.arrow(a[0], a[1], b[0], b[1], c, wd, { k: q }); if (str) k.tag(str, [lerp(a[0], b[0], m), lerp(a[1], b[1], m)], c, { k: cl(q * 2 - 1), z: 42 }); };
-    const box = (idx, c, q, pad = 0) => { for (const [l, w_] of idx) { if (w_ !== null) { const a = wp(w_); k.pts([[a[0] - 135, a[1] - 52], [a[0] + 135, a[1] - 52], [a[0] + 135, a[1] + 52], [a[0] - 135, a[1] + 52]], c, 9, { close: 1, a: q }); } if (l !== null) { const b = lp(l); k.pts([[b[0] - 135, b[1] - 52], [b[0] + 135, b[1] - 52], [b[0] + 135, b[1] + 52], [b[0] - 135, b[1] + 52]], c, 9, { close: 1, a: q }); } } };
-    // one fewer payment than people
-    if (past('6@group') && t < s.wt(7)) { N(6, j => { const p = j < 3 ? P([CX[j], WY + 1.2, WZ + .5]) : P([CX[j - 3], 1.0, LZ + .5]); k.disc(String(j + 1), p[0], p[1], 36, 'w', { k: cl((t - at('6@group') - j * .12) / .25) }); }); if (past('6@1')) k.tag('6 people: 5 payments', P([0, 1.75, 0]), 'g', { k: on('6@1', .25), z: 52 }); }
-    // all six as one lot
-    if (past(7) && t < s.wt(8)) { const a = at('7@5') - .8; [[0, 0, '£20', .5], [1, 0, '£10', .66], [1, 2, '£10', .66], [2, 2, '£5', .4], [2, 1, '£10', .32]].forEach(([l, w_, str, m], j) => pay(l, w_, str, cl((t - a - j * .2) / .35), 'w', m)); [[0, 0, 0], [1, 0, -34], [1, 2, 34], [2, 2, 34], [2, 1, -34]].forEach(([l, w_, dx], j) => { const p = from(l), q_ = to(w_); k.disc(String(j + 1), lerp(p[0], q_[0], .12) + dx, lerp(p[1], q_[1], .12), 30, 'g', { k: cl((t - a - j * .2 - .2) / .25) }); }); }
-    if (past('8@split') && !past(9)) { box([[2, 2]], 'g', on('8@split', .3)); box([[0, 0], [1, 1]], 'w', on('8@2', .3)); if (past('8@save')) k.tag('2 groups: save 1', P([0, 1.7, 0]), 'g', { k: on('8@save', .25), z: 52 }); }
-    // the pair
-    if (past(9)) { const q = cl((t - at('9@owes')) / .25); if (t < s.wt(10)) box([[2, null]], 'g', q); if (past('9@needs') && t < s.wt(10)) box([[null, 2]], 'g', on('9@needs', .25)); pay(2, 2, '£15', cl((t - at('9@group')) / .5), 'g', .5, 13); }
-    if (past('10@4')) { if (t < at('10@3')) box([[0, 0], [1, 1]], 'w', on('10@4', .25)); const a = at('10@work'); [[0, 0, '£20', .5], [1, 0, '£10', .68], [1, 1, '£10', .4]].forEach(([l, w_, str, m], j) => pay(l, w_, str, cl((t - a - j * .35) / .4), 'w', m, 11)); }
-    if (past('11@1') && !past(13)) { const c = (l, w_) => { const a = from(l), b = to(w_); return [lerp(a[0], b[0], .15), lerp(a[1], b[1], .15)]; }; [[2, 2], [0, 0], [1, 0], [1, 1]].forEach(([l, w_], j) => { const p = c(l, w_), t0 = j ? at('11@3') + (j - 1) * .15 : at('11@1'); k.disc(String(j + 1), p[0] + (j === 2 ? 34 : 0), p[1], 32, 'g', { k: cl((t - t0) / .25) }); }); }
+    if (past('4@fewest') && !past(6)) k.tag('how few?', P([0, 1.65, 0]), 'g', { k: on('4@fewest', .25), z: 54 });
+    // one payment at a time: only the newest arrow is on screen
+    if (bk.now && t < T_.l11 && !(t > T_.l8 && t < T_.l9)) {
+      const [l, v, m, t0] = bk.now, a = from(l), b = to(v), q = cl((t - t0) / .3), h = t - t0;
+      if (h < 1.6 || t > T_.l9) { k.arrow(a[0], a[1], b[0], b[1], 'g', 13, { k: q }); k.tag('£' + m, [lerp(a[0], b[0], .5), lerp(a[1], b[1], .5)], 'g', { k: cl(q * 2 - 1), z: 46 });
+        if (t < T_.l8) k.disc(String(bk.n), lerp(a[0], b[0], .5) + (b[0] < a[0] - 40 ? -105 : 105), lerp(a[1], b[1], .5), 34, 'w', { k: q }); }
+    }
+    // line 6: what a payment can finish
+    if (t > T_.l6 && t < T_.l7) {
+      const say = (str, c = 'w') => k.tag(str, [540, 1000 - 50], c, { z: 46 });
+      if (past('6@paid') && !past('6@or')) say('paid all they owe');
+      if (past('6@got') && !past('6@And')) say('got all they need');
+      if (t > T_.two) say('the last one finishes 2', 'g');
+    }
+    if (t > T_.l7 && t < T_.l8 && bk.n >= 5 && past('7@5')) k.tag('5 payments', [540, 950], 'g', { z: 52 });
+    // line 8: two groups, two last payments
+    if (t > T_.l8 && t < T_.l9) {
+      if (t > T_.last) [[2, 2], [1, 1]].forEach(([l, v]) => { const a = from(l), b = to(v); k.arrow(a[0], a[1], b[0], b[1], 'g', 13, { k: cl((t - T_.last) / .4) }); k.tag('last', [lerp(a[0], b[0], .5), lerp(a[1], b[1], .5)], 'g', { z: 46 }); });
+      if (t > T_.split + .5) k.tag(t > T_.save ? 'save 1 payment' : t > T_.last ? '2 last payments' : '2 groups', [540, 950], 'g', { z: 50 });
+    }
+    if (t > T_.l9 && t < T_.l10 && past('9@group')) k.tag(t > T_.pay9 ? '1 payment' : 'a group of 2', [540, 950], 'g', { z: 50 });
+    if (t > T_.l10 && t < T_.l11) { const str = t > T_.none ? 'no two match up' : t > T_.three ? `${Math.min(3, bk.n - 1)} of 3 payments` : t > T_.need ? 'owe £40, need £40' : t > T_.owe ? 'they owe £40' : 'the other 4'; k.tag(str, [540, 950], 'g', { z: 50 }); }
+    // the four payments, counted: none of them cross
+    if (t > T_.l11 && !past(13)) { [[2, 2], [0, 0], [1, 0], [1, 1]].forEach(([l, v], j) => { const a = from(l), b = to(v); k.arrow(a[0], a[1], b[0], b[1], 'w', 10); const t0 = j ? at('11@3') + (j - 1) * .15 : at('11@1'); if (t > t0) k.disc(String(j + 1), lerp(a[0], b[0], .45), lerp(a[1], b[1], .45), 36, 'g', { k: cl((t - t0) / .25) }); }); }
   },
 });
 

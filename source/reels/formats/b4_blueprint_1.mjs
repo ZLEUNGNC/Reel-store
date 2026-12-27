@@ -168,9 +168,9 @@ const RD = 1.75, CY = 3.15, WX = -3.35, WL = .62, WH_ = 1.25, U_ = .72;
 const phi = n => { const e = SIM[n]; return Math.atan2(e.u, 10 * e.v); };
 const dotAt = a => [RD * cos(a), CY + RD * sin(a), .12];
 F.QQ48 = lesson({
-  skin: SKIN, n: 13, ask: 4, feats: ['Quant puzzles', 'Mental maths', 'Interview questions'], mood: 'night', look: LOOK, music: 'lofi*.55', cy: [820, 910, 625], y0: 992,
+  skin: SKIN, n: 15, ask: 4, feats: ['Quant puzzles', 'Mental maths', 'Interview questions'], mood: 'night', look: LOOK, music: 'lofi*.55', cy: [820, 910, 625], y0: 992,
   facts: [['3@100', 'weight', '100 : 1', 'g'], ['3@perfectly', 'bounce', 'perfect', 'b'], ['3@nothing', 'drag', 'none', 'n']],
-  work: [['7@jump', 'each bump = one jump'], ['8@fifth', 'jump = radius ÷ 5'], ['9@6.28', 'once round = {b|6.28} radiuses'], ['9@31', '6.28 ÷ 0.2: room for {g|31}']], answer: ['11@31', '31 bumps'],
+  work: [['8@slope', 'a bump = a jump of the dot'], ['9@same', 'every jump: the same bit of edge'], ['10@fifth', 'one bit ≈ radius ÷ 5'], ['10@31', '6.28 ÷ 0.2: room for {g|31}']], answer: ['13@31', '31 bumps'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o, M = s.M;
     // the track and the wall
@@ -182,44 +182,70 @@ F.QQ48 = lesson({
     const light = G(box(WL, WL, .62, '#ffd45e!', 0, 0, 0, .022, '#0a2f68!'), ...eyes, lip, ...lid, texq(.42, .3, (g, W, H) => { g.fillStyle = '#0a2f68'; g.font = `${H * .95}px LMB`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('1', W / 2, H * .55); }, 0, WL + .002, 0, 0, { cut: true, glow: 1, res: 300 }).rx(-PI / 2)); s.add(light);
     const spark = N(6, () => { const m = rod([0, 0, 0], [0, 1, 0], .025, '#ffffff!', 5); s.add(m); return m; });
     // the circle, on a stand
-    const dial = G(C(RD + .14, RD + .14, .14, '#0d3a80!', 0, 0, 0, 64).rx(PI / 2).at(0, CY, -.22), T(RD, .03, LN, 0, CY, .02, 96), T(RD + .16, .014, '#a9d3f5!', 0, CY, -.08, 96), edge([-RD - .1, CY, -.04], [RD + .1, CY, -.04], .008, '#6fa8e8!'), edge([0, CY - RD - .1, -.04], [0, CY + RD + .1, -.04], .008, '#6fa8e8!')); s.add(dial);
-    const arcs = N(31, i => { const n = i + 1, a = phi(n), b = a - Math.sign(a) * 2 * TH, lo = PI * 0 + Math.min(a, b); const m = T(RD, .085, i % 2 ? '#ffffff!' : '#ffd45e!', 0, CY, .06, 6, {}, 2 * TH * .84).rz(lo + 2 * TH * .08); s.add(m); return m; });
+    const dial = G(C(RD + .14, RD + .14, .14, '#0d3a80!', 0, 0, 0, 64).rx(PI / 2).at(0, CY, -.22), T(RD, .03, LN, 0, CY, .02, 96), T(RD + .16, .014, '#a9d3f5!', 0, CY, -.08, 96)); s.add(dial); const axX = rod([0, 0, 0], [0, 1, 0], .016, '#9fd0ff!', 5), axY = rod([0, 0, 0], [0, 1, 0], .016, '#9fd0ff!', 5); s.add(axX, axY);
+    const arcs = N(31, i => { const n = i + 1, a = phi(n), b = a - Math.sign(a) * 2 * TH, lo = PI * 0 + Math.min(a, b); const m = T(RD, .085, ((i >> 1) % 2) ? '#ffffff!' : '#ffd45e!', 0, CY, .06, 6, {}, 2 * TH * .84).rz(lo + 2 * TH * .08); s.add(m); return m; });
     const many = N(314, i => { const a = PI + i * TAU / 314.16, m = rod([RD * .95 * cos(a), CY + RD * .95 * sin(a), .1], [RD * 1.07 * cos(a), CY + RD * 1.07 * sin(a), .1], .007, i % 10 ? '#8fe3ff!' : '#ffffff!', 4); s.add(m); return m; });
-    const dot = S(.14, '#ff6a60!', 0, 0, 0, 2), chord = rod([0, 0, 0], [0, 1, 0], .022, '#ff9a8f!', 6); s.add(dot, chord);
-    // ---- when each bump happens
-    const tb = [0]; const put = (n, t) => { tb[n] = t; };
-    put(1, w(7, 'bump') + .15); put(2, w(7, 'jump')); put(3, w(7, 'always')); put(4, w(7, 'size')); put(5, w(8, '100')); put(6, w(8, 'jump'));
-    const a9 = w(9, 'whole'), b9 = w(9, '31'); for (let n = 7; n <= 31; n++) put(n, lerp(a9, b9, (n - 6) / 25));
-    const X = s.my = { tb, p: [w(2, 'slides') - .2, w(3, 'bouncy') - .1, w(3, 'slows') + .5], plot: w(6, 'Plot'), big: w(10, 'Make') - .1, n314: w(10, '314'), back: w(11) - .15 };
+    const dot = S(.14, '#ff6a60!', 0, 0, 0, 2); s.add(dot);
+    // ---- when each bump happens (tb) and when the dot moves for it (td)
+    const tb = [0], td = [0], dur = [0]; const put = (n, t, d = t, q = .35) => { tb[n] = t; td[n] = d; dur[n] = q; };
+    put(1, w(8, 'hit'), w(8, 'jumps'), .7); put(2, w(8, 'turns'), w(8, 'straight'), .7); put(3, w(9, 'zigzags')); put(4, w(9, 'zigzags') + .5);
+    const a9 = tb[4] + .5, b9 = Math.max(a9 + 1.2, w(9, 'slope') - .1); for (let n = 5; n <= 31; n++) { const t = lerp(a9, b9, (n - 5) / 26); put(n, t, t, (b9 - a9) / 26); }
+    const X = s.my = { tb, td, dur, b9, p: [w(2, 'slides') - .2, w(3, 'bouncy') - .1, w(3, 'slows') + .5], plot: s.u[5].s + .1, ax: w(6, 'heavy'), ay: w(6, 'light'), dot: w(6, 'dot'), ring: w(7, 'So'), ringE: w(7, 'never'), big: w(12, 'Make') - .1, n314: w(12, '314'), back: w(13) - .15, away: s.u[10].s };
     // before the question: a look at the first few bumps, then back to the start
     const Sim = t => { if (t < M.q - .1) { return track([[X.p[0], 0], [X.p[1], SIM[1].T, lin], [w(3, 'slows'), SIM[2].T + .15, lin], [X.p[2] + 1.3, SIM[3].T, lin]])(t); } if (t < tb[1] - 1.2) return 0; let n = 0; while (n < 31 && tb[n + 1] <= t) n++; if (n === 0) return SIM[1].T * cl((t - tb[1] + 1.2) / 1.2); if (n < 31) return lerp(SIM[n].T, SIM[n + 1].T, cl((t - tb[n]) / (tb[n + 1] - tb[n]))); return SIM[31].T + (t - tb[31]) * .35; };
-    s.count = t => { let n = 0; while (n < 31 && tb[n + 1] <= t) n++; return n; };
-    s.sfx.push(...tb.slice(1).map((t, i) => ({ n: 'click', t, g: i < 6 ? .5 : .22 })), { n: 'thud', t: X.p[1], g: .4 }, { n: 'whoosh', t: X.plot - .2, g: .3 }, { n: 'ding', t: b9, g: .4 }, { n: 'slideup', t: X.big + .4, g: .3 }, { n: 'ding', t: X.n314, g: .4 });
+    s.count = t => { let n = 0; while (n < 31 && tb[n + 1] <= t) n++; return n; }; s.dots = t => { let n = 0; while (n < 31 && td[n + 1] <= t) n++; return n; };
+    s.sfx.push(...tb.slice(1).map((t, i) => ({ n: 'click', t, g: i < 6 ? .5 : .22 })), { n: 'thud', t: X.p[1], g: .4 }, { n: 'pop', t: X.dot, g: .5 }, { n: 'whoosh', t: X.ring, g: .3 }, { n: 'ding', t: b9, g: .4 }, { n: 'slideup', t: X.big + .4, g: .3 }, { n: 'ding', t: X.n314, g: .4 });
     const sg = G(PL('JANE STREET', 'Bumps and pi #48'), ...[-1.35, 1.35].map(x => box(.3, .3, .3, '#2a6fd8', x, -1.19, 0, .016)), box(4.4, .1, .6, '#12479a', 0, -1.3, 0));
     const near = { at: [-.1, .8, 0], az: -9, el: 12, h: 14, fov: 24 }, wide = { at: [0, 2.35, 0], az: 9, el: 7, h: 14.1, fov: 18 };
-    orbit(s, [front(s, sg, [0, 1.4, 0], 4, 6), [{ t: 1.05 }, near, 1.6], ['3', { ...near, az: 6, h: 13.6 }, 3], ['6+-.7', wide, 1.3], ['8', { ...wide, az: 3, h: 13.8 }, 1.4], ['10', { ...wide, az: -7 }, 1.5], [{ t: s.u[s.u.length - 2].s - .5 }, { at: [-2.35, .4, .2], az: 16, el: 8, h: 6.6, fov: 24 }, .9]], .2);
+    orbit(s, [front(s, sg, [0, 1.4, 0], 4, 6), [{ t: 1.05 }, near, 1.6], ['3', { ...near, az: 6, h: 13.6 }, 3], ['6+-.7', wide, 1.3], ['8', { ...wide, az: 3, h: 13.8 }, 1.4], ['12', { ...wide, az: -7 }, 1.5], [{ t: s.u[s.u.length - 2].s - .5 }, { at: [-2.35, .4, .2], az: 16, el: 8, h: 6.6, fov: 24 }, .9]], .2);
     s.labA = t => 1 - cl((t - s.u[s.u.length - 2].s + .5) / .3);
-    return t => { const end = s.u[s.u.length - 2].s - .5, T_ = Sim(t), [q1, q2] = at48(T_); let xl = WX + q1 * U_, xh = WX + q2 * U_ + WL; if (t >= end) { xl = -2.35; xh = 2.6; } light.position.set(xl + WL / 2, 0, .2); heavy.position.set(Math.min(xh + WH_ / 2, 3.1), 0, 0);
+    return t => { const end = s.u[s.u.length - 2].s - .5, T_ = Sim(t), [q1, q2] = at48(T_); let xl = WX + q1 * U_, xh = WX + q2 * U_ + WL; if (t >= end) { xl = -2.35; xh = 2.6; } if (t >= X.away && t < end) { const d = 2.3 * cl((t - X.away) / (s.u[10].e - X.away)); xh = -.45 + d; xl = -2.5 + d * .478; } light.position.set(xl + WL / 2, 0, .2); heavy.position.set(Math.min(xh + WH_ / 2, 3.1), 0, 0);
       const big = t >= X.big && t < X.back; f100.visible = !big; f10k.visible = big; heavy.scale.setScalar(big ? 1 + .12 * eio((t - X.big) / .5) : 1);
       const talking = t >= end, m = mouth(s, 'k', t); eyes.forEach((e, i) => e.scale.setScalar(talking ? 1.05 : 1)); lid.forEach((l, i) => { l.visible = talking; l.rotation.z = (i ? -1 : 1) * .2; }); lip.scale.set(1, talking ? .25 + m * 1.1 : .25, .5); light.rotation.z = talking ? .06 * sin(t * 5) : 0; light.scale.setScalar(talking ? 1.5 : 1);
-      const show = t >= X.plot - .7; dial.visible = show; const n = s.count(t);
-      arcs.forEach((a, i) => { a.visible = show && !big && i < n; a.position.z = .06 + (i === n - 1 && t < tb[31] ? .03 : 0); });
+      const ga = eio((t - X.ax) / .7), gb = eio((t - X.ay) / .7), R_ = RD + .3; axX.visible = t >= X.ax; axY.visible = t >= X.ay; setRod(axX, [-R_ * ga, CY, -.04], [R_ * ga + .001, CY, -.04]); setRod(axY, [0, CY - R_ * gb, -.04], [0, CY + R_ * gb + .001, -.04]);
+      dial.visible = t >= X.ringE; const n = s.count(t), nd = s.dots(t);
+      // which pieces of edge are lit
+      const c9 = s.wt(9, 'same'), l10 = s.u[9].s, f5 = s.wt(10, 'fifth'), room = s.wt(10, 'room'), all = s.wt(10, '31');
+      const K = Math.round(31 * cl((t - room) / (all - room))), order = X.order ||= N(31, i => i).sort((i, j) => (phi(i + 1) - Math.sign(phi(i + 1)) * TH + TAU) % TAU - (phi(j + 1) - Math.sign(phi(j + 1)) * TH + TAU) % TAU), rank = i => order.indexOf(i);
+      arcs.forEach((a, i) => { let on = false; if (!big) { if (t >= room) on = rank(i) < K; else if (t >= f5) on = i === 7; else if (t >= c9 && t < l10) on = i % 2 === 1 && i < 12 && t >= c9 + (i >> 1) * .22; } a.visible = on; });
       const nb = lerp(0, 314, cl((t - X.big - .4) / (X.n314 - X.big - .4))); many.forEach((m_, i) => m_.visible = big && i < nb);
-      dot.visible = t >= X.plot && !big; let p = dotAt(phi(n)), prev = dotAt(phi(Math.max(0, n - 1))), q = n ? cl((t - tb[n]) / Math.min(.3, n > 6 ? (b9 - a9) / 25 : .3)) : 1; dot.position.set(...prev.map((v, j) => lerp(v, p[j], q))); dot.scale.setScalar(pop((t - X.plot) / .3));
-      chord.visible = n > 0 && !big && show; if (chord.visible) setRod(chord, prev, dot.position.toArray());
-      spark.forEach((m_, i) => { const tt = t >= M.q ? n && tb[n] : null, age = tt ? t - tt : 9; m_.visible = age < .16; if (m_.visible) { const e = SIM[n], x = e.wall ? WX + .02 : WX + e.q1 * U_ + WL, y = e.wall ? .32 : .5, a = i * TAU / 6 + .3, r0 = .15 + age * 2; setRod(m_, [x + r0 * cos(a), y + r0 * sin(a), .7], [x + (r0 + .18) * cos(a), y + (r0 + .18) * sin(a), .7]); } }); };
+      dot.visible = t >= X.dot && !big; let p = dotAt(phi(nd)), prev = dotAt(phi(Math.max(0, nd - 1))), q = nd ? eio((t - td[nd]) / Math.max(.01, dur[nd])) : 1; const pos = prev.map((v, j) => lerp(v, p[j], q));
+      // it can slide round, but never leave
+      if (nd === 0 && t > X.ringE) { const a = PI - 1.1 * sin(PI * cl((t - X.ringE) / 1.5)); pos.splice(0, 3, ...dotAt(a)); } dot.position.set(...pos); dot.scale.setScalar(pop((t - X.dot) / .3)); X.pos = pos;
+      spark.forEach((m_, i) => { const tt = t >= M.q ? n && tb[n] : null, age = tt ? t - tt : 9; m_.visible = age < .16 && t < X.away; if (m_.visible) { const e = SIM[n], x = e.wall ? WX + .02 : WX + e.q1 * U_ + WL, y = e.wall ? .32 : .5, a = i * TAU / 6 + .3, r0 = .15 + age * 2; setRod(m_, [x + r0 * cos(a), y + r0 * sin(a), .7], [x + (r0 + .18) * cos(a), y + (r0 + .18) * sin(a), .7]); } }); };
   },
   draw(k) {
     const { g, t, s, P } = k, X = s.my, M = s.M; if (t < s.u[1].s) return; const tb = X.tb, n = s.count(t), big = t >= X.big && t < X.back;
     if (t < X.plot) { if (t >= s.wt(3, '100') && t < M.q) k.tag('100 times heavier', [1.4, 2.1, 0], 'g', { k: cl((t - s.wt(3, '100')) / .3), z: 54 }); if (t < s.wt(2, 'wall') + 1.2 && t >= s.wt(2, 'wall')) k.tag('wall', [WX - .1, 2.25, 0], 'w', { z: 50, k: cl((t - s.wt(2, 'wall')) / .3), dx: 30 }); if (t >= M.q && t < X.plot - .7) k.tag('how many bumps?', [0, 2.5, 0], 'w', { z: 58, k: cl((t - M.q) / .3) }); return; }
-    const e = cl((t - X.plot) / .3);
-    if (!big) { k.tag('heavy speed', [-RD, CY - .1, .1], 'b', { z: 40, k: e, dx: -35, dy: 62, a: t < s.wt(8) ? 1 : 0 }); k.tag('light speed', [0, CY + RD, .1], 'b', { z: 40, k: e, dy: 50, a: t < s.wt(8) ? 1 : 0 }); }
-    // the one jump, measured
-    if (t >= s.wt(8, 'fifth') && t < tb[7]) { const a = phi(1), p0 = dotAt(PI), p1 = dotAt(a), q = cl((t - s.wt(8, 'fifth')) / .3); k.line(p0, p1, 'g', 9, { k: q }); k.tag('radius ÷ 5', p1, 'g', { k: q, z: 48, dx: -20, dy: 70 }); }
-    if (t >= s.wt(8, 'fifth') && t < s.wt(9, '31')) { const q = cl((t - s.wt(8, 'radius')) / .3); k.line([0, CY, .1], dotAt(-.75), 'w', 6, { k: q }); k.tag('radius', [RD * .5 * cos(-.75), CY + RD * .5 * sin(-.75), .1], 'w', { k: q, z: 46, dx: 30, dy: -20 }); }
-    // the counter
-    if (t >= tb[1] - .2) { const num = big ? Math.round(lerp(0, 314, cl((t - X.big - .4) / (X.n314 - X.big - .4)))) : n, p = P([0, CY, .2]), land = big ? X.n314 : tb[31], z = 150 * (1 + .3 * Math.max(0, 1 - abs(t - land - .15) * 4)); const mid = t >= s.wt(8, 'fifth') && t < s.wt(9, '31'); txt(k, String(num), p[0] - (mid ? 90 : 0), p[1] - (mid ? 70 : 10), mid ? 90 : z, 'g'); txt(k, 'bumps', p[0] - (mid ? 90 : 0), p[1] + (mid ? -10 : 85), 46, 'w'); }
-    if (t >= s.wt(10, 'digits') - .3 && t < X.big) { txt(k, 'π = 3.14…', ...[P([0, CY, .2])].map(p => [p[0], p[1] + 160]).flat(), 56, 'w', cl((t - s.wt(10, 'digits') + .3) / .3)); }
+    const fade = (a, d = .3) => cl((t - a) / d), l8 = s.u[7].s, l9 = s.u[8].s, l10 = s.u[9].s, f5 = s.wt(10, 'fifth'), whole = s.wt(10, 'whole'), room = s.wt(10, 'room'), all = s.wt(10, '31'), nd = s.dots(t);
+    // the two speeds, and the dot they make
+    if (t < l8) { if (t >= X.ax) k.tag('heavy speed →', [RD + .35, CY, .1], 'b', { z: 44, k: fade(X.ax), al: 'right', dx: 60, dy: 52 }); if (t >= X.ay) k.tag('light speed ↑', [0, CY + RD - .2, .1], 'g', { z: 44, k: fade(X.ay), al: 'left', dx: 20 }); }
+    if (t >= X.ax && t < l8) { const q = eio((t - X.ax - .2) / .8); k.line([0, CY, .1], [-RD * q, CY, .1], 'b', 14); }
+    if (t >= X.ay && t < X.ringE) k.disc('0', ...P([0, CY, .15]), 28, 'g', { k: fade(X.ay + .2) });
+    if (t >= X.dot && t < X.ring) { k.tag('start', dotAt(PI), 'w', { z: 48, k: fade(X.dot + .2), dx: -20, dy: -66 }); }
+    if (t >= X.ax && t < l8) { const h = P([WX + 2.5 * U_ + WL, .62, .65]); k.arrow(h[0] - 6, h[1], h[0] - 120, h[1], 'b', 16, { k: fade(X.ax), h: 40 }); if (t >= X.ay) k.tag('still', [-2.3, 1.05, .3], 'g', { z: 46, k: fade(X.ay) }); }
+    // the circle draws itself round
+    if (t >= X.ring && t < X.ringE + .1) k.path(N(97, i => dotAt(PI + i * TAU / 96)), 'w', 10, { k: fade(X.ring, X.ringE - X.ring) });
+    // every jump so far
+    if (!big && t < l10 + .3 && nd >= 0 && t >= s.wt(8, 'jumps')) {
+      const slope = s.wt(9, 'slope'), same = s.wt(9, 'same'), out = 1 - fade(l10);
+      for (let n = 1; n <= nd + 1 && n <= 31; n++) { if (t < X.td[n]) break; const a = dotAt(phi(n - 1)), c = n === nd && X.pos ? X.pos : dotAt(phi(n)), sl = n % 2 === 1; k.line(a, c, sl ? 'g' : 'b', nd > 4 ? 6 : 10, { a: out * (t >= same ? .28 : t >= slope && !sl ? .2 : 1) }); }
+      if (nd === 1) k.tag('slope', dotAt(PI), 'g', { z: 48, k: fade(X.td[1] + .3), dx: -5, dy: 80 });
+      if (nd === 2) k.tag('straight across', dotAt(PI), 'b', { z: 46, k: fade(X.td[2] + .2), dx: 40, dy: -135 });
+      if (t >= slope && t < same) k.tag('same slope', [0, CY, .2], 'g', { z: 58, k: fade(slope) });
+      if (t >= same) k.tag('equal pieces', [0, CY, .2], 'w', { z: 56, k: fade(same), a: out });
+    }
+    // one piece is a fifth of the radius
+    if (t >= f5 && t < room) { const a = phi(8), m = a - Math.sign(a) * TH, pt = f => [RD * f * cos(m), CY + RD * f * sin(m), .14], q = fade(f5);
+      for (let i = 0; i < 5; i++) k.line(pt(i / 5 + .012), pt((i + 1) / 5 - .012), i === 4 ? 'g' : 'w', i === 4 ? 18 : 8, { k: q });
+      if (t < whole) { k.tag('1 piece', dotAt(m), 'g', { z: 46, k: q, dx: -90, dy: m > 0 ? -55 : 55 }); k.tag('≈ radius ÷ 5', pt(.8), 'g', { z: 52, k: fade(f5 + .3), dx: 190, dy: m > 0 ? 45 : -45 }); } }
+    if (t >= whole && t < room) { k.path(N(97, i => { const a = PI / 2 - i * TAU / 96; return [(RD + .2) * cos(a), CY + (RD + .2) * sin(a), .14]; }), 'n', 10, { k: fade(whole, 1.2) }); const q = s.wt(10, '6.28'); k.tag(t < q ? '2π × radius' : '6.28 radiuses', [0, CY - .5, .2], 'n', { z: 56, k: fade(whole + .3) }); }
+    if (t >= room && t < X.away) { const p = P([0, CY, .2]); txt(k, String(Math.round(31 * cl((t - room) / (all - room)))), p[0], p[1] - 20, 140, 'g'); txt(k, 'pieces', p[0], p[1] + 80, 50, 'w'); }
+    // the heavy one gets away
+    if (t >= X.away && t < s.u[11].s) { const d = 2.3 * cl((t - X.away) / (s.u[10].e - X.away)), x0 = -2.5 + d * .478 + WL + .06, x1 = -.45 + d - .06, p = P([x0, .42, .5]), r = P([x1, .42, .5]); if (r[0] - p[0] > 30) { k.arrow((p[0] + r[0]) / 2, p[1], r[0], r[1], 'g', 10, { h: 26 }); k.arrow((p[0] + r[0]) / 2, p[1], p[0], p[1], 'g', 10, { h: 26 }); } k.tag('getting away', [(x0 + x1) / 2, 1.02, .5], 'g', { z: 46, k: fade(X.away + .5) }); }
+    // the counter: beside the circle while it's busy, in the middle afterwards
+    if (t >= tb[1] - .2 && (t < l10 || t >= X.away)) { const mid = t >= s.u[11].s, num = big ? Math.round(lerp(0, 314, cl((t - X.big - .4) / (X.n314 - X.big - .4)))) : n, p = P(mid ? [0, CY, .2] : [-2.85, CY + .25, .2]), land = big ? X.n314 : tb[31], z = (mid ? 150 : 104) * (1 + .3 * Math.max(0, 1 - abs(t - land - .15) * 4)); txt(k, String(num), p[0], p[1] - 10, z, 'g'); txt(k, num === 1 ? 'bump' : 'bumps', p[0], p[1] + (mid ? 85 : 62), 44, 'w'); }
+    if (t >= s.wt(12, 'digits') - .3 && t < X.big) { const p = P([0, CY, .2]); txt(k, 'π = 3.14…', p[0], p[1] + 160, 56, 'w', cl((t - s.wt(12, 'digits') + .3) / .3)); }
     if (big && t >= X.n314) txt(k, 'π = 3.14…', P([0, CY, .2])[0], P([0, CY, .2])[1] + 160, 56, 'w', cl((t - X.n314) / .3));
   } });
 

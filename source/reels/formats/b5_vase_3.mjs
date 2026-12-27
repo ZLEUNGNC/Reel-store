@@ -100,19 +100,19 @@ const lionFig = () => { const legs = [[-1, 1], [1, 1], [-1, -1], [1, -1]].map(([
   const jaw = G(S(.085, BK, 0, -.02, 0, 1).sc(1.1, .5, .8)).at(0, -.12, .23); headG.add(jaw);
   const o = G(...legs, S(.24, BK, 0, .42, 0, 2).sc(.95, .9, 1.75), tail, headG); o.legs = legs; o.tail = tail; o.jaw = jaw; o.hd = headG; return o; };
 F.QQ457 = lesson({
-  skin, n: 13, ask: 3, feats: ['Brainteasers', 'Logic games', 'Quant puzzles'], mood: 'day', look: LOOK, post: vase(clay), music: 'epic*.4', cy: [800, 930, 590], y0: 920, rowH: 56, chipZ: 38,
+  skin, n: 14, ask: 3, feats: ['Brainteasers', 'Logic games', 'Quant puzzles'], mood: 'day', look: LOOK, post: vase(clay), music: 'epic*.4', cy: [800, 930, 590], y0: 920, rowH: 56, chipZ: 38,
   facts: [['2@lion', 'the arena', 'you and a lion', 'r'], ['2@same', 'speed', 'exactly the same', 'r'], ['2@tired', '', 'neither gets tired', 's']],
-  work: [['5@edge', 'round the edge: {r|caught}'], ['6@right', 'run at a {r|right angle} to it'], ['7@further', 'its way is longer: {r|safe}'], ['8@shorter', 'each run shorter than the last']], answer: ['11@no', 'no, you can always get away'],
-  cast: { y: ['s2 h:curly/black t:robe/white l:white f:brown beard:black nomark', 6, 0, 0, { to: 'cam', arm: 'rest', nolook: 1 }] }, acts: { 12: 'y:worry+point', 13: 'y:nerv+shrug' },
+  work: [['5@edge', 'round the edge: {r|caught}'], ['6@right', 'run at a {r|right angle} to it'], ['7@gap', 'its way: yours {r|+ the gap}'], ['9@shorter', 'runs: 1, 1/2, 1/3, 1/4 …']], answer: ['12@no', 'no, you can always get away'],
+  cast: { y: ['s2 h:curly/black t:robe/white l:white f:brown beard:black nomark', 6, 0, 0, { to: 'cam', arm: 'rest', nolook: 1 }] }, acts: { 13: 'y:worry+point', 14: 'y:nerv+shrug' },
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o; s.add(B(40, .2, 40, '#8d857b', 0, -.45, 0), C(RA, RA, .24, '#d8d2c6', 0, -.24, 0, 90), T(1.3, .012, '#a39a8f', 0, .004, 0, 80).rx(PI / 2));
     // the wall, then two rows of seats with heads watching
     s.add(T(RA + .1, .13, BK, 0, .08, 0, 120).rx(PI / 2), T(RA + .1, .03, CM, 0, .22, 0, 120).rx(PI / 2), ...N(44, i => B(.09, .1, .09, CM, (RA + .1) * sin(i * TAU / 44), .18, (RA + .1) * cos(i * TAU / 44)).ry(i * TAU / 44)));
     s.add(C(RA + .75, RA + .75, .3, '#a39a8f', 0, -.5, 0, 80), T(RA + .75, .06, BK, 0, -.2, 0, 100).rx(PI / 2), ...N(46, i => { const a = i * TAU / 46, r = RA + .47; return G(C(.07, .14, .2, i % 3 ? BK : CM, 0, -.2, 0, 10), S(.095, i % 3 ? CM : BK, 0, .08, 0, 1)).at(r * sin(a), 0, r * cos(a)); }));
     const man = manFig(), lion = lionFig(); s.add(man, lion); man.scale.setScalar(.92); lion.scale.setScalar(.92);
-    const J = s.J = { lion: w(2, 'lion'), same: w(2, 'same'), tired: w(2, 'tired'), q: w(3), ppl: w(5, 'years'), run: w(5, 'run'), cut: w(5, 'cuts'), dont: w(6, 'edge'), look: w(6, 'Look'), side: w(6, 'sideways'), right: w(6, 'right'), comes: w(7, 'Whichever'), far: w(7, 'further'), go: w(7, 'So'), stop: w(8, 'stop'), look2: w(8, 'Look'), same2: w(8, 'same'), short: w(8, 'shorter', -.3), ever: w(9, 'forever'), wall: w(9, 'wall'), c1: w(10, 'closer'), never: w(10, 'never'), end: s.wt(12) };
+    const J = s.J = { lion: w(2, 'lion'), same: w(2, 'same'), tired: w(2, 'tired'), q: w(3), ppl: w(5, 'years'), run: w(5, 'run'), cut: w(5, 'cuts'), dont: w(6, 'edge'), look: w(6, 'Look'), side: w(6, 'sideways'), right: w(6, 'right'), pick: w(6, 'Pick'), mid: w(6, 'middle'), say4: w(7, '4'), its: w(7, 'lion'), those: w(7, '4#2'), gap: w(7, 'gap'), far: w(7, 'gap'), go: w(7, 'So'), stop: w(8, 'stop'), look2: w(8, 'Look'), same2: w(8, 'same'), nearer: w(9, 'closer'), short: w(9, 'shorter'), half: w(9, 'Half'), third: w(9, 'third'), quarter: w(9, 'quarter'), sum: w(10, 'half'), sum3: w(10, 'third'), sum4: w(10, 'quarter'), grow: w(10, 'never'), bit: w(10, 'bit'), shr: w(10, 'shrinks'), nog: w(10, 'never#2'), c1: w(11, 'closer'), never: w(11, 'never'), end: s.wt(13) };
     // p = how many runs have been made
-    const KP = [[0, 0], [J.go, 1, Math.max(.6, w(7, 'run', .2) - J.go)], [J.same2, 2, .7], [J.short, 3, .7], [J.short + .8, 4, .7], [J.ever - .9, 30, J.c1 - J.ever + .9, 1], [J.c1, 60, J.end - J.c1, 1]];
+    const KP = [[0, 0], [J.go, 1, Math.max(.6, w(7, 'run', .2) - J.go)], [J.same2, 2, .7], [J.third - .2, 3, .6], [J.quarter - .2, 4, .6], [J.grow, 40, J.c1 - J.grow, 1], [J.c1, 60, J.end - J.c1, 1]];
     const prog = s.prog = t => { let v = 0; for (const [a, b, d, lin] of KP.slice(1)) { if (t < a) break; const u = cl((t - a) / d); v = lerp(v, b, lin ? u : eio(u)); } return v; };
     const circle = (a, r) => [r * cos(a), -r * sin(a)], front = (a, r) => [r * cos(a), r * sin(a)];
     const edge = s.edge = t => (PI / 2) * cl((t - J.run) / (J.cut + .25 - J.run));
@@ -123,14 +123,14 @@ F.QQ457 = lesson({
       const k1 = eio((t - J.q) / .9); m = go(m, CH.m[0], k1); l = go(l, [-1.3, .2], k1);
       const k2 = eio((t - J.ppl) / Math.max(.6, J.run - J.ppl - .1)); m = go(m, front(0, 2.25), k2); l = go(l, [0, 0], k2);
       if (t >= J.run) { const th = edge(t); m = front(th, 2.25); l = front(th, 2.25 * sin(th) - 1.25 * eio((th - .9) / .6)); }
-      const k3 = eio((t - s.wt(6) + .1) / .8); if (k3 > 0) { const p = prog(t), cm = CH.man(p), cp = CH.lion(p), dx = cp[0] - cm[0], dz = cp[1] - cm[1], d = Math.hypot(dx, dz) || 1, fl = lerp(lerp(1.5, 1.8, cl(p - 1)), 1.4, cl((t - J.c1) / (J.end - J.c1))), v = Math.max(d, fl), far_ = cl((p - 1.5) / 1.5), ex = lerp(dx / d, -1, far_), ez = lerp(dz / d, .25, far_), e = Math.hypot(ex, ez) || 1; m = go(m, cm, k3); l = go(l, [cm[0] + ex / e * v, cm[1] + ez / e * v], k3); }
+      const k3 = eio((t - s.wt(6) + .1) / .8); if (k3 > 0) { const p = prog(t), cm = CH.man(p), cp = CH.lion(p), dx = cp[0] - cm[0], dz = cp[1] - cm[1], d = Math.hypot(dx, dz) || 1, fl = lerp(lerp(1.5, 1.8, cl(p - 1)), 1.4, cl((t - J.c1) / (J.end - J.c1))), v = Math.max(d, fl), far_ = cl((p - 1.5) / 1.5), ex = lerp(dx / d, -1, far_), ez = lerp(dz / d, .25, far_), e = Math.hypot(ex, ez) || 1; let lt = [cm[0] + ex / e * v, cm[1] + ez / e * v]; const hold = 1 - eio((t - J.same2) / .6); if (hold > 0) { const a0 = CH.lion(0), b0 = CH.man(1), h = Math.hypot(b0[0] - a0[0], b0[1] - a0[1]), f = CH.L(1) * cl(p) / h; lt = go(lt, [lerp(a0[0], b0[0], f), lerp(a0[1], b0[1], f)], hold); } m = go(m, cm, k3); l = go(l, lt, k3); }
       return [m, l]; };
-    s.sfx.push({ n: 'pop', t: J.lion, g: .4 }, { n: 'wrong', t: J.cut + .25, g: .4 }, { n: 'swish', t: J.go, g: .5 }, ...[J.same2, J.short, J.short + .8].map(t => ({ n: 'swish', t, g: .4 })), ...N(10, i => ({ n: 'tick', t: J.ever - .9 + i * .3, g: .3 })));
+    s.sfx.push({ n: 'pop', t: J.lion, g: .4 }, { n: 'wrong', t: J.cut + .25, g: .4 }, { n: 'swish', t: J.go, g: .5 }, ...[J.same2, J.third - .2, J.quarter - .2].map(t => ({ n: 'swish', t, g: .4 })), ...N(10, i => ({ n: 'tick', t: J.grow + i * .25, g: .3 })));
     const li2 = lionFig(); li2.jaw.scale.setScalar(1); li2.hd.add(poly([[-.22, 0], [.22, 0], [0, -.34]], .03, CM, 0, -.17, .2), ...[-1, 1].map(q => S(.02, BK, q * .06, -.25, .235, 1))); s.add(li2);
     const him = guest(s, 'y', { x: 340, y: 560, h: 205 });
     const k0 = sign_(s, 'MAVEN SECURITIES', 'Lion in the arena #457', 4.0, 2.2, .075), cam = (x, z, h, el = 58) => ({ at: [x, 0, z], el, h });
     const [mc, lc] = where(J.never - .2);
-    orbit(s, [[{ t: 0 }, { at: [0, 4.0, 2.2], h: 6.04 }, 0], [{ t: .95 }, cam(0, 0, 12.2), 1.8], [4, cam(0, 0, 13), 1], ['5+-.3', cam(.2, .2, 12), 1.1], ['6+-.3', cam(.1, -.3, 9.9), 1], [8, cam(0, -.6, 11), 1], [9, cam(0, 0, 13, 68), 1.1], [10, cam((mc[0] + lc[0]) / 2, (mc[1] + lc[1]) / 2, 7.4, 60), 1.6], [11, cam(0, 0, 12.6, 62), 1]], .1);
+    orbit(s, [[{ t: 0 }, { at: [0, 4.0, 2.2], h: 6.04 }, 0], [{ t: .95 }, cam(0, 0, 12.2), 1.8], [4, cam(0, 0, 13), 1], ['5+-.3', cam(.2, .2, 12), 1.1], ['6+-.3', cam(-.1, -.4, 7.6), 1], [8, cam(0, -.6, 9), 1], [9, cam(0, 0, 11.6, 68), 1], ['9@shorter', cam(.35, -.55, 6.2, 66), 1.1], [11, cam((mc[0] + lc[0]) / 2, (mc[1] + lc[1]) / 2, 7.4, 60), 1.4], [12, cam(0, 0, 12.6, 62), 1]], .1);
     return t => { const k = him(t); const [m, l] = where(t), [m0, l0] = where(t - .08), [m1, l1] = where(t + .08);
       const face = (o, p, a, b, look, ph) => { const vx = b[0] - a[0], vz = b[1] - a[1], v = Math.hypot(vx, vz), sp = cl(v / .12); o.position.set(p[0], 0, p[1]); o.rotation.y = v > .015 ? Math.atan2(vx, vz) : Math.atan2(look[0] - p[0], look[1] - p[1]); o.legs.forEach((g_, i) => g_.rotation.x = sp * .7 * sin(t * 13 + (i % 3 ? PI : 0) + ph)); return sp; };
       face(man, m, m0, m1, l, 0); face(lion, l, l0, l1, m, 1); const q = pop(t, .9); man.scale.setScalar(1.3 * q); lion.scale.setScalar(1.15 * pop(t, J.lion - .5)); man.visible = lion.visible = k < .5; lion.tail.rotation.y = .5 * sin(t * 3);
@@ -145,22 +145,37 @@ F.QQ457 = lesson({
     if (t > J.run && !past(6)) { const th = s.edge(t), c = q => [q * cos(q), 0]; const arc = N(30, i => { const a = th * i / 29; return [2.25 * cos(a), .03, 2.25 * sin(a)]; }); k.path(arc, BK, 9, { dash: [18, 16], casing: null }); k.path(N(30, i => { const a = th * i / 29, r = 2.25 * sin(a); return [r * cos(a), .03, r * sin(a)]; }), 'r', 10); k.line([0, .03, 0], flat_(m), CM, 6);
       if (t > J.cut + .25) { const q = P(at3(m, .6)); ring(k, q[0], q[1], 120, 100, cl((t - J.cut - .25) / .3), 11); k.tag('cut off!', q, 'r', { dy: -170, k: cl((t - J.cut - .25) / .3), z: 60 }); } }
     if (t > J.dont && t < J.look) { const q = P([2.6, .2, 0]); k.cross(q[0] - 40, q[1], 55, 'r', cl((t - J.dont) / .3), 15); }
-    // the right angle
-    const L1 = CH.L(1), end = CH.man(1), m0 = CH.m[0], l0 = CH.lion(0);
-    if (t > J.look && !past(8)) { k.line(flat_(m0, .4), flat_(l0, .4), BK, 7, { k: on('6@Look', .4), dash: [16, 14], casing: CR });
-      if (t > J.side) { const a = P(flat_(m0, .06)), b = P(flat_(end, .06)); k.arrow(a[0], a[1], b[0], b[1], 'r', 13, { k: on('6@sideways', .4), h: 36 }); }
-      if (t > J.right) { const v = CH.u[0], d = [l0[0] - m0[0], l0[1] - m0[1]], n = Math.hypot(...d), e = .3, a = [m0[0] + d[0] / n * e, m0[1] + d[1] / n * e], b = [a[0] + v[0] * e, a[1] + v[1] * e], c = [m0[0] + v[0] * e, m0[1] + v[1] * e]; k.path([a, b, c].map(q => flat_(q, .06)), 'r', 8, { k: on('6@right', .3) }); }
-      if (t > J.comes && t < J.far) for (const f of [.45, 1.45]) { const e = [lerp(l0[0], end[0], f > 1 ? .8 : .9) + (f - 1) * .9, lerp(l0[1], end[1], .8) + (f - 1) * .2]; k.path(N(12, i => { const q = i / 11; return [lerp(l0[0], e[0], q), .06, lerp(l0[1], e[1], q) + (f - 1) * .7 * sin(PI * q)]; }), BK, 6, { k: on('7@Whichever', .7), dash: [8, 14], casing: null }); }
-      if (t > J.far - .2) { k.line(flat_(l0, .06), flat_(end, .06), BK, 11, { k: cl((t - J.far + .2) / .4), casing: CR }); const a = P(flat_(end, .06)); ring(k, a[0], a[1], 36, 28, cl((t - J.far) / .3), 8);
-        const yo = P(flat_([(m0[0] + end[0]) / 2, (m0[1] + end[1]) / 2])), it = P(flat_([(l0[0] + end[0]) / 2, (l0[1] + end[1]) / 2])); if (t < J.go + .6) { k.tag('your run', yo, 'r', { dx: 130, k: cl((t - J.far + .1) / .3), z: 50 }); k.tag('its way: longer', it, 'w', { dx: -70, dy: 70, k: cl((t - J.far) / .3), z: 50 }); } else k.tag('not there!', P(at3(l, .1)), 'r', { dy: 90, k: cl((t - J.go - .6) / .3), z: 52 }); } }
-    // the runs so far, numbered
-    if (past(8) && p > 0) { const n = Math.min(60, Math.ceil(p)); for (let i = 0; i < n; i++) k.line(flat_(CH.m[i]), flat_(i + 1 <= p ? CH.m[i + 1] : m), i < 4 ? 'r' : RED, i < 4 ? 10 : 5, { casing: i < 4 ? CR : null });
-      if (!past(10)) for (let i = 0; i < Math.min(4, Math.floor(p + .05)); i++) { const q = P(flat_([(CH.m[i][0] + CH.m[i + 1][0]) / 2, (CH.m[i][1] + CH.m[i + 1][1]) / 2])); k.disc(String(i + 1), q[0], q[1], 27, CR, { tc: BK }); }
-      if (!past(9)) { if (t > J.look2 && t < J.short + 1.5) k.line(flat_(m, .4), flat_(l, .4), BK, 6, { dash: [16, 14], casing: CR });
-        if (t > J.short) { const q = cl((t - J.short) / .3); [1, 2, 3, 4].forEach((n_, i) => { const y = 690 + i * 56, x = 70, wd = 330 / n_; if (p < i + .9) return; k.seg(x - 5, y, x + 470, y, CR, 50, { a: q, casing: null }); word(g, `run ${n_}`, [x + 55, y], 40, BK, q); k.seg(x + 130, y, x + 130 + wd, y, 'r', 22, { a: q }); }); } } }
-    if (past(9) && !past(10)) { const far = CH.far + .04; if (t > J.wall - 1) { k.path(N(61, i => [far * cos(i * TAU / 60), .03, far * sin(i * TAU / 60)]), BK, 7, { k: cl((t - J.wall + 1) / .8), dash: [18, 14], casing: CR }); const a = P([0, .03, far]), b = P([0, .03, RA]); k.arrow(a[0], a[1], b[0], b[1], 'r', 10, { k: on('9@wall', .3), h: 28 }); k.arrow(b[0], b[1], a[0], a[1], 'r', 10, { k: on('9@wall', .3), h: 28 }); k.tag('never gets to the wall', [540, Math.min(870, b[1] + 60)], 'r', { k: on('9@wall', .3), z: 52 }); }
-      k.tag(`runs: ${Math.max(1, Math.round(p))}`, [540, 365], 'w', { k: on(9, .3), z: 56 }); }
-    if (past(10) && !past(11)) { k.line(flat_(m, .45), flat_(l, .45), 'r', 12); k.tag('closer...', [540, 370], 'r', { k: on('10@closer', .3), z: 62 }); if (past('10@never')) k.tag('never there', P(at3(m, 0)), 'w', { dy: 170, k: on('10@never', .3), z: 60 }); }
+    // the right angle: a triangle. Your run is one side, the lion's way is the long side
+    const L1 = CH.L(1), end = CH.man(1), m0 = CH.m[0], l0 = CH.lion(0), hyp = Math.hypot(end[0] - l0[0], end[1] - l0[1]), part = [lerp(l0[0], end[0], L1 / hyp), lerp(l0[1], end[1], L1 / hyp)], q_ = a => cl((t - a) / .3);
+    const mid = (a, b) => P(flat_([(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], .06));
+    if (t > J.look && !past(8)) {
+      if (t > J.say4) { const Q_ = [m0, l0, end].map(q => P(flat_(q, .03))); k.pts(Q_, BK, 0, { close: 1, fill: 'rgba(255,248,232,.75)', casing: null }); }
+      k.line(flat_(m0, .06), flat_(l0, .06), BK, t > J.gap ? 14 : 7, { k: on('6@Look', .4), dash: [16, 14], casing: CR });
+      if (t > J.pick) { const c = P([0, .05, 0]); disc2(g, c[0], c[1], 16 * back(q_(J.pick)), BK, CR, 6); if (t < J.say4) { const v = CH.u[0], a = P(flat_(m0, .06)), o = P(flat_([m0[0] - v[0] * L1 * .8, m0[1] - v[1] * L1 * .8], .06)); k.arrow(a[0], a[1], o[0], o[1], BK, 7, { k: q_(J.pick), h: 28, dash: [14, 12] }); k.cross(o[0], o[1], 30, 'r', q_(J.pick + .4), 11); k.tag('the middle', c, 'w', { dy: 62, k: q_(J.mid - .2), z: 46 }); } }
+      if (t > J.side) { const a = P(flat_(m0, .06)), b = P(flat_(end, .06)); k.arrow(a[0], a[1], b[0], b[1], 'r', 15, { k: on('6@sideways', .4), h: 40 }); }
+      if (t > J.right) { const v = CH.u[0], d = [l0[0] - m0[0], l0[1] - m0[1]], n = Math.hypot(...d), e = .22, a = [m0[0] + d[0] / n * e, m0[1] + d[1] / n * e], b = [a[0] + v[0] * e, a[1] + v[1] * e], c = [m0[0] + v[0] * e, m0[1] + v[1] * e]; k.path([a, b, c].map(q => flat_(q, .06)), 'r', 8, { k: on('6@right', .3) }); }
+      if (t > J.say4) k.tag('4 m', mid(m0, end), 'r', { dx: 105, k: q_(J.say4), z: 62 });
+      if (t > J.its) { k.line(flat_(l0, .06), flat_(end, .06), BK, 14, { k: q_(J.its), casing: CR }); }
+      if (t > J.those) { k.line(flat_(l0, .06), flat_(part, .06), 'r', 15, { k: cl((t - J.those) / .6), casing: CR }); k.tag('its 4 m', mid(l0, part), 'r', { dx: -125, dy: -10, k: q_(J.those + .2), z: 52 }); }
+      if (t > J.gap) { k.tag('the gap', mid(m0, l0), 'w', { dy: 66, k: q_(J.gap), z: 52 }); const a = P(flat_(part, .06)), b = P(flat_(end, .06)); ring(k, b[0], b[1], 34, 28, q_(J.gap), 8); ring(k, a[0], a[1], 16, 14, q_(J.gap), 8, 'w'); k.tag('still short', mid(part, end), 'w', { dx: -150, dy: -20, k: q_(J.gap + .35), z: 52 }); }
+      if (t > J.go + .5) k.tag('not there!', P(at3(l, 1.1)), 'r', { dx: -90, k: q_(J.go + .5), z: 52 }); }
+    // the runs so far, each with its size
+    if (past(8) && p > 0 && !past(10)) { const n = Math.ceil(p); for (let i = 0; i < n; i++) k.line(flat_(CH.m[i]), flat_(i + 1 <= p ? CH.m[i + 1] : m), 'r', 11, { casing: CR });
+      for (let i = 0; i <= n && i < 5; i++) { const q = P(flat_(CH.m[i])); if (i <= p + .02) disc2(g, q[0], q[1], 11, BK, CR, 4); }
+      if (t > J.look2 && t < J.nearer) k.line(flat_(m, .4), flat_(l, .4), BK, 7, { dash: [16, 14], casing: CR });
+      if (t > J.nearer && t < J.short) { const r0 = Math.hypot(...m), u = [m[0] / r0, m[1] / r0]; const a = P(flat_(m)), b = P(flat_([u[0] * RA, u[1] * RA])); k.path(N(61, i => [r0 * cos(i * TAU / 60), .03, r0 * sin(i * TAU / 60)]), BK, 6, { k: q_(J.nearer), dash: [14, 14], casing: CR }); k.arrow(a[0], a[1], b[0], b[1], 'r', 12, { k: q_(J.nearer), h: 32 }); k.tag('closer to the wall', [540, 372], 'r', { k: q_(J.nearer), z: 56 }); }
+      if (t > J.short) { const cen = [.8, -.62]; [[0, J.short + .5, '1'], [1, J.half, '1/2'], [2, J.third, '1/3'], [3, J.quarter, '1/4']].forEach(([i, a, str]) => { if (t < a) return; const c = mid(CH.m[i], CH.m[i + 1]), o = P(flat_(cen)), dx = c[0] - o[0], dy = c[1] - o[1], d = Math.hypot(dx, dy) || 1, far = i ? 78 : 66; k.tag(str, [c[0] + dx / d * far, c[1] + dy / d * far], 'r', { k: q_(a), z: 58 }); }); } }
+    // all the runs end to end, and the little steps they take you towards the wall
+    if (past(10) && !past(11)) { const a = q_(s.wt(10)); g.save(); g.globalAlpha *= a; g.fillStyle = '#fff8e8'; g.strokeStyle = BK; g.lineWidth = 7; g.beginPath(); g.roundRect(34, 318, 1012, 570, 26); g.fill(); g.stroke(); g.restore();
+      const box = (x, y, w, h, c) => { g.save(); g.fillStyle = c; g.strokeStyle = BK; g.lineWidth = 4; g.beginPath(); g.rect(x, y, w, h); g.fill(); g.stroke(); g.restore(); };
+      word(g, 'all your runs, end to end', [540, 372], 52, BK, a);
+      const shown = [J.sum, J.sum3, J.sum4].filter(v => t >= v).length, n = t < J.grow ? shown + 1 : Math.max(4, Math.min(40, p)); let x = 66; for (let i = 2; i <= n + .001; i++) { const w = 280 / i; box(x, 420, w, 92, i % 2 ? '#9c1c08' : '#c4230d'); if (i <= 4) word(g, `1/${i}`, [x + w / 2, 466], 40, CR); x += w; }
+      if (t > J.grow) { k.arrow(x, 466, Math.min(1030, x + 60), 466, 'r', 16, { h: 34 }); k.tag('never stops growing', [540, 564], 'r', { k: q_(J.grow), z: 54 }); }
+      if (t > J.bit) { const c = q_(J.bit); word(g, 'how far each takes you to the wall', [540, 648], 44, BK, c);
+        g.save(); g.globalAlpha *= c; g.strokeStyle = BK; g.lineWidth = 7; g.setLineDash([14, 14]); g.beginPath(); g.moveTo(70, 735); g.lineTo(940, 735); g.stroke(); g.restore(); box(940, 685, 70, 100, BK); word(g, 'wall', [975, 818], 40, BK, c); word(g, 'you', [96, 818], 40, BK, c);
+        let y = 70; for (let i = 2; i <= 14; i++) { const w = 578 * (1 / (i * i)) / .645, e = cl((t - (i === 2 ? J.bit + .2 : J.shr + (i - 3) * .16)) / .2); if (e <= 0) break; box(y, 706, w * e, 58, i % 2 ? '#9c1c08' : '#c4230d'); y += w; }
+        if (t > J.nog) { k.arrow(y + 14, 736, 926, 736, 'r', 9, { k: q_(J.nog), h: 26 }); k.tag('never there', [(y + 940) / 2, 828], 'r', { k: q_(J.nog), z: 52 }); } } }
+    if (past(11) && !past(12)) { k.line(flat_(m, .45), flat_(l, .45), 'r', 12); k.tag('closer...', [540, 370], 'r', { k: on('11@closer', .3), z: 62 }); if (past('11@never')) k.tag('never there', P(at3(m, 0)), 'w', { dy: 170, k: on('11@never', .3), z: 60 }); }
   },
 });
 // ------------------------------------------------------------------ 108 · a great painted plate on the wall of a party. Black line = they know each other, cream dashes = never met

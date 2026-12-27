@@ -94,12 +94,12 @@ F.QQ449 = lesson({
 const RC = [.75, -1.55], RR = 2.2, U1 = TAU * RR / 8, TL = 3 * U1, RX = RC[0] - RR, Z0 = RC[1] + TL;
 const road183 = (d, off = 0) => { if (d < 3) return [RX + off, Z0 - d * U1, PI / 2]; const a = PI + (d - 3) / 8 * TAU, q = RR - off; return [RC[0] + cos(a) * q, RC[1] + sin(a) * q, Math.atan2(-cos(a), -sin(a))]; };
 F.QQ183 = lesson({
-  skin: skin('62,30,16', 1), n: 14, ask: 5, feats: ['Brainteasers', 'Quant puzzles', 'Interview questions'], mood: 'dusk', look: { sun: [.72, .55, .42], key: [1.55, 1.05, .52], sky: [.42, .4, .5], ground: [.36, .28, .24], bgt: [.45, .56, .72], bgb: [1, .76, .42], bloom: .07, vig: .12, sat: 1.18, ao: .85, blur: 0 }, music: 'spy*.5', cy: [790, 920, 608], y0: 992,
+  skin: skin('62,30,16', 1), n: 15, ask: 5, feats: ['Brainteasers', 'Quant puzzles', 'Interview questions'], mood: 'dusk', look: { sun: [.72, .55, .42], key: [1.55, 1.05, .52], sky: [.42, .4, .5], ground: [.36, .28, .24], bgt: [.45, .56, .72], bgb: [1, .76, .42], bloom: .07, vig: .12, sat: 1.18, ao: .85, blur: 0 }, music: 'spy*.5', cy: [790, 920, 608], y0: 992,
   facts: [['2@one', 'road', 'one way', 'w'], ['3@marks', 'marks', 'none', 'r'], ['4@2', 'cars', '2', 'b']],
-  cast: { p: ['s2 h:curly/ginger t:puffer/#2f8f6b l:navy f:brown lash nomark', 0, 0, 0, { to: 'cam', arm: 'point', base: 'sit', seat: .4 }], d: ['s5 h:crop/black t:hoodie/#5468c9 l:navy f:black g:round nomark', 0, 0, 0, { to: 'cam', arm: 'steer', base: 'sit', seat: .4 }] }, acts: { 13: 'p:sus+pointup, d:flat+steer', 14: 'p:think+pointup, d:sweat+steer' },
-  work: [['7@twice', 'the fast one goes {r|2×} as far'], ['9@extra', 'extra bit = {r|whole laps}'], ['11@same', 'same speed, {b|one} from the start']], answer: ['12@exactly', 'They meet at the start'],
+  cast: { p: ['s2 h:curly/ginger t:puffer/#2f8f6b l:navy f:brown lash nomark', 0, 0, 0, { to: 'cam', arm: 'point', base: 'sit', seat: .4 }], d: ['s5 h:crop/black t:hoodie/#5468c9 l:navy f:black g:round nomark', 0, 0, 0, { to: 'cam', arm: 'steer', base: 'sit', seat: .4 }] }, acts: { 14: 'p:sus+pointup, d:flat+steer', 15: 'p:think+pointup, d:sweat+steer' },
+  work: [['9@twice', 'fast one = {r|2 ×} the slow one'], ['9@laps', 'extra = slow’s drive = {r|whole laps}'], ['10@back', 'that far again: {b|back here}'], ['12@side', 'side by side {n|from the loop on}']], answer: ['13@exactly', 'They meet at the start'],
   set(s) {
-    const w = (n, q, o = 0) => s.wt(n, q) + o, add = (...o) => s.add(...o), r = rng('wood'), qp = s.u[12].s, LEAF = ['#e0702a', '#f0a82c', '#c8452a', '#f4c63a', '#9aa03c', '#b85a24'];
+    const w = (n, q, o = 0) => s.wt(n, q) + o, add = (...o) => s.add(...o), r = rng('wood'), qp = s.u[13].s, LEAF = ['#e0702a', '#f0a82c', '#c8452a', '#f4c63a', '#9aa03c', '#b85a24'];
     add(B(120, .5, 120, '#a9973f', 0, -.53, 0)); const deco = G();
     for (let i = 0; i < 60; i++) deco.add(C(1, 1, .004, i % 2 ? '#b9a24a' : '#97893a', (r() - .5) * 24, -.028 + i * .0001, (r() - .5) * 22, 10).sc(.4 + r(), 1, .3 + r() * .8)); for (let i = 0; i < 380; i++) deco.add(B(.11, .008, .07, LEAF[i % 4], (r() - .5) * 17, -.02, (r() - .5) * 17).ry(r() * 6));
     for (let i = 0, n = 0; i < 2600 && n < 210; i++) { const x = (r() - .5) * 36, z = (r() - .5) * 38 - 3; if (Math.hypot(x - RC[0], z - RC[1]) < 3.7 || x > RX - 2.3 && x < RX + 1.5 && z > RC[1] - 1 && z < 16 || abs(x) < 5 && z > 2 && z < 16 || z > 14) continue; deco.add(r() < .25 ? fir(x, z, 1.5 + r(), '#4d6b3c') : bush(x, z, 1 + r() * .9, LEAF[Math.floor(r() * 6)])); n++; }
@@ -117,10 +117,12 @@ F.QQ183 = lesson({
     // ---- the car with the two of them in it
     const qc = car('#2a78e8', { L: 2.1 }); add(qc); const QX = RX + .05, QZ = -.55;
     const bd = G(plate('HUDSON RIVER TRADING', 'Where does the loop start? #183', 3.6, 2.1, { bg: '#10243f', c: '#ffffff', c2: '#ffd76a', frame: '#f2ead8', res: 420, d: .1, fz: .06 }), ...[-1, 1].map(q => C(.09, .09, 2.8, '#8a5f3c', q * 1.3, -3.6, -.05, 8))); bd.at(.3, 2.3, 8.2); add(bd);
-    const t0 = w(7, 'Send') - .1, t1 = w(8, 'Stop') + .1, b0 = w(11, 'back') - .2, g0 = w(11, 'drive') - .1, g1 = w(12, 'exactly') + .15;
-    const K = s.K = { qp, t0, t1, b0, g0, g1, dA: t => t < b0 ? 8 * cl((t - t0) / (t1 - t0)) : t < g0 ? 0 : 3 * eio((t - g0) / (g1 - g0)), dB: t => t < g0 ? 16 * cl((t - t0) / (t1 - t0)) : 16 + 3 * eio((t - g0) / (g1 - g0)) };
-    orbit(s, [[{ t: 0 }, O([.3, 2.3, 8.2], 6, 4.2, 30), 0], [{ t: 1.0 }, O([.35, .1, -.1], 56, 9.5, 16), 1.8], ['7+-.6', O([.35, .1, -.05], 58, 10.1, 16), 1.0], [{ t: qp - .75 }, O([QX - .25, 1.25, QZ], 9, 3.4, 30, 4), 1.0]], .15);
-    s.sfx.push({ n: 'engine', t: t0, g: .4 }, { n: 'pop', t: t1, g: .4 }, { n: 'swoop', t: b0, g: .5 }, { n: 'engine', t: g0, g: .3 }, { n: 'ding', t: g1, g: .5 });
+    const t0 = w(7, 'Send') - .1, t1 = w(8, 'Stop') + .1, a0 = w(10, 'drives') - .15, a1 = w(10, 'back') + .15, h0 = w(11, 'back') - .3, g0 = w(11, 'drive') - .1, g1 = w(11, 'well') + .15;
+    // x: how far the two have gone together. The slow car starts from the meeting spot (8), the other from the start of the road (0)
+    const X = [[g0, 0], [g1, 8], [w(12, 'That') - .1, 8], [w(12, 'side') + .1, 3], [w(12, 'ever') - .05, 3], [w(12, 'started') + .5, 7], [w(13) - .1, 7], [w(13, 'first') - .05, .5], [w(13, 'first') + .1, .5], [w(13, 'exactly') + .2, 3]], xAt = t => { if (t <= X[0][0]) return X[0][1]; for (let i = 1; i < X.length; i++) if (t < X[i][0]) return lerp(X[i - 1][1], X[i][1], eio((t - X[i - 1][0]) / (X[i][0] - X[i - 1][0]))); return X[X.length - 1][1]; };
+    const K = s.K = { qp, t0, t1, a0, a1, h0, g0, g1, x: xAt, dA: t => t < a0 ? 8 * cl((t - t0) / (t1 - t0)) : t < g0 ? 8 + 8 * eio((t - a0) / (a1 - a0)) : 8 + xAt(t), dB: t => t < g0 ? 16 * cl((t - t0) / (t1 - t0)) : xAt(t) };
+    orbit(s, [[{ t: 0 }, O([.3, 2.3, 8.2], 6, 4.2, 30), 0], [{ t: 1.0 }, O([.35, .1, -.1], 56, 9.5, 16), 1.8], ['7+-.6', O([.35, .1, -.05], 58, 10.1, 16), 1.0], ['9+-.4', O([.35, .1, -1.95], 58, 13.6, 16), 1.0], [{ t: w(12, 'That') - .5 }, O([.35, .1, -.05], 58, 10.1, 16), 1.0], [{ t: qp - .75 }, O([QX - .25, 1.25, QZ], 9, 3.4, 30, 4), 1.0]], .15);
+    s.sfx.push({ n: 'engine', t: t0, g: .4 }, { n: 'pop', t: t1, g: .4 }, { n: 'engine', t: a0, g: .3 }, { n: 'swoop', t: h0, g: .5 }, { n: 'engine', t: g0, g: .3 }, { n: 'ding', t: g1, g: .5 }, { n: 'ding', t: w(13, 'exactly') + .2, g: .5 });
     return t => {
       lens(s, t); sink(bd, t, 2.3, 4.4); const q = t >= qp - .6;
       // before the question, one car goes down the road and round
@@ -128,9 +130,8 @@ F.QQ183 = lesson({
       const demo = t < w(4) - .1; if (demo) { dA = lerp(0, 9.6, cl((t - w(2, 'driving') + .1) / (w(2, 'loop') - w(2, 'driving') + .9))); offA = 0; showB = false; }
       else if (t < t0) dA = 0;
       const place = (o, d, off) => { const p = road183(d < 3 ? d : d, off); o.position.set(p[0], .02, p[1]); o.rotation.y = p[2]; o.spin(d * 7); };
-      place(A, t >= b0 ? .5 + dA * 2.5 / 3 : Math.max(0, dA), offA); place(Bc, Math.max(0, dB), offB);
-      if (t >= b0 && t < g0) { const k = eio((t - b0) / .9), a = road183(8, offA), b = road183(.5, offA); A.position.set(lerp(a[0], b[0], k), .02 + 1.6 * sin(PI * k), lerp(a[1], b[1], k)); A.rotation.y = lerp(a[2] - TAU * (a[2] < 0 ? -1 : 0), PI / 2, k); }
-      if (t >= t0 && t < w(12) + 9) { A.scale.setScalar(.66); }
+      place(A, Math.max(0, dA), offA); place(Bc, Math.max(0, dB), offB);
+      if (t >= K.h0 && t < K.g0) { const k = eio((t - K.h0) / .9), a = road183(16, offB), b = road183(0, offB); Bc.position.set(lerp(a[0], b[0], k), .02 + 1.6 * sin(PI * k), lerp(a[1], b[1], k)); const turn = ((PI / 2 - a[2]) % TAU + TAU + PI) % TAU - PI; Bc.rotation.y = a[2] + turn * k; }
       const pop = cl((t - w(4, '2') + .2) / .4); if (!demo) { A.scale.setScalar(.66 * Math.max(.01, t < t0 ? back(pop) : 1)); Bc.scale.setScalar(.66 * Math.max(.01, back(pop))); }
       A.visible = !q; Bc.visible = showB && !q; qc.visible = q; qc.position.set(QX, .03, QZ); qc.rotation.y = 0;
       const sit = (m, dx, dz) => { m.root.visible = q; m.root.position.set(QX + dx, .12, QZ + dz); m.root.scale.setScalar(.7); };
@@ -146,14 +147,32 @@ F.QQ183 = lesson({
     if (past('3@long+-.1') && t < w(4)) card(k, mid, [['how long?', 56]], 'r', { k: on('3@long', .3) });
     if (past('3@marks+-.1') && t < w(4)) { const v = pt(1, .2); nope(k, v[0], v[1], 60, on('3@marks', .3)); card(k, [v[0] + 190, v[1]], [['no marks', 50]], 'r', { k: on('3@marks', .3) }); }
     if (past('5@starts+-.2') && t < s.M.s) card(k, [START[0] - 30, START[1]], [['?', 80]], 'r', { k: on('5@starts', .3), a: 1 - cl((t - s.M.s + .3) / .3) });
-    if (past('7@twice+-.1') && t < w(8, 'Stop')) { const a = P(k.s.K ? (p => [p[0], .9, p[1]])(road183(K.dB(t), .23)) : [0, 0, 0]), b = P((p => [p[0], .9, p[1]])(road183(K.dA(t), -.23))); card(k, a, [['2×', 54]], 'r', { k: on('7@twice', .3), dy: -20 }); card(k, b, [['1×', 54]], 'b', { k: on('7@twice', .3), dy: 40 }); }
-    // slow: up the road and 5 of the ring. fast: the same twice over, which leaves a whole lap
-    if (past('9@driven+-.1') && t < w(10)) { const a = 1 - cl((t - w(10) + .3) / .3); k.pts(path(0, 8, -.18), 'b', 16, { a: a * on('9@driven', .3) }); card(k, pt(1.2, .3), [['slow: 1 trip', 46]], 'b', { k: on('9@driven', .3), a }); if (past('9@extra+-.1')) { k.path(N(61, i => { const p = road183(8 + i / 60 * 8, .2); return [p[0], .1, p[1]]; }), 'r', 16, { k: cl((t - w(9, 'extra') + .1) / 1.4), a }); card(k, mid, [['fast − slow', 44], ['= 1 lap', 62]], 'r', { k: on('9@laps', .3), a }); } }
-    if (past('8@Stop') && t < w(11, 'back')) { const v = pt(8, .7, .1); card(k, v, [['they meet', 48]], 'n', { k: on('8@Stop', .3), dy: -30 }); }
-    // the same distance to the start, from either place
-    if (past('10@loop+-.2') && t < w(11, 'back') + .2) { const a = 1 - cl((t - w(11, 'back')) / .2); const v = pt(3, .1); k.pts(N(25, i => [v[0] + cos(i / 24 * TAU) * 34, v[1] + sin(i / 24 * TAU) * 34]), 'r', 9, { a: a * on('10@loop', .3) }); if (past('10@here+-.1')) { k.pts(path(8, 11), 'g', 18, { a: a * on('10@here', .3) }); card(k, pt(9.6, .4), [['same', 52]], 'g', { k: on('10@here', .3), a }); } if (past('10@road+-.3')) { k.pts(path(0, 3), 'g', 18, { a: a * on('10@road+-.2', .3) }); card(k, pt(1.5, .4), [['same', 52]], 'g', { k: on('10@road+-.2', .3), a }); } }
-    if (past('11@drive') && t < w(12, 'exactly')) { card(k, pt(.5 + K.dA(t) * 2.5 / 3, .9), [['1×', 50]], 'b', { a: on('11@drive', .25) }); card(k, pt(K.dB(t), .9), [['1×', 50]], 'r', { a: on('11@drive', .25), dy: -30 }); }
-    if (past('12@exactly+.1')) { const v = pt(3, .5); const q = on('12@exactly+.1', .3); for (let i = 0; i < 10; i++) { const a = i / 10 * TAU + t * .5; k.seg(v[0] + cos(a) * 90, v[1] + sin(a) * 90, v[0] + cos(a) * (90 + 40 * q), v[1] + sin(a) * (90 + 40 * q), 'g', 10, { a: fade }); } card(k, [v[0] - 20, v[1] - 110], [['loop starts here', 48]], 'n', { k: q, a: fade }); }
+    if (past('7@twice+-.1') && t < w(8, 'Stop')) { const a = P((p => [p[0], .9, p[1]])(road183(K.dB(t), .23))), b = P((p => [p[0], .9, p[1]])(road183(K.dA(t), -.23))); card(k, a, [['2×', 54]], 'r', { k: on('7@twice', .3), dy: -20 }); card(k, b, [['1×', 54]], 'b', { k: on('7@twice', .3), dy: 40 }); }
+    // a trail behind each car
+    const trail = (d0, d1, off, c, a = 1, wd = 15) => { const e = d1 - .55; if (e > d0 + .05 && a > 0) k.pts(path(d0, e, off), c, wd, { a }); };
+    const l9 = w(9) - .2, l10 = K.a0 - .25, l11 = K.g0, side = w(12, 'side') - .1, l13 = w(13) - .1;
+    if (t > K.t0 && t < l10) { const a = t < l9 ? 1 : .45; trail(0, K.dA(t), -.24, 'b', a); trail(0, K.dB(t), .24, 'r', a); }
+    else if (t >= l10 && t < l11) trail(8, K.dA(t), -.24, 'b', 1 - cl((t - K.h0) / .4));
+    else if (t >= l11) { if (t >= w(12, 'ever') - .05 && t < l13) { trail(3, K.dA(t) - 8, 0, 'g', 1, 34); } else { trail(8, K.dA(t), -.24, 'b', .9); trail(0, K.dB(t), .24, 'r', .9); } }
+    // the meeting spot
+    if (past('8@Stop') && t < l13) { const v = pt(8, .15); k.pts(N(25, i => [v[0] + cos(i / 24 * TAU) * 66, v[1] + sin(i / 24 * TAU) * 44]), 'g', 11, { a: on('8@Stop', .3) * (1 - cl((t - l13 + .3) / .3)) }); if (t < w(10)) card(k, v, [['they meet', 46]], 'n', { k: on('8@Stop', .3), a: 1 - cl((t - w(10) + .3) / .3), dy: 92 }); if (past('10@back') && t < w(11)) card(k, v, [['back here', 46]], 'b', { k: on('10@back', .3), dy: 92 }); if (past('10@back') && t > w(11) && t < w(12, 'That')) card(k, v, [[past('12@together') ? 'together' : 'here', 46]], 'n', { k: 1, dy: 92 }); }
+    // the drives laid out as bars
+    { const a = cl((t - w(9, 'fast') + .3) / .3) * (1 - cl((t - w(12, 'That') + .5) / .3)); if (a > 0) { const g = k.g, X0 = 244, L = 356, Y = [372, 466], ph = t < w(10) - .15 ? 0 : t < w(11) - .15 ? 1 : 2;
+      g.save(); g.globalAlpha *= a; rr(g, 66, 318, 952, 202, 30); g.fillStyle = 'rgba(255,255,255,.95)'; g.fill();
+      const bar = (row, i, frac, c, str, q = 1) => { if (frac <= 0 || q <= 0) return; g.save(); g.globalAlpha *= q; rr(g, X0 + i * L + 3, Y[row] - 34, Math.max(20, (L - 6) * cl(frac)), 68, 16); g.fillStyle = k.C(c); g.fill(); if (str && frac > .6) rich(g, k.S, str, X0 + i * L + L * cl(frac) / 2, Y[row] + 3, 46, { al: 'center', font: k.S.num, c: '#ffffff' }); g.restore(); };
+      const name = (row, str, c, q = 1) => rich(g, k.S, str, 154, Y[row] + 3, 50, { al: 'center', font: k.S.num, c: k.C(c), a: q });
+      if (ph === 0) { const lap = past('9@whole'); name(0, 'slow', 'b'); bar(0, 0, eo((t - w(9, 'fast') + .1) / .5), 'b', '');
+        const q = cl((t - w(9, 'exactly') + .1) / .3); name(1, 'fast', 'r', q); bar(1, 0, eo((t - w(9, 'exactly') + .1) / .5), 'r', ''); bar(1, 1, eo((t - w(9, 'twice') + .1) / .5), lap ? 'n' : 'r', past('9@whole') ? 'whole laps' : past('9@extra') ? 'extra' : '');
+        if (past('9@same') && !lap) { g.lineWidth = 10; g.strokeStyle = k.C('g'); for (const [row, i] of [[0, 0], [1, 1]]) { rr(g, X0 + i * L + 3, Y[row] - 34, L - 6, 68, 16); g.stroke(); } rich(g, k.S, 'same', X0 + 1.5 * L, Y[0] + 3, 50, { al: 'center', font: k.S.num, c: k.C('n'), a: on('9@same', .25) }); } }
+      else if (ph === 1) { name(0, 'slow', 'b'); bar(0, 0, 1, 'b', ''); bar(0, 1, (K.dA(t) - 8) / 8, 'b', 'again'); }
+      else { const x = K.x(t) / 8; name(0, 'slow', 'b'); name(1, 'other', 'r'); g.lineWidth = 5; g.strokeStyle = 'rgba(19,49,92,.25)'; for (const y of Y) { rr(g, X0 + 3, y - 34, L - 6, 68, 16); g.stroke(); } bar(0, 0, x, 'b', 'from here'); bar(1, 0, x, 'r', 'from start'); if (x >= 1) rich(g, k.S, 'same length', X0 + 1.5 * L, (Y[0] + Y[1]) / 2, 48, { al: 'center', font: k.S.num, c: k.C('n') }); }
+      g.restore(); } }
+    // the extra bit, gone round the loop
+    if (past('9@whole') && t < w(10)) { const a = 1 - cl((t - w(10) + .3) / .3); k.path(N(61, i => { const p = road183(8 + i / 60 * 8); return [p[0], .1, p[1]]; }), 'n', 22, { k: cl((t - w(9, 'whole') + .1) / 1.3), a }); card(k, mid, [['1 whole lap', 48]], 'n', { k: on('9@laps', .3), a }); }
+    if (past('11@same') && t < w(12, 'That')) { card(k, pt(K.dA(t), .9, -.24), [['1×', 48]], 'b', { k: on('11@same', .25), dy: 40 }); card(k, pt(K.dB(t), .9, .24), [['1×', 48]], 'r', { k: on('11@same', .25), dy: -40 }); }
+    // side by side, from the place where the loop starts
+    if (t >= side) { const v = pt(3, .3), q = cl((t - side) / .3) * fade; k.pts(N(25, i => [v[0] + cos(i / 24 * TAU) * 78, v[1] + sin(i / 24 * TAU) * 78]), 'g', 14, { a: q }); if (t < l13) { const a = pt(K.dA(t), .45, -.24), b = pt(K.dB(t), .45, .24); k.seg(a[0], a[1], b[0], b[1], 'g', 14, { a: q }); card(k, mid, [['side by side', 50]], 'n', { k: cl((t - side) / .3) }); } }
+    if (past('13@exactly+.1')) { const v = pt(3, .5); const q = on('13@exactly+.1', .3); for (let i = 0; i < 10; i++) { const a = i / 10 * TAU + t * .5; k.seg(v[0] + cos(a) * 90, v[1] + sin(a) * 90, v[0] + cos(a) * (90 + 40 * q), v[1] + sin(a) * (90 + 40 * q), 'g', 10, { a: fade }); } card(k, [v[0] + 40, v[1] - 130], [['loop starts here', 48]], 'n', { k: q, a: fade }); }
   },
 });
 // ------------------------------------------------------------------ 199 · the lane from the side, riding along with the tractor. 1 unit = 10 metres
