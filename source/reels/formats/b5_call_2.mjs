@@ -134,13 +134,13 @@ F.QQ153 = lesson({
       if (flick) { const r = rng('mix' + Math.floor((t - w(6)) * 7)); pick = LIST.map(l => l[Math.floor(r() * l.length) % l.length]); wedge(Math.min(...pick), Math.max(...pick), 'rgba(160,140,200,.5)'); }
       if (walking) { const v = [0, 1, 2].map(vals), lo = Math.min(...v), hi = Math.max(...v), q = on('7@from', .5); wedge(lo, lerp(lo, hi, past('8') ? 1 : q), past('11@24') ? 'rgba(79,224,140,.65)' : 'rgba(255,190,60,.6)'); }
       // every time each friend goes past
-      LIST.forEach((l, i) => l.forEach((m, j) => { const q = cl((walked - m) / 1.6); if (q <= 0) return; const [x, y] = W(...on_(m, RING[i])), gone = walking && j < b[i]; g.save(); g.globalAlpha *= gone ? .3 : 1; g.translate(x, y); const z = back(q); g.scale(z, z); g.fillStyle = COL[i]; g.strokeStyle = '#2a2233'; g.lineWidth = 4; g.beginPath(); g.arc(0, 0, 27, 0, TAU); g.fill(); g.stroke(); word(g, String(m), 0, 2, 31, '#14101c'); g.restore(); }));
+      LIST.forEach((l, i) => l.forEach((m, j) => { const q = cl((walked - m) / 1.6); if (q <= 0) return; const [x, y] = W(...on_(m, RING[i])), gone = walking && j < b[i]; g.save(); g.globalAlpha *= gone ? .3 : 1; g.translate(x, y); const z = back(q); g.scale(z, z); g.fillStyle = COL[i]; g.strokeStyle = '#2a2233'; g.lineWidth = 4; g.beginPath(); g.arc(0, 0, 29, 0, TAU); g.fill(); g.stroke(); word(g, String(m), 0, 2, 37, '#14101c'); g.restore(); }));
       // the walkers
       if (walked < 31) [0, 1, 2].forEach(i => { const m = Math.min(30, walked), [x, y] = W(...on_(m, RING[i])), sw = sin(t * 14 + i) * 11, a_ = cl((t - w(2, 'friends')) / .2) * (1 - cl((walked - 29.5) / 1.5)); g.save(); g.globalAlpha *= a_; g.lineCap = 'round'; g.strokeStyle = '#1b1626'; g.lineWidth = 9; g.beginPath(); g.moveTo(x, y - 46); g.lineTo(x, y - 22); g.moveTo(x, y - 22); g.lineTo(x - sw, y); g.moveTo(x, y - 22); g.lineTo(x + sw, y); g.moveTo(x, y - 36); g.lineTo(x + sw * .8, y - 26); g.stroke(); g.fillStyle = COL[i]; g.beginPath(); g.arc(x, y - 60, 16, 0, TAU); g.fill(); g.lineWidth = 4; g.stroke(); g.restore(); });
       // the three lists
       LIST.forEach((l, i) => { const x = -224 + i * 80, [hx, hy] = W(x, -148); g.save(); g.fillStyle = '#10182a'; g.beginPath(); g.roundRect(hx - 37, hy - 44, 74, 370, 18); g.fill(); g.fillStyle = COL[i]; g.beginPath(); g.arc(hx, hy - 14, 17, 0, TAU); g.fill(); g.beginPath(); g.roundRect(hx - 22, hy + 6, 44, 24, [20, 20, 6, 6]); g.fill(); g.restore();
         l.forEach((m, j) => { const q = cl((walked - m) / 1.6); if (q <= 0) return; const [px, py] = W(x, -76 + j * 57), cur = walking && j === b[i], gone = walking && j < b[i]; g.save(); g.globalAlpha *= q; if (cur) { g.fillStyle = COL[i]; g.beginPath(); g.roundRect(px - 32, py - 26, 64, 52, 14); g.fill(); } word(g, String(m), px, py + 2, 42, cur ? '#10182a' : gone ? '#56627e' : '#ffffff'); g.restore(); if (gone) { const c = i === 1 && j === 0 ? on('8@cross', .3) : i === 0 && j === 0 ? on('9@move', .3) : 1; if (c > 0) k.seg(px - 30, py + 16, px - 30 + 60 * c, py + 16 - 32 * c, 'r', 8); } }); });
-      if (pick) { pick.forEach((m, i) => ringAt(i, m)); note(k, W, past('6@80') ? '80 mixes!' : 'every mix?', CX + 70, 40, past('6@80') ? 'r' : 'w', on('6@try', .3), past('6@80') ? 46 : 38); }
+      if (pick) { pick.forEach((m, i) => ringAt(i, m)); note(k, W, past('6@80') ? '80 mixes!' : 'every mix?', CX - 4, 214, past('6@80') ? 'r' : 'w', on('6@try', .3), past('6@80') ? 40 : 34); }
       if (past('7@first') && t < w(8)) [0, 1, 2].forEach(i => ringAt(i, LIST[i][0], cl((t - w(7, ['4', '0', '5'][i])) / .25)));
       if (past('8@earliest') && t < w(8, 'next')) { ringAt(1, 0, on('8@earliest', .25), '#e0383e', 36); note(k, W, 'earliest', CX + 100, -250, 'r', on('8@earliest', .25), 38); }
       if (past('9@4#2') && t < w(9, 'move')) ringAt(0, 4, on('9@earliest', .25), '#e0383e', 36);
@@ -163,7 +163,7 @@ F.QQ180 = lesson({
   acts: { 1: 'm:smile+rest', 2: 'pA:smug', 4: 'm:think+chin', 6: 's:happy+show', 7: 'l:sus+chin', 8: 'pB:shock@tells, l:happy+rest', 9: 'pC:shock@tells, pD:neutral', 10: 'pD:shock@tells, pF:shock@tells#2', 11: 'pE:sad, s:think', 12: 'm:happy, pE:sad', 13: 'l:sad+cross, m&s:neutral', 14: 'm:smile, l:flat, s:laugh' },
   set(s) {
     stage(s, '#2c2c58', 'l'); const w = (n, q, o = 0) => s.wt(n, q) + o; const who = [...PPL].map(q => s.P['p' + q]); who.forEach(hide);
-    const back_ = HUE.map(c => disc3(c + '!', .5)), desk = HUE.map(() => R(1.02, .2, .2, '#e8d9b8', 0, -.1, 0, .05)), env = N(6, envelope), fly = envelope(), demo = envelope(); s.add(...back_, ...desk, ...env, fly, demo);
+    const back_ = HUE.map(c => disc3(c + '!', .55)), desk = HUE.map(() => R(1.02, .2, .2, '#e8d9b8', 0, -.1, 0, .05)), env = N(6, envelope), fly = envelope(), demo = envelope(); s.add(...back_, ...desk, ...env, fly, demo);
     const clock = G(disc3('#c9a04a', .62, .08).at(0, 0, -.1), disc3('#f6efdc', .55, .08).at(0, 0, -.05), ...N(12, i => S(.025, '#3a3226', sin(i * TAU / 12) * .45, cos(i * TAU / 12) * .45, .05, 1))), hand = G(B(.06, .34, .03, '#1b1626', 0, 0, 0)).at(0, 0, .08), min = G(B(.035, .43, .02, '#d9362c', 0, 0, 0)).at(0, 0, .07); clock.add(min, hand, disc3('#1b1626', .06, .03).at(0, 0, .09)); s.add(clock);
     // when each one finds out, and the trips the envelope makes
     const got = { A: w(2, 'secret'), B: w(8, 'B') + .15, C: w(9, 'C') + .15, D: w(10, 'D') + .15, F: w(10, 'F') + .15 };
@@ -174,7 +174,7 @@ F.QQ180 = lesson({
     s.sfx.push({ n: 'paper', t: w(2, 'secret'), g: .5 }, ...TRIP.map(q => ({ n: 'swoop', t: q[2], g: .4 })), { n: 'wrong', t: w(11, 'early'), g: .35 });
     return t => {
       const Z = frame(s, t), J = joking(s), P = s.spots(Z);
-      P.forEach(([x, y], i) => { const q = PPL[i]; back_[i].position.set(Z.X(x), Z.Y(y - 4), -.5); bust(who[i], Z, x, y - 2, .62, .1); desk[i].position.set(Z.X(x), Z.Y(y + 58), .6);
+      P.forEach(([x, y], i) => { const q = PPL[i]; back_[i].position.set(Z.X(x), Z.Y(y - 4), -.5); bust(who[i], Z, x, y - 2, .84, .1); desk[i].position.set(Z.X(x), Z.Y(y + 58), .6);
         const has = s.has(q, t); env[i].visible = has; env[i].position.set(Z.X(x + 52), Z.Y(y + 40), .95); env[i].scale.setScalar(.8 * Math.max(.01, has ? pop(t, got[q]) : 0)); env[i].rotation.z = -.14; });
       fly.visible = false; for (const [a, b, t0] of TRIP) { const u = (t - t0) / Math.max(.3, got[b] - t0); if (u > 0 && u < 1) { const p = P[PPL.indexOf(a)], q = P[PPL.indexOf(b)]; fly.visible = true; fly.position.set(Z.X(lerp(p[0], q[0], eio(u))), Z.Y(lerp(p[1], q[1], eio(u)) - 60 * sin(PI * u)), 1.4); fly.rotation.z = .3 * sin(u * 9); } }
       // the little example in the middle: one passes it to the other
@@ -225,7 +225,7 @@ F.QQ331 = lesson({
     s.sfx.push({ n: 'thud', t: w(2, 'different'), g: .35 }, { n: 'coin', t: w(2, 'lowest'), g: .4 }, { n: 'coin', t: w(8, '£1.33'), g: .45 }, { n: 'coin', t: w(9, '£1.33'), g: .45 }, { n: 'wrong', t: w(10, 'worse'), g: .35 });
     return t => {
       const Z = frame(s, t), J = joking(s), bh = s.bh(Z), y0 = s.base(Z);
-      who.forEach((p, i) => { bust(p, Z, colX(i), y0 + 76 * Z.ky, .62); fit(belt[i], Z, colX(i) - 66, y0, colX(i) + 66, y0 + 16, .7); });
+      who.forEach((p, i) => { bust(p, Z, colX(i), y0 + 84 * Z.ky, .84); fit(belt[i], Z, colX(i) - 66, y0, colX(i) + 66, y0 + 16, .7); });
       stacks.forEach((st, i) => st.forEach((c, j) => { const u = cl((t - s.land(i, j)) / .25), drop = 130 * (1 - eo(u)); fit(c, Z, colX(i) - 56, y0 - (j + 1) * bh + 2 - drop, colX(i) + 56, y0 - j * bh - 2 - drop, .5); c.visible = u > 0; }));
       mini.visible = t >= J; if (mini.visible) { front(mini, Z.L, .72, .8, Math.max(.01, pop(t, J + .05, .4))); mini.rotation.set(.12, -.3, -.06); }
     };
@@ -242,17 +242,17 @@ F.QQ331 = lesson({
         if (str && a > 0) text(k, W, str, colX(i), y + 1, 26, c, a); }));
       BOXN.forEach((n, i) => { if (t > s.land(i, n - 1)) note(k, W, `${n}`, colX(i), top(i) - 32, 'w', cl((t - s.land(i, n - 1)) / .2), 40); });
       // the lowest each one will take
-      WANT.forEach((v, i) => { const q = cl((t - w(2, 'lowest') - i * .1) / .25); text(k, W, 'wants', colX(i), y0 + 137 * ky, 28, '#9fb0cc', q); note(k, W, `£${v}`, colX(i), y0 + 172 * ky, 'g', q, 46); });
+      WANT.forEach((v, i) => { const q = cl((t - w(2, 'lowest') - i * .1) / .25); note(k, W, `min £${v}`, colX(i), y0 + 178 * ky, 'g', q, 38); });
       if (past('2@3') && t < w(2, 'different')) note(k, W, 'hire any 3', 0, -110 * ky, 'g', on('2@3', .3), 56);
       for (let i = 0; i < 5; i++) if (hired(i)) frameOf(i, 'n', on(i ? '6@fastest' : '8@best', .3));
       if (past('6@both') && t < w(7)) note(k, W, '2 hired', 150 * .5, head, 'n', on('6@both', .3), 48);
       if (past('7@third') && t < w(8)) { const i = [0, 1, 4][Math.floor((t - w(7, 'third')) / .45) % 3]; frameOf(i, 'g', 1, 9); note(k, W, '3rd one sets the price', 0, head, 'g', on('7@third', .3), 48); }
       if (past('8@best') && t < w(9)) note(k, W, past('8@£1.33') ? '£4 ÷ 3 = £1.33 a box' : '3 boxes for £4', 0, head, 'g', on('8@best', .3), 48);
-      if (past('9@£1.33') && t < w(10)) { note(k, W, '£1.33 a box for all', 0, head, 'g', on('9@£1.33', .3), 48); for (const i of [2, 3]) note(k, W, '£13.33', colX(i), top(i) - 86, 'n', on('9@10', .3), 42); }
+      if (past('9@£1.33') && t < w(10)) { note(k, W, '£1.33 a box for all', 0, head, 'g', on('9@£1.33', .3), 48); for (const i of [2, 3]) note(k, W, '£13.33', colX(i), y0 - 150 * ky, 'n', on('9@10', .3), 42); }
       if (past('10@other') && t < w(11)) { for (const i of [1, 4]) { frameOf(i, 'r', on('10@other', .3)); note(k, W, `£${WANT[i]} a box`, colX(i), -64 * ky - (i === 4 ? 0 : 70), 'r', on('10@£7', .3), 40); } note(k, W, past('10@worse') ? '21 × £7 = £147' : 'the other 2?', 0, head, 'r', on('10@other', .3), 48); }
       if (past('11@23') && t < w(12)) { note(k, W, '10 + 10 + 3 = 23 boxes', 0, head, 'g', on('11@23', .3), 48); }
       if (past('12@£30.67') && t < w(13)) { note(k, W, 'total £30.67', 0, head, 'n', on('12@£30.67', .3), 60); }
-      if (past('12@£30.67')) for (const i of [0, 2, 3]) note(k, W, i ? '£13.33' : '£4', colX(i), top(i) - 86, 'n', on('12@£30.67', .3), 42);
+      if (past('12@£30.67')) for (const i of [0, 2, 3]) note(k, W, i ? '£13.33' : '£4', colX(i), i ? y0 - 150 * ky : top(i) - 86, 'n', on('12@£30.67', .3), 42);
     }
     slide(k, L, '#ffffff', '#14263c');
   },

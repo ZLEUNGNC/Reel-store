@@ -15,9 +15,9 @@ const dface = (n, size, gold) => face(size, size, (g, W, H) => { g.fillStyle = g
 const die = (ns, size, gold) => { const h = size / 2, o = G(B(size, size, size, gold ? '#8f6512' : '#8a8880', 0, -h, 0)); const P = [[0, 0, h, 0, 0], [h, 0, 0, 0, PI / 2], [-h, 0, 0, 0, -PI / 2], [0, 0, -h, 0, PI], [0, h, 0, -PI / 2, 0], [0, -h, 0, PI / 2, 0]]; P.forEach(([x, y, z, rx, ry], i) => { const f = dface(ns[i], size * .96, gold); f.position.set(x * 1.006, y * 1.006, z * 1.006); f.rotation.set(rx, ry, 0); o.add(f); }); return o; };
 const A1 = [1, 2, 2, 3, 3, 4], A2 = [1, 3, 4, 5, 6, 8], CX = t => (t - 7) * .98, SY = i => -2.75 + i * .68, RX = i => (i - 2.5) * 1.35, Y1 = 3.36, Y2 = 2.13;
 F.QQ111 = lesson({
-  skin: SK.noir, n: 14, ask: 5, feats: ['Quant puzzles', 'Brainteasers', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'quirky*.6', cy: [800, 900, 640], y0: 992, rowZ: 45, rowH: 62,
+  skin: SK.noir, n: 14, ask: 5, feats: ['Quant puzzles', 'Brainteasers', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'quirky*.6', cy: [800, 930, 640], y0: 992, rowZ: 45, rowH: 62,
   facts: [['3@every', 'totals:', 'same as normal', 'g'], ['4@1', 'first:', '1 2 2 3 3 4']],
-  cast: { d: ['s3 h:curtain/black t:hoodie/black l:char f:black nomark', 0, -30, 0, { to: 'cam', arm: 'hold' }] }, hold0: { d: 'die' }, acts: { 13: 'd:smug+hold', 14: 'd:grin+hold' },
+  cast: { d: ['s1 h:curtain/black t:hoodie/grey l:char f:black nomark', 0, -30, 0, { to: 'cam', arm: 'hold' }] }, hold0: { d: 'die' }, acts: { 13: 'd:smug+hold', 14: 'd:grin+hold' },
   work: [['7@1', 'only 1 way to 2: ', '7@exactly', '{g|one 1}'], ['8@3', '3 is already full: ', '8@can\'t', '{g|no 2}'], ['9@4', '4 needs 1 more: ', '9@has', '{g|a 3}'], ['11@12', 'only 12 = 4 + ', '11@8', '{g|8}']], answer: ['12@1', '1, 3, 4, 5, 6, 8'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o;
@@ -50,7 +50,9 @@ F.QQ111 = lesson({
       qs.forEach((o, i) => { const q = cl((t - T_.q - i * .07) / .25); o.visible = q > 0 && t < T2[i]; o.scale.setScalar(pop(q)); });
       row2.forEach((o, i) => { o.visible = t >= T2[i]; let z = pop(cl((t - T2[i]) / .3)); const b = t - w(12, String(A2[i])); if (b > 0 && b < .35) z *= 1 + .2 * sin(PI * b / .35); o.scale.setScalar(z); });
       no2.visible = t > w(8, 'can\'t', -.3) && t < w(9, '3', -.1);
-      chips.forEach(c => { const q = cl((t - c.t) / .5), e = eio(q); c.o.visible = q > 0; c.o.position.set(lerp(RX(c.j), c.x, e), lerp(Y2, c.y, e) + .5 * sin(PI * e), lerp(.3, -.1, e)); }); };
+      chips.forEach(c => { const q = cl((t - c.t) / .5), e = eio(q); c.o.visible = q > 0; c.o.position.set(lerp(RX(c.j), c.x, e), lerp(Y2, c.y, e) + .5 * sin(PI * e), lerp(.3, -.1, e)); });
+      // for the joke the board is taken down and he is left in the alley with his dice
+      if (t > s.gst + .15) { for (const o of [board, ...slots, ...row1, ...qs, ...row2, no2, ...chips.map(c => c.o), ...white.map(x => x[0])]) o.visible = false; sill.visible = d2.visible = d1.visible = true; sill.position.y = -1.55; d2.position.set(2.1, -.45, .2); d2.rotation.set(.22, -.55, 0); d1.position.set(-2.6, -.45, .2); d1.rotation.set(.22, .6, 0); } };
   },
   draw(k) {
     const { t, s, on, past, P, at } = k;
@@ -67,7 +69,7 @@ F.QQ111 = lesson({
 const COINS = [['1p', .95, '#8d8b85'], ['2p', 1.15, '#8d8b85'], ['5p', .82, '#d9d7cf'], ['10p', 1.1, '#d9d7cf'], ['20p', .95, '#d9d7cf'], ['50p', 1.2, '#d9d7cf'], ['£1', 1.05, GO]];
 const coin = (txt, r, c) => { const f = face(2 * r, 2 * r, (g, W, H) => { g.fillStyle = c; g.beginPath(); g.arc(W / 2, H / 2, W / 2, 0, TAU); g.fill(); g.strokeStyle = '#2a2a2a'; g.lineWidth = W * .028; g.beginPath(); g.arc(W / 2, H / 2, W * .4, 0, TAU); g.stroke(); g.fillStyle = INK; g.font = `${H * (txt.length > 2 ? .34 : .42)}px InterX`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(txt, W / 2, H * .53); }, 220); f.material.cut = true; const top = texq(2 * r, 2 * r, f.tex.draw, 0, .161, 0, 0, { res: 220, glow: 1, cut: true }).rx(-PI / 2); return G(C(r, r, .16, c === GO ? '#8f6512' : '#77756f', 0, 0, 0, 48), top); };
 const flat = (m, x, y, z) => { m.rotation.x = -PI / 2; m.position.set(x, y, z); return m; };
-const HOME = [[-3.4, -2.1], [-.9, -2.2], [1.45, -2.15], [3.8, -2.05], [-2.6, .55], [.1, .5], [2.8, .55]], LZ = i => -3.2 + i * 1.02, PX = [-3.75, -2.45, -1.15, .15, 1.45, 2.75, 4.5], PL = ['0p', '1p', '2p', '3p', '4p', '5p', '£1'], R1 = [1, 1, 1, 1, 1, 1, 1], R2 = [1, 1, 2, 2, 3, 3, 51], Z0 = -2.7, Z1 = -1.1, Z2 = 1.1;
+const HOME = [[-3.4, -2.1], [-.9, -2.2], [1.45, -2.15], [3.8, -2.05], [-2.6, .55], [.1, .5], [2.8, .55]], LZ = i => -2.85 + i * 1.02, PX = [-3.75, -2.45, -1.15, .15, 1.45, 2.75, 4.5], PL = ['0p', '1p', '2p', '3p', '4p', '5p', '£1'], R1 = [1, 1, 1, 1, 1, 1, 1], R2 = [1, 1, 2, 2, 3, 3, 51], Z0 = -2.7, Z1 = -1.1, Z2 = 1.1;
 F.QQ406 = lesson({
   skin: SK.noir, n: 14, ask: 3, feats: ['Quant puzzles', 'Mental maths', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'lofi*.65', cy: [800, 900, 630], y0: 992, rowZ: 45, rowH: 62,
   facts: [['2@coins', 'coins:', 'as many as you like'], ['3@£1', 'make', 'exactly £1', 'g']],
@@ -101,7 +103,7 @@ F.QQ406 = lesson({
       heads.forEach((o, i) => { o.visible = inS; o.position.set(PX[i] + dx, 0, Z0); });
       [[c1, C1, Z1], [c2, C2, Z2]].forEach(([L, T, z], r) => L.forEach((o, i) => { const q = cl((t - T[i]) / .3); o.visible = inS && q > 0; o.position.set(PX[i] + dx, 0, z); o.scale.setScalar(pop(q)); }));
       k1.visible = inS; k1.position.set(-5.05 + dx, 0, Z1); k2.visible = inS && t > T_.two; k2.position.set(-5.05 + dx, 0, Z2); k2.scale.setScalar(pop(cl((t - T_.two) / .3)));
-      const bk = eo(cl((t - T_.book - .15) / .45)), gone = eio((t - T_.quip) / .4), bx = 13 * (1 - bk); book.visible = bk > 0; book.position.set(bx, 0, -.15 - 14 * gone);
+      const bk = eo(cl((t - T_.book - .15) / .45)), gone = eio((t - T_.quip) / .4), bx = 13 * (1 - bk); book.visible = bk > 0; book.position.set(bx, 0, .2 - 14 * gone);
       lc.forEach((o, i) => { o.visible = bk > 0; let x = -3.2 + bx, z = LZ(i), sc = 1; if (i === 6 && t > T_.last && t < NT[6]) { const q = eio((t - T_.last) / .7); x = lerp(6, x, q); sc = lerp(2.6, 1, eio((t - T_.last - .5) / .5)); } if (i === 6 && t <= T_.last) o.visible = false; o.position.set(x, .13 + (sc - 1) * .2, z - 14 * gone); o.scale.setScalar(sc); });
       nums.forEach((o, i) => { const q = cl((t - NT[i]) / .3); o.visible = bk > 0 && q > 0; o.position.set(1.05 + bx, .14, LZ(i) - 14 * gone); o.scale.setScalar(pop(q)); });
       // for the joke, the pound is left on the bar
@@ -117,7 +119,7 @@ F.QQ406 = lesson({
       if (past('7@do#2') && !past('8@51')) { const q = on('7@do#2', .45), low = from[1] + 90; k.pts([from, [from[0], low], [lerp(from[0], end[0], q), low]], 'g', 12); if (q >= 1) k.arrow(end[0], low, end[0], end[1], 'g', 12); k.tag('2p back', [(from[0] + end[0]) / 2, low + 4], 'g', { k: on('7@do#2', .3), z: 44 }); }
       if (past('7@left') && !past('8@51')) k.tag('1 + 2 = 3', [770, from[1] + 94], 'g', { k: on('7@left', .3), z: 48 });
     }
-    if (t > s.T.book + .6 && t < s.T.quip) { k.tag('coins so far', P([-3.2, 0, -3.95]), 's', { k: cl((t - s.T.book - .6) / .3), z: 36 }); k.tag('ways to make £1', P([1.05, 0, -3.95]), 's', { k: cl((t - s.T.book - .6) / .3), z: 36 }); let last = -1; s.NT.forEach((x, i) => { if (t >= x) last = i; }); if (last >= 0 && last < 6) { const a = P([-4.15, .15, LZ(last) - .49]), b = P([4.15, .15, LZ(last) + .49]); k.pts([a, [b[0], a[1]], b, [a[0], b[1]]], 'g', 8, { close: 1 }); } if (past('11@last')) k.tag('+1', P([3.3, .2, LZ(6)]), 'g', { k: on('11@last', .3), z: 46, a: 1 - on('12@4,563', .2) }); }
+    if (t > s.T.book + .6 && t < s.T.quip) { k.tag('coins so far', P([-3.2, 0, -3.57]), 's', { k: cl((t - s.T.book - .6) / .3), z: 36 }); k.tag('ways to make £1', P([1.05, 0, -3.57]), 's', { k: cl((t - s.T.book - .6) / .3), z: 36 }); let last = -1; s.NT.forEach((x, i) => { if (t >= x) last = i; }); if (last >= 0 && last < 6) { const a = P([-4.15, .15, LZ(last) - .49]), b = P([4.15, .15, LZ(last) + .49]); k.pts([a, [b[0], a[1]], b, [a[0], b[1]]], 'g', 8, { close: 1 }); } if (past('11@last')) k.tag('+1', P([3.3, .2, LZ(6)]), 'g', { k: on('11@last', .3), z: 46, a: 1 - on('12@4,563', .2) }); }
   },
 });
 // ------------------------------------------------------------------ 159 · two hands the same. A station clock at night, and a ring of 143 lights round it
@@ -136,10 +138,11 @@ F.QQ159 = lesson({
     const tl = []; for (let j = 0; j < 22; j++) for (let i = -10; i <= 10; i++) tl.push([1.26, .66, .1, (i + j) % 5 ? '#232323' : '#282828', i * 1.32, -7.5 + j * .72, -1]); s.add(bake(tl), B(30, 20, .1, '#131313', 0, -8, -1.1), B(30, .4, 6, '#4a4a4a', 0, -7.6, 1), B(30, .06, .4, '#e8e6de', 0, -7.2, 3.6));
     [-6.2, 6.2].forEach(x => s.add(C(.22, .3, 16, '#3c3c3c', x, -7.5, -.2, 20))); s.add(B(3.4, .2, .8, '#6a6a6a', -2.6, -6.3, 0), B(3.4, .8, .12, '#6a6a6a', -2.6, -5.8, -.4), B(.12, .9, .6, '#3a3a3a', -4.1, -7.2, 0), B(.12, .9, .6, '#3a3a3a', -1.1, -7.2, 0));
     // the clock
-    s.add(B(.3, 3, .3, '#3a3a3a', 0, 3.3, -.6), C(CR_ + .55, CR_ + .55, .5, '#1a1a1a', 0, 0, 0, 96).rx(PI / 2).at(0, 0, -.55), T(CR_ + .5, .09, '#bdbab2', 0, 0, -.02, 96), C(CR_, CR_, .1, '#e8e6de', 0, 0, 0, 96).rx(PI / 2).at(0, 0, -.06));
-    s.add(...N(60, i => i % 5 ? B(.035, .14, .03, '#55534e', 0, -.07, 0).rz(-i / 60 * TAU).at(...pt(i / 60, CR_ - .14, .06)) : null).filter(Boolean)); N(12, i => { const f = face(.7, .55, (g, W, H) => { g.fillStyle = '#e8e6de'; g.fillRect(0, 0, W, H); g.fillStyle = INK; g.font = `${H * .9}px InterX`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(String(i || 12), W / 2, H * .55); }, 200); f.position.set(...pt(i / 12, CR_ - .42, .05)); s.add(f); });
-    const h1 = hand(), h2 = hand(); h1.position.z = .14; h2.position.z = .22; s.add(h1, h2, C(.2, .2, .34, GO, 0, 0, 0, 24).rx(PI / 2).at(0, 0, .12));
-    const lights = N(143, i => { const o = S(.062, GO + '!', ...pt(i / 143, CR_ + .24, .05), 1), x = S(.1, '#ffffff!', ...pt(i / 143, CR_ + .24, .1), 1); s.add(o, x); return [o, x]; });
+    const clock = G(); s.add(clock); const add = (...o) => clock.add(...o);
+    add(B(.3, 3, .3, '#3a3a3a', 0, 3.3, -.6), C(CR_ + .55, CR_ + .55, .5, '#1a1a1a', 0, 0, 0, 96).rx(PI / 2).at(0, 0, -.55), T(CR_ + .5, .09, '#bdbab2', 0, 0, -.02, 96), C(CR_, CR_, .1, '#e8e6de', 0, 0, 0, 96).rx(PI / 2).at(0, 0, -.06));
+    add(...N(60, i => i % 5 ? B(.035, .14, .03, '#55534e', 0, -.07, 0).rz(-i / 60 * TAU).at(...pt(i / 60, CR_ - .14, .06)) : null).filter(Boolean)); N(12, i => { const f = face(.7, .55, (g, W, H) => { g.fillStyle = '#e8e6de'; g.fillRect(0, 0, W, H); g.fillStyle = INK; g.font = `${H * .9}px InterX`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(String(i || 12), W / 2, H * .55); }, 200); f.position.set(...pt(i / 12, CR_ - .42, .05)); add(f); });
+    const h1 = hand(), h2 = hand(); h1.position.z = .14; h2.position.z = .22; add(h1, h2, C(.2, .2, .34, GO, 0, 0, 0, 24).rx(PI / 2).at(0, 0, .12));
+    const lights = N(143, i => { const o = S(.062, GO + '!', ...pt(i / 143, CR_ + .24, .05), 1), x = S(.15, '#ffffff!', ...pt(i / 143, CR_ + .24, .1), 1); add(o, x); return [o, x]; });
     // where the two hands are, in turns
     const T_ = s.T = { three: w(3, 'Most', -.2), swapT: w(3, 'sometimes', -.2), sw: w(3, 'swap', 0), ask: w(4, 'How', -.2), twelve: w(6, 'minute', -.2), both: w(7, 'works', -.2), l0: w(9, '143', -.4), x0: w(10, '11', -.1), quip: s.u[12].s - .45 };
     const run = (t0, d) => eio((s.now_ - t0) / d);
@@ -160,7 +163,7 @@ F.QQ159 = lesson({
     const boss = guest(s, 'm', { x: 330, y: 610, h: 215, yaw: .25 });
     return t => { boss(t); const [a, b] = state(t); h1.rotation.z = -a * TAU; h2.rotation.z = -b * TAU;
       lights.forEach(([o, x], i) => { const on = t > T_.l0 + i / 143 * 1.6, lap = i % 13 === 0, off = lap && t > T_.x0 + (i / 13) * 2.6 / 11; o.visible = on && !off; x.visible = off && t < w(11, 'minus', .3); });
-      const q = cl((t - T_.quip) / .4); oven.visible = q > 0; if (q > 0) place(s, t, oven, { x: 772 + 500 * (1 - eo(q)), y: 690, h: 390, unit: 1.1, up: 0, yaw: -.2, near: .55 }); };
+      const q = cl((t - T_.quip) / .4); oven.visible = q > 0; clock.visible = t < s.gst + .15; if (q > 0) place(s, t, oven, { x: 772 + 500 * (1 - eo(q)), y: 690, h: 390, unit: 1.1, up: 0, yaw: -.2, near: .55 }); };
   },
   draw(k) {
     const { t, s, on, past, P, at } = k, T_ = s.T, [a, b] = s.state(t), C0 = P([0, 0, .4]);
@@ -168,11 +171,11 @@ F.QQ159 = lesson({
     const name = (turn, str, c, r = 1.75) => k.tag(str, P(pt(turn, r)), c, { z: 46 });
     const times = (str, c = 'g') => k.tag(str, [540, C0[1] + 210], c, { z: 52 });
     if (past('2@same') && !past('3@Most')) { const q = on('2@same', .3); for (const x of [a, b]) name(x, 'hand', 'w'); }
-    if (past('3@Most') && !past('3@sometimes')) { name(b, 'hour', 'w'); name(a, 'minute', 'w'); times('only 3:00', 'w'); }
+    if (past('3@Most') && !past('3@sometimes')) { name(b, 'hour', 'w'); name(a, 'minute', 'w'); times('swapped: no such time', 'w'); }
     if (past('3@sometimes') && !past(4)) { const sw = past('3@swap'); name(a, sw ? 'minute' : 'hour', sw ? 'w' : 'g'); name(b, sw ? 'hour' : 'minute', sw ? 'g' : 'w'); times(sw ? 'also real: ' + hm(B_) : 'real time: ' + hm(A_)); }
     if (past(4) && !past(6)) times(`${hm(A_)}  or  ${hm(B_)}?`);
     if (past('6@gone') && !past('7@works')) { arc(0, a, 1.15, 'g', 16); arc(0, b - 1, 2.0, 'w', 10); name(a, 'hour', 'g', 2.55); times('minute: 12 × as far', 'w'); }
-    if (past('7@12') && !past('9@143')) { // twelve times as far, and twelve times as far again
+    if (past('7@12') && t < T_.l0) { // twelve times as far, and twelve times as far again
       const q = on('7@12', .7); arc(0, A_, 1.0, 'g', 14); name(A_, 'A', 'g', 2.4); arc(A_, (B_ - A_) * eio(q), 1.6, 'w', 11, q >= 1); if (q > .6) { name(B_, 'B', 'w', 2.4); name((A_ + B_) / 2, '×12', 'w', .85); } if (past('7@12#2')) { const r = on('7@12#2', .7); arc(B_, (A_ - B_) * eio(r), 2.05, 'g', 11, r >= 1); if (r > .5) name((A_ + B_) / 2, '×12', 'g', 2.55); }
       if (past('7@back') && !past('8@144')) times('back to A'); if (past('8@144') && !past('8@143')) times('× 144 = same spot'); if (past('8@143')) times(past('8@whole') ? 'extra = whole laps' : '144 − 1 = 143'); }
     if (t > T_.l0 && !past(10)) times(`${Math.min(143, Math.floor(cl((t - T_.l0) / 1.6) * 143))} times`);
@@ -183,7 +186,7 @@ F.QQ159 = lesson({
 const WIN = 1, RING = N(10, i => { const a = -PI / 2 + (i - 1) * TAU / 10; return [4.3 * cos(a), -3.3 * sin(a)]; }), ROW = N(10, i => [(i - 4.5) * 1.08, 0]);
 const OTH = [0, 2, 3, 4, 5, 6, 7, 8, 9], AROUND = N(10, i => { if (i === WIN) return [0, 0]; const a = PI / 2 + PI / 9 + OTH.indexOf(i) * TAU / 9; return [4.4 * cos(a), 3.7 * sin(a)]; });
 // every game of the knockout: the two who meet, who goes on, how high it is drawn
-const GAMES = [[0, 1, 1, 1], [2, 3, 3, 1], [5, 6, 6, 1], [7, 8, 8, 1], [3, 4, 4, 2], [8, 9, 9, 2], [1, 4, 1, 3], [6, 9, 6, 3], [1, 6, 1, 4]], LV = l => 1.45 + l * .85;
+const GAMES = [[0, 1, 1, 1], [2, 3, 3, 1], [5, 6, 6, 1], [7, 8, 8, 1], [3, 4, 4, 2], [8, 9, 9, 2], [1, 4, 1, 3], [6, 9, 6, 3], [1, 6, 1, 4]], LV = l => 1.45 + l * .8;
 const person = (c, i) => { const hat = i % 3 === 0 ? C(0, .18, .42, '#d9d7cf', 0, 1.62, 0, 16) : i % 3 === 1 ? S(.27, c, 0, 1.46, -.06, 2) : null; return G(C(.2, .4, 1.05, c, 0, 0, 0, 20), S(.22, c, 0, 1.02, 0, 2).sc(1.5, .8, 1), S(.27, c, 0, 1.4, 0, 2), hat); };
 F.QQ185 = lesson({
   skin: SK.noir, n: 13, ask: 4, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'funk*.55', cy: [800, 920, 650], y0: 992, rowZ: 45, rowH: 62,
@@ -208,7 +211,7 @@ F.QQ185 = lesson({
     const boss = guest(s, 'f', { x: 300, y: 620, h: 215, yaw: .2 });
     const star = person(GO, 0), glasses = G(B(.2, .1, .05, INK, -.13, 0, 0), B(.2, .1, .05, INK, .13, 0, 0), B(.1, .025, .05, INK, 0, .07, 0)).at(0, 1.4, .27); const famous = G(star, glasses); s.add(famous);
     return t => { boss(t); const gq = cl((t - T_.quip) / .4);
-      ppl.forEach(([a, b], i) => { const [x, z] = s.where(i, t), isW = i === WIN && t > T_.crown, q = cl((t - w(2, '10', -.3) - i * .05) / .3), seen = t < w(2, '10', -.3) ? 1 : pop(q); const sc = (t > T_.row && t < T_.round ? .74 : 1) * seen; [a, b].forEach((o, j) => { o.visible = (j === 1) === isW && !(gq > 0); o.position.set(x, 0, z); o.scale.setScalar(Math.max(.001, sc)); }); });
+      ppl.forEach(([a, b], i) => { const [x, z] = s.where(i, t), isW = i === WIN && t > T_.crown, q = cl((t - w(2, '10', -.3) - i * .05) / .3), seen = t < w(2, '10', -.3) ? 1 : pop(q); const sc = (t > T_.row && t < T_.round ? .74 : 1) * seen; [a, b].forEach((o, j) => { o.visible = (j === 1) === isW && !(gq > .6); o.position.set(x, 0, z); o.scale.setScalar(Math.max(.001, sc)); }); });
       shades.visible = t > T_.crown && t < T_.quip; { const [x, z] = s.where(WIN, t), k = t < T_.round ? .74 : 1; shades.position.set(x, 1.4 * k, z + .27 * k); shades.scale.setScalar(k); }
       famous.visible = gq > 0; if (gq > 0) place(s, t, famous, { x: 750 + 500 * (1 - eo(gq)), y: 690, h: 215, unit: .56, up: 1.1, yaw: -.25, near: .55 }); };
   },
