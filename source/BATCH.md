@@ -5,6 +5,8 @@ ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly 
 **27 Dec: what ZL asked for**
 
 - **3:05am:** build the 98 that are left, 5 workers at a time, checked and drawn with the GPU factory (`gpu/README.md`). He's leaving the Legion on and may be awake at 3am to paste PowerShell lines.
+  Start with the groups in `gpu/GROUPS.md` (30 groups, prompt included). First 5 reels through the card together: note the speed for ZL, he wants the real 5-at-once number.
+- **What his analysis of 169 reels says** (whole text: `/home/claude/reel_analysis.txt`). His own priorities come first (Christmas, New Year, 1 Apple, 1 mog battle). Fill the rest of the 10 normal ones with firm merch, the best format: S01 bucket hat, G10 tie at a wedding, S08 tattoo, G08 fleece at the barber, if they're unposted. Quant: trading firms and banks did better than tech, UBS, BCG and Citadel on a small sample, so give the first ones the best slots. Every cover should show a firm.
 - **8:05am:** "schedule a 8am upload of all 200 reels into github and posting of 40 tomorrow of quant reels and 10 or the normal reels, prioritizing christmas and new year based reels and apple fork and mog battle reels (only 1 mog battle reel and apple reel per day tho so only 1 each tmr)". Upload with captions (`/home/claude/cap/captions.txt`) and the A/B tracker (`/home/claude/cap/tracker.csv`), files under 100 MB, hosting branch `quant-reels`. Posts: 50 on simplytk.ai, 15 minutes apart, 40 quant split evenly over styles and endings.
 - The train (`QQ9#3`) was drawn at 13:31 on 26 Dec. Look at it before posting: the view may only change after the answer.
 - The first 102 are being drawn the old way (started 23:53).
