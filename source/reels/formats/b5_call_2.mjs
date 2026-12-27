@@ -140,7 +140,7 @@ F.QQ153 = lesson({
       // the three lists
       LIST.forEach((l, i) => { const x = -224 + i * 80, [hx, hy] = W(x, -148); g.save(); g.fillStyle = '#10182a'; g.beginPath(); g.roundRect(hx - 37, hy - 44, 74, 370, 18); g.fill(); g.fillStyle = COL[i]; g.beginPath(); g.arc(hx, hy - 14, 17, 0, TAU); g.fill(); g.beginPath(); g.roundRect(hx - 22, hy + 6, 44, 24, [20, 20, 6, 6]); g.fill(); g.restore();
         l.forEach((m, j) => { const q = cl((walked - m) / 1.6); if (q <= 0) return; const [px, py] = W(x, -76 + j * 57), cur = walking && j === b[i], gone = walking && j < b[i]; g.save(); g.globalAlpha *= q; if (cur) { g.fillStyle = COL[i]; g.beginPath(); g.roundRect(px - 32, py - 26, 64, 52, 14); g.fill(); } word(g, String(m), px, py + 2, 42, cur ? '#10182a' : gone ? '#56627e' : '#ffffff'); g.restore(); if (gone) { const c = i === 1 && j === 0 ? on('8@cross', .3) : i === 0 && j === 0 ? on('9@move', .3) : 1; if (c > 0) k.seg(px - 30, py + 16, px - 30 + 60 * c, py + 16 - 32 * c, 'r', 8); } }); });
-      if (pick) { pick.forEach((m, i) => ringAt(i, m)); note(k, W, past('6@80') ? '80 mixes!' : 'every mix?', CX - 4, 214, past('6@80') ? 'r' : 'w', on('6@try', .3), past('6@80') ? 40 : 34); }
+      if (pick) { pick.forEach((m, i) => ringAt(i, m)); note(k, W, past('6@80') ? '80 mixes!' : 'every mix?', CX - 4, 214, past('6@80') ? 'r' : 'w', on('6@try', .3), past('6@80') ? 46 : 40); }
       if (past('7@first') && t < w(8)) [0, 1, 2].forEach(i => ringAt(i, LIST[i][0], cl((t - w(7, ['4', '0', '5'][i])) / .25)));
       if (past('8@earliest') && t < w(8, 'next')) { ringAt(1, 0, on('8@earliest', .25), '#e0383e', 36); note(k, W, 'earliest', CX - 150, -256, 'r', on('8@earliest', .25), 38); }
       if (past('9@4#2') && t < w(9, 'move')) ringAt(0, 4, on('9@earliest', .25), '#e0383e', 36);
@@ -248,11 +248,11 @@ F.QQ331 = lesson({
       if (past('6@both') && t < w(7)) note(k, W, '2 hired', 150 * .5, head, 'n', on('6@both', .3), 48);
       if (past('7@third') && t < w(8)) { const i = [0, 1, 4][Math.floor((t - w(7, 'third')) / .45) % 3]; frameOf(i, 'g', 1, 9); note(k, W, '3rd one sets the price', 0, head, 'g', on('7@third', .3), 48); }
       if (past('8@best') && t < w(9)) note(k, W, past('8@£1.33') ? '£4 ÷ 3 = £1.33 a box' : '3 boxes for £4', 0, head, 'g', on('8@best', .3), 48);
-      if (past('9@£1.33') && t < w(10)) { note(k, W, '£1.33 a box for all', 0, head, 'g', on('9@£1.33', .3), 48); for (const i of [2, 3]) note(k, W, '£13.33', colX(i), y0 - 150 * ky, 'n', on('9@10', .3), 42); }
+      if (past('9@£1.33') && t < w(10)) { note(k, W, '£1.33 a box for all', 0, head, 'g', on('9@£1.33', .3), 48); for (const i of [2, 3]) note(k, W, '£13.33', colX(i), y0 - 150 * ky, 'n', on('9@10', .3), 38); }
       if (past('10@other') && t < w(11)) { for (const i of [1, 4]) { frameOf(i, 'r', on('10@other', .3)); note(k, W, `£${WANT[i]} a box`, colX(i), -64 * ky - (i === 4 ? 0 : 70), 'r', on('10@£7', .3), 40); } note(k, W, past('10@worse') ? '21 × £7 = £147' : 'the other 2?', 0, head, 'r', on('10@other', .3), 48); }
       if (past('11@23') && t < w(12)) { note(k, W, '10 + 10 + 3 = 23 boxes', 0, head, 'g', on('11@23', .3), 48); }
       if (past('12@£30.67') && t < w(13)) { note(k, W, 'total £30.67', 0, head, 'n', on('12@£30.67', .3), 60); }
-      if (past('12@£30.67')) for (const i of [0, 2, 3]) note(k, W, i ? '£13.33' : '£4', colX(i), i ? y0 - 150 * ky : top(i) - 86, 'n', on('12@£30.67', .3), 42);
+      if (past('12@£30.67')) for (const i of [0, 2, 3]) note(k, W, i ? '£13.33' : '£4', colX(i), i ? y0 - 150 * ky : top(i) - 86, 'n', on('12@£30.67', .3), 38);
     }
     slide(k, L, '#ffffff', '#14263c');
   },
