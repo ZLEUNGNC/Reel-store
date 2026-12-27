@@ -83,12 +83,12 @@ F.QQ421 = lesson({
     if (t > T.add + .7) { const top = p => P([p ? 2.02 : -2.02, s.colTop(p, t), .5]), A = top(0), B = top(1);
       const level = Math.abs(q.SA - q.SB) < .012, hi = q.SA > q.SB ? 0 : 1;
       [A, B].forEach((c, p) => k.tag(level ? 'equal' : p === hi ? 'higher' : 'lower', [c[0], c[1] - 52], level ? 'n' : p === hi ? 'g' : 's', { z: 48, k: cl((t - (p ? T.same : T.same) + .3) / .25) }));
-      if (t > s.u[8].s && !level) { const x0 = A[0], x1 = B[0], lo = hi ? A : B, up = hi ? B : A, y = up[1]; k.seg(up[0], y, lo[0], y, 'w', 5, { dash: [16, 12] }); k.seg(lo[0], y, lo[0], lo[1], 'r', 10); if (t < T.mid) k.tag('difference', [(x0 + x1) / 2, P([0, 3.0, 0])[1]], 'r', { z: 50 }); }
+      if (t > s.u[8].s && !level) { const x0 = A[0], x1 = B[0], lo = hi ? A : B, up = hi ? B : A, y = up[1]; k.seg(up[0], y, lo[0], y, 'w', 5, { dash: [16, 12] }); k.seg(lo[0], y, lo[0], lo[1], 'r', 10); if (t < T.mid && !(t > T.jump && t < T.slide)) k.tag('difference', [(x0 + x1) / 2, 365], 'r', { z: 50 }); }
       if (level && t > T.eq) { k.seg(A[0], A[1], lerp(A[0], B[0], eo((t - T.eq) / .4)), lerp(A[1], B[1], eo((t - T.eq) / .4)), 'n', 10, { dash: [22, 14] }); }
       if (level && t > T.eq + .3) F4.forEach((f, i) => { const p = foot(i); k.tick(p[0], p[1] + 30, 24, 'n', cl((t - T.eq - .3 - i * .08) / .25)); }); }
-    if (t > T.turn && t < s.u[8].s - .1) k.tag('quarter turn', [540, P([0, 3.0, 0])[1]], 'b', { k: cl((t - T.turn) / .25), z: 58 });
-    if (t > T.jump && t < T.slide) { const y = P([0, 3.45, 0])[1]; k.tag('no sudden jumps', [540, y], 'r', { k: cl((t - T.jump) / .25), z: 50 }); }
-    if (t > T.quarter) k.tag('a quarter turn at most', [540, P([0, 3.1, 0])[1]], 'n', { k: cl((t - T.quarter) / .25), z: 54 });
+    if (t > T.turn && t < s.u[8].s - .1) k.tag('quarter turn', [540, 365], 'b', { k: cl((t - T.turn) / .25), z: 58 });
+    if (t > T.jump && t < T.slide && t < s.u[8].e) { const y = 365; k.tag('no sudden jumps', [540, y], 'r', { k: cl((t - T.jump) / .25), z: 50 }); }
+    if (t > T.quarter) k.tag('a quarter turn at most', [540, 365], 'n', { k: cl((t - T.quarter) / .25), z: 54 });
   },
 });
 // ------------------------------------------------------------------ 427 · chocolate with chilli. A bar stood up on a shelf, the two players peeking over it. A bite takes the whole corner, up and to the right, into somebody's mouth
@@ -151,7 +151,7 @@ F.QQ427 = lesson({
 // ------------------------------------------------------------------ 493 · flipping pancakes. Breakfast: a stack of six on a plate, the bad joins glow red, a spatula slides in and the top turns over
 const PH = .34, PR_ = n => .55 + .2 * n, START = [4, 6, 1, 2, 5, 3], SOL = [5, 4, 6, 3, 5];
 F.QQ493 = lesson({
-  skin: skinOf('30,74,60'), n: 13, ask: 4, feats: ['Quant puzzles', 'Brainteasers', 'Timed OA prep'], step: 12, mood: 'pastel', look: look([.56, .84, .72], [.84, .95, .86]), music: 'quirky*.65', cy: [820, 960, 655], y0: 1000, rowZ: 48, rowH: 62,
+  skin: skinOf('30,74,60'), n: 13, ask: 4, feats: ['Quant puzzles', 'Brainteasers', 'Timed OA prep'], step: 12, mood: 'pastel', look: look([.56, .84, .72], [.84, .95, .86]), music: 'quirky*.65', cy: [820, 880, 665], y0: 1000, rowZ: 48, rowH: 62,
   facts: [['2@6', 'pancakes', '6 sizes', 'g'], ['3@flip', 'a flip', 'all above', 'b'], ['4@fewest', 'goal', 'fewest flips', 'r']],
   work: [['6@4', 'count the bad joins'], ['7@5', 'with the plate: {r|5}'], ['8@one', 'a flip changes only 1 join'], ['9@5', 'so at least {g|5} flips']], answer: ['11@5', '5 flips'],
   set(s) {
@@ -178,7 +178,7 @@ F.QQ493 = lesson({
     s.bad = (j, t) => { const { o } = s.order(t); return Math.abs(o[j - 1] - (j < 6 ? o[j] : 7)) !== 1; };
     s.shown = (j, t) => { const e = T.J.find(q => q[0] === j); return e && t >= e[1]; };
     s.sfx.push(...fl.flatMap(f => [{ n: 'slide', t: f.t - .3, g: .3 }, { n: 'whoosh', t: f.t, g: .35 }, { n: 'thud', t: f.t + f.d, g: .3 }]), ...T.J.map(q => ({ n: 'pop', t: q[1], g: .45 })), { n: 'click', t: T.in8, g: .6 });
-    orbit(s, [sg.key, [{ t: 1.0 }, { at: [0, 1.5, 0], az: 0, el: 13, h: 9.2, fov: 26 }, 1.6]], .15);
+    orbit(s, [sg.key, [{ t: 1.0 }, { at: [0, 1.75, 0], az: 0, el: 13, h: 10, fov: 26 }, 1.6]], .15);
     return t => { sg.tick(t); const { o, on } = s.order(t), g = s.gap(t);
       o.forEach((n, j) => { const c = cakes[n - 1], p = s.cakeAt(j, t); let hop = 0; const k = (t - T.six - j * .07) / .35; if (k > 0 && k < 1) hop = .25 * sin(PI * k); c.position.set(p.x, p.y + hop, 0); c.rotation.z = p.a; });
       bands.forEach((m, i) => { const j = i + 1, show = s.shown(j, t) && s.bad(j, t) && !(on && j <= on.k); m.visible = show; if (!show) return; const r = j < 6 ? Math.min(PR_(o[j - 1]), PR_(o[j])) : PR_(o[5]); m.scale.set(r + .06, g * .8, r + .06); m.position.set(0, s.Y(j - 1, g) - PH / 2 - g * .9, 0); });
@@ -192,7 +192,7 @@ F.QQ493 = lesson({
     const jp = j => P([0, s.Y(j - 1, g) - PH / 2 - g / 2, 0]), right = j => P([j < 6 ? Math.max(PR_(o[j - 1]), PR_(o[j])) : 1.95, s.Y(j - 1, g) - PH / 2 - g / 2, 0]);
     const count = [1, 2, 3, 4, 5, 6].filter(j => s.shown(j, t) && s.bad(j, t)).length;
     if (t < s.u[9].s) T.J.forEach(([j, w], i) => { if (t < w || (on && j <= on.k)) return; const p = right(j); k.disc(String(i + 1), Math.min(990, p[0] + 55), p[1], 30, 'r', { k: cl((t - w) / .22), tc: '#ffffff' }); });
-    const hi = s.Y(0, g) + .95, head = [540, P([0, hi, 0])[1]];
+    const head = [540, 336];
     if (t > T.slide && t < s.u[3].s) k.tag(t > T.flip ? 'all above flips over' : 'spatula under any one', head, 'b', { k: cl((t - T.slide) / .25), z: 56 });
     if (t > T.five && t < s.u[7].s) k.tag('5 bad joins', head, 'r', { k: cl((t - T.five) / .25), z: 68 });
     if (t > T.one && t < s.u[8].s) { if (t < T.turn8) { const p = jp(4); if (t > T.in8) { const a = right(4); k.seg(a[0] - 500, p[1], a[0] + 20, p[1], 'g', 12); k.tag('only this join changes', head, 'g', { k: cl((t - T.in8) / .25), z: 56 }); } else k.tag('1 flip, 1 join', head, 'g', { k: cl((t - T.one) / .25), z: 60 }); } else k.tag('these stay together', head, 'n', { k: cl((t - T.turn8) / .25), z: 56 }); }
