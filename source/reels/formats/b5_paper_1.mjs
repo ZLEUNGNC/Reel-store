@@ -84,7 +84,7 @@ F.QQ55 = lesson({
     const b = T.best(t); if (b > 0) { line(along(BEST, b), 'g', 14);
       const lab = (str, q, after, dy = 0) => k.tag(str, S2(q), 'g', { z: 48, dy, k: cl((b - after) / .15) });
       const end = BEST[BEST.length - 1], e2 = BEST[BEST.length - 2];
-      if (t < T.a9) { lab('1.15', [RO * .52, 0], T.d0 - .05, 40); lab('0.58', [1.08, .3], T.d1 - .05); lab('3.67', [-.86, .5], T.d2 - .3); lab('1 km', [(end[0] + e2[0]) / 2, (end[1] + e2[1]) / 2], T.d3 - .05, 44); }
+      if (t < T.a9) { lab('1.15', [RO * .52, 0], T.d0 - .05, 40); lab('0.58', [1.08, .3], T.d1 - .05); lab('3.67', [-.86, .5], T.d2 - .3); lab('1 km', [(end[0] + e2[0]) / 2, (end[1] + e2[1]) / 2], T.d3 - .05, -46); }
       if (t > T.c7 + .8 && t < T.r8 + .3) { const p = S2(arcP(A55)); k.disc('', p[0], p[1], 20, 'w'); k.tag('touch', [p[0], p[1] - 62], 'w', { z: 46 }); }
       if (t > s.wt(8, 'half') && t < T.l8) k.tag('just over half', S2([0, .42]), 'g', { z: 52 }); }
     // every road crosses it
