@@ -134,6 +134,7 @@ F.QQ410 = lesson({
     if (t < joking(s) + .3) {
       if (t > w(2, 'vote') && t < s.u[5].s - .3) k.tag('vote: bins', W(0, 170 * ky), 'w', { k: cl((t - w(2, 'vote')) / .3), z: 44 });
       if (past('3@power') && t < s.u[5].s - .3) BX4.forEach((x, i) => k.tag('power?', W(x, -70 * ky), 'p', { k: cl((t - w(3, 'power') - i * .1) / .3), z: 44 }));
+      if (t >= w(5, '10') - .1 && t < s.u[5].s + 1) { const off = 1 - cl((t - w(6, 'about#2') + .1) / .25); if (t < w(5, '40') - .1) k.tag('10 votes', W(0, -70 * ky), 'w', { k: on('5@10', .3), z: 56 }); ['40', '30', '20', '10'].forEach((n, i) => { const at = w(5, i === 3 ? '10#2' : n); if (t < at - .05) return; k.tag(n + '%?', W(BX4[i], -70 * ky), 'w', { k: cl((t - at) / .25), z: 48, a: off }); if (t > w(6, 'votes') - .1) { const [x, y] = W(BX4[i], -70 * ky); k.cross(x, y, 34, 'r', cl((t - w(6, 'votes') + .1) / .3) * off, 11); } }); }
       const go = s.goes.find(g => t >= g.a && t < g.b);
       if (go) { const done = go.list.filter(([at]) => t >= at + .42), sum = done.reduce((a, [, i]) => a + V[i], 0), last = go.list[2]; if (sum) k.tag(`${sum}`, W(200, 262 * ky - sum * UNIT - 58), sum >= 6 ? 'n' : 'w', { z: 58 }); if (t > last[0] + .65) k.tag('tips it!', W(Math.min(282, Math.max(-282, BX4[last[1]])), -100 * ky), 'n', { k: cl((t - last[0] - .65) / .3), z: 48 }); }
       if (t > T_.grid + .2 && t < T_.sort) k.tag('24 orders', W(0, -75 * ky), 'w', { k: on('8@24', .3), z: 56 });
