@@ -2,7 +2,7 @@
 This floor's got 16 tiles. It's 4 by 4. You start in one corner, and you've got to finish in the opposite one.
 You want to mop every tile exactly once. And you can't go diagonally.
 ? Can it be done?
-You could try it. And you'd always end up with one tile left over, or you finish in the wrong place.
+You could try it. But there's always a tile left over, or you finish in the wrong place.
 So here's why. Colour the tiles in, like a chessboard.
 Every step takes you from a dark tile to a light one. Or from a light one to a dark one. It's always the other colour.
 You start on a dark one. So that's tile 1. Tile 2's light. Tile 3's dark. So all of the odd ones are dark, and all of the even ones are light.

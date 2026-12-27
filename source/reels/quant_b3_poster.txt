@@ -5,7 +5,7 @@ n: This floor's got {sixteen|16} tiles. It's {four|4} by {four|4}. You start in 
 n: You want to mop every tile exactly once. And you can't go diagonally.
 n: Can it be done?
 n: Pause the video, try it yourself, and follow for more puzzles.
-n: You could try it. And you'd always end up with one tile left over, or you finish in the wrong place.
+n: You could try it. But there's always a tile left over, or you finish in the wrong place.
 n: So here's why. Colour the tiles in, like a chessboard.
 n: Every step takes you from a dark tile to a light one. Or from a light one to a dark one. It's always the other colour.
 n: You start on a dark one. So that's tile {one|1}. Tile {two|2}'s light. Tile {three|3}'s dark. So all of the odd ones are dark, and all of the even ones are light.
