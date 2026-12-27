@@ -2,7 +2,13 @@
 
 ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly over the 11 styles and over two endings, on top of the 25 already made.
 
-**State, 27 Dec 4:20am (this wins over older lines below):** the first 102 are drawn, opened and looked at, the train included (it's fine to post). 80 of the last 98 are built, checked and in `gpu/queue.txt`. Being written: groups 22, 26, 27, 28 of `gpu/GROUPS.md`. Not started: groups 29 and 30 (QQ383 QQ417 QQ14, QQ200 QQ466 QQ402), left until the 8am reset on purpose. Send finished scenes with `/home/claude/tools/ship2.sh "QQ.." "message"`. Five at once on the card: about 16 seconds a reel. The first 102 finished videos are already copied to `/mnt/user-data/uploads/finished` in the workspace.
+**State, 27 Dec 4:25am, 7% of the usage left (this wins over everything below):**
+
+- Quant: the first 102 are drawn and looked at (the train too, fine to post). 80 of the last 98 are drawn and their sheets were looked at.
+- **The last 18 are sent to the card WITHOUT anyone looking at their pictures**, to save usage: QQ401 457 108 437 36 320 436 235 126, then QQ310 115 445 383 417 14 200 466 402. At 8:05 look at each finished video first. Things to look for: the question covering the top of the scene after the pause, a caption running into the board, words hidden behind the board. Fix, then `QQ..#2` in `gpu/queue.txt`. If one isn't in the queue it didn't pass the checks or wasn't finished: see `gpu/GROUPS.md` 22, 26 to 30.
+- **ZL, 4:18am:** put the finished reels on GitHub, and the ram pump scripts, voices and scenes too. He's asleep now.
+- **Ram pump reels (ZL, 4:19am: "treat the 5 ram pump reels as normal production, but let me see them tmr basically").** So GitHub is fine, but nothing goes on Coconut until he has watched them. IDs 901 to 905, scripts in `reels/quant_ram.txt`, voices being recorded by the GitHub job. Still to do: word timings (`core/voice.py align` with ONLY=901,..), one new scene file `reels/def_9.mjs` in the old 3D style (like `def_S.mjs`, one shared ram pump prop that clacks), then the card, then show him. All 20 scripts: `/home/claude/ram/ram_pump_20.txt`.
+- The ram pump trend: a wave of near-identical shorts from the last few weeks, all opening like "Your water tank sits 150 feet above a river. No motor, no fuel, no electricity. So how do you get the water up there?" The five scripts now open with a take on that. No separate meme page was found.
 
 **27 Dec: what ZL asked for**
 
