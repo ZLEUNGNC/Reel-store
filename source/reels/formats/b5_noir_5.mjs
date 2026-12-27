@@ -101,7 +101,7 @@ F.QQ383 = lesson({
       if (past('4@find') && !past(6)) k.tag('where is it?', P([0, .6, 0]), 'g', { k: on('4@find', .25), z: 64 });
     }
     // the six cuts, each with its answer
-    if (t > M.one && !past(13)) {
+    if (t > M.one && t < s.gst - .1) {
       const flipped = t > M.flip + .25, par = PAR(flipped);
       CUTS.forEach((b, j) => {
         const born = j === 0 ? M.one : M.six + j * M.step; if (t < born) return;
@@ -118,12 +118,12 @@ F.QQ383 = lesson({
     if (M.hi === 2 && t > M.count && t < M.six) k.tag(t > M.odd ? `${M.total} heads: ${M.total % 2 ? 'odd' : 'even'}` : `${M.ncount}`, P([0, .8, 2.2]), 'g', { z: 62 });
     if (past('8@any') && !past(9)) k.tag('2×2×2×2×2×2 = 64', P([0, .8, 0]), 'g', { k: on('8@any', .25), z: 60 });
     if (past('10@Flip') && !past(11)) k.tag('this one', P([CX(FIX), 1.5, CZ(FIX)]), 'g', { k: on('10@Flip', .25), z: 56 });
-    if (t > M.found && !past(13)) k.tag('the key', P([CX(KEY), 1.9, CZ(KEY)]), 'g', { k: cl((t - M.found) / .25), z: 60 });
+    if (t > M.found && !past(13)) k.tag('the key', P([CX(KEY), .5, CZ(KEY) + 1.1]), 'g', { k: cl((t - M.found) / .25), z: 60 });
   },
 });
 
 // ------------------------------------------------------------------ 417 · two padlocks. Two front doors on a wet street at night, the box going between them and a gloved hand waiting in the middle
-const padlock = c => { const sh = T(.17, .05, '#d9d7cf', 0, .36, 0, 20, null, PI), legs = G(...[-1, 1].map(q => B(.1, .14, .1, '#d9d7cf', q * .17, .24, 0))); const top = G(sh, legs); const o = G(R(.56, .42, .2, c, 0, -.14, 0, .07), top, S(.05, '#0a0a0a', 0, .1, .11, 1), B(.04, .12, .02, '#0a0a0a', 0, -.04, .105)); o.top = top; return o; };
+const padlock = c => { const sh = T(.17, .05, '#d9d7cf', 0, .36, 0, 20, undefined, PI), legs = G(...[-1, 1].map(q => B(.1, .14, .1, '#d9d7cf', q * .17, .24, 0))); const top = G(sh, legs); const o = G(R(.56, .42, .2, c, 0, -.14, 0, .07), top, S(.05, '#0a0a0a', 0, .1, .11, 1), B(.04, .12, .02, '#0a0a0a', 0, -.04, .105)); o.top = top; return o; };
 const bigKey = c => G(T(.2, .065, c, -.32, 0, 0, 24), B(.6, .1, .1, c, .16, -.05, 0), B(.1, .2, .1, c, .41, -.22, 0), B(.09, .14, .1, c, .23, -.17, 0));
 F.QQ417 = lesson({
   skin: SK.noir, n: 13, ask: 4, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'heist*.6', cy: [820, 900, 655], y0: 992, rowZ: 45, rowH: 63,
@@ -204,7 +204,7 @@ F.QQ417 = lesson({
     if (t > M.safe + .5 && t < M.go4) k.tag('still locked', p(-1.3, 2.5), 'g', { k: cl((t - M.safe - .5) / .25), z: 54 });
     if (past('10@only') && !past('10@key')) k.tag('only theirs', over(2.5), 'g', { k: on('10@only', .25), z: 54 });
     if (past('11@there') && !past(12)) {
-      [['11@there', 1, 3.85, '1. there'], ['11@back', -1, 3.15, '2. back'], ['11@there#2', 1, 2.45, '3. there again']].forEach(([wd, d, y, str]) => { if (!past(wd)) return; const a = p(-1.6 * d, y), b = p(1.6 * d, y); k.arrow(a[0], a[1], b[0], b[1], 'g', 12, { k: on(wd, .45) }); k.tag(str, [540, a[1] - 34], 'w', { k: on(wd, .3), z: 46 }); });
+      [['11@there', 1, 3.3, '1. there'], ['11@back', -1, 2.6, '2. back'], ['11@there#2', 1, 1.9, '3. there again']].forEach(([wd, d, y, str]) => { if (!past(wd)) return; const a = p(-1.6 * d, y), b = p(1.6 * d, y); k.arrow(a[0], a[1], b[0], b[1], 'g', 12, { k: on(wd, .45) }); k.tag(str, [540, a[1] - 34], 'w', { k: on(wd, .3), z: 46 }); });
     }
     if (t > M.go2 && !past(12)) { const n = t > M.go4 ? 3 : t > M.go3 ? 2 : 1; if (!past(11)) k.tag(`trip ${n}`, p(M.x, -.12, 1.4), 'w', { z: 46 }); }
   },
@@ -236,7 +236,7 @@ F.QQ14 = lesson({
     const halo = G(...[-1, 1].flatMap(q => [B(1.55, .08, .09, GO + '!', 0, 0, q * .5), B(.09, .08, 1.09, GO + '!', q * .76, 0, 0)])); s.add(halo);
     const at0 = [0, 0, -.35];
     const k0 = hang(s, 'NOMURA', 'Gloves in the dark #14', at0, 20, 52);
-    view(s, [k0, cam({ t: .95 }, at0, 23, 56, -16, 34, 1.3), cam({ t: 2.6 }, at0, 20.5, 52, 0, 34, 1.3), cam(4, at0, 20.5, 56, 0, 34, 1), cam({ t: s.u[5].s - .82 }, [0, 0, -.55], 21.5, 62, 0, 34, 1)], .08);
+    view(s, [k0, cam({ t: .95 }, at0, 23, 56, -16, 34, 1.3), cam({ t: 2.6 }, at0, 20.5, 52, 0, 34, 1.3), cam(4, at0, 20.5, 56, 0, 34, 1), cam({ t: s.u[5].s - .82 }, [0, 0, -.7], 22, 62, 0, 34, 1)], .08);
     const dark = w(2, 'out', -.1), dOpen = w(2, 'drawer', -.3), black = w(2, 'black', -.25), brown = w(2, 'brown', -.25), mix = w(2, 'mixed', -.2);
     const need = w(3, '2', -.1), lft = w(3, 'left', -.1), rgt = w(3, 'right', -.1);
     const socks0 = w(6, 'socks', -.15), three = w(6, '3', -.1), glv = w(6, 'glove', -.15), sortT = s.u[5].s + .1;
@@ -245,7 +245,7 @@ F.QQ14 = lesson({
     const out = N(20, i => i < 3 ? one[i] : i < 10 ? k8 + (i - 3) / 7 * Math.max(.5, k8b - k8 - .4) : k8b + (i - 10) / 10 * Math.max(.5, k8e - k8b - .2));
     const next = w(9, 'comes', -.15), ans = w(10, '21', -.2);
     s.my = { dark, lft, rgt, three, glv, out, k8, k8b, next, ans, need };
-    const ROW = (i) => [(i % 10 - 4.5) * .6, i < 10 ? -3.15 : -2.05];
+    const ROW = (i) => [(i % 10 - 4.5) * .6, i < 10 ? -2.7 : -1.68];
     s.sfx.push({ n: 'click', t: dark, g: .9 }, { n: 'slide', t: dOpen, g: .5 }, ...out.map(t => ({ n: 'swish', t, g: .2 })), { n: 'wrong', t: w(8, 'pair', -.1), g: .25 }, { n: 'swish', t: next, g: .4 }, { n: 'ding', t: ans, g: .45 }, ...N(3, i => ({ n: 'pop', t: socks0 + i * .12, g: .3 })));
     const quip = guest(s, 'v', { from: 'below', x: 500, y: 600, h: 225 });
     return t => {
@@ -254,15 +254,15 @@ F.QQ14 = lesson({
         const sh = eio((t - mix) / .8); let x = lerp((j - 4.5) * .55, m[0], sh), z = lerp((kind - 1.5) * .5 - .1, m[1], sh) + DZ, y = lerp(.02 * kind, m[3] + .06 * (i % 3), sh) + 1.8 * (1 - q) ** 2, ry = m[2] * sh, sc = .74;
         // once the working starts the drawer is tidied, so what is left can be seen
         const so = eio((t - sortT - j * .03) / .7); x = lerp(x, (j - 4.5) * .58, so); z = lerp(z, DZ + [-.95, .05, -.3, .72][kind], so); y = lerp(y, kind * .02, so); ry = lerp(ry, 0, so);
-        if (kind < 2) { const n = kind * 10 + j, e = eio((t - out[n]) / .55); if (e > 0) { const [tx, tz] = ROW(n); x = lerp(x, tx, e); z = lerp(z, tz, e); y = lerp(y, 0, e) + 1.6 * sin(PI * e); ry *= 1 - e; sc = lerp(.74, .78, e); } }
+        if (kind < 2) { const n = kind * 10 + j, e = eio((t - out[n]) / .55); if (e > 0) { const [tx, tz] = ROW(n); x = lerp(x, tx, e); z = lerp(z, tz, e); y = lerp(y, 0, e) + 1.6 * sin(PI * e); ry *= 1 - e; sc = lerp(.74, .78, e); } if (n === 9) { const f = eio((t - ans) / .5); x = lerp(x, -.55, f); z = lerp(z, -.25, f); y = lerp(y, .6, f); sc = lerp(sc, 1.2, f); } }
         else { const up = eio((t - sortT - .9) / .5); z = lerp(z, DZ + (kind === 2 ? -.5 : .5), up * cl(so));
-          if (kind === 2 && j === 4) { const e = eio((t - next) / .7); if (e > 0) { x = lerp(x, 1.1, e); z = lerp(z, -.75, e); y = lerp(y, 1.1, e); sc = lerp(.74, 1.25, e); const f = eio((t - ans) / .5); x = lerp(x, -1.62, f); z = lerp(z, -3.15, f); y = lerp(y, .35, f); sc = lerp(sc, .82, f); } } }
+          if (kind === 2 && j === 4) { const e = eio((t - next) / .7); if (e > 0) { x = lerp(x, 1.1, e); z = lerp(z, -.75, e); y = lerp(y, 1.1, e); sc = lerp(.74, 1.25, e); const f = eio((t - ans) / .5); x = lerp(x, .55, f); z = lerp(z, -.25, f); y = lerp(y, .6, f); sc = lerp(sc, 1.2, f); } } }
         o.visible = q > 0; o.position.set(x, y, z); o.rotation.y = ry; o.scale.setScalar(sc); });
       // a pair you can wear
       demo.forEach((o, i) => { const born = i ? rgt : lft, q = cl((t - born) / .35); o.visible = t > born && t < s.u[5].s - .1; o.position.set((i ? .8 : -.8), 1.5, -1.3); o.scale.setScalar(1.25 * Math.max(.01, back(q))); });
       socks.forEach((o, i) => { const q = cl((t - socks0 - i * .12) / .3); o.visible = t > socks0 + i * .12 && t < glv; o.position.set((i - 1) * 1.25, 1.2, -1.6); o.scale.setScalar(1.2 * Math.max(.01, back(q))); });
       two.forEach((o, i) => { o.visible = t > glv && t < s.u[6].s - .1; o.position.set((i ? .8 : -.8), 1.2, -1.6); if (i) o.position.x = .8; o.scale.setScalar(1.25 * Math.max(.01, back(cl((t - glv) / .35)))); });
-      halo.visible = t > ans + .4; halo.position.set(-1.62, .45, -3.15); halo.scale.set(.55, 1, 1.1);
+      halo.visible = t > ans + .4; halo.position.set(0, .9, -.25); halo.scale.set(1.5, 1, 1.2);
       quip(t);
       if (t < s.gst) { s.P.v.root.visible = false; if (t > dark && t < s.u[3].s - .1) stand(s.P.v, 2.1, -1, -2.9, 1.7, -.3); }
     };
@@ -273,15 +273,15 @@ F.QQ14 = lesson({
     if (t > M.dark && !past(11)) { const a = cl((t - M.dark) / .15) * lerp(.8, .35, eio((t - s.u[5].s + .8) / .8)); const c = p(0, 0, 0), gr = g.createRadialGradient(c[0], c[1] - 60, 260, c[0], c[1] - 60, 820); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(1, `rgba(0,0,0,${a})`); g.fillStyle = gr; g.fillRect(0, 0, 1080, 1920); }
     if (past('2@pairs') && !past('2@mixed')) { k.tag('10 black pairs', p(0, 1.6, -.6), 'w', { k: on('2@pairs', .25), z: 54 }); if (past('2@brown')) k.tag('10 brown pairs', p(0, .6, 1.5), 'g', { k: on('2@brown', .25), z: 54 }); }
     if (past('3@wear') && !past(4)) { if (past('3@colour')) k.tag('same colour', p(0, 2.9, -1.3), 'w', { k: on('3@colour', .25), z: 54 }); if (past('3@left')) k.tag('left', p(-.9, 1.4, -.2), 'w', { k: on('3@left', .25), z: 50 }); if (past('3@right')) k.tag('right', p(.9, 1.4, -.2), 'w', { k: on('3@right', .25), z: 50 }); }
-    if (t > M.three && t < M.glv) k.tag('socks: 3', p(0, 2.6, -1.6), 'g', { k: cl((t - M.three) / .25), z: 64 });
-    if (past('6@fits') && !past(7)) { const c = p(0, 1.2, -1.6); k.cross(c[0], c[1], 110, 'w', on('6@fits', .3), 22); k.tag('2 lefts: no good', p(0, 2.8, -1.6), 'w', { k: on('6@fits', .25), z: 56 }); }
+    if (t > M.three && t < M.glv) k.tag('socks: 3', p(0, .4, -.1), 'g', { k: cl((t - M.three) / .25), z: 64 });
+    if (past('6@fits') && !past(7)) { const c = p(0, 1.2, -1.6); k.cross(c[0], c[1], 110, 'w', on('6@fits', .3), 22); k.tag('2 lefts: no good', p(0, .4, -.1), 'w', { k: on('6@fits', .25), z: 56 }); }
     const n = M.out.filter(x => t > x + .3).length;
     if (n > 0 && !past(11)) { const tot = t > M.ans + .4 ? 21 : n; k.tag(`${tot} out`, [540, 372], 'g', { z: 72 }); }
-    if (past('8@black') && !past(11)) k.tag('10 black L', p(-1.6, .2, -3.95), 'w', { k: on('8@black', .25), z: 46 });
-    if (past('8@brown') && !past(11)) k.tag('10 brown L', p(1.6, .2, -3.95), 'g', { k: on('8@brown', .25), z: 46 });
-    if (past('8@pair') && !past(9)) k.tag('no pair yet', p(0, .8, -.6), 'w', { k: on('8@pair', .25), z: 60 });
+    if (past('8@black') && !past(11)) k.tag('10 black L', p(-1.5, .3, -.75), 'w', { k: on('8@black', .25), z: 46 });
+    if (past('8@brown') && !past(11)) k.tag('10 brown L', p(1.5, .3, -.75), 'g', { k: on('8@brown', .25), z: 46 });
+    if (past('8@pair') && !past(9)) k.tag('no pair yet', p(0, .6, .2), 'w', { k: on('8@pair', .25), z: 60 });
     if (past('9@right') && !past(10)) k.tag('only R left', p(0, .5, 1.9), 'g', { k: on('9@right', .25), z: 56 });
-    if (past('9@match') && t < M.ans) k.tag('a pair!', p(1.1, 2.4, -.75), 'g', { k: on('9@match', .25), z: 62 });
+    if (past('9@match') && t < M.ans) k.tag('a pair!', p(1.1, 2, -.75), 'g', { k: on('9@match', .25), z: 62 });
   },
 });
 export default F;
