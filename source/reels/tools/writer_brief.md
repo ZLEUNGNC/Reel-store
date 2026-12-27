@@ -10,6 +10,8 @@ Read `reels/WRITERS.md` first and follow it. It says exactly what else to read, 
 - Put all your reels in the one new file named in your task. Don't touch any other file. No git, no voices, no full renders.
 - The computer has 2 cores and 4 other writers are using them. One command at a time, nothing in the background.
 
+**Checking:** follow "Making a scene" in `gpu/README.md`: the label check first, then a sheet drawn by the laptop. Two looks a reel at most.
+
 **Keep it cheap. We run out of allowance otherwise.**
 
 1. Read only what `WRITERS.md` names, once. Use line ranges and grep.

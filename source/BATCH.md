@@ -2,6 +2,13 @@
 
 ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly over the 11 styles and over two endings, on top of the 25 already made.
 
+**27 Dec: what ZL asked for**
+
+- **3:05am:** build the 98 that are left, 5 workers at a time, checked and drawn with the GPU factory (`gpu/README.md`). He's leaving the Legion on and may be awake at 3am to paste PowerShell lines.
+- **8:05am:** "schedule a 8am upload of all 200 reels into github and posting of 40 tomorrow of quant reels and 10 or the normal reels, prioritizing christmas and new year based reels and apple fork and mog battle reels (only 1 mog battle reel and apple reel per day tho so only 1 each tmr)". Upload with captions (`/home/claude/cap/captions.txt`) and the A/B tracker (`/home/claude/cap/tracker.csv`), files under 100 MB, hosting branch `quant-reels`. Posts: 50 on simplytk.ai, 15 minutes apart, 40 quant split evenly over styles and endings.
+- The train (`QQ9#3`) was drawn at 13:31 on 26 Dec. Look at it before posting: the view may only change after the answer.
+- The first 102 are being drawn the old way (started 23:53).
+
 **Where it's got to (26 Dec, 11pm)**
 
 - 102 of the 200 are built, checked and in `queue.txt`, with `QQ9#3` (the train). None are drawn yet: ZL starts the loop when he has the Legion.
