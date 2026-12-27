@@ -3,7 +3,7 @@ The key comes from the repository's secret FISH_API_KEY. It is never printed or 
 Which lines: every file named in voices/todo*.txt that is in voices/lines.json and not yet in voices/fish/."""
 import glob, json, os, sys, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
-H = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(H, 'fish'); os.makedirs(OUT, exist_ok=True); KEY = os.environ.get('FISH_API_KEY', '').strip(); CAP = 1000
+H = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(H, 'fish'); os.makedirs(OUT, exist_ok=True); KEY = os.environ.get('FISH_API_KEY', '').strip(); CAP = int(os.environ.get('CAP') or 1000)
 if not KEY: sys.exit('There is no FISH_API_KEY secret in this repository yet. Add it under Settings > Secrets and variables > Actions.')
 want = {x for f in glob.glob(os.path.join(H, 'todo*.txt')) for x in open(f, encoding='utf-8').read().split()}
 L = [l for l in json.load(open(os.path.join(H, 'lines.json'), encoding='utf-8')) if l['file'] in want and not os.path.exists(os.path.join(OUT, l['file'] + '.mp3'))][:CAP]; stop = []; bad = []

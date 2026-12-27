@@ -39988,5 +39988,1970 @@
 "file": "grandpa_c3fa9dab6b8e",
 "voice": "86d2e997840443a1832c999ee71468b2",
 "text": "Nobody ever rings me."
+},
+{
+"file": "rp_4b53fb4605b5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There's a raft, and it's a triangle. All three sides are the same length."
+},
+{
+"file": "rp_f6bdbaafcf7a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You're standing somewhere on it. You're three metres from one corner, four from another one, and five from the last one."
+},
+{
+"file": "rp_e78b081e4a43",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How long's each side?"
+},
+{
+"file": "rp_2797fd45abd5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "three, four and five. That's a famous right angled triangle. But these three lines all come out of the same spot. So they don't make a triangle at all."
+},
+{
+"file": "rp_009be6e89d8d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So make them. Take a copy of the raft, and spin it round one of the corners, by sixty degrees."
+},
+{
+"file": "rp_59538cda11d2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "All the sides are the same. So this side lands exactly on top of that one."
+},
+{
+"file": "rp_ec41e682e908",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Your three metre line spins as well. The old one and the new one are both three, with sixty degrees in between. So that's a little triangle with every side three."
+},
+{
+"file": "rp_719d210f8719",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And now look at what's next to it. This side's three. This one's four. And this one's five. There's your right angle."
+},
+{
+"file": "rp_02e5385c768e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the whole angle here is sixty plus ninety. That's one hundred and fifty."
+},
+{
+"file": "rp_e7f40a69e75a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now you know two sides, and the angle in between them. That gives you the last one."
+},
+{
+"file": "rp_b9ba844df9bf",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is about six point seven seven metres."
+},
+{
+"file": "scot_11d38e8efff6",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "Which way's the shore?"
+},
+{
+"file": "rp_b558353e988f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "three people are standing on the edge of a round raft. They weigh sixty, seventy and ninety kilos."
+},
+{
+"file": "rp_e8e2adcba8f1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Where should they stand, so that it doesn't tip over?"
+},
+{
+"file": "rp_6d4afd470a8f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If they all weighed the same, you'd just space them out evenly. But the heavy one would tip that over."
+},
+{
+"file": "rp_81e2ab976b9c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So think of each person as an arrow. It points out from the middle, and it's as long as they are heavy."
+},
+{
+"file": "rp_7927893de19f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "For the raft to be level, all three of the arrows have to cancel out."
+},
+{
+"file": "rp_fcd2aeac0736",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So put them end to end. sixty, then seventy, then ninety. If they cancel out, you get back to where you started. So they've got to make a closed triangle."
+},
+{
+"file": "rp_cf2ec5b4229b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And there's only one triangle with sides of sixty, seventy and ninety."
+},
+{
+"file": "rp_5e747b57cff1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So now you just read off the angles. The two lighter ones need to be quite close together. That's ninety three degrees apart."
+},
+{
+"file": "rp_a21967139de1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then it's one hundred and thirty eight on one side of the heavy one, and one hundred and twenty nine on the other."
+},
+{
+"file": "rp_540e56731c0f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is ninety three, one hundred and thirty eight and one hundred and twenty nine degrees apart."
+},
+{
+"file": "frwoman_55f3873b9c02",
+"voice": "a9bd89d93bd24c91aa18fe2be835d07d",
+"text": "Nobody sneeze."
+},
+{
+"file": "rp_ad2fd5a29fb8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You're standing here, taking a photo. Your camera can see a quarter of a circle."
+},
+{
+"file": "rp_1a8c5bb53b45",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You've got six friends. One of them's standing right next to you, so they're always in it."
+},
+{
+"file": "rp_d48383e37dbf",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the most friends you can fit in one photo?"
+},
+{
+"file": "rp_9b081290bde1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It doesn't matter how far away they are. All that matters is the direction."
+},
+{
+"file": "rp_9c0affc91506",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So draw a line from you to each of them. And write down the angle."
+},
+{
+"file": "rp_323cd7657f66",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "This one's at zero. These two are both at forty five, one behind the other. This one's at ninety. And this one's at one hundred and thirty five."
+},
+{
+"file": "rp_615b68628efc",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now spin the camera round, slowly. It covers ninety degrees. So start it at zero, and it goes up to ninety."
+},
+{
+"file": "rp_c4b344bdefed",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That catches zero, forty five, forty five and ninety. So that's four of them."
+},
+{
+"file": "rp_67cf61723c3e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If you spin it on to get the last one, you go from forty five to one hundred and thirty five. That's four as well. You gain one, and you lose one."
+},
+{
+"file": "rp_72dc00a1b586",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So four is the best you can do. And then add on the one who's right next to you."
+},
+{
+"file": "rp_e7f9dbba5fd5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is five friends."
+},
+{
+"file": "frgirl_756286c74102",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "My eyes were shut."
+},
+{
+"file": "priya_7b734d0cef9c",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "You're stuck, and you need to fly home. But you're only allowed to change planes once."
+},
+{
+"file": "priya_77d6892f6c15",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "The numbers show what each flight costs. And they only go one way."
+},
+{
+"file": "priya_3f9e78a17e84",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "What's the cheapest way to get there?"
+},
+{
+"file": "sam_6e4365ea800b",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "This way's really cheap. eighty eight, then forty three, then ninety one. That's two hundred and twenty two pounds."
+},
+{
+"file": "frgirl_c0a00d87b373",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "But that's three flights. So that's two changes."
+},
+{
+"file": "sam_476693ad80c3",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Oh yeah."
+},
+{
+"file": "frgirl_9d769c0659d7",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "So go step by step. What's the cheapest you can get to each place, with just one flight?"
+},
+{
+"file": "sam_3466e26b1387",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Well, there are only two flights from here. eighty eight pounds to R, and one hundred and six pounds to S."
+},
+{
+"file": "frgirl_367dbeb887a4",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "Now add one more flight. Which of those goes straight home?"
+},
+{
+"file": "sam_5d7bf0fa9669",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "R doesn't. It only goes to P."
+},
+{
+"file": "frgirl_2213f69a7d5d",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "And S does. That's one hundred and eighty four pounds."
+},
+{
+"file": "sam_b801014b997b",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "So it's one hundred and six plus one hundred and eighty four. That's two hundred and ninety pounds."
+},
+{
+"file": "frgirl_abe4e0828c96",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "That's sixty eight pounds more than the other one. But it's the only one you're allowed."
+},
+{
+"file": "priya_871ea12f23d4",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So the answer is two hundred and ninety pounds."
+},
+{
+"file": "sam_20f33beb03b5",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Can I bring a suitcase?"
+},
+{
+"file": "priya_7edd0c5316f4",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "You've got three coins. A one pound, a five pounds and a ten pounds. You want to be able to pay any amount, from one pound to sixty pounds, exactly."
+},
+{
+"file": "priya_dc42ec71cc68",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "And you can add new coins, worth anything you want."
+},
+{
+"file": "priya_9937b42df796",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "What's the fewest extra coins you need?"
+},
+{
+"file": "sam_0aed09158338",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "I'd just get a load of one pounds."
+},
+{
+"file": "frgirl_ef3752f930e1",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "That's a lot of coins. So find the first thing you can't pay for."
+},
+{
+"file": "sam_1c551504e778",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "I can do one pound. I can't do two pounds."
+},
+{
+"file": "frgirl_8ff0433cde46",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "So add a two pounds coin. Now you can do one, two and three. What's the next one you're missing?"
+},
+{
+"file": "sam_8554deff7179",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "four pounds. So I add a four pounds."
+},
+{
+"file": "frgirl_f2e681e1ba97",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "And now it's everything up to seven pounds. And you've already got a five and a ten. So that takes you all the way up to twenty two pounds."
+},
+{
+"file": "sam_320f1eb5e7bc",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "So the next one's twenty three pounds."
+},
+{
+"file": "frgirl_3bbbbe59ba17",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "Every time you add the one that you're missing, you double how far you can go. So now it's forty five pounds."
+},
+{
+"file": "sam_1842a81ac680",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "So then I need a forty six pounds. And that's past sixty."
+},
+{
+"file": "priya_b32e628c2db8",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So the answer is four coins. two pounds, four pounds, twenty three pounds and forty six pounds."
+},
+{
+"file": "sam_909e3d68c109",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Can I just use my phone?"
+},
+{
+"file": "priya_a5b062986b46",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Mako asked this question in a real interview."
+},
+{
+"file": "priya_8de6b5d7c837",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Here's how many burgers you sell every hour. You're picking three shifts. Each one's two hours long, and they can't overlap."
+},
+{
+"file": "priya_77406553fada",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "What's the most burgers you can sell?"
+},
+{
+"file": "sam_7d5a52b3445c",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "The busiest two hours are the six and the seven. So start with that."
+},
+{
+"file": "frgirl_5495baeb57d0",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "That's thirteen. So what's left?"
+},
+{
+"file": "sam_93c20f582d52",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Then five and one. And then one and two. So that's twenty two altogether."
+},
+{
+"file": "frgirl_cbdecad2edcf",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "You took the two best hours, and stuck them in the same shift. So the five got stuck with the one."
+},
+{
+"file": "sam_93247fd55689",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "So what should I do?"
+},
+{
+"file": "frgirl_920664173eb1",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "Split them up. Put the seven with the five. That's twelve."
+},
+{
+"file": "sam_8abb9e52e288",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "And the six goes with the two. That's eight."
+},
+{
+"file": "frgirl_5bfb65f00ca4",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "And then there's two and one, right at the start. That's three."
+},
+{
+"file": "sam_588ab61e582f",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "twelve, eight and three. That's twenty three."
+},
+{
+"file": "frgirl_f9842bcca206",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "So the middle shift got worse. But the other ones got better."
+},
+{
+"file": "priya_efcf7ab513a4",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So the answer is twenty three burgers."
+},
+{
+"file": "sam_dbc786b489bb",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Who's working on their own, then?"
+},
+{
+"file": "liz_5660a0979a50",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Optiver asked this question in a real interview."
+},
+{
+"file": "liz_9781383c64c1",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "There are two plates. One's got eight biscuits, and the other one's got thirteen."
+},
+{
+"file": "liz_7b31624d98cb",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "You take turns. You can take as many as you like from one plate. Or you can take the same number from both of them. Whoever takes the last biscuit wins."
+},
+{
+"file": "liz_a251b7425075",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "If you go first, can you win?"
+},
+{
+"file": "liz_e9c493ee5c7e",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Work backwards. If you leave your friend with one and two, they're stuck. Whatever they do, you can take the rest."
+},
+{
+"file": "liz_a44c9c03072c",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "So one and two is a bad one to be left with. What's the next one?"
+},
+{
+"file": "liz_f91c47d8e88d",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "It's three and five. Whatever you do from there, you can never get to one and two. But your friend always can."
+},
+{
+"file": "liz_b6ed37ae5a23",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "And there's a pattern. The gaps go up by one every time. one and two. three and five. four and seven. six and ten."
+},
+{
+"file": "liz_e1e10df62290",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "And you always start with the smallest number that hasn't been used yet."
+},
+{
+"file": "liz_f7fb0c988926",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "So the next one starts with eight. And the gap's five. So it's eight and thirteen."
+},
+{
+"file": "liz_9206af83b3df",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "And that's exactly what you've been given. So whatever you do, your friend can put you on another bad one."
+},
+{
+"file": "liz_852bf6d384e2",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "So the answer is no. Ask them to go first."
+},
+{
+"file": "grandpa_5847e0240f1c",
+"voice": "86d2e997840443a1832c999ee71468b2",
+"text": "These are a bit stale."
+},
+{
+"file": "liz_29d2b46bc735",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Bain asked this question in a real interview."
+},
+{
+"file": "liz_cefab4304460",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "You've got seven cookbooks, and they have to stay in this order. Each shelf's four wide."
+},
+{
+"file": "liz_534162f8cb88",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "A shelf has to be as tall as its tallest book."
+},
+{
+"file": "liz_3ba57133a1cf",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "What's the lowest total height you can get?"
+},
+{
+"file": "liz_c14973aa99a2",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "The obvious thing is to fill up every shelf, before you start the next one."
+},
+{
+"file": "liz_c565a4f6f43c",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "So the first shelf gets this one, and this big one. That's three high. The next shelf gets the other big one, and two little ones. So that's three high as well."
+},
+{
+"file": "liz_cbf5d4f62a25",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Then the last shelf's two. So that's eight altogether."
+},
+{
+"file": "liz_03b28c1e3db3",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "But look what happened. You had two tall books, and you put them on different shelves. So you paid for the height twice."
+},
+{
+"file": "liz_936a71e464cc",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "So put them together. Leave the first book on its own. That's only one high."
+},
+{
+"file": "liz_238e0ad6c1f3",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Then the two big ones share a shelf. That's three. They fill it up exactly."
+},
+{
+"file": "liz_805a48f99bcf",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "And then all of the little ones go on the last shelf. That's two."
+},
+{
+"file": "liz_2aa09f473308",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "one, plus three, plus two."
+},
+{
+"file": "liz_ef010469bcba",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "So the answer is six. And the first shelf's nearly empty."
+},
+{
+"file": "priya_152adb367b33",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "I only ever use the microwave."
+},
+{
+"file": "liz_dc209de359bd",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Roland Berger asked this question in a real interview."
+},
+{
+"file": "liz_c108a49c195d",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Here's your shopping, in the order it came off the till. You're splitting it into three bags, without changing the order."
+},
+{
+"file": "liz_e9cd3c6ed0ac",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "The strain on a bag's just the first thing in it, plus the last thing in it."
+},
+{
+"file": "liz_606167e67207",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "What's the lowest total strain?"
+},
+{
+"file": "liz_d63a0b56b1e4",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "You could try every way of splitting it. But let's look at what really changes."
+},
+{
+"file": "liz_0407738a50ad",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "The very first thing's always the start of a bag. And the very last thing's always the end of one. So those two always count. That's one plus one."
+},
+{
+"file": "liz_d1f36bb45263",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Now make a cut somewhere. The thing before it is the end of one bag. And the thing after it is the start of the next one. So both of those count as well."
+},
+{
+"file": "liz_908bd1dd8f7e",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "So every cut just costs you the two things on either side of it."
+},
+{
+"file": "liz_c044e995d23f",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "So write down what each cut costs. five, six, seven, seven, five and four."
+},
+{
+"file": "liz_dfba01446663",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "You need two cuts. So just take the two cheapest. That's four and five. So that's nine."
+},
+{
+"file": "liz_2e850fb78110",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "And add on the two ends. That's eleven."
+},
+{
+"file": "liz_de640be52c97",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "So the answer is eleven."
+},
+{
+"file": "liz_eff0984f8727",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "You forgot the milk."
+},
+{
+"file": "rp_a101f17fc87c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are eight guests, and you've got one round table. You can use as many of them as you like."
+},
+{
+"file": "rp_aae13630147d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But everybody will only come if they're sat next to their favourite person. The arrows show who that is."
+},
+{
+"file": "rp_0a4e0f543c0d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the most people you can sit down?"
+},
+{
+"file": "rp_f65292d3b189",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Everybody's got two neighbours. So they only need one of those to be their favourite."
+},
+{
+"file": "rp_50ea299975a5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Follow the arrows, and look for a loop. two likes three. three likes four. And four likes two. So sit those three round the table, and they're all happy."
+},
+{
+"file": "rp_620aa4da8d5f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now try to squeeze somebody else in. Number five likes number four. But if they sit next to four, they've pushed out number two or number three. And then somebody's favourite isn't next to them any more."
+},
+{
+"file": "rp_20b7942b2edd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So if you use a loop, that's it. You can't add anybody."
+},
+{
+"file": "rp_2bd34b843eee",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The only other way is two people who like each other. That's zero and one. They could bring a chain of other people along on each side."
+},
+{
+"file": "rp_fd3778c64fc5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But nobody else likes zero or one. So it's just the two of them."
+},
+{
+"file": "rp_375fc9a529e9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So three beats two."
+},
+{
+"file": "rp_328c766fa2f4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is three people. The other five can stay at home."
+},
+{
+"file": "scot_b21d8cff9a66",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "I didn't want to come anyway."
+},
+{
+"file": "rp_47f676da3626",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "nine people are waiting on stretchers. The reds need to be at the front, then the yellows, then the greens."
+},
+{
+"file": "rp_ea0fd046b6c9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "In one go, you can swap any two stretchers."
+},
+{
+"file": "rp_b7a9a6b6129a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are three of each. So the first three places are for the reds. The next three are for the yellows. And the last three are for the greens."
+},
+{
+"file": "rp_5d543a990e97",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now look for the ones that are in the wrong place. Leave the other ones alone."
+},
+{
+"file": "rp_eb3bc0f8ae0f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There's a green in the red part. And there's a yellow in there as well."
+},
+{
+"file": "rp_17a7f4a48a4b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The best kind of swap fixes two people at once. So look for a pair that are in each other's places."
+},
+{
+"file": "rp_172ff47bc59b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "This green's in the red part. And this red's in the green part. So swap them. That's two fixed, with one swap."
+},
+{
+"file": "rp_aced84b0be25",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "This yellow's in the red part. And there's a red in the yellow part. Swap them."
+},
+{
+"file": "rp_2f9aee73ede8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And there's one more pair. A green in the yellow part, and a yellow in the green part."
+},
+{
+"file": "rp_bb5eabaec9be",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That's six people in the wrong place, and every swap fixed two of them. So you can't beat it."
+},
+{
+"file": "rp_d16b7d18d460",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is three swaps."
+},
+{
+"file": "mark_3fbfb66de14c",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "I'm only here with my wife."
+},
+{
+"file": "rp_761feb0f3874",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "six people are waiting in a queue. In one move, you can take either of the first two, and send them to the back."
+},
+{
+"file": "rp_30a7868b4f22",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You can do that as many times as you like."
+},
+{
+"file": "rp_ad738b53e0a7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Which orders can you end up with?"
+},
+{
+"file": "rp_f5fcbfbb9e1f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Say you could only ever move the first person. Then the queue just goes round and round. You'd only get six different orders."
+},
+{
+"file": "rp_f7639d0c66a2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So what does having two to pick from change?"
+},
+{
+"file": "rp_c1734d6b255f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Look at the first two. A and B. If you send A to the back, and then B, they end up in the same order. A, then B."
+},
+{
+"file": "rp_a583ca2e1ae1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But if you send B first, and then A, now it's B, then A. So you've swapped them over."
+},
+{
+"file": "rp_9b352ce29929",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then send everybody else to the back, one by one. Now the queue's just like it was before. But those two have swapped."
+},
+{
+"file": "rp_a63e0afa6cb2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So you can swap any two people who are next to each other. And if you can do that, you can sort them into anything you want. One swap at a time."
+},
+{
+"file": "rp_daf1759d5451",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So that's every single order. six times five times four times three times two."
+},
+{
+"file": "rp_72e86d53040a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is all seven hundred and twenty of them."
+},
+{
+"file": "german_8171c114ee35",
+"voice": "cbd6119e1e274ea1ae02fcdb6540e399",
+"text": "I was at the front."
+},
+{
+"file": "rp_a593c6e16372",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There's a lock with seven rings on a bar. You need to get them all off."
+},
+{
+"file": "rp_2f46b0ca76e3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You can always take the first ring off, or put it back on. But for any other ring, the one just before it has to be on, and all of the ones before that have to be off."
+},
+{
+"file": "rp_ebe192da3031",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many moves does it take?"
+},
+{
+"file": "rp_34e704f60f8b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Start small. With one ring, it's one move. With two rings, take the second one off first. Then the first one. That's two."
+},
+{
+"file": "rp_7ce8cd4437fe",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now do three. To get ring three off, ring two has to be on, and ring one has to be off. So take ring one off. Then ring three."
+},
+{
+"file": "rp_81ff7988bbf8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But now ring one needs to go back on, so that you can move ring two. So you're undoing the thing you just did."
+},
+{
+"file": "rp_95c396339696",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That's five moves. And it carries on like that. Every new ring makes you undo nearly everything."
+},
+{
+"file": "rp_4558a4ebdc35",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the numbers go one, two, five, ten, twenty one, forty two."
+},
+{
+"file": "rp_102e6ba43938",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Look at the pattern. You double it. Then you double it, and add one. Then you double it again."
+},
+{
+"file": "rp_62e4c87f88f8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the last one's forty two, doubled, plus one."
+},
+{
+"file": "rp_31a914be2063",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is eighty five moves."
+},
+{
+"file": "scot_cbeda1cad809",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "I've lost the key for it now."
+},
+{
+"file": "rp_ae82a7e56daa",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are four boxes. one and two are joined up with a cable. And so are three and four."
+},
+{
+"file": "rp_df3865525258",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You're allowed to add up to two more cables. But you can't join the same two boxes twice."
+},
+{
+"file": "rp_c410ea3f109d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Can every box have an even number of cables?"
+},
+{
+"file": "rp_e14c65427715",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Right now, they've all got one. So they're all odd."
+},
+{
+"file": "rp_414a63e06a90",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every cable's got two ends. So when you add one, it changes two boxes. An odd one turns even, and an even one turns odd."
+},
+{
+"file": "rp_a78b6e33dbc0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are four odd boxes. So one cable can only ever fix two of them. So you're going to need both."
+},
+{
+"file": "rp_f2a782f79e68",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So pair them up. You can't go from one to two, because they're already joined. And you can't go from three to four."
+},
+{
+"file": "rp_8fd4e9530298",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So go across. Join one to three. Now they've both got two."
+},
+{
+"file": "rp_907b20ab8bac",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then join two to four. And now they've both got two as well."
+},
+{
+"file": "rp_c2a76787d7ed",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And it makes one big loop. That's not a coincidence. On a loop, there's always one cable coming in, and one going out."
+},
+{
+"file": "uncle_4affc6551753",
+"voice": "8c220d312c914148aa00ce1f9f780c44",
+"text": "Which one's the wifi?"
+},
+{
+"file": "rp_254c79129925",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A message has to get from S to T. The numbers are how many seconds each cable takes."
+},
+{
+"file": "rp_3b9d13def985",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And you've got one boost. You can use it on one cable, and that one takes no time at all."
+},
+{
+"file": "rp_73fd61de9eaf",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the fastest you can do it?"
+},
+{
+"file": "rp_6e22200d709e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "First, forget about the boost. The fastest way's along the bottom. nine, plus two, plus seven. That's eighteen seconds."
+},
+{
+"file": "rp_d55c62c659f8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the obvious thing is to use the boost on that, on the slowest cable. That's the nine. So now it's nine seconds."
+},
+{
+"file": "rp_b21a01a9cab4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But that's only the best way, because you didn't have a boost. Now that you've got one, everything changes."
+},
+{
+"file": "rp_9a0745e0ce22",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So look at the really bad route. S to A is four. Then A to T is twenty. That's twenty four seconds. You'd never go that way."
+},
+{
+"file": "rp_4c680dd8d3e0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But put the boost on the twenty. And it's gone."
+},
+{
+"file": "rp_42bf0cf17726",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the whole thing takes four seconds."
+},
+{
+"file": "rp_07ae61a27d49",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So don't fix the best route. Look for the route that's only got one thing wrong with it."
+},
+{
+"file": "german_1c5edb3384e0",
+"voice": "cbd6119e1e274ea1ae02fcdb6540e399",
+"text": "I just sent a letter."
+},
+{
+"file": "deep_805b8fec85bb",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "That's about twenty three thousand goes. It's ten times quicker."
+},
+{
+"file": "deep_a05b81e57fb4",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "You've got a pile of coins. One of them's fake. It's either too heavy or too light, and you don't know which."
+},
+{
+"file": "deep_fc9fb7c31c60",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "You've got a pair of scales, and you can use them four times. And you need to know which one it is, and if it's heavy or light."
+},
+{
+"file": "deep_301f28035757",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "What's the biggest pile you can do?"
+},
+{
+"file": "deep_1215717213e0",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "The scales can go left, right, or level. So four goes gives you three times three times three times three. That's eighty one different results."
+},
+{
+"file": "deep_9c1a00cf78a4",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "And every coin needs two of those. One for heavy, and one for light. So you'd think it's about forty."
+},
+{
+"file": "deep_8a9cfb630fbe",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Now look at the first go. After that, you've got three goes left. That's twenty seven results."
+},
+{
+"file": "deep_229d4603419c",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Say it tips to the left. So it's a heavy one on the left, or a light one on the right. You can sort out twenty seven of those at the most."
+},
+{
+"file": "deep_ba59726b6dbb",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "But you've got to put the same number on each side. So it has to be even. So it's thirteen on each side, not thirteen and a half."
+},
+{
+"file": "deep_a48e60f0ed4c",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "And if it's level, it's one of the ones you left off. In three goes, you can sort out thirteen of those."
+},
+{
+"file": "deep_79af23624c86",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "So that's thirteen, thirteen and thirteen."
+},
+{
+"file": "deep_a2d26f755598",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "So the answer is thirty nine coins."
+},
+{
+"file": "frman_4f5114552334",
+"voice": "064ff800f88048c29da4ad3d335ecbb7",
+"text": "They're chocolate."
+},
+{
+"file": "deep_524ca9a9c0a3",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Citadel asked this question in a real interview."
+},
+{
+"file": "deep_37e15c8a52e8",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "There are two strips of paper. One says three, four, six, five. And the other one says nine, one, two, five, eight, three."
+},
+{
+"file": "deep_d6b384e90c3a",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "You need a five digit code. You can take numbers off either strip. But each strip has to stay in its own order."
+},
+{
+"file": "deep_9e34b6670b95",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "What's the biggest code you can make?"
+},
+{
+"file": "deep_f561fc82ed51",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "The first digit matters the most. So get the biggest one that you can. That's the nine."
+},
+{
+"file": "deep_8b1171e3c543",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Now you want the next biggest. The eight's further along the same strip. If you take it, you've got to skip the one, the two and the five. You can't go back for them."
+},
+{
+"file": "deep_3cfa9df8fabe",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "That's fine. They're small. But you need to make sure that you've still got enough numbers left. You need three more."
+},
+{
+"file": "deep_110dbf2b0999",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "There's a three after the eight. And there's the whole of the other strip. So that's plenty."
+},
+{
+"file": "deep_5b165c5f634b",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "So take the eight. Now the next biggest thing left is the six. Skip the three and the four, and take it."
+},
+{
+"file": "deep_7c48b48a0a10",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Then take the five that's next to it. And that strip's finished."
+},
+{
+"file": "deep_87e7335cde61",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "And the last one has to be this three."
+},
+{
+"file": "deep_54dae932d72d",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "So the answer is nine eight six five three."
+},
+{
+"file": "jack_80d7b0ece3c4",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Mine's just my birthday."
+},
+{
+"file": "deep_2c12370ea43a",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "ten people have sat down for dinner, in five pairs of seats. But most of them aren't sat with their partner."
+},
+{
+"file": "deep_60ec874d804f",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "In one move, two people can swap seats."
+},
+{
+"file": "deep_787109913f30",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "What's the fewest swaps to put every couple together?"
+},
+{
+"file": "deep_f162ab526acb",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "You could try swapping people at random. But let's draw a line between the partners."
+},
+{
+"file": "deep_65dcc4cae12d",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Look at the first two pairs of seats. This one's partner is over here. And the other one's partner is over here as well."
+},
+{
+"file": "deep_e5ea63e88d60",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "So those four people are all mixed up with each other, and with nobody else. So swap just one person across, and both of the couples are fixed."
+},
+{
+"file": "deep_08fd31875777",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Then there's another four, and it's exactly the same. So that's one more swap."
+},
+{
+"file": "deep_94530e1eaa74",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "And the last two are already sat together. So leave them alone."
+},
+{
+"file": "deep_e4458fc193d4",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "And one swap can only ever move two people. There are four couples to fix, and a swap can't fix more than two."
+},
+{
+"file": "deep_df8cabe42b7d",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "So the answer is two swaps."
+},
+{
+"file": "southern_f59ab84993d7",
+"voice": "772e1ba7da654abeb1b38634093f27a3",
+"text": "I was quite enjoying that."
+},
+{
+"file": "rp_21fd784fec58",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are six caves in a line, joined up by tunnels. There's a tank of air in the first one, and a tank in the last one."
+},
+{
+"file": "rp_7c3a4a18ddab",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You've got a long hook. So you can grab a tank from up to two caves away. And you've got to finish back where you started."
+},
+{
+"file": "rp_a38ad3a221fc",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the fewest tunnels you need to swim through?"
+},
+{
+"file": "rp_555077327e8f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If you had to touch both of them, you'd swim the whole way there, and the whole way back. That's ten tunnels."
+},
+{
+"file": "rp_b6a37266ba5f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But you don't. You can stop two caves short of each end."
+},
+{
+"file": "rp_4d005dd5d843",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the first tank's done, as long as you get to cave three. And the last one's done, if you get to cave four."
+},
+{
+"file": "rp_7f21870a4914",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So cross off the caves you never need to go in. That's these two, and these two."
+},
+{
+"file": "rp_d7d463abb75a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "All that's left is cave three and cave four. And there's only one tunnel between them."
+},
+{
+"file": "rp_e93b0b633e28",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So start in cave three. Hook the first tank. Swim to cave four. Hook the other one. Then swim back."
+},
+{
+"file": "rp_508c356cb0ca",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every tunnel that's left gets used twice. Once to go, and once to come back."
+},
+{
+"file": "rp_8d326a79b508",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is two tunnels."
+},
+{
+"file": "german_3d6ecd534eb7",
+"voice": "cbd6119e1e274ea1ae02fcdb6540e399",
+"text": "I've brought sandwiches."
+},
+{
+"file": "rp_f82e2b003e4c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There's a fire coming. You've got a garden that's twelve metres long, and there's a sprinkler at every metre."
+},
+{
+"file": "rp_ce69bb394a03",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Each one's got a different reach, on both sides. And some of them are broken."
+},
+{
+"file": "rp_0f0bfd1e25a7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the fewest you need to turn on, so the whole garden's wet?"
+},
+{
+"file": "rp_c9abe8cf3634",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You might start with the biggest. That's the one at the very end. It covers the first four metres. And you need it, because it's the only one that reaches the start."
+},
+{
+"file": "rp_19b7812f88c5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So now you're wet up to four. The next one has to join on. So only look at the ones that start at four or before."
+},
+{
+"file": "rp_caa74b3f3be2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Out of those, pick the one that gets you the furthest. That's this one. It gets you to seven."
+},
+{
+"file": "rp_3afd53cddb84",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now do the same thing again. Which ones start at seven or before? The best one gets you to nine."
+},
+{
+"file": "rp_6307859417c1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And one more time. This one gets you all the way to twelve."
+},
+{
+"file": "rp_3c1477eaa5c1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every time, you've gone as far as you possibly could. So nobody can do it with fewer."
+},
+{
+"file": "rp_b13aff6ca254",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is four sprinklers."
+},
+{
+"file": "liz_af0b85b603be",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "That's my washing."
+},
+{
+"file": "rp_175216a063fb",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are six people on a beach. The numbers are how strong they are. Somebody's in trouble, out in the waves."
+},
+{
+"file": "rp_6a47bc07880b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You need to make a chain. It has to have person four in it, and it can't have any gaps."
+},
+{
+"file": "rp_1462c8ba95a3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A chain's only as good as its weakest person. So the score's the weakest one, times how many people there are."
+},
+{
+"file": "rp_f4dc1b99c46f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the best score you can get?"
+},
+{
+"file": "rp_84d82755ef34",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Start with just person four. They're a seven. So that's seven times one."
+},
+{
+"file": "rp_6799e0e90c69",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now add somebody. On one side, there's a three. On the other side, there's a four. Always take the stronger one. So that's four times two. That's eight."
+},
+{
+"file": "rp_76d9e79b6794",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Next, there's a five on this side. The weakest one's still four. So it's four times three. That's twelve."
+},
+{
+"file": "rp_a17188e62ab3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now that side's run out. So you've got to let the three in. It goes down to three, but now there are four of you. That's twelve again."
+},
+{
+"file": "rp_0e52cc479501",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then there's a four behind them. The weakest is still three, and now there are five of you. That's fifteen."
+},
+{
+"file": "rp_998bd806f836",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The last one's only a one. That's one times six. So leave them out."
+},
+{
+"file": "rp_6673a9556c0b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is fifteen."
+},
+{
+"file": "cock_9c9418a39c2c",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "I can't actually swim."
+},
+{
+"file": "rp_76f1742f9d1f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are nine strawberries in a box. The lines show which ones are touching."
+},
+{
+"file": "rp_8906b6d0d3b1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "four of them have gone mouldy. And the mould's going to spread to everything that's touching."
+},
+{
+"file": "rp_7eba1c2a6ffa",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You can take out one mouldy one. Which one saves the most?"
+},
+{
+"file": "rp_c77e82bbb266",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You might take one out of the biggest bunch. So let's see what happens."
+},
+{
+"file": "rp_c91f0b68f994",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are three bunches. This one's got three in it. This one's got two. And this one's got four."
+},
+{
+"file": "rp_eb22602f7ab8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Look at the bunch of four. There's a mouldy one at each end. If you take one of them out, the other one still gets everybody. So that saves nothing."
+},
+{
+"file": "rp_67513f9e918e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So you only want a bunch that's got one mouldy one in it. Then if you take that out, all of the rest are safe."
+},
+{
+"file": "rp_9493edc0dde9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "This bunch of two's only got one. Take it out, and that saves one more. So that's two clean ones."
+},
+{
+"file": "rp_ce295370bbf2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And this bunch of three's only got one as well. It's on the end. Take it out, and all three of them are fine."
+},
+{
+"file": "rp_a2098b160cbe",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So don't go for the biggest bunch. Go for the biggest one with just one problem."
+},
+{
+"file": "rp_1d1475f49a37",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is this one. Number zero."
+},
+{
+"file": "frgirl_1c75cd8b9cf2",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "I'd just make jam."
+},
+{
+"file": "rp_ab24a6c73eb3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are two rows of floes, with four in each. The numbers are how high they are."
+},
+{
+"file": "rp_c07a68487ec4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Each row has to go up, all the way along. And you're allowed to swap the two that are opposite each other."
+},
+{
+"file": "rp_e6606f4d59ca",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The top row goes one, three, five, four. So it's fine until the end. Then it goes down."
+},
+{
+"file": "rp_e6743c29ea97",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The bottom one goes one, two, three, seven. That one's already fine."
+},
+{
+"file": "rp_fe549ade501d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the problem's right here. five, and then four. You can fix it by swapping either of them."
+},
+{
+"file": "rp_24b6432d84df",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Try swapping the last pair. Now the top one ends in seven. one, three, five, seven. That goes up all the way."
+},
+{
+"file": "rp_e42775b928c8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But you've changed the bottom row as well. So check that. It's one, two, three, four. That's fine too."
+},
+{
+"file": "rp_c55dac8a92cd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You always have to check both rows, because every swap changes both of them."
+},
+{
+"file": "rp_d56aac5a0a20",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And zero swaps doesn't work, because the top row was wrong at the start."
+},
+{
+"file": "rp_4f9442658818",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is one swap."
+},
+{
+"file": "miku_892277682118",
+"voice": "75cea27272464f8e8a529c9105d40297",
+"text": "Mine's melting."
+},
+{
+"file": "rp_e6a2bdb37747",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Here are some hills, five squares by five. The numbers are how high they are. Then it rains, and it doesn't stop."
+},
+{
+"file": "rp_a0cedd5b144d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Water fills up any dip, until it spills over the edge."
+},
+{
+"file": "rp_6c7ba90ef17f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How much water stays there?"
+},
+{
+"file": "rp_0cdd35787070",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "In the middle, there are four low squares, all joined up. two, one, one and two. So that's where the lake's going to be."
+},
+{
+"file": "rp_ca5cebdf33be",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now, how high can the water get? It doesn't matter how tall most of the hills are. All that matters is the lowest gap."
+},
+{
+"file": "rp_0ac13bd7d893",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So walk round the edge of the lake, and look for the lowest one. seven, seven, six, eight. And right here, there's a five."
+},
+{
+"file": "rp_0cd1273aa39f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So as soon as the water gets to five, it pours out through there. So the top of the lake's at five."
+},
+{
+"file": "rp_0bb2676a9624",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And water's always flat. So it's five all the way across."
+},
+{
+"file": "rp_c50b78ffe8f8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So now just fill it in. The twos need three each. And the ones need four each."
+},
+{
+"file": "rp_4d34b55f8688",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "three, four, four and three. That's fourteen."
+},
+{
+"file": "rp_b53595c2ddde",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is fourteen. One low spot decides the whole thing."
+},
+{
+"file": "grandpa_b6636be70028",
+"voice": "86d2e997840443a1832c999ee71468b2",
+"text": "I've left the windows open."
+},
+{
+"file": "rp_afb0747b6ebd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "ten rocks have landed in a field. You're building a fence, and it has to be one straight line."
+},
+{
+"file": "rp_9521bd8c9377",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every rock that's on the line gets caught."
+},
+{
+"file": "rp_7255cc1f4060",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the most rocks you can catch?"
+},
+{
+"file": "rp_9a680c049bef",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The first thing you see is this diagonal. one, two, three. That's three rocks. But is there anything better?"
+},
+{
+"file": "rp_94e270d1c84f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So pick one rock, and stand on it. Now look at every other rock, and work out how steep the line to it is."
+},
+{
+"file": "rp_ffea894f533d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If two of them have got the same steepness, they're on the same line."
+},
+{
+"file": "rp_61323975bfaf",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So try it from this one, in the corner. This one's one across, and two up. This one's two across, and four up. That's just as steep. And this one's three across, and six up. So that's the same again."
+},
+{
+"file": "rp_f4a2e48a2cf1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So that's three rocks on one line, plus the one you're standing on."
+},
+{
+"file": "rp_c9fee4df0647",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Do that from every rock, and you never miss anything. And nothing gets more than four."
+},
+{
+"file": "rp_7c16dc2052e2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is four rocks."
+},
+{
+"file": "uncle_0f116ec010e4",
+"voice": "8c220d312c914148aa00ce1f9f780c44",
+"text": "My sheep's still going to get out."
+},
+{
+"file": "rp_79c1f05ebd01",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Here are five tiles. They're all different sizes."
+},
+{
+"file": "rp_8a337196e341",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "When you put them down, do they make a perfect rectangle?"
+},
+{
+"file": "rp_a4cffaf284a2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There can't be any gaps, and nothing's allowed to overlap."
+},
+{
+"file": "rp_765766f97974",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "First, add up the areas. four, plus one, plus two, plus one, plus one. That's nine. And the outside's three by three, so that's nine as well."
+},
+{
+"file": "rp_35e4a84ed605",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But that's not enough. You could have a gap in one place, and an overlap in another one. And it'd still add up."
+},
+{
+"file": "rp_ede5101ff6c4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So look at the corners. Put a dot on every corner of every tile."
+},
+{
+"file": "rp_903494a0b06b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "In the middle, when tiles meet up properly, there's always an even number of dots. two or four."
+},
+{
+"file": "rp_c19957407dae",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There's only one kind of place where you get a single dot. That's the four corners on the outside."
+},
+{
+"file": "rp_7438747ac6eb",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So go through and count them. two, two, two, two. Everything on the inside's got a pair. And there are exactly four on their own. And they're the right four."
+},
+{
+"file": "rp_fce3bb0e4f03",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the area's right, and the corners are right. If both of them work, it has to be perfect."
+},
+{
+"file": "frwoman_b3e422bd7835",
+"voice": "a9bd89d93bd24c91aa18fe2be835d07d",
+"text": "Who's doing the grouting?"
+},
+{
+"file": "rp_d762f8683ce2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It's a chariot race, and it's four laps. You've got two kinds of wheels."
+},
+{
+"file": "rp_8c9337611225",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The first kind does a lap in two minutes. But they wear out. Every lap takes three times as long as the last one. The other kind starts at three minutes, and every lap takes four times as long."
+},
+{
+"file": "rp_82e8df3cd692",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You can stop for new wheels whenever you like. It takes five minutes."
+},
+{
+"file": "rp_a7a0cec6084a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the fastest you can finish?"
+},
+{
+"file": "rp_a41faaa706ea",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Say you never stop. It's two, then six, then eighteen, then fifty four. That's eighty minutes."
+},
+{
+"file": "rp_4abe938586fa",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Say you stop after every lap. Then it's two every time. But you've stopped three times. So that's eight, plus fifteen. That's twenty three."
+},
+{
+"file": "rp_a9137fd52952",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So changing them's worth it. But not too often."
+},
+{
+"file": "rp_0b0f44fdb10b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "On fresh wheels, the first lap's two. On old ones, the second lap's six. That's only four more. And stopping costs five. So do two laps before you stop."
+},
+{
+"file": "rp_287328c93172",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But the third lap would be eighteen. So definitely stop before that."
+},
+{
+"file": "rp_90a633b8d882",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So it's two and six. Stop for five. Then two and six again. That's twenty one."
+},
+{
+"file": "rp_6d76b8fb9054",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And the other wheels are slower on every single lap. So don't bother with them."
+},
+{
+"file": "rp_c397fb401a53",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is twenty one minutes."
+},
+{
+"file": "mafia_39356980327f",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "The horse needs a new wheel as well."
+},
+{
+"file": "rp_a1911415204e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "ten people are sitting round a table. They can shake hands across it. But no two handshakes are allowed to cross."
+},
+{
+"file": "rp_33b54219534a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And some people might not shake hands at all."
+},
+{
+"file": "rp_0092cb36b888",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many different ways can that happen?"
+},
+{
+"file": "rp_35ddbe5613b1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Start really small. With one person, there's just one way. With two people, they shake, or they don't. So that's two."
+},
+{
+"file": "rp_a14740b670bd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "With three people, either nobody does, or one of three pairs do. So that's four."
+},
+{
+"file": "rp_f778aa270da1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now pick one person, and look at just them. If they don't shake hands, you can forget about them. So it's the same as a table that's one smaller."
+},
+{
+"file": "rp_0bc06e211e82",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If they do shake somebody's hand, that arm cuts the table in half. And nobody can reach across it."
+},
+{
+"file": "rp_5f1f13f29307",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So now it's two smaller tables. And you already know the answers for those. So you just multiply them together."
+},
+{
+"file": "rp_215ec3b91050",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then add up all of the different people they could've picked."
+},
+{
+"file": "rp_4b51c19452ab",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So it builds up. one, two, four, nine, twenty one, fifty one, one hundred and twenty seven, three hundred and twenty three, eight hundred and thirty five. And the next one's the one you want."
+},
+{
+"file": "rp_cc044a003c31",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is two thousand, one hundred and eighty eight ways."
+},
+{
+"file": "liz_23502e4f35b3",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "My hands are wet, by the way."
+},
+{
+"file": "rp_5774b4790b52",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are six temples in a ring. You start at one of them, and you take seven steps. Every step takes you to the temple next door, either way."
+},
+{
+"file": "rp_6b5021646897",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many ways are there to finish at the one that's opposite?"
+},
+{
+"file": "rp_fb3121515c42",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You could write them all out. But there are one hundred and twenty eight different walks. So let's just count."
+},
+{
+"file": "rp_15903ead9c41",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Put a one where you start. That's one way of being there. Now take a step. You could've gone left, or right. So those both get a one."
+},
+{
+"file": "rp_33a6de87070d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "For the next step, every temple adds up the two on either side of it. So now it's two back at the start. And one in each of these."
+},
+{
+"file": "rp_e03456fafea2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Do it again. This one gets three. And the opposite one gets one plus one. That's two."
+},
+{
+"file": "rp_d075b5c89656",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Did you notice that half of them are always empty? After an odd number of steps, you're always an odd number away."
+},
+{
+"file": "rp_efe7a4e95cd7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Keep going. After five steps, the opposite one's got ten. After six, it's empty again. But its two neighbours have got twenty one each."
+},
+{
+"file": "rp_a291bbcd31d8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And on the seventh step, it's twenty one plus twenty one."
+},
+{
+"file": "rp_a4666ea1fa39",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is forty two ways."
+},
+{
+"file": "miku_35680fe98bfe",
+"voice": "75cea27272464f8e8a529c9105d40297",
+"text": "I'm so dizzy."
+},
+{
+"file": "priya_508f72a2bbda",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "K P M G asked this question in a real interview."
+},
+{
+"file": "priya_f3d2f4293469",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "There's a fire in this building, and you've got to warn everybody. There are seven rooms, and the lines are the doors."
+},
+{
+"file": "priya_3787004fa210",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "You can start in any room. And you're allowed to go back through a room you've already been in."
+},
+{
+"file": "priya_737c77b6ed45",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "What's the fewest doors you need to go through?"
+},
+{
+"file": "priya_cb92288b74da",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "There are seven rooms. So if you never went back on yourself, it'd be six doors."
+},
+{
+"file": "priya_64423a283730",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "But look at rooms D and F. They've only got one door each. So if you go in, you've got to come back out the same way."
+},
+{
+"file": "priya_c044640a4d16",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "And they both open into B. So B's in the middle of everything."
+},
+{
+"file": "priya_bef7348853e1",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "You can start in one dead end, or you can finish in one. That saves you from coming back out."
+},
+{
+"file": "priya_f133c75eb9fa",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "But look at what else is hanging off B. There's A and G over here. They're a little pair. And C and E are another pair. So that's four separate bits."
+},
+{
+"file": "priya_0cdf34d49a67",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "You can start in one bit, and finish in another one. But for the two in the middle, you've got to come back to B again."
+},
+{
+"file": "priya_10b527495938",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So that's two extra doors. six plus two."
+},
+{
+"file": "priya_d4f0a86394cb",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Start with A and G. Then B, C, E. Back to B, then D. Back to B, then F."
+},
+{
+"file": "priya_1b663c842ce4",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So the answer is eight doors."
+},
+{
+"file": "scot_2b7e8d0a19df",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "I'm in the bath."
+},
+{
+"file": "priya_1768c51883cf",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "There's a grid of streets. You want to get from this corner to the opposite one. It's seven blocks each way."
+},
+{
+"file": "priya_af5882c34cac",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "At every corner, you can go right, up, or diagonally across the block."
+},
+{
+"file": "priya_37c809f4031f",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "How many different ways are there?"
+},
+{
+"file": "priya_5a3a93f2a401",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "If you try to draw them all, you'll be here forever. So just count how many ways there are to get to each corner."
+},
+{
+"file": "priya_ce25d33ee65f",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Along the bottom, there's only one way. You just keep going right. And up the side, there's only one way as well."
+},
+{
+"file": "priya_ef626386c64d",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Now look at this corner. There are three ways you could've just come from. From the left, from below, or from the diagonal."
+},
+{
+"file": "priya_50783d6842a4",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So add up those three numbers. one, plus one, plus one. That's three."
+},
+{
+"file": "priya_fc8ea20ba2c7",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "The next one's one plus three plus one. That's five. And this one's five, plus five, plus three. That's thirteen."
+},
+{
+"file": "priya_5c82f5630687",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So you never have to draw a single route. You just keep adding up three numbers."
+},
+{
+"file": "priya_d6e308a043b2",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "And it gets big really fast. By the time it's three blocks each way, it's sixty three."
+},
+{
+"file": "priya_c02268979508",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So the answer is forty eight thousand, six hundred and thirty nine."
+},
+{
+"file": "frman_8275099f8d2c",
+"voice": "064ff800f88048c29da4ad3d335ecbb7",
+"text": "There's a bus that goes straight there."
+},
+{
+"file": "priya_9312b98faebe",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "World Quant asked this question in a real interview."
+},
+{
+"file": "priya_9f6c32d14ca3",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "five villages need their roads clearing. The numbers are how many kilometres each road is."
+},
+{
+"file": "priya_e3295c1d7db2",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "The cheapest way to join everybody up is thirteen kilometres. That's one, two, four and six. But now one of those roads might be blocked."
+},
+{
+"file": "priya_739bb9612361",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "What's the cheapest one that's different?"
+},
+{
+"file": "priya_a6fd1171ac63",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "You don't have to start again. Just swap one road."
+},
+{
+"file": "priya_98bc36c08c93",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Take one of the roads that you didn't use. Say it's this one, that's three long. If you add it in, you get a loop. A, B and C."
+},
+{
+"file": "priya_564947d7529f",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So now you can take out any other road on that loop, and everybody's still joined up. Take out the longest one. That's the two."
+},
+{
+"file": "priya_f7de8e3cc3d1",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So you put in a three, and took out a two. That's one kilometre more."
+},
+{
+"file": "priya_e48b40cb895f",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Now try the others. If you add the five, you make a loop with the two and the four. So take out the four. That's one more as well."
+},
+{
+"file": "priya_ce7beffba7e6",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "And if you add the seven, the loop's got a four and a six in it. So take out the six. That's one more again."
+},
+{
+"file": "priya_f9a211275add",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So whichever one you go for, it only costs one extra."
+},
+{
+"file": "priya_f70671bfd671",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So the answer is fourteen kilometres."
+},
+{
+"file": "cock_716b0f2b4258",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "We're the one that's still snowed in."
 }
 ]
