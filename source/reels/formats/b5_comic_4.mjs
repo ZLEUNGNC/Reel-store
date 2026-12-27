@@ -53,7 +53,7 @@ F.QQ487 = lesson({
     GA.push([J.catch, 4, .45]); GB.push([J.catch, 3.55, 0]);
     s.TH = TH; s.GA = GA; s.GB = GB; s.sfx.push(...TH.slice(1).map(k => ({ n: 'tick', t: k[0], g: .2 })), { n: 'thud', t: J.catch + .3, g: .5 }, { n: 'horn', t: J.bus + .2, g: .3 });
     const el = 52, k0 = intro(s, sign_('XTX MARKETS', 'Catch the thief #487'), 0, 3.6, 2.6, { rx: -el * PI / 180 });
-    orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.6], h: 5.84, el }, 0], [{ t: .95 }, cam(0, .4, 132, el), 1.8], ['4+-.45', cam(0, .4, 134, el), 1], [{ t: s.u[5].s - .82 }, cam(0, .4, 121, el, .52), .7], [{ t: J.bus - .1 }, cam(-.35, 1.2, 255, 9, 5.2), 1.0]], .1);
+    orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.6], h: 5.84, el }, 0], [{ t: .95 }, cam(0, .4, 132, el), 1.8], ['4+-.45', cam(0, .4, 134, el), 1], [{ t: s.u[5].s - .82 }, cam(0, .85, 103, el, .4), .7], [{ t: J.bus - .1 }, cam(-.35, 1.2, 255, 9, 5.2), 1.0]], .1);
     s.labA = t => 1 - cl((t - J.bus + .1) / .3);
     return t => {
       th.position.set(...way(TH, t)); A.position.set(...way(GA, t)); Bc.position.set(...way(GB, t));
@@ -167,7 +167,7 @@ F.QQ164 = lesson({
       const lift = (x0, x1) => t > x0 && t < x1 ? .38 * sin(PI * cl((t - x0) / (x1 - x0))) : 0; if (i === 0) y += lift(J.a, J.mid + .5); if (i === 2) y += lift(J.mid + .5, J.you + .5); if (i === 1 && t > J.want && t < J.t3) y += .12 * abs(sin((t - J.want) * 5)); return [p[0], TY + y, p[1]]; };
     s.sfx.push(...mv.flat().map(m => ({ n: 'swoop', t: m[0], g: .35 })), { n: 'wrong', t: J.cant, g: .3 }, { n: 'ding', t: J.y9 + .4, g: .4 });
     const el = 44, k0 = intro(s, sign_('AKUNA CAPITAL', 'Fighting over pizza #164'), 0, 3.6, 2.8, { rx: -el * PI / 180 });
-    orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.8], h: 5.84, el }, 0], [{ t: .95 }, cam(0, .95, 205, el, .2), 1.8], ['4+-.45', cam(0, .95, 206, el, .2), 1], [{ t: s.u[5].s - .82 }, cam(0, 1.13, 180, el, .25), .7], [{ t: J.q }, cam(1.15, 1.12, 340, 14, -1.3), .9]], .1);
+    orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.8], h: 5.84, el }, 0], [{ t: .95 }, cam(0, .95, 205, el, .2), 1.8], ['4+-.45', cam(0, .95, 206, el, .2), 1], [{ t: s.u[5].s - .82 }, cam(0, 1.3, 163, el, .2), .7], [{ t: J.q }, cam(1.15, 1.12, 340, 14, -1.3), .9]], .1);
     s.labA = t => 1 - cl((t - J.q) / .3);
     return t => {
       BX_.forEach((o, i) => { const p = s.at(i, t); const q = back(cl((t - .8 - i * .1) / .3)); o.position.set(...p); o.scale.setScalar(Math.max(.001, q)); });

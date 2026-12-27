@@ -123,14 +123,14 @@ F.QQ457 = lesson({
       const k1 = eio((t - J.q) / .9); m = go(m, CH.m[0], k1); l = go(l, [-1.3, .2], k1);
       const k2 = eio((t - J.ppl) / Math.max(.6, J.run - J.ppl - .1)); m = go(m, front(0, 2.25), k2); l = go(l, [0, 0], k2);
       if (t >= J.run) { const th = edge(t); m = front(th, 2.25); l = front(th, 2.25 * sin(th) - 1.25 * eio((th - .9) / .6)); }
-      const k3 = eio((t - s.wt(6) + .1) / .8); if (k3 > 0) { const p = prog(t), cm = CH.man(p), cp = CH.lion(p), dx = cp[0] - cm[0], dz = cp[1] - cm[1], d = Math.hypot(dx, dz) || 1, fl = lerp(lerp(1.5, 1.8, cl(p - 1)), 1.4, cl((t - J.c1) / (J.end - J.c1))), v = Math.max(d, fl); m = go(m, cm, k3); l = go(l, [cm[0] + dx / d * v, cm[1] + dz / d * v], k3); }
+      const k3 = eio((t - s.wt(6) + .1) / .8); if (k3 > 0) { const p = prog(t), cm = CH.man(p), cp = CH.lion(p), dx = cp[0] - cm[0], dz = cp[1] - cm[1], d = Math.hypot(dx, dz) || 1, fl = lerp(lerp(1.5, 1.8, cl(p - 1)), 1.4, cl((t - J.c1) / (J.end - J.c1))), v = Math.max(d, fl), far_ = cl((p - 1.5) / 1.5), ex = lerp(dx / d, -1, far_), ez = lerp(dz / d, .25, far_), e = Math.hypot(ex, ez) || 1; m = go(m, cm, k3); l = go(l, [cm[0] + ex / e * v, cm[1] + ez / e * v], k3); }
       return [m, l]; };
     s.sfx.push({ n: 'pop', t: J.lion, g: .4 }, { n: 'wrong', t: J.cut + .25, g: .4 }, { n: 'swish', t: J.go, g: .5 }, ...[J.same2, J.short, J.short + .8].map(t => ({ n: 'swish', t, g: .4 })), ...N(10, i => ({ n: 'tick', t: J.ever - .9 + i * .3, g: .3 })));
     const li2 = lionFig(); li2.jaw.scale.setScalar(1); li2.hd.add(poly([[-.22, 0], [.22, 0], [0, -.34]], .03, CM, 0, -.17, .2), ...[-1, 1].map(q => S(.02, BK, q * .06, -.25, .235, 1))); s.add(li2);
     const him = guest(s, 'y', { x: 340, y: 560, h: 205 });
     const k0 = sign_(s, 'MAVEN SECURITIES', 'Lion in the arena #457', 4.0, 2.2, .075), cam = (x, z, h, el = 58) => ({ at: [x, 0, z], el, h });
-    const [mc, lc] = where(J.never - .2), side = Math.atan2(-(lc[1] - mc[1]), lc[0] - mc[0]) * 180 / PI, az = side > 90 ? side - 180 : side < -90 ? side + 180 : side;
-    orbit(s, [[{ t: 0 }, { at: [0, 4.0, 2.2], h: 6.04 }, 0], [{ t: .95 }, cam(0, 0, 12.2), 1.8], [4, cam(0, 0, 13), 1], ['5+-.3', cam(.2, .2, 12), 1.1], ['6+-.3', cam(.1, .1, 9.2), 1], [8, cam(0, .1, 10), 1], [9, cam(0, 0, 13, 68), 1.1], [10, { ...cam((mc[0] + lc[0]) / 2, (mc[1] + lc[1]) / 2, 7.6, 62), az }, 1.6], [11, cam(0, 0, 12.6, 62), 1]], .1);
+    const [mc, lc] = where(J.never - .2);
+    orbit(s, [[{ t: 0 }, { at: [0, 4.0, 2.2], h: 6.04 }, 0], [{ t: .95 }, cam(0, 0, 12.2), 1.8], [4, cam(0, 0, 13), 1], ['5+-.3', cam(.2, .2, 12), 1.1], ['6+-.3', cam(.1, .1, 9.2), 1], [8, cam(0, .1, 10), 1], [9, cam(0, 0, 13, 68), 1.1], [10, cam((mc[0] + lc[0]) / 2, (mc[1] + lc[1]) / 2, 7.4, 60), 1.6], [11, cam(0, 0, 12.6, 62), 1]], .1);
     return t => { const k = him(t); const [m, l] = where(t), [m0, l0] = where(t - .08), [m1, l1] = where(t + .08);
       const face = (o, p, a, b, look, ph) => { const vx = b[0] - a[0], vz = b[1] - a[1], v = Math.hypot(vx, vz), sp = cl(v / .12); o.position.set(p[0], 0, p[1]); o.rotation.y = v > .015 ? Math.atan2(vx, vz) : Math.atan2(look[0] - p[0], look[1] - p[1]); o.legs.forEach((g_, i) => g_.rotation.x = sp * .7 * sin(t * 13 + (i % 3 ? PI : 0) + ph)); return sp; };
       face(man, m, m0, m1, l, 0); face(lion, l, l0, l1, m, 1); const q = pop(t, .9); man.scale.setScalar(1.3 * q); lion.scale.setScalar(1.15 * pop(t, J.lion - .5)); man.visible = lion.visible = k < .5; lion.tail.rotation.y = .5 * sin(t * 3);
