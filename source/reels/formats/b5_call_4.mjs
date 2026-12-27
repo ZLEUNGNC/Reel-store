@@ -20,7 +20,7 @@ const U = v => v / PU;
 const stage = (s, wall) => { people(s); s.add(Q(12, 14, wall + '!', 0, 0, -2.5)); view(s, [[{ t: 0 }, [0, 0, DZ], [0, 0, 0], 34, 0]], 0); };
 // where the window is now. ky stretches heights while the window is still tall
 const geo = (s, t) => { const L = layout(s, t, 968), c = wp(L.cx, L.cy), ky = 1 + .5 * cl((L.h - 658) / 496); return { L, c, ky, X: v => c[0] + U(v), Y: v => c[1] - U(v), W: (x, y) => [L.cx + x, L.cy + y] }; };
-const frame = (s, t) => { const G_ = geo(s, t); pose(s, t, G_.L); if (bigK(s, t)) { const i = s.TL.findIndex(q => q[0] === s.jk); s.TL[i][1].scale.x *= .86; if (i === 2) s.P.l.root.position.y -= .42; } hands(s, G_.L); return G_; };
+const frame = (s, t) => { const G_ = geo(s, t); pose(s, t, G_.L); if (bigK(s, t)) { const i = s.TL.findIndex(q => q[0] === s.jk); s.TL[i][1].scale.x *= .86; if (i === 2) s.P.l.root.position.y -= .42; else s.P[s.jk].root.position.y -= .36; } hands(s, G_.L); return G_; };
 // hands hang lower than their own little window, and would show at the top of the next one down
 const hands = (s, L) => { const v = new THREE.Vector3(); s.TL.forEach(([k], i) => { const p = s.P[k], y0 = wp(0, L.tile(i)[1] + THT + 6)[1]; p.root.updateMatrixWorld(true); p.arms.forEach(a => { a.h.getWorldPosition(v); a.h.visible = k === s.jk && bigK(s, s.t_) > 0 || v.y > y0; }); }); };
 // a block given by its edges, in window pixels
@@ -37,7 +37,7 @@ const guy = (cols, { skin = '#e8b48a', hair = '#3a2a20', tie } = {}) => { const 
 const partyHat = (c = '#ff5f8f') => G(C(U(2), U(21), U(44), c, 0, 0, 0, 16), C(U(12), U(15), U(8), '#ffd23f', 0, U(14), 0, 16), S(U(8), '#ffffff', 0, U(46), 0, 1));
 const pop_ = (t, a, d = .3) => Math.max(.001, back(cl((t - a) / d)));
 // ------------------------------------------------------------------ 311 · don't invite the boss. The office tree as little people; whoever is invited gets a party hat
-const AT = [[0, -218], [-190, -68], [190, -68], [-285, 82], [-95, 82], [95, 82], [285, 82], [-338, 234], [-218, 234]], BOSS = [-1, 0, 0, 1, 1, 2, 2, 3, 3], LEAF = [4, 5, 6, 7, 8], MID_ = [1, 2, 3], ROW = [[0], [1, 2], [3, 4, 5, 6], [7, 8]];
+const AT = [[0, -200], [-190, -60], [190, -60], [-285, 88], [-95, 88], [95, 88], [285, 88], [-322, 234], [-200, 234]], BOSS = [-1, 0, 0, 1, 1, 2, 2, 3, 3], LEAF = [4, 5, 6, 7, 8], MID_ = [1, 2, 3], ROW = [[0], [1, 2], [3, 4, 5, 6], [7, 8]];
 F.QQ311 = lesson({
   skin: SK.call, n: 14, ask: 4, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'office', look: LOOK, music: 'funk*.5', cy: [960, 960, 960], y0: 968,
   facts: [['2@people', 'at work', '9', 'g'], ['3@boss', 'boss there', '= they stay home', 'r']],
@@ -59,19 +59,19 @@ F.QQ311 = lesson({
     s.pt = (G_, i) => [AT[i][0], AT[i][1] * G_.ky + 8 * (G_.ky - 1)];
     s.sfx.push(...LEAF.map((i, j) => ({ n: 'pop', t: E.inv + j * .13, g: .35 })), { n: 'wrong', t: E.demoX, g: .3 }, { n: 'wrong', t: E.bosses, g: .3 }, { n: 'coin', t: E.come, g: .4 });
     return t => {
-      s.t_ = t; const Z = frame(s, t), sz = 1 + (Z.ky - 1) * .45;
+      s.t_ = t; const Z = frame(s, t), sz = 1.18 + (Z.ky - 1) * .4;
       folk.forEach((o, i) => { const [x, y] = s.pt(Z, i), a = 1.9 + i * .07, hop = t > E.six && on[i].some(q => inn([q], t)) ? 9 * abs(sin((t - E.six) * 7 + i)) * (1 - cl((t - E.six - 1.4) / .4)) : 0; o.visible = t > a; o.position.set(Z.X(x), Z.Y(y - hop), 0); o.scale.setScalar(sz * pop_(t, a)); o.paint(inn(out[i], t) ? 1 : inn(on[i], t) ? 2 : 0); o.rotation.y = .12 * sin(t * 1.3 + i);
         const h = hats[i], q = inn(on[i], t), off = on[i].find(q => t >= q[1] && t < q[1] + .5); h.visible = !!(q || off); if (q) { const k = cl((t - q[0]) / .3); h.position.set(Z.X(x), Z.Y(y - hop - 50 * sz - 90 * (1 - eo(k))), U(10)); h.rotation.z = -.14; } else if (off) { const k = (t - off[1]) / .5; h.position.set(Z.X(x + 90 * k), Z.Y(y - 50 * sz - 130 * sin(PI * k * .8)), U(10)); h.rotation.z = -.14 - 5 * k; } h.scale.setScalar(sz * cl((t - (q ? q[0] : 0)) / .12));
         const gold = LEAF.includes(i) && t > E.leaf + LEAF.indexOf(i) * .08 && t < E.inv + LEAF.indexOf(i) * .13 ? 1 : 0, boss = i === 0 && t > E.big && t < E.come + .5 ? 1 : 0, red = MID_.includes(i) && t > E.three && t < E.three + 1.1 ? 1 : 0, demo = (i === 1 && t > E.demoB && t < E.demoX + .5) ? 1 : 0; const h_ = halos[i]; h_.visible = !!(gold || boss || red || demo); h_.position.set(Z.X(x), Z.Y(y), U(-50)); h_.scale.setScalar(sz * (1 + .07 * sin(t * 6)));
         if (links[i]) { const [px, py] = s.pt(Z, BOSS[i]), g = cl((t - w(2, 'whose') + .15 - i * .08) / .35), A = [Z.X(px), Z.Y(py + 20), U(-40)], B_ = [Z.X(lerp(px, x, g)), Z.Y(lerp(py + 20, y - 5, g)), U(-40)]; const hot = (LEAF.includes(i) && t > E.one && t < E.inv) || (i === 4 && t > E.demoX - .5 && t < E.gone) || ((i === 1 || i === 2) && t > E.dir && t < E.come + 1); links[i].forEach((m, j) => { m.visible = g > 0 && (j === 1) === hot; if (m.visible) setRod(m, A, B_); }); } });
       bal.forEach((o, i) => { const a = w(2, 'party') + i * .12, k = cl((t - a) / .5); o.visible = t > a && t < s.M.q; const [x, y] = [[-285, -215], [285, -240], [235, -190]][i]; o.position.set(Z.X(x), Z.Y(y * Z.ky + 160 * (1 - eo(k)) + 6 * sin(t * 2 + i)), U(-60)); o.scale.setScalar(pop_(t, a) * (1 - cl((t - s.M.q + .4) / .3))); });
-      big.visible = t >= joking(s); if (big.visible) { const k = cl((t - joking(s) - .15) / .45); front(big, Z.L, .8, .72 + .3 * (1 - eo(k)) + .008 * sin(t * 3), 2.3); big.rotation.set(0, -.3, .1 + .04 * sin(t * 2.6)); }
+      big.visible = t >= joking(s); if (big.visible) { const k = cl((t - joking(s) - .15) / .45); front(big, Z.L, .77, .68 + .34 * (1 - eo(k)) + .008 * sin(t * 3), 3); big.rotation.set(0, -.3, .1 + .04 * sin(t * 2.6)); }
     };
   },
   draw(k) {
     const { g, t, s, on, past } = k, G_ = geo(s, t), { L, W } = G_, E = s.E; app(k, L); const w = (n, q, o = 0) => s.wt(n, q) + o;
     const P = i => s.pt(G_, i), at_ = (i, dx = 0, dy = 0) => { const [x, y] = P(i); return W(x + dx, y + dy); };
-    s.out_.forEach((L_, i) => { const q = s.inn(L_, t); if (q) { const [x, y] = at_(i, 0, -8); k.cross(x, y, 34, 'r', cl((t - q[0]) / .3), 12); } });
+    s.out_.forEach((L_, i) => { const q = s.inn(L_, t); if (q) { const [x, y] = at_(i, 0, -8); k.cross(x, y, 40, 'r', cl((t - q[0]) / .3), 12); } });
     if (past('2@whose') && t < w(3)) k.tag('boss', at_(0, 118, 8), 'g', { k: on('2@boss', .25), z: 44 });
     if (t > w(6, 'row') - .05 && t < E.clear) ROW.forEach((r, j) => { const a = cl((t - w(6, 'row') - j * .1) / .2), [, y] = P(r[0]); const [x0, y0] = W(-376, y - 82), [x1, y1] = W(376, y + 58); box2(k, x0, y0, x1, y1, j % 2 ? '#56648f' : '#8ff0a4', 4, a * (t > (j === 0 ? E.row1 : j === 1 ? E.skip : j === 2 ? E.row3 : E.skip2) ? 1 : .45)); });
     if (past('6@5') && t < E.clear) [0, 3, 4, 5, 6].forEach((i, j) => k.disc(String(j + 1), ...at_(i, 34, 34), 23, 'w', { k: cl((t - w(6, '5') + .2 - j * .1) / .2) }));
@@ -97,7 +97,7 @@ F.QQ71 = lesson({
   set(s) {
     s.jk = 'l'; stage(s, '#20304a'); const w = (n, q, o = 0) => s.wt(n, q) + o;
     const folk = NAME.map((n, i) => guy(TAB, { skin: ['#f0c29a', '#b9784f', '#e8b48a', '#8a5638', '#f3cba6', '#c98d63', '#a86c46', '#e8b48a'][i], hair: ['#7a4a22', '#14100e', '#e0b64a', '#2a1c16', '#c9702e', '#14100e', '#d8d8de', '#3a2a20'][i] }));
-    const tabs = [table(TAB[1]), table(TAB[2]), table(TAB[3])], halos = NAME.map(() => D(U(64), '#ffffff!', 0, 0, U(-50), 32)), ride = car(), food = sandwich(); s.add(...halos, ...folk, ...tabs, ride, food);
+    const tabs = [table(TAB[1]), table(TAB[2]), table(TAB[3])], halos = NAME.map(() => D(U(64), '#ffffff!', 0, 0, U(-50), 32)), ride = car(), food = sandwich(); const wheel = G(T(U(105), U(17), '#232838', 0, 0, 0, 36), B(U(200), U(20), U(16), '#232838', 0, U(-10), 0), B(U(20), U(105), U(16), '#232838', 0, U(-105), 0), S(U(30), '#c9d2ee', 0, 0, 0, 2)); s.add(...halos, ...folk, ...tabs, ride, food, wheel);
     // ---- who sits where, when
     const ev = NAME.map(() => []), put = (t, i, c) => ev[i].push([t, c]);
     put(w(6, 'red'), 0, 1); put(w(6, 'blue'), 1, 2); put(w(6, 'blue') + .12, 5, 2); put(w(7, 'red'), 2, 1); put(w(7, 'red') + .12, 4, 1); put(w(7, 'blue'), 3, 2); put(w(8, 'blue'), 6, 2); put(w(8, 'blue#2'), 7, 2);
@@ -106,18 +106,18 @@ F.QQ71 = lesson({
     [1, 2, 1, 2, 1, 2, 2, 3].forEach((c, i) => put(w(12, 'another') + i * .06, i, c));
     ev.forEach(L_ => L_.sort((p, q) => p[0] - q[0]));
     const col = s.col_ = (i, t) => ev[i].reduce((c, q) => t >= q[0] ? q : c, [-9, 0]);
-    s.pt = (G_, i) => [SEAT[i][0], SEAT[i][1] * G_.ky]; s.tp = (G_, j) => [[-312, 268], [312, 268], [-312, -240]][j].map((v, q) => q ? v * G_.ky : v);
+    s.pt = (G_, i) => [SEAT[i][0], SEAT[i][1] * G_.ky]; s.tp = (G_, j) => [[-322, 278], [322, 278], [-318, -240]][j].map((v, q) => q ? v * G_.ky : v);
     s.sfx.push(...[w(6, 'red'), w(6, 'blue'), w(7, 'red'), w(7, 'blue'), w(8, 'blue'), w(8, 'blue#2')].map(t => ({ n: 'pop', t, g: .4 })), { n: 'wrong', t: w(9, 'together'), g: .4 }, { n: 'wrong', t: w(11, 'odd'), g: .4 }, { n: 'horn', t: s.u[12].s + 1.1, g: .2 });
     return t => {
-      s.t_ = t; const Z = frame(s, t), sz = 1 + (Z.ky - 1) * .45;
+      s.t_ = t; const Z = frame(s, t), sz = 1.2 + (Z.ky - 1) * .35;
       folk.forEach((o, i) => { const [x, y] = s.pt(Z, i), a0 = w(2, '8') > 2.6 ? 1.9 + i * .08 : 1.9, q = col(i, t), bump = sin(PI * cl((t - q[0]) / .35)), mad = (i === 6 || i === 7) && t > w(2, 'refuse') && t < w(3) ? 1 : 0, seat = sin(PI * cl((t - w(4, 'seat') - i * .05) / .35)); o.visible = t > a0; o.position.set(Z.X(x + (mad ? (i === 6 ? -8 : 8) + 5 * sin(t * 30) : 0)), Z.Y(y - 16 * bump - 18 * seat - 14 * sin(PI * cl((t - w(2, '8') - i * .06) / .35))), 0); o.scale.setScalar(sz * pop_(t, a0) * (1 + .12 * bump)); o.paint(q[1]); o.rotation.y = mad ? (i === 6 ? -.7 : .7) : .1 * sin(t * 1.2 + i); o.op = 1;
         let ring = null; if (i === 0 && t > w(6, 'pick') && t < w(6, 'red') + .3) ring = 1; if (t > w(10, 'start') && t < w(11)) { const turn = [3, 6, 4][t < w(10, 'somebody') ? 0 : t < w(10, 'else') ? 1 : 2]; if (i === turn) ring = 1; } halos[i].visible = !!ring; halos[i].position.set(Z.X(x), Z.Y(y), U(-50)); halos[i].scale.setScalar(sz * (1 + .08 * sin(t * 7))); });
       tabs.forEach((o, j) => { const [x, y] = s.tp(Z, j), a0 = j < 2 ? w(2, '2') + j * .15 : w(12, 'another'); o.visible = j < 2 ? t > 1.95 : t > a0; o.position.set(Z.X(x), Z.Y(y), 0); o.rotation.x = .42; o.scale.setScalar((j < 2 ? .82 * pop_(t, 1.95) * (1 + .3 * sin(PI * cl((t - a0) / .5))) : .82 * pop_(t, a0, .4)) * sz); });
-      const J = joking(s); ride.visible = food.visible = t >= J; if (t >= J) { const k = eo(cl((t - J - .1) / .5)); front(ride, Z.L, .5 + .9 * (1 - k), .52 + .004 * sin(t * 23), 1, 7.2); ride.scale.y *= Z.L.h / 660; const bite = sin(PI * cl((t - s.u[12].e - .1) / .5)); front(food, Z.L, .64 - .08 * bite + .9 * (1 - k), .7 - .1 * bite, 1.25, 7.6); food.rotation.set(.3, -.25, -.1); }
+      const J = joking(s); ride.visible = food.visible = wheel.visible = t >= J; if (t >= J) { const k = eo(cl((t - J - .1) / .5)); front(ride, Z.L, .5 + .9 * (1 - k), .52 + .004 * sin(t * 23), 1, 7.2); ride.scale.y *= Z.L.h / 660; const bite = sin(PI * cl((t - s.u[12].e - .1) / .5)); front(food, Z.L, .64 - .08 * bite + .9 * (1 - k), .7 - .1 * bite, 1.25, 7.6); food.rotation.set(.3, -.25, -.1); front(wheel, Z.L, .34 + .9 * (1 - k), .8, 1, 7.7); wheel.rotation.set(-.35, 0, .06 * sin(t * 1.7)); }
     };
   },
   draw(k) {
-    const { g, t, s, on, past } = k, G_ = geo(s, t), { L, W } = G_; app(k, L); const w = (n, q, o = 0) => s.wt(n, q) + o, sz = 1 + (G_.ky - 1) * .45; if (t < 1.9) { slide(k, L, '#ffffff', '#000000'); return; }
+    const { g, t, s, on, past } = k, G_ = geo(s, t), { L, W } = G_; app(k, L); const w = (n, q, o = 0) => s.wt(n, q) + o, sz = 1.2 + (G_.ky - 1) * .35; if (t < 1.9) { slide(k, L, '#ffffff', '#000000'); return; }
     const P = i => W(...s.pt(G_, i));
     const loopOn = t > w(11, 'loop') && t < w(12, 'another'), inLoop = (a, b) => LOOP.some((v, j) => (v === a && LOOP[(j + 1) % 7] === b) || (v === b && LOOP[(j + 1) % 7] === a));
     const seg = (a, b, c, wd, q = 1, al = 1) => { if (q <= 0) return; const A = P(a), B_ = P(b), dx = B_[0] - A[0], dy = B_[1] - A[1], l = Math.hypot(dx, dy), m = 56 * sz / l, p0 = [A[0] + dx * m, A[1] + dy * m], p1 = [B_[0] - dx * m, B_[1] - dy * m]; k.seg(p0[0], p0[1], lerp(p0[0], p1[0], q), lerp(p0[1], p1[1], q), c, wd, { a: al }); };
@@ -135,17 +135,17 @@ F.QQ71 = lesson({
 // ------------------------------------------------------------------ 328 · cheapest barbecue. Four hours as four grills with 3 places each; the fourth burger has nowhere to go
 const WANT = [3, 2, 4, 1], HY = [-228, -74, 80, 234], SX = [-182, -60, 62, 196];
 const burger = (bun = '#f0a94a', meat = '#7a3b22', leaf = '#5cc24a', ch = '#ffd23f') => G(C(U(48), U(42), U(18), bun, 0, U(-32), 0, 24), C(U(54), U(54), U(8), leaf, 0, U(-14), 0, 12), C(U(50), U(50), U(17), meat, 0, U(-7), 0, 24), B(U(72), U(6), U(72), ch, 0, U(9), 0).ry(.7), S(U(49), bun, 0, U(14), 0, 2).sc(1, .6, 1), ...[[-18, 36, 22], [10, 40, 16], [22, 31, 30], [-4, 30, 40]].map(([x, y, z]) => S(U(4), '#fff1c9', U(x), U(y), U(z), 1)));
-const grill = () => { const lit = G(B(U(372), U(16), U(70), '#ff7a2a!', 0, U(-26), 0), ...N(9, i => S(U(10), i % 2 ? '#ffd23f!' : '#ff5a2a!', U(-166 + i * 41.5), U(-14), U(34), 1))), dead = B(U(372), U(16), U(70), '#3d4252', 0, U(-26), 0); const o = G(R(U(392), U(34), U(80), '#565d74', 0, U(-58), 0, U(10)), lit, dead, ...N(13, i => B(U(7), U(8), U(84), '#c5cbdc', U(-180 + i * 30), U(-10), 0))); o.lit = lit; o.dead = dead; return o; };
+const grill = () => { const lit = G(B(U(372), U(16), U(70), '#ff7a2a!', 0, U(-26), 0), ...N(9, i => S(U(10), i % 2 ? '#ffd23f!' : '#ff5a2a!', U(-166 + i * 41.5), U(-14), U(34), 1))), dead = B(U(372), U(16), U(70), '#3d4252', 0, U(-26), 0); const o = G(R(U(392), U(34), U(80), '#565d74', 0, U(-58), 0, U(10)), lit, dead, ...N(13, i => B(U(7), U(8), U(84), '#9098b0', U(-180 + i * 30), U(-10), 0))); o.lit = lit; o.dead = dead; return o; };
 F.QQ328 = lesson({
   skin: SK.call, n: 13, ask: 4, feats: ['Brainteasers', 'Interview questions', 'Daily challenges'], mood: 'office', look: LOOK, music: 'surf*.5', cy: [960, 960, 960], y0: 968,
-  facts: [['2@3', 'wanted', '3, 2, 4, 1', 'g'], ['3@fits', 'grill', '3, takes 1h', 'b'], ['3@£2', 'on', '£2 an hour', 'r'], ['3@£1', 'warm', '£1 an hour', 'r']],
+  facts: [['2@3', 'want', '3, 2, 4, 1', 'g'], ['3@fits', 'grill', '3, 1h', 'b'], ['3@£2', 'on', '£2/h', 'r'], ['3@£1', 'warm', '£1/h', 'r']],
   work: [['6@off', 'grill off 1 hour: save £2?'], ['7@9', 'on 3 hours: 9 burgers, need {r|10}'], ['8@£8', 'on all 4 hours: ', '8@£8', '{g|£8}'], ['10@warm', '1 made early, kept warm: ', '10@£1', '{g|£1}']], answer: ['11@£9', '£8 + £1 = £9'],
   cast: { ...cast, s: ['s2 h:crop/brown t:tee/teal l:navy nomark hat:chef', 0, 0, 0, { to: 'cam', nolook: 1 }] },
   acts: { 1: 'm:smile+rest', 2: 'm:happy', 3: 'm:think', 4: 'm:think+chin', 6: 's:smug+rest, m&l:neutral', 7: 'l:sus+chin, s:worry', 8: 's:happy', 9: 'l:smug+rest, s:shock', 10: 's:smug', 11: 'm:happy, l:happy, s:happy', 12: 's:smug+hold, m&l:sus', 13: 'm:cringe, l:cringe, s:nerv' },
   set(s) {
     s.jk = 's'; stage(s, '#24402f'); const w = (n, q, o = 0) => s.wt(n, q) + o;
     const grills = N(4, () => grill()), food = N(4, () => N(4, () => burger())), spare = burger(), demo = burger(), lid = G(S(U(66), '#cfe4ff@.28', 0, U(-6), 0, 2), S(U(10), '#e8eefc', 0, U(62), 0, 1)), heat = B(U(124), U(12), U(70), '#ffb13d!', 0, U(-46), 0);
-    const old = G(C(U(105), U(80), U(14), '#f4f6fb', 0, U(-56), 0, 32), burger('#a98a62', '#3f2c24', '#7d8a45', '#b89a45').rz(.09).sc(1.15, .85, 1.15)); s.add(...grills, ...food.flat(), spare, demo, lid, heat, old);
+    const old = G(C(U(105), U(80), U(14), '#f4f6fb', 0, U(-56), 0, 32), burger('#8f8468', '#2f241e', '#6d6a35', '#9a8640').rz(.12).sc(1.15, .8, 1.15), ...[[-30, -16, 36], [14, -12, 46], [34, -24, 30], [-6, -2, 34]].map(([x, y, z]) => S(U(9), '#5f8f4a', U(x), U(y), U(z), 1)), ...[-1, 1].map(q => G(S(U(9), '#14161f', 0, 0, 0, 1), S(U(8), '#e8eefc', U(-8), U(7), 0, 1), S(U(8), '#e8eefc', U(8), U(7), 0, 1)).at(U(q * 72), U(q > 0 ? 58 : 34), U(40)))); s.add(...grills, ...food.flat(), spare, demo, lid, heat, old);
     const E = s.E = { fits: w(3, 'fits'), two: w(3, '£2'), one: w(3, '£1'), gone: w(4) - .2, six: s.u[5].s, off: w(6, 'off'), seven: s.u[6].s, ten: w(7, '10'), three: w(7, '3'), make: w(7, 'make'), eight: s.u[7].s, all: w(8, 'all'), cash: w(8, '£8'), cook: w(8, 'cook'), third: w(9, 'third'), four: w(9, '4'), can: w(9, '3'), extra: w(10, 'extra'), warm: w(10, 'warm'), pound: w(10, '£1') };
     // ---- which burgers are on which grill, and when
     const has = N(4, () => N(4, () => [])); [0, 1, 2].forEach(j => has[0][j].push([E.fits + j * .12, E.gone]));
@@ -155,7 +155,7 @@ F.QQ328 = lesson({
     s.y = (G_, r) => HY[r] * G_.ky;
     s.sfx.push({ n: 'fire', t: E.two, g: .25 }, { n: 'fire', t: E.all, g: .35 }, ...[0, 1, 2, 3].map(r => ({ n: 'pop', t: E.cook + r * .28, g: .35 })), { n: 'wrong', t: E.make + .6, g: .3 }, { n: 'slide', t: E.warm, g: .45 }, { n: 'coin', t: E.pound, g: .5 });
     return t => {
-      s.t_ = t; const Z = frame(s, t), sz = 1 + (Z.ky - 1) * .4;
+      s.t_ = t; const Z = frame(s, t), sz = 1.08 + (Z.ky - 1) * .2;
       grills.forEach((o, r) => { const a0 = 1.9 + r * .12; o.visible = t > a0; o.position.set(Z.X(-60), Z.Y(s.y(Z, r)), 0); o.rotation.x = .3; o.scale.setScalar(pop_(t, a0)); const on = !!s.lit(r, t); o.lit.visible = on; o.dead.visible = !on; });
       food.forEach((row, r) => row.forEach((o, j) => { const q = has[r][j].find(q => t >= q[0] && t < q[1]); o.visible = !!q; if (!q) return; const e = cl((t - q[0]) / .3); o.position.set(Z.X(SX[j]), Z.Y(s.y(Z, r) - 8 - 60 * (1 - eo(e))), U(30)); o.rotation.x = .34; o.scale.setScalar(sz * cl(e * 3)); }));
       // the one made early
@@ -166,7 +166,7 @@ F.QQ328 = lesson({
     };
   },
   draw(k) {
-    const { g, t, s, on, past } = k, G_ = geo(s, t), { L, W } = G_, E = s.E; app(k, L); if (t < 1.9) { slide(k, L, '#ffffff', '#0b1f4d'); return; } const w = (n, q, o = 0) => s.wt(n, q) + o, sz = 1 + (G_.ky - 1) * .4;
+    const { g, t, s, on, past } = k, G_ = geo(s, t), { L, W } = G_, E = s.E; app(k, L); if (t < 1.9) { slide(k, L, '#ffffff', '#0b1f4d'); return; } const w = (n, q, o = 0) => s.wt(n, q) + o, sz = 1.08 + (G_.ky - 1) * .2;
     const Y = r => s.y(G_, r), shown = [w(2, '3'), w(2, '2'), w(2, '4'), w(2, '1')];
     const ring = (x, y, c, wd, a, dash) => { if (a > 0) k.pts(N(28, i => W(x + 56 * sz * cos(i / 28 * TAU), y - 4 + 42 * sz * sin(i / 28 * TAU))), c, wd, { close: 1, a, dash, casing: null }); };
     const filled = (r, j) => s.has[r][j].some(q => t >= q[0] && t < q[1]) || (r === 2 && j === 3 && t > E.warm + .7) || (r === 1 && j === 2 && t > E.extra && t < E.warm) || (r === 0 && j === 3 && t > E.one && t < E.gone);
@@ -176,7 +176,7 @@ F.QQ328 = lesson({
     if (t > E.off && t < E.seven) { k.tag('OFF', W(-60, Y(1) - 16), 'r', { k: cl((t - E.off) / .25), z: 56 }); if (past('6@£2')) k.tag('+£2', W(318, Y(1)), 'n', { k: on('6@£2', .3), z: 48 }); }
     // ten wanted, three hours makes nine
     if (t > E.ten && t < E.eight) { let n = 0; for (let r = 0; r < 4; r++) for (let j = 0; j < WANT[r]; j++) { const i = n++; k.disc(String(i + 1), ...W(SX[j] + 38 * sz, Y(r) - 34 * sz), 24, 'w', { k: cl((t - E.ten - i * .06) / .2) }); } }
-    if (t > E.three && t < E.eight) { k.tag('OFF', W(318, Y(1)), 'r', { k: cl((t - E.three) / .25), z: 48 }); if (past('7@9')) k.tag('9, not 10', W(150, Y(1) - 4), 'r', { k: on('7@9', .3), z: 56 }); }
+    if (t > E.three && t < E.eight) { if (!past('7@9')) k.tag('OFF', W(318, Y(1)), 'r', { k: cl((t - E.three) / .25), z: 48 }); if (past('7@9')) k.tag('9, not 10', W(150, Y(1) - 4), 'r', { k: on('7@9', .3), z: 56 }); }
     if (t > E.all) for (let r = 0; r < 4; r++) k.tag('£2', W(320, Y(r)), 'g', { k: cl((t - E.all - r * .12) / .25), z: 46 });
     if (t > E.third && t < E.extra) { const [x0, y0] = W(-268, Y(2) - 70), [x1, y1] = W(270, Y(2) + 68); box2(k, x0, y0, x1, y1, 'g', 8, cl((t - E.third) / .25)); }
     if (t > E.four && t < E.extra) N(4, j => k.disc(String(j + 1), ...W(SX[j], Y(2) - 4), 30, j === 3 && t > E.can ? 'r' : 'g', { k: cl((t - E.four - j * .08) / .2) }));

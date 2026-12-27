@@ -75,8 +75,8 @@ F.QQ372 = lesson({
     const demo = norm([[0, 0], [1, 0], [2, 0], [3, 0], [1, 1], [1, -1]]), dm = net(s, demo, 1.7, p => [p[1] === 1 ? GOLD : p[1] === 2 ? CORAL : CORAL], [1, 1]).at(0, 0);
     const demoCol = net(s, demo, 1.7, p => [p[1] === 1 ? GOLD : CORAL], [1, 1]).at(0, 0); dm.o.visible = false;
     const six = G4.map((P, i) => net(s, P, .62, p => [P.filter(q => q[1] === p[1]).length === 4 ? GOLD : CORAL]).at((i % 3 - 1) * 2.75, (i < 3 ? -1 : 1) * 1.3));
-    const four = G3.map((P, i) => { const R_ = new Set(runs(P).cells); return net(s, P, .8, p => [R_.has(K2(p)) ? TEA : CREAM]).at((i % 2 ? 1 : -1) * 2.15, (i < 2 ? -1 : 1) * 1.45 + .15); });
-    const stair = net(s, G2[0], 1.6, p => [p[1] === 1 ? CREAM : CORAL]).at(0, 0);
+    const four = G3.map((P, i) => { const R_ = new Set(runs(P).cells); return net(s, P, .76, p => [R_.has(K2(p)) ? TEA : CREAM]).at((i % 2 ? 1 : -1) * 2.15, (i < 2 ? -1 : 1) * 1.45 + .15); });
+    const stair = net(s, G2[0], 1.5, p => [p[1] === 1 ? CREAM : CORAL]).at(0, .35);
     // line 10: the eleven, in their three groups
     const slot = [...N(3, i => [(i - 1) * 2.6, -2.5]), ...N(3, i => [(i - 1) * 2.6, -1.0]), ...N(4, i => [(i - 1.5) * 2.12, .8]), [0, 2.6]];
     const end = [...G4, ...G3, ...G2].map((P, i) => net(s, P, .47, () => [i < 6 ? GOLD : i < 10 ? TEA : CORAL]).at(...slot[i]));
@@ -259,7 +259,7 @@ F.QQ415 = lesson({
     // 7 across and 7 up
     if (t > T.t5 && t < T.t6) { const a = s.wt(5, '7'), b = s.wt(5, '7#2'); for (let i = 1; i < 8; i++) { disc(i, [i, 0], 'b', cl((t - a + .2 - i * .09) / .2), 34); disc(i, [7, i], 'r', cl((t - b + .2 - i * .09) / .2), 34); } if (t > s.wt(5, '14') - .1) head('7 + 7 = 14', 'g', 66); }
     // each jump covers three
-    if (t > T.t6 && t < T.t7 - .1) { FOUR.slice(1).forEach((p, i) => { const q = cl((t - T.four - i * T.g4) / (T.g4 * .85)); path(FOUR[i], p, i % 2 ? 'b' : 'g', q, 12); if (q >= 1) disc(3 * (i + 1), p, i % 2 ? 'b' : 'g', 1, 38); });
+    if (t > T.t6 && t < T.t7 - .1) { FOUR.slice(1).forEach((p, i) => { const q = cl((t - T.four - i * T.g4) / (T.g4 * .85)); path(FOUR[i], p, i % 2 ? 'b' : 'g', q, 12); }); FOUR.slice(1).forEach((p, i) => { if (t >= T.four + i * T.g4 + T.g4 * .85) disc(3 * (i + 1), p, i % 2 ? 'b' : 'g', 1, 38); });
       if (t < T.four) { path([0, 0], [2, 1], 'g', cl((t - s.wt(6, '3') + .5) / .5)); if (t > s.wt(6, '3') - .1) head('1 jump = 3', 'g'); } else head(t < s.wt(6, 'not') ? '4 jumps = 12' : t < s.wt(6, 'least') - .2 ? '12 is not 14' : 'at least 5', t < s.wt(6, 'not') ? 'g' : 'r', 62); }
     // colours
     if (t > T.t7 && t < T.t8) { const n = T.hops.filter(a => t >= a + .36).length, p = T.P7[n]; if (n) { path(T.P7[n - 1], p, 'b', 1, 10); head((p[0] + p[1]) % 2 ? 'light' : 'dark', 'g', 68); } }
@@ -267,7 +267,7 @@ F.QQ415 = lesson({
     if (t > T.t8 && t < T.t10) { if (t < T.t9) for (const p of [[0, 0], [7, 7]]) { const v = P(W(p, .1)); k.pts(N(33, i => [v[0] + 66 * cos(i / 32 * TAU), v[1] + 50 * sin(i / 32 * TAU)]), 'b', 14, { a: cl((t - s.wt(8, 'corners') + .2) / .3) }); if (t > s.wt(8, 'same')) k.tag('dark', [v[0] + (p[0] ? -130 : 130), v[1]], 'w', { z: 50 }); }
       const g = k.g, ev = s.wt(8, 'even') - .1, no = s.wt(9, '5') - .1, six = s.wt(9, '6') - .1; for (let i = 1; i <= 6; i++) { const x = 540 + (i - 3.5) * 118, y = 590, q = cl((t - T.t8 - .2 - i * .12) / .25); if (q <= 0) continue; g.save(); g.fillStyle = '#fff4dc'; g.fillRect(x - 57, y - 57, 114, 114); g.fillStyle = i % 2 ? '#f6e2b0' : '#9a623c'; g.fillRect(x - 50, y - 50, 100, 100); g.font = '58px Bricolage'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = i % 2 ? INK : '#ffffff'; g.fillText(String(i), x, y + 4); g.restore(); if (i % 2 === 0 && t > ev) k.tick(x, y + 92, 28, 'n', cl((t - ev - i * .06) / .3)); if (i === 5 && t > no) k.cross(x, y, 48, 'r', cl((t - no) / .3), 16); if (i === 6 && t > six) k.pts(N(33, j => [x + 76 * cos(j / 32 * TAU), y + 76 * sin(j / 32 * TAU)]), 'n', 14); } }
     // one way to do it
-    if (t > T.j0) { WAY.slice(1).forEach((p, i) => { const q = cl((t - T.j0 - i * T.jg) / Math.min(.42, T.jg * .9)); path(WAY[i], p, i % 2 ? 'b' : 'g', q, 11); if (q >= 1) disc(i + 1, p, i % 2 ? 'b' : 'g', 1, 36); }); }
+    if (t > T.j0) { WAY.slice(1).forEach((p, i) => { const q = cl((t - T.j0 - i * T.jg) / Math.min(.42, T.jg * .9)); path(WAY[i], p, i % 2 ? 'b' : 'g', q, 11); }); WAY.slice(1).forEach((p, i) => { if (t >= T.j0 + i * T.jg + Math.min(.42, T.jg * .9)) disc(i + 1, p, i % 2 ? 'b' : 'g', 1, 36); }); }
   },
 });
 export default F;
