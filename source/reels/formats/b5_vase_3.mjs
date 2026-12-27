@@ -11,7 +11,7 @@ const pop = (t, a, d = .3) => { const q = cl((t - a) / d); return q <= 0 ? .001 
 const POS = p => [sin(PI / 4 + p * PI / 2), cos(PI / 4 + p * PI / 2)];   // 0 front right, 1 back right, 2 back left, 3 front left
 const MOVES = [[0, 2], [0, 3], [0]], PLAN = [0, 1, 0, 2, 0, 1, 0];
 const tile = (g, x, y, w, m, { lit = 0, num, a = 1, sz = 1 } = {}) => { if (a <= .01) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.scale(sz, sz); g.fillStyle = lit ? RED : CR; g.strokeStyle = BK; g.lineWidth = 6; g.beginPath(); g.roundRect(-w / 2, -w / 2, w, w, 12); g.fill(); g.stroke();
-  for (let p = 0; p < 4; p++) { const q = POS(p), on = MOVES[m].includes(p); g.beginPath(); g.arc(q[0] * w * .3, q[1] * w * .3, w * .15, 0, TAU); g.fillStyle = on ? (lit ? CR : RED) : (lit ? RED : CR); g.fill(); g.lineWidth = 4; g.strokeStyle = lit ? CR : BK; g.stroke(); } g.restore(); if (num) word(g, num, [x, y + w * .82 * sz], 42, BK, a); };
+  for (let p = 0; p < 4; p++) { const q = POS(p), on = MOVES[m].includes(p); g.beginPath(); g.arc(q[0] * w * .3, q[1] * w * .3, w * .15, 0, TAU); g.fillStyle = on ? (lit ? CR : RED) : (lit ? RED : CR); g.fill(); g.lineWidth = 4; g.strokeStyle = lit ? CR : BK; g.stroke(); } g.restore(); if (num) { g.save(); g.globalAlpha *= a; g.beginPath(); g.arc(x, y + w * .8 * sz, 25, 0, TAU); g.fillStyle = CR; g.fill(); g.lineWidth = 4; g.strokeStyle = BK; g.stroke(); g.restore(); word(g, num, [x, y + w * .8 * sz], 36, BK, a); } };
 F.QQ401 = lesson({
   skin, n: 14, ask: 5, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'day', look: LOOK, post: vase(clay), music: 'quirky*.45', cy: [800, 930, 540], y0: 920, rowH: 56, chipZ: 38,
   facts: [['2@4', 'coins', '4', 'r'], ['2@blindfold', 'you', 'blindfolded', 'r'], ['3@flip', 'each turn', 'flip any, then a spin', 's'], ['4@same', 'win', 'all the same way up']],
@@ -69,18 +69,18 @@ F.QQ401 = lesson({
   draw(k) {
     const { g, t, s, on, past, P, at } = k, J = s.J; const [r, moving] = s.spinAt(t);
     if (t > J.in) s.coinAt.forEach((c, j) => { if (!c) return; const q = P([c[0], c[1], c[2]]); word(g, c[3] ? 'H' : 'T', q, q[3] * .5, c[3] ? BK : CR, cl((t - J.in - j * .1) / .2)); });
-    for (const t0 of s.rings) { const d = t - t0; if (d > 0 && d < 1.6) { const b = P([2.0, 1.25, -.9]), a = 1 - cl((d - 1.1) / .5); for (const q of [-1, 1]) for (let i = 0; i < 2; i++) k.pts(N(9, j => { const an = (q > 0 ? 0 : PI) - .6 + j * .15, rr = b[3] * (.55 + i * .18 + .05 * sin(d * 20)); return [b[0] + rr * cos(an), b[1] + rr * sin(an)]; }), CR, 8, { a, casing: BK }); k.tag(t0 === J.bell ? 'ding!' : 'ding! you win', [b[0] - 110, b[1] + b[3] * .8], 'r', { k: cl(d / .25), a, z: 56 }); } }
+    for (const t0 of s.rings) { const d = t - t0; if (d > 0 && d < 1.6) { const b = P([2.0, 1.25, -.9]), a = 1 - cl((d - 1.1) / .5); for (const q of [-1, 1]) for (let i = 0; i < 2; i++) k.pts(N(9, j => { const an = (q > 0 ? 0 : PI) - .6 + j * .15, rr = b[3] * (.55 + i * .18 + .05 * sin(d * 20)); return [b[0] + rr * cos(an), b[1] + rr * sin(an)]; }), CR, 8, { a, casing: BK }); k.tag(t0 === J.bell ? 'ding!' : 'you win!', [Math.min(b[0], 930), b[1] + b[3] * .8], 'r', { k: cl(d / .25), a, z: 56 }); } }
     // the spin, drawn as arrows round the wheel
     if (moving) for (const q of [0, PI]) { const A = N(14, i => { const a = q + r * PI / 2 - 1.2 + i * .09; return [1.95 * sin(a), .4, 1.95 * cos(a)]; }); k.path(A, BK, 11); const a = P(A[12]), b = P(A[13]); k.arrow(a[0], a[1], lerp(a[0], b[0], 2), lerp(a[1], b[1], 2), BK, 11, { h: 34 }); }
     if (past('2@blindfold') && !past(3)) k.tag('you', P([-1.92, 1.6, -.75]), 'w', { k: on('2@blindfold', .3), z: 52 });
     // the three moves
-    if (t > J.three && !past(8)) [['across', J.opp], ['next to', J.adj], ['just one', J.one]].forEach(([name, t0], m) => { const x = 540 + (m - 1) * 300, q = cl((t - J.three - m * .1) / .25), lit = t > t0 - .05 && t < t0 + 1.1; tile(g, x, 800, 120, m, { lit, a: q, sz: lit ? 1.1 : 1 }); word(g, name, [x, 884], 44, BK, q); });
+    if (t > J.three && !past(8)) [['across', J.opp], ['next to', J.adj], ['just one', J.one]].forEach(([name, t0], m) => { const x = 540 + (m - 1) * 300, q = cl((t - J.three - m * .1) / .25), lit = t > t0 - .05 && t < t0 + 1.1; tile(g, x, 776, 120, m, { lit, a: q, sz: lit ? 1.1 : 1 }); k.tag(name, [x, 878], 'w', { k: q, z: 40 }); });
     // the seven turns
     if (past(8)) { const T_ = [J.t1, J.t2, J.t3, J.t4, J.t5, J.t6, J.t7]; const out = 1; for (let i = 0; i < 7; i++) { const x = 540 + (i - 3) * 138, a = cl((t - (i < 3 ? T_[i] - .15 : i === 3 ? J.t4 - .15 : T_[i] - .15)) / .2); const lit = (t > T_[i] && t < T_[i] + .9 && !past(11)) || (past('11@3') && i < 3 && !past('11@1')) || (past('11@1') && i === 3 && !past('11@3#2')) || (past('11@3#2') && i > 3 && !past(12)) || past('12@7');
-          if (a <= 0) { k.pts([[x - 52, 758], [x + 52, 758], [x + 52, 862], [x - 52, 862]], BK, 4, { close: 1, casing: null, a: .5, dash: [10, 10] }); continue; } tile(g, x, 810, 108, PLAN[i], { lit, a, num: String(i + 1) }); } }
-    if (t > J.two && t < J.reset) k.tag('2 heads, 2 tails', [540, 718], 'w', { k: cl((t - J.two) / .3), z: 50 });
-    if (t > J.odd && t < J.even) k.tag('3 and 1', [540, 718], 'r', { k: cl((t - J.odd) / .3), z: 58 });
-    if (t > J.even && t < J.ring2) k.tag('now 2 and 2', [540, 718], 'r', { k: cl((t - J.even) / .3), z: 54 });
+          if (a <= 0) { k.pts([[x - 52, 726], [x + 52, 726], [x + 52, 830], [x - 52, 830]], BK, 4, { close: 1, casing: null, a: .5, dash: [10, 10] }); continue; } tile(g, x, 778, 108, PLAN[i], { lit, a, num: String(i + 1) }); } }
+    if (t > J.two && t < J.reset) k.tag('2 heads, 2 tails', [540, 684], 'w', { k: cl((t - J.two) / .3), z: 50 });
+    if (t > J.odd && t < J.even) k.tag('3 and 1', [540, 684], 'r', { k: cl((t - J.odd) / .3), z: 58 });
+    if (t > J.even && t < J.ring2) k.tag('now 2 and 2', [540, 684], 'r', { k: cl((t - J.even) / .3), z: 54 });
   },
   over(k) { const { t, s } = k; if (t < s.gst + .4) return; const a = cl((t - s.gst - .4) / .3);
     for (const q of [-1, 1]) k.pts(N(40, i => { const u = i / 39, an = q * (u * 11 + t * 5), r = 12 + 52 * u; return [540 + q * 215 + r * cos(an), 430 + r * sin(an) * .85]; }), BK, 10, { a, casing: CR }); },
@@ -130,7 +130,7 @@ F.QQ457 = lesson({
     const him = guest(s, 'y', { x: 340, y: 560, h: 205 });
     const k0 = sign_(s, 'MAVEN SECURITIES', 'Lion in the arena #457', 4.0, 2.2, .075), cam = (x, z, h, el = 58) => ({ at: [x, 0, z], el, h });
     const [mc, lc] = where(J.never - .2);
-    orbit(s, [[{ t: 0 }, { at: [0, 4.0, 2.2], h: 6.04 }, 0], [{ t: .95 }, cam(0, 0, 12.2), 1.8], [4, cam(0, 0, 13), 1], ['5+-.3', cam(.2, .2, 12), 1.1], ['6+-.3', cam(.1, .1, 9.2), 1], [8, cam(0, .1, 10), 1], [9, cam(0, 0, 13, 68), 1.1], [10, cam((mc[0] + lc[0]) / 2, (mc[1] + lc[1]) / 2, 7.4, 60), 1.6], [11, cam(0, 0, 12.6, 62), 1]], .1);
+    orbit(s, [[{ t: 0 }, { at: [0, 4.0, 2.2], h: 6.04 }, 0], [{ t: .95 }, cam(0, 0, 12.2), 1.8], [4, cam(0, 0, 13), 1], ['5+-.3', cam(.2, .2, 12), 1.1], ['6+-.3', cam(.1, -.3, 9.9), 1], [8, cam(0, -.6, 11), 1], [9, cam(0, 0, 13, 68), 1.1], [10, cam((mc[0] + lc[0]) / 2, (mc[1] + lc[1]) / 2, 7.4, 60), 1.6], [11, cam(0, 0, 12.6, 62), 1]], .1);
     return t => { const k = him(t); const [m, l] = where(t), [m0, l0] = where(t - .08), [m1, l1] = where(t + .08);
       const face = (o, p, a, b, look, ph) => { const vx = b[0] - a[0], vz = b[1] - a[1], v = Math.hypot(vx, vz), sp = cl(v / .12); o.position.set(p[0], 0, p[1]); o.rotation.y = v > .015 ? Math.atan2(vx, vz) : Math.atan2(look[0] - p[0], look[1] - p[1]); o.legs.forEach((g_, i) => g_.rotation.x = sp * .7 * sin(t * 13 + (i % 3 ? PI : 0) + ph)); return sp; };
       face(man, m, m0, m1, l, 0); face(lion, l, l0, l1, m, 1); const q = pop(t, .9); man.scale.setScalar(1.3 * q); lion.scale.setScalar(1.15 * pop(t, J.lion - .5)); man.visible = lion.visible = k < .5; lion.tail.rotation.y = .5 * sin(t * 3);
@@ -202,7 +202,7 @@ F.QQ108 = lesson({
     s.sfx.push(...N(6, i => ({ n: 'pop', t: born(i), g: .25 })), ...[J.know, J.all, J.ring, J.other, J.any, J.none, J.flip].map(t => ({ n: 'slide', t, g: .3 })), { n: 'wrong', t: J.nf + .2, g: .3 }, { n: 'bell', t: J.made, g: .35 }, { n: 'bell', t: J.str, g: .35 });
     const her = guest(s, 'g', { x: 540, y: 570, h: 225 }); const cup = G(C(.15, .03, .12, CM, 0, 0, 0, 20), C(.02, .02, .1, CM, 0, -.1, 0, 8), C(.09, .09, .02, CM, 0, -.12, 0, 14), T(.15, .018, BK, 0, .12, 0, 22).rx(PI / 2)).at(0, .72, .46); s.P.g.root.add(cup); s.P.g.head.add(T(.29, .04, CM, 0, .16, 0, 26).rx(PI / 2));
     const k0 = sign_(s, 'EY', 'Friends or strangers #108', 3.7, 2.0, .09), cam = (y, h) => ({ at: [0, y, 0], el: 0, h });
-    orbit(s, [[{ t: 0 }, { at: [0, 3.7, 2.0], h: 6.04 }, 0], [{ t: .95 }, cam(0, 10.8), 1.8], [4, cam(0, 11), 1], ['6+-.8', cam(.0, 13.2), 1.1]], .08);
+    orbit(s, [[{ t: 0 }, { at: [0, 3.7, 2.0], h: 6.04 }, 0], [{ t: .95 }, cam(0, 10.8), 1.8], [4, cam(0, 11), 1], ['6+-.8', cam(.05, 14.6), 1.1]], .08);
     return t => { her(t); men.forEach((m, i) => { const [x, y] = where(i, t); m.position.set(x, y, .05); m.scale.setScalar(1.35 * pop(t, born(i))); m.visible = t > born(i); m.rotation.z = .03 * sin(t * 2 + i * 2); });
       PAIR.forEach(([a, b], n) => { const [type, q] = s.edge(a, b, t), A = where(a, t), Bp = where(b, t), P_ = u => [lerp(A[0], Bp[0], u), lerp(A[1], Bp[1], u), -.16]; const L = lines[n]; L.solid.visible = type === 1 && q > 0; if (L.solid.visible) setRod(L.solid, P_(0), P_(q));
         L.dash.forEach((d, i) => { const u0 = (i + .2) / 9, u1 = Math.min(q, (i + .75) / 9); d.visible = type === 2 && u1 > u0; if (d.visible) setRod(d, P_(u0), P_(u1)); }); }); };

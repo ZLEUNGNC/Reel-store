@@ -184,7 +184,7 @@ F.QQ402 = lesson({
     const lip = i => { const [x, y, th] = q.pose[i], cap = HOME[i][1], sg = th < 0 ? 1 : -1, lx = sg * (JW + .1), ly = cap * LH / 2 + .15; return [x + lx * cos(th) - ly * sin(th), y + lx * sin(th) + ly * cos(th)]; };
     for (const f of q.flow) { if (f === 'fa') stream([HOME[0][0], 2.15], [HOME[0][0], W[0].L]); else if (f === 'fb') stream([HOME[0][0] + .1, 2.15], [HOME[1][0], W[1].L]); else if (f === 'ab') stream(lip(0), [HOME[1][0] - .2, W[1].L]); else { const i = f === 'db' ? 1 : 0, a = lip(i); stream(a, [a[0] + (i ? .7 : -.5), FLOOR - .5]); } }
     // what each jug holds
-    if (!quip) HOME.forEach(([x, cap], i) => k.tag(`${cap} litres`, [x, FLOOR - .36, .3], 'w', { k: cl((t - (i ? J.b : J.a)) / .3), z: 48 }));
+    if (!quip) HOME.forEach(([x, cap], i) => k.tag(`${cap} litres`, [x, FLOOR - .14, .3], 'w', { k: cl((t - (i ? J.b : J.a)) / .3), z: 48 }));
     else { k.tag('{r|11}', [2.4, FLOOR + 1.4, .3], 'w', { k: cl((t - s.gst - .45) / .3), z: 110 }); return; }
     if (t > J.lines && t < J.lines + 1.5) HOME.forEach(([x, cap]) => { for (const n of [3, 6, 9]) k.line([x - .8, FLOOR + n * LH, .1], [x - .1, FLOOR + n * LH, .1], BK, 7, { casing: null, dash: [12, 10] }); const c = P([x - .45, FLOOR + 6 * LH, .1]); k.cross(c[0], c[1], 66, 'r', cl((t - J.lines - .1) / .25), 16); });
     // litres in each jug
@@ -194,7 +194,7 @@ F.QQ402 = lesson({
     // the step counter and what's left every four steps
     if (t > s.u[5].s && t < J.lots) k.tag(`step {r|${q.steps}}`, [3.3, 2.75, .3], 'w', { z: 56 });
     [['10', J.ten], ['9', J.nine], ['8', J.eight], ['7', J.sev]].forEach(([str, a], i) => { const x = -3.6 + i * 2.4, y = -2.98; if (t < a) return; const four_ = t > J.lots + i * .18; k.tag(four_ ? '{r|4} steps' : `${str} L left`, [x, y, .3], i === 3 ? 'r' : 'w', { k: cl((t - a) / .3), z: 46 });
-      if (i === 1 && t > J.lose && t < J.eight) k.tag('{r|1} less every 4 steps', [.1, 2.0, .3], 'w', { k: cl((t - J.lose) / .3), z: 50 }); });
+      if (i === 1 && t > J.lose && t < J.eight) k.tag('{r|1} less every 4 steps', [-.7, 3.05, .3], 'w', { k: cl((t - J.lose) / .3), z: 46 }); });
     if (t > J.lots) k.tag('4 × 4 = {r|16}', [.1, 2.3, .3], 'w', { k: cl((t - J.lots - .5) / .3), z: 80 });
   },
 });
