@@ -184,7 +184,7 @@ F.QQ402 = lesson({
     const lip = i => { const [x, y, th] = q.pose[i], cap = HOME[i][1], sg = th < 0 ? 1 : -1, lx = sg * (JW + .1), ly = cap * LH / 2 + .15; return [x + lx * cos(th) - ly * sin(th), y + lx * sin(th) + ly * cos(th)]; };
     for (const f of q.flow) { if (f === 'fa') stream([HOME[0][0], 2.15], [HOME[0][0], W[0].L]); else if (f === 'fb') stream([HOME[0][0] + .1, 2.15], [HOME[1][0], W[1].L]); else if (f === 'ab') stream(lip(0), [HOME[1][0] - .2, W[1].L]); else { const i = f === 'db' ? 1 : 0, a = lip(i); stream(a, [a[0] + (i ? .7 : -.5), FLOOR - .5]); } }
     // what each jug holds
-    if (!quip) HOME.forEach(([x, cap], i) => k.tag(`${cap} litres`, [x, FLOOR - .14, .3], 'w', { k: cl((t - (i ? J.b : J.a)) / .3), z: 48 }));
+    if (!quip) HOME.forEach(([x, cap], i) => k.tag(`${cap} litres`, [x, FLOOR - .04, .3], 'w', { k: cl((t - (i ? J.b : J.a)) / .3), z: 48 }));
     else { k.tag('{r|11}', [2.4, FLOOR + 1.4, .3], 'w', { k: cl((t - s.gst - .45) / .3), z: 110 }); return; }
     if (t > J.lines && t < J.lines + 1.5) HOME.forEach(([x, cap]) => { for (const n of [3, 6, 9]) k.line([x - .8, FLOOR + n * LH, .1], [x - .1, FLOOR + n * LH, .1], BK, 7, { casing: null, dash: [12, 10] }); const c = P([x - .45, FLOOR + 6 * LH, .1]); k.cross(c[0], c[1], 66, 'r', cl((t - J.lines - .1) / .25), 16); });
     // litres in each jug
