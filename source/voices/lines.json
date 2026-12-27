@@ -34433,5 +34433,260 @@
 "file": "roblox_dd7c3f49d110",
 "voice": "eb4bcc6dbb634e9eaee239c94266935e",
 "text": "Consistency beats motivation. Do one question a day on Simply T K dot com. Comment Simply T K below for the link."
+},
+{
+"file": "rp_87bbbff1d849",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Let's turn it into a picture. The heavy block's speed goes across, and the light one's speed goes up. So together, they make one dot."
+},
+{
+"file": "rp_c7859846e6bd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "No energy ever gets lost. So the dot can never leave this circle."
+},
+{
+"file": "rp_ba2be310ebc3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "When the blocks hit each other, the dot jumps along a slope. When the light one hits the wall, it just turns round. So the dot jumps straight across to the other side."
+},
+{
+"file": "rp_62090694aad6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So it zigzags all the way round. And the slope never changes, so every jump uses up the same amount of the edge."
+},
+{
+"file": "rp_290f10917259",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "When one block's one hundred times heavier, that's about a fifth of the radius. And the whole way round is two pi times the radius. That's six point two eight. So there's room for thirty one jumps."
+},
+{
+"file": "rp_a8d4902343b0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "After that, the heavy block's getting away too fast for the light one to catch it. So the bumps stop."
+},
+{
+"file": "rp_b24c13fbd663",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "As it empties, the speed drops steadily, all the way down to zero. So draw the speed as a straight line, going down."
+},
+{
+"file": "rp_f0e75b595c64",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The space under that line is all the water in the bath. It's a triangle, and it's twelve minutes long."
+},
+{
+"file": "rp_e13ed3e00135",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The water that's still left is always a smaller triangle, at the end. So when's that one half as big?"
+},
+{
+"file": "rp_7c296c1ba958",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It isn't when it's half as long. Then it's half as tall as well, so it's only a quarter of the water. To get half, it has to be eight point five minutes long."
+},
+{
+"file": "rp_ffe92e41d2fc",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So you still need eight point five minutes at the end. That means it's half empty after just three point five minutes."
+},
+{
+"file": "liz_54c9d6aa7a56",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "If two loose ends are in the same space, you can still join them. So the game only stops when every loose end is shut in a space on its own. That's eight spaces."
+},
+{
+"file": "liz_ac5e433e6aa2",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "At the start, there's just one big space. And the two crosses aren't joined."
+},
+{
+"file": "liz_b75f5b4ff861",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "one move joins the crosses together. That doesn't shut anything in. But every other move closes a loop, and cuts one space into two."
+},
+{
+"file": "liz_739dfd993cd0",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "So it's one move to join them, and seven more to get from one space to eight. It's always eight moves, whatever anybody does."
+},
+{
+"file": "liz_dcd90a4071f9",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Whoever goes first gets moves one, three, five and seven. So the second player gets number eight. And then there's nothing left."
+},
+{
+"file": "rp_86c12231f44d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Give everybody a score. Find the longest line going up that ends with them, and count the people in it. So if there are two shorter people leading up to you, you're a three."
+},
+{
+"file": "rp_f57f9c8cfe11",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now give everybody a second score. It's the same thing, but for the longest line going down."
+},
+{
+"file": "rp_6aa360a03e2c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Pick any two people. If the second one's taller, they can join on the end of the first one's line. So their up score's bigger. If they're shorter, it's their down score that's bigger."
+},
+{
+"file": "deep_d8f7be2d90d0",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "On a real clock, the minute hand goes twelve times as fast. So measure how far the hour hand is from the top. Go twelve times as far, and that's where the minute hand is."
+},
+{
+"file": "deep_9bca9391659b",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Now swap them over. If that's a real time as well, it has to work the other way. Go twelve times as far as the minute hand, and you land on the hour hand."
+},
+{
+"file": "deep_37edd5d7522a",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "So do one, and then the other. twelve times twelve is one hundred and forty four. Go one hundred and forty four times as far as the hour hand, and you're back on the hour hand."
+},
+{
+"file": "deep_388c1d3d0e9d",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "You've already gone that far once. So the other one hundred and forty three have to be whole laps. And there are one hundred and forty three places on the clock where that works."
+},
+{
+"file": "deep_0f2e1c3c4df7",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Every payment can finish one person off. They've paid what they owe, or they've got what they need. And the last payment always finishes off two."
+},
+{
+"file": "deep_d1b2b2003282",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "But if you can split them into two groups that both work out, you get two last payments. So you save one."
+},
+{
+"file": "deep_8a3b7622f770",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "The other four work out as well. They owe forty pounds, and they need forty pounds. That's three payments. And none of those match up on their own, so you can't split them again."
+},
+{
+"file": "deep_1d1096635f05",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Cut the board in half, and count the heads in one half. If it's odd, that means the key's in that half. If it's even, it's in the other one."
+},
+{
+"file": "deep_e8c9e40656f7",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Now do that with six different cuts. sixty four squares, cut in half six times, only leaves one. So your friend can find it."
+},
+{
+"file": "deep_22db4afc6b93",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "But before you flip, some of the six are pointing the wrong way. So you need to change those, and leave the others alone."
+},
+{
+"file": "deep_639a0a837141",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Say the first cut's right, but the second one's wrong. Flip a coin that isn't in the first half, but is in the second. Only the second count changes."
+},
+{
+"file": "deep_de906fe0552d",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "It's the same with all six. There's always exactly one square that's in every half you need to change, and in none of the others. Flip that one."
+},
+{
+"file": "rp_a4d4a51f4f19",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So don't go to the edge. Look at the lion, and run off sideways, at a right angle to it. Pick the side that's nearer the middle."
+},
+{
+"file": "rp_dd16d71143fd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Say you run four metres. The lion has to go those four metres as well, and close the gap that was already there. So it can't catch you on that run."
+},
+{
+"file": "rp_2a21d5983449",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then stop. Look at the lion again, and do the same thing."
+},
+{
+"file": "rp_93c765c9ad00",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But every run takes you a tiny bit closer to the wall. So make each one shorter than the last. Half as long, then a third, then a quarter."
+},
+{
+"file": "rp_d147ec48309d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A half, plus a third, plus a quarter never stops growing. So you can keep running forever. But the bit that takes you to the wall shrinks so fast that you never get there."
+},
+{
+"file": "rp_2a6b17743f7e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Start with four against four. If it's level, the fake's one of the four you left out. And two more weighings can sort those out."
+},
+{
+"file": "rp_b840453ccd0c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If the left side goes down, one of those four is heavy, or one of the other four is light. That's eight things it could be."
+},
+{
+"file": "rp_59c5eb70162e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So weigh them again, but change it round. Leave one, two and six where they are. Swap three and five over. And take the other three off."
+},
+{
+"file": "rp_9e58a86fec73",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If the left still goes down, it's one you left alone. If it tips the other way, it's one you swapped. And if it's level, it's one you took off."
+},
+{
+"file": "rp_c7fda80c1dd8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Say it's one you left alone. Weigh one against two. If one of them's heavier, that's the fake. If they're level, it's number six, and it's light."
+},
+{
+"file": "rp_2cf5eabae1f6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now it always finishes two below where it should. So instead of six ups and six downs, it's got five ups and seven downs. And there are seven hundred and ninety two ways to put those in order."
+},
+{
+"file": "rp_d290024bf87e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You can flip every one of them back again, and get a bad path. So seven hundred and ninety two of them were bad. nine hundred and twenty four, minus seven hundred and ninety two."
+},
+{
+"file": "priya_4f5fd144d4b8",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "The fast one's driven exactly twice as far. So the extra bit is the same as everything the slow one's driven. And that extra bit has to be a whole number of laps."
+},
+{
+"file": "priya_d952cf747c0c",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So if the slow car drives that far again, it ends up right back here."
+},
+{
+"file": "priya_2c5fb3a84165",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Now put the other car back at the beginning, and drive them both at the same speed. After that far, it gets here as well."
+},
+{
+"file": "priya_305b97742ea6",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So they'd get here together, at the same speed. That means they were already side by side, ever since the loop started."
+},
+{
+"file": "priya_562cbac7119a",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So the first place they meet is exactly where the loop starts."
+},
+{
+"file": "priya_c6ddf25f784d",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Can you beat it? Take the village with the most roads. Say it's got five. The five villages it's joined to can't be joined to each other."
+},
+{
+"file": "priya_9dec0db72090",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So every road has to touch one of the other five villages. And none of those has more than five roads. five times five is twenty five."
+},
+{
+"file": "priya_fbae444c741b",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "If it's six roads, it's four villages with six each. That's only twenty four. And seven gives you twenty one."
 }
 ]

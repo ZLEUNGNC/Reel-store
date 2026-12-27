@@ -34410,30 +34410,44 @@
 },
 {
 "who": "n",
-"text": "Plot the {two|2} speeds as one dot. No energy ever gets lost, so the dot always stays on this circle.",
+"text": "Let's turn it into a picture. The heavy block's speed goes across, and the light one's speed goes up. So together, they make one dot.",
 "files": [
-"rp_fe88287445b7"
+"rp_87bbbff1d849"
 ]
 },
 {
 "who": "n",
-"text": "Every bump makes the dot jump somewhere new on the circle. And it always uses up the same size of piece.",
+"text": "No energy ever gets lost. So the dot can never leave this circle.",
 "files": [
-"rp_035d7b089525"
+"rp_c7859846e6bd"
 ]
 },
 {
 "who": "n",
-"text": "When one block's {one hundred|100} times heavier, each jump uses up about a fifth of the radius.",
+"text": "When the blocks hit each other, the dot jumps along a slope. When the light one hits the wall, it just turns round. So the dot jumps straight across to the other side.",
 "files": [
-"rp_6bb3091455e4"
+"rp_ba2be310ebc3"
 ]
 },
 {
 "who": "n",
-"text": "The whole way round a circle is {two|2} pi times the radius. That's {six point two eight|6.28}. So there's room for {thirty one|31} jumps.",
+"text": "So it zigzags all the way round. And the slope never changes, so every jump uses up the same amount of the edge.",
 "files": [
-"rp_aa95adbdeabe"
+"rp_62090694aad6"
+]
+},
+{
+"who": "n",
+"text": "When one block's {one hundred|100} times heavier, that's about a fifth of the radius. And the whole way round is {two|2} pi times the radius. That's {six point two eight|6.28}. So there's room for {thirty one|31} jumps.",
+"files": [
+"rp_290f10917259"
+]
+},
+{
+"who": "n",
+"text": "After that, the heavy block's getting away too fast for the light one to catch it. So the bumps stop.",
+"files": [
+"rp_a8d4902343b0"
 ]
 },
 {
@@ -34836,37 +34850,37 @@
 },
 {
 "who": "n",
-"text": "As it empties, the speed drops steadily, all the way down to zero.",
+"text": "As it empties, the speed drops steadily, all the way down to zero. So draw the speed as a straight line, going down.",
 "files": [
-"rp_52bef7b1296e"
+"rp_b24c13fbd663"
 ]
 },
 {
 "who": "n",
-"text": "That's just like throwing a ball straight up. It slows down steadily until it stops at the top.",
+"text": "The space under that line is all the water in the bath. It's a triangle, and it's {twelve|12} minutes long.",
 "files": [
-"rp_9877f180bf7a"
+"rp_f0e75b595c64"
 ]
 },
 {
 "who": "n",
-"text": "So how much is left goes with the time that's left, squared.",
+"text": "The water that's still left is always a smaller triangle, at the end. So when's that one half as big?",
 "files": [
-"rp_0599067d62b5"
+"rp_e13ed3e00135"
 ]
 },
 {
 "who": "n",
-"text": "Half the water means the time left is {twelve|12} divided by the square root of {two|2}. That's {eight point five|8.5} minutes still to go.",
+"text": "It isn't when it's half as long. Then it's half as tall as well, so it's only a quarter of the water. To get half, it has to be {eight point five|8.5} minutes long.",
 "files": [
-"rp_1c475ccbe43c"
+"rp_7c296c1ba958"
 ]
 },
 {
 "who": "n",
-"text": "So it's half empty after just {three point five|3.5} minutes.",
+"text": "So you still need {eight point five|8.5} minutes at the end. That means it's half empty after just {three point five|3.5} minutes.",
 "files": [
-"rp_47a002901bba"
+"rp_ffe92e41d2fc"
 ]
 },
 {
@@ -39099,30 +39113,37 @@
 },
 {
 "who": "n",
-"text": "You're stuck when every space has just one loose end in it. With {eight|8} loose ends, that means {eight|8} spaces.",
+"text": "If {two|2} loose ends are in the same space, you can still join them. So the game only stops when every loose end is shut in a space on its own. That's {eight|8} spaces.",
 "files": [
-"liz_c09a51a3eb60"
+"liz_54c9d6aa7a56"
 ]
 },
 {
 "who": "n",
-"text": "You start with {one|1} space, and {two|2} separate crosses.",
+"text": "At the start, there's just {one|1} big space. And the {two|2} crosses aren't joined.",
 "files": [
-"liz_a3894d5f490c"
+"liz_ac5e433e6aa2"
 ]
 },
 {
 "who": "n",
-"text": "It takes {one|1} move to join the crosses together. Then every other move makes {one|1} more space. That's {seven|7} more.",
+"text": "{one|1} move joins the crosses together. That doesn't shut anything in. But every other move closes a loop, and cuts {one|1} space into {two|2}.",
 "files": [
-"liz_071bfe486efc"
+"liz_b75f5b4ff861"
 ]
 },
 {
 "who": "n",
-"text": "So the game always lasts exactly {eight|8} moves, whatever anybody does. And the second player makes the last one.",
+"text": "So it's {one|1} move to join them, and {seven|7} more to get from {one|1} space to {eight|8}. It's always {eight|8} moves, whatever anybody does.",
 "files": [
-"liz_c4c63db4f570"
+"liz_739dfd993cd0"
+]
+},
+{
+"who": "n",
+"text": "Whoever goes first gets moves {one|1}, {three|3}, {five|5} and {seven|7}. So the second player gets number {eight|8}. And then there's nothing left.",
+"files": [
+"liz_dcd90a4071f9"
 ]
 },
 {
@@ -40754,16 +40775,23 @@
 },
 {
 "who": "n",
-"text": "Give everybody {two|2} scores. The longest line going up that finishes with them. And the longest line going down.",
+"text": "Give everybody a score. Find the longest line going up that ends with them, and count the people in it. So if there are {two|2} shorter people leading up to you, you're a {three|3}.",
 "files": [
-"rp_7334c64b09f2"
+"rp_86c12231f44d"
 ]
 },
 {
 "who": "n",
-"text": "Now look at any {two|2} people. If the second one's taller, their up score has to be bigger. If they're shorter, their down score has to be bigger.",
+"text": "Now give everybody a second score. It's the same thing, but for the longest line going down.",
 "files": [
-"rp_fc3fdaf1ac33"
+"rp_f57f9c8cfe11"
+]
+},
+{
+"who": "n",
+"text": "Pick any {two|2} people. If the second one's taller, they can join on the end of the first one's line. So their up score's bigger. If they're shorter, it's their down score that's bigger.",
+"files": [
+"rp_6aa360a03e2c"
 ]
 },
 {
@@ -44167,30 +44195,30 @@
 },
 {
 "who": "n",
-"text": "On a real clock, the minute hand's always gone {twelve|12} times as far as the hour hand.",
+"text": "On a real clock, the minute hand goes {twelve|12} times as fast. So measure how far the hour hand is from the top. Go {twelve|12} times as far, and that's where the minute hand is.",
 "files": [
-"deep_d6bdd5a74742"
+"deep_d8f7be2d90d0"
 ]
 },
 {
 "who": "n",
-"text": "So if it works both ways round, you can go {twelve|12} times as far, and then {twelve|12} times as far again, and you're back in the same place.",
+"text": "Now swap them over. If that's a real time as well, it has to work the other way. Go {twelve|12} times as far as the minute hand, and you land on the hour hand.",
 "files": [
-"deep_5287f77659e5"
+"deep_9bca9391659b"
 ]
 },
 {
 "who": "n",
-"text": "{twelve|12} times {twelve|12} is {one hundred and forty four|144}. So that's {one hundred and forty three|143} times further than where you started. And that has to be a whole number of laps.",
+"text": "So do one, and then the other. {twelve|12} times {twelve|12} is {one hundred and forty four|144}. Go {one hundred and forty four|144} times as far as the hour hand, and you're back on the hour hand.",
 "files": [
-"deep_16ca65da3656"
+"deep_37edd5d7522a"
 ]
 },
 {
 "who": "n",
-"text": "In {twelve|12} hours, that happens {one hundred and forty three|143} times.",
+"text": "You've already gone that far once. So the other {one hundred and forty three|143} have to be whole laps. And there are {one hundred and forty three|143} places on the clock where that works.",
 "files": [
-"deep_386b4ff3d234"
+"deep_388c1d3d0e9d"
 ]
 },
 {
@@ -44490,9 +44518,9 @@
 },
 {
 "who": "n",
-"text": "If a group of people owe each other the right amount, they can always sort it out with {one|1} payment less than the number of people.",
+"text": "Every payment can finish {one|1} person off. They've paid what they owe, or they've got what they need. And the last payment always finishes off {two|2}.",
 "files": [
-"deep_62b45cf07f9e"
+"deep_0f2e1c3c4df7"
 ]
 },
 {
@@ -44504,9 +44532,9 @@
 },
 {
 "who": "n",
-"text": "But if you can split them into {two|2} groups that both work out, you save {one|1}.",
+"text": "But if you can split them into {two|2} groups that both work out, you get {two|2} last payments. So you save {one|1}.",
 "files": [
-"deep_d59b9c227403"
+"deep_d1b2b2003282"
 ]
 },
 {
@@ -44518,9 +44546,9 @@
 },
 {
 "who": "n",
-"text": "The other {four|4} work out as well. That's {three|3} payments. And you can't split them up any more than that.",
+"text": "The other {four|4} work out as well. They owe {forty pounds|£40}, and they need {forty pounds|£40}. That's {three|3} payments. And none of those match up on their own, so you can't split them again.",
 "files": [
-"deep_0e8d9f92d5b8"
+"deep_8a3b7622f770"
 ]
 },
 {
@@ -45047,30 +45075,37 @@
 },
 {
 "who": "n",
-"text": "Cut the board in half. Count the heads in one half, and see if it's odd or even. That gives you {one|1} answer.",
+"text": "Cut the board in half, and count the heads in one half. If it's odd, that means the key's in that half. If it's even, it's in the other one.",
 "files": [
-"deep_7ba448ea490a"
+"deep_1d1096635f05"
 ]
 },
 {
 "who": "n",
-"text": "There are {six|6} ways to cut it up like that. So you get {six|6} answers. And that's enough to point at any {one|1} of the {sixty four|64} squares.",
+"text": "Now do that with {six|6} different cuts. {sixty four|64} squares, cut in half {six|6} times, only leaves {one|1}. So your friend can find it.",
 "files": [
-"deep_045ebaff8729"
+"deep_e8c9e40656f7"
 ]
 },
 {
 "who": "n",
-"text": "At the moment, some of those answers are right, and some are wrong.",
+"text": "But before you flip, some of the {six|6} are pointing the wrong way. So you need to change those, and leave the others alone.",
 "files": [
-"deep_2c8f5cfc7e87"
+"deep_22db4afc6b93"
 ]
 },
 {
 "who": "n",
-"text": "But every square's in its own mix of halves. So there's exactly {one|1} coin that changes all the wrong ones, and leaves the right ones alone. Flip that one.",
+"text": "Say the first cut's right, but the second one's wrong. Flip a coin that isn't in the first half, but is in the second. Only the second count changes.",
 "files": [
-"deep_c252d4bb1afd"
+"deep_639a0a837141"
+]
+},
+{
+"who": "n",
+"text": "It's the same with all {six|6}. There's always exactly {one|1} square that's in every half you need to change, and in none of the others. Flip that one.",
+"files": [
+"deep_de906fe0552d"
 ]
 },
 {
@@ -51248,30 +51283,37 @@
 },
 {
 "who": "n",
-"text": "So don't go to the edge. Look at the lion, and run off sideways, at a right angle to it.",
+"text": "So don't go to the edge. Look at the lion, and run off sideways, at a right angle to it. Pick the side that's nearer the middle.",
 "files": [
-"rp_e67b59790e7c"
+"rp_a4d4a51f4f19"
 ]
 },
 {
 "who": "n",
-"text": "Whichever way it comes at you, it's got further to go than you have. So it can't catch you on that run.",
+"text": "Say you run {four|4} metres. The lion has to go those {four|4} metres as well, and close the gap that was already there. So it can't catch you on that run.",
 "files": [
-"rp_8e91c618abf4"
+"rp_dd16d71143fd"
 ]
 },
 {
 "who": "n",
-"text": "Then stop. Look at the lion again, and do the same thing. But make every run a bit shorter than the last one.",
+"text": "Then stop. Look at the lion again, and do the same thing.",
 "files": [
-"rp_bca91a6e1f20"
+"rp_2a21d5983449"
 ]
 },
 {
 "who": "n",
-"text": "If you get the lengths right, you can keep going forever. And you never get as far as the wall.",
+"text": "But every run takes you a tiny bit closer to the wall. So make each one shorter than the last. Half as long, then a third, then a quarter.",
 "files": [
-"rp_280de05f9047"
+"rp_93c765c9ad00"
+]
+},
+{
+"who": "n",
+"text": "A half, plus a third, plus a quarter never stops growing. So you can keep running forever. But the bit that takes you to the wall shrinks so fast that you never get there.",
+"files": [
+"rp_d147ec48309d"
 ]
 },
 {
@@ -51468,30 +51510,37 @@
 },
 {
 "who": "n",
-"text": "Start with {four|4} against {four|4}. If it's level, the fake's one of the {four|4} you left out.",
+"text": "Start with {four|4} against {four|4}. If it's level, the fake's one of the {four|4} you left out. And {two|2} more weighings can sort those out.",
 "files": [
-"rp_d33b494bb4a9"
+"rp_2a6b17743f7e"
 ]
 },
 {
 "who": "n",
-"text": "If it tips, keep some of them where they are, swap some over, and take some off. Then weigh them again.",
+"text": "If the left side goes down, one of those {four|4} is heavy, or one of the other {four|4} is light. That's {eight|8} things it could be.",
 "files": [
-"rp_3d9c2cf9881a"
+"rp_b840453ccd0c"
 ]
 },
 {
 "who": "n",
-"text": "If it tips the same way, it's one you didn't move. If it tips the other way, it's one you swapped. And if it's level, it's one you took off.",
+"text": "So weigh them again, but change it round. Leave {one|1}, {two|2} and {six|6} where they are. Swap {three|3} and {five|5} over. And take the other {three|3} off.",
 "files": [
-"rp_bbb5f3bb8024"
+"rp_59c5eb70162e"
 ]
 },
 {
 "who": "n",
-"text": "Now it's only {one|1} of {three|3}, at the most. And {one|1} more weighing finds it.",
+"text": "If the left still goes down, it's one you left alone. If it tips the other way, it's one you swapped. And if it's level, it's one you took off.",
 "files": [
-"rp_9c1e53da8975"
+"rp_9e58a86fec73"
+]
+},
+{
+"who": "n",
+"text": "Say it's one you left alone. Weigh {one|1} against {two|2}. If one of them's heavier, that's the fake. If they're level, it's number {six|6}, and it's light.",
+"files": [
+"rp_c7fda80c1dd8"
 ]
 },
 {
@@ -51695,16 +51744,16 @@
 },
 {
 "who": "n",
-"text": "Now it always finishes {two|2} below where it should. And there are exactly {seven hundred and ninety two|792} ways to get there.",
+"text": "Now it always finishes {two|2} below where it should. So instead of {six|6} ups and {six|6} downs, it's got {five|5} ups and {seven|7} downs. And there are {seven hundred and ninety two|792} ways to put those in order.",
 "files": [
-"rp_f8764c566209"
+"rp_2cf5eabae1f6"
 ]
 },
 {
 "who": "n",
-"text": "So {seven hundred and ninety two|792} of the paths were bad. {nine hundred and twenty four|924}, minus {seven hundred and ninety two|792}.",
+"text": "You can flip every one of them back again, and get a bad path. So {seven hundred and ninety two|792} of them were bad. {nine hundred and twenty four|924}, minus {seven hundred and ninety two|792}.",
 "files": [
-"rp_d22fe8499c9e"
+"rp_d290024bf87e"
 ]
 },
 {
@@ -52959,30 +53008,37 @@
 },
 {
 "who": "n",
-"text": "The fast one's driven exactly twice as far. So the extra bit is a whole number of laps.",
+"text": "The fast one's driven exactly twice as far. So the extra bit is the same as everything the slow one's driven. And that extra bit has to be a whole number of laps.",
 "files": [
-"priya_a9b1639b7c68"
+"priya_4f5fd144d4b8"
 ]
 },
 {
 "who": "n",
-"text": "And that means the start of the loop is just as far from here as it is from the start of the road, give or take a few laps.",
+"text": "So if the slow car drives that far again, it ends up right back here.",
 "files": [
-"priya_7091725b4524"
+"priya_d952cf747c0c"
 ]
 },
 {
 "who": "n",
-"text": "So put one car back at the beginning, and drive them both at the same speed.",
+"text": "Now put the other car back at the beginning, and drive them both at the same speed. After that far, it gets here as well.",
 "files": [
-"priya_44d85f77a5c4"
+"priya_2c5fb3a84165"
 ]
 },
 {
 "who": "n",
-"text": "They meet exactly where the loop starts.",
+"text": "So they'd get here together, at the same speed. That means they were already side by side, ever since the loop started.",
 "files": [
-"priya_dd0900e17c9b"
+"priya_305b97742ea6"
+]
+},
+{
+"who": "n",
+"text": "So the first place they meet is exactly where the loop starts.",
+"files": [
+"priya_562cbac7119a"
 ]
 },
 {
@@ -53179,16 +53235,23 @@
 },
 {
 "who": "n",
-"text": "If you split them {four|4} and {six|6}, you only get {twenty four|24}. And {three|3} and {seven|7} gives you {twenty one|21}.",
+"text": "Can you beat it? Take the village with the most roads. Say it's got {five|5}. The {five|5} villages it's joined to can't be joined to each other.",
 "files": [
-"priya_6975f9fde65d"
+"priya_c6ddf25f784d"
 ]
 },
 {
 "who": "n",
-"text": "It's been proved that you can't beat it.",
+"text": "So every road has to touch one of the other {five|5} villages. And none of those has more than {five|5} roads. {five|5} times {five|5} is {twenty five|25}.",
 "files": [
-"priya_de34b6b8ea75"
+"priya_9dec0db72090"
+]
+},
+{
+"who": "n",
+"text": "If it's {six|6} roads, it's {four|4} villages with {six|6} each. That's only {twenty four|24}. And {seven|7} gives you {twenty one|21}.",
+"files": [
+"priya_fbae444c741b"
 ]
 },
 {

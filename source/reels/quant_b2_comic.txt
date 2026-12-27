@@ -126,8 +126,9 @@ n: {ten|10} people stand in a line, in any order. They're all different heights.
 n: You want to find {four|4} of them who go up in height, from left to right. Or {four|4} who go down. They don't have to be next to each other.
 n: Can you always do it?
 n: Pause the video, try it yourself, and follow for more puzzles.
-n: Give everybody {two|2} scores. The longest line going up that finishes with them. And the longest line going down.
-n: Now look at any {two|2} people. If the second one's taller, their up score has to be bigger. If they're shorter, their down score has to be bigger.
+n: Give everybody a score. Find the longest line going up that ends with them, and count the people in it. So if there are {two|2} shorter people leading up to you, you're a {three|3}.
+n: Now give everybody a second score. It's the same thing, but for the longest line going down.
+n: Pick any {two|2} people. If the second one's taller, they can join on the end of the first one's line. So their up score's bigger. If they're shorter, it's their down score that's bigger.
 n: So {two|2} people can never have the same pair of scores.
 n: Now pretend that nobody gets to {four|4}. Then every score's a {one|1}, a {two|2} or a {three|3}. And that only makes {nine|9} different pairs.
 n: But there are {ten|10} people. So somebody has to have a {four|4}.

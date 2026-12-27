@@ -20,10 +20,12 @@ n: A heavy block slides towards a light one, and there's a wall behind it.
 n: The heavy one weighs {one hundred|100} times as much. Every bump is perfectly bouncy, and nothing slows down.
 n: How many bumps are there altogether?
 n: Pause the video, put your answer in the comments, and follow for more puzzles.
-n: Plot the {two|2} speeds as one dot. No energy ever gets lost, so the dot always stays on this circle.
-n: Every bump makes the dot jump somewhere new on the circle. And it always uses up the same size of piece.
-n: When one block's {one hundred|100} times heavier, each jump uses up about a fifth of the radius.
-n: The whole way round a circle is {two|2} pi times the radius. That's {six point two eight|6.28}. So there's room for {thirty one|31} jumps.
+n: Let's turn it into a picture. The heavy block's speed goes across, and the light one's speed goes up. So together, they make one dot.
+n: No energy ever gets lost. So the dot can never leave this circle.
+n: When the blocks hit each other, the dot jumps along a slope. When the light one hits the wall, it just turns round. So the dot jumps straight across to the other side.
+n: So it zigzags all the way round. And the slope never changes, so every jump uses up the same amount of the edge.
+n: When one block's {one hundred|100} times heavier, that's about a fifth of the radius. And the whole way round is {two|2} pi times the radius. That's {six point two eight|6.28}. So there's room for {thirty one|31} jumps.
+n: After that, the heavy block's getting away too fast for the light one to catch it. So the bumps stop.
 n: {thirty one|31}. Those are the first {two|2} digits of pi. Make it {ten thousand|10,000} times heavier, and you get {three hundred and fourteen|314}.
 n: So the answer is {thirty one|31} bumps.
 k: I've got a bit of a headache.
@@ -82,11 +84,11 @@ n: The deeper the water is, the faster it drains.
 n: How long until it's half empty?
 n: Pause the video, put your answer in the comments, and follow for more puzzles.
 n: It isn't {six|6} minutes. It drains fastest at the start, when it's deepest.
-n: As it empties, the speed drops steadily, all the way down to zero.
-n: That's just like throwing a ball straight up. It slows down steadily until it stops at the top.
-n: So how much is left goes with the time that's left, squared.
-n: Half the water means the time left is {twelve|12} divided by the square root of {two|2}. That's {eight point five|8.5} minutes still to go.
-n: So it's half empty after just {three point five|3.5} minutes.
+n: As it empties, the speed drops steadily, all the way down to zero. So draw the speed as a straight line, going down.
+n: The space under that line is all the water in the bath. It's a triangle, and it's {twelve|12} minutes long.
+n: The water that's still left is always a smaller triangle, at the end. So when's that one half as big?
+n: It isn't when it's half as long. Then it's half as tall as well, so it's only a quarter of the water. To get half, it has to be {eight point five|8.5} minutes long.
+n: So you still need {eight point five|8.5} minutes at the end. That means it's half empty after just {three point five|3.5} minutes.
 m: I was still in there.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
 # QQ207 | stretchy-bridge-207 | POINT72 | Stretchy bridge #207

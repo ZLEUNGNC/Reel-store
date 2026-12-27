@@ -161,10 +161,11 @@ n: If you can't move, you lose.
 n: Do you want to go first or second?
 n: Pause the video, put your answer in the comments, and follow for more puzzles.
 n: You use up {two|2} loose ends, and then you make {two|2} new ones. So there are always {eight|8}.
-n: You're stuck when every space has just one loose end in it. With {eight|8} loose ends, that means {eight|8} spaces.
-n: You start with {one|1} space, and {two|2} separate crosses.
-n: It takes {one|1} move to join the crosses together. Then every other move makes {one|1} more space. That's {seven|7} more.
-n: So the game always lasts exactly {eight|8} moves, whatever anybody does. And the second player makes the last one.
+n: If {two|2} loose ends are in the same space, you can still join them. So the game only stops when every loose end is shut in a space on its own. That's {eight|8} spaces.
+n: At the start, there's just {one|1} big space. And the {two|2} crosses aren't joined.
+n: {one|1} move joins the crosses together. That doesn't shut anything in. But every other move closes a loop, and cuts {one|1} space into {two|2}.
+n: So it's {one|1} move to join them, and {seven|7} more to get from {one|1} space to {eight|8}. It's always {eight|8} moves, whatever anybody does.
+n: Whoever goes first gets moves {one|1}, {three|3}, {five|5} and {seven|7}. So the second player gets number {eight|8}. And then there's nothing left.
 n: So go second.
 o: It's your round, by the way.
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

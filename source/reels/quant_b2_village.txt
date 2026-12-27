@@ -130,10 +130,11 @@ n: How do you find where the loop starts?
 n: Pause the video, try it yourself, and follow for more puzzles.
 n: Send them both off together. One of them drives twice as fast as the other.
 n: Once they're both in the loop, the fast one catches up with the slow one. Stop them where they meet.
-n: The fast one's driven exactly twice as far. So the extra bit is a whole number of laps.
-n: And that means the start of the loop is just as far from here as it is from the start of the road, give or take a few laps.
-n: So put one car back at the beginning, and drive them both at the same speed.
-n: They meet exactly where the loop starts.
+n: The fast one's driven exactly twice as far. So the extra bit is the same as everything the slow one's driven. And that extra bit has to be a whole number of laps.
+n: So if the slow car drives that far again, it ends up right back here.
+n: Now put the other car back at the beginning, and drive them both at the same speed. After that far, it gets here as well.
+n: So they'd get here together, at the same speed. That means they were already side by side, ever since the loop started.
+n: So the first place they meet is exactly where the loop starts.
 p: Haven't we passed that tree already?
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
 # QQ199 | stuck-behind-a-tractor-199 | DEUTSCHE BANK | Stuck behind a tractor #199
@@ -162,8 +163,9 @@ n: Pause the video, try it yourself, and follow for more puzzles.
 n: Split the villages into {two|2} groups. And only build roads from one group to the other.
 n: Now you can't get a triangle. If you pick any {three|3} villages, {two|2} of them have to be in the same group. And those {two|2} aren't joined.
 n: With {five|5} on each side, every village on the left joins up with all {five|5} on the right. That's {twenty five|25} roads.
-n: If you split them {four|4} and {six|6}, you only get {twenty four|24}. And {three|3} and {seven|7} gives you {twenty one|21}.
-n: It's been proved that you can't beat it.
+n: Can you beat it? Take the village with the most roads. Say it's got {five|5}. The {five|5} villages it's joined to can't be joined to each other.
+n: So every road has to touch one of the other {five|5} villages. And none of those has more than {five|5} roads. {five|5} times {five|5} is {twenty five|25}.
+n: If it's {six|6} roads, it's {four|4} villages with {six|6} each. That's only {twenty four|24}. And {seven|7} gives you {twenty one|21}.
 n: So the answer is {twenty five|25} roads.
 c: We've got the money for {two|2}.
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

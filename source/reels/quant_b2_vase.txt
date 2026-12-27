@@ -141,10 +141,11 @@ n: You're in a round arena with a lion. You both run at exactly the same speed. 
 n: Can the lion always catch you?
 n: Pause the video, try it yourself, and follow for more problems.
 n: For years, people thought that it could. If you run round the edge, the lion stays on the inside, and cuts you off.
-n: So don't go to the edge. Look at the lion, and run off sideways, at a right angle to it.
-n: Whichever way it comes at you, it's got further to go than you have. So it can't catch you on that run.
-n: Then stop. Look at the lion again, and do the same thing. But make every run a bit shorter than the last one.
-n: If you get the lengths right, you can keep going forever. And you never get as far as the wall.
+n: So don't go to the edge. Look at the lion, and run off sideways, at a right angle to it. Pick the side that's nearer the middle.
+n: Say you run {four|4} metres. The lion has to go those {four|4} metres as well, and close the gap that was already there. So it can't catch you on that run.
+n: Then stop. Look at the lion again, and do the same thing.
+n: But every run takes you a tiny bit closer to the wall. So make each one shorter than the last. Half as long, then a third, then a quarter.
+n: A half, plus a third, plus a quarter never stops growing. So you can keep running forever. But the bit that takes you to the wall shrinks so fast that you never get there.
 n: So it gets closer, and closer, and closer. But it never gets there.
 n: So no. You can always get away.
 y: I don't think the lion knows that.
@@ -173,10 +174,11 @@ n: How many weighings do you need, to find the fake, and say if it's heavy or li
 n: Pause the video, try it yourself, and follow for more problems.
 n: There are {twelve|12} coins, and each one could be heavy or light. So there are {twenty four|24} possible answers.
 n: Every weighing can go {three|3} ways. Left, right, or level. So {two|2} weighings only gives you {nine|9} results. But {three|3} gives you {twenty seven|27}.
-n: Start with {four|4} against {four|4}. If it's level, the fake's one of the {four|4} you left out.
-n: If it tips, keep some of them where they are, swap some over, and take some off. Then weigh them again.
-n: If it tips the same way, it's one you didn't move. If it tips the other way, it's one you swapped. And if it's level, it's one you took off.
-n: Now it's only {one|1} of {three|3}, at the most. And {one|1} more weighing finds it.
+n: Start with {four|4} against {four|4}. If it's level, the fake's one of the {four|4} you left out. And {two|2} more weighings can sort those out.
+n: If the left side goes down, one of those {four|4} is heavy, or one of the other {four|4} is light. That's {eight|8} things it could be.
+n: So weigh them again, but change it round. Leave {one|1}, {two|2} and {six|6} where they are. Swap {three|3} and {five|5} over. And take the other {three|3} off.
+n: If the left still goes down, it's one you left alone. If it tips the other way, it's one you swapped. And if it's level, it's one you took off.
+n: Say it's one you left alone. Weigh {one|1} against {two|2}. If one of them's heavier, that's the fake. If they're level, it's number {six|6}, and it's light.
 n: So the answer is {three|3} weighings.
 m: They all taste the same to me.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
@@ -206,8 +208,8 @@ n: Pause the video, put your answer in the comments, and follow for more puzzles
 n: Draw it as a path. It goes up when somebody pays with {one pound|£1}. And it goes down when somebody needs change.
 n: There are {nine hundred and twenty four|924} paths altogether. But you've got to throw out all the ones that go under the water.
 n: So take a bad one. Find the first place where it goes under. And flip everything after that upside down.
-n: Now it always finishes {two|2} below where it should. And there are exactly {seven hundred and ninety two|792} ways to get there.
-n: So {seven hundred and ninety two|792} of the paths were bad. {nine hundred and twenty four|924}, minus {seven hundred and ninety two|792}.
+n: Now it always finishes {two|2} below where it should. So instead of {six|6} ups and {six|6} downs, it's got {five|5} ups and {seven|7} downs. And there are {seven hundred and ninety two|792} ways to put those in order.
+n: You can flip every one of them back again, and get a bad path. So {seven hundred and ninety two|792} of them were bad. {nine hundred and twenty four|924}, minus {seven hundred and ninety two|792}.
 n: So the answer is {one hundred and thirty two|132} ways.
 f: Do you take card?
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

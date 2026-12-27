@@ -99,10 +99,10 @@ n: The {two|2} hands on this clock look exactly the same.
 n: Most of the time, you can still work out which is which. But sometimes you can swap them over, and it's still a real time.
 n: How many times does that happen, in {twelve|12} hours?
 n: Pause the video, try it yourself, and follow for more puzzles.
-n: On a real clock, the minute hand's always gone {twelve|12} times as far as the hour hand.
-n: So if it works both ways round, you can go {twelve|12} times as far, and then {twelve|12} times as far again, and you're back in the same place.
-n: {twelve|12} times {twelve|12} is {one hundred and forty four|144}. So that's {one hundred and forty three|143} times further than where you started. And that has to be a whole number of laps.
-n: In {twelve|12} hours, that happens {one hundred and forty three|143} times.
+n: On a real clock, the minute hand goes {twelve|12} times as fast. So measure how far the hour hand is from the top. Go {twelve|12} times as far, and that's where the minute hand is.
+n: Now swap them over. If that's a real time as well, it has to work the other way. Go {twelve|12} times as far as the minute hand, and you land on the hour hand.
+n: So do one, and then the other. {twelve|12} times {twelve|12} is {one hundred and forty four|144}. Go {one hundred and forty four|144} times as far as the hour hand, and you're back on the hour hand.
+n: You've already gone that far once. So the other {one hundred and forty three|143} have to be whole laps. And there are {one hundred and forty three|143} places on the clock where that works.
 n: But in {eleven|11} of those, the hands are right on top of each other. So there's nothing to mix up.
 n: {one hundred and forty three|143}, minus {eleven|11}.
 n: So the answer is {one hundred and thirty two|132} times.
@@ -146,11 +146,11 @@ n: {six|6} people have just finished a card game. {three|3} of them have won, an
 n: The winners need {thirty pounds|£30}, {fifteen pounds|£15} and {ten pounds|£10}. And the losers owe {twenty pounds|£20}, {twenty pounds|£20} and {fifteen pounds|£15}.
 n: What's the fewest payments to settle up?
 n: Pause the video, try it yourself, and follow for more puzzles.
-n: If a group of people owe each other the right amount, they can always sort it out with {one|1} payment less than the number of people.
+n: Every payment can finish {one|1} person off. They've paid what they owe, or they've got what they need. And the last payment always finishes off {two|2}.
 n: So if you do all {six|6} together, that's {five|5} payments.
-n: But if you can split them into {two|2} groups that both work out, you save {one|1}.
+n: But if you can split them into {two|2} groups that both work out, you get {two|2} last payments. So you save {one|1}.
 n: This one owes {fifteen pounds|£15}. And this one needs {fifteen pounds|£15}. So that's a group of {two|2}, and it takes {one|1} payment.
-n: The other {four|4} work out as well. That's {three|3} payments. And you can't split them up any more than that.
+n: The other {four|4} work out as well. They owe {forty pounds|£40}, and they need {forty pounds|£40}. That's {three|3} payments. And none of those match up on their own, so you can't split them again.
 n: {one|1}, plus {three|3}.
 n: So the answer is {four|4} payments.
 g: I've left my wallet in the car.
@@ -227,10 +227,11 @@ n: A guard shows you which square a key's hidden under. Then you have to flip ex
 n: Your friend walks in, looks at the board, and has to find the key.
 n: What's the plan?
 n: Pause the video, try it yourself, and follow for more puzzles.
-n: Cut the board in half. Count the heads in one half, and see if it's odd or even. That gives you {one|1} answer.
-n: There are {six|6} ways to cut it up like that. So you get {six|6} answers. And that's enough to point at any {one|1} of the {sixty four|64} squares.
-n: At the moment, some of those answers are right, and some are wrong.
-n: But every square's in its own mix of halves. So there's exactly {one|1} coin that changes all the wrong ones, and leaves the right ones alone. Flip that one.
+n: Cut the board in half, and count the heads in one half. If it's odd, that means the key's in that half. If it's even, it's in the other one.
+n: Now do that with {six|6} different cuts. {sixty four|64} squares, cut in half {six|6} times, only leaves {one|1}. So your friend can find it.
+n: But before you flip, some of the {six|6} are pointing the wrong way. So you need to change those, and leave the others alone.
+n: Say the first cut's right, but the second one's wrong. Flip a coin that isn't in the first half, but is in the second. Only the second count changes.
+n: It's the same with all {six|6}. There's always exactly {one|1} square that's in every half you need to change, and in none of the others. Flip that one.
 n: Now your friend counts the heads {six|6} times, and walks straight over to the key.
 n: So flipping {one|1} coin is always enough.
 g: Couldn't you just point at it?
