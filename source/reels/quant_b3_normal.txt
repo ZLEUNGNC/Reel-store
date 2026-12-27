@@ -126,7 +126,7 @@ n: There are {three|3} of them. But you've got to come at them from the right si
 n: So go down {one|1}, first. Now step right. That one's wet, so you slide all the way over here. That's {two|2} steps.
 n: Down {one|1}. Then step right again. That's wet as well. So you slide right to the wall. That's {four|4}.
 n: Now just go down {two|2} more. And you're there, in {six|6}.
-n: The last wet one's in the other direction. If you go for that, you miss both of these.
+n: To do it in {five|5}, you'd have to skid on all {three|3}. But the last one's back the other way.
 n: So the answer is {six|6} steps.
 l: There's a sign, you know.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

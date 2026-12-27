@@ -41983,5 +41983,15 @@
 "file": "rp_24564c4a24b0",
 "voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
 "text": "You could try it. But there's always a tile left over, or you finish in the wrong place."
+},
+{
+"file": "rp_330c5419ab77",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The first thing you'd try is cutting off just one village. Count up the roads. Village one's got five, and that's the joint lowest. So that takes five."
+},
+{
+"file": "rp_c736a097f0c9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "To do it in five, you'd have to skid on all three. But the last one's back the other way."
 }
 ]

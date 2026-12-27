@@ -91,7 +91,7 @@ e: It's raining on this side.
 There are 8 villages, and the numbers show how many roads join them up.
 A flood's coming. If it cuts enough roads, it splits everybody into 2 groups who can't get to each other.
 ? What's the fewest roads it has to cut?
-The first thing you'd try is cutting off just one village. Count up the roads. Village 1's got 5, and that's the lowest of them. So that takes 5.
+The first thing you'd try is cutting off just one village. Count up the roads. Village 1's got 5, and that's the joint lowest. So that takes 5.
 But you don't have to cut off just one. You can cut off a whole group.
 So draw a line round some of them, and only count the roads that go through the line. The roads inside don't matter.
 Try these 4. 1, 2, 5 and 6. There are loads of roads in there, but they all stay inside.

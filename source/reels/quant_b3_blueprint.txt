@@ -122,7 +122,7 @@ n: There are {eight|8} villages, and the numbers show how many roads join them u
 n: A flood's coming. If it cuts enough roads, it splits everybody into {two|2} groups who can't get to each other.
 n: What's the fewest roads it has to cut?
 n: Pause the video, try it yourself, and follow for more problems.
-n: The first thing you'd try is cutting off just one village. Count up the roads. Village {one|1}'s got {five|5}, and that's the lowest of them. So that takes {five|5}.
+n: The first thing you'd try is cutting off just one village. Count up the roads. Village {one|1}'s got {five|5}, and that's the joint lowest. So that takes {five|5}.
 n: But you don't have to cut off just one. You can cut off a whole group.
 n: So draw a line round some of them, and only count the roads that go through the line. The roads inside don't matter.
 n: Try these {four|4}. {one|1}, {two|2}, {five|5} and {six|6}. There are loads of roads in there, but they all stay inside.

@@ -17,8 +17,8 @@ Prompt: "You write 3D scenes for short vertical puzzle videos. Work in /home/cla
 | 9 | vase | reels/formats/b6_vase_1.mjs | QQ12 QQ319 QQ370 QQ347 | kit/examples/sheet_QQ380.jpg | reels/formats/b2_vase_a.mjs | seen |
 | 10 | poster | reels/formats/b6_poster_1.mjs | QQ163 QQ214 QQ15 QQ447 | kit/examples/sheet_QQ191.jpg | reels/formats/b4_poster_2.mjs | seen |
 | 11 | call | reels/formats/b6_call_1.mjs | QQ45 QQ350 QQ84 QQ263 | kit/examples/sheet_QQ413.jpg | reels/formats/b2_call_a.mjs | seen |
-| 12 | normal | reels/formats/b6_normal_2.mjs | QQ397 QQ101 QQ451 QQ219 | kit/examples/sheet_QQ65.jpg | reels/formats/b3_normal.mjs | |
-| 13 | blueprint | reels/formats/b6_blueprint_2.mjs | QQ245 QQ376 QQ358 QQ301 | kit/examples/sheet_QQ207.jpg | reels/formats/b3_blueprint.mjs | |
+| 12 | normal | reels/formats/b6_normal_2.mjs | QQ397 QQ101 QQ451 QQ219 | kit/examples/sheet_QQ65.jpg | reels/formats/b3_normal.mjs | seen |
+| 13 | blueprint | reels/formats/b6_blueprint_2.mjs | QQ245 QQ376 QQ358 QQ301 | kit/examples/sheet_QQ207.jpg | reels/formats/b3_blueprint.mjs | seen |
 | 14 | clay | reels/formats/b6_clay_2.mjs | QQ44 QQ293 QQ148 QQ38 | kit/examples/sheet_QQ25.jpg | reels/formats/b4_clay_1.mjs | |
 | 15 | village | reels/formats/b6_village_2.mjs | QQ70 QQ182 QQ287 QQ334 | kit/examples/sheet_QQ231.jpg | reels/formats/b4_village_3.mjs | |
 | 16 | comic | reels/formats/b6_comic_2.mjs | QQ330 QQ443 QQ393 QQ394 | kit/examples/sheet_QQ67.jpg | reels/formats/b4_comic_1.mjs | |

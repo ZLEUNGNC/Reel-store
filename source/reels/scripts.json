@@ -54850,9 +54850,9 @@
 },
 {
 "who": "n",
-"text": "The first thing you'd try is cutting off just one village. Count up the roads. Village {one|1}'s got {five|5}, and that's the lowest of them. So that takes {five|5}.",
+"text": "The first thing you'd try is cutting off just one village. Count up the roads. Village {one|1}'s got {five|5}, and that's the joint lowest. So that takes {five|5}.",
 "files": [
-"rp_8d6f0dddd275"
+"rp_330c5419ab77"
 ]
 },
 {
@@ -62723,9 +62723,9 @@
 },
 {
 "who": "n",
-"text": "The last wet one's in the other direction. If you go for that, you miss both of these.",
+"text": "To do it in {five|5}, you'd have to skid on all {three|3}. But the last one's back the other way.",
 "files": [
-"rp_b14184d83782"
+"rp_c736a097f0c9"
 ]
 },
 {
