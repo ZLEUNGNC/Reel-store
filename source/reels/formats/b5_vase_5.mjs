@@ -67,12 +67,12 @@ F.QQ200 = lesson({
         word(g, str, c, 44, hot ? CR : BK, a);
       }
       // nobody can have zero
-      if (t > J.l8 && t < J.big) k.tag('everyone knows 1 or more', [0, 0, .3], 'r', { k: cl((t - J.l8 - .2) / .3), z: 56 });
       if (t > J.z && t < J.big) { const c = P([GX(0), GY(0) - .28, .1]); k.cross(c[0], c[1], 40, BK, cl((t - J.z) / .3), 12); }
     }
     if (t > J.two && t < J.no - .4) { for (const i of [22, 37]) { const c = P([GX(i), GY(i) + .05, .1]); ring(k, c[0], c[1], 62, 72, cl((t - J.two) / .3), 9); } k.tag('same?', [540, P([0, 0, .2])[1]], 'r', { k: cl((t - J.two - .2) / .3), z: 70 }); }
     if (t > J.back && t > J.sixty && t < J.m2) { const c = P([GX(0), GY(0) + .05, .1]); ring(k, c[0], c[1], 62, 72, cl((t - J.sixty) / .3), 9); k.tag('1 left over', [GX(0) + 1.4, GY(0) + .1, .3], 'r', { k: cl((t - J.sixty) / .3), z: 52 }); }
-    if (t > J.m2) { const a = at(0), b = at(15); k.seg(a[0], a[1], lerp(a[0], b[0], cl((t - J.m2) / .35)), lerp(a[1], b[1], cl((t - J.m2) / .35)), 'r', 9); for (const i of [0, 15]) { const c = P([GX(i), GY(i) + .02, .1]); ring(k, c[0], c[1], 60, 70, cl((t - J.m2 - .2) / .3), 10); } k.tag('match!', [GX(15) + 1.9, GY(15), .3], 'r', { k: cl((t - J.match) / .3), z: 68 }); }
+    if (t > J.m2) { const a = at(0), b = at(15); k.seg(a[0], a[1], lerp(a[0], b[0], cl((t - J.m2) / .35)), lerp(a[1], b[1], cl((t - J.m2) / .35)), 'r', 9); for (const i of [0, 15]) { const c = P([GX(i), GY(i) + .02, .1]); ring(k, c[0], c[1], 60, 70, cl((t - J.m2 - .2) / .3), 10); }
+      for (const i of [0, 15]) { const c = P([GX(i), GY(i) - .28, .1]), e = cl((t - J.match) / .3); if (e > 0) { const h = 23 + 16 * back(e), wd = 40 + 24 * back(e); k.pts([[c[0] - wd, c[1] - h], [c[0] + wd, c[1] - h], [c[0] + wd, c[1] + h], [c[0] - wd, c[1] + h]], BK, 5, { close: 1, fill: RED, casing: null }); word(g, '15', c, 44 + 22 * e, CR); } } }
     // the two that can't both be there
     if (q > .8) { const a = cl((q - .8) * 5); k.tag('0', [-2.3, -1.7, .7], 'w', { k: a, z: 130 }); k.tag('59', [2.3, -1.7, .7], 'w', { k: a, z: 130 });
       k.tag('knows nobody', [-2.4, 2.0, .7], 'w', { k: a, z: 46 }); k.tag('knows everyone', [2.3, 2.0, .7], 'w', { k: a * cl((t - J.b59) / .3), z: 46 });
@@ -193,7 +193,7 @@ F.QQ402 = lesson({
     if (t > J.room && t < s.u[6].s + .5) { k.dim([HOME[1][0] + JW - .25, FLOOR + 11 * LH, .3], [HOME[1][0] + JW - .25, FLOOR + 12 * LH, .3], '', 'r', { k: cl((t - J.room) / .3) }); k.tag('room for {r|1}', [HOME[1][0], FLOOR + 12 * LH + .65, .3], 'w', { k: cl((t - J.room) / .3), z: 52 }); }
     // the step counter and what's left every four steps
     if (t > s.u[5].s && t < J.lots) k.tag(`step {r|${q.steps}}`, [3.3, 2.75, .3], 'w', { z: 56 });
-    [['10', J.ten], ['9', J.nine], ['8', J.eight], ['7', J.sev]].forEach(([str, a], i) => { const x = -3.6 + i * 2.4, y = -3.05; if (t < a) return; const four_ = t > J.lots + i * .18; k.tag(four_ ? '{r|4} steps' : `${str} L left`, [x, y, .3], i === 3 ? 'r' : 'w', { k: cl((t - a) / .3), z: 46 });
+    [['10', J.ten], ['9', J.nine], ['8', J.eight], ['7', J.sev]].forEach(([str, a], i) => { const x = -3.6 + i * 2.4, y = -2.98; if (t < a) return; const four_ = t > J.lots + i * .18; k.tag(four_ ? '{r|4} steps' : `${str} L left`, [x, y, .3], i === 3 ? 'r' : 'w', { k: cl((t - a) / .3), z: 46 });
       if (i === 1 && t > J.lose && t < J.eight) k.tag('{r|1} less every 4 steps', [.1, 2.0, .3], 'w', { k: cl((t - J.lose) / .3), z: 50 }); });
     if (t > J.lots) k.tag('4 × 4 = {r|16}', [.1, 2.3, .3], 'w', { k: cl((t - J.lots - .5) / .3), z: 80 });
   },

@@ -67,7 +67,7 @@ F.QQ310 = lesson({
       const home = [Gm.van[0] - 40, Gm.van[1]];
       const fly = (o, moves, to0, rest) => { let prev = 'v', cur = 'v', a = -9; for (const [tt, p] of moves) if (t >= tt) { prev = cur; cur = p; a = tt; } const q = eio((t - a) / .55), P = p => p === 'v' ? home : Gm.slot(p); if (cur === 'v' && (prev === 'v' || q >= 1)) { o.visible = false; return; } o.visible = true; const A = P(prev), B_ = P(cur); put(o, Z, lerp(A[0], B_[0], q), lerp(A[1], B_[1], q) - 90 * sin(PI * q) * (a > -9 ? 1 : 0), sz * lerp(prev === 'v' ? .25 : 1, cur === 'v' ? .25 : 1, q) * big3(Z) / sz, 40 + 80 * sin(PI * q)); o.rotation.set(.12, -.25 + 6.28 * q * (cur === 'v' ? 1 : 0), 0); };
       for (const c of 'ABCD') fly(tools[c], E.moves[c]);
-      dummy.forEach((o, j) => { const mv = [[E.need + j * .14, j]]; if (j === 1) mv.push([E.leave, 'v']); else mv.push([s.M.q - .45, 'v']); fly(o, mv); });
+      dummy.forEach((o, j) => { const mv = [[E.need + j * .14, j]]; if (j === 1) mv.push([E.leave, 'v']); else mv.push([s.M.q - .1, 'v']); fly(o, mv); });
       const trips = [E.B, E.C, E.A, E.d4, E.c5, E.back]; const bump = Math.max(...trips.map(a => sin(PI * cl((t - a) / .35))));
       put(v, Z, Gm.van[0] + 10 * bump, Gm.van[1] + 8 - 7 * bump, sz * 1.02); v.rotation.set(.1, .2, 0);
       v2.visible = t >= joking(s); if (v2.visible) { const q = eo(cl((t - joking(s) - .1) / .5)); front(v2, Z.L, .74 + .6 * (1 - q), .83, .95); v2.rotation.set(.1, -.18, .012 * sin(t * 2)); }
@@ -81,7 +81,7 @@ F.QQ310 = lesson({
     if (back_ && t < E.dont + .8) { const [ax, ay] = W(Gm.tile(7)[0] + 40, Gm.tile(7)[1] - 66 * sz), [bx] = W(Gm.tile(3)[0], 0); k.arrow(ax, ay, bx, ay, 'r', 11, { k: cl((t - E.long) / .4) }); }
     if (ahead && t < E.nA + .2) { const [ax, ay] = W(-300, Gm.tile(9)[1] + 70 * sz), [bx] = W(300, 0); k.arrow(ax, ay, bx, ay, 'n', 11, { k: cl((t - E.coming) / .4) }); }
     // the three places
-    if (t > 1.9) N(3, j => { const [x, y] = Gm.slot(j), used = Object.values(E.moves).some(mv => { let cur = 'v', a = 0; for (const [tt, p] of mv) if (t >= tt) { cur = p; } return cur === j; }) || (t > E.need + j * .14 && t < s.M.q && !(j === 1 && t > E.leave)); if (used) return; const [x0, y0] = W(x - 96, y - 78 * sz), [x1, y1] = W(x + 96, y + 50 * sz); g.save(); g.globalAlpha *= .75; g.setLineDash([18, 14]); g.strokeStyle = t > E.three && t < E.need ? '#ffc64d' : '#8fa8ff'; g.lineWidth = 6; g.beginPath(); g.roundRect(x0, y0, x1 - x0, y1 - y0, 18); g.stroke(); g.restore(); word(g, String(j + 1), (x0 + x1) / 2, (y0 + y1) / 2, 70, '#8fa8ff', .8); });
+    if (t > 1.9) N(3, j => { const [x, y] = Gm.slot(j), used = Object.values(E.moves).some(mv => { let cur = 'v', a = 0; for (const [tt, p] of mv) if (t >= tt) { cur = p; } return cur === j; }) || (t > E.need + j * .14 && t < s.M.q + .3 && !(j === 1 && t > E.leave)); if (used) return; const [x0, y0] = W(x - 96, y - 78 * sz), [x1, y1] = W(x + 96, y + 50 * sz); g.save(); g.globalAlpha *= .75; g.setLineDash([18, 14]); g.strokeStyle = t > E.three && t < E.need ? '#ffc64d' : '#8fa8ff'; g.lineWidth = 6; g.beginPath(); g.roundRect(x0, y0, x1 - x0, y1 - y0, 18); g.stroke(); g.restore(); word(g, String(j + 1), (x0 + x1) / 2, (y0 + y1) / 2, 70, '#8fa8ff', .8); });
     // what's in the trays
     for (const c of 'ABCD') { let cur = 'v', a = 0; for (const [tt, p] of E.moves[c]) if (t >= tt + .5) { cur = p; a = tt; } if (cur === 'v') continue; const [x, y] = Gm.slot(cur), [px, py] = W(x, y + 92 * sz); k.disc(c, px, py, 30, TC[c], { k: cl((t - a - .5) / .2) }); const lost = c === 'B' && t > E.B8 && t < E.coming, keep = t > E.nA && t < E.d4 && (c === 'A' || (c === 'B' && t > E.nB)), drop = c === 'C' && t > E.nC && t < E.gC + .5; if (lost || drop || keep) box2(k, ...W(x - 104, y - 80 * sz), ...W(x + 104, y + 58 * sz), keep ? 'n' : 'r', 8); }
     if (t > E.give && t < E.long) N(3, j => k.tag('?', W(Gm.slot(j)[0], Gm.slot(j)[1] - 92 * sz), 'r', { k: cl((t - E.give - j * .12) / .25), z: 56 }));
@@ -156,7 +156,7 @@ F.QQ445 = lesson({
     E.open = [[0, E.four], [3, E.six], [4, E.nine]];
     // money in hand at time t
     E.money = t => 3 + (t > E.four + .5 ? 4 : 0) + (t > E.six + .5 ? 6 : 0) + (t > E.nine + .5 ? 9 : 0);
-    const doors = DOOR.map(() => door()), locks = DOOR.map(() => lock()), coins = N(22, () => coin()), purse = G(...[-1, 1].map(q => { const h = G(Bx(108, 150, 14, '#8a5230', 0, 0, 0, 14), Bx(88, 130, 4, '#2b1a10', 0, 0, 8, 8), Bx(78, 9, 4, '#c98d63', 0, 22, 11, 3), Bx(78, 9, 4, '#c98d63', 0, -6, 11, 3), Bx(78, 52, 5, '#6b3d22', 0, -38, 12, 6)); h.position.x = U(q * 55); h.rotation.y = -q * .38; return h; })), moth = G(Bx(10, 34, 10, '#c9b79a', 0, 0, 0, 5), P_([[0, 4], [-34, 28], [-30, -6]], 3, '#efe3c8'), P_([[0, 4], [34, 28], [30, -6]], 3, '#efe3c8'), P_([[0, -4], [-24, -24], [-6, -20]], 3, '#efe3c8'), P_([[0, -4], [24, -24], [6, -20]], 3, '#efe3c8'));
+    const doors = DOOR.map(() => door()), locks = DOOR.map(() => lock()), coins = N(22, () => coin()), purse = G(...[-1, 1].map(q => { const h = G(Bx(122, 116, 14, '#8a5230', 0, 0, 0, 26), Bx(104, 96, 4, '#5e361f', 0, 0, 8, 18), Bx(86, 24, 5, '#c98d63', 0, 30, 10, 4), Bx(86, 7, 6, '#2b1a10', 0, 40, 11, 2)); h.position.x = U(q * 60); h.rotation.y = -q * .3; return h; }), Bx(6, 108, 18, '#4a2a18', 0, 0, 0, 3)), moth = G(Bx(10, 34, 10, '#c9b79a', 0, 0, 0, 5), P_([[0, 4], [-34, 28], [-30, -6]], 3, '#efe3c8'), P_([[0, 4], [34, 28], [30, -6]], 3, '#efe3c8'), P_([[0, -4], [-24, -24], [-6, -20]], 3, '#efe3c8'), P_([[0, -4], [24, -24], [6, -20]], 3, '#efe3c8'));
     s.add(...doors, ...locks, ...coins, purse, moth);
     s.pt = Z => ({ door: i => [AT(i)[0], AT(i)[1] * Z.ky], sz: 1 + (Z.ky - 1) * .45, coin: i => { const c = Math.floor(i / 6); return [-318 + c * 68, 288 * Z.ky - (i % 6) * 15]; } });
     const from = i => i < 3 ? null : E.open[i < 7 ? 0 : i < 13 ? 1 : 2];
@@ -171,7 +171,7 @@ F.QQ445 = lesson({
   },
   draw(k) {
     const { g, t, s, on, past } = k, Z = frame(s, t), { L, W } = Z, E = s.my, P = s.pt(Z), money = E.money(t), sz = P.sz; app(k, L);
-    if (bigK(s, t)) return;
+    if (bigK(s, t)) { const q = cl((t - joking(s) - .6) / .25); if (q > 0) { g.globalAlpha = 1; word(g, '£0', L.x + (L.w - TWD - 28) * .73, L.y + L.h * .8, 56, '#ffffff', q); } return; }
     const dv = t < s.M.q ? 3 : money;
     DOOR.forEach(([need, pay], i) => { if (t < E.doors + i * .08) return; const [x, y] = P.door(i), [px, py] = W(x, y), done = E.open.some(q => q[0] === i && t > q[1]);
       if (done) { word(g, '+£' + pay, px + 14, py, 46 * Math.min(1.2, sz), '#26345c'); k.tick(px + 8, py + 52 * sz, 26, 'n', cl((t - E.open.find(q => q[0] === i)[1] - .4) / .3)); }

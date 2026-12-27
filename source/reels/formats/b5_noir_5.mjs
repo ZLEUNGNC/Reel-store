@@ -18,7 +18,7 @@ const inCut = (i, b) => (i >> b) & 1;
 const PAR = f => BOARD.reduce((a, v, i) => (v ^ (f && i === FIX ? 1 : 0)) ? a ^ i : a, 0);
 const coinFace = (letter, bg, fg) => texq(.6, .6, (g, W, H) => { g.fillStyle = bg; g.beginPath(); g.arc(W / 2, H / 2, W * .48, 0, TAU); g.fill(); g.strokeStyle = fg; g.lineWidth = W * .05; g.beginPath(); g.arc(W / 2, H / 2, W * .39, 0, TAU); g.stroke(); words(g, W, H, letter, .54, .58, fg); }, 0, 0, 0, 0, { res: 220, glow: 1, cut: true });
 F.QQ383 = lesson({
-  skin: SK.noir, n: 14, ask: 5, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'spy*.6', cy: [800, 890, 700], y0: 992, rowZ: 45, rowH: 63,
+  skin: SK.noir, n: 14, ask: 5, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'spy*.6', cy: [800, 890, 718], y0: 992, rowZ: 45, rowH: 63,
   facts: [['2@coin', '', '64 coins'], ['3@key', '', '1 key', 'g'], ['3@exactly', 'flip', '1 coin', 'g']],
   cast: { d: ['s4 h:crop/black t:suit/char/white/black l:char f:black mo:black hat:police nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }], f: ['s2 h:curtain/brown t:hoodie/grey l:char f:white nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }] },
   acts: { 3: 'd:flat+point@shows', 4: 'f:think+chin@looks', 13: 'f:flat+point@point', 14: 'f:smug+shrug' },
@@ -35,7 +35,7 @@ F.QQ383 = lesson({
     const cutLine = [G(B(.1, .1, 5.7, GO + '!')), G(B(5.7, .1, .1, GO + '!'))]; s.add(...cutLine);
     const at0 = [0, 0, 0];
     const k0 = hang(s, 'BLOOMBERG', 'Flip one coin #383', at0, 20, 42);
-    view(s, [k0, cam({ t: .95 }, at0, 22, 48, -16, 34, 1.3), cam({ t: 2.6 }, at0, 20.5, 42, 0, 34, 1.3), cam(5, at0, 21, 46, 0, 34, 1), cam({ t: s.u[6].s - .82 }, at0, 24, 54, 0, 34, 1)], .08);
+    view(s, [k0, cam({ t: .95 }, at0, 22, 48, -16, 34, 1.3), cam({ t: 2.6 }, at0, 20.5, 42, 0, 34, 1.3), cam(5, at0, 21, 46, 0, 34, 1), cam({ t: s.u[6].s - .82 }, at0, 27, 54, 0, 34, 1)], .08);
     const drop = w(2, 'coin', -.45), heads = w(2, 'heads', -.05), tails = w(2, 'tails', -.05), shows = w(3, 'shows', -.1), hide = w(3, 'key', -.2), demo = w(3, 'flip', -.1), walk = w(4, 'walks', -.5), lost = w(4, 'find', -.1);
     const cut = w(7, 'Cut', -.1), half = w(7, 'half#2', -.3), count = w(7, 'Count', -.05), odd = w(7, 'odd', -.1), one = w(7, '1', -.1);
     const six = w(8, '6', -.1), all6 = w(8, '6#2', -.1), any = w(8, 'any', -.2), now = s.u[8].s;
@@ -89,7 +89,7 @@ F.QQ383 = lesson({
       quip(t);
       const d = s.P.d, f = s.P.f; const gone = s.u[5].s - .1;
       d.root.visible = false;
-      if (t < gone) stand(d, -1.75, -.6, -3.7, 1.5, .25);
+      if (t > 2.1 && t < gone) stand(d, -1.75, -.6, -3.7, 1.5, .25);
       if (t < s.gst) { f.root.visible = false; const e = eo((t - walk) / 1); if (t > walk && t < gone) stand(f, lerp(6, 1.75, e), -.6 + .08 * abs(sin(e * 14)) * (1 - e), -3.7, 1.5, -.25); }
     };
   },
@@ -98,7 +98,7 @@ F.QQ383 = lesson({
     if (past(3) && t < M.cut) {
       if (past('3@shows') && t < s.u[3].s) k.tag('key here', P([CX(KEY), 2.1, CZ(KEY)]), 'g', { k: on('3@shows', .25), z: 56 });
       if (past('3@flip') && !past(4)) k.tag('flip 1', P([CX(27), 1.7, CZ(27)]), 'w', { k: on('3@flip', .25), z: 54 });
-      if (past('4@find') && !past(6)) k.tag('where is it?', P([0, .6, 0]), 'g', { k: on('4@find', .25), z: 64 });
+      if (past('4@find') && !past(5)) k.tag('where is it?', P([0, .6, 0]), 'g', { k: on('4@find', .25), z: 64 });
     }
     // the six cuts, each with its answer
     if (t > M.one && t < s.gst - .1) {
@@ -127,14 +127,14 @@ const padlock = c => { const sh = T(.17, .05, '#d9d7cf', 0, .36, 0, 20, undefine
 const bigKey = c => G(T(.2, .065, c, -.32, 0, 0, 24), B(.6, .1, .1, c, .16, -.05, 0), B(.1, .2, .1, c, .41, -.22, 0), B(.09, .14, .1, c, .23, -.17, 0));
 F.QQ417 = lesson({
   skin: SK.noir, n: 13, ask: 4, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'heist*.6', cy: [820, 900, 655], y0: 992, rowZ: 45, rowH: 63,
-  facts: [['2@valuable', '', 'unlocked = stolen'], ['3@padlock', 'you:', '1 lock, 1 key'], ['3@different', 'friend:', '1 lock, 1 key', 'g']],
-  cast: { a: ['s5 h:crop/black t:tee/white l:char f:black nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }], b: ['s1 h:long/brown t:tee/grey l:char f:black lash nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }], p: ['s3 h:bob/black t:shirt/white l:char f:black lash hat:cap/black nomark', 0, 0, 0, { to: 'cam', arm: 'hold' }] },
+  facts: [['2@valuable', 'unlocked:', 'stolen'], ['3@padlock', 'you:', 'lock + key'], ['3@different', 'friend:', 'lock + key', 'g']],
+  cast: { a: ['s1 h:crop/black t:tee/white l:char f:black nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }], b: ['s1 h:long/brown t:tee/grey l:char f:black lash nomark', 0, 0, 0, { to: 'cam', arm: 'rest' }], p: ['s1 h:bob/black t:shirt/white l:char f:black lash hat:cap/black nomark', 0, 0, 0, { to: 'cam', arm: 'hold' }] },
   acts: { 6: 'b:worry+shrug@open', 8: 'b:think+chin@open', 10: 'b:happy+cheer@key', 12: 'p:flat+rub', 13: 'p:smug+hips' },
   work: [['7@lock', 'send it locked, keep your key'], ['8@own', 'friend adds their padlock'], ['9@take', 'you take yours off'], ['10@only', 'friend unlocks theirs']], answer: ['11@never', 'locked the whole way'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o;
     s.add(B(40, .2, 24, '#1e1e1e', 0, -.2, 0), B(20, 10, .2, '#2a2a2a', 0, 0, -1.5), ...N(14, i => B(20, .03, .02, '#1c1c1c', 0, .35 + i * .42, -1.39)));
-    for (const q of [-1, 1]) s.add(G(B(1.75, 3.25, .1, '#c4c2ba', 0, 0, 0), B(1.45, 3.05, .14, q < 0 ? '#4a4a4a' : '#3a3a3a', 0, 0, .02), ...[.35, 1.75].flatMap(y => [B(1, 1, .04, '#2c2c2c', 0, y, .1)]), S(.08, GO, -q * .5, 1.55, .18, 2), B(2, .14, .7, '#8a8a8a', 0, 0, .35), S(.16, '#ffffff!', 0, 3.6, .2, 2)).at(q * 2.25, 0, -1.3));
+    for (const q of [-1, 1]) s.add(G(B(1.75, 3.25, .1, '#c4c2ba', 0, 0, 0), B(1.45, 3.05, .14, q < 0 ? '#4a4a4a' : '#3a3a3a', 0, 0, .02), ...[.35, 1.75].flatMap(y => [B(1, 1, .04, '#2c2c2c', 0, y, .1)]), S(.08, GO, -q * .5, 1.55, .18, 2), B(2, .14, .7, '#8a8a8a', 0, 0, .35), S(.16, '#ffffff!', 0, 4.45, .2, 2)).at(q * 2.25, 0, -1.3));
     const rain = N(46, i => { const r = rng('rain' + i), o = rod([0, 0, 0], [-.05, -.32, 0], .008, '#77756f'); s.add(o); return { o, x: -4.5 + r() * 9, y: r() * 6, z: -1.2 + r() * .5, v: 7 + r() * 3 }; });
     // the box, open lid, two hasps
     const BW = 2.3, BH = 1.1, box = G(B(BW, .12, 1, '#8a8a8a', 0, 0, 0), B(BW, BH, .1, '#9a988f', 0, .06, .47), B(BW, BH, .1, '#6a6a6a', 0, .06, -.47), ...[-1, 1].map(q => B(.1, BH, .9, '#77756f', q * (BW / 2 - .05), .06, 0)), ...[-.56, .56].map(x => B(.2, .34, .04, '#1a1a1a', x, BH - .26, .53)));
@@ -173,16 +173,16 @@ F.QQ417 = lesson({
       put(theirs, lk3, off2, .56);
       // before they're on the box, each padlock sits by its owner
       const p3 = w(3, 'padlock', -.1), p3b = w(3, 'padlock#2', -.1);
-      if (t > p3 && t < lk1) { mine.visible = true; mine.position.set(-2.4 - x, 2.5 - by, .2); mine.scale.setScalar(1.3 * Math.max(.01, back(cl((t - p3) / .35)))); mine.top.position.y = .12; }
-      if (t > p3b && t < lk3 - .01) { theirs.visible = true; theirs.position.set(2.4 - x, 2.5 - by, .2); theirs.scale.setScalar(1.3 * Math.max(.01, back(cl((t - p3b) / .35)))); theirs.top.position.y = .12; }
+      if (t > p3 && t < lk1) { mine.visible = true; mine.position.set(-2.4 - x, 3 - by, .2); mine.scale.setScalar(1.3 * Math.max(.01, back(cl((t - p3) / .35)))); mine.top.position.y = .12; }
+      if (t > p3b && t < lk3 - .01) { theirs.visible = true; theirs.position.set(2.4 - x, 3 - by, .2); theirs.scale.setScalar(1.3 * Math.max(.01, back(cl((t - p3b) / .35)))); theirs.top.position.y = .12; }
       stamps.forEach((o, i) => o.visible = t > [go2, go3, go4][i]);
       // keys
       const kA0 = w(3, 'key', -.1), kB0 = w(3, 'key#2', -.1);
-      kA.visible = t > kA0; kB.visible = t > kB0; kA.position.set(-2.2, 3.15, .5); kB.position.set(2.2, 3.15, .5); kA.scale.setScalar(Math.max(.01, back(cl((t - kA0) / .35)))); kB.scale.setScalar(Math.max(.01, back(cl((t - kB0) / .35))));
-      if (t > post && t < reset) { const e = eio((t - post) / .6); kA.position.set(lerp(-2.2, 0, e), lerp(3.15, 2.45, e), 1.2); }
+      kA.visible = t > kA0; kB.visible = t > kB0; kA.position.set(-2.2, 3.72, .5); kB.position.set(2.2, 3.72, .5); kA.scale.setScalar(Math.max(.01, back(cl((t - kA0) / .35)))); kB.scale.setScalar(Math.max(.01, back(cl((t - kB0) / .35))));
+      if (t > post && t < reset) { const e = eio((t - post) / .6); kA.position.set(lerp(-2.2, 0, e), lerp(3.72, 2.45, e), 1.2); }
       copy.visible = t > cp && t < reset; copy.position.set(.15 + .5 * eo((t - cp) / .4), 2.45 - .65 * eo((t - cp) / .4), 1.25);
-      { const e = eio((t - off1) / .3) * (1 - eio((t - off1 - .6) / .4)); if (e > 0) kA.position.set(lerp(-2.2, x - .56, e), lerp(3.15, by + .55, e), lerp(.5, 1.8, e)); }
-      { const e = eio((t - useB) / .5) * (1 - eio((t - off2 - .4) / .4)); if (e > 0) kB.position.set(lerp(2.2, x + .56, e), lerp(3.15, by + .55, e), lerp(.5, 1.8, e)); }
+      { const e = eio((t - off1) / .3) * (1 - eio((t - off1 - .6) / .4)); if (e > 0) kA.position.set(lerp(-2.2, x - .56, e), lerp(3.72, by + .55, e), lerp(.5, 1.8, e)); }
+      { const e = eio((t - useB) / .5) * (1 - eio((t - off2 - .4) / .4)); if (e > 0) kB.position.set(lerp(2.2, x + .56, e), lerp(3.72, by + .55, e), lerp(.5, 1.8, e)); }
       // the hand in the middle
       const reach = (a, b) => eio((t - a) / .4) * (1 - eio((t - b) / .35)); const h0 = reach(grab0, home0 - .15), h1 = reach(grab1, cp + .7), h2 = reach(safe, safe + .9), h = Math.max(h0, h1, h2);
       hand.visible = h > 0; hand.position.set(.1 + .08 * sin(t * 9) * h, lerp(6.5, h1 > 0 ? 3.45 : 2.45, h), h1 > 0 ? 1.1 : 1.35); hand.rotation.z = .18;
@@ -195,7 +195,7 @@ F.QQ417 = lesson({
   draw(k) {
     const { t, s, on, past, P } = k, M = s.my, p = (x, y, z = 1) => P([x, y, z]), over = y => p(M.x, y);
     if (past('2@locked') && !past(3)) k.tag('not locked', over(2.6), 'w', { k: on('2@locked', .25), z: 56 });
-    if (past('3@padlock') && !past(4)) { k.tag('yours', p(-2.1, 3.75, .5), 'w', { k: on('3@padlock', .25), z: 50 }); if (past('3@friend')) k.tag('theirs', p(2.1, 3.75, .5), 'g', { k: on('3@friend', .25), z: 50 }); }
+    if (past('3@padlock') && !past(4)) { k.tag('yours', p(-2.1, 4.25, .5), 'w', { k: on('3@padlock', .25), z: 50 }); if (past('3@friend')) k.tag('theirs', p(2.1, 4.25, .5), 'g', { k: on('3@friend', .25), z: 50 }); }
     if (t > M.no1 && !past('6@post')) { k.cross(...p(M.x, .9, 1.6), 90, 'w', cl((t - M.no1) / .3), 18); k.tag('no key: stuck', over(2.45), 'w', { k: cl((t - M.no1) / .25), z: 50 }); }
     if (t > M.cp && !past(7)) k.tag('copied', p(.7, 1.25, 1.25), 'w', { k: cl((t - M.cp) / .25), z: 54 });
     if (t > M.without && !past(8)) k.tag('key stays home', p(-1.4, 2.6), 'g', { k: cl((t - M.without) / .25), z: 50 });
@@ -214,11 +214,11 @@ F.QQ417 = lesson({
 const HANDPTS = [[-.28, -.62], [.28, -.62], [.3, -.2], [.55, .02], [.62, .2], [.5, .27], [.33, .12], [.34, .52], [.23, .56], [.17, .2], [.16, .66], [.04, .69], [-.01, .2], [-.05, .68], [-.17, .66], [-.18, .2], [-.23, .52], [-.34, .5], [-.35, -.05]];
 const letter = (ch, c) => { const m = texq(.56, .56, (g, W, H) => words(g, W, H, ch, .54, .9, c), 0, 0, 0, 0, { res: 220, glow: 1, cut: true }); m.rotation.x = -PI / 2; m.position.set(0, .12, .14); return m; };
 const glove = (right, gold) => { const pts = HANDPTS.map(([x, y]) => [right ? -x : x, y]); const rim = poly(pts, .05, gold ? '#3a2a08' : '#f4f2ea').rx(-PI / 2).sc(1.13, 1.1, 1); rim.position.y = -.015; const body = poly(pts, .1, gold ? GO : '#1c1c1c').rx(-PI / 2); body.position.y = .04; const lt = letter(right ? 'R' : 'L', gold ? '#141414' : '#f4f2ea'); return G(rim, body, lt, B(.56, .03, .1, gold ? '#3a2a08' : '#f4f2ea', 0, .08, .5)); };
-const sock = gold => G(poly([[-.2, .6], [.2, .6], [.2, -.12], [.52, -.3], [.46, -.56], [.14, -.56], [-.2, -.3]], .1, gold ? GO : '#1c1c1c').rx(-PI / 2), B(.44, .04, .14, '#f4f2ea', 0, .06, -.52));
+const sock = gold => G(poly([[-.2, .6], [.2, .6], [.2, -.12], [.52, -.3], [.46, -.56], [.14, -.56], [-.2, -.3]], .05, gold ? '#3a2a08' : '#f4f2ea').rx(-PI / 2).sc(1.14, 1.1, 1).at(0, -.03, 0), poly([[-.2, .6], [.2, .6], [.2, -.12], [.52, -.3], [.46, -.56], [.14, -.56], [-.2, -.3]], .1, gold ? GO : '#1c1c1c').rx(-PI / 2), B(.44, .04, .14, '#f4f2ea', 0, .06, -.52));
 F.QQ14 = lesson({
   skin: SK.noir, n: 12, ask: 4, feats: ['Brainteasers', 'Mental maths', 'Interview questions'], mood: 'stage', look: LOOK, post: noir, music: 'waltz*.5', cy: [810, 900, 650], y0: 992, rowZ: 45, rowH: 63,
   facts: [['2@black', '', '10 black pairs'], ['2@brown', '', '10 brown pairs', 'g'], ['3@same', 'need:', 'same colour L + R']],
-  cast: { v: ['s6 h:pigtails/black t:puffer/grey l:char f:black lash nomark', 0, 0, 0, { to: 'cam', arm: 'hold' }] }, hold0: { v: 'torch' }, acts: { 11: 'v:sus+hold', 12: 'v:flat+hold' },
+  cast: { v: ['s1 h:pigtails/black t:puffer/grey l:char f:black lash nomark', 0, 0, 0, { to: 'cam', arm: 'hold' }] }, hold0: { v: 'torch' }, acts: { 11: 'v:sus+hold', 12: 'v:flat+hold' },
   work: [['7@worst', 'worst luck: only left gloves'], ['8@20', '10 black + 10 brown = {g|20} L'], ['9@except', 'only right gloves remain'], ['10@21', 'next one must match: {g|20 + 1}']], answer: ['10@21#1', 'take out 21 gloves'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o;
@@ -236,7 +236,7 @@ F.QQ14 = lesson({
     const halo = G(...[-1, 1].flatMap(q => [B(1.55, .08, .09, GO + '!', 0, 0, q * .5), B(.09, .08, 1.09, GO + '!', q * .76, 0, 0)])); s.add(halo);
     const at0 = [0, 0, -.35];
     const k0 = hang(s, 'NOMURA', 'Gloves in the dark #14', at0, 20, 52);
-    view(s, [k0, cam({ t: .95 }, at0, 23, 56, -16, 34, 1.3), cam({ t: 2.6 }, at0, 20.5, 52, 0, 34, 1.3), cam(4, at0, 20.5, 56, 0, 34, 1), cam({ t: s.u[5].s - .82 }, [0, 0, -.7], 22, 62, 0, 34, 1)], .08);
+    view(s, [k0, cam({ t: .95 }, at0, 23, 56, -16, 34, 1.3), cam({ t: 2.6 }, at0, 20.5, 52, 0, 34, 1.3), cam(4, at0, 20.5, 56, 0, 34, 1), cam({ t: s.u[5].s - .82 }, [0, 0, -1.05], 24, 62, 0, 34, 1)], .08);
     const dark = w(2, 'out', -.1), dOpen = w(2, 'drawer', -.3), black = w(2, 'black', -.25), brown = w(2, 'brown', -.25), mix = w(2, 'mixed', -.2);
     const need = w(3, '2', -.1), lft = w(3, 'left', -.1), rgt = w(3, 'right', -.1);
     const socks0 = w(6, 'socks', -.15), three = w(6, '3', -.1), glv = w(6, 'glove', -.15), sortT = s.u[5].s + .1;
@@ -262,7 +262,7 @@ F.QQ14 = lesson({
       demo.forEach((o, i) => { const born = i ? rgt : lft, q = cl((t - born) / .35); o.visible = t > born && t < s.u[5].s - .1; o.position.set((i ? .8 : -.8), 1.5, -1.3); o.scale.setScalar(1.25 * Math.max(.01, back(q))); });
       socks.forEach((o, i) => { const q = cl((t - socks0 - i * .12) / .3); o.visible = t > socks0 + i * .12 && t < glv; o.position.set((i - 1) * 1.25, 1.2, -1.6); o.scale.setScalar(1.2 * Math.max(.01, back(q))); });
       two.forEach((o, i) => { o.visible = t > glv && t < s.u[6].s - .1; o.position.set((i ? .8 : -.8), 1.2, -1.6); if (i) o.position.x = .8; o.scale.setScalar(1.25 * Math.max(.01, back(cl((t - glv) / .35)))); });
-      halo.visible = t > ans + .4; halo.position.set(0, .9, -.25); halo.scale.set(1.5, 1, 1.2);
+      halo.visible = t > ans + .4 && t < s.gst; halo.position.set(0, .9, -.25); halo.scale.set(1.5, 1, 1.2);
       quip(t);
       if (t < s.gst) { s.P.v.root.visible = false; if (t > dark && t < s.u[3].s - .1) stand(s.P.v, 2.1, -1, -2.9, 1.7, -.3); }
     };
@@ -276,7 +276,7 @@ F.QQ14 = lesson({
     if (t > M.three && t < M.glv) k.tag('socks: 3', p(0, .4, -.1), 'g', { k: cl((t - M.three) / .25), z: 64 });
     if (past('6@fits') && !past(7)) { const c = p(0, 1.2, -1.6); k.cross(c[0], c[1], 110, 'w', on('6@fits', .3), 22); k.tag('2 lefts: no good', p(0, .4, -.1), 'w', { k: on('6@fits', .25), z: 56 }); }
     const n = M.out.filter(x => t > x + .3).length;
-    if (n > 0 && !past(11)) { const tot = t > M.ans + .4 ? 21 : n; k.tag(`${tot} out`, [540, 372], 'g', { z: 72 }); }
+    if (n > 0 && !past(11)) { const tot = t > M.ans + .4 ? 21 : n; k.tag(`${tot} out`, [540, 342], 'g', { z: 72 }); }
     if (past('8@black') && !past(11)) k.tag('10 black L', p(-1.5, .3, -.75), 'w', { k: on('8@black', .25), z: 46 });
     if (past('8@brown') && !past(11)) k.tag('10 brown L', p(1.5, .3, -.75), 'g', { k: on('8@brown', .25), z: 46 });
     if (past('8@pair') && !past(9)) k.tag('no pair yet', p(0, .6, .2), 'w', { k: on('8@pair', .25), z: 60 });
