@@ -33,7 +33,7 @@ F.QQ339 = lesson({
     s.add(...[[-5.8, '#ff6f91'], [5.8, '#8a5cd8']].map(([x, c]) => G(C(1.1, 1.1, 1.5, c, 0, -.3, 0, 10), C(0, 1.4, 1.1, WH, 0, 1.2, 0, 10), C(.03, .03, .7, K_, 0, 2.3, 0, 6), poly([[0, 0], [.55, .16], [0, .32]], .03, YL, 0, 2.7, 0)).at(x, 0, -3.2)));
     s.add(...N(6, i => S(.6 + (i % 3) * .2, WH, -9 + i * 3.6, 6.4 + (i % 2) * 1.1, -12, 1).sc(1.8, .7, .6)));
     // her heels
-    const l = s.P.l.root; [-1, 1].forEach(q => l.add(G(poly([[-.14, .1], [-.13, -.03], [0, -.07], [.17, -HEEL], [.37, -HEEL], [.37, -.18], [.19, -.04], [.09, .09]], .13, RD)).ry(-PI / 2).at(q * .12, 0, 0), C(.035, .018, HEEL - .02, RD, q * .12, -HEEL, -.11, 8)));
+    const l = s.P.l.root; [-1, 1].forEach(q => l.add(G(poly([[-.14, .11], [-.14, .02], [-.05, -.01], [.09, -.21], [.15, -HEEL], [.26, -HEEL], [.25, -.18], [.15, -.11], [.07, .08]], .1, RD)).ry(-PI / 2).at(q * .11, 0, 0), C(.04, .014, HEEL + .02, RD, q * .11, -HEEL, -.12, 8)));
     const pads = N(10, () => { const m = G(C(.3, .3, .05, YL, 0, 0, 0, 20)); s.add(m); return m; });
     const J = s.J = { sA: w(2, 'order', -.3), upA: w(3, '4', -.1), sB: w(3, 'Or', -.15), dnB: w(3, 'down', -.2), sW: s.u[3].s - .1, up: w(6, 'up', -.3), dn: w(6, 'down', -.3), p1: w(7, 'second', -.4), p2: w(7, 'shorter', -.4), end7: s.u[7].s - .1, nine: w(9, '9', -.3), ten: w(10, '10', -.1), four: w(10, '4', -.15), yes: w(11, 'yes', -.2) };
     const moves = [[J.sA, O0, OA], [J.sB, OA, OB], [J.sW, OB, W9]];
@@ -42,7 +42,7 @@ F.QQ339 = lesson({
       const j = W9.indexOf(r); for (const [t0, t1, pair] of [[J.p1, J.p2, [2, 3]], [J.p2, J.end7, [0, 1]]]) if (pair.includes(j) && t > t0 && t < t1 + .3) z += .55 * eio((t - t0) / .3) * (1 - eio((t - t1) / .3));
       if (chosen(t).includes(r)) y += .14 * abs(sin((t - J.upA) * 6)); return [x, y, z]; };
     s.chosen = chosen; s.top = (r, t) => { const [x, y, z] = at339(r, t); return [x, y + (r === 9 ? HEEL * SY(9) : 0) + 1.9 * SY(r), z]; };
-    const q = guest(s, 'l', { x: 540, y: 455, h: 145, from: 'right', near: .5, yaw: -.8 });
+    const q = guest(s, 'l', { x: 540, y: 440, h: 158, from: 'right', near: .5, yaw: -1.2 });
     intro(s, sign_('SIG', 'Ten in a line #339'), 0, 4.2, 2.2);
     orbit(s, [[{ t: 0 }, { at: [0, 4.2, 2.2], h: 5.84 }, 0], [{ t: .95 }, cam(0, 1.45, 160, 6), 1.7], ['4+-.45', cam(0, 1.5, 158, 6), 1], [{ t: s.u[5].s - .2 }, cam(0, 1.75, 160, 6), 1.1], [{ t: s.u[8].s - .2 }, cam(0, 3.0, 112, 5), 1.1]], .15);
     s.sfx.push(...moves.map(m => ({ n: 'swoop', t: m[0], g: .45 })), { n: 'pop', t: J.upA, g: .6 }, { n: 'pop', t: J.dnB, g: .6 }, { n: 'slideup', t: J.up, g: .4 }, { n: 'slidedown', t: J.dn, g: .4 }, { n: 'pop', t: J.p1, g: .5 }, { n: 'pop', t: J.p2, g: .5 }, ...N(9, i => ({ n: 'tick', t: J.nine + i * .14, g: .4 })), { n: 'wrong', t: J.ten + .5, g: .4 }, { n: 'ding', t: J.four, g: .6 });
