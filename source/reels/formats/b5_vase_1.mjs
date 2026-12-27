@@ -28,7 +28,7 @@ F.QQ60 = lesson({
     s.sfx.push(...N(10, i => ({ n: 'pop', t: J.sit + i * .05, g: .18 })), ...N(9, i => ({ n: 'coin', t: J.fly + i * .14 + .45, g: .25 })), { n: 'coin', t: J.last + .45, g: .5 }, { n: 'whoosh', t: w(3, 'spins'), g: .35 });
     const hold = G(R(.34, .27, .02, BK, 0, -.012, -.012, .01), texq(.31, .24, (g, W, H) => { g.fillStyle = CM; g.fillRect(0, 0, W, H); g.fillStyle = BK; g.font = `${H * .72}px Serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('4', W / 2, H * .54); }, 0, .123, .002, 0, { res: 700 })).at(0, .78, .46); s.P.g.root.add(hold); const her = guest(s, 'g', { x: 540, y: 570, h: 225 });
     const k0 = sign_(s, 'STANDARD CHARTERED', 'Wrong name cards #60', 3.4, 2.4, .09), cam = (el, h, y = 0) => ({ at: [0, y, 0], el, h });
-    orbit(s, [[{ t: 0 }, { at: [0, 3.4, 2.4], h: 6.04 }, 0], [{ t: .95 }, cam(50, 10.6), 1.8], [4, cam(52, 11), 1], ['6+-.8', cam(63, 10.9), 1.1]], .12);
+    orbit(s, [[{ t: 0 }, { at: [0, 3.4, 2.4], h: 6.04 }, 0], [{ t: .95 }, cam(50, 10.6), 1.8], [4, cam(52, 11), 1], ['6+-.8', cam(63, 12.9), 1.1]], .12);
     return t => { her(t); const v = turn(t); top.rotation.y = -v * TAU / 10; cards.forEach((c, j) => { const p = rp(j, 1.53, .05); c.position.set(...p); c.rotation.y = -ang(j); c.scale.setScalar(pop(t, J.card + j * .05)); }); seats.forEach((m, i) => { m.scale.setScalar(pop(t, J.sit + i * .05)); m.position.y = -.02 + (i % 2 ? 0 : .02) * sin(t * 2 + i); }); dial.forEach((d, i) => d.scale.setScalar(pop(t, J.dial + i * .06))); };
   },
   draw(k) {
@@ -71,7 +71,7 @@ F.QQ62 = lesson({
     s.sfx.push(...N(16, i => ({ n: 'pop', t: J.in + i * .04, g: .15 })), { n: 'thud', t: J.same, g: .5 }, { n: 'swoop', t: J.mid, g: .4 }, { n: 'swish', t: J.t1, g: .5 }, ...N(13, i => ({ n: 'tick', t: J.run + (J.end - J.run) * i / 13, g: .4 })));
     const towel = G(...[-1, 1].map(q => R(.11, .36, .05, BK, q * .17, .72, .2, .02)), T(.17, .045, BK, 0, 1.1, .03, 20).rx(PI / 2)); s.P.w.root.add(towel, S(.3, BK, 0, .66, .07, 2).sc(1, .9, .75), T(.27, .045, CM, 0, .56, .07, 26).rx(PI / 2)); const him = guest(s, 'w', { x: 540, y: 565, h: 220 });
     const k0 = sign_(s, 'FLOW TRADERS', 'Everybody fights everybody #62', 3.6, 2.6, .1), cam = (el, h) => ({ at: [0, .25, 0], el, h });
-    orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.6], h: 6.04 }, 0], [{ t: .95 }, cam(46, 10.6), 1.8], [4, cam(48, 10.8), 1], ['6+-.8', cam(52, 12.2), 1.1]], .12);
+    orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.6], h: 6.04 }, 0], [{ t: .95 }, cam(46, 10.6), 1.8], [4, cam(48, 10.8), 1], ['6+-.8', cam(52, 13), 1.1]], .12);
     return t => { him(t); const fight = Math.max(cl((t - J.same) / .2) * (1 - cl((t - w(4) + .2) / .3)), 0); men.forEach((m, i) => { const p = s.where(i, t); const b = fight * .06 * abs(sin(t * 9 + (i % 2) * 1.5)); m.position.set(p[0], b, p[2]); m.scale.setScalar(1.28 * pop(t, J.in + i * .04)); }); };
   },
   draw(k) {
@@ -164,7 +164,7 @@ F.QQ114 = lesson({
     s.sfx.push(...s.rt.map(t => ({ n: 'whoosh', t, g: .35 })), { n: 'bell', t: J.champ + .4, g: .4 }, ...N(4, n => ({ n: 'pop', t: J.four + n * .15, g: .4 })), { n: 'slide', t: J.mini, g: .5 }, ...s.m1.map(t => ({ n: 'click', t, g: .6 })));
     const wrap = G(R(.19, .13, .19, CM, .1, .3, .01, .03), B(.2, .02, .2, BK, .1, .365, .01)); s.P.r.root.add(wrap); s.wrap = wrap; const him = guest(s, 'r', { x: 540, y: 560, h: 200, up: 1.2, yaw: -.25, roll: -.08 });
     const k0 = sign_(s, 'WINTON', 'Second fastest #114', 7.1, 1.4, .13), cam = (y, h) => ({ at: [0, y, 0], el: 3, h });
-    orbit(s, [[{ t: 0 }, { at: [0, 7.1, 1.4], h: 6.04 }, 0], [{ t: .95 }, cam(2.1, 10), 1.8], ['6+-.8', cam(2.05, 9.8), 1.1]], .12);
+    orbit(s, [[{ t: 0 }, { at: [0, 7.1, 1.4], h: 6.04 }, 0], [{ t: .95 }, cam(2.1, 10), 1.8], ['6+-.8', cam(2.35, 11.4), 1.1]], .12);
     return t => { him(t); men.forEach(([a, b], i) => { const [x, y] = s.where(i, t), q = pop(t, J.in + i * .04), n = FOUR.indexOf(i), dim = i !== 0 && n < 0 && t > J.out + (i % 8) * .06, mv = eio((t - J.mini) / .5); const gone = dim || i === 0 ? eio((t - J.mini) / .4) : 0, sc = q * (1 - gone) * (n >= 0 ? lerp(1, 1.75, mv) : 1); for (const [o, on_] of [[a, !dim], [b, dim]]) { o.visible = on_ && sc > .01; o.position.set(x, y, n >= 0 || i === 0 ? .15 : 0); o.scale.setScalar(Math.max(.01, sc)); } }); };
   },
   // where it hurts
