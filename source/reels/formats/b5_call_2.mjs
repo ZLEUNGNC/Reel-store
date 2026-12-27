@@ -142,12 +142,12 @@ F.QQ153 = lesson({
         l.forEach((m, j) => { const q = cl((walked - m) / 1.6); if (q <= 0) return; const [px, py] = W(x, -76 + j * 57), cur = walking && j === b[i], gone = walking && j < b[i]; g.save(); g.globalAlpha *= q; if (cur) { g.fillStyle = COL[i]; g.beginPath(); g.roundRect(px - 32, py - 26, 64, 52, 14); g.fill(); } word(g, String(m), px, py + 2, 42, cur ? '#10182a' : gone ? '#56627e' : '#ffffff'); g.restore(); if (gone) { const c = i === 1 && j === 0 ? on('8@cross', .3) : i === 0 && j === 0 ? on('9@move', .3) : 1; if (c > 0) k.seg(px - 30, py + 16, px - 30 + 60 * c, py + 16 - 32 * c, 'r', 8); } }); });
       if (pick) { pick.forEach((m, i) => ringAt(i, m)); note(k, W, past('6@80') ? '80 mixes!' : 'every mix?', CX - 4, 214, past('6@80') ? 'r' : 'w', on('6@try', .3), past('6@80') ? 40 : 34); }
       if (past('7@first') && t < w(8)) [0, 1, 2].forEach(i => ringAt(i, LIST[i][0], cl((t - w(7, ['4', '0', '5'][i])) / .25)));
-      if (past('8@earliest') && t < w(8, 'next')) { ringAt(1, 0, on('8@earliest', .25), '#e0383e', 36); note(k, W, 'earliest', CX + 100, -250, 'r', on('8@earliest', .25), 38); }
+      if (past('8@earliest') && t < w(8, 'next')) { ringAt(1, 0, on('8@earliest', .25), '#e0383e', 36); note(k, W, 'earliest', CX - 150, -256, 'r', on('8@earliest', .25), 38); }
       if (past('9@4#2') && t < w(9, 'move')) ringAt(0, 4, on('9@earliest', .25), '#e0383e', 36);
-      if (walking && past('7@from') && !past('12@4')) { const v = [0, 1, 2].map(i => LIST[i][b[i]]), n = Math.max(...v) - Math.min(...v); if (e >= 1 || past('10')) note(k, W, `${n} min`, CX + 66, 4, n === 4 ? 'n' : 'g', 1, 50); }
+      if (walking && past('7@from') && !past('12@4')) { const v = [0, 1, 2].map(i => LIST[i][b[i]]), n = Math.max(...v) - Math.min(...v); if (e >= 1 || past('10')) note(k, W, `${n} min`, CX + 50, -20, n === 4 ? 'n' : 'g', 1, 50); }
       if (past('10@furthest') && t < w(11)) { const v = [0, 1, 2].map(i => LIST[i][b[i]]), i = v.indexOf(Math.min(...v)); ringAt(i, v[i], 1, '#e0383e', 36); }
       if (past('11@24')) [0, 1, 2].forEach(i => ringAt(i, [24, 20, 22][i], on('11@24', .3), '#0f7a42'));
-      if (past('12@4')) note(k, W, '4 min', CX + 66, 4, 'n', on('12@4', .3), 66);
+      if (past('12@4')) note(k, W, '4 min', CX + 50, -22, 'n', on('12@4', .3), 66);
     }
     slide(k, L, '#ffffff', '#0d3238');
   },
