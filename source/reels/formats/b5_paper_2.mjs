@@ -46,7 +46,7 @@ F.QQ268 = lesson({
     const EX = [['4', 1, 3], ['9', 4, 5], ['16', 6, 10], ['25', 12, 13]].map(([q, a, b]) => ({ t: w(3, q, -.1), a, b, str: `${a} + ${b} = ${q}` }));
     const tb = w(11, 'backwards', -.2);
     s.T = { EX, t8, t1, t9, t7, tEnd, said, tm, tb };
-    s.sfx.push(...N(15, i => ({ n: 'paper', t: w(2, '15', -.4) + i * .07, g: .12 })), ...EX.map(e => ({ n: 'ding', t: e.t, g: .25 })), { n: 'slide', t: tm, g: .5 }, ...said.map(t => ({ n: 'click', t, g: .35 })), { n: 'swoosh', t: tb, g: .4 });
+    s.sfx.push(...N(15, i => ({ n: 'paper', t: w(2, '15', -.4) + i * .07, g: .12 })), ...EX.map(e => ({ n: 'ding', t: e.t, g: .25 })), { n: 'slide', t: tm, g: .5 }, ...said.map(t => ({ n: 'click', t, g: .35 })), { n: 'swish', t: tb, g: .4 });
     const rest = { at: [0, 0, -.45], az: 0, el: 62, fov: 34, h: 18.2 }; orbit(s, [...keys([0, .2, -1], 62, rest, 15.6, 4, 6), [12 + '+-.7', { ...rest, at: [.3, 0, -3.5], h: 16.5 }, .9]], .1);
     const sg = signboard(s, 'CITADEL', 'Square neighbours #268', [0, .2, -1], 62);
     const come = guest(s, 'v', { x: 290, y: 640, h: 180, from: 'left', keep: true });
