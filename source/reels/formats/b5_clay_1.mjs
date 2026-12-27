@@ -51,7 +51,7 @@ F.QQ283 = lesson({
     // the neighbour, leaning on the fence
     const nb = person({ skin: '#eeb08a', top: '#3f6fb0', hair: '#d8d4da', style: 9, sd: 4 }); put(nb, cyl(.3, .36, .2, '#d9a54a', .01, 2), 0, 1.66, -.02); put(nb, cyl(.55, .55, .05, '#d9a54a', .01, 3), 0, 1.66, -.02); for (const q of [-1, 1]) put(nb, ball(.085, '#eceaf2', .05, 3), q * .09, 1.315, .31, 1.3, .55, .6).rotation.z = q * -.28;
     for (let i = -3; i <= 3; i++) put(nb, rb(.2, .55, .08, .05, i % 2 ? '#c99a62' : '#bd8c55', .01, 3 + i), i * .25, .55, .55); put(nb, rb(1.8, .14, .1, .05, '#a5703f', .008, 2), 0, .66, .62); nb.arm(-1, -.45, .9, .62); nb.arm(1, .45, .9, .62); s.add(nb);
-    const come = guest(s, null, { obj: nb, unit: .68, up: 1.42, x: 520, y: 600, h: 280, roll: .03, sfx: 'boing' });
+    const come = guest(s, null, { obj: nb, unit: .68, up: 1.42, x: 520, y: 600, h: 280, roll: .03, early: .15, sfx: 'boing' });
     const sg = signIn(s, 'KPMG', 'Three trays of seeds #283', 0, 3.7, .5, 2.3, '#3f8f3a');
     const T = s.T = { three: w(2, '3'), plant: w(2, 'plant'), one: w(2, 'time'), P: [w(3, '1'), w(3, '4'), w(3, '3')], G: [w(3, '2'), w(3, '3#2'), w(3, '1#2')], eight: w(6, '8'), order: w(6, 'order'), free: w(7, 'free'), next: w(7, 'next'), slow: w(8, 'slowest'), this_: w(8, 'this'), three3: w(8, '3'), two: w(9, '2'), last: w(9, 'last'), d8: w(10, '8'), more: w(10, '1'), nine: w(11, '9'), all: s.u[10].s };
     // where each bar begins (days), and which row each tray is in
@@ -143,7 +143,7 @@ F.QQ360 = lesson({
         if (t < s.u[6].s) { const [a, b] = turnAt(t, T.sides - .35 + i * .12), [c, d] = turnAt(t, T.both - .45); if (t > T.sides - .5 && t < T.both - .45) { showIn = a; sx = b; } else if (t >= T.both - .45) { showIn = !c; sx = d; } y += t < T.both ? .16 * jump(t, T.two + i * .15) : 0; }
         else if (i === 0 && t > flipAt) { const [a, b] = turnAt(t, flipAt); showIn = a; sx = b; }
         o.position.set(x, y, (on[i](t) ? 0 : .25)); o.scale.set(sc * sx, sc, sc); o.a.visible = !showIn; o.b.visible = showIn;
-        if (i === 0) { o.g[0].visible = t > G0 && !showIn; o.g[1].visible = t > G2; } else o.g[0].visible = t > G1 && !showIn; });
+        if (i === 0) { o.g[0].visible = t > G0 && !showIn; o.g[1].visible = t > G2; } else o.g[0].visible = t > G1 && !showIn && t < T.back + .3; });
       // the slice
       const see = t > T.both - .2; skinBar.visible = see; skinBar.position.set(.72, -.4, 0);
       const inK = [t < T.back ? q1(t, T.top) * (1 - q1(t, T.off)) : q1(t, T.back + .2), q1(t, T.both + .2)];
