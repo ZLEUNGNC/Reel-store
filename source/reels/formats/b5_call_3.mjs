@@ -46,11 +46,11 @@ F.QQ403 = lesson({
     const ph = N(6, i => phone(i)), wires = N(8, () => rod([0, 0, 0], [0, 1, 0], U(5), '#4fe08c!')), pkts = N(16, i => S(U(12), '#ffffff!', 0, 0, 0, 1)), ch = chat(); s.add(...ph, ...wires, ...pkts, ch);
     // every call: [when, who, who]. A phase starts with everybody knowing only their own
     const spread = (a, b, n) => N(n, i => a + (b - a) * (n > 1 ? i / (n - 1) : 0));
-    const inn = spread(w(6, 'ring') - .15, w(6, '5') + .15, 5), back = spread(w(6, '4') - .1, w(6, '9') - .35, 4);
+    const inn = spread(w(6, 'ring') - .15, w(6, '5') + .15, 5), ret = spread(w(6, '4') - .1, w(6, '9') - .35, 4);
     const P = s.P3 = [
       { t: 0, at: RING, calls: [[w(3, '2') + .1, 0, 1]] },
       { t: s.u[3].s - .15, at: RING, calls: [] },
-      { t: s.u[5].s - .2, at: HUB, hub: 1, calls: [...inn.map((t, i) => [t, i + 1, 0]), ...back.map((t, i) => [t, 0, i + 1])] },
+      { t: s.u[5].s - .2, at: HUB, hub: 1, calls: [...inn.map((t, i) => [t, i + 1, 0]), ...ret.map((t, i) => [t, 0, i + 1])] },
       { t: s.u[6].s - .15, at: MIDS, calls: [[w(7, 'other') + .1, 4, 0], [w(7, 'first') - .1, 5, 1], [w(8, 'B') - .2, 0, 1], [w(8, 'D') - .2, 2, 3], [w(8, 'C#2') - .15, 0, 2], [w(8, 'D#2') - .15, 1, 3], [w(9, 'ring') + .1, 0, 4], [w(9, 'back') - .1, 1, 5]] },
     ];
     s.phase = t => { let k = 0; P.forEach((p, i) => { if (t >= p.t) k = i; }); return k; };
@@ -133,7 +133,7 @@ F.QQ410 = lesson({
     const { s, t, on, past } = k, Z = geo(s, t), W = (x, y) => Z.W(x, y), ky = Z.ky, T_ = s.T4, w = (n, q, o = 0) => s.wt(n, q) + o; app(k, Z.L);
     if (t < joking(s) + .3) {
       if (t > w(2, 'vote') && t < s.u[5].s - .3) k.tag('vote: bins', W(0, 170 * ky), 'w', { k: cl((t - w(2, 'vote')) / .3), z: 44 });
-      if (past('3@power') && t < s.u[5].s - .3) BX4.forEach((x, i) => k.tag('power?', W(x, -70 * ky), 'p', { k: cl((t - w(3, 'power') - i * .1) / .3), z: 44 }));
+      if (past('3@power') && t < s.u[4].s - .2) BX4.forEach((x, i) => k.tag('power?', W(x, -70 * ky), 'p', { k: cl((t - w(3, 'power') - i * .1) / .3), z: 44 }));
       if (t >= w(5, '10') - .1 && t < s.u[5].s + 1) { const off = 1 - cl((t - w(6, 'about#2') + .1) / .25); if (t < w(5, '40') - .1) k.tag('10 votes', W(0, -70 * ky), 'w', { k: on('5@10', .3), z: 56 }); ['40', '30', '20', '10'].forEach((n, i) => { const at = w(5, i === 3 ? '10#2' : n); if (t < at - .05) return; k.tag(n + '%?', W(BX4[i], -70 * ky), 'w', { k: cl((t - at) / .25), z: 48, a: off }); if (t > w(6, 'votes') - .1) { const [x, y] = W(BX4[i], -70 * ky); k.cross(x, y, 34, 'r', cl((t - w(6, 'votes') + .1) / .3) * off, 11); } }); }
       const go = s.goes.find(g => t >= g.a && t < g.b);
       if (go) { const done = go.list.filter(([at]) => t >= at + .42), sum = done.reduce((a, [, i]) => a + V[i], 0), last = go.list[2]; if (sum) k.tag(`${sum}`, W(200, 262 * ky - sum * UNIT - 58), sum >= 6 ? 'n' : 'w', { z: 58 }); if (t > last[0] + .65) k.tag('tips it!', W(Math.min(282, Math.max(-282, BX4[last[1]])), -100 * ky), 'n', { k: cl((t - last[0] - .65) / .3), z: 48 }); }
