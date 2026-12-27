@@ -37,7 +37,7 @@ F.QQ472 = lesson({
     const reel = G(...[0, -.14].map(z => T(.27, .04, '#d9a35a', 0, 0, z, 22)), ...N(4, i => rod([.27 * cos(i * PI / 4), .27 * sin(i * PI / 4), .0], [-.27 * cos(i * PI / 4), -.27 * sin(i * PI / 4), 0], .022, '#d9a35a', 6)), C(.08, .08, .2, '#8a5a2c', 0, -.1, -.07, 14).rx(PI / 2).at(0, 0, -.17)); reel.position.set(0, .82, .5); s.P.e.root.add(reel);
     const sign = G(firm('TWO SIGMA', 'Endless ladder of wire #472'), ...[-1, 1].map(q => rod([q * 1.45, .87, 0], [q * 1.45, 8, 0], .025, LN, 6)));
     const X = s.X = { cut: w(6, 'cut'), slide: w(7, 'So') - .1, fit: w(7, 'same'), back: w(8, 'swap') - .45, box: w(8, 'resistor') - .1 };
-    s.sfx.push({ n: 'swoop', t: w(2, 'forever'), g: .3 }, { n: 'ding', t: w(3, '1'), g: .3 }, { n: 'beep', t: w(4, 'between'), g: .25 }, { n: 'wrong', t: X.cut, g: .3 }, { n: 'slide', t: X.slide, g: .45 }, { n: 'click', t: X.fit + .1, g: .5 }, { n: 'swoosh', t: X.back, g: .3 }, { n: 'click', t: X.box, g: .45 }, { n: 'beep', t: w(11, '2.73'), g: .3 });
+    s.sfx.push({ n: 'swoop', t: w(2, 'forever'), g: .3 }, { n: 'ding', t: w(3, '1'), g: .3 }, { n: 'beep', t: w(4, 'between'), g: .25 }, { n: 'wrong', t: X.cut, g: .3 }, { n: 'slide', t: X.slide, g: .45 }, { n: 'click', t: X.fit + .1, g: .5 }, { n: 'swish', t: X.back, g: .3 }, { n: 'click', t: X.box, g: .45 }, { n: 'beep', t: w(11, '2.73'), g: .3 });
     const main = { at: [1.45, 0, 0], az: 0, el: 0, h: 12.6, fov: 14 };
     orbit(s, [front(s, sign, [1.8, 0, 0], -36, 3.4, 6), [{ t: 1.05 }, { at: [3.4, 0, 0], az: -55, el: 17, h: 11, fov: 38 }, 1.4], ['2@forever+-.6', { at: [6.5, 0, 0], az: -72, el: 12, h: 10, fov: 44 }, 1.3], ['3+-.2', { at: [1.6, 0, 0], az: -14, el: 7, h: 12.4, fov: 24 }, 1.3], ['4+-.3', main, 1.1], ['12+-.7', { at: [1.5, .1, 0], az: -22, el: 8, h: 14.2, fov: 26 }, 1.1]], .2);
     const own = guest(s, 'e', { from: 'right', x: 790, y: 640, h: 235, roll: -.02 });
@@ -128,7 +128,7 @@ F.QQ495 = lesson({
     if (past('7@just') && !past('8@move')) k.tag('8 × 1 = 8', [4, 3.6 * U, 0], 'b', { k: on('7@8#2', .3), z: 66 });
     // ---- move the shorter one
     if (past('8@move') && !past(9 + '@Now')) { const hop = eio((t - X.t9) / .5), x = lerp(0, 1, hop), p = P([x, lerp(HS[0], HS[1], hop) * U, 0]), bob = 8 * sin(t * 7); k.arrow(p[0], p[1] - 190 + bob, p[0], p[1] - 92 + bob, 'g', 14, { k: on('8@move', .3), h: 36 }); k.tag('shorter', [p[0] + 70, p[1] - 215], 'r', { k: on('8@shorter', .3), a: 1 - cl((t - X.t9) / .3), z: 50 }); const a0 = P(top(0)), a1 = P(top(1)); k.arrow(a0[0] + 8, a0[1] - 100, a1[0] + 10, a1[1] + 70, 'g', 8, { k: on('8@one#2', .4), a: 1 - cl((t - X.t9 - .2) / .3), h: 26, dash: [16, 12] }); }
-    if (past('9@49') && !past(10)) k.tag('7 × 7 = 49', [4.7, 6.4 * U, .3], 'g', { k: on('9@49', .3), z: 70 });
+    if (past('9@49') && !past(10)) k.tag('7 × 7 = 49', [4.7, 6.75 * U, .3], 'g', { k: on('9@49', .3), z: 70 });
     // ---- the rest of the way in, the best one kept
     if (past(10) && t < X.t10b) { if (q) k.tag(`${q.b - q.a} × ${q.h} = ${(q.b - q.a) * q.h}`, [5.6, 6.7 * U, .3], 'w', { z: 60 }); }
     if (past('7@8#2')) { const best = past('9@49') ? '49' : '8'; k.tag('best: ' + best, [3.5, 8.45 * U, 0], 'n', { k: on('7@8#2+.3', .3), z: 58, a: 1 - cl((t - at(12) + .4) / .3) }); }

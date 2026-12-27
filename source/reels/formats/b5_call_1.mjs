@@ -71,15 +71,15 @@ F.QQ66 = lesson({
     // the order they finish in
     if (past('8@order')) JOB.forEach(([a, b], i) => { const [x, y] = W(tx(a) - 4, row(i) - 34); k.disc(String(i + 1), x + 8, y, 21, 'w', { k: cl((t - w(8, 'order') - i * .14) / .25) }); });
     if (t > w(8, 'skip') - .1 && t < w(9)) { bar(3, 'w', 1, 7); k.tag('skip it', W(-190, row(3) - 16), 'r', { k: on('8@skip', .25), z: 46 }); k.tag('or take it', W(-190, row(3) + 46), 'n', { k: on('8@take', .25), z: 46 }); const q = on('8@before', .5); if (q > 0) { const [x, y] = W(tx(12), row(0) - 40), [, y1] = W(0, row(3) - 30); k.seg(x, y, x, lerp(y, y1, q), 'g', 7, { dash: [16, 12] }); k.tag('+ best before it starts', W(-70, row(1) + 50), 'g', { k: on('8@best', .3), z: 42 }); k.arrow(x - 8, y1 - 16, x - 230, y1 - 16, 'g', 8, { k: q }); } }
-    // best so far, above each bar, and it stays
-    [['9@15', 0], ['9@30', 1], ['10@help', 2], ['11@47', 3], ['11@beat', 4]].forEach(([q, i]) => { if (!past(q)) return; const [a, b] = JOB[i]; k.tag(`best £${BEST[i]}`, W(Math.min(285, tx(b) - 44), row(i) - 49), i < 3 ? 'g' : 'n', { k: on(q, .3), z: 38 }); });
     if (t > w(9) && t < w(9, 'second')) bar(0, 'g', cl((t - w(9)) / .2));
     if (t > w(9, 'second') && t < w(10)) { bar(1, 'g', 1); clash(0, 1, span(t, w(9, 'clashes'), w(9, 'But'))); k.tag('£30 > £15', W(215, row(1) + 4), 'g', { k: on('9@beats', .3), z: 46 }); }
-    if (t > w(10) && t < w(11)) { bar(2, 'b', 1); clash(1, 2, on('10@clashes', .25)); k.tag('£10 + £15 = £25', W(185, row(2) - 4), 'w', { k: on('10@30', .3), z: 42 }); }
+    if (t > w(10) && t < w(11)) { bar(2, 'b', 1); clash(1, 2, on('10@clashes', .25)); k.tag('£10 + £15 = £25', W(225, row(2) - 4), 'w', { k: on('10@30', .3), z: 42 }); }
     // join the £30 to the £17
     if (past('11@starts') && t < w(12)) { bar(1, 'n', on('11@starts', .2)); bar(3, 'n', on('11@starts', .2)); const [x0, y0] = W(tx(9) + 8, row(1) + 4), [x1, y1] = W(tx(12) - 8, row(3) - 8); k.arrow(x0, y0, x1, y1, 'n', 9, { k: on('11@starts', .4) }); if (!past('11@last')) k.tag('30 + 17 = 47', W(175, row(2) + 8), 'n', { k: on('11@plus', .3), z: 48 }); }
     if (past('11@last') && t < w(12)) { bar(4, 'r', 1); k.tag('30 + 11 = 41', W(150, row(4) + 52), 'r', { k: on('11@last', .3), z: 42 }); }
     if (past('12')) { bar(1, 'n', on('12@£47', .3), 11); bar(3, 'n', on('12@£47', .3), 11); k.tag('£30 + £17 = £47', W(-170, row(3) + 4), 'n', { k: on('12@£47', .3), z: 48 }); }
+    // best so far, above each bar, and it stays
+    [['9@15', 0], ['9@30', 1], ['10@help', 2], ['11@47', 3], ['11@beat', 4]].forEach(([q, i]) => { if (!past(q)) return; const [a, b] = JOB[i]; k.tag(`best £${BEST[i]}`, W(Math.min(285, tx(b) - 44), row(i) - 49), i < 3 ? 'g' : 'n', { k: on(q, .3), z: 38 }); });
     slide(k, L, '#ffffff', '#4a2f1d');
   },
 });
@@ -118,7 +118,7 @@ F.QQ118 = lesson({
       if (queued) { const [x, yy] = W(Math.min(292, BX0 + (a + h) * HW + 48), y); k.tag(`£${C_[q].pay}`, [x, yy], 'g', { z: 42, k: cl((t - b[0] - .25) / .25) }); } });
     const ring = (q, c, a, wd = 9) => { if (a <= 0) return; const i = CK.indexOf(q), { y, at: q0 } = st[i], [x0, y0] = W(BX0 - 6, y - th(q) / 2 - 7), [x1, y1] = W(BX0 + (q0 + JB[q][0]) * HW + 4, y + th(q) / 2 + 7); box2(k, x0, y0, x1, y1, c, wd, a); };
     // the total
-    if (queued && t > b[0] + .2) { const tot = Object.values(C_).reduce((a, q) => a + q.pay, 0); k.tag(`total £${tot}`, W(175, -284 * G_.ky), b[1] === 'DCAB' ? 'n' : b[1] === 'CADB' ? 'w' : 'r', { z: 54, k: cl((t - b[0] - .2) / .25) }); }
+    if (queued && t > b[0] + .2 && !(t > w(8) - .1 && b[1] === 'CADB')) { const tot = Object.values(C_).reduce((a, q) => a + q.pay, 0); k.tag(`total £${tot}`, W(175, -284 * G_.ky), b[1] === 'DCAB' ? 'n' : b[1] === 'CADB' ? 'w' : 'r', { z: 54, k: cl((t - b[0] - .2) / .25) }); }
     if (t > w(5, 'quickest') + .4 && t < w(6)) k.tag('quickest first', W(-170, -284 * G_.ky), 'w', { z: 44, k: cl((t - w(5, 'quickest') - .4) / .25) });
     if (t > w(6) && t < w(7)) { ring('C', 'r', .55 + .45 * sin((t - w(6)) * 9), 11); k.tag('C waits 13 h x £5', W(-140, -284 * G_.ky), 'r', { z: 42, k: on('6@£5', .3) }); }
     if (t > w(7, 'most') && t < w(8)) { ring('C', 'g', 1); k.tag('dearest first?', W(-175, -284 * G_.ky), 'w', { z: 44, k: on('7@most', .3) }); }
@@ -177,11 +177,11 @@ F.QQ134 = lesson({
     if (t > w(6, 'happy') && t < w(12)) { line(100, 'b', on('6@happy', .3), mx - 58, mx + 58, 8, [14, 9]); k.tag('happy at £100', W(Math.min(240, Math.max(-240, mx)), base - 30), 'b', { z: 38, k: on('6@£100', .3), a: t > w(7) && t < w(8) ? 0 : 1 }); }
     if (t > w(6, '200') && t < w(7)) k.tag('ask £200 instead', W(130, Y(200) - 76), 'r', { z: 44, k: on('6@200', .3) });
     // the price all five get
-    if (past('7@sixth')) { const a = on('7@sixth', .4); line(S_.price, 'g', a, -362, colX(5) + 30, 9); k.tag(`all 5 get £${Math.round(S_.price)}`, W(-185, Y(S_.price) - (S_.price > 100 ? 66 : 70)), 'g', { z: 46, k: a }); if (t < w(8) || past('12')) k.tag(past('12') ? 'lowest not picked' : '6th lowest', W(colX(5) + 66, Y(S_.price) - 76), 'g', { z: 40, k: past('12') ? on('12@lowest', .3) : a }); }
+    if (past('7@sixth')) { const a = on('7@sixth', .4); line(S_.price, 'g', a, -362, colX(5) + 30, 9); k.tag(`all 5 get £${Math.round(S_.price)}`, W(S_.price > 100 ? -185 : -215, Y(S_.price) - (S_.price > 100 ? 66 : 120)), 'g', { z: 46, k: a }); if (t < w(8) || past('12')) k.tag(past('12') ? 'lowest not picked' : '6th lowest', W(colX(5) + 66, Y(S_.price) - 76), 'g', { z: 40, k: past('12') ? on('12@lowest', .3) : a }); }
     if (t > w(8, 'decides') - .4 && t < w(9)) k.tag(me < 4.5 ? 'you: picked' : 'you: not picked', W(120, Y(300) - 50), me < 4.5 ? 'n' : 'r', { z: 46, k: on('8@picked', .3) });
     const gap = (v0, v1, str, a, side) => { if (a <= 0) return; const [x0, y0] = W(mx - 31, Y(v1)), [x1, y1] = W(mx + 31, Y(v0)); box2(k, x0, y0, x1, y1, 'r', 6, a, 'rgba(255,70,80,.45)'); k.tag(str, W(Math.min(245, Math.max(-245, mx + side)), Y(v1) - 92), 'r', { z: 44, k: a }); };
     if (t > w(9, 'miss') && t < w(10)) gap(100, 150, 'missed out!', on('9@miss', .3), 0);
-    if (t > w(10, 'stuck') && t < w(11)) gap(80, 100, 'stuck with £80', on('10@stuck', .3), 140);
+    if (t > w(10, 'stuck') && t < w(11)) gap(80, 100, 'stuck with £80', on('10@stuck', .3), 200);
     if (t > w(11, 'truth') - .1 && t < w(12)) { k.tick(...W(mx, Y(100) - 90), 34, 'n', on('11@truth', .35)); }
     slide(k, L, '#ffffff', '#1d4f8f');
   },
@@ -225,10 +225,10 @@ F.QQ136 = lesson({
       if (t < w(6)) { const a = 1 - cl((t - w(6) + .4) / .2); if (past('2@broken')) k.tag('broken', W(0, -40 * ky), 'r', { z: 48, k: on('2@broken', .3), a }); if (past('2@rent')) k.tag('rent: £10 a day', W(-185, 258 * ky), 'b', { z: 46, k: on('2@£10', .3), a }); if (past('2@buy')) k.tag('buy: £100', W(185, 258 * ky), 'g', { z: 46, k: on('2@£100', .3), a }); }
       // days, and the one it gets fixed on
       if (past('3@nobody')) { for (let i = 0; i < 10; i++) { const [x, y] = W(-324 + i * 72, dy); g.save(); g.globalAlpha *= cl((t - w(3, 'nobody') - i * .07 - .1) / .2); word(g, String(i + 1), x, y + 2, 36, '#16223c'); g.restore(); } if (t < w(6)) { const d = [6, 2, 8, 4, 9, 1, 7][Math.floor(Math.max(0, t - w(3, 'how')) * 3) % 7]; const [x, y] = W(-324 + d * 72, dy); box2(k, x - 36, y - 36, x + 36, y + 36, 'g', 8, on('3@how', .2)); k.tag('fixed on day ?', W(0, dy + 76), 'g', { z: 44, k: on('3@long', .3) }); } }
-      const fix = (d, str, q) => { const [x, y] = W(-324 + (d - 1) * 72, dy); box2(k, x - 36, y - 36, x + 36, y + 36, 'n', 9, q); k.tag(str, [Math.max(L.cx - 250, Math.min(L.cx + 150, x)), y + 70], 'n', { z: 40, k: q }); };
+      const fix = (d, str, q) => { const [x, y] = W(-324 + (d - 1) * 72, dy); box2(k, x - 36, y - 36, x + 36, y + 36, 'n', 9, q); k.tag(str, [Math.max(L.cx - 250, Math.min(L.cx + (d > 9 ? 215 : 150), x)), y + 70], 'n', { z: 40, k: q }); };
       if (t > w(6, 'fixed') && t < w(7)) fix(2, 'fixed tomorrow', on('6@fixed', .3));
       if (t > w(9, 'fixed') - .3 && t < w(10)) fix(5, 'fixed: day 5', on('9@fixed', .3));
-      if (t > w(10, 'fixed') + .4 && t < w(13)) fix(10, 'fixed just after you buy', cl((t - w(10, 'fixed') - .4) / .3));
+      if (t > w(10, 'fixed') + .4 && t < w(13)) fix(10, 'fixed right after', cl((t - w(10, 'fixed') - .4) / .3));
       if (t > w(8, 'day') - .1 && t < w(9) || past('13')) { const [x, y] = W(-324 + 9 * 72, dy); const q = past('13') ? on('13@buy', .3) : on('8@day', .3); box2(k, x - 36, y - 36, x + 36, y + 36, 'g', 9, q); k.tag('buy on day 10', W(195, dy + 70), 'g', { z: 42, k: q }); }
       // the two piles
       const you = Math.round(P_.r) * 10 + (P_.b > .5 ? 100 : 0), best = Math.round(P_.k) * 10;
