@@ -75,7 +75,7 @@ F.QQ268 = lesson({
     const lone = (n, at, to) => { if (t < at || t >= to) return; const p = P(where(n)); k.tag('only 1 line', [p[0], p[1]], 'r', { k: cl((t - at) / .25), z: 42, dy: -64, dx: n === 9 ? -20 : 0 }); };
     lone(8, T.t8, T.tEnd); lone(9, T.t9, T.tEnd);
     if (t >= T.tEnd && t < T.said[0]) [8, 9].forEach(n => { const p = P(where(n)); k.tag('END', [p[0], p[1]], 'r', { k: cl((t - T.tEnd) / .25), z: 46, dy: -66 }); });
-    if (t >= T.tb && t < s.u[11].s) { const a = P(where(9)), b = P(where(8)); k.tag('or backwards', [540, 334], 'b', { k: cl((t - T.tb) / .3), z: 52 }); }
+    if (t >= T.tb && t < s.gst - .1) { const a = P(where(9)), b = P(where(8)); k.tag('or backwards', [540, 334], 'b', { k: cl((t - T.tb) / .3), z: 52 }); }
   },
 });
 
@@ -213,7 +213,7 @@ F.QQ357 = lesson({
       alt.forEach((m, i) => { m.visible = st === 3 && vary === i + 1; m.position.set(...at); });
       shadow.visible = !flat && at[1] > .1; shadow.position.set(at[0], 0, at[2]); shadow.scale.setScalar(Math.max(.01, 1.5 - at[1] * .4));
       copy.forEach((o, i) => { const q = cl((t - tc[i]) / .35); o.visible = q > 0 && t < tS2; const n = i + 2, c = nest(n); o.scale.set(M ** n * Math.max(.01, back(q)), 1, M ** n * Math.max(.01, back(q))); o.position.set(c.c[0], .04 + i * .03, c.c[1]); });
-      const pq = t >= tPin ? back(cl((t - tPin) / .4)) : 0; pin.visible = pq > 0; pin.position.set(STAY[0], (1 - cl((t - tPin) / .3)) * 2, STAY[1]); pin.scale.setScalar(Math.max(.01, t < tS2 ? lerp(1, .55, eio((t - tPin + .6) / .8)) : 1));
+      const pq = t >= tPin ? back(cl((t - tPin) / .4)) : 0; pin.visible = pq > 0; pin.position.set(STAY[0], (1 - cl((t - tPin) / .3)) * 2, STAY[1]); pin.scale.setScalar(lerp(1, .34, eio((t - tPin + .6) / .8) * (1 - eio((t - s.u[7].s + .3) / 1.1))));
       ring.visible = t >= w(9, 'point', -.2) && t < s.u[10].s; ring.position.set(STAY[0], 2.45, STAY[1]); ring.scale.setScalar(1.3 + .25 * sin(t * 6));
       come(t); if (t < s.gst) { man.visible = t > 1.5; man.quaternion.identity(); man.rotation.set(-.6, .2, 0); man.scale.setScalar(.8); man.position.set(-2.35, 0, 1.85); } };
   },
@@ -222,7 +222,7 @@ F.QQ357 = lesson({
     const box = (n, c, q, y = .2, wd = 10, dash) => { if (q <= 0) return; const b = nest(n), m = 0; const C_ = [[-1, -1], [1, -1], [1, 1], [-1, 1], [-1, -1]].map(([a, d]) => [b.c[0] + a * b.hx, y, b.c[1] + d * b.hz]); k.path(C_, c, wd, { k: q, dash }); };
     const q3 = s.wt(3, 'point') - .1;
     if (t > q3 && t < s.u[3].s) { const p = P([MC[0] + .1, 2.1, MC[1]]), g = P([MC[0] + .1, -.1, MC[1]]); k.seg(p[0], p[1], g[0], lerp(p[1], g[1], cl((t - q3) / .5)), 'r', 9, { dash: [18, 16] }); k.disc('?', p[0], p[1], 56, 'r', { k: cl((t - q3) / .3), tc: '#ffffff' }); }
-    if (t > s.wt(5, 'whole') - .1 && t < s.u[5].s) k.tag('shows the whole park', P([0, .3, 2.9]), 'w', { k: cl((t - s.wt(5, 'whole') + .1) / .3), z: 52 });
+    if (t > s.wt(5, 'whole') - .1 && t < s.wt(5, 'exact') - .1) k.tag('shows the whole park', P([0, .3, 1.9]), 'w', { k: cl((t - s.wt(5, 'whole') + .1) / .3), z: 52 });
     const a = s.wt(5, 'exact') - .1; if (t > a && t < s.u[6].s) { box(1, 'r', cl((t - a) / .5), .15, 12, [26, 18]); if (t < s.u[5].s) k.tag('the ground under it', P([MC[0], .3, MC[1] + 2.35]), 'r', { k: cl((t - a - .2) / .3), z: 50 }); }
     if (t > T.tBox && t < T.tc[0] + .3) { box(2, 'g', cl((t - T.tBox) / .5), .2, 14); k.tag('that bit, on the map', P([nest(2).c[0], .3, nest(2).c[1] + 1.45]), 'g', { k: cl((t - T.tBox) / .3), z: 46 }); }
     if (t >= s.wt(7, 'exactly') - .1 && t < s.u[7].s) { const p = P([STAY[0], 0, STAY[1]]); k.tag('says here = is here', [p[0] - 60, p[1] + 110], 'g', { k: cl((t - s.wt(7, 'exactly') + .1) / .3), z: 54 }); }
