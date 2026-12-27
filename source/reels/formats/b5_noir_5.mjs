@@ -147,11 +147,11 @@ F.QQ383 = lesson({
     if (t > M.first && t < M.same) {
       const tried = t > M.flipA + .4;
       [[2, 370, '1st cut', M.first, M.right], [1, 710, '2nd cut', M.second, M.wrong2]].forEach(([b, x, name, t0, tj], j) => {
-        if (t < t0) return; icon(b, x, 335, 56, M.hi === b && t < M.notIn); k.tag(name, [x, 245], 'w', { z: 44 });
-        if (j === 1 && !tried) k.cross(x, 450, 34, 'w', cl((t - tj) / .3), 15); else k.tick(x, 450, 36, 'g', cl((t - (j ? M.flipA + .4 : tj)) / .3), 15);
+        if (t < t0) return; icon(b, x, 405, 52, M.hi === b && t < M.notIn); k.tag(name, [x, 318], 'w', { z: 44 });
+        if (j === 1 && !tried) k.cross(x, 505, 34, 'w', cl((t - tj) / .3), 15); else k.tick(x, 505, 36, 'g', cl((t - (j ? M.flipA + .4 : tj)) / .3), 15);
       });
       if (t > M.notIn && t < M.flipA + .5) k.tag(t > M.isIn ? 'flip a coin here' : 'not in the 1st half', P([CX(t > M.isIn ? 18 : 1) + .3, .5, CZ(34)]), 'g', { z: 52 });
-      if (t > M.only) k.tag('only the 2nd count changes', [540, 540], 'g', { k: on('10@Only', .25), z: 46 });
+      if (t > M.only) k.tag('only the 2nd count changes', [540, 590], 'g', { k: on('10@Only', .25), z: 46 });
     }
     // all six, one square
     if (t > M.same && t < M.cnt6) {
