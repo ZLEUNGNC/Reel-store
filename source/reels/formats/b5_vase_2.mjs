@@ -74,7 +74,7 @@ F.QQ211 = lesson({
 // ------------------------------------------------------------------ 298 · black-figure fighters in a line. Front is on the left. An arrow means "beat"
 const warrior = (c, d) => { const o = G(poly([[-.2, 0], [-.04, 0], [.02, .42], [-.1, .44]], .08, c, -.02, 0, .03), poly([[.1, 0], [.26, 0], [.1, .44], [-.02, .42]], .08, c, .02, 0, -.03), poly([[-.2, .38], [.18, .38], [.11, .86], [-.11, .86]], .14, c), B(.34, .035, .02, d, 0, .44, .075), B(.27, .035, .02, d, 0, .62, .075), S(.13, c, -.02, 1.0, .02, 2), poly([[-.13, 1.0], [-.22, .94], [-.11, .92]], .06, c, 0, 0, .03), B(.03, .03, .02, d, -.08, 1.01, .145), poly([[-.19, 1.06], [-.1, 1.24], [.08, 1.28], [.23, 1.15], [.26, .86], [.18, .86], [.14, 1.07], [.02, 1.15], [-.12, 1.11]], .07, c, 0, 0, -.02), ...[0, 1, 2, 3].map(i => B(.018, .07, .02, d, -.06 + i * .065, 1.16 - abs(i - 1) * .012, .02)), rod([-.3, .12, -.06], [-.3, 1.42, -.06], .018, c), poly([[-.34, 1.4], [-.3, 1.56], [-.26, 1.4]], .03, c, 0, 0, -.06), C(.21, .21, .05, c, 0, 0, 0, 30).rx(PI / 2).at(.04, .66, .1), T(.17, .018, d, .04, .66, .16, 30)); return o; };
 const G16 = i => { const row = Math.floor(i / 4), col = row % 2 ? 3 - i % 4 : i % 4; return [(col - 1.5) * 1.2, 1.55 - row * 1.03]; };
-const TRI = [[0, 1.0], [1.5, -1.05], [-1.5, -1.05]], THREE_ = [5, 6, 9], LN = 5, LY = .75, NY = -1.2;
+const TRI = [[0, 1.0], [1.5, -1.05], [-1.5, -1.05]], THREE_ = [5, 6, 9], LN = 5, LY = .75, NY = -1.0;
 F.QQ298 = lesson({
   skin, n: 13, ask: 4, feats: ['Quant puzzles', 'Logic games', 'Sequences'], mood: 'day', look: LOOK, post: vase(clay), music: 'march*.45', cy: [800, 895, 625], y0: 990, rowH: 62,
   facts: [['2@16', 'fighters', '16', 'r'], ['2@once', '', 'all fought once', 's'], ['2@draws', '', 'no draws', 'r']],
@@ -99,7 +99,7 @@ F.QQ298 = lesson({
     // the one who lost, up close: a black eye and a bandage
     const hd = s.P.f.head; hd.add(T(.075, .032, BK, -.105, -.035, .235, 24), B(.53, .085, .5, CM, 0, .1, 0).rz(-.12), B(.14, .05, .02, CM, .14, -.13, .235).rz(.6), B(.14, .05, .02, CM, .14, -.13, .237).rz(-.6)); const him = guest(s, 'f', { x: 540, y: 560, h: 240 });
     const k0 = sign_(s, 'MAN GROUP', 'Beat the one behind you #298', 4.7, 1.4, .085), cam = (y, h) => ({ at: [0, y, 0], el: 2, h });
-    orbit(s, [[{ t: 0 }, { at: [0, 4.7, 1.4], h: 6.04 }, 0], [{ t: .95 }, cam(.6, 9.6), 1.75], ['6+-.6', cam(.4, 9.6), 1]], .1);
+    orbit(s, [[{ t: 0 }, { at: [0, 4.7, 1.4], h: 6.04 }, 0], [{ t: .95 }, cam(.75, 9.6), 1.75], ['6+-.6', cam(.75, 9.6), 1]], .1);
     return t => { him(t); ledges.visible = t < J.tri + .15; base.visible = t > J.row + .1 && t < s.gst; men.forEach((m, i) => { const [x, y, sc] = s.man(i, t); const n = i >> 1, f = t > J.fight && t < s.wt(3) ? abs(sin((t - J.fight) * 5 + (n % 3))) : 0; m.position.set(x + (i % 2 ? -1 : 1) * .2 * f, y, 0); m.scale.setScalar(Math.max(.01, sc)); m.scale.x *= (i % 2 && t < J.row ? -1 : 1) * (t > J.line - .3 ? (i % 2 ? -1 : 1) : 1); const lose = i % 2 === ((n * 3) % 5 > 1 ? 1 : 0) && t > J.draws && t < s.wt(3); m.rotation.z = lose ? (i % 2 ? -1 : 1) * .5 * eio((t - J.draws) / .3) : 0; m.visible = sc > .02 && t < s.gst; });
       const p = s.nu(t), q = s.nu2(t); nu.position.set(p[0], p[1], .15); nu.scale.setScalar(Math.max(.01, s.scl(t) * pop(t, J.next))); nu.visible = t > J.next && t < s.gst; nu2.position.set(q[0], q[1], .25); nu2.scale.setScalar(Math.max(.01, s.scl(t) * pop(t, J.nv + .3))); nu2.visible = t > J.nv + .3 && t < s.gst; };
   },
@@ -107,23 +107,23 @@ F.QQ298 = lesson({
     const { g, t, s, on, past, P, at } = k, J = s.J; const chest = (x, y, sc) => P([x, y + .66 * sc, .3]); const M = i => { const [x, y, sc] = s.man(i, t); return chest(x, y, sc); };
     if (t > J.fight && t < s.wt(3)) { for (let n = 0; n < 8; n++) { const a = M(2 * n), b = M(2 * n + 1), x = (a[0] + b[0]) / 2, y = a[1] - 50, f = abs(sin((t - J.fight) * 5 + (n % 3))); if (f > .8) for (let j = 0; j < 8; j++) { const q = j * TAU / 8; k.seg(x + 14 * cos(q), y + 14 * sin(q), x + 34 * cos(q), y + 34 * sin(q), 'r', 7, { casing: CR }); } if (t > J.draws) { const w = (n * 3) % 5 > 1 ? a : b; k.tick(w[0], w[1] - 92, 24, '#9c1c08', cl((t - J.draws - n * .04) / .2), 11); } } }
     // one long line, snaking: each beat the next
-    if (t > J.line && t < J.tri) { for (let i = 0; i < 15; i++) { const a = M(i), b = M(i + 1); const turn = abs(a[0] - b[0]) < 20; link(k, a, b, cl((t - J.line - i * .07) / .2), 'r', 9, turn ? .26 : .28, 1); } const a = M(0); k.tag('front', [a[0], a[1] - 135], 'r', { k: on('3@line', .3), z: 46 }); if (past('3@behind')) { const b = M(1); k.tag('beat', [(a[0] + b[0]) / 2, a[1] - 62], 'w', { k: on('3@behind', .3), z: 42 }); } }
+    if (t > J.line && t < J.tri) { for (let i = 0; i < 15; i++) { const a = M(i), b = M(i + 1); const turn = abs(a[0] - b[0]) < 20; link(k, a, b, cl((t - J.line - i * .07) / .2), 'r', 9, turn ? .26 : .28, 1); } const a = M(0); k.tag('front', [a[0], a[1] - 108], 'r', { k: on('3@line', .3), z: 46 }); if (past('3@behind')) { const b = M(1); k.tag('beat', [(a[0] + b[0]) / 2, a[1] - 62], 'w', { k: on('3@behind', .3), z: 42 }); } }
     // red beats blue beats green beats red
     if (t > J.r && t < J.row) { const al = 1 - cl((t - J.row + .3) / .3), Q_ = THREE_.map(M), col = ['#c0261a', '#1f56c4', '#23803a']; Q_.forEach((q, n) => { const t0 = [J.r, J.rb + .2, J.bg + .2][n]; k.disc(' ', q[0] + q[3] * .03, q[1], q[3] * .19, col[n], { k: cl((t - t0) / .25), a: al }); });
       [[0, 1, J.rb], [1, 2, J.bg], [2, 0, J.gr]].forEach(([a, b, t0]) => link(k, Q_[a], Q_[b], cl((t - t0) / .35), 'r', 14, .24, al)); if (t > J.gr + .4) k.tag('a circle!', [540, (Q_[0][1] + 2 * Q_[1][1]) / 3], 'r', { k: cl((t - J.gr - .4) / .3), z: 52, a: al }); }
     if (t < J.row + .5) return;
     // the line: who beat whom
     const L = N(LN, M), N1 = (() => { const p = s.nu(t); return chest(p[0], p[1], s.scl(t)); })(), N2 = (() => { const p = s.nu2(t); return chest(p[0], p[1], s.scl(t)); })(), up = P([0, LY + 1.5, 0])[1];
-    const qw = cl((t - J.works) / .3); for (let i = 0; i < LN - 1; i++) { const inGap = i === 1 ? 1 - cl((t - J.sq) / .2) : 1; link(k, [L[i][0], up + 25], [L[i + 1][0], up + 25], cl((t - J.works - i * .1) / .25), 'r', 9, .1, inGap); }
-    k.tag('front', [L[0][0], up - 45], 'w', { k: qw, z: 42 }); if (qw > 0 && !past(8)) k.tag('each beat the next', [(L[1][0] + L[3][0]) / 2, up - 45], 'r', { k: qw, z: 44 });
-    if (past('7@next') && !past('8@squeeze')) k.tag('new', [N1[0], N1[1] + 125], 'r', { k: on('7@next', .3), z: 46 });
+    const qw = cl((t - J.works) / .3); for (let i = 0; i < LN - 1; i++) { const inGap = i === 1 ? 1 - cl((t - J.sq) / .2) : 1; link(k, [L[i][0], up + 42], [L[i + 1][0], up + 42], cl((t - J.works - i * .1) / .25), 'r', 9, .1, inGap); }
+    k.tag('front', [L[0][0], up - 8], 'w', { k: qw, z: 42 }); if (qw > 0 && !past(8)) k.tag('each beat the next', [(L[1][0] + L[3][0]) / 2, up - 8], 'r', { k: qw, z: 44 });
+    if (past('7@next') && !past('8@squeeze')) k.tag('new', [N1[0], N1[1] + 105], 'r', { k: on('7@next', .3), z: 46 });
     const st = s.step(t);
     [0, 1].forEach(i => { if (t < st[i] + .15 || t > J.sq) return; link(k, L[i], N1.length && [L[i][0], N1[1] - 40], cl((t - st[i] - .15) / .3), 'w', 9, .24, 1 - cl((t - J.sq + .2) / .2)); if (t > st[i] + .4) k.cross(L[i][0] + 55, (L[i][1] + N1[1]) / 2, 22, '#9c1c08', cl((t - st[i] - .4) / .2), 10); });
     if (t > J.beat + .3 && t < J.sq) { link(k, N1, L[2], cl((t - J.beat - .3) / .3), 'r', 14, .25); k.tag('beats!', [N1[0] + 135, (N1[1] + L[2][1]) / 2], 'r', { k: cl((t - J.beat - .4) / .3), z: 46 }); }
-    if (t > J.sq + .5) { const a = [N1[0], up + 25], b = [L[2][0], up + 25], f = [L[1][0], up + 25]; const q1 = cl((t - Math.max(J.b1, J.sq + .5)) / .25), q2 = cl((t - J.fr) / .25); link(k, a, b, q1 || cl((t - J.sq - .5) / .25), 'r', past('9@beat') && !past('9@front') ? 16 : 9, .1); link(k, f, a, q2 || cl((t - J.sq - .5) / .25), 'r', past('9@front') && !past(10) ? 16 : 9, .1); if (past('9@front') && !past(10)) k.tag('they beat you', [f[0] - 20, up - 45], 'r', { k: on('9@front', .3), z: 40 }); if (past('9@beat') && !past(10)) k.tag('you beat', [b[0] + 50, up - 45], 'r', { k: on('9@beat', .3), z: 40 }); }
+    if (t > J.sq + .5) { const a = [N1[0], up + 42], b = [L[2][0], up + 42], f = [L[1][0], up + 42]; const q1 = cl((t - Math.max(J.b1, J.sq + .5)) / .25), q2 = cl((t - J.fr) / .25); link(k, a, b, q1 || cl((t - J.sq - .5) / .25), 'r', past('9@beat') && !past('9@front') ? 16 : 9, .1); link(k, f, a, q2 || cl((t - J.sq - .5) / .25), 'r', past('9@front') && !past(10) ? 16 : 9, .1); if (past('9@front') && !past(10)) k.tag('they beat you', [f[0] - 45, up - 8], 'r', { k: on('9@front', .3), z: 40 }); if (past('9@beat') && !past(10)) k.tag('you beat', [b[0] + 75, up - 8], 'r', { k: on('9@beat', .3), z: 40 }); }
     // the one who never beat anybody
-    if (t > J.nv + .6 && t < J.end) { const near = [0, 1, 2, 3, 4].map(i => L[i]).concat([N1]).sort((a, b) => a[0] - b[0]); near.forEach(q => { if (N2[0] > q[0] - 20) k.cross(q[0], (q[1] + N2[1]) / 2, 20, '#9c1c08', 1, 9); }); k.tag('beat nobody', [N2[0] < 300 ? 250 : Math.min(830, N2[0]), N2[1] + 130], 'r', { k: cl((t - J.nb) / .3), z: 46 }); }
-    if (t > J.end + .4) { const a = [Math.max(...L.map(q => q[0]), N1[0]), up + 25]; link(k, a, [N2[0], up + 25], cl((t - J.end - .4) / .3), 'r', 9, .1); }
+    if (t > J.nv + .6 && t < J.end) { const near = [0, 1, 2, 3, 4].map(i => L[i]).concat([N1]).sort((a, b) => a[0] - b[0]); near.forEach(q => { if (N2[0] > q[0] - 20) k.cross(q[0], (q[1] + N2[1]) / 2, 20, '#9c1c08', 1, 9); }); k.tag('beat nobody', [N2[0] < 300 ? 250 : Math.min(830, N2[0]), N2[1] + 100], 'r', { k: cl((t - J.nb) / .3), z: 46 }); }
+    if (t > J.end + .4) { const a = [Math.max(...L.map(q => q[0]), N1[0]), up + 42]; link(k, a, [N2[0], up + 42], cl((t - J.end - .4) / .3), 'r', 9, .1); }
     if (past('11@yes')) for (let i = 0; i < 7; i++) k.tick(L[0][0] + i * (N2[0] - L[0][0]) / 6, L[0][1] + 165, 22, '#9c1c08', cl((t - s.wt(11, 'yes') - i * .08) / .2), 10);
   },
 });
@@ -216,16 +216,16 @@ F.QQ384 = lesson({
     s.kind = (i, t) => { let v = s.K[i][0]; for (const e of s.K[i]) if (t >= e[0]) v = e; return v; };
     s.sfx.push(...[J.h1, J.l2, J.l3, J.l1, J.h2, J.l3b].map(t => ({ n: 'pop', t, g: .5 })), { n: 'thud', t: J.l3, g: .4 }, { n: 'thud', t: J.l3b, g: .4 }, { n: 'bell', t: J.two, g: .3 }, { n: 'swish', t: J.no, g: .4 });
     const k0 = sign_(s, 'BANK OF AMERICA', 'Three guards #384', 4.9, 1.6, .11), cam = (x, y, h) => ({ at: [x, y, 0], el: 3, h });
-    orbit(s, [[{ t: 0 }, { at: [0, 4.9, 1.6], h: 6.04 }, 0], [{ t: .95 }, cam(0, 1.72, 10.1), 1.75], [{ t: J.no }, cam(1.42, 2.05, 5.0), .8]], .1);
+    orbit(s, [[{ t: 0 }, { at: [0, 4.9, 1.6], h: 6.04 }, 0], [{ t: .95 }, cam(0, 1.86, 10.1), 1.75], [{ t: J.no }, cam(1.42, 2.05, 5.0), .8]], .1);
     return t => { M.forEach((set_, i) => { const [t0, kd] = s.kind(i, t); set_.forEach((o, k_) => { o.visible = k_ === kd && t > .9; o.position.set(GXS[i], MY + .025 * sin(t * 2 + i), .1); o.scale.setScalar(Math.max(.01, t0 ? pop(t, t0) : 1)); }); }); };
   },
   draw(k) {
     const { g, t, s, on, past, P, at } = k, J = s.J; if (t < .95) return; const quip = t > J.no;
-    for (let i = 0; i < 3; i++) { const kd = s.kind(i, t)[1], p = P([GXS[i], MY, .2]); if (!kd) word(g, '?', p, p[3] * .46, CM); else if (!quip || i === 2) k.tag(kd === 1 ? 'honest' : 'liar', [p[0], p[1] - p[3] * .56], kd === 1 ? 'w' : 'r', { k: 1, z: quip ? 62 : 46 });
+    for (let i = 0; i < 3; i++) { const kd = s.kind(i, t)[1], p = P([GXS[i], MY, .2]); if (!kd) { if (!quip || i === 2) word(g, '?', p, p[3] * .46, CM); } else if (!quip || i === 2) k.tag(kd === 1 ? 'honest' : 'liar', [p[0], p[1] - p[3] * .56], kd === 1 ? 'w' : 'r', { k: 1, z: quip ? 62 : 46 });
       if (!quip) k.disc(String(i + 1), ...P([GXS[i], .42, .5]).slice(0, 2), 34, CR, { tc: BK }); }
     // what they say
-    if (t > J.sa && !past(9)) { const top = P([0, 3.55, 0])[1], a = 1 - cl((t - s.wt(9) + .3) / .3); const A = P([GXS[0], MY + .72, 0]), B_ = P([GXS[1], MY + .72, 0]);
-      slab(k, ['2 is a', 'liar'], A[0] + 20, top, A[0] + 40, A[1] - 6, on('3@says', .3), a, 46); slab(k, ['1 and 3 are', 'the same'], B_[0] + 60, top, B_[0] + 60, B_[1] - 6, on('3@says#2', .3), a, 46); }
+    if (t > J.sa && !past(9)) { const top = P([0, 3.47, 0])[1], a = 1 - cl((t - s.wt(9) + .3) / .3); const A = P([GXS[0], MY + .72, 0]), B_ = P([GXS[1], MY + .72, 0]);
+      slab(k, ['2 is a', 'liar'], A[0] + 20, top, A[0] + 40, A[1] - 6, on('3@says', .3), a, 42); slab(k, ['1 and 3 are', 'the same'], B_[0] + 60, top, B_[0] + 60, B_[1] - 6, on('3@says#2', .3), a, 42); }
     // are 1 and 3 the same? a bar under the three of them
     for (const [t0, t1, sign] of [[J.dif, J.r2, '≠'], [J.same, s.u[8].s, '=']]) { if (t < t0 || t > t1) continue; const q = cl((t - t0) / .35), a = P([GXS[0], .98, .6]), b = P([GXS[2], .98, .6]); k.seg(a[0], a[1], lerp(a[0], b[0], q), lerp(a[1], b[1], q), 'r', 12, { casing: CR }); for (const e of [a, b]) k.disc(' ', e[0], e[1], 16, 'r', { k: q }); k.tag(sign === '=' ? '= same' : '≠ differ', [(a[0] + b[0]) / 2, a[1]], 'r', { k: cl((t - t0 - .2) / .3), z: 54 }); }
     if (past('4@honest') && !past(5)) { const p = P([GXS[2], 1.0, .6]); k.tag(past('4@liar') ? 'liar?' : 'honest?', p, 'r', { k: on('4@honest', .3), z: 54 }); }
