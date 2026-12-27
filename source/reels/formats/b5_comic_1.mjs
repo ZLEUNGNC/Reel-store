@@ -52,7 +52,7 @@ F.QQ93 = lesson({
     const where = s.where = (k, t) => { const m = moves[k]; let i = 0; while (i + 1 < m.length && t >= m[i + 1][0]) i++; if (!i) return m[0][1]; const a = m[i - 1][1], b = m[i][1]; return jump(a, b, (t - m[i][0]) / .55, abs(a[1] - b[1]) > 1 ? .5 : .28); };
     const q = guest(s, 'w', { x: 610, y: 540, h: 245, from: 'right', keep: 1, yaw: -.25 }), gst = s.u[s.u.length - 2].s - .45;
     intro(s, sign_('Amazon', 'Back in line #93'), 0, 3.6, 2.2);
-    orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.2], h: 5.84, el: 8 }, 0], [{ t: .95 }, cam(-.2, 1.9, 150, 10), 1.8], ['4+-.45', cam(0, 1.9, 152, 10), 1], [{ t: J.deck }, cam(0, 2.56, 127, 10), .8]], .15);
+    orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.2], h: 5.84, el: 8 }, 0], [{ t: .95 }, cam(-.2, 1.9, 150, 10), 1.8], ['4+-.45', cam(0, 1.9, 152, 10), 1], [{ t: s.u[5].s - .82 }, cam(0, 2.56, 127, 10), .7]], .15);
     s.sfx.push({ n: 'whoosh', t: J.mix, g: .5 }, ...[J.a, J.c, J.e, J.d, J.f, J.b].map(t => ({ n: 'swoop', t, g: .5 })), { n: 'swoop', t: J.sq, g: .4 }, ...J.say.map(t => ({ n: 'pop', t, g: .45 })));
     return t => {
       keys.forEach((k, i) => { const root = s.P[k].root, p = where(k, t); const j = FIN93.indexOf(k); root.position.set(p[0], p[1] + bounce(t, J.say[j], .3), p[2]); root.rotation.y = 0; cards[k].visible = t > J.cnt; cards[k].scale.setScalar(Math.max(.001, back(cl((t - J.cnt - i * .08) / .3)))); });

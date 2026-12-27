@@ -1,5 +1,5 @@
 // Poster 5: a painted cube, six stuck trains, a sliding puzzle. Swiss, four flat inks per reel. The scene is built in black, white, red and yellow, then the filter swaps those for this reel's four. Runs on core/lesson.mjs
-import { G, B, R, C, S, D, poly, mat, N, sin, cos, abs, PI, TAU, cl, lerp, eio, eo, ei, back, rod, setRod, THREE, T } from '../../core/base2.mjs'; import { lesson, orbit, guest, place, plate } from '../../core/lesson.mjs'; import * as SK from '../../core/skins.mjs'; import { small } from '../../core/flat.mjs';
+import { G, B, R, C, S, D, poly, mat, N, sin, cos, abs, PI, TAU, cl, lerp, eio, eo, ei, back, rod, setRod, THREE, T, texq } from '../../core/base2.mjs'; import { lesson, orbit, guest, place, plate } from '../../core/lesson.mjs'; import * as SK from '../../core/skins.mjs'; import { small } from '../../core/flat.mjs';
 const RED = '#f0281e', BLK = '#0c0c0c', WHT = '#ffffff', YEL = '#ffc814'; const LOOK = { sun: [-.5, 1, .7], key: [1.25, 1.25, 1.25], sky: [.66, .66, .66], ground: [.5, .5, .5], bgt: [.97, .97, .97], bgb: [.97, .97, .97], bloom: 0, vig: 0, ao: .2, aor: .2, sat: 1.1 }; const F = {};
 // ---- one reel's inks: k dark, a first accent, b second accent, p paper
 const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
@@ -51,7 +51,7 @@ F.QQ494 = lesson({
     s.sfx.push({ n: 'swish', t: X.paint, g: .5 }, { n: 'swish', t: X.paint + .5, g: .4 }, { n: 'slide', t: X.cut, g: .5 }, { n: 'pop', t: X.one, g: .4 }, { n: 'pop', t: X.inner, g: .4 }, { n: 'whoosh', t: X.shell, g: .4 }, { n: 'click', t: X.sit, g: .5 }, ...N(6, i => ({ n: 'click', t: X.six + i * .1, g: .35 })), { n: 'whoosh', t: X.big, g: .4 }, ...N(6, i => ({ n: 'click', t: X.layers + i * .1, g: .35 })), { n: 'slide', t: X.add, g: .4 }, { n: 'thud', t: X.eight, g: .4 });
     signOn0(s, 'POINT72', 'Painted cube #494', 0, 0, 0);
     const iso = (h, at = [0, -.3, 0], el = 27, az = 33) => ({ at, az, el, h, fov: 14 });
-    orbit(s, [[{ t: 0 }, { at: [0, 0, 0], az: 0, el: 0, h: 17, fov: 7 }, 0], [{ t: 1.2 }, iso(17.5, [0, -.3, 0], 12, 14), 1.5], [{ t: X.cut }, iso(20.5), 1.3], [{ t: X.ask - .2 }, iso(21), 1], [{ t: X.shell }, iso(25), 1], [{ t: X.big - .1 }, iso(22), .8], [{ t: X.layers }, iso(25), .8], [{ t: X.add }, iso(21.5), 1], [{ t: X.quip }, iso(22, [1.6, -1.5, 0], 16, 14), 1]], .1);
+    orbit(s, [[{ t: 0 }, { at: [0, 0, 0], az: 0, el: 0, h: 17, fov: 7 }, 0], [{ t: 1.2 }, iso(17.5, [0, -.3, 0], 12, 14), 1.5], [{ t: X.cut }, iso(20.5), 1.3], [{ t: X.ask - .2 }, iso(21), 1], [{ t: X.shell }, iso(25), 1], [{ t: X.big - .1 }, iso(22), .8], [{ t: X.layers }, iso(25), .8], [{ t: X.add }, iso(23, [0, -1.2, 0]), 1], [{ t: X.quip }, iso(22, [1.6, -1.5, 0], 16, 14), 1]], .1);
     const man = guest(s, 'a', { from: 'right', x: 815, y: 640, h: 290, yaw: -.35, keep: 1 }); paint(s, 'a', WHT);
     const pb = G(B(.09, .09, .05, RED, 0, -.04, 0), B(.1, .05, .06, BLK, 0, .05, 0), B(.03, .17, .03, YEL, 0, .1, 0)); pb.position.set(0, .02, .05); pb.rz(.5); pb.in(s.P.a.arms[1].grip);
     return t => { man(t);
@@ -72,28 +72,28 @@ F.QQ494 = lesson({
     const { t, s, on, past, P, at } = k, X = s.X; const tag = (str, p, c, t0, o = {}) => { if (t > t0) k.tag(str, p, c, { k: cl((t - t0) / .25), ...o }); };
     const fade = X.quip;
     if (t > X.one && t < X.ask) tag('1 side painted', [0, 4.6, 0], 'r', X.one + .2, { z: 56 });
-    if (t > X.inner + .3 && t < X.ask) tag('inside: no paint', [0, -4.1, 3], 'w', X.inner + .3, { z: 56 });
+    if (t > X.inner + .3 && t < X.ask) tag('inside: no paint', [0, -3.4, 3], 'w', X.inner + .3, { z: 56 });
     if (past(4) && t < X.again) { k.dim([-3, -3.25, 3.2], [3, -3.25, 3.2], '? wide', 'w', { k: on(4, .5), z: 66, w: 10 }); tag('1 side  =  none ?', [0, 4.5, 0], 'r', at('4@same'), { z: 58 }); }
-    if (t > X.less && t < X.sit) { k.dim([-3.1, -3.2, 3.2], [3.1, -3.2, 3.2], '', 'w', { k: cl((t - X.less) / .4), w: 9 }); tag('inside = big \u2212 2', [0, -4.1, 3.2], 'r', X.less + .1, { z: 60 }); }
-    if (t > X.sit + .5 && t < X.say) tag('on its 6 faces', [0, 4.9, 0], 'r', X.sit + .5, { z: 56 });
+    if (t > X.less && t < X.sit) { k.dim([-3.1, -3.2, 3.2], [3.1, -3.2, 3.2], '', 'w', { k: cl((t - X.less) / .4), w: 9 }); tag('inside = big \u2212 2', [0, 3.3, 0], 'r', X.less + .1, { z: 60 }); }
+    if (t > X.sit + .5 && t < X.say) tag('on its 6 faces', [0, 4.1, 0], 'r', X.sit + .5, { z: 56 });
     // counts: the middle against the six plates
     if (t > X.say && t < X.c27) tag('3 wide', [0, 0, 1.9], 'w', X.say, { z: 60 });
     const PL = [[0, 3.4, 0], [0, 0, 3.6], [3.6, 0, 0], [-3.6, 0, 0], [0, -3.4, 0], [0, 0, -3.6]];
     if (t > X.c27 && t < X.big) tag('27', [0, 0, 1.9], 'w', X.c27, { z: 110 });
     if (t > X.nine && t < X.big) PL.forEach((p, i) => tag('9', p, 'r', X.nine + i * .07, { z: 72 }));
-    if (t > X.c54 && t < X.big) { tag('clean 27', [-2.6, 5.9, 0], 'w', X.c54, { z: 54 }); tag('1 side 54', [2.6, 5.9, 0], 'r', X.c54, { z: 54 }); }
+    if (t > X.c54 && t < X.big) { tag('clean 27', [290, 372], 'w', X.c54, { z: 54 }); tag('1 side 54', [790, 372], 'r', X.c54, { z: 54 }); }
     if (t > X.wide && t < X.layers) tag('6 wide', [0, 0, 2.3], 'w', X.wide, { z: 80 });
     if (t > X.L36 && t < X.faces) N(6, i => tag('36', [-3.3, (i - 2.5) * 1.05, 1.9], 'w', X.L36 + i * .08, { z: 58 }));
-    if (t > X.faces + .3 && t < X.add) { const PL8 = [[0, 3.5, 0], [0, 0, 3.6], [3.6, 0, 0], [-3.6, 0, 0], [0, -3.5, 0], [0, 0, -3.6]]; PL8.forEach((p, i) => tag('36', p, 'r', X.F36 + i * .07, { z: 70 })); if (t > X.F36 + .5) { tag('clean 216', [-2.6, 6.1, 0], 'w', X.F36 + .5, { z: 54 }); tag('1 side 216', [2.6, 6.1, 0], 'r', X.F36 + .5, { z: 54 }); } }
+    if (t > X.faces + .3 && t < X.add) { const PL8 = [[0, 3.5, 0], [0, 0, 3.6], [3.6, 0, 0], [-3.6, 0, 0], [0, -3.5, 0], [0, 0, -3.6]]; PL8.forEach((p, i) => tag('36', p, 'r', X.F36 + i * .07, { z: 70 })); if (t > X.F36 + .5) { tag('clean 216', [290, 372], 'w', X.F36 + .5, { z: 54 }); tag('1 side 216', [790, 372], 'r', X.F36 + .5, { z: 54 }); } }
     if (t > X.six2 && t < X.add) tag('same!', [0, 0, 2.3], 'w', X.six2, { z: 90 });
     const edge = [[-2.55, -2.95, 2.75], [2.55, -2.95, 2.75]];
-    if (t > X.add + .5 && t < X.ans) { const u = 5 / 8; k.dim(edge[0], [-2.5 + u, -2.95, 2.75], '', 'r', { k: cl((t - X.add - .5) / .3), w: 12 }); k.dim([-2.5 + u, -2.95, 2.75], [2.5 - u, -2.95, 2.75], '6', 'w', { k: cl((t - X.add - .7) / .3), z: 66, dy: 62, w: 9 }); k.dim([2.5 - u, -2.95, 2.75], edge[1], '', 'r', { k: cl((t - X.add - .9) / .3), w: 12 }); tag('+1', [-2.3, -3, 2.75], 'r', X.add + .6, { z: 56, dy: 62 }); tag('+1', [2.3, -3, 2.75], 'r', X.add + 1, { z: 56, dy: 62 }); if (t > X.eight) tag('8 wide', [0, 4, 0], 'r', X.eight, { z: 76 }); }
+    if (t > X.add + .5 && t < X.ans) { const u = 5 / 8; k.dim(edge[0], [-2.5 + u, -2.95, 2.75], '', 'r', { k: cl((t - X.add - .5) / .3), w: 12 }); k.dim([-2.5 + u, -2.95, 2.75], [2.5 - u, -2.95, 2.75], '6', 'w', { k: cl((t - X.add - .7) / .3), z: 66, dy: 62, w: 9 }); k.dim([2.5 - u, -2.95, 2.75], edge[1], '', 'r', { k: cl((t - X.add - .9) / .3), w: 12 }); tag('+1', [-2.3, -3, 2.75], 'r', X.add + .6, { z: 56, dy: 62 }); tag('+1', [2.3, -3, 2.75], 'r', X.add + 1, { z: 56, dy: 62 }); if (t > X.eight) tag('8 wide', [540, 372], 'r', X.eight, { z: 76 }); }
     if (t > X.ans && t < fade) { k.dim(edge[0], edge[1], '8', 'r', { k: cl((t - X.ans) / .3), z: 72, dy: 50, w: 10 }); k.dim([2.75, -2.95, 2.55], [2.75, -2.95, -2.55], '8', 'r', { k: cl((t - X.ans - .25) / .3), z: 72, dx: 60, dy: 30, w: 10 }); k.dim([-2.85, -2.5, 2.7], [-2.85, 2.5, 2.7], '8', 'r', { k: cl((t - X.ans - .5) / .3), z: 72, dx: -55, w: 10 }); }
   },
 });
 // ------------------------------------------------------------------ 221 · six stuck trains, seen from above the yard. Flat arrows on the ground say who waits for whom; a finger-post marker walks round the loop
 const I221 = { k: '#10233f', a: '#d4322c', b: '#f2a900', p: '#ece7f6' };
-const AT221 = { 1: [-2.7, -3.6], 3: [2.7, -3.6], 5: [2.7, .4], 2: [-2.7, .4], 4: [-2.7, 4.2], 6: [2.7, 4.2] }, WAIT = { 1: 3, 2: 1, 3: 5, 4: 2, 5: 2, 6: 4 };
+const AT221 = { 1: [-2.7, -3.3], 3: [2.7, -3.3], 5: [2.7, .2], 2: [-2.7, .2], 4: [-2.7, 3.4], 6: [2.7, 3.4] }, WAIT = { 1: 3, 2: 1, 3: 5, 4: 2, 5: 2, 6: 4 };
 // an engine lying along +x, seen from above
 const engine = () => G(R(2.1, .2, 1.2, BLK, 0, 0, 0, .1), R(1.9, .55, .96, RED, -.02, .2, 0, .14), R(.62, .42, 1.04, YEL, .5, .72, 0, .1), B(.1, .1, .66, WHT, .95, .62, 0), C(.17, .2, .3, BLK, -.72, .75, 0, 16), ...[-.6, 0, .6].flatMap(x => [-.62, .62].map(z => C(.21, .21, .12, BLK, x, .02, z - .06, 14).rx(PI / 2))));
 const arrowFlat = (len, col) => G(lay([[-len / 2, -.17], [len / 2 - .55, -.17], [len / 2 - .55, -.48], [len / 2, 0], [len / 2 - .55, .48], [len / 2 - .55, .17], [-len / 2, .17]], 0, .1, col));
@@ -101,20 +101,20 @@ F.QQ221 = lesson({
   skin: skinOf(I221), n: 13, ask: 4, feats: ['Logic games', 'Brainteasers', 'Timed OA prep'], mood: 'day', look: LOOK, post: inks(I221), music: 'quirky*.45', cy: [800, 1000, 645], y0: 978, rowZ: 46, rowH: 62, ansH: 86,
   facts: [['2@6', '', '6 trains', 'r'], ['2@waiting', '', 'each one waits'], ['3@arrow', 'arrow:', 'waits for', 'r']],
   cast: { c: ['s1 h:bun/black hat:police/red t:suit/red/white/black l:black f:black nomark lash', 0, 0, 0, { to: 'cam', arm: 'rest' }] }, acts: { 1: 'c:flat+rest', 12: 'c:smug+present', 13: 'c:happy+present' },
-  work: [['7@3', '1 \u2192 3', '7@5', ' \u2192 5', '7@2', ' \u2192 2', '7@1#3', ' \u2192 {r|1}'], ['8@4', 'a loop of 4: nobody can start'], ['9@4', '4 \u2192 2, stuck in the loop'], ['10@6', '6 \u2192 4, stuck too']], answer: ['11@6', 'all 6 of them'],
+  work: [['7@3', '1 \u2192 3', '7@5', ' \u2192 5', '7@2', ' \u2192 2', '7@1#2', ' \u2192 {r|1}'], ['8@4', 'a loop of 4: nobody can start'], ['9@4', '4 \u2192 2, stuck in the loop'], ['10@6', '6 \u2192 4, stuck too']], answer: ['11@6', 'all 6 of them'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o;
-    const X = s.X = { in_: w(2, '6') - .35, waitT: w(2, 'waiting') - .1, arr: w(3, 'arrow') - .2, pick: w(6, 'train') - .2, one: w(6, '1') - .15, h1: w(7, '3') - .2, h2: w(7, '5') - .2, h3: w(7, '2') - .2, h4: w(7, '1#3') - .2, back: w(8, 'back') - .1, four: w(8, '4') - .1, none: w(8, 'nobody') - .1, other: w(9, '2') - .15, f4: w(9, '4') - .15, stuck: w(9, 'stuck') - .1, six: w(10, '6') - .15, all: w(11, '6') - .1, ever: w(11, 'forever') - .15, quip: s.u[11].s - .6 };
+    const X = s.X = { in_: w(2, '6') - .35, waitT: w(2, 'waiting') - .1, arr: w(3, 'arrow') - .2, pick: w(6, 'train') - .2, one: w(6, '1') - .15, h1: w(7, '3') - .2, h2: w(7, '5') - .2, h3: w(7, '2') - .2, h4: w(7, '1#2') - .2, back: w(8, 'back') - .1, four: w(8, '4') - .1, none: w(8, 'nobody') - .1, other: w(9, '2') - .15, f4: w(9, '4') - .15, stuck: w(9, 'stuck') - .1, six: w(10, '6') - .15, all: w(11, '6') - .1, ever: w(11, 'forever') - .15, quip: s.u[11].s - .6 };
     // the yard: platforms under each train, sleepers along the ways, a round station clock in the middle of the loop
     s.add(B(60, .2, 60, WHT, 0, -.32, 0));
     const trains = [1, 2, 3, 4, 5, 6].map(i => { const [x, z] = AT221[i], [tx, tz] = AT221[WAIT[i]], a = Math.atan2(-(tz - z), tx - x); const pad = G(R(2.6, .12, 1.75, BLK, 0, -.13, 0, .06), ...N(7, j => B(.16, .03, 1.62, WHT, -1.05 + j * .35, -.02, 0))); pad.position.set(x, 0, z); pad.rotation.y = a; const o = engine(); o.rotation.y = a; const lamp_ = G(C(.3, .34, .16, BLK, 0, 0, 0, 18)), red = C(.21, .21, .12, RED, 0, .14, 0, 18), off = C(.21, .21, .12, WHT, 0, .14, 0, 18); lamp_.add(red, off); const side = x < 0 ? -1 : 1; lamp_.position.set(x + side * 1.5, 0, z - .8); s.add(pad, o, lamp_); return { i, x, z, a, o, red, off, pad }; });
-    const arrows = [1, 2, 3, 4, 5, 6].map(i => { const [x, z] = AT221[i], [tx, tz] = AT221[WAIT[i]], d = Math.hypot(tx - x, tz - z), a = Math.atan2(-(tz - z), tx - x); const len = d - 2.35 - (abs(tz - z) < .1 ? .2 : -.7) * 1; const g = G(arrowFlat(len, BLK), arrowFlat(len, RED)); g.position.set((x + tx) / 2, .02, (z + tz) / 2); g.rotation.y = a; s.add(g); return { i, g, len, x: (x + tx) / 2, z: (z + tz) / 2, a }; });
-    const clock = G(C(1.05, 1.05, .18, BLK, 0, -.1, 0, 36), C(.9, .9, .06, WHT, 0, .08, 0, 36), ...N(12, i => B(.08, .05, .2, BLK, 0, .12, 0).at(.72 * sin(i * TAU / 12), .12, -.72 * cos(i * TAU / 12)).ry(-i * TAU / 12))); const hand = (l, wd) => { const h = G(B(wd, .06, l, BLK, 0, 0, -l / 2)); h.position.y = .18; clock.add(h); return h; }; const hm = hand(.68, .09), hh = hand(.45, .14); clock.position.set(0, 0, -1.6); s.add(clock);
+    const arrows = [1, 2, 3, 4, 5, 6].map(i => { const [x, z] = AT221[i], [tx, tz] = AT221[WAIT[i]], d = Math.hypot(tx - x, tz - z), a = Math.atan2(-(tz - z), tx - x); const len = d - (abs(tz - z) < .1 ? 2.55 : 1.55); const g = G(arrowFlat(len, BLK), arrowFlat(len, RED)); g.position.set((x + tx) / 2, .02, (z + tz) / 2); g.rotation.y = a; s.add(g); return { i, g, len, x: (x + tx) / 2, z: (z + tz) / 2, a }; });
+    const clock = G(C(1.05, 1.05, .18, BLK, 0, -.1, 0, 36), C(.9, .9, .06, WHT, 0, .08, 0, 36), ...N(12, i => B(.08, .05, .2, BLK, 0, .12, 0).at(.72 * sin(i * TAU / 12), .12, -.72 * cos(i * TAU / 12)).ry(-i * TAU / 12))); const hand = (l, wd) => { const h = G(B(wd, .06, l, BLK, 0, 0, -l / 2)); h.position.y = .18; clock.add(h); return h; }; const hm = hand(.68, .09), hh = hand(.45, .14); clock.position.set(0, 0, -1.55); s.add(clock);
     // the marker that follows the arrows: a ring round one train
     const ring_ = G(T(1.45, .13, BLK, 0, 0, 0, 40).rx(PI / 2), T(1.45, .08, YEL, 0, .08, 0, 40).rx(PI / 2)); s.add(ring_);
     s.sfx.push({ n: 'train', t: X.in_, g: .4 }, { n: 'horn', t: X.waitT, g: .3 }, ...N(6, i => ({ n: 'click', t: X.arr + i * .13, g: .35 })), ...[X.one, X.h1, X.h2, X.h3, X.h4].map(t => ({ n: 'pop', t, g: .5 })), { n: 'wrong', t: X.none, g: .3 }, { n: 'pop', t: X.f4, g: .4 }, { n: 'pop', t: X.six, g: .4 }, { n: 'thud', t: X.all, g: .45 });
     signOn0(s, 'JPMORGAN CHASE', 'Nobody can move #221', 0, 0, 1);
-    orbit(s, [[{ t: 0 }, { at: [0, 0, 0], az: 0, el: 89.9, h: 17, fov: 7 }, 0], [{ t: 1.2 }, top(17.6, [0, 0, .3]), 1], [{ t: X.arr }, top(18, [0, 0, .2]), 1], [{ t: s.wt(6) - .3 }, top(20.3, [0, 0, .25]), 1], [{ t: X.quip }, tilt(22, 58, [1.2, 0, 1.6]), 1.1]], .08);
+    orbit(s, [[{ t: 0 }, { at: [0, 0, 0], az: 0, el: 89.9, h: 17, fov: 7 }, 0], [{ t: 1.2 }, top(17.6, [0, 0, 0]), 1], [{ t: X.arr }, top(18, [0, 0, 0]), 1], [{ t: s.wt(6) - .3 }, top(22, [0, 0, 0]), 1], [{ t: X.quip }, tilt(23, 58, [1.2, 0, 1.2]), 1.1]], .08);
     const man = guest(s, 'c', { from: 'right', x: 850, y: 640, h: 290, yaw: -.3, keep: 1 }); paint(s, 'c', WHT);
     const mic = G(C(.028, .06, .17, RED, 0, 0, 0, 14), C(.065, .065, .03, BLK, 0, .17, 0, 14), C(.018, .018, .06, BLK, 0, -.05, 0, 8)); mic.position.set(0, -.02, .06); mic.rz(.8); mic.in(s.P.c.arms[1].grip);
     return t => { man(t);
@@ -129,12 +129,12 @@ F.QQ221 = lesson({
   draw(k) {
     const { g, t, s, on, past, P, at } = k, X = s.X, I = I221;
     [1, 2, 3, 4, 5, 6].forEach((i, j) => { const q = cl((t - X.in_ - j * .09 - .6) / .25); if (q <= 0) return; const [x, z] = AT221[i], v = P([x, 1.2, z]); const hot = t > ({ 1: X.one, 3: X.h1, 5: X.h2, 2: X.h3, 4: X.f4, 6: X.six })[i]; k.disc(String(i), v[0], v[1], 46, hot ? I.b : I.p, { k: q, tc: I.k }); });
-    if (past(4) && t < s.wt(6)) { const v = P([0, .3, 2.3]); ink(g, '?', v[0], v[1], 190, I.a, on(4, .3)); }
-    if (t > X.four && t < X.quip) { const v = P([0, .3, .0 - 1.6]); if (t < X.other) k.tag('a loop', [v[0], v[1] + 150], 'r', { k: cl((t - X.four) / .25), z: 58 }); }
-    if (t > X.back && t < X.four) { const v = P([-2.7, 1, -3.6]); k.tag('back again', [v[0] + 150, v[1] - 88], 'r', { k: cl((t - X.back) / .25), z: 50 }); }
+    if (past(4) && t < s.wt(6)) { const v = P([0, .3, 1.8]); ink(g, '?', v[0], v[1], 190, I.a, on(4, .3)); }
+    if (t > X.four && t < X.quip) { const v = P([0, .3, -1.55]); if (t < X.other) k.tag('a loop', [v[0], v[1] + 130], 'r', { k: cl((t - X.four) / .25), z: 58 }); }
+    if (t > X.back && t < X.four) { const v = P([-2.7, 1, -3.3]); k.tag('back again', [v[0] + 110, v[1] + 105], 'r', { k: cl((t - X.back) / .25), z: 50 }); }
     const crossAt = (i, t0) => { if (t > t0 && t < X.quip) { const [x, z] = AT221[i], v = P([x, 1.3, z]); k.cross(v[0], v[1], 82, I.p, cl((t - t0) / .3), 30); k.cross(v[0], v[1], 82, 'k' === 'k' ? I.k : I.k, cl((t - t0) / .3), 14); } };
     if (t > X.all) [1, 3, 5, 2, 4, 6].forEach((i, j) => crossAt(i, X.all + j * .1));
-    if (t > X.ever && t < X.quip) { const v = P([0, .3, 2.3]); k.tag('forever', v, 'r', { k: cl((t - X.ever) / .25), z: 76 }); }
+    if (t > X.ever && t < X.quip) { const v = P([0, .3, 1.8]); k.tag('forever', v, 'r', { k: cl((t - X.ever) / .25), z: 76 }); }
   },
 });
 // ------------------------------------------------------------------ 10 · fifteen and fourteen. A giant slider on a table. The tiles slide, the board under them turns out to be a chessboard, and the gap is counted
@@ -162,7 +162,7 @@ F.QQ10 = lesson({
     seq(X.count, [14, 15, 13], .42); seq(X.count + 1.5, [13, 15, 14], .16);
     seq(X.every + .25, [14], 1); seq(X.other + .2, [15], 1); seq(X.other + .95, [15, 14], .28);
     // the gap walks a loop and comes home: up, left, down, right
-    const loop = [11 + 1, 11, 15, 14]; const t7 = X.home - .1, step = Math.max(.45, (X.even - t7 - .3) / 4); seq(t7, loop, step); s.loop = { t7, step };
+    const loop = [12, 11, 14, 12]; const t7 = X.home - .1, step = Math.max(.45, (X.even - t7 - .3) / 4); seq(t7, loop, step); seq(X.want - .7, [12, 14, 11, 12], .12); s.loop = { t7, step };
     mv.sort((a, b) => a.t - b.t);
     // where everything is after each move
     let pos = {}, gap = [3, 3]; ORDER.forEach(n => pos[n] = home(n)); const snaps = [{ t: -1, pos: { ...pos }, gap }]; for (const m of mv) { const from = pos[m.n]; if (abs(from[0] - gap[0]) + abs(from[1] - gap[1]) !== 1) throw new Error('10: tile ' + m.n + ' is not next to the gap'); pos = { ...pos, [m.n]: gap }; gap = from; snaps.push({ t: m.t, pos, gap, n: m.n }); }
@@ -196,7 +196,7 @@ F.QQ10 = lesson({
     // counting the slides
     const n5 = s.snaps.filter(q => q.t >= X.count - .01 && q.t < X.count + 1.4 && t >= q.t).length; if (n5 && t < X.board) big(`swaps: ${n5}`, 'r', X.count, X.board);
     const n6 = s.snaps.filter(q => q.t >= X.every && q.t < X.home - .2 && t >= q.t).length; if (t > X.every && t < X.home - .2) { const orange = n6 % 2 === 1; k.tag(n6 ? (orange ? 'gap on orange' : 'gap on blue') : 'gap on blue', [540, P([0, 0, -3.9])[1]], 'r', { k: cl((t - X.every) / .25), z: 56 }); }
-    const L = s.loop, n7 = s.snaps.filter(q => q.t >= L.t7 - .01 && t >= q.t).length; if (t > L.t7 && t < X.want) { const even = n7 % 2 === 0; big(`${n7} swap${n7 > 1 ? 's' : ''}: ${even ? 'even' : 'odd'}`, even ? 'r' : 'w', L.t7, X.want); }
+    const L = s.loop, n7 = Math.min(4, s.snaps.filter(q => q.t >= L.t7 - .01 && t >= q.t).length); if (t > L.t7 && t < X.want - .7) { const even = n7 % 2 === 0; big(`${n7} swap${n7 > 1 ? 's' : ''}: ${even ? 'even' : 'odd'}`, even ? 'r' : 'w', L.t7, X.want); }
     if (t > X.start && t < X.want) { const v = sq([3, 3]); k.tag('start', [v[0], v[1] + 118], 'r', { k: cl((t - X.start) / .25), z: 50 }); }
     if (t > X.one && t < X.never) big('1 swap: odd', 'r', X.one, X.never);
     if (t > X.never && t < X.no) big('even \u2260 odd', 'r', X.never, X.no);
