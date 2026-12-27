@@ -190,10 +190,10 @@ F.QQ402 = lesson({
     if (t > J.l4 && t < s.u[5].s) { const y = FLOOR + 7 * LH; HOME.forEach(([x]) => k.line([x - JW, y, .2], [x + JW, y, .2], 'r', 9, { k: cl((t - J.seven) / .35), dash: [20, 14] })); HOME.forEach(([x]) => k.tag('{r|7 L ?}', [x, y + .5, .3], 'w', { k: cl((t - J.seven - .1) / .3), z: 58 })); }
     if (t > J.room && t < s.u[6].s + .5) { k.dim([HOME[1][0] + JW - .25, FLOOR + 11 * LH, .3], [HOME[1][0] + JW - .25, FLOOR + 12 * LH, .3], '', 'r', { k: cl((t - J.room) / .3) }); k.tag('room for {r|1}', [HOME[1][0], FLOOR + 12 * LH + .65, .3], 'w', { k: cl((t - J.room) / .3), z: 52 }); }
     // the step counter and what's left every four steps
-    if (t > s.u[5].s && t < J.lots) k.tag(`step {r|${q.steps}}`, [.1, 3.55, .3], 'w', { z: 56 });
+    if (t > s.u[5].s && t < J.lots) k.tag(`step {r|${q.steps}}`, [3.3, 2.75, .3], 'w', { z: 56 });
     [['10', J.ten], ['9', J.nine], ['8', J.eight], ['7', J.sev]].forEach(([str, a], i) => { const x = -3.6 + i * 2.4, y = -3.2; if (t < a) return; const four_ = t > J.lots + i * .18; k.tag(four_ ? `${str} L · {r|4}` : `${str} L left`, [x, y, .3], i === 3 ? 'r' : 'w', { k: cl((t - a) / .3), z: 46 });
-      if (i && t > J.lose) { const p = P([x - 1.2, y, .3]); if (i === 1) k.tag('−1', [p[0], p[1] - 52], 'r', { k: cl((t - J.lose) / .3), z: 40 }); } });
-    if (t > J.lots) k.tag('4 × 4 = {r|16}', [.1, 3.3, .3], 'w', { k: cl((t - J.lots - .5) / .3), z: 80 });
+      if (i === 1 && t > J.lose && t < J.eight) k.tag('{r|1} less every 4 steps', [.1, 2.0, .3], 'w', { k: cl((t - J.lose) / .3), z: 50 }); });
+    if (t > J.lots) k.tag('4 × 4 = {r|16}', [.1, 2.3, .3], 'w', { k: cl((t - J.lots - .5) / .3), z: 80 });
   },
 });
 export default F;
