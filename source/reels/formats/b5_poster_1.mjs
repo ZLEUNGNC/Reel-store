@@ -163,7 +163,7 @@ F.QQ10 = lesson({
     seq(X.every + .25, [14], 1); seq(X.other + .2, [15], 1); seq(X.other + .95, [15, 14], .28);
     // the gap walks a loop and comes home: up, left, down, right
     const loop = [12, 11, 14, 12]; const t7 = X.home - .1, step = Math.max(.45, (X.even - t7 - .3) / 4); seq(t7, loop, step); seq(X.want - .7, [12, 14, 11, 12], .12); s.loop = { t7, step };
-    mv.sort((a, b) => a.t - b.t);
+    mv.sort((a, b) => a.t - b.t); if (process.env.DBG) console.log(mv.map(m => m.n + '@' + m.t.toFixed(2)).join(' '), JSON.stringify([X.ask, X.count, X.every, X.other, X.home, X.even, X.want]));
     // where everything is after each move
     let pos = {}, gap = [3, 3]; ORDER.forEach(n => pos[n] = home(n)); const snaps = [{ t: -1, pos: { ...pos }, gap }]; for (const m of mv) { const from = pos[m.n]; if (abs(from[0] - gap[0]) + abs(from[1] - gap[1]) !== 1) throw new Error('10: tile ' + m.n + ' is not next to the gap'); pos = { ...pos, [m.n]: gap }; gap = from; snaps.push({ t: m.t, pos, gap, n: m.n }); }
     s.snaps = snaps; s.gapAt = t => { let i = 0; while (i + 1 < snaps.length && t >= snaps[i + 1].t) i++; const a = snaps[Math.max(0, i - 1)].gap, b = snaps[i].gap, k = i ? eio((t - snaps[i].t) / Math.min(.3, .9 * ((snaps[i + 1]?.t ?? 1e9) - snaps[i].t))) : 1; return { i, rc: [lerp(a[0], b[0], k), lerp(a[1], b[1], k)], at: b }; };

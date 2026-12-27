@@ -1,6 +1,6 @@
 // The normal format, fifth batch: a rope bridge over a gorge in the morning, a flooded valley under a grey sky, and a brewery hall in the evening. The firm's sign hangs in each place. Runs on core/lesson.mjs
 import { PR, Tex, G, B, R, C, S, T, Q, D, poly, texq, N, sin, cos, abs, PI, TAU, cl, lerp, eio, eo, ei, back, bounce, rng, shade, mix, tube, rod, setRod, rr, bake, fuse, mat, THREE } from '../../core/base2.mjs'; import { lesson, orbit, place, rich } from '../../core/lesson.mjs'; import * as SK from '../../core/skins.mjs'; import { ARMS, BASE, posePerson } from '../../core/people.mjs'; import { drawLogo, logoFor } from '../../core/logos.mjs'; import { small } from '../../core/flat.mjs';
-const F = {}; const V3 = p => new THREE.Vector3(...p), NC = { cast: false };
+const F = {}; const NC = { cast: false };
 // the firm's sign: fills the first second, then goes up and out
 const signBoard = (s, firm, title, { bg, c, frame, x, y, z, ry = 0 }) => { const L = logoFor(firm); const o = G(R(6.3, 2.8, .16, frame, 0, -1.4, -.1, .07), texq(6, 2.5, (g, W, H) => { g.fillStyle = bg; g.fillRect(0, 0, W, H); g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = c; if (L) drawLogo(g, L, W * .1, H * .08, W * .8, H * .52, c, 1); else { g.font = `${H * .3}px InterX`; g.fillText(firm, W / 2, H * .34); } g.font = `${H * .19}px LM`; g.fillText(title, W / 2, H * .78); }, 0, 0, 0, 0, { glow: 1, res: 260 }), ...[-2.7, 2.7].map(q => rod([q, 1.3, -.05], [q, 6, -.05], .045, '#4a3a2c'))).at(x, y, z).ry(ry); s.add(o); s.bnr = t => { const k = ei((t - 1.0) / 1.1); o.position.y = y + 11 * k; o.visible = k < 1; }; return o; };
 const legsOn = (p, v) => p.legs.forEach(l => { l.up.visible = l.lo.visible = l.ft.visible = v; });
@@ -69,9 +69,8 @@ F.QQ210 = lesson({
 
 // ------------------------------------------------------------------ 124 · panic on the river bank. Near bank z = 3.6, far bank z = -3.6, the boat goes between
 const SLOT = { a: -3.2, b: -2.15, c: -1.1, p: 1.1, q: 2.15, r: 3.2 }, BANK = 3.6, DOCK = 2.1, HI = ['a', 'b', 'c'];
-const GREY = { ...SK.night };
 F.QQ124 = lesson({
-  skin: GREY, n: 14, ask: 5, feats: ['Logic games', 'Brainteasers', 'Interview questions'], mood: 'day', music: 'doc*.6', cy: [800, 930, 668], y0: 1090, rowH: 60, rowZ: 48,
+  skin: SK.night, n: 14, ask: 5, feats: ['Logic games', 'Brainteasers', 'Interview questions'], mood: 'day', music: 'doc*.6', cy: [800, 930, 668], y0: 1090, rowH: 60, rowZ: 48,
   look: { sun: [.35, .8, .6], key: [1.02, 1.04, 1.06], sky: [.55, .6, .7], ground: [.34, .36, .34], backc: [.35, .4, .45], bgt: [.42, .5, .62], bgb: [.74, .79, .85], bloom: .08, vig: .2, exp: 1.02, fog: [.66, .72, .8], fogn: 30, fogf: 80, fogm: .85 },
   facts: [['2@3', 'rescuers', '3', 'g'], ['2@3#2', 'panickers', '3', 'r'], ['3@2', 'boat holds', '2', 'b'], ['4@outnumber', 'never', 'outnumbered', 'r']],
   work: [['7@So', '2 over, 1 back = {g|+1} a trip'], ['7@9', 'with no rule: {b|9} crossings'], ['11@2', '{r|2} back once costs 1 more trip'], ['11@9', '9 + 2 = ', '11@11', '{g|11}']],
@@ -107,7 +106,7 @@ F.QQ124 = lesson({
     const c1 = w(8, '2') - .15, c2 = w(8, 'comes') - .2, c3 = w(8, 'Then') - .1, c4 = w(8, 'again') + .2;
     trip(c1, c2 - c1, ['p', 'q'], 'far', 1); trip(c2, c3 - c2, ['p'], 'near', 2); trip(c3, c4 - c3, ['p', 'r'], 'far', 3); const c5 = w(9, '2') - .1; trip(c4, c5 - c4 - .05, ['r'], 'near', 4);
     trip(c5, 1.45, ['a', 'b'], 'far', 5); const c6 = w(9, 'One') - .1; trip(c6, 2.0, ['a', 'q'], 'near', 6); const c7 = w(10, '2') - .25; trip(c7, 1.3, ['c', 'a'], 'far', 7);
-    const c8 = w(10, 'and') - .1, st = (s.u[9].e + .7 - c8) / 4; [[['r'], 'near'], [['r', 'q'], 'far'], [['p'], 'near'], [['p', 'r'], 'far']];
+    const c8 = w(10, 'and') - .1, st = (s.u[9].e + .7 - c8) / 4;
     // the panickers row themselves: whoever is left goes over, one comes back for the last
     trip(c8, st, ['p'], 'near', 8); trip(c8 + st, st, ['p', 'q'], 'far', 9); trip(c8 + 2 * st, st, ['q'], 'near', 10); trip(c8 + 3 * st, st, ['q', 'r'], 'far', 11);
     E.sort((x, y) => x.t0 - y.t0);
