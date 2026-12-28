@@ -112,7 +112,7 @@ const cellAt = n => [-324 + 72 * ((n - 1) % 10), -90 + 70 * Math.floor((n - 1) /
 const COINS = [1, 2, 4, 5, 10, 23, 46], NEW = [2, 4, 23, 46];
 F.QQ145 = lesson({
   skin: SK.call, n: 17, ask: 4, feats: ['Brainteasers', 'Quant puzzles', 'Interview questions'], mood: 'office', look: LOOK, music: 'funk*.5', cy: [960, 960, 960], y0: 968,
-  facts: [['2@coins', 'coins', '£1 £5 £10', 'g'], ['2@£60', 'pay', '£1 to £60', 'b'], ['3@new', 'new coins', 'any value', 'n']],
+  facts: [['2@£60', 'pay', '£1 to £60', 'b'], ['3@new', 'new coins', 'any value', 'n'], ['3@once', 'each coin', 'once', 'r']],
   work: [['9@add', 'missing £2: add {n|£2}'], ['10@add', 'missing £4: add {n|£4}', '11@£22', ', up to 22'], ['12@£23', 'missing £23: add {n|£23}', '13@£45', ', up to 45'], ['14@£46', 'missing £46: add {n|£46}', '14@past', ', past 60']],
   answer: ['15@4', '4 coins: £2 £4 £23 £46'], cast,
   acts: { 1: 'm:smile+rest', 2: 'm:happy', 3: 'm:think', 4: 'm:think+chin', 6: 's:smug+rest, l&m:neutral', 7: 'l:sus+chin, s:think', 8: 's:think+count', 9: 'l:happy+rest, s:think', 10: 's:happy+point', 11: 'l:happy, s:happy', 12: 's:think+chin', 13: 'l:smug+show, s:shock', 14: 's:happy', 15: 'm:happy, l:happy, s:happy', 16: 's:happy+show, m&l:sus', 17: 'm:smile, l:laugh, s:smug' },
@@ -227,7 +227,7 @@ F.QQ190 = lesson({
     top('7 and 6 share a shift', 'r', w(8, 'stuck') - .1, w(8, 'So'), 42); top('5 stuck with 1', 'r', w(8, '5') - .1, w(9), 42);
     top('12 + 8 + 3 = 23', 'n', w(13, '23') - .1, w(14) - .05); top('23 burgers', 'n', w(15, '23') - .05, w(17), 52);
     // what changed for each shift
-    [[1, 13, 8, 'r', w(14, 'middle') - .1], [2, 6, 12, 'n', w(14, 'other') - .1], [0, 3, 3, 'w', w(14, 'other') + .15]].forEach(([p, a, b, c, t0]) => { const al = span(t, t0, w(15) - .05, .18); if (al > 0) k.tag(a === b ? 'still 3' : `was ${a}`, W([-176, 0, 176][p === 1 ? 1 : p === 2 ? 2 : 0], -292 * ky), c, { z: 40, k: cl((t - t0) / .25), a: al }); });
+    [[1, 13, 8, 'r', w(14, 'middle') - .1], [2, 6, 12, 'n', w(14, 'last') - .1], [0, 3, 3, 'w', w(14, 'last') + .15]].forEach(([p, a, b, c, t0]) => { const al = span(t, t0, w(15) - .05, .18); if (al > 0) k.tag(a === b ? 'still 3' : `was ${a}`, W([-176, 0, 176][p === 1 ? 1 : p === 2 ? 2 : 0], -292 * ky), c, { z: 40, k: cl((t - t0) / .25), a: al }); });
     slide(k, L, '#ffffff', '#101418');
   },
 });

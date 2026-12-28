@@ -85,10 +85,10 @@ F.QQ6 = lesson({
       V.forEach((v, i) => { if (t >= m.nums[i]) over(i, String(v), i === m.nums.filter(q => t >= q).length - 1 && !past(11) ? 'g' : 'w', cl((t - m.nums[i]) / .25), 1.15, 54); });
       // the pattern: a hop from each number to the next
       const hops = [['11@double', '×2'], ['11@double#2', '×2+1'], ['11@double#3', '×2'], ['11@again', '×2+1'], ['11@again', '×2']];
-      hops.forEach(([wd, txt], i) => { if (!past(wd)) return; const q = cl((t - at(wd) - (i === 4 ? .3 : 0)) / .35); if (q <= 0) return; const a = P([X(i), 1.55, 0]), b = P([X(i + 1), 1.55, 0]), h = i % 2 ? 90 : 40;
+      hops.forEach(([wd, txt], i) => { if (!past(wd)) return; const q = cl((t - at(wd) - (i === 4 ? .3 : 0)) / .35); if (q <= 0) return; const a = P([X(i), 1.55, 0]), b = P([X(i + 1), 1.55, 0]), h = i % 2 ? 44 : 40;
         k.pts(N(13, j => { const f = j / 12 * q; return [lerp(a[0], b[0], f), a[1] - h * sin(PI * f)]; }), i % 2 ? AM : G1, 6); k.tag(i === 1 && !past('11@add') ? '×2' : txt, [(a[0] + b[0]) / 2, a[1] - h - 32], i % 2 ? 'g' : 'n', { z: 40, k: q }); });
       if (past(12)) { const got = past('12@plus') ? '85' : past('12@doubled') ? '84' : '?'; over(6, got, 'g', on(12, .3), 1.15, 60);
-        if (past('12@doubled')) { const a = P([X(5), 1.55, 0]), b = P([X(6), 1.55, 0]), q = on('12@doubled', .35); k.pts(N(13, j => { const f = j / 12 * q; return [lerp(a[0], b[0], f), a[1] - 90 * sin(PI * f)]; }), AM, 8); k.tag(past('12@plus') ? '×2+1' : '×2', [(a[0] + b[0]) / 2 - 20, a[1] - 122], 'g', { z: 44, k: q }); } } }
+        if (past('12@doubled')) { const a = P([X(5), 1.55, 0]), b = P([X(6), 1.55, 0]), q = on('12@doubled', .35); k.pts(N(13, j => { const f = j / 12 * q; return [lerp(a[0], b[0], f), a[1] - 44 * sin(PI * f)]; }), AM, 8); k.tag(past('12@plus') ? '×2+1' : '×2', [(a[0] + b[0]) / 2, a[1] - 76], 'g', { z: 44, k: q }); } } }
     if (past('13@85') && !past(14)) top('85 moves: all off', 'g', on('13@85', .3), 1.6, 60);
   },
   // the key he hasn't got: an empty dashed outline beside him
