@@ -169,7 +169,7 @@ F.QQ425 = lesson({
     // her trainers, held up and dripping
     const shoe = () => G(R(.62, .1, .3, '#f0f0f0', 0, 0, 0, .04), R(.34, .28, .28, '#c8861c', -.13, .09, 0, .1), R(.34, .17, .27, '#c8861c', .13, .09, 0, .08), ...[0, 1, 2].map(i => B(.03, .02, .29, '#ffffff', .02 + i * .08, .25, 0)));
     const pair = G(shoe().at(-.38, 0, 0), shoe().at(.38, -.05, 0)), drops = N(6, () => { const d = S(.045, '#b0b0b0!', 0, 0, 0, 1); pair.add(d); return d; }); s.add(pair);
-    orbit(s, [k0, [{ t: 1.05 }, { at: [0, -.15, 0], el: 33, h: 18.8, fov: 22 }, 1.4], [{ t: s.u[5].s - .82 }, { at: [0, .15, 0], el: 33, h: 19.2, fov: 22 }, .9]], .05);
+    orbit(s, [k0, [{ t: 1.05 }, { at: [0, -.15, 0], el: 33, h: 19.8, fov: 22 }, 1.4], [{ t: s.u[5].s - .82 }, { at: [0, .15, 0], el: 33, h: 19.9, fov: 22 }, .9]], .05);
     return t => { own(t); pair.visible = t >= s.gst + .4; if (pair.visible) { place(s, t, pair, { x: 740, y: 835, h: 118, up: 0, near: .4 }); drops.forEach((d, i) => { const q = (t * 1.3 + i / 6) % 1; d.position.set([-.55, -.3, -.12, .2, .42, .62][i], -.08 - q * .7, .1); }); }
       const hot = s.my.hot(t); posts.forEach((o, i) => { const h = hot.includes(i); o.hot.visible = h; o.cap.visible = !h; o.face.visible = h; });
       const p = s.my.me(t); me.position.set(...p); me.visible = t < s.gst + .3; };
