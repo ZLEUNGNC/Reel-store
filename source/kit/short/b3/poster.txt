@@ -107,7 +107,7 @@ But that's not enough. You could have a gap in one place, and an overlap in anot
 So look at the corners. Put a dot on every corner of every tile.
 In the middle, when tiles meet up properly, there's always an even number of dots. 2 or 4.
 There's only 1 kind of place where you get a single dot. That's the 4 corners on the outside.
-So go through and count them. 2, 2, 2, 2. Everything on the inside's got a pair. And there are exactly 4 on their own. And they're the right 4.
+So go through and count them. 2, 2, 2, 2. Everywhere else, they've got a pair. And there are exactly 4 on their own. And they're the right 4.
 So the area's right, and the corners are right. If both of them work, it has to be perfect.
 So the answer is, check the area, then check the corners. And these ones fit perfectly.
 b: Who's doing the grouting?
