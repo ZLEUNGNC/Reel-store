@@ -274,7 +274,7 @@ F.QQ347 = lesson({
     const pose = s.posePeople; s.posePeople = function (t, only) { for (const n in keys) { const p = this.P[n], o = this.man(n, t); p.home.x = o.x; p.home.y = o.y; p.home.z = o.z; p.root.scale.setScalar(.74); p.root.visible = abs(o.x) < 4; } return pose.call(this, t, only); };
     s.sfx.push(...[J.one, J.two, J.four, J.three].map(t => ({ n: 'thud', t: t + .7, g: .3 })), ...[J.no11, J.no4, J.no3, J.s14 + .5, J.s23 + .5].map(t => ({ n: 'wrong', t, g: .32 })), { n: 'ding', t: J.fine, g: .4 });
     const k0 = sign_(s, 'VIRTU FINANCIAL', 'Two shelters #347', 7, 2, .11), cam = (ppu, el = 5, x = 0, y = .15, z = 0) => ({ at: [x, y, z], el, h: 1920 / ppu });
-    orbit(s, [[{ t: 0 }, { at: [0, 7, 2], h: 6.04 }, 0], [{ t: 1.0 }, cam(172), 1.8], ['5+-.6', cam(177), 1.1], [{ t: J.quip }, cam(420, 4, .05, QY + .9, QZ), 1]], .1);
+    orbit(s, [[{ t: 0 }, { at: [0, 7, 2], h: 6.04 }, 0], [{ t: 1.0 }, cam(172), 1.8], ['5+-.6', cam(157, 5, 0, .22), 1.1], [{ t: J.quip }, cam(420, 4, .05, QY + .9, QZ), 1]], .1);
     return () => {};
   },
   draw(k) {
