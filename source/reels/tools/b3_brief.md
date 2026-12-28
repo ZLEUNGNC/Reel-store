@@ -28,3 +28,8 @@ The laptop is off. Never run `gpu/look.sh`. Draw sheets here: `python3 reels/too
 - A header of your own needs `max` in `small(...)`, or a long title runs out of its box. Better: keep the style's own header.
 - `s.wt(n, 'end')` is the end of the line, even if the line has the word "end" in it. Its third argument is which one of a repeated word, not a time.
 - `s.wt(n, '1')` also matches 10, 11 and so on: pin it with `#n`, and look at where it lands.
+
+**A fair question** (ZL, 27 Dec, about QQ377). Report the script if any of these is missing:
+- No solution? It must ask "Is it possible?", never "Can you do it?".
+- An order? It must say which end is first and which way things move. Show it too: label the front, or the way out.
+- Every rule the answer needs is said before the pause.

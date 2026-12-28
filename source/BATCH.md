@@ -2,7 +2,33 @@
 
 ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly over the 11 styles and over two endings, on top of the 25 already made.
 
-**State, 27 Dec 4pm (this wins over everything below):**
+**State, 28 Dec 00:40 (this wins over everything below):**
+
+**In the drawing queue now** (last 38 lines of `gpu/queue.txt`):
+- 12 lines, 11 other reworked reels and the lion: QQ383 183 159 437 332 128 48 457 339 259 231 320. The videos on GitHub are the **old** versions. All are on 31 Dec, and must be replaced before that day is scheduled.
+- 26 of the new 120: QQ7 464 477 77 374 279 208 5 202 488 213 146 17 147 479 83 343 58 369 289 366 74 45 350 84 263.
+
+**The 120 for 1 to 3 Jan** ("do what you need for the 120 except drawing", "use 3 workers only to slow usage"). He then stopped the work at 19:20 on 27 Dec and hasn't restarted it, so ask first.
+- All 120 are written, checked by code, captioned and **recorded**. 27 have real word timings. For the other 93: `core/voice.py align`, `kit/heard.py b3`, `kit/ready.py b3`.
+- Scenes: groups 1 to 13 of 33 are done and looked at (52 reels). `kit/GROUPS_b3.md` has every group. 20 groups (68 reels) are left.
+- Groups 14 (clay) and 16 (comic) are half written: the transfer package, not in the repo. Nobody has checked them. Group 15 (village) hasn't started.
+- When a group is finished: `kit/ship.sh`. When all are: `kit/tracker.py b3`, then `kit/plan.py` for 1 to 3 Jan.
+
+**Waiting on his yes: 14 reels to reword** (he said "dont fix yet"; he hasn't answered since). The rules that came from it are at the end of reels/tools/b3_brief.md.
+
+| Reels | State | Problem |
+|---|---|---|
+| QQ10, QQ191, QQ467, QQ37 | drawn, planned 30 and 31 Dec | no solution, but asked as if there is one |
+| QQ493, QQ93 | drawn, planned 30 and 31 Dec | "in order", without saying which end is first |
+| QQ163, QQ337, QQ299 | new | no solution, but asked as if there is one |
+| QQ394, QQ286 | new | which end is first |
+| QQ468 | new | doesn't say you can start in any cave |
+| QQ251 | new | "person 4": fourth in line, or strength 4? |
+| QQ187 | new | doesn't tell you what to do with the tiles |
+
+QQ377, QQ71 and QQ302 have the same fault but are already posted: leave them. QQ10 and QQ191 were taken off 28 Dec for this, and QQ494 and QQ303 went in. QQ337 is held out of the drawing queue. **Don't schedule any of the 14 until they're fixed.** The drawn ones need a new voice line and a redraw (`#2`).
+
+**Older, 27 Dec 4pm:**
 
 - **120 more quant reels for 1 to 3 Jan** (ZL, 3:39pm): 40 a day, 60 with each ending. "do what you need for the 120 except drawing", "use 3 workers only to slow usage". Batch **b3**. State at 4:25pm:
   1. **Done:** all 120 scripts (`kit/short/b3/`), every answer checked by code (`reels/checks/b3_a/b/c.py`), captions, a picture idea for each (`reels/IDEAS_b3.md`).
