@@ -1,6 +1,7 @@
 #!/bin/bash
 # kit/ship.sh "QQ1 QQ2" "message": final timing, full check and every frame (a few at a time, memory is short), commit, add the good ones to the card's queue, push
 cd "$(dirname "$0")/.."; IDS=$1; OK=""
+python3 kit/rules.py gate $IDS || exit 1   # every script is checked for missing rules first
 node core/render.mjs meta | tail -1; set -- "$1" "$2"; MSG=$2
 set -- $IDS
 while [ $# -gt 0 ]; do G="${@:1:3}"; shift $(( $# < 3 ? $# : 3 )); C=$(echo $G | tr ' ' ','); for i in $G; do python3 core/voice.py build $i >/dev/null 2>&1; done; W=1 python3 core/precheck.py $C > /tmp/pre.txt 2>&1; for i in $G; do if grep -E "^(PROBLEM )?$i\b" /tmp/pre.txt | grep -qv "ready"; then grep -E "$i\b" /tmp/pre.txt | head -2 | cut -c1-300; continue; fi; E=$(NODE_OPTIONS=--max-old-space-size=1500 node reels/tools/every.mjs $i 2>&1); echo "$E" | grep -q "every frame fine" && OK="$OK $i" || echo "$i $E" | cut -c1-400; done; grep -E "reels? (are|is) ready" /tmp/pre.txt | tail -1; done

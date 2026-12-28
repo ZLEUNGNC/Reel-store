@@ -1,5 +1,7 @@
 # The 200 quant batch (started 25 Dec 2026)
 
+**Starting a new batch? Read `NEXT_BATCH.md` first: a new chat, and every script checked before any scene.**
+
 ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly over the 11 styles and over two endings, on top of the 25 already made.
 
 **State, 28 Dec 02:10, new Claude (this wins over everything below):**
