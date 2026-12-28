@@ -42,7 +42,7 @@ const lounger = () => {
   o.jaw = jaw; return o; };
 F.QQ11 = lesson({
   skin, n: 14, ask: 4, feats: ['Logic games', 'Brainteasers', 'Interview questions'], mood: 'day', look: look([.55, .8, .92], [.98, .86, .58], { key: [1.08, 1.05, .98] }), post: paper, music: 'surf*.5', cy: [870, 960, 656], y0: 992, rowZ: 46, rowH: 60,
-  facts: [['2@one', 'a frog on', 'every square', 'n'], ['3@jumps', 'jump over 1,', 'not diagonal', 'b'], ['3@home', 'it goes', 'home', 'r']],
+  facts: [['2@one', 'a frog on', 'every square', 'n'], ['3@jumps', 'jump over 1', '', 'b'], ['3@diagonally', 'no', 'diagonals', 'r']],
   work: [['6@2#1', 'frogs needed: {b|2}', '6@4#1', ', {b|4}', '6@8', ', {b|8}', '6@20', ', {b|20}'], ['9@lands', '0.24 + 0.38 = {g|0.62}'], ['10@never', 'the total never goes up'], ['11@1', 'whole beach = exactly {r|1}']], answer: ['12@4', '4 rows'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o;

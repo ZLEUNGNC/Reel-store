@@ -101,7 +101,7 @@ const GAMES = [['B', 'C'], ['B', 'D'], ['C', 'D']], GX = [-245, 0, 245], GY = 18
 const HAND = [[2, 0], [2, 1], [2, 2], [1, 0], [3, 0], [3, 1], [3, 2], [3, 3], null];
 F.QQ299 = lesson({
   skin: SK.call, n: 18, ask: 4, feats: ['Brainteasers', 'Logic games', 'Daily challenges'], mood: 'office', look: LOOK, music: 'funk*.45', cy: [960, 960, 960], y0: 968,
-  facts: [['2@80', 'you', '80 pts', 'g'], ['2@3', 'games left', '3', 'g'], ['3@times', 'they play', '3 times each', 'b'], ['3@level', 'level', 'is fine', 'n']],
+  facts: [['2@3', 'games left', '3', 'g'], ['3@times', 'they play', '3 times each', 'b'], ['3@level', 'level', 'is fine', 'n']],
   work: [['6@3', 'win all 3: ', '6@83', 'you get {g|83}'], ['10@1', 'they can win 1 + ', '10@3', '3 + ', '10@4', '4'], ['11@8', 'room for {g|8 wins}'], ['13@3', 'games: 3 × 3 = ', '13@9', '{r|9}']],
   answer: ['16@no', 'No, not any more'], cast,
   acts: { 1: 'm:smile+rest', 2: 'm:think', 3: 'm:think+count', 4: 'm:worry+chin', 6: 's:happy+cheer, m&l:neutral', 7: 'l:sus+chin, s:smile', 8: 's:think+shrug', 9: 'l:think+point', 10: 's:think+count', 11: 'l:happy, s:smile', 12: 's:think+scratch', 13: 'l:smug+count', 14: 's:worry', 15: 'l:flat+shrug, s:sad', 16: 'm:sad, s:sad, l:flat', 17: 's:smile+show, m&l:sus', 18: 'm:smile, l:laugh, s:smug' },
@@ -211,8 +211,8 @@ F.QQ300 = lesson({
       [[9, w(7, '9'), 0, 188, 9], [5, w(10, '£5'), 9, 188, 5], [7, w(13, '7'), 14, 188, 7], [6, w(7, '£6'), 0, 282, 6], [3, w(7, '£3'), 6, 282, 3], [5, w(13, '£5'), 9, 282, 5]].forEach(([n, t0, a, y, v]) => { if (t > t0 + .15) k.tag(`£${v}`, W(MX(a + n / 2), y * ky), '#08140c', { z: 34, plain: true, k: cl((t - t0 - .15) / .25) }); }); }
     const mid = (str, c, t0, t1) => { if (t >= t0 && t < t1) tag(str, 215, 282, c, { k: cl((t - t0) / .3), z: 40 }); };
     mid('left: £0', 'r', w(8, 'pointless'), w(9, 'But')); mid('left: £5', 'n', w(11, 'free'), w(13, '2')); mid('left: £7', 'n', w(13, '2'), s.u[15].s);
-    if (past('10@hire') && t < w(12)) tag('£0 extra', MX(12.6), 282, 'g', { k: on('10@hire', .3), z: 36 });
-    if (past('14@£6') && t < w(15)) tag('4 − 6 = −2', 215, 235, 'r', { k: on('14@£6', .3), z: 32 });
+    if (past('10@hire') && t < w(11, 'free') - .1) tag('£0 extra', MX(12.6), 282, 'g', { k: on('10@hire', .3), z: 36 });
+    
     slide(k, L, '#ffffff', '#1d3557');
   },
 });
@@ -221,7 +221,7 @@ const DAY = [4, 3, -3, 2, 7, 3, 9, -7, 6, -6], RUN = [4, 7, 4, 6, 13, 16, 25, 18
 F.QQ378 = lesson({
   skin: SK.call, n: 17, ask: 4, feats: ['Brainteasers', 'Interview questions', 'Timed OA prep'], mood: 'office', look: LOOK, music: 'techno*.4', cy: [960, 960, 960], y0: 968,
   facts: [['2@10', 'days', '10', 'g'], ['3@gaps', 'pick a run', 'no gaps', 'b'], ['3@cross', 'cross out', '1 bad day', 'r']],
-  work: [['9@4', 'none crossed out: up to ', '9@25', '25'], ['10@7', 'take the −7: down to ', '10@18', '{r|18}'], ['11@cross', 'cross the −7 out: ', '11@25', 'stays {g|25}'], ['12@6', 'then +6: ', '12@31', '{g|31}']],
+  work: [['9@4', 'none crossed out: up to ', '9@25', '25'], ['10@7', 'take the −7: down to ', '10@18', '{r|18}'], ['11@cross', 'cross the −7 out: ', '11@25', '{g|25}'], ['12@6', 'then +6: ', '12@31', '{g|31}']],
   answer: ['15@31', '31: day 1 to day 9'], cast,
   acts: { 1: 'm:smile+rest', 2: 'm:think', 3: 'm:happy+count', 4: 'm:think+chin', 6: 's:smug+point, m&l:neutral', 7: 'l:sus+chin, s:flat', 8: 'l:happy+show', 9: 's:happy+count', 10: 'l:flat+point, s:worry', 11: 's:happy', 12: 'l:happy', 13: 's:think+stop', 14: 'l:smug', 15: 'm:happy, l:happy, s:happy', 16: 's:smug+show, m&l:sus', 17: 'm:smile, l:laugh, s:smug' },
   set(s) {
@@ -259,7 +259,7 @@ F.QQ378 = lesson({
     for (const [i, v] of [[7, 25], [8, 31], [9, 25]]) if (t >= T2[i]) tag(String(v), DX(i), ROW[1], i === 8 ? 'g' : 'w', { k: cl((t - T2[i]) / .25), z: i === 8 && t >= w(14) ? 44 : 37 });
     // crossing out the −7: the 25 from before it comes straight down
     if (past('11@cross')) cross(7, on('11@cross', .3));
-    if (past('11@stays') && t < w(12)) k.arrow(...W(DX(6) + 6, ROW[0] * ky + 34), ...W(DX(7) - 30, ROW[1] * ky - 8), 'g', 9, { k: on('11@stays', .4) });
+    if (past('11@one') && t < w(12)) k.arrow(...W(DX(6) + 6, ROW[0] * ky + 34), ...W(DX(7) - 30, ROW[1] * ky - 8), 'g', 9, { k: on('11@one', .4) });
     if (past('12@6') && t < w(13)) k.arrow(...W(DX(7) + 6, ROW[1] * ky - 40), ...W(DX(8) - 4, ROW[1] * ky - 40), 'g', 8, { k: on('12@6', .3), h: 18 });
     if (past('13@stop') && t < w(14)) tag('stop', DX(9), -268, 'r', { k: on('13@stop', .25), z: 36 });
     if (past('14@31')) box2(k, ...W(DX(8) - 32, ROW[1] * ky - 36), ...W(DX(8) + 32, ROW[1] * ky + 36), 'g', 8, on('14@31', .3));
