@@ -109,8 +109,8 @@ You might take one out of the biggest bunch. So let's see what happens.
 There are 3 bunches. This one's got 3 in it. This one's got 2. And this one's got 4.
 Look at the bunch of 4. There's a mouldy one at each end. If you take one of them out, the other one still gets everybody. So that saves nothing.
 So you only want a bunch that's got 1 mouldy one in it. Then if you take that out, all of the rest are safe.
-This bunch of 2's only got 1. Take it out, and that saves 1 more. So that's 2 clean ones.
-And this bunch of 3's only got 1 as well. It's on the end. Take it out, and all 3 of them are fine.
+This bunch of 2's only got 1. Take it out, and that saves the other one.
+And this bunch of 3's only got 1 as well. It's on the end. Take it out, and that saves the other 2.
 So don't go for the biggest bunch. Go for the biggest one with just 1 problem.
 So the answer is this one. Number 0.
 w: I'd just make jam.
@@ -120,7 +120,7 @@ Each row has to go up, all the way along. And you're allowed to swap the 2 that 
 ? What's the fewest swaps?
 The top row goes 1, 3, 5, 4. So it's fine until the end. Then it goes down.
 The bottom one goes 1, 2, 3, 7. That one's already fine.
-So the problem's right here. 5, and then 4. You can fix it by swapping either of them.
+So the problem's right here. 5, and then 4. So one of these 2 pairs has to swap.
 Try swapping the last pair. Now the top one ends in 7. 1, 3, 5, 7. That goes up all the way.
 But you've changed the bottom row as well. So check that. It's 1, 2, 3, 4. That's fine too.
 You always have to check both rows, because every swap changes both of them.
@@ -129,7 +129,7 @@ So the answer is 1 swap.
 y: Mine's melting.
 ## 225 A CS | How big is the lake | t=grandpa
 Here are some hills, 5 squares by 5. The numbers are how high they are. Then it rains, and it doesn't stop.
-Water fills up any dip, until it spills over the edge. But it can't get out diagonally.
+Water fills up any dip, until it spills over the edge. But it can't get out diagonally. And 1 square of water that's 1 deep, counts as 1.
 ? How much water stays there?
 In the middle, there are 4 low squares, all joined up. 2, 1, 1 and 2. So that's where the lake's going to be.
 Now, how high can the water get? It doesn't matter how tall most of the hills are. All that matters is the lowest gap.

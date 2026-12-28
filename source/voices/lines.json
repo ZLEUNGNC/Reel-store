@@ -42583,5 +42583,25 @@
 "file": "rp_2854973b9641",
 "voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
 "text": "What's the fewest moves it takes?"
+},
+{
+"file": "rp_d70aac166c1a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "This bunch of two's only got one. Take it out, and that saves the other one."
+},
+{
+"file": "rp_a7dbc3b69ca2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And this bunch of three's only got one as well. It's on the end. Take it out, and that saves the other two."
+},
+{
+"file": "rp_06ebf88fa0c2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the problem's right here. five, and then four. So one of these two pairs has to swap."
+},
+{
+"file": "rp_6b625bbcb363",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Water fills up any dip, until it spills over the edge. But it can't get out diagonally. And one square of water that's one deep, counts as one."
 }
 ]

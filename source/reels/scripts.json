@@ -64794,16 +64794,16 @@
 },
 {
 "who": "n",
-"text": "This bunch of {two|2}'s only got {one|1}. Take it out, and that saves {one|1} more. So that's {two|2} clean ones.",
+"text": "This bunch of {two|2}'s only got {one|1}. Take it out, and that saves the other one.",
 "files": [
-"rp_9493edc0dde9"
+"rp_d70aac166c1a"
 ]
 },
 {
 "who": "n",
-"text": "And this bunch of {three|3}'s only got {one|1} as well. It's on the end. Take it out, and all {three|3} of them are fine.",
+"text": "And this bunch of {three|3}'s only got {one|1} as well. It's on the end. Take it out, and that saves the other {two|2}.",
 "files": [
-"rp_ce295370bbf2"
+"rp_a7dbc3b69ca2"
 ]
 },
 {
@@ -64897,9 +64897,9 @@
 },
 {
 "who": "n",
-"text": "So the problem's right here. {five|5}, and then {four|4}. You can fix it by swapping either of them.",
+"text": "So the problem's right here. {five|5}, and then {four|4}. So one of these {two|2} pairs has to swap.",
 "files": [
-"rp_fe549ade501d"
+"rp_06ebf88fa0c2"
 ]
 },
 {
@@ -64979,9 +64979,9 @@
 },
 {
 "who": "n",
-"text": "Water fills up any dip, until it spills over the edge. But it can't get out diagonally.",
+"text": "Water fills up any dip, until it spills over the edge. But it can't get out diagonally. And {one|1} square of water that's {one|1} deep, counts as {one|1}.",
 "files": [
-"rp_4ae52d6d8202"
+"rp_6b625bbcb363"
 ]
 },
 {

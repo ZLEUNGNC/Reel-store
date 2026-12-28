@@ -144,8 +144,8 @@ n: You might take one out of the biggest bunch. So let's see what happens.
 n: There are {three|3} bunches. This one's got {three|3} in it. This one's got {two|2}. And this one's got {four|4}.
 n: Look at the bunch of {four|4}. There's a mouldy one at each end. If you take one of them out, the other one still gets everybody. So that saves nothing.
 n: So you only want a bunch that's got {one|1} mouldy one in it. Then if you take that out, all of the rest are safe.
-n: This bunch of {two|2}'s only got {one|1}. Take it out, and that saves {one|1} more. So that's {two|2} clean ones.
-n: And this bunch of {three|3}'s only got {one|1} as well. It's on the end. Take it out, and all {three|3} of them are fine.
+n: This bunch of {two|2}'s only got {one|1}. Take it out, and that saves the other one.
+n: And this bunch of {three|3}'s only got {one|1} as well. It's on the end. Take it out, and that saves the other {two|2}.
 n: So don't go for the biggest bunch. Go for the biggest one with just {one|1} problem.
 n: So the answer is this one. Number {zero|0}.
 w: I'd just make jam.
@@ -159,7 +159,7 @@ n: What's the fewest swaps?
 n: Pause the video, put your answer in the comments, and follow for more puzzles.
 n: The top row goes {one|1}, {three|3}, {five|5}, {four|4}. So it's fine until the end. Then it goes down.
 n: The bottom one goes {one|1}, {two|2}, {three|3}, {seven|7}. That one's already fine.
-n: So the problem's right here. {five|5}, and then {four|4}. You can fix it by swapping either of them.
+n: So the problem's right here. {five|5}, and then {four|4}. So one of these {two|2} pairs has to swap.
 n: Try swapping the last pair. Now the top one ends in {seven|7}. {one|1}, {three|3}, {five|5}, {seven|7}. That goes up all the way.
 n: But you've changed the bottom row as well. So check that. It's {one|1}, {two|2}, {three|3}, {four|4}. That's fine too.
 n: You always have to check both rows, because every swap changes both of them.
@@ -171,7 +171,7 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 voices n=calm t=grandpa
 n: Citadel Securities asked this question in a real interview.
 n: Here are some hills, {five|5} squares by {five|5}. The numbers are how high they are. Then it rains, and it doesn't stop.
-n: Water fills up any dip, until it spills over the edge. But it can't get out diagonally.
+n: Water fills up any dip, until it spills over the edge. But it can't get out diagonally. And {one|1} square of water that's {one|1} deep, counts as {one|1}.
 n: How much water stays there?
 n: Pause the video, try it yourself, and follow for more problems.
 n: In the middle, there are {four|4} low squares, all joined up. {two|2}, {one|1}, {one|1} and {two|2}. So that's where the lake's going to be.
