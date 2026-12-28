@@ -14,6 +14,13 @@ ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly 
 - Groups 14 (clay) and 16 (comic) are half written: the transfer package, not in the repo. Nobody has checked them. Group 15 (village) hasn't started.
 - When a group is finished: `kit/ship.sh`. When all are: `kit/tracker.py b3`, then `kit/plan.py` for 1 to 3 Jan.
 
+**To finish the 120, in this order:**
+1. **26 scenes are finished but not in the drawing queue:** QQ22 QQ367 QQ158 QQ78 QQ89 QQ337 QQ121 QQ18 QQ206 QQ39 QQ12 QQ319 QQ370 QQ347 QQ163 QQ214 QQ15 QQ447 QQ397 QQ101 QQ451 QQ219 QQ245 QQ376 QQ358 QQ301. Apart from QQ337 they still have estimated timings. Run `ONLY=QQ..,QQ.. python3 core/voice.py align`, `python3 kit/heard.py b3`, `python3 kit/ready.py b3`, look again at quick moments, then `kit/ship.sh`. QQ163 and QQ337 wait for their new wording.
+2. **Reword the 8 new ones** in the table below, if he says yes, **before** drawing their scenes: QQ163 QQ187 QQ251 QQ286 QQ299 QQ337 QQ394 QQ468. Change `kit/short/b3/STYLE.txt`, run `kit/gen.py b3`, `voices/add_quant.py`, push once. The changed lines get recorded.
+3. **68 scenes to make**, groups 14 to 33 in `kit/GROUPS_b3.md`, 3 writers at a time (section 9 of the handover has the prompt): QQ44 QQ293 QQ148 QQ38 QQ70 QQ182 QQ287 QQ334 QQ330 QQ443 QQ393 QQ394 QQ491 QQ99 QQ425 QQ433 QQ11 QQ143 QQ252 QQ498 QQ407 QQ416 QQ388 QQ484 QQ242 QQ72 QQ454 QQ408 QQ275 QQ439 QQ281 QQ116 QQ144 QQ299 QQ300 QQ378 QQ468 QQ273 QQ251 QQ29 QQ123 QQ459 QQ237 QQ269 QQ465 QQ280 QQ52 QQ223 QQ181 QQ286 QQ448 QQ6 QQ327 QQ81 QQ160 QQ476 QQ225 QQ361 QQ184 QQ154 QQ312 QQ59 QQ345 QQ85 QQ187 QQ296 QQ145 QQ190. Ideas are in `reels/IDEAS_b3.md`, exact numbers in `reels/checks/b3_*.py`. Look at every sheet, fix, `kit/ship.sh`, mark "seen".
+4. He opens the drawing window. Fetch, check, put on `quant-reels`.
+5. `kit/tracker.py b3`, pick 29 unused normal reels, `kit/plan.py` for 1 to 3 Jan with the gym post at 9:00 on 1 Jan. Schedule only the days he names.
+
 **Waiting on his yes: 14 reels to reword** (he said "dont fix yet"; he hasn't answered since). The rules that came from it are at the end of reels/tools/b3_brief.md.
 
 | Reels | State | Problem |
