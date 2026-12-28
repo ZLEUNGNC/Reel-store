@@ -71,7 +71,7 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 voices n=calm d=scot
 n: {Q R T|QRT} asked this question in a real interview.
 n: There's a beach full of frogs. There's one on every square, all the way down. And they all want to get up past this line.
-n: There's only {one|1} kind of move. A frog jumps over the one next to it, onto an empty square. And the one it jumped over goes home.
+n: There's only {one|1} kind of move. A frog jumps over the one next to it, onto an empty square. It can't go diagonally. And the one it jumped over goes home.
 n: How far past the line can any of them get?
 n: Pause the video, try it yourself, and follow for more puzzles.
 n: To get {one|1} row up, you need {two|2} frogs. For {two|2} rows, you need {four|4}. For {three|3} rows, it's {eight|8}. And for {four|4} rows, it's {twenty|20}.
@@ -87,7 +87,7 @@ n: And that's about it. Now lock in, and practise the next one at simplytk.com. 
 voices n=calm h=liz
 n: {World Quant|WorldQuant} asked this question in a real interview.
 n: Here's a hilly field, {four|4} squares by {four|4}. The number on each square's how high it is.
-n: Water can run to a square next door. But only if it's lower. It can't go up, and it can't go along the flat.
+n: Water can run to a square next door, but not diagonally. And only if it's lower. It can't go up, and it can't go along the flat.
 n: What's the longest path that water can take?
 n: Pause the video, try it yourself, and follow for more puzzles.
 n: You could start from every square, and try every way down. But you'd be doing the same bits again and again.

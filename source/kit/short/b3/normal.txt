@@ -126,7 +126,7 @@ So the answer is 15.
 s: I can't actually swim.
 ## 1 A SP | Get out in time | g=scot
 Your house is on fire. You're in one corner, and the way out's in the opposite one.
-You walk 1 square a minute. And every minute, the fire spreads to all of the squares next to it. But nothing gets through the walls.
+You walk 1 square a minute. And every minute, the fire spreads to all of the squares next to it. Nothing goes diagonally, or through the walls.
 You can't be on the same square as the fire. But if you both get to the way out together, you just make it.
 ? How many minutes can you wait, before you have to go?
 The way out's 10 steps from you. And it takes the fire 13 minutes to get there. So it looks like you can wait for 3.

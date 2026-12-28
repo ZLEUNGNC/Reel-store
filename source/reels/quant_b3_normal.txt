@@ -168,7 +168,7 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 voices n=calm g=scot
 n: Squarepoint asked this question in a real interview.
 n: Your house is on fire. You're in one corner, and the way out's in the opposite one.
-n: You walk {one|1} square a minute. And every minute, the fire spreads to all of the squares next to it. But nothing gets through the walls.
+n: You walk {one|1} square a minute. And every minute, the fire spreads to all of the squares next to it. Nothing goes diagonally, or through the walls.
 n: You can't be on the same square as the fire. But if you both get to the way out together, you just make it.
 n: How many minutes can you wait, before you have to go?
 n: Pause the video, try it yourself, and follow for more problems.

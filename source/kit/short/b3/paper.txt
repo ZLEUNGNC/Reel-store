@@ -53,7 +53,7 @@ So the answer is 2 moves.
 d: Those are for sitting on.
 ## 11 A QR | Frogs up the beach | d=scot
 There's a beach full of frogs. There's one on every square, all the way down. And they all want to get up past this line.
-There's only 1 kind of move. A frog jumps over the one next to it, onto an empty square. And the one it jumped over goes home.
+There's only 1 kind of move. A frog jumps over the one next to it, onto an empty square. It can't go diagonally. And the one it jumped over goes home.
 ? How far past the line can any of them get?
 To get 1 row up, you need 2 frogs. For 2 rows, you need 4. For 3 rows, it's 8. And for 4 rows, it's 20.
 So for 5 rows, you'd think you just need a lot more frogs. And there are as many as you like.
@@ -65,7 +65,7 @@ So the answer is 4 rows. The fifth one's impossible.
 d: I'm fine down here.
 ## 143 B WQ | The longest stream | h=liz
 Here's a hilly field, 4 squares by 4. The number on each square's how high it is.
-Water can run to a square next door. But only if it's lower. It can't go up, and it can't go along the flat.
+Water can run to a square next door, but not diagonally. And only if it's lower. It can't go up, and it can't go along the flat.
 ? What's the longest path that water can take?
 You could start from every square, and try every way down. But you'd be doing the same bits again and again.
 So start at the bottom instead. The 0's the lowest. Water can't leave it. So write a 1 on it. That's a path of just 1 square.

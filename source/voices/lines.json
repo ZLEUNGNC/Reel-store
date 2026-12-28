@@ -42503,5 +42503,20 @@
 "file": "rp_5e7d356598d4",
 "voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
 "text": "You're typing a message. It's got nine words, and the screen's only ten letters wide. And a space counts as a letter."
+},
+{
+"file": "rp_4caabaafbdcd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You walk one square a minute. And every minute, the fire spreads to all of the squares next to it. Nothing goes diagonally, or through the walls."
+},
+{
+"file": "rp_e43f149a4ea5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There's only one kind of move. A frog jumps over the one next to it, onto an empty square. It can't go diagonally. And the one it jumped over goes home."
+},
+{
+"file": "rp_284aeda0c6b1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Water can run to a square next door, but not diagonally. And only if it's lower. It can't go up, and it can't go along the flat."
 }
 ]

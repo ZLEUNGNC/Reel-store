@@ -63692,9 +63692,9 @@
 },
 {
 "who": "n",
-"text": "You walk {one|1} square a minute. And every minute, the fire spreads to all of the squares next to it. But nothing gets through the walls.",
+"text": "You walk {one|1} square a minute. And every minute, the fire spreads to all of the squares next to it. Nothing goes diagonally, or through the walls.",
 "files": [
-"rp_d5f5ac0066b1"
+"rp_4caabaafbdcd"
 ]
 },
 {
@@ -64291,9 +64291,9 @@
 },
 {
 "who": "n",
-"text": "There's only {one|1} kind of move. A frog jumps over the one next to it, onto an empty square. And the one it jumped over goes home.",
+"text": "There's only {one|1} kind of move. A frog jumps over the one next to it, onto an empty square. It can't go diagonally. And the one it jumped over goes home.",
 "files": [
-"rp_27a6ec5f3d0e"
+"rp_e43f149a4ea5"
 ]
 },
 {
@@ -64401,9 +64401,9 @@
 },
 {
 "who": "n",
-"text": "Water can run to a square next door. But only if it's lower. It can't go up, and it can't go along the flat.",
+"text": "Water can run to a square next door, but not diagonally. And only if it's lower. It can't go up, and it can't go along the flat.",
 "files": [
-"rp_9d9368ee5539"
+"rp_284aeda0c6b1"
 ]
 },
 {
