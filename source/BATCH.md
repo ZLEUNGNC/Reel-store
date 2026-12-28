@@ -6,7 +6,7 @@ ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly 
 
 **State, 28 Dec 02:10, new Claude (this wins over everything below):**
 
-- **28 Dec, 11:40am: 29 Dec is scheduled on Coconut** (50 posts, 8:45 to 21:00, posts 837 to 886). 30 Dec to 3 Jan still need ZL's yes for each day. **Never reuse scene layouts to save usage: ZL wants reels kept different.** Left of the 120: check and upload 12 drawn ones (QQ119 154 195 297 312 327 345 361 448 59 6 81), ship QQ476 225 184 85 157, fix QQ160 (`11@all` cue) and re-time QQ187, finish b6_call_3 (QQ296 145 190).
+- **28 Dec, noon: batch b3 is FINISHED.** All 120 are drawn, checked, on `quant-reels` and in the tracker. **29 Dec to 3 Jan is all scheduled on Coconut** (301 posts, 8:45 to 21:00, plans in `plan-28-31-dec.csv` and `plan-1-3-jan.csv`). Nothing is planned after 3 Jan. Coconut only lists the next 200 posts. Nobody has listened to the 120. The six repeats taken out are in `kit/short/later/`. **Never reuse scene layouts to save usage: ZL wants reels kept different.**
 - ZL said yes at 01:45 to **rewording 17** (the 14 below plus QQ22 kilometres, QQ433 what counts as one, QQ237 is it possible) and to **swapping 6 repeats**: QQ343 QQ12 QQ214 QQ213 QQ464 QQ293 are out of b3, kept in `kit/short/later/` for later in January. In their places, same style, firm and ending: QQ119 QQ195 QQ157 QQ297 QQ1 QQ172. QQ72 and QQ327, which do work, now also ask "Is it possible".
 - The laptop drew all 38 at 00:44 to 00:56. The 12 clearer ones for 31 Dec have been looked at and **are on `quant-reels`** in place of the old ones.
 - Redraw: QQ74 (firm's name ran over a roof). The six old ones QQ10 QQ191 QQ467 QQ37 QQ493 QQ93 need `#2` once their new line is recorded.
