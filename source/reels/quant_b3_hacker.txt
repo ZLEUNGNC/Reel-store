@@ -138,7 +138,7 @@ voices n=calm c=scot
 n: Old Mission asked this question in a real interview.
 n: There's a lock with {seven|7} rings on a bar. You need to get them all off.
 n: You can always take the first ring off, or put it back on. But for any other ring, the one just before it has to be on, and all of the ones before that have to be off.
-n: How many moves does it take?
+n: What's the fewest moves it takes?
 n: Pause the video, put your answer in the comments, and follow for more problems.
 n: Start small. With {one|1} ring, it's {one|1} move. With {two|2} rings, take the second one off first. Then the first one. That's {two|2}.
 n: Now do {three|3}. To get ring {three|3} off, ring {two|2} has to be on, and ring {one|1} has to be off. So take ring {one|1} off. Then ring {three|3}.

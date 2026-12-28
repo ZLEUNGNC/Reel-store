@@ -104,7 +104,7 @@ r: Have you tried turning it off and on?
 ## 6 B OM | Seven rings | c=scot
 There's a lock with 7 rings on a bar. You need to get them all off.
 You can always take the first ring off, or put it back on. But for any other ring, the one just before it has to be on, and all of the ones before that have to be off.
-? How many moves does it take?
+? What's the fewest moves it takes?
 Start small. With 1 ring, it's 1 move. With 2 rings, take the second one off first. Then the first one. That's 2.
 Now do 3. To get ring 3 off, ring 2 has to be on, and ring 1 has to be off. So take ring 1 off. Then ring 3.
 But now ring 1 needs to go back on, so that you can move ring 2. So you're undoing the thing you just did.
