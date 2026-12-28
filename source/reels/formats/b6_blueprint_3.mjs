@@ -175,7 +175,7 @@ F.QQ123 = lesson({
 const Gd = 1.8, FR = [[1, 0], [1, 1], [2, 2], [0, 2], [-1, 1]].map(([x, y]) => [x * Gd, y * Gd]), BUD = [-1.02, -.05], AN = [0, 45, 45, 90, 135], CR = 4.7;
 F.QQ459 = lesson({
   ...BASE, n: 15, ask: 4, music: 'funk*.45', cy: [930, 960, 662],
-  facts: [['2@quarter', 'camera', '90°', 'g'], ['3@6', 'friends', '6', 'b'], ['3@next', 'beside you', '1', 'n']],
+  facts: [['2@quarter', 'camera', '90°', 'g'], ['3@next', 'beside you', '1', 'n'], ['3@edge', 'on the edge', 'counts', 'b']],
   cast: { y: ['s3 h:crop/brown t:tee/white l:navy f:brown nomark', 0, 0, 0, { look: 'none' }], f: ['s2 h:pigtails/brown t:dress/red l:navy f:brown lash nomark', BUD[0], -BUD[1], 0, { look: 'none' }],
     a: ['s4 h:spiky/black t:hoodie/yellow l:navy f:brown nomark', FR[0][0], -FR[0][1], 0, { look: 'none' }], b: ['s6 h:curly/black t:tee/teal l:navy f:brown nomark', FR[1][0], -FR[1][1], 0, { look: 'none' }], c: ['s1 h:long/blond t:puffer/purple l:navy f:brown lash nomark', FR[2][0], -FR[2][1], 0, { look: 'none' }], d: ['s5 h:afro/black t:shirt/green l:navy f:brown nomark', FR[3][0], -FR[3][1], 0, { look: 'none' }], e: ['s2 h:quiff/ginger t:stripe/orange/white l:navy f:brown nomark', FR[4][0], -FR[4][1], 0, { look: 'none' }] },
   acts: { 1: 'y:happy+phone, f:grin+thumbs, a:smile+wave, b:happy+rest, c:smile+wave, d:grin+rest, e:happy+wave', 3: 'f:grin+wave', 4: 'y:think+phone', 6: 'y:focus+phone, a:smile+rest, c:smile+rest, e:smile+rest, f:smile+rest', 13: 'y:happy+phone, a:happy+cheer, b:happy+cheer, c:happy+wave, d:happy+cheer, f:grin+cheer', 14: 'f:sleep+shrug+look>cam', 15: 'f:sleep+rest+look>cam' },

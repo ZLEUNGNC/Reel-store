@@ -193,7 +193,7 @@ const thing = i => { const o = new THREE.Group();
   return o; };
 F.QQ465 = lesson({
   skin: skinOf('80,30,40'), n: 15, ask: 4, feats: ['Quant puzzles', 'Logic games', 'Timed OA prep'], step: 12, mood: 'pastel', look: look([.95, .55, .48], [.98, .74, .62]), music: 'quirky*.6', cy: [850, 940, 665], y0: 1045, factY: 1476, rowZ: 46, rowH: 60,
-  facts: [['2@3', 'bags', '3, in order', 'g'], ['3@strain', 'strain', 'first + last', 'b']],
+  facts: [['2@3', 'bags', '3, in order', 'g'], ['3@strain', 'strain', 'first + last', 'b'], ['3@twice', '1 thing', 'counts twice', 'r']],
   work: [['7@2', 'the 2 ends count: {g|1 + 1}'], ['9@cut', 'a cut costs its 2 neighbours'], ['11@cheapest', '2 cheapest cuts: {n|4 + 5 = 9}'], ['12@11', '9 + 1 + 1 = {g|11}']], answer: ['13@11', 'lowest total strain: 11'],
   set(s) {
     const w = (n, q) => s.wt(n, q);

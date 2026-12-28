@@ -18,7 +18,7 @@ const CX = i => (i - 3.5) * 2;
 F.QQ468 = lesson({
   ...COMMON, n: 15, ask: 4, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'day', music: 'spy*.55', cy: [880, 990, 718],
   look: { sun: [-.4, .7, .6], key: [1.25, 1.15, 1.0], sky: [.55, .6, .78], ground: [.3, .28, .3], bloom: .12, vig: .2, exp: 1.02 },
-  facts: [['2@6', 'caves', '6', 'g'], ['2@air', 'air', 'in 1 and 6', 'g'], ['3@2', 'hook', '2 caves', 'b'], ['3@back', 'end', 'where you start', 'n']],
+  facts: [['2@6', 'caves', '6', 'g'], ['2@both', 'you need', 'both tanks', 'g'], ['3@2', 'hook', '2 caves', 'b'], ['3@back', 'end', 'where you start', 'n']],
   work: [['6@10', 'touch both tanks: {r|10} tunnels'], ['8@3', 'tank 1: get to cave {g|3}'], ['8@4', 'tank 6: get to cave {g|4}'], ['12@twice', '1 tunnel × 2 = {n|2}']], answer: ['13@2', '2 tunnels'],
   cast: { p: ['s2 h:side/sand t:shirt/yellow l:navy f:brown mo:sand nomark', 0, 0, 0, { to: 'cam' }] },
   acts: { 2: 'p:happy', 5: 'p:think', 14: 'p:happy+show', 15: 'p:happy+show' },
@@ -299,7 +299,7 @@ F.QQ1 = lesson({
   ...COMMON, skin: pill, n: 16, ask: 5, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'night', music: 'quirky*.55', cy: [850, 960, 725], y0: 1090, rowH: 48,
   look: { sun: [-.45, .8, .4], key: [1.2, 1.1, 1.0], sky: [.55, .55, .72], ground: [.34, .3, .3], bloom: .2, vig: .22, exp: 1.0 },
   facts: [['3@1', 'you', '1 a minute', 'b'], ['3@fire', 'fire', 'spreads 1', 'r'], ['3@diagonally', 'no', 'diagonals', 's'], ['4@together', 'door tie', 'ok', 'n']],
-  work: [['7@3', 'door: you {b|10}, fire {r|13}. Wait 3?'], ['9@6', 'gap: you {b|3}, fire {r|6}'], ['10@6', 'wait 3: both at the gap at {r|6}'], ['11@5', 'wait 2: you 5, fire 6']], answer: ['14@2', 'wait 2 minutes'],
+  work: [['7@3', 'door: you {b|10}, fire {r|13}. Wait 3?'], ['9@6', 'gap: you {b|3}, fire {r|6}'], ['10@6', 'wait 3: you 6, fire {r|6}'], ['11@5', 'wait 2: you 5, fire 6']], answer: ['14@2', 'wait 2 minutes'],
   cast: { g: ['s2 h:crop/ginger t:tee/royal l:navy f:black beard:ginger nomark', 0, 0, 0, { to: 'cam' }] },
   acts: { 2: 'g:scared', 5: 'g:worry', 7: 'g:think', 10: 'g:worry, g:shock@share', 11: 'g:focus', 12: 'g:happy@never', 14: 'g:happy', 15: 'g:flat+point', 16: 'g:flat+rest' },
   set(s) {
@@ -331,7 +331,7 @@ F.QQ1 = lesson({
     s.sfx.push({ n: 'fire', t: w(2, 'fire') - .2, g: .4 }, { n: 'wrong', t: a2, g: .35 }, { n: 'ding', t: c1, g: .45 }, { n: 'creak', t: w(12, 'never'), g: .35 });
     const q = U(15).s - .9; s.labA = t => 1 - cl((t - q) / .3);
     const BZ = -7, bs = board(s, 'SQUAREPOINT CAPITAL', 'Get out in time #1', 0, 9, BZ, 6.4, 3.4, { bg: '#10131f', frame: '#ffca45' });
-    orbit(s, [signKey(0, 9, BZ, 6.4), [{ t: .95 }, { at: [0, 0, .1], az: 0, el: 56, h: 22, fov: 30 }, 1.9], [{ t: U(6).e - .5 }, { at: [0, 0, .1], az: 0, el: 56, h: 23.6, fov: 30 }, 1.0], [{ t: q }, { at: [GX(5) - .2, .7, E + 1.3], az: -8, el: 20, h: 8, fov: 30 }, 1.2]], .08);
+    orbit(s, [signKey(0, 9, BZ, 6.4), [{ t: .95 }, { at: [0, 0, .1], az: 0, el: 56, h: 22, fov: 30 }, 1.9], [{ t: U(6).e - .5 }, { at: [0, 0, .1], az: 0, el: 56, h: 25.2, fov: 30 }, 1.0], [{ t: q }, { at: [GX(5) - .2, .7, E + 1.3], az: -8, el: 20, h: 8, fov: 30 }, 1.2]], .08);
     return t => {
       bs(t); const eye = V3(s.cams.path(t).eye), f = Fv(t), p = Pv(t), out = Ov(t);
       const lit = cl((t - w(2, 'fire') + .3) / .4);
@@ -379,7 +379,7 @@ F.QQ1 = lesson({
       const fq = cl((t - D_.a1) / Math.max(.4, D_.a2 - D_.a1));
       if (t < D_.a1) top(`you wait: minute ${Math.min(3, 1 + Math.floor(cl((t - D_.a0) / Math.max(.3, D_.a1 - D_.a0)) * 3))}`, 'w', fade(t, D_.a0));
       else if (t < D_.a2) top('then you walk', 'b');
-      else { top('minute 6: you and the fire', 'r'); const a = at(3, 0); k.cross(a[0] + 105, a[1], 36, 'r', cl((t - D_.a2 + .05) / .3), 16); }
+      else { top('minute 6: the fire is there', 'r'); const a = at(3, 0); k.cross(a[0] + 105, a[1], 36, 'r', cl((t - D_.a2 + .05) / .3), 16); }
       for (let i = 1; i <= 3; i++) { const q = cl(fq * 3 - i + 1); if (q > 0) arrow(PATH[i - 1], PATH[i], 'b', .8, q); disc(PATH[i], String(3 + i), -26, 'b', cl(fq * 3 - i + 1)); }
       for (let i = 1; i <= 6; i++) { const q = cl(fq * 6 - i + 1); if (q > 0 && i < 6) arrow(FPATH[i - 1], FPATH[i], 'r', .8, q); disc(FPATH[i], String(i), 26, 'r', q); }
     }
