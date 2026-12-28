@@ -42603,5 +42603,10 @@
 "file": "rp_6b625bbcb363",
 "voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
 "text": "Water fills up any dip, until it spills over the edge. But it can't get out diagonally. And one square of water that's one deep, counts as one."
+},
+{
+"file": "deep_34bdecd470f2",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "You need a five digit code. You can take numbers off either strip, and you can skip some. But each strip has to stay in its own order."
 }
 ]

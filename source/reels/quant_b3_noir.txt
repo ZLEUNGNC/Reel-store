@@ -136,7 +136,7 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 voices n=deep r=jack
 n: Citadel asked this question in a real interview.
 n: There are {two|2} strips of paper. One says {three|3}, {four|4}, {six|6}, {five|5}. And the other one says {nine|9}, {one|1}, {two|2}, {five|5}, {eight|8}, {three|3}.
-n: You need a {five|5} digit code. You can take numbers off either strip. But each strip has to stay in its own order.
+n: You need a {five|5} digit code. You can take numbers off either strip, and you can skip some. But each strip has to stay in its own order.
 n: What's the biggest code you can make?
 n: Pause the video, put your answer in the comments, and follow for more puzzles.
 n: The first digit matters the most. So get the biggest one that you can. That's the {nine|9}.

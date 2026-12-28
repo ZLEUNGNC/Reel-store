@@ -62206,9 +62206,9 @@
 },
 {
 "who": "n",
-"text": "You need a {five|5} digit code. You can take numbers off either strip. But each strip has to stay in its own order.",
+"text": "You need a {five|5} digit code. You can take numbers off either strip, and you can skip some. But each strip has to stay in its own order.",
 "files": [
-"deep_d6b384e90c3a"
+"deep_34bdecd470f2"
 ]
 },
 {

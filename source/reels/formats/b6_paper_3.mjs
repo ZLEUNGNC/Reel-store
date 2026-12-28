@@ -34,7 +34,7 @@ F.QQ160 = lesson({
   skin, n: 15, ask: 4, feats: ['Logic games', 'Brainteasers', 'Interview questions'], mood: 'day', look: look([.86, .7, .52], [.94, .82, .62], { key: [1.08, 1.04, .98] }), post: paper, music: 'folk*.6', cy: [850, 930, 668], y0: 992, rowZ: 46, rowH: 60,
   cast: { w: ['s3 h:bob/brown t:apron/red l:navy f:black nomark lash', 0, 0, 0, { to: 'cam', arm: 'hold' }] }, acts: { 14: 'w:smug+hold' },
   facts: [['2@9', '', '9 strawberries'], ['3@4', '', '4 mouldy', 'r'], ['4@1', 'take out', '1', 'g']],
-  work: [['8@nothing', 'bunch of 4: saves {r|0}'], ['10@saves', 'bunch of 2: saves {g|1}'], ['11@fine', 'bunch of 3: saves {g|2}'], ['12@biggest#2', 'biggest bunch with {g|1} mouldy']], answer: ['13@0', 'number 0'],
+  work: [['8@nothing', 'bunch of 4: saves {r|0}'], ['10@saves', 'bunch of 2: saves {g|1}'], ['11@saves', 'bunch of 3: saves {g|2}'], ['12@biggest#2', 'biggest bunch with {g|1} mouldy']], answer: ['13@0', 'number 0'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o;
     // a checked cloth, and the punnet
@@ -56,7 +56,7 @@ F.QQ160 = lesson({
     const outK = (i, t) => OUT.reduce((v, [j, a, b]) => j !== i ? v : Math.max(v, eio(cl((t - a) / .55)) * (1 - eio(cl((t - b) / .45)))), 0);
     const mk = (i, t) => along(M[i], t);
     s.T = { outK, mk, tm, td };
-    s.sfx.push({ n: 'pop', t: tm, g: .4 }, { n: 'wrong', t: w(8, 'nothing'), g: .35 }, ...OUT.map(o => ({ n: 'swish', t: o[1], g: .35 })), { n: 'ding', t: w(10, 'saves'), g: .4 }, { n: 'ding', t: w(11, 'fine'), g: .5 }, { n: 'slide', t: sp, g: .3 });
+    s.sfx.push({ n: 'pop', t: tm, g: .4 }, { n: 'wrong', t: w(8, 'nothing'), g: .35 }, ...OUT.map(o => ({ n: 'swish', t: o[1], g: .35 })), { n: 'ding', t: w(10, 'saves'), g: .4 }, { n: 'ding', t: w(11, 'saves'), g: .5 }, { n: 'slide', t: sp, g: .3 });
     const rest = { at: [0, 0, 0], az: 0, el: 1, fov: 34, h: 16 }; orbit(s, keys([0, 0, 0], 1, rest, 15.4), .05);
     const sg = signboard(s, 'IMC TRADING', 'Saving the strawberries #160', [0, 0, 0], 1);
     // the jam jar she's holding
@@ -149,7 +149,7 @@ F.QQ476 = lesson({
       let lit = [[1, 1, 1, 1], [1, 1, 1, 1]]; const L = s.u, only = F_ => lit = [0, 1].map(r => [0, 1, 2, 3].map(c => F_(r, c))), seq = (n, qs) => qs.filter(q => t >= w(n, q) - .08).length;
       if (during(t, L[5].s, L[6].s)) { const n = seq(6, ['1', '3', '5', '4']); if (n) only((r, c) => r ? 0 : c === n - 1 ? 2 : c < n ? 1 : 0); if (t > w(6, 'down', -.1)) only((r, c) => r ? 0 : c > 1 ? 2 : 1); }
       if (during(t, L[6].s, L[7].s)) { const n = seq(7, ['1', '2', '3', '7']); only((r, c) => !r ? 0 : c === n - 1 && t < w(7, 'already') ? 2 : 1); }
-      if (during(t, L[7].s, L[8].s)) only((r, c) => !r && (c === 2 || c === 3) ? 2 : t > w(8, 'either', -.3) && c > 1 ? 1 : 0);
+      if (during(t, L[7].s, L[8].s)) only((r, c) => !r && (c === 2 || c === 3) ? 2 : t > w(8, 'pairs', -.3) && c > 1 ? 1 : 0);
       if (during(t, L[8].s, L[9].s)) { const n = seq(9, ['1', '3#1', '5', '7#2']); only((r, c) => n ? (r ? 0 : c === n - 1 && t < w(9, 'goes') ? 2 : c < n ? 1 : 0) : c === 3 ? 1 : 0); }
       if (during(t, L[9].s, L[10].s)) { const n = seq(10, ['1', '2', '3', '4']); only((r, c) => !r ? 0 : c === n - 1 && t < w(10, "That's") ? 2 : 1); }
       if (during(t, L[10].s, L[11].s)) only((r, c) => t > w(11, 'every', -.1) && c === 3 ? 2 : 1);
@@ -177,7 +177,7 @@ F.QQ476 = lesson({
     // a two-headed arrow over a pair that can swap
     const pair = (c, a, b, col = 'g') => { if (!during(t, a, b)) return; const x = FXX[c] + .5, p = P([x, WL[0] + .12, .9]), q = P([x, WL[1] + U0 + HT[1][c] * UH + .05, .9]), m = [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2], g_ = cl((t - a) / .3); k.arrow(m[0], m[1], p[0], p[1], col, 11, { k: g_, h: 32 }); k.arrow(m[0], m[1], q[0], q[1], col, 11, { k: g_, h: 32 }); };
     pair(1, W(3, 'swap', -.2), W(3, 'swap', .1));
-    pair(2, W(8, 'either', -.1), L[8].s); pair(3, W(8, 'either', .15), L[8].s);
+    pair(2, W(8, 'pairs', -.1), L[8].s); pair(3, W(8, 'pairs', .15), L[8].s);
     pair(3, W(9, 'swapping', -.3), W(9, 'swapping', .05)); pair(3, W(11, 'every', -.1), L[11].s);
     if (during(t, W(6, 'down', -.1), L[6].s)) { const a = at(0, 2, .82), b = at(0, 3, .82); k.arrow(a[0] + 20, a[1], b[0] - 10, b[1] + 6, 'r', 11, { k: cl((t - W(6, 'down', -.1)) / .3), h: 30 }); }
     if (during(t, W(12, '0', -.1), L[12].s)) k.tag('0 swaps', P([0, -.55, 1]), 'r', { z: 48 });
@@ -192,7 +192,7 @@ const SP = 1.24, LV = .18, CX = c => (c - 2) * SP, CZ = r => (r - 2) * SP, isIn 
 F.QQ225 = lesson({
   skin, n: 15, ask: 4, feats: ['Quant puzzles', 'Brainteasers', 'Interview questions'], mood: 'day', look: look([.44, .54, .7], [.66, .72, .8], { key: [1.06, 1.06, 1.08] }), post: paper, music: 'doc*.6', cy: [840, 930, 660], y0: 992, rowZ: 46, rowH: 60,
   cast: { t: ['s2 h:side/grey t:robe/blue l:navy f:brown nomark beard:grey', 0, 0, 0, { to: 'cam', arm: 'shrug' }] }, acts: { 14: 't:worry+shrug' },
-  facts: [['2@5#1', '', '5 × 5 hills'], ['2@rains', 'it keeps', 'raining', 'b'], ['3@diagonally', 'no', 'diagonal leaks', 'r']],
+  facts: [['2@rains', 'it keeps', 'raining', 'b'], ['3@diagonally', 'no', 'diagonal leaks', 'r'], ['3@deep', '1 deep', '= 1']],
   work: [['6@joined', 'the dip: 2, 1, 1, 2'], ['8@5', 'lowest gap: {g|5}'], ['10@5', 'water stops at {b|5}'], ['12@14', '3 + 4 + 4 + 3 = 14']], answer: ['13@14', '14'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o;

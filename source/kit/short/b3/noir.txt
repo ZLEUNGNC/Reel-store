@@ -102,7 +102,7 @@ So the answer is 39 coins.
 a: They're chocolate.
 ## 184 A CI | The biggest code | r=jack
 There are 2 strips of paper. One says 3, 4, 6, 5. And the other one says 9, 1, 2, 5, 8, 3.
-You need a 5 digit code. You can take numbers off either strip. But each strip has to stay in its own order.
+You need a 5 digit code. You can take numbers off either strip, and you can skip some. But each strip has to stay in its own order.
 ? What's the biggest code you can make?
 The first digit matters the most. So get the biggest one that you can. That's the 9.
 Now you want the next biggest. The 8's further along the same strip. If you take it, you've got to skip the 1, the 2 and the 5. You can't go back for them.
