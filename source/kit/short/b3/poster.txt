@@ -1,7 +1,7 @@
 ## 163 A JP | Mopping the floor | m=frwoman
 This floor's got 16 tiles. It's 4 by 4. You start in one corner, and you've got to finish in the opposite one.
 You want to mop every tile exactly once. And you can't go diagonally.
-? Can it be done?
+? Is it possible?
 You could try it. But there's always a tile left over, or you finish in the wrong place.
 So here's why. Colour the tiles in, like a chessboard.
 Every step takes you from a dark tile to a light one. Or from a light one to a dark one. It's always the other colour.
@@ -11,18 +11,6 @@ But look at the opposite corner. It's dark.
 So you can never finish there. It doesn't matter which way you go.
 So the answer is no.
 m: Who's walked on it?
-## 214 B BY | Square tiles only | l=uncle
-This floor's 11 by 13. And you're only allowed to use square tiles. They can be any size you want.
-? What's the fewest tiles you can cover it with?
-The obvious thing is to start with the biggest square you can. That's 11 by 11.
-But now you've got a thin strip left, and it's only 2 wide. So you need five 2 by 2s, and then 2 tiny ones.
-That's 8 tiles. So being greedy leaves you with an awkward gap.
-So start with a smaller one. Put a 7 by 7 in the corner. And a 6 by 6 next to it. That's 13 all the way across.
-Under the 7, there's room for two 4 by 4s, side by side. And under the 6, there's a 5 by 5.
-There's one tiny gap left, right in the middle. And that's just 1 tile.
-So that's 6. And if you try every way of doing it with 5, it never fits.
-So the answer is 6 tiles.
-l: I've only brought round ones.
 ## 15 A MA | Five squares | c=cock
 Take 5 square tiles, and stick them together, edge to edge.
 If you can turn a shape round, or flip it over, to get another one, they count as the same.
@@ -111,9 +99,9 @@ Do that from every rock, and you never miss anything. And nothing gets more than
 So the answer is 4 rocks.
 s: My sheep's still going to get out.
 ## 187 B DL | Do they fit perfectly | b=frwoman
-Here are 5 tiles. They're all different sizes.
-? When you put them down, do they make a perfect rectangle?
+Here's a plan for laying 5 tiles. It says where all the corners go. And the floor's 3 squares by 3.
 There can't be any gaps, and nothing's allowed to overlap.
+? How can you tell if they fit, without laying them?
 First, add up the areas. 4, plus 1, plus 2, plus 1, plus 1. That's 9. And the outside's 3 by 3, so that's 9 as well.
 But that's not enough. You could have a gap in one place, and an overlap in another one. And it'd still add up.
 So look at the corners. Put a dot on every corner of every tile.
@@ -121,5 +109,19 @@ In the middle, when tiles meet up properly, there's always an even number of dot
 There's only 1 kind of place where you get a single dot. That's the 4 corners on the outside.
 So go through and count them. 2, 2, 2, 2. Everything on the inside's got a pair. And there are exactly 4 on their own. And they're the right 4.
 So the area's right, and the corners are right. If both of them work, it has to be perfect.
-So the answer is yes.
+So the answer is, check the area, then check the corners. And these ones fit perfectly.
 b: Who's doing the grouting?
+## 157 B BY | One pump | j=jack
+Here's a flooded field, 5 squares by 5. Some of it's still dry, and the rest is under water.
+You've got a pump. So you can dry out 1 more square, anywhere you like.
+Dry squares only count as joined up if they share a side. Corners don't count.
+? What's the biggest piece of dry land you can make?
+The obvious thing is to make the biggest piece a bit bigger. That's 3 squares. So with 1 more, you get 4.
+But what if you pick a square that's in between 2 pieces? Then it joins them together.
+So write down how big every piece is. 3, 2, 2, 3 and 2.
+Now go to a wet square, and add up the pieces that it touches. Then add 1, for the square itself.
+This one touches a 2, and another 2. So that's 5.
+And this one touches a 3, and a 2. So that's 6.
+Now do that for all of the others. None of them touch both of the 3s. And none of them touch 3 pieces at once. So you can't beat it.
+So the answer is 6 squares.
+j: My socks are still wet.

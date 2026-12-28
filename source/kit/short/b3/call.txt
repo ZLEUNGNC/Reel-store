@@ -76,8 +76,8 @@ So the answer is 4 hours.
 s: I'll do the ones that are indoors.
 ## 299 A CT | Can you still win the league |
 Your team's got 80 points, and 3 games left. Let's say a win's worth 1 point.
-The others have got 82, 80 and 79. And all of them still have to play each other, 3 times each.
-? Can you still finish top? It's fine if you're level.
+The others have got 82, 80 and 79. And all of them still have to play each other, 3 times each. There are no draws. And it's fine if you finish level.
+? Is it still possible to finish top?
 s: If we win all 3, we get 83. And nobody's got 83 yet. So yeah.
 l: But they're all playing each other. Somebody has to win those games.
 s: So?

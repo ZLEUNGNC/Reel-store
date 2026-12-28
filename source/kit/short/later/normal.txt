@@ -1,0 +1,12 @@
+## 464 A SP | Lost in the fog | w=liz
+You're lost in thick fog. There's a long, straight road exactly 1 kilometre away.
+But you've got no idea which direction it's in. You'll only see it when you're standing on it.
+? What walk always finds the road?
+You can't just pick a direction and keep going. You might be walking away from it.
+So think about where the road could be. It's 1 kilometre away from where you started, in some direction.
+So draw a circle, 1 kilometre all the way round you. Wherever the road is, it has to just touch that circle.
+So if you walk the whole circle, you have to cross that spot at some point.
+So walk 1 kilometre, any way you like. Then turn, and go all the way round.
+The circle's 2 pi, which is 6.28 kilometres. Add on the first 1, and that's 7.28, at the very worst.
+So the answer is 1 kilometre out, then all the way round the circle.
+w: I'd just wait for the fog to go.

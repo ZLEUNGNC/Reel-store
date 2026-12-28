@@ -150,7 +150,7 @@ voices n=calm b=cock
 n: {I M C|IMC} asked this question in a real interview.
 n: This floor is {eight|8} squares by {eight|8}. But two opposite corners are missing, so there are {sixty two|62} squares left.
 n: You've got {thirty one|31} tiles, and each one covers exactly {two|2} squares.
-n: Can you cover the whole floor?
+n: Is it possible to cover the whole floor?
 n: Pause the video, put your answer in the comments, and follow for more puzzles.
 n: The numbers look fine. {Thirty one|31} times {two|2} is {sixty two|62}.
 n: But colour the floor like a chessboard. Wherever you put a tile, it covers one red square and one white square.

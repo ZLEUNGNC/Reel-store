@@ -3,7 +3,7 @@ voices n=calm d=cock
 n: {D R W|DRW} asked this question in a real interview.
 n: A door only opens when all {forty five|45} lights are the same colour. Right now there are {thirteen|13} red, {fifteen|15} green and {seventeen|17} blue.
 n: You can pick any {two|2} lights that are different colours. Then they both change to the third colour.
-n: Can you ever get the door open?
+n: Is it possible to get the door open?
 n: Pause the video, try it yourself, and follow for more problems.
 n: For one colour to win, the other {two|2} have to run out at exactly the same time. So just before the end, there has to be the same number of each.
 n: So watch the gap between {two|2} colours. Pick a red and a green, and they both lose {one|1}. The gap doesn't move.

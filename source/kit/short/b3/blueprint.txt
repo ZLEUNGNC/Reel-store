@@ -21,7 +21,7 @@ Then slide it towards that house, and keep shrinking. Now it bumps into a second
 Keep going. Once there are 3 houses on the edge, all the way round it, it's stuck. If you move it any way at all, you lose one of them.
 So only the houses on the edge matter. The other 2 are inside, and they don't change anything.
 So here, it's the circle that goes through these 3. The middle of it's the same distance from all of them.
-That's 3 metres along, and 1.7 up. And from there, every one of them's 3.45 away.
+That's 3 kilometres along, and 1.7 up. And from there, every one of them's 3.45 away.
 So the answer is a circle of about 3.45 kilometres.
 w: Some of us work nights, you know.
 ## 374 A QR | Fifty one dents | o=grandpa

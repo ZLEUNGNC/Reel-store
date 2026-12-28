@@ -45,7 +45,7 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 # QQ93 | back-in-line-93 | AMAZON | Back in line #93
 voices n=calm w=frwoman
 n: Amazon asked this question in a real interview.
-n: {six|6} people were standing in a queue. Now they're all mixed up.
+n: {six|6} people were standing in a queue. Now they're all mixed up. The front of the queue's on the left.
 n: Each of them remembers {two|2} things. How tall they are, and how many people in front of them were at least as tall.
 n: How do you put them back in order?
 n: Pause the video, try it yourself, and follow for more problems.

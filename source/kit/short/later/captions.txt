@@ -1,0 +1,6 @@
+464|you're lost, but in a clever way|geometry quant
+213|there's always one|logic quant
+343|that's a lot of keys|maths quant
+12|awkward party tricks|logic quant
+214|big tiles aren't always better|puzzle maths
+293|bedtime is going to be a nightmare|coding interviewprep

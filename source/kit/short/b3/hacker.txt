@@ -90,8 +90,8 @@ So the answer is 3 moves.
 t: They're all slippery.
 ## 433 B FT | One bracket too many | r=jack
 Here's a line of code. It's got some brackets in it, and it won't run.
-Every bracket that opens has to close again. And you can't close one that you haven't opened yet.
-? How many ways can you fix it by deleting just one?
+Every bracket that opens has to close again. And you can't close one that you haven't opened yet. If 2 fixes leave you with the same line, they only count as one.
+? How many different ways can you fix it, by deleting just one?
 Go along it, and keep count. Add 1 when it opens, and take 1 away when it closes.
 1, 0, 1, 0. And then minus 1. So that's where it breaks. There's one too many closing ones by here.
 But that doesn't mean it's this one that you have to delete. You could delete any of the closing ones, up to this point.
@@ -117,7 +117,7 @@ c: I've lost the key for it now.
 ## 327 A AK | Even cables | v=uncle
 There are 4 boxes. 1 and 2 are joined up with a cable. And so are 3 and 4.
 You're allowed to add up to 2 more cables. But you can't join the same 2 boxes twice.
-? Can every box have an even number of cables?
+? Is it possible for every box to have an even number of cables?
 Right now, they've all got 1. So they're all odd.
 Every cable's got 2 ends. So when you add one, it changes 2 boxes. An odd one turns even, and an even one turns odd.
 There are 4 odd boxes. So 1 cable can only ever fix 2 of them. So you're going to need both.

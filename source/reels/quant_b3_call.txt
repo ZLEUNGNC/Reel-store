@@ -98,8 +98,8 @@ m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 voices m=priya s=sam l=frgirl
 m: Citi asked this question in a real interview.
 m: Your team's got {eighty|80} points, and {three|3} games left. Let's say a win's worth {one|1} point.
-m: The others have got {eighty two|82}, {eighty|80} and {seventy nine|79}. And all of them still have to play each other, {three|3} times each.
-m: Can you still finish top? It's fine if you're level.
+m: The others have got {eighty two|82}, {eighty|80} and {seventy nine|79}. And all of them still have to play each other, {three|3} times each. There are no draws. And it's fine if you finish level.
+m: Is it still possible to finish top?
 m: Pause the video, try it yourself, and follow for more puzzles.
 s: If we win all {three|3}, we get {eighty three|83}. And nobody's got {eighty three|83} yet. So yeah.
 l: But they're all playing each other. Somebody has to win those games.

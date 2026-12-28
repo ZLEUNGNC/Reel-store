@@ -1,0 +1,13 @@
+## 293 B KE | Chocolate for seven kids | j=liz
+7 kids are sitting in a row. The numbers are how old they are. You're giving out squares of chocolate.
+Everybody gets at least 1. And if you're older than the kid next to you, you have to get more than they do.
+? What's the fewest squares you need?
+Start by giving everybody 1. Now go along from left to right. If you're older than the kid on your left, you get 1 more than them.
+That gives you 1, 1, 2, 1, 1, 2, 3.
+But that's only half the job. The first kid's 5, and the one next to them's 3. So they should get more. And you've not checked that way yet.
+So go back the other way, from right to left. If you're older than the kid on your right, you need more than they've got.
+The second 8's older than the 2. So they go up to 2. And so does the very first kid.
+The two 8s are the same age. So there's no rule between them.
+Now add it up. 2, 1, 2, 2, 1, 2, 3. That's 13.
+So the answer is 13 squares.
+j: I'm the one who's allergic to nuts.

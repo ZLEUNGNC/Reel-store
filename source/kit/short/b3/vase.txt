@@ -1,15 +1,3 @@
-## 12 B DB | Nine different answers | w=southern
-You and your partner have 4 other couples round for a party. People shake hands. But nobody shakes hands with their own partner.
-Then you ask the other 9 people how many hands they shook. And you get 9 different answers.
-? How many hands did your partner shake?
-The most anybody can shake is 8. So the 9 answers have to be 0, 1, 2, all the way up to 8.
-Look at the person who said 8. They shook hands with everybody, except their own partner.
-So nobody else can be the 0. So the 8 and the 0 have to be a couple.
-Now send them both home. Everybody who's left has lost 1 handshake. The one with the 8.
-So now the 7 has shaken everybody that's left. So it's the same thing again. The 7 and the 1 are a couple. And then it's 6 and 2. Then 5 and 3.
-That's the 4 couples gone. The only one left is the 4. And that has to be your partner.
-So the answer is 4.
-w: I only wanted a sit down.
 ## 319 A AK | Guards who see everything | k=mafia
 Here's a courtyard. It's 8 squares by 8. You're putting guards in it, and they have to cover every square.
 A guard can see in a straight line, as far as it goes. Up, down, sideways, and along the diagonals. Just like a queen in chess.
@@ -63,7 +51,7 @@ p: There's more in the sink.
 ## 72 B JU | Fifteen people seven days | k=priya
 15 people go for a walk, every day for a week. Every day, they walk in 5 rows of 3.
 And they want to make sure that nobody's ever in the same row as somebody twice.
-? Can they do it for the whole week?
+? Is it possible for the whole week?
 Pick 1 person, and follow them. There are 14 other people to walk with.
 Every day, they've got 2 people next to them. So over 7 days, that's 14.
 So they'd have to meet everybody exactly once, with nobody left over. There's no room for a single mistake. And it's got to work for all 15 of them, at the same time.
@@ -137,3 +125,16 @@ Keep going. After 5 steps, the opposite one's got 10. After 6, it's empty again.
 And on the seventh step, it's 21 plus 21.
 So the answer is 42 ways.
 o: I'm so dizzy.
+## 195 B DB | Loading the boat | q=german
+You're loading a boat with 7 crates. The numbers are how many kilos they weigh.
+Every crate has to go on the left, or on the right. And you want the boat to be as level as possible.
+? What's the smallest difference you can get between the 2 sides?
+Most people start with the heaviest, and always put the next one on the lighter side. If you do that here, you end up 5 kilos out.
+So add them all up first. It's 393. That's an odd number, so the 2 sides can never be exactly the same.
+So the best you could ever hope for is 196 on one side, and 197 on the other.
+So now you know what you're looking for. Can any of them make exactly 196?
+Try it with the biggest one, the 89. Then you need 107 more. And 70 plus 37 is 107.
+So those 3 go on the left. And everything else goes on the right. That's 28, 40, 42 and 87. And it makes 197.
+So the trick is to work out the perfect answer first. Then go and look for it.
+So the answer is 1 kilo.
+q: And where am I meant to sit?

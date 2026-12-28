@@ -1,19 +1,3 @@
-# QQ12 | nine-different-answers-12 | DEUTSCHE BANK | Nine different answers #12
-voices n=calm w=southern
-n: Deutsche Bank asked this question in a real interview.
-n: You and your partner have {four|4} other couples round for a party. People shake hands. But nobody shakes hands with their own partner.
-n: Then you ask the other {nine|9} people how many hands they shook. And you get {nine|9} different answers.
-n: How many hands did your partner shake?
-n: Pause the video, put your answer in the comments, and follow for more puzzles.
-n: The most anybody can shake is {eight|8}. So the {nine|9} answers have to be {zero|0}, {one|1}, {two|2}, all the way up to {eight|8}.
-n: Look at the person who said {eight|8}. They shook hands with everybody, except their own partner.
-n: So nobody else can be the {zero|0}. So the {eight|8} and the {zero|0} have to be a couple.
-n: Now send them both home. Everybody who's left has lost {one|1} handshake. The one with the {eight|8}.
-n: So now the {seven|7} has shaken everybody that's left. So it's the same thing again. The {seven|7} and the {one|1} are a couple. And then it's {six|6} and {two|2}. Then {five|5} and {three|3}.
-n: That's the {four|4} couples gone. The only one left is the {four|4}. And that has to be your partner.
-n: So the answer is {four|4}.
-w: I only wanted a sit down.
-n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
 # QQ319 | guards-who-see-everything-319 | AKUNA CAPITAL | Guards who see everything #319
 voices n=calm k=mafia
 n: Akuna asked this question in a real interview.
@@ -85,7 +69,7 @@ voices n=calm k=priya
 n: Jump Trading asked this question in a real interview.
 n: {fifteen|15} people go for a walk, every day for a week. Every day, they walk in {five|5} rows of {three|3}.
 n: And they want to make sure that nobody's ever in the same row as somebody twice.
-n: Can they do it for the whole week?
+n: Is it possible for the whole week?
 n: Pause the video, put your answer in the comments, and follow for more puzzles.
 n: Pick {one|1} person, and follow them. There are {fourteen|14} other people to walk with.
 n: Every day, they've got {two|2} people next to them. So over {seven|7} days, that's {fourteen|14}.
@@ -181,3 +165,20 @@ n: And on the seventh step, it's {twenty one|21} plus {twenty one|21}.
 n: So the answer is {forty two|42} ways.
 o: I'm so dizzy.
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ195 | loading-the-boat-195 | DEUTSCHE BANK | Loading the boat #195
+voices n=calm q=german
+n: Deutsche Bank asked this question in a real interview.
+n: You're loading a boat with {seven|7} crates. The numbers are how many kilos they weigh.
+n: Every crate has to go on the left, or on the right. And you want the boat to be as level as possible.
+n: What's the smallest difference you can get between the {two|2} sides?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Most people start with the heaviest, and always put the next one on the lighter side. If you do that here, you end up {five|5} kilos out.
+n: So add them all up first. It's {three hundred and ninety three|393}. That's an odd number, so the {two|2} sides can never be exactly the same.
+n: So the best you could ever hope for is {one hundred and ninety six|196} on one side, and {one hundred and ninety seven|197} on the other.
+n: So now you know what you're looking for. Can any of them make exactly {one hundred and ninety six|196}?
+n: Try it with the biggest one, the {eighty nine|89}. Then you need {one hundred and seven|107} more. And {seventy|70} plus {thirty seven|37} is {one hundred and seven|107}.
+n: So those {three|3} go on the left. And everything else goes on the right. That's {twenty eight|28}, {forty|40}, {forty two|42} and {eighty seven|87}. And it makes {one hundred and ninety seven|197}.
+n: So the trick is to work out the perfect answer first. Then go and look for it.
+n: So the answer is {one|1} kilo.
+q: And where am I meant to sit?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

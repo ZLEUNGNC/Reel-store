@@ -1,19 +1,7 @@
-## 213 A OP | Who blinked | h=liz
-20 people are having their photo taken. 3 of them blinked. And they're all really good at logic.
-Nobody can see their own face. But they can see everybody else's.
-The photographer says, at least one of you blinked. Every time I count, step forward if you're sure it was you.
-? Which count does somebody step forward on?
-Start smaller. Say only 1 person blinked. They look round, and everybody else is fine. So it has to be them. They step forward on 1.
-Now say it's 2 people. Each of them can see one blinker. So they both think, if it's just that one, they'll step forward on 1.
-But nobody moves. So there has to be another one. And everybody else looks fine. So it's me. They both step forward on 2.
-Now do it with 3. Each of them can see 2 blinkers. If that's all of them, those 2 should go on 2.
-Count 1, nobody moves. Count 2, nobody moves. So all 3 of them work it out at the same time.
-So the answer is count 3. And all 3 of them step forward together.
-h: Couldn't you just take another one?
 ## 337 B XT | Six people six rafts | f=scot
 There are 6 people, and 6 rafts. Everybody needs a raft to themselves.
 But they don't trust all of them. The lines show which rafts each person's willing to get on.
-? Can everybody get a raft they trust?
+? Is it possible for everybody to get a raft they trust?
 There's enough rafts for everybody. And everybody trusts at least 2 of them. So it sounds fine.
 You could try every single way of doing it. But there's a much quicker way to look at it.
 Look at these 3 people. A, B and F. And look at which rafts they trust.
@@ -87,7 +75,7 @@ And you can't promise any more than that. On average, everybody's only right hal
 So the answer is 5.
 g: I'm colour blind, by the way.
 ## 394 B MI | Tidying the plates | h=german
-There's a stack of 6 plates. From the top, they go 3, 1, 4, 5, 2, 6.
+There's a stack of 6 plates. From the top, they go 3, 1, 4, 5, 2, 6. You want them to go from 1 at the top, down to 6 at the bottom.
 In one move, you can take the top plate, and slide it back in, anywhere you like.
 ? What's the fewest moves to get them in order?
 You can only ever take the top one. So to move a plate, you've got to have moved everything above it first.
@@ -113,7 +101,7 @@ So 3 beats 2.
 So the answer is 3 people. The other 5 can stay at home.
 u: I didn't want to come anyway.
 ## 286 B BR | Sorting the queue | e=mark
-9 people are waiting on stretchers. The reds need to be at the front, then the yellows, then the greens.
+9 people are waiting on stretchers. The front's on the left. The reds need to go there, then the yellows, then the greens at the back.
 In one go, you can swap any 2 stretchers.
 ? What's the fewest swaps?
 There are 3 of each. So the first 3 places are for the reds. The next 3 are for the yellows. And the last 3 are for the greens.
@@ -139,3 +127,16 @@ So you can swap any 2 people who are next to each other. And if you can do that,
 So that's every single order. 6 times 5 times 4 times 3 times 2.
 So the answer is all 720 of them.
 b: I was at the front.
+## 297 A OP | The tiny car park | f=frman
+There's a tiny car park with 6 spaces. There are 5 cars in it, so only 1 space is empty.
+A car can only move into the empty space if it's right next to it. And it can't go diagonally.
+You want 1, 2, 3 along the top, from left to right. Then 4 and 5 underneath, with the gap at the end.
+? What's the fewest moves?
+Look at where each car is, and where it needs to be. The 1 needs to go left. The 2 needs to go left. The 3 needs to go up. The 4 needs to go down. And the 5 needs to go right.
+So all 5 of them are in the wrong place. And you can only move 1 car at a time. So it has to be at least 5 moves.
+But can you do it in exactly 5? That means you can't waste a single one.
+So look at the gap. Which car wants to go in there? Only the 5. So that goes first.
+Now the gap's under the 4. So the 4 comes down. Then the 1 goes left. Then the 2 goes left.
+And that leaves a gap right above the 3. So the 3 goes up. And everybody's in the right place.
+So the answer is 5 moves.
+f: I've forgotten which one's mine.

@@ -15,22 +15,6 @@ n: And it doesn't matter how many inside out ones you picked up. The rack's alwa
 n: So the answer is, take any {twenty|20}, and turn them all inside out.
 c: Mine's the one with the keys in it.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
-# QQ343 | the-vault-with-too-many-locks-343 | POINT72 | The vault with too many locks #343
-voices n=deep s=cock
-n: {Point seventy two|Point72} asked this question in a real interview.
-n: There are {five|5} guards, and one vault.
-n: Any {three|3} of them should be able to open it. But if there are only {two|2} of them, they can't.
-n: What's the fewest locks you need?
-n: Pause the video, try it yourself, and follow for more puzzles.
-n: Pick any {two|2} of the guards. They're not allowed to get in. So there has to be a lock that neither of them can open.
-n: But if anybody else walks up, it's {three|3} guards. And {three|3} can always get in. So everybody else has to have that key.
-n: So that lock belongs to those {two|2}. They're the only ones without the key.
-n: Now pick a different {two|2}. They need a lock they can't open as well. And it can't be the same one, because at least one of these has got that key.
-n: So every pair needs a lock of its own. And with {five|5} guards, there are {ten|10} pairs.
-n: And with {ten|10} locks, it really works. Any {three|3} guards have got every key between them.
-n: So the answer is {ten|10} locks.
-s: I've left mine at home.
-n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
 # QQ58 | one-go-on-the-scales-58 | GOLDMAN SACHS | One go on the scales #58
 voices n=deep y=mafia
 n: Goldman Sachs asked this question in a real interview.
@@ -181,3 +165,20 @@ n: And {one|1} swap can only ever move {two|2} people. There are {four|4} couple
 n: So the answer is {two|2} swaps.
 p: I was quite enjoying that.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ119 | the-secret-alphabet-119 | POINT72 | The secret alphabet #119
+voices n=deep s=liz
+n: {Point seventy two|Point72} asked this question in a real interview.
+n: You've found {five|5} words from a secret language. They use the same letters as us, but the alphabet's in a different order.
+n: These {five|5} words are in the right order, like they would be in a dictionary. The first one's at the top.
+n: What order do the {five|5} letters go in?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: You don't need to know what any of the words mean. Just look at {two|2} words that are next to each other, and find the first place where they're different.
+n: The first {two|2} words are the same, until you get to the last letter. One's got a T, and the next one's got an F. So T comes before F.
+n: Now the second word and the third one. They're different straight away. W, then E. So W comes before E.
+n: The third and the fourth both start with an E. Then it's R, and T. So R comes before T.
+n: And the last {two|2}. One starts with an E, and the other one starts with an R. So E comes before R.
+n: Anything after that first difference doesn't tell you anything. So you can ignore it.
+n: Now you've got {four|4} clues, and they all join up. W, E, R, T, F.
+n: So the answer is W, E, R, T, F.
+s: That's nearly my keyboard.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

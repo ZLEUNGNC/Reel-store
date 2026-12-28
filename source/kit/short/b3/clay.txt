@@ -64,19 +64,6 @@ Now share out the trimmings the same sort of way. One of them cuts it into 3, an
 That's 5 cuts, at the most. And nobody wants to swap.
 So the answer is, one cuts, one trims, and the last one picks first.
 k: I'm not that keen on cake.
-## 293 B KE | Chocolate for seven kids | j=liz
-7 kids are sitting in a row. The numbers are how old they are. You're giving out squares of chocolate.
-Everybody gets at least 1. And if you're older than the kid next to you, you have to get more than they do.
-? What's the fewest squares you need?
-Start by giving everybody 1. Now go along from left to right. If you're older than the kid on your left, you get 1 more than them.
-That gives you 1, 1, 2, 1, 1, 2, 3.
-But that's only half the job. The first kid's 5, and the one next to them's 3. So they should get more. And you've not checked that way yet.
-So go back the other way, from right to left. If you're older than the kid on your right, you need more than they've got.
-The second 8's older than the 2. So they go up to 2. And so does the very first kid.
-The two 8s are the same age. So there's no rule between them.
-Now add it up. 2, 1, 2, 2, 1, 2, 3. That's 13.
-So the answer is 13 squares.
-j: I'm the one who's allergic to nuts.
 ## 148 A BC | Evening out the slices | v=german
 There are 3 plates in a row. They've got 1 slice, no slices, and 5 slices.
 Every second, each plate can pass 1 slice to the plate next to it. And they can all do it at the same time.
@@ -104,8 +91,8 @@ So the answer is £42.
 b: I only wanted a sandwich.
 ## 237 A OP | Two plates of biscuits | g=grandpa
 There are 2 plates. One's got 8 biscuits, and the other one's got 13.
-You take turns. You can take as many as you like from one plate. Or you can take the same number from both of them. Whoever takes the last biscuit wins.
-? If you go first, can you win?
+You take turns. You can take as many as you like from one plate. Or you can take the same number from both of them. Whoever takes the last biscuit wins. You're going first, and your friend never makes a mistake.
+? Is it possible to win?
 Work backwards. If you leave your friend with 1 and 2, they're stuck. Whatever they do, you can take the rest.
 So 1 and 2 is a bad one to be left with. What's the next one?
 It's 3 and 5. Whatever you do from there, your friend can put you on 1 and 2, or just win straight away.
@@ -142,3 +129,16 @@ You need 2 cuts. So just take the 2 cheapest. That's 4 and 5. So that's 9.
 And add on the 2 ends. That's 11.
 So the answer is 11.
 c: You forgot the milk.
+## 172 B KE | Five dishes | k=mafia
+You're cooking for a food critic. You know what he'd score all 5 of your dishes. Minus 9, minus 8, minus 1, 0 and 5.
+You can serve as many as you like, in any order. The first one counts once. The second one counts twice. The third one counts three times, and so on.
+? What's the best total you can get?
+The obvious thing is to only serve the good one. That's 5 points.
+But the later you serve something, the more it counts. So save the best one until last, and put something in front of it.
+Try the 0. That doesn't cost you anything. And now the 5 counts twice. So that's 10.
+Now put the minus 1 in front of that. You lose 1 point. But now the 5 counts three times. So that's 15, take away 1. That's 14.
+So serving something bad made the total better. So should you add the minus 8 as well?
+You lose 8. And the minus 1 counts twice now, so that's 10 gone. The 5 counts four times, and that's 20. So you're down to 10.
+So that's 1 bad dish too many. And the minus 9 would only make it worse.
+So the answer is 14. You serve the minus 1, then the 0, then the 5.
+k: So which one did I just eat?

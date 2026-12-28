@@ -1,25 +1,9 @@
-# QQ213 | who-blinked-213 | OPTIVER | Who blinked #213
-voices n=calm h=liz
-n: Optiver asked this question in a real interview.
-n: {twenty|20} people are having their photo taken. {three|3} of them blinked. And they're all really good at logic.
-n: Nobody can see their own face. But they can see everybody else's.
-n: The photographer says, at least one of you blinked. Every time I count, step forward if you're sure it was you.
-n: Which count does somebody step forward on?
-n: Pause the video, try it yourself, and follow for more problems.
-n: Start smaller. Say only {one|1} person blinked. They look round, and everybody else is fine. So it has to be them. They step forward on {one|1}.
-n: Now say it's {two|2} people. Each of them can see one blinker. So they both think, if it's just that one, they'll step forward on {one|1}.
-n: But nobody moves. So there has to be another one. And everybody else looks fine. So it's me. They both step forward on {two|2}.
-n: Now do it with {three|3}. Each of them can see {two|2} blinkers. If that's all of them, those {two|2} should go on {two|2}.
-n: Count {one|1}, nobody moves. Count {two|2}, nobody moves. So all {three|3} of them work it out at the same time.
-n: So the answer is count {three|3}. And all {three|3} of them step forward together.
-h: Couldn't you just take another one?
-n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
 # QQ337 | six-people-six-rafts-337 | XTX MARKETS | Six people six rafts #337
 voices n=calm f=scot
 n: {X T X|XTX} asked this question in a real interview.
 n: There are {six|6} people, and {six|6} rafts. Everybody needs a raft to themselves.
 n: But they don't trust all of them. The lines show which rafts each person's willing to get on.
-n: Can everybody get a raft they trust?
+n: Is it possible for everybody to get a raft they trust?
 n: Pause the video, try it yourself, and follow for more problems.
 n: There's enough rafts for everybody. And everybody trusts at least {two|2} of them. So it sounds fine.
 n: You could try every single way of doing it. But there's a much quicker way to look at it.
@@ -117,7 +101,7 @@ n: And that's about it. Now lock in, and practise the next one at simplytk.com. 
 # QQ394 | tidying-the-plates-394 | MILLENNIUM | Tidying the plates #394
 voices n=calm h=german
 n: Millennium asked this question in a real interview.
-n: There's a stack of {six|6} plates. From the top, they go {three|3}, {one|1}, {four|4}, {five|5}, {two|2}, {six|6}.
+n: There's a stack of {six|6} plates. From the top, they go {three|3}, {one|1}, {four|4}, {five|5}, {two|2}, {six|6}. You want them to go from {one|1} at the top, down to {six|6} at the bottom.
 n: In one move, you can take the top plate, and slide it back in, anywhere you like.
 n: What's the fewest moves to get them in order?
 n: Pause the video, put your answer in the comments, and follow for more problems.
@@ -151,7 +135,7 @@ n: And that's about it. Now lock in, and practise the next one at simplytk.com. 
 # QQ286 | sorting-the-queue-286 | BLACKROCK | Sorting the queue #286
 voices n=calm e=mark
 n: BlackRock asked this question in a real interview.
-n: {nine|9} people are waiting on stretchers. The reds need to be at the front, then the yellows, then the greens.
+n: {nine|9} people are waiting on stretchers. The front's on the left. The reds need to go there, then the yellows, then the greens at the back.
 n: In one go, you can swap any {two|2} stretchers.
 n: What's the fewest swaps?
 n: Pause the video, put your answer in the comments, and follow for more problems.
@@ -182,4 +166,21 @@ n: So you can swap any {two|2} people who are next to each other. And if you can
 n: So that's every single order. {six|6} times {five|5} times {four|4} times {three|3} times {two|2}.
 n: So the answer is all {seven hundred and twenty|720} of them.
 b: I was at the front.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ297 | the-tiny-car-park-297 | OPTIVER | The tiny car park #297
+voices n=calm f=frman
+n: Optiver asked this question in a real interview.
+n: There's a tiny car park with {six|6} spaces. There are {five|5} cars in it, so only {one|1} space is empty.
+n: A car can only move into the empty space if it's right next to it. And it can't go diagonally.
+n: You want {one|1}, {two|2}, {three|3} along the top, from left to right. Then {four|4} and {five|5} underneath, with the gap at the end.
+n: What's the fewest moves?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Look at where each car is, and where it needs to be. The {one|1} needs to go left. The {two|2} needs to go left. The {three|3} needs to go up. The {four|4} needs to go down. And the {five|5} needs to go right.
+n: So all {five|5} of them are in the wrong place. And you can only move {one|1} car at a time. So it has to be at least {five|5} moves.
+n: But can you do it in exactly {five|5}? That means you can't waste a single one.
+n: So look at the gap. Which car wants to go in there? Only the {five|5}. So that goes first.
+n: Now the gap's under the {four|4}. So the {four|4} comes down. Then the {one|1} goes left. Then the {two|2} goes left.
+n: And that leaves a gap right above the {three|3}. So the {three|3} goes up. And everybody's in the right place.
+n: So the answer is {five|5} moves.
+f: I've forgotten which one's mine.
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

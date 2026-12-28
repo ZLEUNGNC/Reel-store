@@ -1,0 +1,12 @@
+## 343 A P7 | The vault with too many locks | s=cock
+There are 5 guards, and one vault.
+Any 3 of them should be able to open it. But if there are only 2 of them, they can't.
+? What's the fewest locks you need?
+Pick any 2 of the guards. They're not allowed to get in. So there has to be a lock that neither of them can open.
+But if anybody else walks up, it's 3 guards. And 3 can always get in. So everybody else has to have that key.
+So that lock belongs to those 2. They're the only ones without the key.
+Now pick a different 2. They need a lock they can't open as well. And it can't be the same one, because at least one of these has got that key.
+So every pair needs a lock of its own. And with 5 guards, there are 10 pairs.
+And with 10 locks, it really works. Any 3 guards have got every key between them.
+So the answer is 10 locks.
+s: I've left mine at home.

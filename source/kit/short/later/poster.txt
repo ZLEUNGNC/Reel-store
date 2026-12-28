@@ -1,0 +1,12 @@
+## 214 B BY | Square tiles only | l=uncle
+This floor's 11 by 13. And you're only allowed to use square tiles. They can be any size you want.
+? What's the fewest tiles you can cover it with?
+The obvious thing is to start with the biggest square you can. That's 11 by 11.
+But now you've got a thin strip left, and it's only 2 wide. So you need five 2 by 2s, and then 2 tiny ones.
+That's 8 tiles. So being greedy leaves you with an awkward gap.
+So start with a smaller one. Put a 7 by 7 in the corner. And a 6 by 6 next to it. That's 13 all the way across.
+Under the 7, there's room for two 4 by 4s, side by side. And under the 6, there's a 5 by 5.
+There's one tiny gap left, right in the middle. And that's just 1 tile.
+So that's 6. And if you try every way of doing it with 5, it never fits.
+So the answer is 6 tiles.
+l: I've only brought round ones.

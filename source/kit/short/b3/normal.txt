@@ -23,18 +23,6 @@ So give roof C to boat 3, for 1 minute. Boat 1 keeps B, for 2. Boat 4 keeps D, f
 If boat 3 gives way instead, it costs at least 4 more. So you can't beat it.
 So the answer is 13 minutes.
 d: Can somebody go back for the dog?
-## 464 A SP | Lost in the fog | w=liz
-You're lost in thick fog. There's a long, straight road exactly 1 kilometre away.
-But you've got no idea which direction it's in. You'll only see it when you're standing on it.
-? What walk always finds the road?
-You can't just pick a direction and keep going. You might be walking away from it.
-So think about where the road could be. It's 1 kilometre away from where you started, in some direction.
-So draw a circle, 1 kilometre all the way round you. Wherever the road is, it has to just touch that circle.
-So if you walk the whole circle, you have to cross that spot at some point.
-So walk 1 kilometre, any way you like. Then turn, and go all the way round.
-The circle's 2 pi, which is 6.28 kilometres. Add on the first 1, and that's 7.28, at the very worst.
-So the answer is 1 kilometre out, then all the way round the circle.
-w: I'd just wait for the fog to go.
 ## 477 B HR | Finding the door in the dark | m=uncle
 It's completely dark, and you're standing by a very long wall. Somewhere along it, there's a door.
 It could be on your left, or on your right. And you don't know how far.
@@ -100,7 +88,7 @@ So the answer is 6 steps.
 l: There's a sign, you know.
 ## 468 A EY | Air in the caves | p=german
 There are 6 caves in a line, joined up by tunnels. There's a tank of air in the first one, and a tank in the last one.
-You've got a long hook. So you can grab a tank from up to 2 caves away. And you've got to finish back where you started.
+You've got a long hook. So you can grab a tank from up to 2 caves away. You can start in any cave you like. But you've got to finish back where you started.
 ? What's the fewest tunnels you need to swim through?
 If you had to touch both of them, you'd swim the whole way there, and the whole way back. That's 10 tunnels.
 But you don't. You can stop 2 caves short of each end.
@@ -125,10 +113,10 @@ So the answer is 4 sprinklers.
 a: That's my washing.
 ## 251 B MS | Human chain | s=cock
 There are 6 people on a beach. The numbers are how strong they are. Somebody's in trouble, out in the waves.
-You need to make a chain. It has to have person 4 in it, and it can't have any gaps.
+You need to make a chain. It has to have the lifeguard in it, and it can't have any gaps.
 A chain's only as good as its weakest person. So the score's the weakest one, times how many people there are.
 ? What's the best score you can get?
-Start with just person 4. They're a 7. So that's 7 times 1.
+Start with just the lifeguard. He's a 7. So that's 7 times 1.
 Now add somebody. On one side, there's a 3. On the other side, there's a 4. Always take the stronger one. So that's 4 times 2. That's 8.
 Next, there's a 5 on this side. The weakest one's still 4. So it's 4 times 3. That's 12.
 Now that side's run out. So you've got to let the 3 in. It goes down to 3, but now there are 4 of you. That's 12 again.
@@ -136,3 +124,17 @@ Then there's a 4 behind them. The weakest is still 3, and now there are 5 of you
 The last one's only a 1. That's 1 times 6. So leave them out.
 So the answer is 15.
 s: I can't actually swim.
+## 1 A SP | Get out in time | g=scot
+Your house is on fire. You're in one corner, and the way out's in the opposite one.
+You walk 1 square a minute. And every minute, the fire spreads to all of the squares next to it. But nothing gets through the walls.
+You can't be on the same square as the fire. But if you both get to the way out together, you just make it.
+? How many minutes can you wait, before you have to go?
+The way out's 10 steps from you. And it takes the fire 13 minutes to get there. So it looks like you can wait for 3.
+But look at the walls. There's only 1 gap between the top half and the bottom half. So you've both got to go through it.
+For you, the gap's 3 steps away. For the fire, it's 6.
+So if you wait for 3 minutes, you both get to the gap on minute 6. And you can't share it.
+But if you wait for 2, you're there on minute 5. And the fire's 1 step behind you.
+It stays 1 step behind you, all the way to the way out. So it never catches up.
+So don't look at the finish. Look for the narrowest place that you both have to go through.
+So the answer is 2 minutes.
+g: The cat was outside the whole time.

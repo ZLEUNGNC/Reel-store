@@ -1,0 +1,12 @@
+## 213 A OP | Who blinked | h=liz
+20 people are having their photo taken. 3 of them blinked. And they're all really good at logic.
+Nobody can see their own face. But they can see everybody else's.
+The photographer says, at least one of you blinked. Every time I count, step forward if you're sure it was you.
+? Which count does somebody step forward on?
+Start smaller. Say only 1 person blinked. They look round, and everybody else is fine. So it has to be them. They step forward on 1.
+Now say it's 2 people. Each of them can see one blinker. So they both think, if it's just that one, they'll step forward on 1.
+But nobody moves. So there has to be another one. And everybody else looks fine. So it's me. They both step forward on 2.
+Now do it with 3. Each of them can see 2 blinkers. If that's all of them, those 2 should go on 2.
+Count 1, nobody moves. Count 2, nobody moves. So all 3 of them work it out at the same time.
+So the answer is count 3. And all 3 of them step forward together.
+h: Couldn't you just take another one?

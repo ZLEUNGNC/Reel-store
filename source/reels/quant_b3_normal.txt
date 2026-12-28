@@ -31,22 +31,6 @@ n: If boat {three|3} gives way instead, it costs at least {four|4} more. So you 
 n: So the answer is {thirteen|13} minutes.
 d: Can somebody go back for the dog?
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
-# QQ464 | lost-in-the-fog-464 | SQUAREPOINT CAPITAL | Lost in the fog #464
-voices n=calm w=liz
-n: Squarepoint asked this question in a real interview.
-n: You're lost in thick fog. There's a long, straight road exactly {one|1} kilometre away.
-n: But you've got no idea which direction it's in. You'll only see it when you're standing on it.
-n: What walk always finds the road?
-n: Pause the video, put your answer in the comments, and follow for more puzzles.
-n: You can't just pick a direction and keep going. You might be walking away from it.
-n: So think about where the road could be. It's {one|1} kilometre away from where you started, in some direction.
-n: So draw a circle, {one|1} kilometre all the way round you. Wherever the road is, it has to just touch that circle.
-n: So if you walk the whole circle, you have to cross that spot at some point.
-n: So walk {one|1} kilometre, any way you like. Then turn, and go all the way round.
-n: The circle's {two|2} pi, which is {six point two eight|6.28} kilometres. Add on the first {one|1}, and that's {seven point two eight|7.28}, at the very worst.
-n: So the answer is {one|1} kilometre out, then all the way round the circle.
-w: I'd just wait for the fog to go.
-n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
 # QQ477 | finding-the-door-in-the-dark-477 | HUDSON RIVER TRADING | Finding the door in the dark #477
 voices n=calm m=uncle
 n: Hudson River Trading asked this question in a real interview.
@@ -134,7 +118,7 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 voices n=calm p=german
 n: {E Y|EY} asked this question in a real interview.
 n: There are {six|6} caves in a line, joined up by tunnels. There's a tank of air in the first one, and a tank in the last one.
-n: You've got a long hook. So you can grab a tank from up to {two|2} caves away. And you've got to finish back where you started.
+n: You've got a long hook. So you can grab a tank from up to {two|2} caves away. You can start in any cave you like. But you've got to finish back where you started.
 n: What's the fewest tunnels you need to swim through?
 n: Pause the video, put your answer in the comments, and follow for more puzzles.
 n: If you had to touch both of them, you'd swim the whole way there, and the whole way back. That's {ten|10} tunnels.
@@ -167,11 +151,11 @@ n: And that's about it. Now lock in, and practise the next one at simplytk.com. 
 voices n=calm s=cock
 n: Morgan Stanley asked this question in a real interview.
 n: There are {six|6} people on a beach. The numbers are how strong they are. Somebody's in trouble, out in the waves.
-n: You need to make a chain. It has to have person {four|4} in it, and it can't have any gaps.
+n: You need to make a chain. It has to have the lifeguard in it, and it can't have any gaps.
 n: A chain's only as good as its weakest person. So the score's the weakest one, times how many people there are.
 n: What's the best score you can get?
 n: Pause the video, try it yourself, and follow for more puzzles.
-n: Start with just person {four|4}. They're a {seven|7}. So that's {seven|7} times {one|1}.
+n: Start with just the lifeguard. He's a {seven|7}. So that's {seven|7} times {one|1}.
 n: Now add somebody. On one side, there's a {three|3}. On the other side, there's a {four|4}. Always take the stronger one. So that's {four|4} times {two|2}. That's {eight|8}.
 n: Next, there's a {five|5} on this side. The weakest one's still {four|4}. So it's {four|4} times {three|3}. That's {twelve|12}.
 n: Now that side's run out. So you've got to let the {three|3} in. It goes down to {three|3}, but now there are {four|4} of you. That's {twelve|12} again.
@@ -180,3 +164,21 @@ n: The last one's only a {one|1}. That's {one|1} times {six|6}. So leave them ou
 n: So the answer is {fifteen|15}.
 s: I can't actually swim.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ1 | get-out-in-time-1 | SQUAREPOINT CAPITAL | Get out in time #1
+voices n=calm g=scot
+n: Squarepoint asked this question in a real interview.
+n: Your house is on fire. You're in one corner, and the way out's in the opposite one.
+n: You walk {one|1} square a minute. And every minute, the fire spreads to all of the squares next to it. But nothing gets through the walls.
+n: You can't be on the same square as the fire. But if you both get to the way out together, you just make it.
+n: How many minutes can you wait, before you have to go?
+n: Pause the video, try it yourself, and follow for more problems.
+n: The way out's {ten|10} steps from you. And it takes the fire {thirteen|13} minutes to get there. So it looks like you can wait for {three|3}.
+n: But look at the walls. There's only {one|1} gap between the top half and the bottom half. So you've both got to go through it.
+n: For you, the gap's {three|3} steps away. For the fire, it's {six|6}.
+n: So if you wait for {three|3} minutes, you both get to the gap on minute {six|6}. And you can't share it.
+n: But if you wait for {two|2}, you're there on minute {five|5}. And the fire's {one|1} step behind you.
+n: It stays {one|1} step behind you, all the way to the way out. So it never catches up.
+n: So don't look at the finish. Look for the narrowest place that you both have to go through.
+n: So the answer is {two|2} minutes.
+g: The cat was outside the whole time.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

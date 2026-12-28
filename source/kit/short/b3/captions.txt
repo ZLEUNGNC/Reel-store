@@ -1,6 +1,5 @@
 7|do not look down|coding quant
 74|somebody's going to be waiting a while|maths consulting
-464|you're lost, but in a clever way|geometry quant
 477|works for finding your keys too|coding quant
 77|just move the box, honestly|geometry quant
 22|the neighbours are going to love this|geometry coding
@@ -14,7 +13,6 @@
 158|everyone wants it on their street|coding consulting
 78|and one of them still needs a battery|puzzle coding
 89|we should've left earlier|coding consulting
-213|there's always one|logic quant
 337|somebody's getting wet|logic coding
 146|do not volunteer for this|puzzle quant
 17|worst family photo ever|maths quant
@@ -27,15 +25,12 @@
 18|the long way round is safer|coding interviewprep
 206|harder than it looks|puzzle coding
 39|you never have to find them|puzzle quant
-343|that's a lot of keys|maths quant
 58|weigh it once, get it right|puzzle quant
 369|saying nothing says a lot|logic quant
-12|awkward party tricks|logic quant
 319|who's watching the corner|puzzle coding
 370|harder than sudoku|puzzle logic
 347|number five always gets left out|maths quant
 163|you'll try it anyway|logic puzzle
-214|big tiles aren't always better|puzzle maths
 15|you know some of these already|puzzle geometry
 447|one move and it's sorted|coding puzzle
 45|start in the wrong place and it costs you|coding interviewprep
@@ -51,7 +46,6 @@
 358|somewhere it's exactly as cold as here|maths quant
 301|not every road matters|coding quant
 44|this ends friendships|gametheory maths
-293|bedtime is going to be a nightmare|coding interviewprep
 148|pass it down|coding puzzle
 38|the best bit isn't the best deal|coding consulting
 70|one snowdrift and it's over|coding interviewprep
@@ -118,3 +112,9 @@
 296|cheap flights are never cheap|coding interviewprep
 145|exact change only|coding finance
 190|the best two hours shouldn't share|coding consulting
+1|leave the cat. or don't|coding quant
+119|you can read this without knowing a word|coding logic
+195|put the heavy one where exactly|coding maths
+157|one pump, choose carefully|coding interviewprep
+297|worst car park in london|puzzle coding
+172|serve the bad one first|coding interviewprep

@@ -84,23 +84,6 @@ n: That's {five|5} cuts, at the most. And nobody wants to swap.
 n: So the answer is, one cuts, one trims, and the last one picks first.
 k: I'm not that keen on cake.
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
-# QQ293 | chocolate-for-seven-kids-293 | KEARNEY | Chocolate for seven kids #293
-voices n=liz j=liz
-n: Kearney asked this question in a real interview.
-n: {seven|7} kids are sitting in a row. The numbers are how old they are. You're giving out squares of chocolate.
-n: Everybody gets at least {one|1}. And if you're older than the kid next to you, you have to get more than they do.
-n: What's the fewest squares you need?
-n: Pause the video, try it yourself, and follow for more problems.
-n: Start by giving everybody {one|1}. Now go along from left to right. If you're older than the kid on your left, you get {one|1} more than them.
-n: That gives you {one|1}, {one|1}, {two|2}, {one|1}, {one|1}, {two|2}, {three|3}.
-n: But that's only half the job. The first kid's {five|5}, and the one next to them's {three|3}. So they should get more. And you've not checked that way yet.
-n: So go back the other way, from right to left. If you're older than the kid on your right, you need more than they've got.
-n: The second {eight|8}'s older than the {two|2}. So they go up to {two|2}. And so does the very first kid.
-n: The two {eight|8}s are the same age. So there's no rule between them.
-n: Now add it up. {two|2}, {one|1}, {two|2}, {two|2}, {one|1}, {two|2}, {three|3}. That's {thirteen|13}.
-n: So the answer is {thirteen|13} squares.
-j: I'm the one who's allergic to nuts.
-n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
 # QQ148 | evening-out-the-slices-148 | BCG | Evening out the slices #148
 voices n=liz v=german
 n: {B C G|BCG} asked this question in a real interview.
@@ -138,8 +121,8 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 voices n=liz g=grandpa
 n: Optiver asked this question in a real interview.
 n: There are {two|2} plates. One's got {eight|8} biscuits, and the other one's got {thirteen|13}.
-n: You take turns. You can take as many as you like from one plate. Or you can take the same number from both of them. Whoever takes the last biscuit wins.
-n: If you go first, can you win?
+n: You take turns. You can take as many as you like from one plate. Or you can take the same number from both of them. Whoever takes the last biscuit wins. You're going first, and your friend never makes a mistake.
+n: Is it possible to win?
 n: Pause the video, try it yourself, and follow for more problems.
 n: Work backwards. If you leave your friend with {one|1} and {two|2}, they're stuck. Whatever they do, you can take the rest.
 n: So {one|1} and {two|2} is a bad one to be left with. What's the next one?
@@ -186,3 +169,20 @@ n: And add on the {two|2} ends. That's {eleven|11}.
 n: So the answer is {eleven|11}.
 c: You forgot the milk.
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+# QQ172 | five-dishes-172 | KEARNEY | Five dishes #172
+voices n=liz k=mafia
+n: Kearney asked this question in a real interview.
+n: You're cooking for a food critic. You know what he'd score all {five|5} of your dishes. Minus {nine|9}, minus {eight|8}, minus {one|1}, {zero|0} and {five|5}.
+n: You can serve as many as you like, in any order. The first one counts once. The second one counts twice. The third one counts three times, and so on.
+n: What's the best total you can get?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: The obvious thing is to only serve the good one. That's {five|5} points.
+n: But the later you serve something, the more it counts. So save the best one until last, and put something in front of it.
+n: Try the {zero|0}. That doesn't cost you anything. And now the {five|5} counts twice. So that's {ten|10}.
+n: Now put the minus {one|1} in front of that. You lose {one|1} point. But now the {five|5} counts three times. So that's {fifteen|15}, take away {one|1}. That's {fourteen|14}.
+n: So serving something bad made the total better. So should you add the minus {eight|8} as well?
+n: You lose {eight|8}. And the minus {one|1} counts twice now, so that's {ten|10} gone. The {five|5} counts four times, and that's {twenty|20}. So you're down to {ten|10}.
+n: So that's {one|1} bad dish too many. And the minus {nine|9} would only make it worse.
+n: So the answer is {fourteen|14}. You serve the minus {one|1}, then the {zero|0}, then the {five|5}.
+k: So which one did I just eat?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

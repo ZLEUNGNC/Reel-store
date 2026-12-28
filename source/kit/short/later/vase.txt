@@ -1,0 +1,12 @@
+## 12 B DB | Nine different answers | w=southern
+You and your partner have 4 other couples round for a party. People shake hands. But nobody shakes hands with their own partner.
+Then you ask the other 9 people how many hands they shook. And you get 9 different answers.
+? How many hands did your partner shake?
+The most anybody can shake is 8. So the 9 answers have to be 0, 1, 2, all the way up to 8.
+Look at the person who said 8. They shook hands with everybody, except their own partner.
+So nobody else can be the 0. So the 8 and the 0 have to be a couple.
+Now send them both home. Everybody who's left has lost 1 handshake. The one with the 8.
+So now the 7 has shaken everybody that's left. So it's the same thing again. The 7 and the 1 are a couple. And then it's 6 and 2. Then 5 and 3.
+That's the 4 couples gone. The only one left is the 4. And that has to be your partner.
+So the answer is 4.
+w: I only wanted a sit down.

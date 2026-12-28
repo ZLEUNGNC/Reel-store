@@ -263,7 +263,7 @@ n: And that's about it. Now lock in, and practise the next one at simplytk.com. 
 # QQ493 | flipping-pancakes-493 | SIG | Flipping pancakes #493
 voices n=liz c=miku
 n: {S I G|SIG} asked this question in a real interview.
-n: Here's a stack of {six|6} pancakes, all different sizes, in a mess.
+n: Here's a stack of {six|6} pancakes, all different sizes, in a mess. You want the biggest one at the bottom, up to the smallest one at the top.
 n: You can slide a spatula under any one of them, and flip everything above it over.
 n: What's the fewest flips to get them in order?
 n: Pause the video, try it yourself, and follow for more problems.

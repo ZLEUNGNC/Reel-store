@@ -3,7 +3,7 @@ voices n=calm m=frwoman
 n: {J P Morgan|JPMorgan} asked this question in a real interview.
 n: This floor's got {sixteen|16} tiles. It's {four|4} by {four|4}. You start in one corner, and you've got to finish in the opposite one.
 n: You want to mop every tile exactly once. And you can't go diagonally.
-n: Can it be done?
+n: Is it possible?
 n: Pause the video, try it yourself, and follow for more puzzles.
 n: You could try it. But there's always a tile left over, or you finish in the wrong place.
 n: So here's why. Colour the tiles in, like a chessboard.
@@ -15,22 +15,6 @@ n: So you can never finish there. It doesn't matter which way you go.
 n: So the answer is no.
 m: Who's walked on it?
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
-# QQ214 | square-tiles-only-214 | BARCLAYS | Square tiles only #214
-voices n=calm l=uncle
-n: Barclays asked this question in a real interview.
-n: This floor's {eleven|11} by {thirteen|13}. And you're only allowed to use square tiles. They can be any size you want.
-n: What's the fewest tiles you can cover it with?
-n: Pause the video, put your answer in the comments, and follow for more problems.
-n: The obvious thing is to start with the biggest square you can. That's {eleven|11} by {eleven|11}.
-n: But now you've got a thin strip left, and it's only {two|2} wide. So you need five {two|2} by {two|2}s, and then {two|2} tiny ones.
-n: That's {eight|8} tiles. So being greedy leaves you with an awkward gap.
-n: So start with a smaller one. Put a {seven|7} by {seven|7} in the corner. And a {six|6} by {six|6} next to it. That's {thirteen|13} all the way across.
-n: Under the {seven|7}, there's room for two {four|4} by {four|4}s, side by side. And under the {six|6}, there's a {five|5} by {five|5}.
-n: There's one tiny gap left, right in the middle. And that's just {one|1} tile.
-n: So that's {six|6}. And if you try every way of doing it with {five|5}, it never fits.
-n: So the answer is {six|6} tiles.
-l: I've only brought round ones.
-n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
 # QQ15 | five-squares-15 | MAKO | Five squares #15
 voices n=calm c=cock
 n: Mako asked this question in a real interview.
@@ -149,10 +133,10 @@ n: And that's about it. Now lock in, and practise the next one at simplytk.com. 
 # QQ187 | do-they-fit-perfectly-187 | DELOITTE | Do they fit perfectly #187
 voices n=calm b=frwoman
 n: Deloitte asked this question in a real interview.
-n: Here are {five|5} tiles. They're all different sizes.
-n: When you put them down, do they make a perfect rectangle?
-n: Pause the video, try it yourself, and follow for more puzzles.
+n: Here's a plan for laying {five|5} tiles. It says where all the corners go. And the floor's {three|3} squares by {three|3}.
 n: There can't be any gaps, and nothing's allowed to overlap.
+n: How can you tell if they fit, without laying them?
+n: Pause the video, try it yourself, and follow for more puzzles.
 n: First, add up the areas. {four|4}, plus {one|1}, plus {two|2}, plus {one|1}, plus {one|1}. That's {nine|9}. And the outside's {three|3} by {three|3}, so that's {nine|9} as well.
 n: But that's not enough. You could have a gap in one place, and an overlap in another one. And it'd still add up.
 n: So look at the corners. Put a dot on every corner of every tile.
@@ -160,6 +144,24 @@ n: In the middle, when tiles meet up properly, there's always an even number of 
 n: There's only {one|1} kind of place where you get a single dot. That's the {four|4} corners on the outside.
 n: So go through and count them. {two|2}, {two|2}, {two|2}, {two|2}. Everything on the inside's got a pair. And there are exactly {four|4} on their own. And they're the right {four|4}.
 n: So the area's right, and the corners are right. If both of them work, it has to be perfect.
-n: So the answer is yes.
+n: So the answer is, check the area, then check the corners. And these ones fit perfectly.
 b: Who's doing the grouting?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+# QQ157 | one-pump-157 | BARCLAYS | One pump #157
+voices n=calm j=jack
+n: Barclays asked this question in a real interview.
+n: Here's a flooded field, {five|5} squares by {five|5}. Some of it's still dry, and the rest is under water.
+n: You've got a pump. So you can dry out {one|1} more square, anywhere you like.
+n: Dry squares only count as joined up if they share a side. Corners don't count.
+n: What's the biggest piece of dry land you can make?
+n: Pause the video, try it yourself, and follow for more problems.
+n: The obvious thing is to make the biggest piece a bit bigger. That's {three|3} squares. So with {one|1} more, you get {four|4}.
+n: But what if you pick a square that's in between {two|2} pieces? Then it joins them together.
+n: So write down how big every piece is. {three|3}, {two|2}, {two|2}, {three|3} and {two|2}.
+n: Now go to a wet square, and add up the pieces that it touches. Then add {one|1}, for the square itself.
+n: This one touches a {two|2}, and another {two|2}. So that's {five|5}.
+n: And this one touches a {three|3}, and a {two|2}. So that's {six|6}.
+n: Now do that for all of the others. None of them touch both of the {three|3}s. And none of them touch {three|3} pieces at once. So you can't beat it.
+n: So the answer is {six|6} squares.
+j: My socks are still wet.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

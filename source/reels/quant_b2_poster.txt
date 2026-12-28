@@ -63,7 +63,7 @@ voices n=calm d=cock
 n: Barclays asked this question in a real interview.
 n: Here's a car park with {one hundred|100} spaces, {ten|10} by {ten|10}.
 n: A coach takes up {four|4} spaces in a row, across or down.
-n: Can you fit in exactly {twenty five|25} coaches?
+n: Is it possible to fit in exactly {twenty five|25} coaches?
 n: Pause the video, try it yourself, and follow for more puzzles.
 n: {twenty five|25} times {four|4} is {one hundred|100}. So it sounds like it should be fine.
 n: But paint the spaces in diagonal stripes, using {four|4} colours, always in the same order.
@@ -255,7 +255,7 @@ n: And that's about it. Now lock in, and practise the next one at simplytk.com. 
 voices n=calm r=scot
 n: Optiver asked this question in a real interview.
 n: Here's a sliding puzzle. Everything's in the right place, except that the {fourteen|14} and the {fifteen|15} are the wrong way round.
-n: Can you slide them back into order?
+n: Is it possible to slide them back into order?
 n: Pause the video, put your answer in the comments, and follow for more problems.
 n: Every time you slide a tile, it swaps places with the gap. So let's count the swaps.
 n: Now colour the squares like a chessboard. Every time you slide something, the gap moves onto the other colour.

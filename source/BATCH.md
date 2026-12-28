@@ -2,7 +2,14 @@
 
 ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly over the 11 styles and over two endings, on top of the 25 already made.
 
-**State, 28 Dec 00:40 (this wins over everything below):**
+**State, 28 Dec 02:10, new Claude (this wins over everything below):**
+
+- ZL said yes at 01:45 to **rewording 17** (the 14 below plus QQ22 kilometres, QQ433 what counts as one, QQ237 is it possible) and to **swapping 6 repeats**: QQ343 QQ12 QQ214 QQ213 QQ464 QQ293 are out of b3, kept in `kit/short/later/` for later in January. In their places, same style, firm and ending: QQ119 QQ195 QQ157 QQ297 QQ1 QQ172. QQ72 and QQ327, which do work, now also ask "Is it possible".
+- The laptop drew all 38 at 00:44 to 00:56. The 12 clearer ones for 31 Dec have been looked at and **are on `quant-reels`** in place of the old ones.
+- Redraw: QQ74 (firm's name ran over a roof). The six old ones QQ10 QQ191 QQ467 QQ37 QQ493 QQ93 need `#2` once their new line is recorded.
+- ZL's drawing window is open and waiting.
+
+**State, 28 Dec 00:40:**
 
 **In the drawing queue now** (last 38 lines of `gpu/queue.txt`):
 - 12 lines, 11 other reworked reels and the lion: QQ383 183 159 437 332 128 48 457 339 259 231 320. The videos on GitHub are the **old** versions. All are on 31 Dec, and must be replaced before that day is scheduled.

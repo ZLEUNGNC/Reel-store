@@ -95,7 +95,7 @@
 ## Wave 3
 - **QQ468 Air in the caves (normal).** Six caves cut open side on, blue water, a diver with a long hook. Outer caves go dim. Quip: man on the bank with sandwiches.
 - **QQ273 Sprinklers (normal).** Garden seen from the side at dusk, glow of fire far off. Each sprinkler's reach as an arc on the ground with a metre rule. Four come on. Quip: woman at a washing line, soaked.
-- **QQ251 Human chain (normal).** Beach with waves, 6 people with strengths on tops, the chain grows, weakest one marked, score beside. Quip: one of them in armbands.
+- **QQ251 Human chain (normal).** Beach with waves, 6 people in a line with strengths on tops (1 4 3 7 4 5), the fourth is the lifeguard: red shorts, whistle, float, so nobody can miss him. The chain grows, weakest one marked, score beside. Quip: the lifeguard himself.
 - **QQ29 The raft with three sides (blueprint).** Triangle raft, lines 3 4 5. A copy spins 60 degrees about a corner, small triangle of 3s appears, right angle marked. Quip: Scot on the raft.
 - **QQ123 Keeping the raft level (blueprint).** Round raft, three people as arrows 60 70 90. Arrows move end to end into a triangle, then go back as angles. Raft tips, then levels. Quip: woman holding her nose.
 - **QQ459 Fitting in the selfie (blueprint).** From above: you, 6 friends, a quarter-circle view turning. Angle on each. Quip: girl with her eyes shut.
@@ -106,7 +106,7 @@
 - **QQ52 How many ways across (village).** Model town grid, numbers appear on corners, three arrows feed each one. Pull back to 7 by 7. Quip: man at a bus stop.
 - **QQ223 The second best roads (village).** 5 villages, 4 chosen roads cleared. Add one, a loop lights, take the longest out. Three tries, each +1. Quip: man in a snowed-in porch.
 - **QQ181 The fussy round table (comic).** Arrows of who likes who. Loop of 3 sits. 5 squeezes in and pushes someone out. Pair 0 and 1. Quip: Scot at home on the sofa.
-- **QQ286 Sorting the queue (comic).** 9 stretchers with coloured blankets, three zones on the floor. Three swaps. Quip: man in a plastic chair.
+- **QQ286 Sorting the queue (comic).** 9 stretchers with coloured blankets, three zones on the floor. Three swaps. Quip: man in a plastic chair. Mark the left end FRONT before the pause.
 - **QQ448 Shuffling the queue (comic).** 6 people A to F. Send A then B, or B then A. The rest follow. Quip: man at the back.
 - **QQ6 Seven rings (hacker).** Bar with rings as glowing loops. Really do 1, 2 and 3 rings with a counter. Then the row of numbers doubling. Quip: man patting pockets.
 - **QQ327 Even cables (hacker).** 4 boxes with plug counts. Odd ones amber, even ones green. Two cables across, a loop runs round. Quip: uncle with a cable.
@@ -121,7 +121,15 @@
 - **QQ59 Hands across the table (vase).** 10 people round a table. One arm cuts the table in two. Small tables 1, 2, 3 for real, then the row of numbers. Quip: woman shaking water off.
 - **QQ345 Seven steps round the ring (vase).** 6 temples, counts on each roof after every step, empty ones dark. Quip: girl spinning.
 - **QQ85 Most rocks on one line (poster).** Field with a grid and 10 rocks. Diagonal of 3, then lines from (1,1) with their steepness, 4 light up. Quip: farmer with a sheep.
-- **QQ187 Do they fit perfectly (poster).** 5 tiles fly in. Areas add to 9. Dots on corners, pairs cancel, 4 left. Quip: woman with a bucket.
+- **QQ187 Do they fit perfectly (poster).** A paper plan, 3 by 3 squares, with 5 outlined tiles (corners in the check file). Areas add to 9. Then dots on corners, pairs cancel, 4 left on the outside corners. The real tiles drop in at the very end. Quip: woman with a bucket.
 - **QQ296 One change only (call).** Shared picture: airports with one-way prices. The £222 route with 3 hops crossed out, then £290.
 - **QQ145 Paying exactly (call).** Shared picture: bar from 1 to 60 filling, coins added at each gap.
 - **QQ190 Three busy shifts (call).** Shared picture: 8 bars, three frames. The greedy choice 22, then 23.
+
+## In place of the repeats (28 Dec)
+- **QQ1 Get out in time (normal).** House cut open from above, 6 by 6 floor squares (map in reels/checks/b3_d.py), low walls on #, one man, flames on the fire squares, a green door in the far corner. Two counters: you, fire. The single gap between the halves lights up. Try waiting 3 (both reach the gap on minute 6: crash), then 2 (he's through on 5, fire one step behind him all the way). Quip: man outside with the cat sat next to him.
+- **QQ119 The secret alphabet (noir).** Detective's desk with a lamp, 5 torn paper strips one under another: WRT, WRF, ER, ETT, RFTT. Two neighbours light up at a time, the first different letter gets a ring, the rest dims. Each clue becomes a card pair, T F, W E, R T, E R, and the cards slide together into W E R T F. Quip: woman at a typewriter.
+- **QQ195 Loading the boat (vase).** Greek ship seen from the front, like a pair of scales: it tips to the heavier side. 7 crates with 28 37 40 42 70 87 89. First the usual way (89 left, 87 right, 70 right, 42 left, 40 left, 37 right, 28 left: 199 and 194, tips). Crates come off, 393 splits into 196 and 197, then 89 70 37 left and 28 40 42 87 right, level. Quip: rower with no room.
+- **QQ157 One pump (poster).** 5 by 5 field, blue water squares, raised dry squares (map in reels/checks/b3_d.py). Each piece pops up with its size, 3 2 2 3 2. Pump tries: next to the 3 (makes 4), square (row 2, col 4) makes 5, square (row 2, col 1) makes 6, rows and columns from 0. Quip: man wringing out a sock.
+- **QQ297 The tiny car park (comic).** 2 rows of 3 bays from above, 5 numbered cars, top 4 1 2, bottom 5 gap 3. An arrow over each car for where it needs to go. Then the 5 moves for real, one at a time: 5 right, 4 down, 1 left, 2 left, 3 up, move counter beside. Say which way is up. Quip: man with keys, pressing the fob.
+- **QQ172 Five dishes (clay).** Table with a critic, 5 plates with score flags -9 -8 -1 0 5 on a side shelf, places on the table marked x1 x2 x3 x4. Plates slide in, a total beside: 5, 10, 14, then 10 with the -8. Quip: the critic, fork in the air.

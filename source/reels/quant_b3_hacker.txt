@@ -120,8 +120,8 @@ n: And that's about it. Now lock in, and practise the next one at simplytk.com. 
 voices n=calm r=jack
 n: Flow Traders asked this question in a real interview.
 n: Here's a line of code. It's got some brackets in it, and it won't run.
-n: Every bracket that opens has to close again. And you can't close one that you haven't opened yet.
-n: How many ways can you fix it by deleting just one?
+n: Every bracket that opens has to close again. And you can't close one that you haven't opened yet. If {two|2} fixes leave you with the same line, they only count as one.
+n: How many different ways can you fix it, by deleting just one?
 n: Pause the video, try it yourself, and follow for more problems.
 n: Go along it, and keep count. Add {one|1} when it opens, and take {one|1} away when it closes.
 n: {one|1}, {zero|0}, {one|1}, {zero|0}. And then minus {one|1}. So that's where it breaks. There's one too many closing ones by here.
@@ -155,7 +155,7 @@ voices n=calm v=uncle
 n: Akuna asked this question in a real interview.
 n: There are {four|4} boxes. {one|1} and {two|2} are joined up with a cable. And so are {three|3} and {four|4}.
 n: You're allowed to add up to {two|2} more cables. But you can't join the same {two|2} boxes twice.
-n: Can every box have an even number of cables?
+n: Is it possible for every box to have an even number of cables?
 n: Pause the video, try it yourself, and follow for more puzzles.
 n: Right now, they've all got {one|1}. So they're all odd.
 n: Every cable's got {two|2} ends. So when you add one, it changes {two|2} boxes. An odd one turns even, and an even one turns odd.
