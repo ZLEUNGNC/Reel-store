@@ -60575,9 +60575,9 @@
 },
 {
 "who": "n",
-"text": "You're typing a message. It's got {nine|9} words, and the screen's only {ten|10} letters wide.",
+"text": "You're typing a message. It's got {nine|9} words, and the screen's only {ten|10} letters wide. And a space counts as a letter.",
 "files": [
-"rp_9562ea42973c"
+"rp_5e7d356598d4"
 ]
 },
 {

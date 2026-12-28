@@ -63,7 +63,7 @@ And you can't keep more than 4, because you've only got 4 different ones.
 So the answer is 2 changes.
 m: I'm only going up one floor.
 ## 99 B QR | Making the text fit | w=liz
-You're typing a message. It's got 9 words, and the screen's only 10 letters wide.
+You're typing a message. It's got 9 words, and the screen's only 10 letters wide. And a space counts as a letter.
 Any space left over at the end of a line looks ugly. And big gaps are much worse than small ones. So you cube it. The last line's free.
 ? What's the lowest score you can get?
 The obvious way is to fit as much as you can on every line.

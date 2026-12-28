@@ -85,7 +85,7 @@ n: And that's about it. Now lock in, and practise the next one at simplytk.com. 
 # QQ99 | making-the-text-fit-99 | QRT | Making the text fit #99
 voices n=calm w=liz
 n: {Q R T|QRT} asked this question in a real interview.
-n: You're typing a message. It's got {nine|9} words, and the screen's only {ten|10} letters wide.
+n: You're typing a message. It's got {nine|9} words, and the screen's only {ten|10} letters wide. And a space counts as a letter.
 n: Any space left over at the end of a line looks ugly. And big gaps are much worse than small ones. So you cube it. The last line's free.
 n: What's the lowest score you can get?
 n: Pause the video, try it yourself, and follow for more puzzles.
