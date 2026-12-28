@@ -13,7 +13,7 @@
 158|everyone wants it on their street|coding consulting
 78|and one of them still needs a battery|puzzle coding
 89|we should've left earlier|coding consulting
-337|somebody's getting wet|logic coding
+337|six rafts and a lot of opinions|logic coding
 146|do not volunteer for this|puzzle quant
 17|worst family photo ever|maths quant
 147|a safe, but for snacks|coding puzzle
@@ -29,21 +29,21 @@
 369|saying nothing says a lot|logic quant
 319|who's watching the corner|puzzle coding
 370|harder than sudoku|puzzle logic
-347|number five always gets left out|maths quant
-163|you'll try it anyway|logic puzzle
+347|who's getting rained on|maths quant
+163|one room, one mop|logic puzzle
 15|you know some of these already|puzzle geometry
-447|one move and it's sorted|coding puzzle
+447|parking a boat is an art|coding puzzle
 45|start in the wrong place and it costs you|coding interviewprep
 350|the menu is a maths problem|maths consulting
 84|skip the worst bit|coding quant
-263|free money, sort of|trading finance
-397|one more can should do it|puzzle quant
+263|holiday money, but weird|trading finance
+397|who packed the petrol|puzzle quant
 101|parkour, but with rules|coding interviewprep
 451|check before you buy the house|geometry consulting
 219|the sign was right there|coding puzzle
 245|who's holding the ladder|geometry quant
 376|queue jumping, but fair|coding quant
-358|somewhere it's exactly as cold as here|maths quant
+358|pack for both sides of the planet|maths quant
 301|not every road matters|coding quant
 44|this ends friendships|gametheory maths
 148|pass it down|coding puzzle
@@ -54,30 +54,30 @@
 334|start the rumour here|coding logic
 330|brakes not included|coding interviewprep
 443|follow the flag, not the ant|logic quant
-393|five people are going to be smug|logic quant
+393|shout a colour and hope|logic quant
 394|leave the bottom ones alone|coding puzzle
 491|someone's kid did this|coding interviewprep
 99|the first line was perfect. that's the problem|coding interviewprep
 425|there's a shortcut|coding puzzle
 433|it was the bracket. it's always the bracket|coding interviewprep
-11|the fifth row does not exist|maths quant
+11|very determined frogs|maths quant
 143|it only goes one way|coding interviewprep
-252|the end is the fun bit|coding puzzle
-498|measure twice, cut twice|coding maths
+252|bridge builders will argue about this|coding puzzle
+498|mind your head|coding maths
 407|follow the tickets|logic coding
-416|been here before|coding puzzle
+416|left, left, left again|coding puzzle
 388|try not to lose count|coding quant
 484|always bring more cash|coding finance
 242|there's more in the sink|coding quant
 72|nobody gets the same buddy twice|maths quant
-454|go first. always go first|gametheory quant
-408|one of them's lying, maybe three|logic coding
+454|it's all fun until somebody blocks you|gametheory quant
+408|somebody in this fleet is lying|logic coding
 275|you only pay when it goes up|coding interviewprep
 439|wait for the big one|coding puzzle
 281|tall people ruin everything|coding interviewprep
 116|spin it and look again|maths quant
 144|the slow one decides everything|coding consulting
-299|it's not over. it is, though|logic coding
+299|last week of the season, get the calculator out|logic coding
 300|the brisket was a trap|coding consulting
 378|we all have one bad day|trading coding
 468|bring a longer hook|coding puzzle
@@ -86,12 +86,12 @@
 29|spin it and it solves itself|geometry quant
 123|nobody move|maths physics
 459|everyone say cheese|coding geometry
-237|make them go first|gametheory quant
+237|last biscuit wins|gametheory quant
 269|tall books together, please|coding interviewprep
 465|eggs on top|coding consulting
 280|knock knock|coding puzzle
 52|you'll be late whichever way you go|maths coding
-223|plan b costs one more|coding consulting
+223|so what's plan b|coding consulting
 181|this is why we elope|coding logic
 286|two birds, one swap|coding interviewprep
 448|somehow you're still not at the front|coding logic
@@ -111,10 +111,10 @@
 187|tetris people will get it|coding geometry
 296|cheap flights are never cheap|coding interviewprep
 145|exact change only|coding finance
-190|the best two hours shouldn't share|coding consulting
+190|lunch rush maths|coding consulting
 1|leave the cat. or don't|coding quant
 119|you can read this without knowing a word|coding logic
 195|put the heavy one where exactly|coding maths
 157|one pump, choose carefully|coding interviewprep
 297|worst car park in london|puzzle coding
-172|serve the bad one first|coding interviewprep
+172|one of these should go back to the kitchen|coding interviewprep
