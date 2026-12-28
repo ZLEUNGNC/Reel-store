@@ -18,7 +18,7 @@ const CX = i => (i - 3.5) * 2;
 F.QQ468 = lesson({
   ...COMMON, n: 15, ask: 4, feats: ['Brainteasers', 'Logic games', 'Interview questions'], mood: 'day', music: 'spy*.55', cy: [880, 990, 718],
   look: { sun: [-.4, .7, .6], key: [1.25, 1.15, 1.0], sky: [.55, .6, .78], ground: [.3, .28, .3], bloom: .12, vig: .2, exp: 1.02 },
-  facts: [['2@6', 'caves', '6', 'g'], ['2@both', 'you need', 'both tanks', 'g'], ['3@2', 'hook', '2 caves', 'b'], ['3@back', 'end', 'where you start', 'n']],
+  facts: [['2@both', 'you need', 'both tanks', 'g'], ['3@2', 'hook', '2 caves', 'b'], ['3@back', 'end', 'where you start', 'n']],
   work: [['6@10', 'touch both tanks: {r|10} tunnels'], ['8@3', 'tank 1: get to cave {g|3}'], ['8@4', 'tank 6: get to cave {g|4}'], ['12@twice', '1 tunnel × 2 = {n|2}']], answer: ['13@2', '2 tunnels'],
   cast: { p: ['s2 h:side/sand t:shirt/yellow l:navy f:brown mo:sand nomark', 0, 0, 0, { to: 'cam' }] },
   acts: { 2: 'p:happy', 5: 'p:think', 14: 'p:happy+show', 15: 'p:happy+show' },
@@ -301,7 +301,7 @@ F.QQ1 = lesson({
   facts: [['3@1', 'you', '1 a minute', 'b'], ['3@fire', 'fire', 'spreads 1', 'r'], ['3@diagonally', 'no', 'diagonals', 's'], ['4@together', 'door tie', 'ok', 'n']],
   work: [['7@3', 'door: you {b|10}, fire {r|13}. Wait 3?'], ['9@6', 'gap: you {b|3}, fire {r|6}'], ['10@6', 'wait 3: you 6, fire {r|6}'], ['11@5', 'wait 2: you 5, fire 6']], answer: ['14@2', 'wait 2 minutes'],
   cast: { g: ['s2 h:crop/ginger t:tee/royal l:navy f:black beard:ginger nomark', 0, 0, 0, { to: 'cam' }] },
-  acts: { 2: 'g:scared', 5: 'g:worry', 7: 'g:think', 10: 'g:worry, g:shock@share', 11: 'g:focus', 12: 'g:happy@never', 14: 'g:happy', 15: 'g:flat+point', 16: 'g:flat+rest' },
+  acts: { 2: 'g:scared', 5: 'g:worry', 7: 'g:think', 10: 'g:worry, g:shock@fire', 11: 'g:focus', 12: 'g:happy@never', 14: 'g:happy', 15: 'g:flat+point', 16: 'g:flat+rest' },
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o, U = n => s.u[n - 1], man = s.P.g;
     sky(s, [[0, '#171a2c'], [.45, '#2a2f52'], [.6, '#20264a'], [1, '#10132a']]);
