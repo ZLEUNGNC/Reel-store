@@ -79,7 +79,7 @@ n: The second person looks for the biggest one. They trim a bit off, until it's 
 n: Now pick, in the opposite order. The third person goes first. So they can't complain.
 n: Then it's the second person. They made {two|2} that were level, so there's always {one|1} left. And if the trimmed one's still there, they have to take it.
 n: The first person goes last. They always get one that hasn't been trimmed. So that's still a fair third.
-n: Now share out the trimmings the same sort of way. One of them cuts it into {three|3}, and the other {two|2} choose before they do.
+n: Now share out the trimmings. The second or third person cuts them into {three|3}, whichever one didn't get the trimmed piece. And the other {two|2} choose before they do.
 n: That's {five|5} cuts, at the most. And nobody wants to swap.
 n: So the answer is, one cuts, one trims, and the last one picks first.
 k: I'm not that keen on cake.
@@ -173,7 +173,7 @@ n: And that's about it. Now lock in, and practise the next one at simplytk.com. 
 voices n=liz k=mafia
 n: Kearney asked this question in a real interview.
 n: You're cooking for a food critic. You know what he'd score all {five|5} of your dishes. Minus {nine|9}, minus {eight|8}, minus {one|1}, {zero|0} and {five|5}.
-n: You can serve as many as you like, in any order. The first one counts once. The second one counts twice. The third one counts three times, and so on.
+n: You can serve as many of them as you like, once each, in any order. The first one counts once. The second one counts twice. The third one counts three times, and so on.
 n: What's the best total you can get?
 n: Pause the video, put your answer in the comments, and follow for more puzzles.
 n: The obvious thing is to only serve the good one. That's {five|5} points.

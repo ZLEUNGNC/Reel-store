@@ -188,11 +188,12 @@ F.QQ493 = lesson({
   },
   draw(k) {
     const { t, s, P } = k, T = s.T, { o, on } = s.order(t), g = s.gap(t);
-    if (t >= T.sizes - .1) o.forEach((n, j) => { const p = s.cakeAt(j, t), v = P([p.x, p.y, PR_(n) * (p.a > .01 && p.a < 3.13 ? .9 : 1)]); k.disc(String(n), v[0], v[1], 32, '#ffffff', { k: cl((t - T.sizes + .1 - j * .05) / .22), tc: '#4a2410' }); });
+    if (t >= T.sizes - .1) o.forEach((n, j) => { const p = s.cakeAt(j, t), v = P([p.x, p.y, PR_(n) * (p.a > .01 && p.a < 3.13 ? .9 : 1)]); k.disc(String(n), v[0] + ([6, 2, 3].includes(n) ? -46 : 46), v[1], 34, '#ffffff', { k: cl((t - T.sizes + .1 - j * .05) / .22), tc: '#4a2410' }); });
     const jp = j => P([0, s.Y(j - 1, g) - PH / 2 - g / 2, 0]), right = j => P([j < 6 ? Math.max(PR_(o[j - 1]), PR_(o[j])) : 1.95, s.Y(j - 1, g) - PH / 2 - g / 2, 0]);
     const count = [1, 2, 3, 4, 5, 6].filter(j => s.shown(j, t) && s.bad(j, t)).length;
     if (t < s.u[9].s) T.J.forEach(([j, w], i) => { if (t < w || (on && j <= on.k)) return; const p = right(j); k.disc(String(i + 1), Math.min(990, p[0] + 55), p[1], 30, 'r', { k: cl((t - w) / .22), tc: '#ffffff' }); });
     const head = [540, 336];
+    if (k.past('2@biggest') && t < T.slide) k.tag(k.past('2@smallest') ? 'smallest at the top' : 'biggest at the bottom', head, 'g', { k: k.past('2@smallest') ? k.on('2@smallest', .25) : k.on('2@biggest', .25), z: 56 });
     if (t > T.slide && t < s.u[3].s) k.tag(t > T.flip ? 'all above flips over' : 'spatula under any one', head, 'b', { k: cl((t - T.slide) / .25), z: 56 });
     if (t > T.five && t < s.u[7].s) k.tag('5 bad joins', head, 'r', { k: cl((t - T.five) / .25), z: 68 });
     if (t > T.one && t < s.u[8].s) { if (t < T.turn8) { const p = jp(4); if (t > T.in8) { const a = right(4); k.seg(a[0] - 500, p[1], a[0] + 20, p[1], 'g', 12); k.tag('only this join changes', head, 'g', { k: cl((t - T.in8) / .25), z: 56 }); } else k.tag('1 flip, 1 join', head, 'g', { k: cl((t - T.one) / .25), z: 60 }); } else k.tag('these stay together', head, 'n', { k: cl((t - T.turn8) / .25), z: 56 }); }

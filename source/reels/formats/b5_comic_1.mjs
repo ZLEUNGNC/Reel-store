@@ -68,7 +68,7 @@ F.QQ93 = lesson({
     if (past('3@front') && !past(4)) { const a = P([1.2, .02, 2.2]), b = P([-2.6, .02, 2.2]); k.arrow(a[0], a[1] + 10, b[0], b[1] + 10, 'b', 16, { k: on('3@front', .5), h: 44 }); }
     // the front end
     if (past(4) && !past(6)) { N(6, j => { const p = P([(j - 2.5) * 1.06, .02, 1.3]); k.disc(String(j + 1), p[0], p[1] + 10, 30, WH, { k: cl((t - at(4) - j * .08) / .2), tc: K_ }); }); }
-    if (past(4) && !past(5)) { const p = P([-2.95, 1.1, -1.2]); k.tag('← FRONT', [p[0] + 20, p[1]], 'b', { k: on(4, .3), z: 46 }); }
+    if (past('2@front') && !past(5)) { const p = P([-2.95, 1.1, -1.2]); k.tag('← FRONT', [p[0] + 20, p[1]], 'b', { k: on('2@front', .3), z: 46 }); }
     // counting the ones ahead who are at least as tall
     const count = (key, t0, t1) => { if (t < t0 || t > t1) return; const ord = s.ev.filter(e => e[0] <= t).pop(); if (!ord) return; const L = ord[1], me = L.indexOf(key); if (me < 0) return; let n = 0; L.slice(0, me).forEach(o => { if (Q93[o][0] < Q93[key][0]) return; n++; const p = s.where(o, t), h = HS[Q93[o][0]], v = P([p[0], p[1] + .2 * h, p[2] + .5]), q = cl((t - t0 - n * .22) / .2); k.disc(String(n), v[0], v[1], 34, GN, { k: q, tc: K_ }); }); const p = s.where(key, t), v = P([p[0], .06, p[2] + .5]); k.pts(N(25, j => P([p[0] + .5 * cos(TAU * j / 24), .03, p[2] + .5 * sin(TAU * j / 24)])), 'g', 9, { a: cl((t - t0) / .2) }); };
     count('c', J.c + .4, at('7') - .1); count('e', J.e + .45, at(8) - .1); count('d', J.d + .5, J.f - .1); count('f', J.f + .5, at(10) - .1); count('b', J.b + .5, at(11) - .1);

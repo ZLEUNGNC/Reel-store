@@ -57961,9 +57961,9 @@
 },
 {
 "who": "n",
-"text": "Now share out the trimmings the same sort of way. One of them cuts it into {three|3}, and the other {two|2} choose before they do.",
+"text": "Now share out the trimmings. The second or third person cuts them into {three|3}, whichever one didn't get the trimmed piece. And the other {two|2} choose before they do.",
 "files": [
-"liz_84d1eda3e466"
+"liz_d5ded18615d8"
 ]
 },
 {
@@ -58607,9 +58607,9 @@
 },
 {
 "who": "n",
-"text": "You can serve as many as you like, in any order. The first one counts once. The second one counts twice. The third one counts three times, and so on.",
+"text": "You can serve as many of them as you like, once each, in any order. The first one counts once. The second one counts twice. The third one counts three times, and so on.",
 "files": [
-"liz_0e9c70cfc937"
+"liz_c973fa8c9d12"
 ]
 },
 {

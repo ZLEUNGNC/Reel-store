@@ -60,7 +60,7 @@ The second person looks for the biggest one. They trim a bit off, until it's lev
 Now pick, in the opposite order. The third person goes first. So they can't complain.
 Then it's the second person. They made 2 that were level, so there's always 1 left. And if the trimmed one's still there, they have to take it.
 The first person goes last. They always get one that hasn't been trimmed. So that's still a fair third.
-Now share out the trimmings the same sort of way. One of them cuts it into 3, and the other 2 choose before they do.
+Now share out the trimmings. The second or third person cuts them into 3, whichever one didn't get the trimmed piece. And the other 2 choose before they do.
 That's 5 cuts, at the most. And nobody wants to swap.
 So the answer is, one cuts, one trims, and the last one picks first.
 k: I'm not that keen on cake.
@@ -131,7 +131,7 @@ So the answer is 11.
 c: You forgot the milk.
 ## 172 B KE | Five dishes | k=mafia
 You're cooking for a food critic. You know what he'd score all 5 of your dishes. Minus 9, minus 8, minus 1, 0 and 5.
-You can serve as many as you like, in any order. The first one counts once. The second one counts twice. The third one counts three times, and so on.
+You can serve as many of them as you like, once each, in any order. The first one counts once. The second one counts twice. The third one counts three times, and so on.
 ? What's the best total you can get?
 The obvious thing is to only serve the good one. That's 5 points.
 But the later you serve something, the more it counts. So save the best one until last, and put something in front of it.
