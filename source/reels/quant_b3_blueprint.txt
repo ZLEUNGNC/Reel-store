@@ -169,7 +169,7 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 voices n=calm f=frgirl
 n: Hudson River Trading asked this question in a real interview.
 n: You're standing here, taking a photo. Your camera can see a quarter of a circle.
-n: You've got {six|6} friends. One of them's standing right next to you, so they're always in it.
+n: You've got {six|6} friends. One of them's standing right next to you, so they're always in it. Anybody right on the edge counts. And so does anybody who's behind somebody else.
 n: What's the most friends you can fit in one photo?
 n: Pause the video, try it yourself, and follow for more puzzles.
 n: It doesn't matter how far away they are. All that matters is the direction.

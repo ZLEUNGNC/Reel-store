@@ -102,7 +102,7 @@ So the answer is 21 minutes.
 g: The horse needs a new wheel as well.
 ## 59 B NO | Hands across the table | l=liz
 10 people are sitting round a table. They can shake hands across it. But no 2 handshakes are allowed to cross.
-And some people might not shake hands at all.
+Everybody's only got 1 hand free. And some people might not shake hands at all.
 ? How many different ways can that happen?
 Start really small. With 1 person, there's just 1 way. With 2 people, they shake, or they don't. So that's 2.
 With 3 people, either nobody does, or 1 of 3 pairs do. So that's 4.

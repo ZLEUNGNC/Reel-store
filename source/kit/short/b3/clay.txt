@@ -118,7 +118,7 @@ So the answer is 6. And the first shelf's nearly empty.
 r: I only ever use the microwave.
 ## 465 A RB | Three shopping bags | c=liz
 Here's your shopping, in the order it came off the till. You're splitting it into 3 bags, without changing the order.
-The strain on a bag's just the first thing in it, plus the last thing in it.
+The strain on a bag's just the first thing in it, plus the last thing in it. If there's only 1 thing in there, it counts twice.
 ? What's the lowest total strain?
 You could try every way of splitting it. But let's look at what really changes.
 The very first thing's always the start of a bag. And the very last thing's always the end of one. So those 2 always count. That's 1 plus 1.

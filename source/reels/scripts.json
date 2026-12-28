@@ -55840,9 +55840,9 @@
 },
 {
 "who": "n",
-"text": "You've got {six|6} friends. One of them's standing right next to you, so they're always in it.",
+"text": "You've got {six|6} friends. One of them's standing right next to you, so they're always in it. Anybody right on the edge counts. And so does anybody who's behind somebody else.",
 "files": [
-"rp_1a8c5bb53b45"
+"rp_ea85cc4418a6"
 ]
 },
 {
@@ -58490,9 +58490,9 @@
 },
 {
 "who": "n",
-"text": "The strain on a bag's just the first thing in it, plus the last thing in it.",
+"text": "The strain on a bag's just the first thing in it, plus the last thing in it. If there's only {one|1} thing in there, it counts twice.",
 "files": [
-"liz_e9cd3c6ed0ac"
+"liz_982ac33a72dc"
 ]
 },
 {
@@ -64979,9 +64979,9 @@
 },
 {
 "who": "n",
-"text": "Water fills up any dip, until it spills over the edge.",
+"text": "Water fills up any dip, until it spills over the edge. But it can't get out diagonally.",
 "files": [
-"rp_a0cedd5b144d"
+"rp_4ae52d6d8202"
 ]
 },
 {
@@ -67167,9 +67167,9 @@
 },
 {
 "who": "n",
-"text": "And some people might not shake hands at all.",
+"text": "Everybody's only got {one|1} hand free. And some people might not shake hands at all.",
 "files": [
-"rp_33b54219534a"
+"rp_ab22e731c735"
 ]
 },
 {
@@ -68426,9 +68426,9 @@
 },
 {
 "who": "n",
-"text": "You can start in any room. And you're allowed to go back through a room you've already been in.",
+"text": "You can start in any room. And you're allowed to go back through a room you've already been in. But if you use a door twice, it counts as {two|2}.",
 "files": [
-"priya_3787004fa210"
+"priya_23cdffd70687"
 ]
 },
 {

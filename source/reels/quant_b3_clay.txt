@@ -156,7 +156,7 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 voices n=liz c=liz
 n: Roland Berger asked this question in a real interview.
 n: Here's your shopping, in the order it came off the till. You're splitting it into {three|3} bags, without changing the order.
-n: The strain on a bag's just the first thing in it, plus the last thing in it.
+n: The strain on a bag's just the first thing in it, plus the last thing in it. If there's only {one|1} thing in there, it counts twice.
 n: What's the lowest total strain?
 n: Pause the video, try it yourself, and follow for more problems.
 n: You could try every way of splitting it. But let's look at what really changes.

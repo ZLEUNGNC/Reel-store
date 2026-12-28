@@ -135,7 +135,7 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 voices n=priya k=scot
 n: {K P M G|KPMG} asked this question in a real interview.
 n: There's a fire in this building, and you've got to warn everybody. There are {seven|7} rooms, and the lines are the doors.
-n: You can start in any room. And you're allowed to go back through a room you've already been in.
+n: You can start in any room. And you're allowed to go back through a room you've already been in. But if you use a door twice, it counts as {two|2}.
 n: What's the fewest doors you need to go through?
 n: Pause the video, put your answer in the comments, and follow for more puzzles.
 n: There are {seven|7} rooms. So if you never went back on yourself, it'd be {six|6} doors.

@@ -127,7 +127,7 @@ So the answer is 93, 138 and 129 degrees apart.
 w: Nobody sneeze.
 ## 459 A HR | Fitting in the selfie | f=frgirl
 You're standing here, taking a photo. Your camera can see a quarter of a circle.
-You've got 6 friends. One of them's standing right next to you, so they're always in it.
+You've got 6 friends. One of them's standing right next to you, so they're always in it. Anybody right on the edge counts. And so does anybody who's behind somebody else.
 ? What's the most friends you can fit in one photo?
 It doesn't matter how far away they are. All that matters is the direction.
 So draw a line from you to each of them. And write down the angle.

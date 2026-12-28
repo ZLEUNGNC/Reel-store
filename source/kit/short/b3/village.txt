@@ -101,7 +101,7 @@ So the answer is anybody in the loop. 1, 2 or 3.
 a: Nobody ever rings me.
 ## 280 B KP | Knocking on every door | k=scot
 There's a fire in this building, and you've got to warn everybody. There are 7 rooms, and the lines are the doors.
-You can start in any room. And you're allowed to go back through a room you've already been in.
+You can start in any room. And you're allowed to go back through a room you've already been in. But if you use a door twice, it counts as 2.
 ? What's the fewest doors you need to go through?
 There are 7 rooms. So if you never went back on yourself, it'd be 6 doors.
 But look at rooms D and F. They've only got 1 door each. So if you go in, you've got to come back out the same way.

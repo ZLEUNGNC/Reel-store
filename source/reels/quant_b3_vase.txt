@@ -136,7 +136,7 @@ n: And that's about it. Now lock in, and practise the next one at simplytk.com. 
 voices n=calm l=liz
 n: Nomura asked this question in a real interview.
 n: {ten|10} people are sitting round a table. They can shake hands across it. But no {two|2} handshakes are allowed to cross.
-n: And some people might not shake hands at all.
+n: Everybody's only got {one|1} hand free. And some people might not shake hands at all.
 n: How many different ways can that happen?
 n: Pause the video, try it yourself, and follow for more puzzles.
 n: Start really small. With {one|1} person, there's just {one|1} way. With {two|2} people, they shake, or they don't. So that's {two|2}.

@@ -171,7 +171,7 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 voices n=calm t=grandpa
 n: Citadel Securities asked this question in a real interview.
 n: Here are some hills, {five|5} squares by {five|5}. The numbers are how high they are. Then it rains, and it doesn't stop.
-n: Water fills up any dip, until it spills over the edge.
+n: Water fills up any dip, until it spills over the edge. But it can't get out diagonally.
 n: How much water stays there?
 n: Pause the video, try it yourself, and follow for more problems.
 n: In the middle, there are {four|4} low squares, all joined up. {two|2}, {one|1}, {one|1} and {two|2}. So that's where the lake's going to be.

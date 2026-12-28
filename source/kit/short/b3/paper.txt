@@ -129,7 +129,7 @@ So the answer is 1 swap.
 y: Mine's melting.
 ## 225 A CS | How big is the lake | t=grandpa
 Here are some hills, 5 squares by 5. The numbers are how high they are. Then it rains, and it doesn't stop.
-Water fills up any dip, until it spills over the edge.
+Water fills up any dip, until it spills over the edge. But it can't get out diagonally.
 ? How much water stays there?
 In the middle, there are 4 low squares, all joined up. 2, 1, 1 and 2. So that's where the lake's going to be.
 Now, how high can the water get? It doesn't matter how tall most of the hills are. All that matters is the lowest gap.
