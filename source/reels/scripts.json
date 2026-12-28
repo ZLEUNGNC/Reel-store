@@ -63341,9 +63341,9 @@
 },
 {
 "who": "n",
-"text": "There are {six|6} caves in a line, joined up by tunnels. There's a tank of air in the first one, and a tank in the last one.",
+"text": "There are {six|6} caves in a line, joined up by tunnels. There's a tank of air in the first one, and a tank in the last one. You need both of them.",
 "files": [
-"rp_21fd784fec58"
+"rp_650f3553a432"
 ]
 },
 {
@@ -63741,9 +63741,9 @@
 },
 {
 "who": "n",
-"text": "So if you wait for {three|3} minutes, you both get to the gap on minute {six|6}. And you can't share it.",
+"text": "So if you wait for {three|3} minutes, you can't get to the gap until minute {six|6}. And the fire's there by then.",
 "files": [
-"rp_c9f149c4a70e"
+"rp_db5c76ef1c41"
 ]
 },
 {

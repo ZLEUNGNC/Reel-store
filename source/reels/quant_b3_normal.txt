@@ -117,7 +117,7 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 # QQ468 | air-in-the-caves-468 | EY | Air in the caves #468
 voices n=calm p=german
 n: {E Y|EY} asked this question in a real interview.
-n: There are {six|6} caves in a line, joined up by tunnels. There's a tank of air in the first one, and a tank in the last one.
+n: There are {six|6} caves in a line, joined up by tunnels. There's a tank of air in the first one, and a tank in the last one. You need both of them.
 n: You've got a long hook. So you can grab a tank from up to {two|2} caves away. You can start in any cave you like. But you've got to finish back where you started.
 n: What's the fewest tunnels you need to swim through?
 n: Pause the video, put your answer in the comments, and follow for more puzzles.
@@ -175,7 +175,7 @@ n: Pause the video, try it yourself, and follow for more problems.
 n: The way out's {ten|10} steps from you. And it takes the fire {thirteen|13} minutes to get there. So it looks like you can wait for {three|3}.
 n: But look at the walls. There's only {one|1} gap between the top half and the bottom half. So you've both got to go through it.
 n: For you, the gap's {three|3} steps away. For the fire, it's {six|6}.
-n: So if you wait for {three|3} minutes, you both get to the gap on minute {six|6}. And you can't share it.
+n: So if you wait for {three|3} minutes, you can't get to the gap until minute {six|6}. And the fire's there by then.
 n: But if you wait for {two|2}, you're there on minute {five|5}. And the fire's {one|1} step behind you.
 n: It stays {one|1} step behind you, all the way to the way out. So it never catches up.
 n: So don't look at the finish. Look for the narrowest place that you both have to go through.

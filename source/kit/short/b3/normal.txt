@@ -87,7 +87,7 @@ To do it in 5, you'd have to skid on all 3. But the last one's back the other wa
 So the answer is 6 steps.
 l: There's a sign, you know.
 ## 468 A EY | Air in the caves | p=german
-There are 6 caves in a line, joined up by tunnels. There's a tank of air in the first one, and a tank in the last one.
+There are 6 caves in a line, joined up by tunnels. There's a tank of air in the first one, and a tank in the last one. You need both of them.
 You've got a long hook. So you can grab a tank from up to 2 caves away. You can start in any cave you like. But you've got to finish back where you started.
 ? What's the fewest tunnels you need to swim through?
 If you had to touch both of them, you'd swim the whole way there, and the whole way back. That's 10 tunnels.
@@ -132,7 +132,7 @@ You can't be on the same square as the fire. But if you both get to the way out 
 The way out's 10 steps from you. And it takes the fire 13 minutes to get there. So it looks like you can wait for 3.
 But look at the walls. There's only 1 gap between the top half and the bottom half. So you've both got to go through it.
 For you, the gap's 3 steps away. For the fire, it's 6.
-So if you wait for 3 minutes, you both get to the gap on minute 6. And you can't share it.
+So if you wait for 3 minutes, you can't get to the gap until minute 6. And the fire's there by then.
 But if you wait for 2, you're there on minute 5. And the fire's 1 step behind you.
 It stays 1 step behind you, all the way to the way out. So it never catches up.
 So don't look at the finish. Look for the narrowest place that you both have to go through.
