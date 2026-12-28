@@ -138,7 +138,7 @@ So the answer is £290.
 s: Can I bring a suitcase?
 ## 145 A SI | Paying exactly |
 You've got 3 coins. A £1, a £5 and a £10. You want to be able to pay any amount, from £1 to £60, exactly.
-And you can add new coins, worth anything you want.
+And you can add new coins, worth anything you want. But you can only use each coin once.
 ? What's the fewest extra coins you need?
 s: I'd just get a load of £1s.
 l: That's a lot of coins. So find the first thing you can't pay for.
@@ -163,6 +163,6 @@ l: Split them up. Put the 7 with the 5. That's 12.
 s: And the 6 goes with the 2. That's 8.
 l: And then there's 2 and 1, right at the start. That's 3.
 s: 12, 8 and 3. That's 23.
-l: So the middle shift got worse. But the other ones got better.
+l: So the middle shift got worse. But the last one got a lot better.
 So the answer is 23 burgers.
 s: Who's working on their own, then?

@@ -101,10 +101,10 @@ F.QQ160 = lesson({
     say(W(8, 'nothing', -.1), L[8].s, 2.75, -.75, 'saves 0', 'r');
     say(W(9, '1#1'), L[9].s, 3, .2, '1 mouldy each', 'g');
     say(W(10, '1#1', -.1), W(10, 'saves', -.1), 2.75, 0, '1 mouldy', 'g'); say(W(10, 'saves', -.1), L[10].s, 2.75, 0, 'saves 1', 'n');
-    say(W(11, '1', -.1), W(11, 'all', -.1), 3.25, 1, '1 mouldy', 'g'); say(W(11, 'all', -.1), L[11].s, 3.25, 1, 'saves 2', 'n');
+    say(W(11, '1', -.1), W(11, 'saves', -.1), 3.25, 1, '1 mouldy', 'g'); say(W(11, 'saves', -.1), L[11].s, 3.25, 1, 'saves 2', 'n');
     say(W(12, 'just', -.1), L[12].s, 3.2, 1, 'just 1', 'n');
     const tick = (i, a, b) => { if (!during(t, a, b)) return; const p = P([HOME[i][0] + .5, HOME[i][1] + .5, .5]); k.tick(p[0], p[1], 26, 'n', cl((t - a) / .3), 13); };
-    tick(4, W(10, 'saves'), L[10].s); tick(1, W(11, 'all'), L[11].s); tick(2, W(11, 'all', .2), L[11].s);
+    tick(4, W(10, 'saves'), L[10].s); tick(1, W(11, 'saves'), L[11].s); tick(2, W(11, 'saves', .2), L[11].s);
     if (during(t, W(9, 'safe', -.1), L[9].s)) [1, 2, 4].forEach(i => tick(i, W(9, 'safe', -.1), L[9].s));
     if (during(t, W(8, 'nothing', -.1), L[8].s)) [6, 7].forEach(i => { const p = P([HOME[i][0] + .5, HOME[i][1] + .5, .5]); k.cross(p[0], p[1], 24, 'r', cl((t - W(8, 'nothing', -.1)) / .3), 11); });
     if (during(t, W(12, 'biggest#1', -.1), W(12, 'Go', -.1))) { const p = P([3.75, -2, .5]); k.cross(p[0], p[1], 36, 'r', cl((t - W(12, 'biggest#1')) / .3), 14); }

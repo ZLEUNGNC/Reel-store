@@ -110,7 +110,7 @@ F.QQ187 = lesson({
   ...BASE, skin: skinOf(I187), post: inks(I187), n: 15, ask: 4, feats: ['Logic games', 'Brainteasers', 'Interview questions'], music: 'quirky*.45',
   facts: [['2@5', '', '5 tiles', 'r'], ['2@floor', 'floor:', '3 by 3'], ['3@gaps', '', 'no gaps, no overlaps']],
   cast: { b: ['s1 h:bun/black t:apron/red l:black f:black nomark lash', 0, 0, 0, { to: 'cam', arm: 'hold' }] }, acts: { 1: 'b:flat+rest', 14: 'b:worry+hold', 15: 'b:flat+hold' },
-  work: [['6@add', 'area: 4+1+2+1+1 = {r|9}'], ['7@gap', 'a gap + an overlap: also 9'], ['10@single', 'single dot: outside corners'], ['11@pair', 'inside: pairs. Alone: {r|4}']], answer: ['13@perfectly', 'they fit'],
+  work: [['6@add', 'area: 4+1+2+1+1 = {r|9}'], ['7@gap', 'a gap + an overlap: also 9'], ['10@single', 'single dot: outside corners'], ['11@pair', 'elsewhere: pairs. Alone: {r|4}']], answer: ['13@perfectly', 'they fit'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o;
     const side = 5.25, cx = TX(2.5);

@@ -176,7 +176,7 @@ m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 voices m=priya s=sam l=frgirl
 m: {S I G|SIG} asked this question in a real interview.
 m: You've got {three|3} coins. A {one pound|£1}, a {five pounds|£5} and a {ten pounds|£10}. You want to be able to pay any amount, from {one pound|£1} to {sixty pounds|£60}, exactly.
-m: And you can add new coins, worth anything you want.
+m: And you can add new coins, worth anything you want. But you can only use each coin once.
 m: What's the fewest extra coins you need?
 m: Pause the video, try it yourself, and follow for more problems.
 s: I'd just get a load of {one pound|£1}s.
@@ -206,7 +206,7 @@ l: Split them up. Put the {seven|7} with the {five|5}. That's {twelve|12}.
 s: And the {six|6} goes with the {two|2}. That's {eight|8}.
 l: And then there's {two|2} and {one|1}, right at the start. That's {three|3}.
 s: {twelve|12}, {eight|8} and {three|3}. That's {twenty three|23}.
-l: So the middle shift got worse. But the other ones got better.
+l: So the middle shift got worse. But the last one got a lot better.
 m: So the answer is {twenty three|23} burgers.
 s: Who's working on their own, then?
 m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
