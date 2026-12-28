@@ -65,7 +65,7 @@ n: It's always like that. Find the narrowest cut between the start and the end, 
 n: So the answer is {ten|10} cars a minute.
 t: I told you we should've left at six.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
-# QQ70 | five-important-junctions-70 | G-RESEARCH | Five important junctions #70
+# QQ70 | snowed-in-junctions-70 | G-RESEARCH | Snowed in junctions #70
 voices n=priya t=frwoman
 n: {G Research|G-Research} asked this question in a real interview.
 n: There are {eleven|11} junctions in this village, joined up by roads.

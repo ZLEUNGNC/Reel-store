@@ -83,7 +83,7 @@ n: It settles on {one point two three|1.23}.
 n: So the answer is about {one point two three|1.23} metres.
 m: Who's holding the bottom?
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
-# QQ376 | four-ambulances-five-gates-376 | OPTIVER | Four ambulances five gates #376
+# QQ376 | four-ambulances-in-a-row-376 | OPTIVER | Four ambulances in a row #376
 voices n=calm r=german
 n: Optiver asked this question in a real interview.
 n: {four|4} ambulances come down {four|4} lanes, in any old order. You want the most urgent one to come out at the top, then the next, and so on.

@@ -27,7 +27,7 @@ n: You can't promise any better than that. Put {one|1} on each corner of the pat
 n: So {two|2} of them are always within {one point four one|1.41} metres.
 c: The council said they'd fix that.
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
-# QQ90 | seven-balloons-three-arrows-90 | JUMP TRADING | Seven balloons, three arrows #90
+# QQ90 | seven-balloons-three-arrows-90 | JUMP TRADING | Seven balloons #90
 voices n=calm k=frgirl
 n: Jump Trading asked this question in a real interview.
 n: {seven|7} balloons are floating at different heights. Some are long, some are short, and some of them overlap.

@@ -49,7 +49,7 @@ And you can really get 10. Send 7 straight there. And send 3 round through here.
 It's always like that. Find the narrowest cut between the start and the end, and that's your answer. Nothing else matters.
 So the answer is 10 cars a minute.
 t: I told you we should've left at six.
-## 70 A GR | Five important junctions | t=frwoman
+## 70 A GR | Snowed in junctions | t=frwoman
 There are 11 junctions in this village, joined up by roads.
 If one of them gets snowed in, you can't drive through it. And sometimes, that cuts the village in half.
 ? How many of them would do that?

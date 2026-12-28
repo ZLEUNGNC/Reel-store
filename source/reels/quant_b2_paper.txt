@@ -86,7 +86,7 @@ n: So on the other trip, you have to jump straight over it. And that's {five|5} 
 n: So the answer is {five|5} metres.
 f: Why am I coming back?
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
-# QQ161 | nine-trees-ten-rows-161 | MAN GROUP | Nine trees, ten rows #161
+# QQ161 | nine-trees-ten-rows-161 | MAN GROUP | Nine trees in rows #161
 voices n=calm t=uncle
 n: Man Group asked this question in a real interview.
 n: You've got {nine|9} trees to plant. And you want as many straight rows of {three|3} as you can get.

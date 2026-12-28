@@ -46,7 +46,7 @@ F.QQ70 = lesson({
     const pads = {}; for (const v in J7) { const m = C(.36, .36, .07, '#5d6690', J7[v][0], 0, J7[v][1], 22); add(m); pads[v] = m; }
     const drift = G(...N(16, i => S(.2 + r() * .15, i % 3 ? '#ffffff' : '#e6ecff', (r() - .5) * .62, .12 + r() * .14, (r() - .5) * .5, 1).sc(1.15, .85, 1))); add(drift);
     const van = car('#e0453a'); van.scale.setScalar(.48); add(van);
-    const bd = sign('G-RESEARCH', 'Five important junctions #70', { bg: '#10243f', fz: .062 }); bd.position.set(0, 2.5, 4.6); add(bd);
+    const bd = sign('G-RESEARCH', 'Snowed in junctions #70', { bg: '#10243f', fz: .062 }); bd.position.set(0, 2.5, 4.6); add(bd);
     // where the drift is. null = gone
     const D_ = [[0, null], [w(3, 'snowed') - .2, 'E'], [w(3, 'drive') + 1.0, null], [w(3, 'half') - .5, 'D'], [w(4) - .2, null],
       [w(6, 'block') - .1, 'A'], [w(6, 'all'), 'B'], [w(6, 'one'), 'C'], [w(6, 'time'), 'D'], [w(6, 'But') - .1, null],
@@ -123,7 +123,7 @@ F.QQ182 = lesson({
       [[0, [KX(5) + 7, Z]], [w(2, '5') - .5, [KX(5), Z], .6], [w(11, '£3#2') - .3, [KX(2), 2.9], 1.1]]];
     const FL = [[0, [KX(3), -.95]], [w(8, 'move') - .1, [KX(2), -.95], 1.0]];
     s.my = { qp, D_, FL, Z };
-    orbit(s, [[{ t: 0 }, O([0, 2.5, 4.4], 6, 4.2, 30), 0], [{ t: 1.0 }, O([0, .7, .2], 32, 9.7, 14), 1.8], [{ t: qp - .45 }, O([KX(2), 1.1, 4.6], 21, 4.0, 28), .9]], .1);
+    orbit(s, [[{ t: 0 }, O([0, 2.5, 4.4], 6, 4.2, 30), 0], [{ t: 1.0 }, O([0, .7, .2], 32, 10.3, 14), 1.8], [{ t: qp - .45 }, O([KX(2), 1.1, 4.6], 21, 4.0, 28), .9]], .1);
     for (const L of D_) for (const [t0] of L.slice(1)) s.sfx.push({ n: 'engine', t: t0, g: .22 });
     s.sfx.push({ n: 'swish', t: w(8, 'move'), g: .4 }, { n: 'ding', t: w(10, 'stop'), g: .45 });
     return t => {
@@ -197,7 +197,7 @@ F.QQ287 = lesson({
       5: [[w(8, '5') - .1, [mid(10, 1), ST[1], ST[4]], 1.0], [ride[2], [ST[4], ST[12], ST[10]], 1.4]] };
     const busAt = (n, t) => { let p = [...PARK[n], PI / 2]; if (n == 1) p[2] = Math.atan2(ST[4][0] - ST[7][0], ST[4][1] - ST[7][1]); for (const [t0, path, d] of D_[n] || []) if (t >= t0) p = along(path, eio((t - t0) / d)); return p; };
     s.my = { qp, busAt, ride };
-    orbit(s, [[{ t: 0 }, O([0, 2.5, 4.2], 6, 4.2, 30), 0], [{ t: 1.0 }, O([.15, .2, -.35], 57, 10.4, 14), 1.8], [{ t: qp - .45 }, O([0, 1.0, 9.3], 21, 4.5, 28), .9]], .1);
+    orbit(s, [[{ t: 0 }, O([0, 2.5, 4.2], 6, 4.2, 30), 0], [{ t: 1.0 }, O([-.22, .2, -.35], 57, 10.9, 14), 1.8], [{ t: qp - .45 }, O([0, 1.0, 9.3], 21, 4.5, 28), .9]], .1);
     for (const n in D_) for (const [t0] of D_[n]) s.sfx.push({ n: 'engine', t: t0, g: .22 });
     s.sfx.push({ n: 'wrong', t: w(9, 'No'), g: .35 });
     return t => {

@@ -61,7 +61,7 @@ Now follow this one. It's 2 new people, every single day. And on the last day, t
 A vicar asked this in 1850. And there are only 7 different ways to do it.
 So the answer is yes.
 k: My feet are killing me.
-## 454 A CI | The first move wins | m=grandpa
+## 454 A CI | Join your two sides | m=grandpa
 Here's a board game. 2 people take turns putting down a stone, anywhere they want.
 Red's trying to join up the left and the right. Black's trying to join up the top and the bottom.
 ? If they both play perfectly, who wins?
@@ -74,7 +74,7 @@ So now both of them win. And that's impossible. So the second player can't have 
 So it has to be the first player. And the strange thing is, nobody can tell you what the plan is on a big board.
 So the answer is whoever goes first.
 m: Can't we just play cards?
-## 408 B JS | Three liars in ten boats | o=southern
+## 408 B JS | Liars in the boats | o=southern
 10 captains are planning a rescue. They can only talk by passing messages. And they all have to agree on 1 plan.
 But some of them might be liars. They can tell different people different things.
 ? How many liars can they put up with?

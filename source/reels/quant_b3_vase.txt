@@ -81,7 +81,7 @@ n: A vicar asked this in {one thousand, eight hundred and fifty|1850}. And there
 n: So the answer is yes.
 k: My feet are killing me.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
-# QQ454 | the-first-move-wins-454 | CITADEL | The first move wins #454
+# QQ454 | join-your-two-sides-454 | CITADEL | Join your two sides #454
 voices n=calm m=grandpa
 n: Citadel asked this question in a real interview.
 n: Here's a board game. {two|2} people take turns putting down a stone, anywhere they want.
@@ -98,7 +98,7 @@ n: So it has to be the first player. And the strange thing is, nobody can tell y
 n: So the answer is whoever goes first.
 m: Can't we just play cards?
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
-# QQ408 | three-liars-in-ten-boats-408 | JANE STREET | Three liars in ten boats #408
+# QQ408 | liars-in-the-boats-408 | JANE STREET | Liars in the boats #408
 voices n=calm o=southern
 n: Jane Street asked this question in a real interview.
 n: {ten|10} captains are planning a rescue. They can only talk by passing messages. And they all have to agree on {one|1} plan.

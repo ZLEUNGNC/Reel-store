@@ -113,7 +113,7 @@ F.QQ376 = lesson({
     s.pose = (i, t) => { let x = moves[i][0][2], z = LZ(moves[i][0][3]); for (const [t0, d, x1, l] of moves[i].slice(1)) { if (t < t0) continue; const u = eio((t - t0) / d), z1 = LZ(l), sw = abs(z1 - z) > .1 && abs(x1 - x) < .01; const nx = lerp(x, x1, u) + (sw ? (z1 > z ? .95 : -.95) * sin(PI * cl(u)) : 0), nz = lerp(z, z1, u); if (t < t0 + d) return [nx, nz]; x = x1; z = z1; } return [x, z]; };
     s.sfx.push({ n: 'horn', t: w(2, '4') - .2, g: .3 }, { n: 'swoop', t: d1, g: .3 }, ...G_T.map(q => ({ n: 'swoop', t: q + .7, g: .35 })), { n: 'ding', t: w(7, 'done'), g: .35 }, { n: 'ding', t: w(8, 'done'), g: .35 }, { n: 'wrong', t: w(11, 'enough'), g: .35 });
     const FULL = { at: [0, 0, 0], az: 0, el: 56, h: 19.6, fov: 14 }, DEMO = { at: [-3.1, 0, -1.7], az: 0, el: 52, h: 15.5, fov: 14 }, AWAY = { at: [0, 0, 24], az: 0, el: 56, h: 19.6, fov: 14 };
-    const sign = SIGN('OPTIVER', 'Four ambulances, five gates #376');
+    const sign = SIGN('OPTIVER', 'Four ambulances in a row #376');
     orbit(s, [front(s, sign, [-2, 1.3, 1], 4, 6), [{ t: 1.05 }, FULL, 1.7], ['3+-.4', DEMO, .9], ['4+-.4', FULL, .9], [{ t: X.tree }, AWAY, .8], [{ t: X.back }, FULL, .8]], .12);
     const own = guest(s, 'r', { from: 'right', x: 770, y: 620, h: 215 });
     s.prop('sore', G(C(.075, .09, .26, '#ffffff', 0, 0, 0, 12), S(.095, '#ff5a4a!', 0, .27, 0, 1), C(.1, .1, .05, '#e2453c', 0, .08, 0, 12)), [0, .05, 0, 0, 0, 0]);

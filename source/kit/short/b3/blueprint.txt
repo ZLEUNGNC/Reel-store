@@ -63,7 +63,7 @@ So it's somewhere in between. And every guess cuts it down again.
 It settles on 1.23.
 So the answer is about 1.23 metres.
 m: Who's holding the bottom?
-## 376 B OP | Four ambulances five gates | r=german
+## 376 B OP | Four ambulances in a row | r=german
 4 ambulances come down 4 lanes, in any old order. You want the most urgent one to come out at the top, then the next, and so on.
 A gate looks at 2 lanes. If they're the wrong way round, it swaps them over.
 ? What's the fewest gates that always work?

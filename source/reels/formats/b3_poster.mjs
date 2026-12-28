@@ -40,7 +40,7 @@ F.QQ165 = lesson({
     // three loose squares of different sizes, to show what a tile is
     const ex = [[2, 2.2, 3, RED, w(3, 'square')], [6.2, 6.8, 5, YEL, w(3, 'different')], [10.6, 2.8, 2, BLK, w(3, 'sizes')]].map(([x, y, n, c, t0]) => ({ o: slab([x, y, n, c]), x: X(x + n / 2), z: Z(y + n / 2), t0, n }));
     s.ex = ex; s.sfx.push(...ex.map(q => ({ n: 'pop', t: q.t0, g: .25 })));
-    signOn(s, 'KPMG', 'Six square tiles #165', 0, -9, .9);
+    signOn(s, 'KPMG', 'Square tiles #165', 0, -9, .9);
     const tq = s.tq = w(12) - .55; s.sfx.push({ n: 'whoosh', t: tq + .1, g: .45 }, { n: 'slide', t: w(12, 'cutting'), g: .35 }, { n: 'slide', t: w(12, 'those'), g: .35 });
     orbit(s, [[{ t: 0 }, { at: [0, 0, -7.2], ...flat, h: 17.1 }, 0], [{ t: 1.05 }, { at: [0, 0, 0], ...flat, h: 29 }, 1.6], ['4+-.4', { at: [0, 0, 0], ...flat, h: 31.5 }, 1.1], [{ t: s.M.s - .05 }, { at: [0, 0, 0], ...flat, h: 1920 / 55 }, .9], [{ t: tq }, { at: [0, 0, 0], az: -14, el: 38, h: 33, fov: 36 }, 1.2]], .2);
     const g = guest(s, 'c', { from: 'right', x: 750, y: 540, h: 240, yaw: -.25 }); paint(s, 'c', RED);

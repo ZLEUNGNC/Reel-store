@@ -219,7 +219,7 @@ F.QQ90 = lesson({
     s.popped = popped;
     const q = guest(s, 'k', { x: 500, y: 590, h: 280, from: 'left' }), gst = s.u[s.u.length - 2].s - .45;
     const limp = G(tube([[0, 0, 0], [.05, .3, 0], [0, .6, 0]], .014, K_), poly([[0, .02], [.13, -.08], [.17, -.36], [.06, -.28], [-.04, -.44], [-.1, -.16]], .05, RD, 0, .6, .02)); s.add(limp);
-    intro(s, sign_('JUMP TRADING', 'Seven balloons, three arrows #90'), 0, 3.6, 2.4);
+    intro(s, sign_('JUMP TRADING', 'Seven balloons #90'), 0, 3.6, 2.4);
     orbit(s, [[{ t: 0 }, { at: [0, 3.6, 2.4], h: 5.84 }, 0], [{ t: .95 }, cam(0, 2.9, 138, 4), 1.7], ['4+-.45', cam(0, 2.9, 128, 4), 1], ['6+-.6', cam(0, 2.85, 112, 3), 1]], .15);
     s.sfx.push({ n: 'slideup', t: J.in, g: .4 }, ...shots.map(([t]) => ({ n: 'swish', t, g: .6 })), ...[0, 1, 2, 3].flatMap(j => BL.map((b, i) => hitT(j, i)).filter(t => t < 1e8).map(t => ({ n: 'pop', t, g: .8 }))), { n: 'rewind', t: J.back - .2, g: .35 });
     return t => {

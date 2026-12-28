@@ -115,7 +115,7 @@ F.QQ161 = lesson({
     s.T = { t6, tx, tl, tn, NEW, sq, fin, LINES };
     s.sfx.push(...N(9, i => ({ n: 'pop', t: 1.75 + i * .07, g: .2 })), ...tx.map(t => ({ n: 'click', t, g: .35 })), { n: 'slide', t: tm, g: .5 }, { n: 'wrong', t: tl, g: .3 }, ...tn.map(t => ({ n: 'ding', t, g: .4 })));
     const rest = { at: [0, .2, 0], az: 0, el: 55, fov: 34, h: 16.4 }; orbit(s, firstKeys([0, .5, -.6], 55, rest, 14.4), .12);
-    const sg = signboard(s, 'MAN GROUP', 'Nine trees, ten rows #161', [0, .5, -.6], 55);
+    const sg = signboard(s, 'MAN GROUP', 'Nine trees in rows #161', [0, .5, -.6], 55);
     const man = s.P.t.root; man.add(G(C(.2, .23, .36, '#3f8fc4', 0, 0, 0, 20), G(B(.09, .46, .07, '#3f8fc4')).at(.18, .1, 0).rz(-1.0), C(.1, .06, .07, '#2c6e9c', .58, .32, 0, 14).rz(-1.0), G(poly([...circ(.17, 20).slice(0, 11), ...circ(.12, 20).slice(0, 11).reverse()], .06, '#2c6e9c')).at(0, .36, 0)).at(.42, .62, .38));
     const come = guest(s, 't', { x: 420, y: 560, h: 205 });
     return t => { sg(t);
