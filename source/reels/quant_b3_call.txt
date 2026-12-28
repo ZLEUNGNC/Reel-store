@@ -118,7 +118,7 @@ m: And that's about it. Now lock in, and practise the next one at simplytk.com. 
 voices m=priya s=sam l=frgirl
 m: Roland Berger asked this question in a real interview.
 m: You're running a food van. You can sell {four|4} things. But first, you've got to hire the equipment for them.
-m: Brisket makes you {nine pounds|£9}. Pizza's {seven pounds|£7}. Burgers are {five pounds|£5}. And ice cream's {four pounds|£4}. The lines show what each one needs.
+m: Brisket makes you {nine pounds|£9}. Pizza's {seven pounds|£7}. Burgers are {five pounds|£5}. And ice cream's {four pounds|£4}. The lines show what each one needs, and what that costs.
 m: What's the most profit you can make?
 m: Pause the video, put your answer in the comments, and follow for more puzzles.
 s: So brisket's the best one. We'll start with that.
@@ -145,7 +145,7 @@ l: That's a good guess. But you don't know if it's the right one, until you know
 l: So keep {two|2} totals as you go along. One where you haven't crossed anything out. And one where you have.
 s: So the first one goes {four|4}, {seven|7}, {four|4}, {six|6}, {thirteen|13}, {sixteen|16}, {twenty five|25}.
 l: Then you hit the minus {seven|7}. Now the first one drops to {eighteen|18}.
-s: But the second one can cross it out. So it stays on {twenty five|25}.
+s: But the second one can cross it out. So that one's on {twenty five|25}.
 l: And then there's a {six|6} after it. So that's {thirty one|31}.
 s: Then it's minus {six|6}. So stop there.
 l: And you never got higher than {thirty one|31}.

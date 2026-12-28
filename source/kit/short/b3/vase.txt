@@ -36,7 +36,7 @@ So there's nowhere for them to go.
 So the answer is 4 people.
 j: I'm number five.
 ## 242 A MG | Stacking the plates | p=frman
-8 plates come out of the wash, one at a time. The sizes are 5, 2, 8, 3, 7, 1, 6, 4.
+8 plates come out of the wash, one at a time. The sizes are 5, 2, 8, 3, 7, 1, 6, 4. And you've got to stack each one straight away.
 A plate can only go on top of a bigger one. Or you can start a new stack.
 ? What's the fewest stacks you need?
 Always put a plate on the smallest top that it fits on. That way, you save the big tops for later.
@@ -62,7 +62,7 @@ A vicar asked this in 1850. And there are only 7 different ways to do it.
 So the answer is yes.
 k: My feet are killing me.
 ## 454 A CI | Join your two sides | m=grandpa
-Here's a board game. 2 people take turns putting down a stone, anywhere they want.
+Here's a board game, and the board's made of hexagons. 2 people take turns putting down a stone, anywhere they want.
 Red's trying to join up the left and the right. Black's trying to join up the top and the bottom.
 ? If they both play perfectly, who wins?
 First, somebody always wins. The only way to block the other person all the way across, is to join up your own sides. So it can't be a draw.
@@ -76,7 +76,7 @@ So the answer is whoever goes first.
 m: Can't we just play cards?
 ## 408 B JS | Liars in the boats | o=southern
 10 captains are planning a rescue. They can only talk by passing messages. And they all have to agree on 1 plan.
-But some of them might be liars. They can tell different people different things.
+But some of them might be liars. They can tell different people different things. And nobody can prove what they were told.
 ? How many liars can they put up with?
 Start with just 3 captains, and 1 liar. The first one tells you to go left. But the second one says, he told me to go right.
 So somebody's lying. But is it the first one, or the second one? It looks exactly the same to you, either way.

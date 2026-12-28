@@ -56764,9 +56764,9 @@
 },
 {
 "who": "m",
-"text": "Brisket makes you {nine pounds|£9}. Pizza's {seven pounds|£7}. Burgers are {five pounds|£5}. And ice cream's {four pounds|£4}. The lines show what each one needs.",
+"text": "Brisket makes you {nine pounds|£9}. Pizza's {seven pounds|£7}. Burgers are {five pounds|£5}. And ice cream's {four pounds|£4}. The lines show what each one needs, and what that costs.",
 "files": [
-"priya_9f12dbde191d"
+"priya_4fa788b11b72"
 ]
 },
 {
@@ -56952,9 +56952,9 @@
 },
 {
 "who": "s",
-"text": "But the second one can cross it out. So it stays on {twenty five|25}.",
+"text": "But the second one can cross it out. So that one's on {twenty five|25}.",
 "files": [
-"sam_2cc77dbc8fa4"
+"sam_92b55da334b8"
 ]
 },
 {
@@ -66575,9 +66575,9 @@
 },
 {
 "who": "n",
-"text": "{eight|8} plates come out of the wash, one at a time. The sizes are {five|5}, {two|2}, {eight|8}, {three|3}, {seven|7}, {one|1}, {six|6}, {four|4}.",
+"text": "{eight|8} plates come out of the wash, one at a time. The sizes are {five|5}, {two|2}, {eight|8}, {three|3}, {seven|7}, {one|1}, {six|6}, {four|4}. And you've got to stack each one straight away.",
 "files": [
-"rp_5cb406a71716"
+"rp_8720b381036e"
 ]
 },
 {
@@ -66809,9 +66809,9 @@
 },
 {
 "who": "n",
-"text": "Here's a board game. {two|2} people take turns putting down a stone, anywhere they want.",
+"text": "Here's a board game, and the board's made of hexagons. {two|2} people take turns putting down a stone, anywhere they want.",
 "files": [
-"rp_054201c215ac"
+"rp_73a502933832"
 ]
 },
 {
@@ -66933,9 +66933,9 @@
 },
 {
 "who": "n",
-"text": "But some of them might be liars. They can tell different people different things.",
+"text": "But some of them might be liars. They can tell different people different things. And nobody can prove what they were told.",
 "files": [
-"rp_0036a8251ca8"
+"rp_b0bc9fbf6fd1"
 ]
 },
 {

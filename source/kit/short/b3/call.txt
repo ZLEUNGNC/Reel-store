@@ -92,7 +92,7 @@ So the answer is no.
 s: There's always next year.
 ## 300 B RB | What should you hire |
 You're running a food van. You can sell 4 things. But first, you've got to hire the equipment for them.
-Brisket makes you £9. Pizza's £7. Burgers are £5. And ice cream's £4. The lines show what each one needs.
+Brisket makes you £9. Pizza's £7. Burgers are £5. And ice cream's £4. The lines show what each one needs, and what that costs.
 ? What's the most profit you can make?
 s: So brisket's the best one. We'll start with that.
 l: It needs the smoker and the grill. That's £6, plus £3. So you make 9, and you spend 9.
@@ -114,7 +114,7 @@ l: That's a good guess. But you don't know if it's the right one, until you know
 l: So keep 2 totals as you go along. One where you haven't crossed anything out. And one where you have.
 s: So the first one goes 4, 7, 4, 6, 13, 16, 25.
 l: Then you hit the minus 7. Now the first one drops to 18.
-s: But the second one can cross it out. So it stays on 25.
+s: But the second one can cross it out. So that one's on 25.
 l: And then there's a 6 after it. So that's 31.
 s: Then it's minus 6. So stop there.
 l: And you never got higher than 31.

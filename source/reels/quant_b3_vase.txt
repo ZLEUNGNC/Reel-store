@@ -50,7 +50,7 @@ n: And that's about it. Now lock in, and practise the next one at simplytk.com. 
 # QQ242 | stacking-the-plates-242 | MAN GROUP | Stacking the plates #242
 voices n=calm p=frman
 n: Man Group asked this question in a real interview.
-n: {eight|8} plates come out of the wash, one at a time. The sizes are {five|5}, {two|2}, {eight|8}, {three|3}, {seven|7}, {one|1}, {six|6}, {four|4}.
+n: {eight|8} plates come out of the wash, one at a time. The sizes are {five|5}, {two|2}, {eight|8}, {three|3}, {seven|7}, {one|1}, {six|6}, {four|4}. And you've got to stack each one straight away.
 n: A plate can only go on top of a bigger one. Or you can start a new stack.
 n: What's the fewest stacks you need?
 n: Pause the video, put your answer in the comments, and follow for more problems.
@@ -84,7 +84,7 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 # QQ454 | join-your-two-sides-454 | CITADEL | Join your two sides #454
 voices n=calm m=grandpa
 n: Citadel asked this question in a real interview.
-n: Here's a board game. {two|2} people take turns putting down a stone, anywhere they want.
+n: Here's a board game, and the board's made of hexagons. {two|2} people take turns putting down a stone, anywhere they want.
 n: Red's trying to join up the left and the right. Black's trying to join up the top and the bottom.
 n: If they both play perfectly, who wins?
 n: Pause the video, put your answer in the comments, and follow for more problems.
@@ -102,7 +102,7 @@ n: And that's about it. Now lock in, and practise the next one at simplytk.com. 
 voices n=calm o=southern
 n: Jane Street asked this question in a real interview.
 n: {ten|10} captains are planning a rescue. They can only talk by passing messages. And they all have to agree on {one|1} plan.
-n: But some of them might be liars. They can tell different people different things.
+n: But some of them might be liars. They can tell different people different things. And nobody can prove what they were told.
 n: How many liars can they put up with?
 n: Pause the video, put your answer in the comments, and follow for more puzzles.
 n: Start with just {three|3} captains, and {one|1} liar. The first one tells you to go left. But the second one says, he told me to go right.
