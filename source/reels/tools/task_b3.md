@@ -13,6 +13,8 @@ Draw check sheets with `python3 reels/tools/lines.py QQ..` and look at them with
 - A label on top of the thing it's about. Two numbers so close that one hides the other.
 - Something the voice says before the pause (which end is the front, what a number means) that the picture doesn't show at that moment.
 
+Memory is tight: run every.mjs and lines.py for one or two reels at a time, not four.
+
 Another two writers are working in the same folder on other files: touch only your own file. One command at a time. No git. Never draw full videos, only sheets and stills. After your last edit, draw and look at every reel's sheet once more.
 
 Finish with one line per reel (done or not, and anything you're unsure about), and any script line that's wrong, unclear, or missing a rule the answer needs.
