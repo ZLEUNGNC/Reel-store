@@ -75,7 +75,7 @@ D.RN02 = {
 6 cu md | md:shock+rub, renn:pocket | #tick
 7 cam street static | renn:turn>6, md:scared+gasp2 | !glass@fell ; #crack@fell ; #crash@same ; #glitch:.6@same
 8 cu md crash | md:scared+point>renn, renn:at>r2 | #squeak
-9 cu renn push | renn:smug | !twitch@Firmer ; #ding
+9 cu renn push | renn:smug | !twitch@firmer ; #ding
 10 cam pock crash | md:dash>cov~.3+scared+reach2+kneel | #whoosh
 .@Keep#2 cu md push | md:nerv+reach2 | #heart
 11 cam pair | md:tired+rest+stand, md:at>.75/.55/-30/0 | !mail@email ; #msg@email
