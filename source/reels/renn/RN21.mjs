@@ -7,7 +7,7 @@ const PX = 4.2, PZ = -34;                                 // the new peak
 const D21 = {};
 D21.RN21 = {
   mood: 'gold', look: { sun: [-.7, .6, .6], key: [1.35, 1.06, .74], sky: [.56, .48, .62], ground: [.42, .32, .20], bgt: [.34, .38, .70], bgb: [1, .74, .40] },
-  title: 'NEVER CHALLENGE\nHIM ON *CLIMB*', music: 'quirky*.35', drop: 'renn*.7', dropWho: 'renn', endWho: 'renn', word: 'CLIMB', wordfor: 'for an invite',
+  title: 'NEVER CHALLENGE\nHIM ON *CLIMB*', music: 'quirky*.35', drop: 'renn*1.4', dropWho: 'renn', endWho: 'renn', word: 'CLIMB', wordfor: 'for an invite',
   gap: { 2: .6, 3: .4, 4: .6, 5: 1.3, 6: .6, 7: .5, 8: 1.3, 9: 4.2, 10: 1.3, 11: 1.3, 12: .6 },
   end: { mode: 'climb', who: 'renn,q', arm: ['inpockets', 'shrug'], x: ['smug', 'shock'] }, stk: { per: .8 },
   cast: { renn: [RENN, .25, .6, -6, { arm: 'inpockets', x: 'flat' }], q: ['s6 h:side/black t:suit/char/white tie:navy l:char f:black g mo:black firm:JANE_STREET', -1.15, -.5, 24, { to: 'renn' }] },

@@ -6,7 +6,7 @@ import { RENN } from './_renn.mjs';
 const ZB = -2.3, WW = 1.55, SILL = .6, TOP = 3.3, GY = -4.6;   // back wall, half the window, its foot and head, the village far below
 const D = {};
 D.RN04 = {
-  mood: 'office', look: { key: [1.2, 1.04, .86] }, title: 'WHAT\'S RENN\'S\n*WEAKNESS?*', music: 'renn*.45',
+  mood: 'office', look: { key: [1.2, 1.04, .86] }, title: 'WHAT\'S RENN\'S\n*WEAKNESS?*', music: 'renn*.9',
   end: { mode: 'hire', who: 'renn,int', arm: ['inpockets', 'clap'] }, stk: { q: 'What\'s your biggest weakness?' },
   cast: { renn: [RENN, -.92, .1, 68, { to: 'int', arm: 'inpockets', base: 'sit', seat: .5, x: 'flat' }], int: ['s5 h:bun/black t:suit/navy/white/#d9a92f l:navy lash ear:gold f:black firm:GOLDMAN_SACHS', .92, .1, -68, { to: 'renn', base: 'sit', seat: .5, arm: 'desk' }] },
   set(s) {

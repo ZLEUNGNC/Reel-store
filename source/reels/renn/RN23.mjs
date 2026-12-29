@@ -7,7 +7,7 @@ const SW = 3.2, SH = 3.9, SZ = -3, SY = 1.12;   // the wall screen
 const D23 = {};
 D23.RN23 = {
   mood: 'nightin', look: { key: [1.3, 1.04, .76], sky: [.42, .40, .52], ground: [.34, .24, .18], bloom: .45 },
-  title: "NEVER RATE\nRENN'S *CV*", music: 'funk*.35', drop: 'renn*.7', dropWho: 'renn', endWho: 'renn',
+  title: "NEVER RATE\nRENN'S *CV*", music: 'funk*.35', drop: 'renn*1.4', dropWho: 'renn', endWho: 'renn',
   gap: { 2: .6, 3: .6, 4: .7, 5: 4, 6: .9, 7: 1.6, 8: 1.2, 9: 1.2, 10: .5 },
   end: { mode: 'cv', who: 'renn,hr', arm: ['inpockets', 'shrug'], x: ['smug', 'shock'] }, stk: { from: 41, to: 101, lines: ['Nothing to change'] },
   cast: { renn: [RENN, 1.3, .45, -22, { arm: 'inpockets', x: 'flat' }], hr: ['s8 h:bun/black t:suit/navy/white l:navy lash ear:gold f:black g firm:GOLDMAN_SACHS', -1.3, .3, 30, { to: 'renn' }] },

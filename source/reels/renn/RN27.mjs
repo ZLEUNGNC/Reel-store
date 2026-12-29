@@ -8,7 +8,7 @@ const SY = 4.3, SZ = -3.6;   // the big screen: centre height and wall line
 const D = {};
 D.RN27 = {
   mood: 'court', apron: false, look: { key: [1.3, 1.16, .94], sky: [.56, .52, .56], ground: [.42, .33, .24] },
-  title: "NEVER CALL RENN'S\nCV *SHORT*", music: 'lofi*.35', drop: 'renn*.7', dropWho: 'renn', endWho: 'renn',
+  title: "NEVER CALL RENN'S\nCV *SHORT*", music: 'lofi*.35', drop: 'renn*1.4', dropWho: 'renn', endWho: 'renn',
   gap: { 2: 1, 3: .9, 4: .8, 5: .9, 6: 2.2, 7: 1, 8: 1.3, 9: 1.4, 10: 4, 11: .8 },
   end: { mode: 'cv', who: 'renn,md', arm: ['inpockets', 'shrug'] }, stk: { from: 41, to: 100, lines: ['Cut pages two to six', 'Add a number', 'Cut "synergy"'] },
   cast: {

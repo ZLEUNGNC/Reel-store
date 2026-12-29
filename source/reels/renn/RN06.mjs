@@ -10,7 +10,7 @@ const egg = (r = .12) => G(S(r, '#f3dcb8', 0, 0, 0, 2).sc(1, 1.32, 1));
 const house = (x, z, w, h, c, roof, ry = 0) => G(B(w, h, 1.3, c), poly([[-w / 2 - .12, 0], [w / 2 + .12, 0], [0, w * .45]], 1.5, roof, 0, h, 0), B(.36, .68, .04, '#5b3f2a', -w * .2, 0, .66), ...[[-.26, .68], [.26, .68], [.24, .26]].map(([a, b]) => G(B(.36, .4, .03, '#6b4a30', 0, -.02, 0), B(.28, .32, .04, '#bfe0f0', 0, .02, .005), B(.02, .32, .05, '#6b4a30', 0, .02, .01)).at(w * a, h * b - .16, .66))).at(x, 0, z).ry(ry);
 
 export default { RN06: {
-  mood: 'day', title: 'NEVER GIVE RENN\n*TWO EGGS*', music: 'renn*.45', look: { key: [1.3, 1.18, .98] },
+  mood: 'day', title: 'NEVER GIVE RENN\n*TWO EGGS*', music: 'renn*.9', look: { key: [1.3, 1.18, .98] },
   end: { mode: 'hire', who: 'renn,ex', arm: ['inpockets', 'shrug'], x: ['smug', 'shock'] }, stk: { q: 'A hundred floors, two eggs. How many drops?' },
   cast: {
     renn: [RENN, .5, 2.25, -22, { arm: 'inpockets', x: 'flat', to: 'ex' }],

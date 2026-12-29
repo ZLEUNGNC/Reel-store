@@ -6,7 +6,7 @@ const WZ = -3, CY = 2.05, DR = 1.7, HW = 4.5, WH = 5.4;   // wall line, door cen
 const D = {};
 D.RN15 = {
   mood: 'nightin', look: { key: [1.3, 1.08, .82], sky: [.42, .42, .56], ground: [.34, .28, .26], bloom: .45, vig: .4 }, apron: false,
-  title: 'NEVER ASK RENN\nTO OPEN THE *VAULT*', music: 'heist*.35', drop: 'renn*.7', dropWho: 'renn', endWho: 'renn', gap: { 2: 0.6, 3: 0.6, 4: 1.3, 5: 0.5, 6: 1.3, 7: 1.2, 8: 1.4, 9: 0.9, 10: 4, 11: 2, 12: 0.6 },
+  title: 'NEVER ASK RENN\nTO OPEN THE *VAULT*', music: 'heist*.35', drop: 'renn*1.4', dropWho: 'renn', endWho: 'renn', gap: { 2: 0.6, 3: 0.6, 4: 1.3, 5: 0.5, 6: 1.3, 7: 1.2, 8: 1.4, 9: 0.9, 10: 4, 11: 2, 12: 0.6 },
   end: { mode: 'hire', who: 'renn,md', arm: ['inpockets', 'shrug'], x: ['smug', 'shock'] }, stk: { q: 'The vault is jammed. What do you do?' },
   cast: { renn: [RENN, 2.35, 1.5, -40, { arm: 'inpockets', x: 'flat' }], md: ['s1 h:ring/white t:suit/navy/white l:navy tie:red g mo:white wr firm:MORGAN_STANLEY', -1.75, 2.0, 55, { to: 'renn' }] },
   set(s) {

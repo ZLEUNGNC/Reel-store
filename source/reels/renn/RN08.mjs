@@ -6,7 +6,7 @@ const wood = '#8a5a34', dkw = '#5e3b22';
 
 export default {
   RN08: {
-    mood: 'day', title: 'NEVER ASK RENN\nTO *MAKE A MARKET*', music: 'renn*.45', apron: false,
+    mood: 'day', title: 'NEVER ASK RENN\nTO *MAKE A MARKET*', music: 'renn*.9', apron: false,
     end: { mode: 'market', who: 'renn,tr', arm: ['inpockets', 'shrug'], x: ['smug', 'happy'] },
     cast: {
       renn: [RENN, -.55, .35, 18, { arm: 'inpockets', x: 'flat', nolook: 1 }],

@@ -6,7 +6,7 @@ const NUM = '64', BOWL = [.14, .8, .13];
 
 export default {
   RN09: {
-    mood: 'office', title: "NEVER INTERRUPT\nRENN'S *LUNCH*", music: 'renn*.45',
+    mood: 'office', title: "NEVER INTERRUPT\nRENN'S *LUNCH*", music: 'renn*.9',
     end: { mode: 'oa', who: 'renn,tr', arm: ['inpockets', 'thumbs'], x: ['smug', 'happy'] },
     cast: {
       renn: [RENN, 0, -.42, 0, { arm: 'inpockets', x: 'flat', base: 'sit', seat: .46, nolook: 1 }],
