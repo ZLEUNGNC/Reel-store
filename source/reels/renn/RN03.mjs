@@ -63,7 +63,7 @@ D.RN03 = {
     s.cams.put = { eye: [.2, 1.6, 1.9], look: [.48, .86, .14], fov: 27 };
     s.cams.rollc = { eye: [.1, 1.75, 2.5], look: [.12, .84, 0], fov: 30 };
     s.cams.land = { eye: [0, 2.85, 2.0], look: [0, .84, DZ], fov: 27 };
-    s.cams.gap = { eye: [.14, 1.36, 1.65], look: [0, .84, DZ], fov: 27 };
+    s.cams.gap = { eye: [.1, 1.5, 2.35], look: [0, .82, DZ], fov: 33 };
     s.cams.pay = { eye: [-.28, 2.3, 2.0], look: [-.3, .76, .34], fov: 29 };
     s.cams.chop = { eye: [.1, 1.85, 1.75], look: [.07, .78, .46], fov: 29 };
     const tThrow = s.wt(5, 'watched'), tLand = s.wt(6, 'landed') + .12, tPut = s.wt(2, 'put');
@@ -98,7 +98,7 @@ D.RN03 = {
 5 cu renn push | renn:flat+down | #tick
 .@watched cam rollc | sh:sus+desk, renn:look>die | #roll:.6
 6 cam land static | sh:shock+lean_ | #thud@landed ; !left@three ; #crack@three ; !right@four ; #crack@four ; #ding@time
-7 cam gap push | - | #sting:.5
+7 cam gap | - | #sting:.5
 8 cu sh crash | sh:shock+scratch | #squeak
 9 cu renn push | renn:smug+level, sh:worry+rest | !twitch@me ; #ding
 10 cam pay | renn:look>die, sh:sad+desk | #coin@paid ; #coin@three ; #coin@pounds
