@@ -169,4 +169,5 @@ D2.R06 = {
 .@day two you,cap push | cap:proud+nod, you:smile+salute | #ding
 `,
 };
+import DRN from "./renn.mjs"; Object.assign(D2, DRN);
 export default D2;
