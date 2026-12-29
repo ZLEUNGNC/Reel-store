@@ -75566,5 +75566,118 @@
 ]
 }
 ]
+},
+{
+"id": "RN31",
+"slug": "renn-never-let-him-go-last",
+"firm": "Jane Street",
+"title": "NEVER LET RENN GO LAST",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"a": "jack",
+"b": "cock",
+"c": "priya"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never let Renn go *last*.",
+"files": [
+"rp_c6da6849cee4"
+]
+},
+{
+"who": "n",
+"text": "The whole town was playing Climb. Forty-five seconds. Plus three, minus *one*.",
+"files": [
+"rp_39527048887d"
+]
+},
+{
+"who": "a",
+"text": "Thirty-*one*!",
+"files": [
+"jack_aadb05ac2c1b"
+]
+},
+{
+"who": "b",
+"text": "Thirty-*four*!",
+"files": [
+"cock_fba93a4809ce"
+]
+},
+{
+"who": "c",
+"text": "Forty! Beat *that*!",
+"files": [
+"priya_ff552cc5601e"
+]
+},
+{
+"who": "n",
+"text": "Phones everywhere. Shouting. Somebody's nan got thirty-*eight*.",
+"files": [
+"rp_cb3b093271fd"
+]
+},
+{
+"who": "n",
+"text": "Then it was Renn's *turn*.",
+"files": [
+"rp_9ee32f3821d1"
+]
+},
+{
+"who": "n",
+"text": "The whole town went *quiet*.",
+"files": [
+"rp_399f12ae5ebc"
+]
+},
+{
+"who": "n",
+"text": "Twenty right. No misses. *Sixty*.",
+"files": [
+"rp_4366f4def530"
+]
+},
+{
+"who": "n",
+"text": "The leaderboard didn't update. It *bowed*.",
+"files": [
+"rp_c8e8d93d3795"
+]
+},
+{
+"who": "c",
+"text": "Can we go *again*?",
+"files": [
+"priya_395506404cc6"
+]
+},
+{
+"who": "renn",
+"text": "You *can*.",
+"files": [
+"deep_e68e67644b4d"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Your first finish counts. Comment *Climb* for an invite.",
+"files": [
+"rp_8ff66c3e28c8"
+]
+}
+]
 }
 ]

@@ -1,0 +1,16 @@
+# RN31 | renn-never-let-him-go-last | Jane Street | NEVER LET RENN GO LAST
+voices n=calm renn=deep a=jack b=cock c=priya
+n: In this town, you never let Renn go *last*.
+n: The whole town was playing Climb. Forty-five seconds. Plus three, minus *one*.
+a: Thirty-*one*!
+b: Thirty-*four*!
+c: Forty! Beat *that*!
+n: Phones everywhere. Shouting. Somebody's nan got thirty-*eight*.
+n: Then it was Renn's *turn*.
+n: The whole town went *quiet*.
+n: Twenty right. No misses. *Sixty*.
+n: The leaderboard didn't update. It *bowed*.
+c: Can we go *again*?
+renn: You *can*.
+n: And that's *why*.
+n: Your first finish counts. Comment *Climb* for an invite.

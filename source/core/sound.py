@@ -104,6 +104,19 @@ class Trk:
         if i >= s.n: return
         s.x[0, i:i + len(y)] += y * g * np.cos((pan + 1) * np.pi / 4) * 1.2; s.x[1, i:i + len(y)] += y * g * np.sin((pan + 1) * np.pi / 4) * 1.2
     def loop(s): y = s.x[:, :s.n].copy(); tail = s.x[:, s.n:]; m = min(tail.shape[1], s.n); y[:, :m] += tail[:, :m]; return y
+def drops(bed, c, i):   # def.drop = 'renn*.6': on shots whose camera has the word aura, the normal bed cuts out and this track plays instead, carrying on where it left off
+    if not c.get('drop') or not c.get('aura'): return bed
+    dst, dg = (c['drop'].split('*') + ['1'])[:2]; W = []
+    for a, b in sorted(c['aura']):
+        if W and a - W[-1][1] < .35: W[-1][1] = max(W[-1][1], b)
+        else: W.append([a, b])
+    n = bed.shape[1]; tot = sum(b - a for a, b in W) + 1; ph = music(dst, i, tot) * float(dg); mask = np.zeros(n); f = int(.06 * SR); cur = 0; out = bed.copy()
+    for a, b in W:
+        s, e = int(a * SR), min(n, int(b * SR)); L = e - s
+        if L <= 0: continue
+        m = np.ones(L); k = min(f, L // 2); m[:k] = np.linspace(0, 1, k); m[L - k:] = np.linspace(1, 0, k); mask[s:e] = np.maximum(mask[s:e], m)
+        out[:, s:e] += ph[:, cur:cur + L] * m; cur += L
+    out -= bed * mask; return out
 def music(style, seed, dur):
     mf = os.path.join(R, 'assets', 'music', style + '.flac')   # a real track (assets/music/NAME.flac, 48 kHz stereo): played from the start, looped if the reel is longer, at the same loudness as the made-up beds
     if os.path.exists(mf):
@@ -321,7 +334,7 @@ def mix(i, cues, out):
     c = json.load(open(cues)); v, _ = sf.read(os.path.join(R, 'build', 'voice', i + '.wav')); n = int(c['dur'] * SR); v = np.pad(v, (0, max(0, n - len(v))))[:n] * (0 if os.environ.get('NOVOICE') else 1); m = c.get('music') or 'quirky'; st, gain = (m.split('*') + ['1'])[:2]; bed = np.zeros((2, n))
     if np.abs(v).max() > 0: v = v * 10 ** ((-17.8 - lufs(np.stack([v, v]))) / 20)   # same voice level in every reel, so music and effects always sit the same way under it
     if st != 'none':
-        bed = music(st, i, c['dur']) * float(gain); e = np.sqrt(sosfiltfilt(butter(2, 5 / (SR / 2), output='sos'), v ** 2).clip(0)); duck = 1 - .42 * np.clip(e / .06, 0, 1); bed = bed * duck * .42; a = int(.05 * SR); bed[:, :a] *= np.linspace(0, 1, a); z = int(.5 * SR); bed[:, -z:] *= np.linspace(1, 0, z)
+        bed = drops(music(st, i, c['dur']) * float(gain), c, i); e = np.sqrt(sosfiltfilt(butter(2, 5 / (SR / 2), output='sos'), v ** 2).clip(0)); duck = 1 - .42 * np.clip(e / .06, 0, 1); bed = bed * duck * .42; a = int(.05 * SR); bed[:, :a] *= np.linspace(0, 1, a); z = int(.5 * SR); bed[:, -z:] *= np.linspace(1, 0, z)
     TJ = os.path.join(R, 'build', 'timing', i + '.json'); SL = next((x['lines'] for x in json.load(open(os.path.join(R, 'reels', 'scripts.json'), encoding='utf-8')) if x['id'] == i), [])
     for u, l in zip(json.load(open(TJ))['u'] if os.path.exists(TJ) else [], SL):   # the bed makes way for sung lines
         if l['files'][0].startswith('sung'): a0, a1 = int(max(0, u['s'] - .15) * SR), int((u['e'] + .1) * SR); bed[:, a0:a1] *= .0
