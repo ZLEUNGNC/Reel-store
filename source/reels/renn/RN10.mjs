@@ -7,9 +7,9 @@ const BASE = [-.12, .76, -.02], TOP = [-.12, 1.2, -.02];   // the one strand, an
 export default {
   RN10: {
     mood: 'day', title: 'NEVER PUT RENN\nIN A *GROUP TASK*', music: 'renn*.45', apron: false,
-    end: { mode: 'hire', who: 'renn,c', arm: ['pocket', 'write'], x: ['smug', 'wow'] }, stk: { q: 'How did you solve it?' },
+    end: { mode: 'hire', who: 'renn,c', arm: ['inpockets', 'write'], x: ['smug', 'wow'] }, stk: { q: 'How did you solve it?' },
     cast: {
-      renn: [RENN, 0, -.6, 0, { arm: 'pocket', x: 'flat', nolook: 1 }],
+      renn: [RENN, 0, -.6, 0, { arm: 'inpockets', x: 'flat', nolook: 1 }],
       a: ['s2 h:slick/blond t:suit/navy/white/red l:navy f:black lan:green/Deloitte', -.86, .12, 52, { to: 'b' }],
       b: ['s6 h:pony/black t:turtle/wine l:black lash f:black lan:green/Deloitte', .86, .12, -52, { to: 'a' }],
       c: ['s4 h:bun/grey t:suit/black/white l:black g:square firm:Deloitte f:black', .95, -1.25, -22, { to: 'cam', arm: 'write' }],
@@ -94,18 +94,18 @@ export default {
 3 cu a | a:proud+pointup | #ding
 4 cu b crash | b:angry+pointcam | #whoosh
 5 wide | a:angry+jab, b:angry+jab, renn:flat | #clock:.4
-.@put cam let long static | renn:pocketgive, a:shock+rest+look>mm, b:shock+rest+look>mm | !put@marshmallow ; #click@spaghetti
+.@put cam let long static | renn:inpockets, a:shock+rest+look>mm, b:shock+rest+look>mm | !put@marshmallow ; #click@spaghetti
 .@spaghetti ins mm d2.3 p4 static | - | #tick
-6 cam let long static | renn:pocket@let, renn:smug@go | #riser:.5 ; #boing@go
+6 cam let long static | renn:inpockets@let, renn:smug@go | #riser:.5 ; #boing@go
 .@go cam launch long static | a:shock+headhold+look>up, b:shock+gasp2+look>up, c:wow+gasp+look>up | #slideup ; #whoosh ; #crash@+0.5 ; #boom@+0.5
 7@past cam fly long static | - | #wind
 .@clouds - | - | #swoop ; #whistle:.6
 .@moon - | - | #spark
 8 cu c p-8 | c:sus+chin+look>up | #tick
 9 wide static | a:flat+point>renn, b:flat+point>renn, c:sus+point>renn, renn:flat | #ding
-.@Renn#2 cu renn y-14 d1.2 | renn:pocketup+level, a:wow+look>renn, b:wow+look>renn | #click
+.@Renn#2 cu renn y-14 d1.2 | renn:inpockets+level+look>up, a:wow+look>renn, b:wow+look>renn | #click
 .@marshmallow cam moon long static | - | #spark
-10 cu renn push | renn:smug+pocket | #tick
+10 cu renn push | renn:smug+inpockets | #tick
 11 wide | renn:flat, a:sad+droop+look>cam, b:think+chin+look>up, c:smile+write | #tick
 `,
   },

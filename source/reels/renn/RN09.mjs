@@ -7,9 +7,9 @@ const NUM = '64', BOWL = [.14, .8, .13];
 export default {
   RN09: {
     mood: 'office', title: "NEVER INTERRUPT\nRENN'S *LUNCH*", music: 'renn*.45',
-    end: { mode: 'oa', who: 'renn,tr', arm: ['pocket', 'thumbs'], x: ['smug', 'happy'] },
+    end: { mode: 'oa', who: 'renn,tr', arm: ['inpockets', 'thumbs'], x: ['smug', 'happy'] },
     cast: {
-      renn: [RENN, 0, -.42, 0, { arm: 'pocket', x: 'flat', base: 'sit', seat: .46, nolook: 1 }],
+      renn: [RENN, 0, -.42, 0, { arm: 'inpockets', x: 'flat', base: 'sit', seat: .46, nolook: 1 }],
       tr: ['s4 h:quiff/black t:shirt/white tie:red l:navy f:black firm:Citadel', 2.9, .25, -80, { to: 'renn' }],
     },
     set(s) {

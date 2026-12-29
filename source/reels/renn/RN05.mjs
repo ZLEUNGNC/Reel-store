@@ -21,9 +21,9 @@ const sheet = (head, big, c) => texq(.34, .44, (g, W, H) => { g.fillStyle = '#ff
 
 export default { RN05: {
   mood: 'court', title: 'NEVER TIME\n*RENN*', music: 'renn*.45', look: { key: [1.3, 1.12, .9] },
-  end: { mode: 'oa', who: 'renn,p', arm: ['pocket', 'facepalm'], x: ['smug', 'shock'] }, stk: { n0: 80, rate: 9 },
+  end: { mode: 'oa', who: 'renn,p', arm: ['inpockets', 'facepalm'], x: ['smug', 'shock'] }, stk: { n0: 80, rate: 9 },
   cast: {
-    renn: [RENN, .55, 1.0, -48, { seat: .46, base: 'sit', arm: 'pocket', x: 'flat', to: 'p' }],
+    renn: [RENN, .55, 1.0, -48, { seat: .46, base: 'sit', arm: 'inpockets', x: 'flat', to: 'p' }],
     p: ['s1 h:side/grey t:suit/char/white tie:wine l:char g lan:orange/OPTIVER f:black', -1.25, .1, 55, { to: 'renn' }],
   },
   set(s) {
@@ -87,13 +87,13 @@ export default { RN05: {
   },
   shots: `
 1 cam open long | - | #church:.6
-.@time wide push | renn:flat+pocket | #tick
+.@time wide push | renn:flat+inpockets | #tick
 2 wide static | p:neutral+hold=sw | pop:80 QUESTIONS~white~360~120@eighty ; #pop@eighty ; pop:8 MINUTES~yellow~520~120@eight ; #pop@eight
 .@One cu p push | p:smug+smile | #click
 3 two p,renn | p:focus+talk | #tick
-4 fs renn d.95 push | renn:bored+pocket | #tick@hands
+4 fs renn d.95 push | renn:bored+inpockets | #tick@hands
 5 cu p crash | p:focus+nerv | pop:3~white~360~220^.55 ; #beep ; pop:2~yellow~360~220@Two ; #beep@Two
-6 cu renn crash | renn:flat+pocket | !twitch ; #ding ; #boom:.5
+6 cu renn crash | renn:flat+inpockets | !twitch ; #ding ; #boom:.5
 7 cu p | p:shock+hold | #scratch
 .@clock ins sw d1.5 | - | #tick
 8 cu renn push | renn:smug | -
@@ -106,10 +106,10 @@ export default { RN05: {
 .@yesterday wide nofit | p:scared+headhold | !yest ; pop:YESTERDAY~yellow~360~120 ; #church:.7
 .@since cam out | - | #rewind:.6
 11 cu p crash | p:spiral+beg | #glitch:.5
-12 cu renn push | renn:flat+pocket | #tick
+12 cu renn push | renn:flat+inpockets | #tick
 .@Tomorrow cu renn d.9 | renn:smug | !twitch ; #ding
 13 two p,renn | p:tired+droop | #clock:.6
-14 fs renn d1.05 push | renn:smug+pocket | -
+14 fs renn d1.05 push | renn:smug+inpockets | -
 .@But wide push | p:worry+headhold | #whoosh:.5
 `,
 } };

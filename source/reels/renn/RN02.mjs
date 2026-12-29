@@ -6,8 +6,8 @@ const PX = [-2.55, -.95, .95, 2.55], PZ = -2.5, NK = 5, DH = .86;   // pillar pl
 const D = {};
 D.RN02 = {
   mood: 'dusk', look: { key: [1.12, .76, .58], sky: [.40, .36, .62] }, title: 'NEVER SHAKE\nRENN\'S *HAND*', music: 'renn*.45',
-  end: { mode: 'hire', who: 'renn,md', arm: ['pocket', 'thumbs'] }, stk: { q: 'Why should we hire you?' },
-  cast: { renn: [RENN, -.5, .55, 74, { to: 'md', arm: 'pocket', x: 'flat' }], md: ['s2 h:slick/blond t:suit/navy/white/#6b4228 l:navy f:black g firm:J.P._MORGAN', .5, .55, -74, { to: 'renn' }] },
+  end: { mode: 'hire', who: 'renn,md', arm: ['inpockets', 'thumbs'] }, stk: { q: 'Why should we hire you?' },
+  cast: { renn: [RENN, -.5, .55, 74, { to: 'md', arm: 'inpockets', x: 'flat' }], md: ['s2 h:slick/blond t:suit/navy/white/#6b4228 l:navy f:black g firm:J.P._MORGAN', .5, .55, -74, { to: 'renn' }] },
   set(s) {
     const stone = '#e4d8c0', dark = '#2b2230', r = rng('rn2');
     // road, pavement and kerb
@@ -70,9 +70,9 @@ D.RN02 = {
 .@one cam shk push | renn:pocketgive | #clack
 5 cam shk | renn:pocketgive, md:smile+give | !pump@handshake ; #click@handshake
 .@firm cam pair shake | md:shock+give | !wave ; #boom ; #zap:.5
-.@bank's cam pil static | renn:pocket, md:shock+rest | !crack@pillars ; #crack@pillars ; !fall@were ; #crash@were ; #rumble@were
+.@bank's cam pil static | renn:inpockets, md:shock+rest | !crack@pillars ; #crack@pillars ; !fall@were ; #crash@were ; #rumble@were
 .@not#1+0.7 cam pil | md:scared+headhold | #thud
-6 cu md | md:shock+rub, renn:pocket | #tick
+6 cu md | md:shock+rub, renn:inpockets | #tick
 7 cam street static | renn:turn>6, md:scared+gasp2 | !glass@fell ; #crack@fell ; #crash@same ; #glitch:.6@same
 8 cu md crash | md:scared+point>renn, renn:at>r2 | #squeak
 9 cu renn push | renn:smug | !twitch@firmer ; #ding

@@ -17,8 +17,8 @@ const half = q => {
 const D = {};
 D.RN03 = {
   mood: 'nightin', look: { key: [1.32, .96, .64], sky: [.42, .34, .36], ground: [.34, .22, .16], vig: .45 }, title: 'NEVER LET RENN\nROLL THE *DICE*', music: 'renn*.45',
-  end: { mode: 'puzzle', who: 'renn,sh', arm: ['pocket', 'shrug'] }, stk: { q: 'Fair price of one die roll?', a: ['3', '3.5', '4'], ok: 1 },
-  cast: { renn: [RENN, -.95, -.05, 66, { to: 'sh', arm: 'pocket', base: 'sit', seat: .5, x: 'flat' }], sh: ['s1 h:mop/ginger bigbeard:ginger t:vest/#7a2a2a/#efe4cf l:char f:black firm:SIG', .95, -.05, -66, { to: 'renn', base: 'sit', seat: .5, arm: 'desk' }] },
+  end: { mode: 'puzzle', who: 'renn,sh', arm: ['inpockets', 'shrug'] }, stk: { q: 'Fair price of one die roll?', a: ['3', '3.5', '4'], ok: 1 },
+  cast: { renn: [RENN, -.95, -.05, 66, { to: 'sh', arm: 'inpockets', base: 'sit', seat: .5, x: 'flat' }], sh: ['s1 h:mop/ginger bigbeard:ginger t:vest/#7a2a2a/#efe4cf l:char f:black firm:SIG', .95, -.05, -66, { to: 'renn', base: 'sit', seat: .5, arm: 'desk' }] },
   set(s) {
     const wood = '#7a4f30', beam = '#4a2e1c', r = rng('rn3');
     s.add(PR.planks(9, 9, '#6b4228', { n: 18 }).at(0, 0, .6));

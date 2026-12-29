@@ -17,9 +17,9 @@ const along = d => { d = cl(d, 0, TOT - .001); let i = 0; while (d > LEN[i]) { d
 
 export default { RN07: {
   mood: 'snow', title: 'NEVER FLIP A COIN\nWITH *RENN*', music: 'renn*.45', look: { key: [1.25, 1.14, 1.0] },
-  end: { mode: 'puzzle', who: 'renn,king', arm: ['pocket', 'shrug'], x: ['smug', 'shock'] }, stk: { q: 'A fair coin. What is the chance of heads?', a: ['A half', 'A third', 'Ask the king'], ok: 0 },
+  end: { mode: 'puzzle', who: 'renn,king', arm: ['inpockets', 'shrug'], x: ['smug', 'shock'] }, stk: { q: 'A fair coin. What is the chance of heads?', a: ['A half', 'A third', 'Ask the king'], ok: 0 },
   cast: {
-    renn: [RENN, .82, .85, -38, { arm: 'pocket', x: 'flat', to: 'king' }],
+    renn: [RENN, .82, .85, -38, { arm: 'inpockets', x: 'flat', to: 'king' }],
     king: ['s2 h:bald t:robe/wine/cream l:char f:black bigbeard:white hat:crown/gold/#b5283a firm:TWO_SIGMA', -.82, .9, 42, { to: 'renn' }],
   },
   set(s) {
@@ -94,22 +94,22 @@ export default { RN07: {
     };
   },
   shots: `
-1 wide push | renn:flat+pocket, king:smug+hold=hc+offer | #gong:.5
+1 wide push | renn:flat+inpockets, king:smug+hold=hc+offer | #gong:.5
 2 cu king crash | king:proud+hold=hc+offer | #fanfare:.6
 3 two king,renn | king:happy+hold=hc+offer | pop:HEADS: KING WINS~yellow~330~100@Heads ; #pop@Heads ; pop:TAILS: RENN LOSES~red~450~100@Tails ; #pop@Tails
-4 cu renn push | renn:sus+pocket | #tick
+4 cu renn push | renn:sus+inpockets | #tick
 .@Of ins hc d1.2 crash | king:evil+hold=hc+offer | #click
-5 cu renn crash | renn:smug+pocket | !twitch ; #ding
+5 cu renn crash | renn:smug+inpockets | !twitch ; #ding
 6 cu king | king:shock+hold=hc+offer | #scratch
-7 cam wide static | king:wow+present+look>up, renn:flat+pocket+look>up | !flip ; #swish ; #roll:.5
+7 cam wide static | king:wow+present+look>up, renn:flat+inpockets+look>up | !flip ; #swish ; #roll:.5
 .@edge cam land push | king:shock+look>coin, renn:smug+look>coin | #ding ; #heart
 .@stayed cam land static | - | #heart
-.@there cam boom static | king:shock+headhold, renn:flat+pocket, *:look>coin | !boom ; #boom ; #crack ; #gong ; crowd:gasp
-8 cam exit long | king:at>-1.1/0.2+scared+run+look>coin, renn:flat+pocket | !roll ; #swoop ; #clack:.6
+.@there cam boom static | king:shock+headhold, renn:flat+inpockets, *:look>coin | !boom ; #boom ; #crack ; #gong ; crowd:gasp
+8 cam exit long | king:at>-1.1/0.2+scared+run+look>coin, renn:flat+inpockets | !roll ; #swoop ; #clack:.6
 .@down cam peak long | king:scared+run | #wind ; #slide ; #coin:.6
 .@mountain cam chase long | king:scared+run+flail | #clack ; #coin:.5
 9 cu king | king:sweat+run | #wind:.6
-10 cu renn push | renn:at>.15/-2.3/8+smug+pocket+look>cam | !twitch ; #ding
+10 cu renn push | renn:at>.15/-2.3/8+smug+inpockets+look>cam | !twitch ; #ding
 11 cam peak push | king:scared+run+flail | #clack:.6 ; #gull:.3
 12 cam chase long | - | #coin:.5
 .@before cam sign long | king:cry+run+flail | pop:SPOT THE BAD BET~yellow~330~100 ; #clack:.6

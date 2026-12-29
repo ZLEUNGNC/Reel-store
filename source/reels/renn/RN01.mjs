@@ -12,8 +12,8 @@ const OUT_ = [2, 2, 2, 2, 2, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 2];
 const D = {};
 D.RN01 = {
   mood: 'snow', look: { key: [1.12, 1.05, .98], sky: [.52, .60, .80], ground: [.42, .46, .58] },
-  title: 'NEVER MAKE RENN\nPICK A *DOOR*', music: 'renn*.45', gap: { 2: 1.0, 3: .6, 4: .8, 5: .6, 6: .8, 7: 1.3, 8: 1.2, 9: .8, 10: 1.0, 11: 2.2, 12: 1.2, 13: 1.3, 14: 1.5, 15: .8 }, end: { mode: 'puzzle', who: 'renn,host', arm: ['pocket', 'shrug'] }, stk: { q: 'Three doors. Do you switch?', a: ['Yes, switch', 'No, stay', 'No difference'], ok: 0 },
-  cast: { renn: [RENN, 0, .7, 0, { arm: 'pocket', x: 'flat' }], host: ['s3 h:slick/black t:robe/#6b4228/#8a5a34 l:black f:black mo:black firm:JANE_STREET', -1.55, .2, 30, { to: 'renn', arm: 'rest' }] },
+  title: 'NEVER MAKE RENN\nPICK A *DOOR*', music: 'renn*.45', gap: { 2: 1.0, 3: .6, 4: .8, 5: .6, 6: .8, 7: 1.3, 8: 1.2, 9: .8, 10: 1.0, 11: 2.2, 12: 1.2, 13: 1.3, 14: 1.5, 15: .8 }, end: { mode: 'puzzle', who: 'renn,host', arm: ['inpockets', 'shrug'] }, stk: { q: 'Three doors. Do you switch?', a: ['Yes, switch', 'No, stay', 'No difference'], ok: 0 },
+  cast: { renn: [RENN, 0, .7, 0, { arm: 'inpockets', x: 'flat' }], host: ['s3 h:slick/black t:robe/#6b4228/#8a5a34 l:black f:black mo:black firm:JANE_STREET', -1.55, .2, 30, { to: 'renn', arm: 'rest' }] },
   set(s) {
     const W = G(), snow = '#dce6f4';
     s.add(PR.floor(44, 60, snow).at(0, 0, -8));

@@ -11,9 +11,9 @@ const house = (x, z, w, h, c, roof, ry = 0) => G(B(w, h, 1.3, c), poly([[-w / 2 
 
 export default { RN06: {
   mood: 'day', title: 'NEVER GIVE RENN\n*TWO EGGS*', music: 'renn*.45', look: { key: [1.3, 1.18, .98] },
-  end: { mode: 'hire', who: 'renn,ex', arm: ['pocket', 'shrug'], x: ['smug', 'shock'] }, stk: { q: 'A hundred floors, two eggs. How many drops?' },
+  end: { mode: 'hire', who: 'renn,ex', arm: ['inpockets', 'shrug'], x: ['smug', 'shock'] }, stk: { q: 'A hundred floors, two eggs. How many drops?' },
   cast: {
-    renn: [RENN, .5, 2.25, -22, { arm: 'pocket', x: 'flat', to: 'ex' }],
+    renn: [RENN, .5, 2.25, -22, { arm: 'inpockets', x: 'flat', to: 'ex' }],
     ex: ['s3 h:mop/sand t:hoodie/royal l:tan f:white g lan:royal/GOOGLE', -.75, 2.15, 30, { to: 'renn' }],
   },
   set(s) {
@@ -75,26 +75,26 @@ export default { RN06: {
     };
   },
   shots: `
-1 two renn,ex y-6 d1.12 push | ex:smile+hold=e2+holdL=e1+present, renn:flat+pocket | #pop@eggs
+1 two renn,ex y-6 d1.12 push | ex:smile+hold=e2+holdL=e1+present, renn:flat+inpockets | #pop@eggs
 2 wide static | ex:happy+hold=e2+holdL=e1+present | #pop
 .@puzzle cu ex crash | ex:smug | #ding
 3 cam tall long | - | #riser:.7 ; pop:100 FLOORS~white~330~120@hundred ; pop:2 EGGS~yellow~470~120@Two
 .@Find cam tall long | - | pop:WHERE DOES IT BREAK?~white~330~90@Find
 4 ins bd p6 d1.05 push | - | #chalk ; #ding@fourteen
 .@at cu renn crash | renn:bored | !twitch ; #tick
-5 cam ledge static | renn:at>top+flat+pocket, ex:at>exc+rest+neutral+look>up | #wind
-.@And cam ledge push | renn:pocket1+look>down | #click
-.@dropped cam plunge long | renn:flat+pocket1+look>down | !letgo ; #slide
-6 cam egg static | ex:shock+look>fall, renn:pocket | #tick ; #heart:.5
+5 cam ledge static | renn:at>top+flat+inpockets, ex:at>exc+rest+neutral+look>up | #wind
+.@And cam ledge push | renn:inpockets+look>down | #click
+.@dropped cam plunge long | renn:flat+inpockets+look>down | !letgo ; #slide
+6 cam egg static | ex:shock+look>fall, renn:inpockets | #tick ; #heart:.5
 7 cam egg static | - | -
 .@wasn't cam pit static | ex:shock+gasp2 | !boom ; #boom ; #crash ; #rumble:.7 ; #crack
 .+.9 cam pit push | - | #crack:.6
-8 cu ex crash | renn:at>side+flat+pocket+look>ex, ex:at>exc+scared+shrug+look>renn | #squeak
-9 cu renn push | renn:flat+pocket | !twitch
+8 cu ex crash | renn:at>side+flat+inpockets+look>ex, ex:at>exc+scared+shrug+look>renn | #squeak
+9 cu renn push | renn:flat+inpockets | !twitch
 10 cu ex | ex:worry+hold=e1+present+look>e1 | #pop@egg
-11 cam pan push | renn:at>stall+smug+pocket+look>cam, ex:at>exb+sus+rest+look>renn | !pan ; #steam ; #fire:.6
+11 cam pan push | renn:at>stall+smug+inpockets+look>cam, ex:at>exb+sus+rest+look>renn | !pan ; #steam ; #fire:.6
 .@Breakfast+.55 cu renn d1.1 | renn:smug | #ding
-12 two ex,renn | renn:flat+pocket+look>pan, ex:tired+facepalm | #wah:.5
-13 wide nofit | ex:tired+droop, renn:smug+pocket | pop:THE ANSWER: 14~green~330~110@fourteen ; #ding@fourteen
+12 two ex,renn | renn:flat+inpockets+look>pan, ex:tired+facepalm | #wah:.5
+13 wide nofit | ex:tired+droop, renn:smug+inpockets | pop:THE ANSWER: 14~green~330~110@fourteen ; #ding@fourteen
 `,
 } };

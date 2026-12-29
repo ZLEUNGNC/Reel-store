@@ -7,9 +7,9 @@ const wood = '#8a5a34', dkw = '#5e3b22';
 export default {
   RN08: {
     mood: 'day', title: 'NEVER ASK RENN\nTO *MAKE A MARKET*', music: 'renn*.45', apron: false,
-    end: { mode: 'market', who: 'renn,tr', arm: ['pocket', 'shrug'], x: ['smug', 'happy'] },
+    end: { mode: 'market', who: 'renn,tr', arm: ['inpockets', 'shrug'], x: ['smug', 'happy'] },
     cast: {
-      renn: [RENN, -.55, .35, 18, { arm: 'pocket', x: 'flat', nolook: 1 }],
+      renn: [RENN, -.55, .35, 18, { arm: 'inpockets', x: 'flat', nolook: 1 }],
       tr: ['s2 h:curly/ginger t:puffer/navy l:tan hat:flat/char firm:Jane_Street f:brown', .62, .2, -28, { to: 'renn' }],
     },
     set(s) {
