@@ -20,6 +20,7 @@ ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly 
   - His hands: pose `inpockets` (arms down, hands hidden, bulges in the trouser pockets). Music: ZL's phonk `assets/music/renn.flac` at .45. Voices for RN reels are slower (`aura` in `core/voice.py`).
   - `every.mjs` runs out of memory here on RN26 and RN27 (7 GB machine); the laptop drew them fine.
 - **11:50: music rule (ZL): the phonk plays exactly while Renn is on screen.** Defs RN11-RN31: `music: '<bed>*.35', drop: 'renn*.7', dropWho: 'renn'`; `core/render.mjs` `seenWin` steps through the frames and finds when his head or chest is in the picture. Surprise reveals (his name out of the script, unseen until his reveal line, phonk hits on the reveal): RN21, RN22, RN25, RN29, RN31. All 21 redrawn and checked.
+- **12:05: endings (ZL):** from "And that's why" to the end card is one low slow shot of Renn, phonk to the last frame (`endWho: 'renn'`, optional `endCam`). All 21 redrawn.
 - Coconut connector was down all morning (502). ZL: "don't post any renn stuff yet".
 - **Not on `quant-reels` or Coconut.** Waiting for ZL to watch them. Captions are ready. The other 20 ideas are in `all30.txt` if he wants more.
 
