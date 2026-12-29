@@ -105,6 +105,10 @@ class Trk:
         s.x[0, i:i + len(y)] += y * g * np.cos((pan + 1) * np.pi / 4) * 1.2; s.x[1, i:i + len(y)] += y * g * np.sin((pan + 1) * np.pi / 4) * 1.2
     def loop(s): y = s.x[:, :s.n].copy(); tail = s.x[:, s.n:]; m = min(tail.shape[1], s.n); y[:, :m] += tail[:, :m]; return y
 def music(style, seed, dur):
+    mf = os.path.join(R, 'assets', 'music', style + '.flac')   # a real track (assets/music/NAME.flac, 48 kHz stereo): played from the start, looped if the reel is longer, at the same loudness as the made-up beds
+    if os.path.exists(mf):
+        x, _ = sf.read(mf, dtype='float32'); x = x.T if x.ndim == 2 else np.stack([x, x]); n = int(dur * SR); x = np.tile(x, (1, n // x.shape[1] + 1))[:, :n]
+        return x * (.1 / max(1e-6, float(np.sqrt((x ** 2).mean()))))
     r = np.random.default_rng(zlib.crc32(f'{style}{seed}'.encode())); ri = lambda a, b: int(r.integers(a, b + 1)); ch = lambda *a: a[int(r.integers(len(a)))]; root = ri(43, 54); wet = .18; D = 1.1
     def sc(mode, deg, oct_=0): m = MODE[mode]; return root + m[deg % 7] + 12 * (deg // 7 + oct_)
     def chord(mode, d, n=3): return [sc(mode, d + 2 * k) for k in range(n)]

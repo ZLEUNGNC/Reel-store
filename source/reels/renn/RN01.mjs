@@ -12,7 +12,7 @@ const OUT_ = [2, 2, 2, 2, 2, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 2];
 const D = {};
 D.RN01 = {
   mood: 'snow', look: { key: [1.12, 1.05, .98], sky: [.52, .60, .80], ground: [.42, .46, .58] },
-  title: 'NEVER MAKE RENN\nPICK A *DOOR*', music: 'epic*.75', end: { mode: 'puzzle', who: 'renn,host', arm: ['pocket', 'shrug'] }, stk: { q: 'Three doors. Do you switch?', a: ['Yes, switch', 'No, stay', 'No difference'], ok: 0 },
+  title: 'NEVER MAKE RENN\nPICK A *DOOR*', music: 'renn*.8', end: { mode: 'puzzle', who: 'renn,host', arm: ['pocket', 'shrug'] }, stk: { q: 'Three doors. Do you switch?', a: ['Yes, switch', 'No, stay', 'No difference'], ok: 0 },
   cast: { renn: [RENN, 0, .7, 0, { arm: 'pocket', x: 'flat' }], host: ['s3 h:slick/black t:robe/#6b4228/#8a5a34 l:black f:black mo:black firm:JANE_STREET', -1.55, .2, 30, { to: 'renn', arm: 'rest' }] },
   set(s) {
     const W = G(), snow = '#dce6f4';

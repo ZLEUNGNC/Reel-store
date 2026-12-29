@@ -6,7 +6,7 @@ const BASE = [-.12, .76, -.02], TOP = [-.12, 1.2, -.02];   // the one strand, an
 
 export default {
   RN10: {
-    mood: 'day', title: 'NEVER PUT RENN\nIN A *GROUP TASK*', music: 'epic*.75', apron: false,
+    mood: 'day', title: 'NEVER PUT RENN\nIN A *GROUP TASK*', music: 'renn*.8', apron: false,
     end: { mode: 'hire', who: 'renn,c', arm: ['pocket', 'write'], x: ['smug', 'wow'] }, stk: { q: 'How did you solve it?' },
     cast: {
       renn: [RENN, 0, -.6, 0, { arm: 'pocket', x: 'flat', nolook: 1 }],
