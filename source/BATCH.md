@@ -12,6 +12,7 @@ ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly 
 - Renn's look is `reels/renn/_renn.mjs` (`RENN` spec). New in `core/people.mjs`: `straw`, `bell`, `flake`, and arm poses `pocket1`, `pocketgive`, `pocketpoint`, `pocketup`. Nothing else uses them.
 - Scenes: one file per reel in `reels/renn/`, loaded by `reels/renn.mjs` from `def_R.mjs`. Writers' brief with a different place for each reel: `reels/renn/BRIEF.md`. `kit/draft_renn.py` makes estimated timings.
 - **05:06: all 10 are drawn on the laptop and checked** (eight moments each, every Renn line, sound transcribed back, sizes). In `finished\gpu` as `RN01-...mp4` to `RN10-...mp4`, 26 to 34 seconds. RN02's last word was re-recorded as "Even firmer" (heard as "fermor"). RN03 was drawn twice (`RN03#2`) so the split dice read as two halves.
+- **09:47: all 10 drawn again with ZL's own phonk track** (`assets/music/renn.flac`, `music: 'renn*.8'`; `core/sound.py` now plays a real file if `assets/music/NAME.flac` exists).
 - **Not on `quant-reels` or Coconut.** Waiting for ZL to watch them. Captions are ready. The other 20 ideas are in `all30.txt` if he wants more.
 
 **State, 28 Dec 02:10, new Claude (this wins over everything below):**
