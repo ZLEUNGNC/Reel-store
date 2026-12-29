@@ -1,151 +1,219 @@
 ﻿day,time,kind,reel,format,firm,ending,coconut_id,caption
-2027-01-01,08:45,normal,K05-cv-vs-fastest-man,Firm stats visualised,N/A,,1290,Your CV's in the bin before he finishes the 100 metres. #simplytk.com #cv #recruiter #internship #applications
-2027-01-01,09:00,normal,Y02-the-gym-in-january,New year,N/A,,658,see you in february #simplytk.com #newyear #gym #students #internship
-2027-01-01,09:15,quant,QQ123-keeping-the-raft-level-123,Quant: Blueprint,DRW,B,,nobody move #simplytk.com #drw #brainteaser #maths #physics
-2027-01-01,09:30,quant,QQ237-two-plates-of-biscuits-237,Quant: Clay,OPTIVER,A,,last biscuit wins #simplytk.com #optiver #brainteaser #gametheory #quant
-2027-01-01,09:45,quant,QQ479-three-lights-at-a-time-479,Quant: Hacker,CITADEL,B,,there's only one way to do it #simplytk.com #citadel #brainteaser #coding #logic
-2027-01-01,10:00,normal,J08-hirevue-five-years-fortune-teller,Interview question sketch,Deutsche Bank,,1286,In five years? In your job. #simplytk.com #deutschebank #hirevue #interviewprep #internship
-2027-01-01,10:15,quant,QQ280-knocking-on-every-door-280,Quant: Village,KPMG,B,,knock knock #simplytk.com #kpmg #brainteaser #coding #puzzle
-2027-01-01,10:30,quant,QQ299-can-you-still-win-the-league-299,Quant: Video call,CITI,A,,"last week of the season, get the calculator out #simplytk.com #citi #brainteaser #logic #coding"
-2027-01-01,10:45,quant,QQ17-everybody-next-to-everybody-17,Quant: Comic,MORGAN STANLEY,B,,worst family photo ever #simplytk.com #morganstanley #brainteaser #maths #quant
-2027-01-01,11:00,quant,QQ397-three-tanks-across-the-desert-397,Quant: Normal,CITADEL SECURITIES,A,,who packed the petrol #simplytk.com #citadelsecurities #brainteaser #puzzle #quant
-2027-01-01,11:15,normal,G12-jane-street-hoodie-pub-quiz,Firm merch in the wild,Jane Street,,1264,Never wear it to a pub quiz. What's thirteen squared? #simplytk.com #janestreet #pubquiz #mentalmaths #larp
-2027-01-01,11:30,quant,QQ245-two-ladders-in-an-alley-245,Quant: Blueprint,FIVE RINGS,A,,who's holding the ladder #simplytk.com #fiverings #brainteaser #geometry #quant
-2027-01-01,11:45,quant,QQ263-money-for-nothing-263,Quant: Video call,HSBC,B,,"holiday money, but weird #simplytk.com #hsbc #brainteaser #trading #finance"
-2027-01-01,12:00,quant,QQ319-guards-who-see-everything-319,Quant: Vase,AKUNA CAPITAL,A,,who's watching the corner #simplytk.com #akunacapital #brainteaser #puzzle #coding
-2027-01-01,12:15,quant,QQ74-four-boats-four-roofs-74,Quant: Normal,JPMORGAN CHASE,B,,somebody's going to be waiting a while #simplytk.com #jpmorgan #brainteaser #maths #consulting
-2027-01-01,12:30,normal,B02-citadel-claw-machine,Job hunt parody,Citadel,,1234,You can tighten the claw? #simplytk.com #citadel #quant #hedgefund #internship
-2027-01-01,12:45,quant,QQ491-six-floors-in-a-row-491,Quant: Hacker,MAKO,A,,someone's kid did this #simplytk.com #mako #brainteaser #coding #interviewprep
-2027-01-01,13:00,quant,QQ394-tidying-the-plates-394,Quant: Comic,MILLENNIUM,B,,leave the bottom ones alone #simplytk.com #millennium #brainteaser #coding #puzzle
-2027-01-01,13:15,quant,QQ1-get-out-in-time-1,Quant: Normal,SQUAREPOINT CAPITAL,A,,leave the cat. or don't #simplytk.com #squarepoint #brainteaser #coding #quant
-2027-01-01,13:30,quant,QQ366-candles-in-a-power-cut-366,Quant: Paper,MAVEN SECURITIES,B,,happy birthday to nobody #simplytk.com #mavensecurities #brainteaser #maths #quant
-2027-01-01,13:45,normal,A10-flow-traders-nine-blank,Application lessons,Flow Traders,,1229,She left nine blank and beat him. #simplytk.com #flowtraders #onlineassessment #quant #trading
-2027-01-01,14:00,quant,QQ287-fewest-buses-287,Quant: Village,MCKINSEY COMPANY,A,,"quicker to walk, probably #simplytk.com #mckinsey #brainteaser #coding #interviewprep"
-2027-01-01,14:15,quant,QQ350-burgers-or-wraps-350,Quant: Video call,NOMURA,B,,the menu is a maths problem #simplytk.com #nomura #brainteaser #maths #consulting
-2027-01-01,14:30,quant,QQ242-stacking-the-plates-242,Quant: Vase,MAN GROUP,A,,there's more in the sink #simplytk.com #mangroup #brainteaser #coding #quant
-2027-01-01,14:45,quant,QQ301-cutting-off-the-flood-301,Quant: Blueprint,SIG,B,,not every road matters #simplytk.com #sig #brainteaser #coding #quant
-2027-01-01,15:00,normal,C06-inside-mckinsey-the-sandwich,Inside the firm,McKinsey,,1241,He has a sandwich. He needs alignment before he can eat it. #simplytk.com #mckinsey #consulting #caseinterview #internship
-2027-01-01,15:15,quant,QQ407-five-used-tickets-407,Quant: Noir,TWO SIGMA,A,,follow the tickets #simplytk.com #twosigma #brainteaser #logic #coding
-2027-01-01,15:30,quant,QQ252-the-tallest-arch-252,Quant: Paper,STANDARD CHARTERED,A,,bridge builders will argue about this #simplytk.com #standardchartered #brainteaser #coding #puzzle
-2027-01-01,15:45,quant,QQ393-ten-hats-393,Quant: Comic,DEUTSCHE BANK,A,,shout a colour and hope #simplytk.com #deutschebank #brainteaser #logic #quant
-2027-01-01,16:00,quant,QQ447-boats-round-the-pier-447,Quant: Poster,CITI,B,,parking a boat is an art #simplytk.com #citi #brainteaser #coding #puzzle
-2027-01-01,16:15,normal,H05-market-on-hairs,Make a market on X,N/A,,1272,There's two. They've got names. #simplytk.com #marketmaking #trading #quant #interviewprep
-2027-01-01,16:30,quant,QQ172-five-dishes-172,Quant: Clay,KEARNEY,B,,one of these should go back to the kitchen #simplytk.com #kearney #brainteaser #coding #interviewprep
-2027-01-01,16:45,quant,QQ70-snowed-in-junctions-70,Quant: Village,G-RESEARCH,A,,one snowdrift and it's over #simplytk.com #gresearch #brainteaser #coding #interviewprep
-2027-01-01,17:00,quant,QQ72-fifteen-people-seven-days-72,Quant: Vase,JUMP TRADING,B,,nobody gets the same buddy twice #simplytk.com #jumptrading #brainteaser #maths #quant
-2027-01-01,17:15,quant,QQ11-frogs-up-the-beach-11,Quant: Paper,QRT,A,,very determined frogs #simplytk.com #qrt #brainteaser #maths #quant
-2027-01-01,17:30,normal,Z02-dads-1987-job-advice,Relatable student life,N/A,,1079,"sorry, dad #simplytk.com #dad #jobsearch #internship #students"
-2027-01-01,17:45,quant,QQ154-couples-at-the-table-154,Quant: Noir,JANE STREET,B,,the seating plan is a lie #simplytk.com #janestreet #brainteaser #coding #interviewprep
-2027-01-01,18:00,quant,QQ439-pulling-out-the-blocks-439,Quant: Poster,HSBC,A,,wait for the big one #simplytk.com #hsbc #brainteaser #coding #puzzle
-2027-01-01,18:15,quant,QQ477-finding-the-door-in-the-dark-477,Quant: Normal,HUDSON RIVER TRADING,B,,works for finding your keys too #simplytk.com #hudsonrivertrading #brainteaser #coding #quant
-2027-01-01,18:30,quant,QQ465-three-shopping-bags-465,Quant: Clay,ROLAND BERGER,A,,eggs on top #simplytk.com #rolandberger #brainteaser #coding #consulting
-2027-01-01,18:45,normal,406-costume-party-goldman-recruiter,Recruiter costume party,Goldman Sachs,,1061,"He went as a Goldman recruiter. They work long hours, so he got there on Tuesday. #simplytk.com #goldmansachs #investmentbanking #internship #finance"
-2027-01-01,19:00,quant,QQ269-books-on-the-shelf-269,Quant: Clay,BAIN COMPANY,B,,"tall books together, please #simplytk.com #bain #brainteaser #coding #interviewprep"
-2027-01-01,19:15,quant,QQ330-two-buttons-330,Quant: Comic,CITADEL,A,,brakes not included #simplytk.com #citadel #brainteaser #coding #interviewprep
-2027-01-01,19:30,quant,QQ433-one-bracket-too-many-433,Quant: Hacker,FLOW TRADERS,B,,it was the bracket. it's always the bracket #simplytk.com #flowtraders #brainteaser #coding #interviewprep
-2027-01-01,19:45,quant,QQ18-crossing-the-ice-18,Quant: Paper,WINTON,A,,the long way round is safer #simplytk.com #winton #brainteaser #coding #interviewprep
-2027-01-01,20:00,quant,QQ484-three-taxis-home-484,Quant: Noir,DA VINCI,B,,always bring more cash #simplytk.com #davinci #brainteaser #coding #finance
-2027-01-01,20:15,quant,QQ425-magic-stepping-stones-425,Quant: Hacker,POINT72,A,,there's a shortcut #simplytk.com #point72 #brainteaser #coding #puzzle
-2027-01-01,20:30,quant,QQ408-liars-in-the-boats-408,Quant: Vase,JANE STREET,B,,somebody in this fleet is lying #simplytk.com #janestreet #brainteaser #logic #coding
-2027-01-01,20:45,quant,QQ116-how-many-different-racks-116,Quant: Poster,OLD MISSION,A,,spin it and look again #simplytk.com #oldmission #brainteaser #maths #quant
-2027-01-01,21:00,quant,QQ89-getting-everyone-to-the-hill-89,Quant: Village,BLACKROCK,B,,we should've left earlier #simplytk.com #blackrock #brainteaser #coding #consulting
-2027-01-02,08:45,normal,K06-jane-street-pay-in-meal-deals,Firm stats visualised,Jane Street,,1291,"One meal deal every nine minutes, including while you're asleep. #simplytk.com #janestreet #mealdeal #salary #quant"
-2027-01-02,09:00,quant,QQ300-what-should-you-hire-300,Quant: Video call,ROLAND BERGER,B,,the brisket was a trap #simplytk.com #rolandberger #brainteaser #coding #consulting
-2027-01-02,09:15,quant,QQ369-three-hats-on-the-plank-369,Quant: Noir,SIG,A,,saying nothing says a lot #simplytk.com #sig #brainteaser #logic #quant
-2027-01-02,09:30,quant,QQ144-eight-jobs-two-people-144,Quant: Video call,BANK OF AMERICA,B,,the slow one decides everything #simplytk.com #bankofamerica #brainteaser #coding #consulting
-2027-01-02,09:45,quant,QQ273-sprinklers-along-the-garden-273,Quant: Normal,BLOOMBERG,A,,not the washing #simplytk.com #bloomberg #brainteaser #coding #interviewprep
-2027-01-02,10:00,normal,J07-hirevue-sell-me-this-pen-dragon,Interview question sketch,Citi,,1285,"Sell me this pen, but it's a dragon. #simplytk.com #citi #sellmethispen #interviewprep #internship"
-2027-01-02,10:15,quant,QQ374-fifty-one-dents-374,Quant: Blueprint,QRT,A,,insurance will not believe you #simplytk.com #qrt #brainteaser #maths #quant
-2027-01-02,10:30,quant,QQ163-mopping-the-floor-163,Quant: Poster,JPMORGAN CHASE,A,,"one room, one mop #simplytk.com #jpmorgan #brainteaser #logic #puzzle"
-2027-01-02,10:45,quant,QQ370-eight-jars-in-a-row-370,Quant: Vase,DRW,B,,harder than sudoku #simplytk.com #drw #brainteaser #puzzle #logic
-2027-01-02,11:00,quant,QQ388-a-thousand-keys-388,Quant: Noir,IMC TRADING,A,,try not to lose count #simplytk.com #imctrading #brainteaser #coding #quant
-2027-01-02,11:15,normal,G15-citadel-gilet-price-tag,Firm merch in the wild,Citadel,,1266,The group chat zoomed in. It's still got the price tag on. #simplytk.com #citadel #hedgefund #groupchat #larp
-2027-01-02,11:30,quant,QQ347-two-shelters-347,Quant: Vase,VIRTU FINANCIAL,A,,who's getting rained on #simplytk.com #virtu #brainteaser #maths #quant
-2027-01-02,11:45,quant,QQ58-one-go-on-the-scales-58,Quant: Noir,GOLDMAN SACHS,B,,"weigh it once, get it right #simplytk.com #goldmansachs #brainteaser #puzzle #quant"
-2027-01-02,12:00,quant,QQ289-berries-before-dark-289,Quant: Paper,BAIN COMPANY,A,,greedy bear loses #simplytk.com #bain #brainteaser #coding #interviewprep
-2027-01-02,12:15,quant,QQ39-coats-in-the-dark-39,Quant: Noir,MAN GROUP,B,,you never have to find them #simplytk.com #mangroup #brainteaser #puzzle #quant
-2027-01-02,12:30,normal,B05-optiver-platform-80,Job hunt parody,Optiver,,1236,The tie got the offer. You didn't. #simplytk.com #optiver #mentalmaths #onlineassessment #quant
-2027-01-02,12:45,quant,QQ44-a-cake-for-three-44,Quant: Clay,UBS,A,,this ends friendships #simplytk.com #ubs #brainteaser #gametheory #maths
-2027-01-02,13:00,quant,QQ281-who-can-you-see-281,Quant: Poster,NOMURA,B,,tall people ruin everything #simplytk.com #nomura #brainteaser #coding #interviewprep
-2027-01-02,13:15,quant,QQ327-even-cables-327,Quant: Hacker,AKUNA CAPITAL,A,,every plug has a friend #simplytk.com #akunacapital #brainteaser #coding #logic
-2027-01-02,13:30,quant,QQ275-sandbags-in-layers-275,Quant: Poster,MAVEN SECURITIES,B,,you only pay when it goes up #simplytk.com #mavensecurities #brainteaser #coding #interviewprep
-2027-01-02,13:45,normal,A07-sig-poker-player-lost,Application lessons,SIG,,1226,He could feel heads. It was tails. #simplytk.com #sig #quant #poker #trading
-2027-01-02,14:00,quant,QQ158-where-to-put-the-depot-158,Quant: Village,MCKINSEY COMPANY,B,,everyone wants it on their street #simplytk.com #mckinsey #brainteaser #coding #consulting
-2027-01-02,14:15,quant,QQ358-same-temperature-on-both-sides-358,Quant: Blueprint,D. E. SHAW,A,,pack for both sides of the planet #simplytk.com #deshaw #brainteaser #maths #quant
-2027-01-02,14:30,quant,QQ488-the-last-biscuits-a-chilli-one-488,Quant: Clay,IMC TRADING,B,,somebody's crying after this one #simplytk.com #imctrading #brainteaser #gametheory #quant
-2027-01-02,14:45,quant,QQ451-furthest-from-help-451,Quant: Normal,JPMORGAN CHASE,A,,check before you buy the house #simplytk.com #jpmorgan #brainteaser #geometry #consulting
-2027-01-02,15:00,normal,C09-inside-a-hedge-fund-the-dog,Inside the firm,N/A,,1244,The dog runs the fund now. The analyst walks him. #simplytk.com #hedgefund #trading #quant #dog
-2027-01-02,15:15,quant,QQ345-seven-steps-round-the-ring-345,Quant: Vase,FLOW TRADERS,A,,you'll get dizzy before you count them #simplytk.com #flowtraders #brainteaser #maths #quant
-2027-01-02,15:30,quant,QQ182-where-should-they-meet-182,Quant: Village,ACCENTURE,B,,he is not moving #simplytk.com #accenture #brainteaser #maths #consulting
-2027-01-02,15:45,quant,QQ378-one-bad-day-forgiven-378,Quant: Video call,BARCLAYS,A,,we all have one bad day #simplytk.com #barclays #brainteaser #trading #coding
-2027-01-02,16:00,quant,QQ498-cutting-up-the-tree-498,Quant: Paper,WINTON,B,,mind your head #simplytk.com #winton #brainteaser #coding #maths
-2027-01-02,16:15,normal,H01-market-on-pigeons,Make a market on X,N/A,,1270,How many pigeons are in Trafalgar Square? Comment your bid and offer. #simplytk.com #marketmaking #trading #quant #interviewprep
-2027-01-02,16:30,quant,QQ146-one-very-hot-tin-146,Quant: Comic,JUMP TRADING,A,,do not volunteer for this #simplytk.com #jumptrading #brainteaser #puzzle #quant
-2027-01-02,16:45,quant,QQ206-stepping-stones-206,Quant: Paper,FIVE RINGS,B,,harder than it looks #simplytk.com #fiverings #brainteaser #puzzle #coding
-2027-01-02,17:00,quant,QQ83-vacuum-on-the-table-83,Quant: Hacker,TWO SIGMA,A,,it does this at home too #simplytk.com #twosigma #brainteaser #coding #interviewprep
-2027-01-02,17:15,quant,QQ376-four-ambulances-in-a-row-376,Quant: Blueprint,OPTIVER,B,,"queue jumping, but fair #simplytk.com #optiver #brainteaser #coding #quant"
-2027-01-02,17:30,normal,W04-the-offer-in-the-stone,Fairy tale and myth parody,N/A,,1109,everyone's had a go #simplytk.com #internship #offer #students #springweek
-2027-01-02,17:45,quant,QQ15-five-squares-15,Quant: Poster,MAKO,A,,you know some of these already #simplytk.com #mako #brainteaser #puzzle #geometry
-2027-01-02,18:00,quant,QQ59-hands-across-the-table-59,Quant: Vase,NOMURA,B,,elbows in #simplytk.com #nomura #brainteaser #maths #quant
-2027-01-02,18:15,quant,QQ367-the-cat-in-five-boxes-367,Quant: Village,JANE STREET,A,,"cats, basically #simplytk.com #janestreet #brainteaser #logic #quant"
-2027-01-02,18:30,quant,QQ219-the-wet-floor-219,Quant: Normal,HUDSON RIVER TRADING,B,,the sign was right there #simplytk.com #hudsonrivertrading #brainteaser #coding #puzzle
-2027-01-02,18:45,normal,404-costume-party-bcg-recruiter,Recruiter costume party,BCG,,1057,"He went as a BCG recruiter. They sort everything into four boxes, so the dog got promoted before you did. #simplytk.com #bcg #consulting #internship #students"
-2027-01-02,19:00,quant,QQ99-making-the-text-fit-99,Quant: Hacker,QRT,B,,the first line was perfect. that's the problem #simplytk.com #qrt #brainteaser #coding #interviewprep
-2027-01-02,19:15,quant,QQ143-the-longest-stream-143,Quant: Paper,WORLDQUANT,B,,it only goes one way #simplytk.com #worldquant #brainteaser #coding #interviewprep
-2027-01-02,19:30,quant,QQ337-six-people-six-rafts-337,Quant: Comic,XTX MARKETS,B,,six rafts and a lot of opinions #simplytk.com #xtxmarkets #brainteaser #logic #coding
-2027-01-02,19:45,quant,QQ208-half-a-pizza-208,Quant: Clay,GOLDMAN SACHS,A,,how to win at sharing #simplytk.com #goldmansachs #brainteaser #geometry #puzzle
-2027-01-02,20:00,normal,Z05-five-people-at-every-assessment-centre,Relatable student life,N/A,,1172,which one are you #simplytk.com #assessmentcentre #internship #students #springweek
-2027-01-02,20:15,quant,QQ297-the-tiny-car-park-297,Quant: Comic,OPTIVER,A,,worst car park in london #simplytk.com #optiver #brainteaser #puzzle #coding
-2027-01-02,20:30,quant,QQ279-forty-boxes-in-a-corner-279,Quant: Blueprint,CITADEL SECURITIES,B,,never helping anyone move again #simplytk.com #citadelsecurities #brainteaser #puzzle #coding
-2027-01-02,20:45,quant,QQ45-cutting-the-bar-45,Quant: Video call,DELOITTE,A,,start in the wrong place and it costs you #simplytk.com #deloitte #brainteaser #coding #interviewprep
-2027-01-02,21:00,quant,QQ121-sixteen-doors-and-one-lie-121,Quant: Hacker,D. E. SHAW,B,,"he lied, you just don't know when #simplytk.com #deshaw #brainteaser #logic #quant"
-2027-01-03,08:45,normal,J06-hirevue-explain-a-share-to-a-five-year-old,Interview question sketch,HSBC,,1284,We tried explaining a share to a five-year-old. She's telling her mum. #simplytk.com #hsbc #hirevue #stocks #interviewprep
-2027-01-03,09:00,quant,QQ443-ants-on-a-stick-443,Quant: Comic,TWO SIGMA,B,,"follow the flag, not the ant #simplytk.com #twosigma #brainteaser #logic #quant"
-2027-01-03,09:15,quant,QQ454-join-your-two-sides-454,Quant: Vase,CITADEL,A,,it's all fun until somebody blocks you #simplytk.com #citadel #brainteaser #gametheory #quant
-2027-01-03,09:30,quant,QQ81-one-free-road-81,Quant: Hacker,SQUAREPOINT CAPITAL,B,,don't fix the good one #simplytk.com #squarepoint #brainteaser #coding #interviewprep
-2027-01-03,09:45,quant,QQ148-evening-out-the-slices-148,Quant: Clay,BCG,A,,pass it down #simplytk.com #bcg #brainteaser #coding #puzzle
-2027-01-03,10:00,normal,G18-the-dog-got-the-interview,Firm merch in the wild,Optiver,,1269,The dog got a first round. You didn't. #simplytk.com #optiver #dog #quant #internship
-2027-01-03,10:15,quant,QQ29-the-raft-with-three-sides-29,Quant: Blueprint,JANE STREET,B,,spin it and it solves itself #simplytk.com #janestreet #brainteaser #geometry #quant
-2027-01-03,10:30,quant,QQ85-most-rocks-on-one-line-85,Quant: Poster,HSBC,A,,the obvious line isn't the best one #simplytk.com #hsbc #brainteaser #coding #geometry
-2027-01-03,10:45,quant,QQ195-loading-the-boat-195,Quant: Vase,DEUTSCHE BANK,B,,put the heavy one where exactly #simplytk.com #deutschebank #brainteaser #coding #maths
-2027-01-03,11:00,quant,QQ52-how-many-ways-across-52,Quant: Village,JPMORGAN CHASE,A,,you'll be late whichever way you go #simplytk.com #jpmorgan #brainteaser #maths #coding
-2027-01-03,11:15,normal,B07-the-goldman-that-got-away,Job hunt parody,Goldman Sachs,,1238,Grandad nearly had Goldman once. It was this big. #simplytk.com #goldmansachs #interviewprep #fishing #internship
-2027-01-03,11:30,quant,QQ145-paying-exactly-145,Quant: Video call,SIG,A,,exact change only #simplytk.com #sig #brainteaser #coding #finance
-2027-01-03,11:45,quant,QQ187-do-they-fit-perfectly-187,Quant: Poster,DELOITTE,B,,tetris people will get it #simplytk.com #deloitte #brainteaser #coding #geometry
-2027-01-03,12:00,quant,QQ78-fewest-smoke-alarms-78,Quant: Village,TOWER RESEARCH CAPITAL,A,,and one of them still needs a battery #simplytk.com #towerresearch #brainteaser #puzzle #coding
-2027-01-03,12:15,quant,QQ286-sorting-the-queue-286,Quant: Comic,BLACKROCK,B,,"two birds, one swap #simplytk.com #blackrock #brainteaser #coding #interviewprep"
-2027-01-03,12:30,normal,A08-hrt-six-lines,Application lessons,Hudson River Trading,,1227,It works on his machine. #simplytk.com #hudsonrivertrading #coding #quant #techinterview
-2027-01-03,12:45,quant,QQ334-who-do-you-ring-first-334,Quant: Village,AKUNA CAPITAL,B,,start the rumour here #simplytk.com #akunacapital #brainteaser #coding #logic
-2027-01-03,13:00,quant,QQ448-shuffling-the-queue-448,Quant: Comic,FIVE RINGS,A,,somehow you're still not at the front #simplytk.com #fiverings #brainteaser #coding #logic
-2027-01-03,13:15,quant,QQ5-five-plates-three-spots-5,Quant: Clay,FLOW TRADERS,B,,you will hate the small plate #simplytk.com #flowtraders #brainteaser #puzzle #coding
-2027-01-03,13:30,quant,QQ312-changing-the-wheels-312,Quant: Vase,D. E. SHAW,A,,pit stop maths #simplytk.com #deshaw #brainteaser #coding #consulting
-2027-01-03,13:45,normal,C07-what-happens-to-your-cv,Inside the firm,J.P. Morgan,,1242,Your CV is near the bottom of the pile. It's waving. #simplytk.com #jpmorgan #cv #recruiter #internship
-2027-01-03,14:00,quant,QQ7-rooftop-escape-7,Quant: Normal,OPTIVER,A,,do not look down #simplytk.com #optiver #brainteaser #coding #quant
-2027-01-03,14:15,quant,QQ157-one-pump-157,Quant: Poster,BARCLAYS,B,,"one pump, choose carefully #simplytk.com #barclays #brainteaser #coding #interviewprep"
-2027-01-03,14:30,quant,QQ147-the-safe-dial-147,Quant: Hacker,HUDSON RIVER TRADING,A,,"a safe, but for snacks #simplytk.com #hudsonrivertrading #brainteaser #coding #puzzle"
-2027-01-03,14:45,quant,QQ101-up-and-then-down-101,Quant: Normal,VIRTU FINANCIAL,B,,"parkour, but with rules #simplytk.com #virtu #brainteaser #coding #interviewprep"
-2027-01-03,15:00,normal,H06-market-on-this-interview,Make a market on X,N/A,,1273,Never bet on the length of your own interview. #simplytk.com #marketmaking #trading #quant #interviewprep
-2027-01-03,15:15,quant,QQ160-saving-the-strawberries-160,Quant: Paper,IMC TRADING,A,,check the bottom of the box #simplytk.com #imctrading #brainteaser #coding #puzzle
-2027-01-03,15:30,quant,QQ251-human-chain-251,Quant: Normal,MORGAN STANLEY,B,,only as strong as dave #simplytk.com #morganstanley #brainteaser #coding #puzzle
-2027-01-03,15:45,quant,QQ119-the-secret-alphabet-119,Quant: Noir,POINT72,A,,you can read this without knowing a word #simplytk.com #point72 #brainteaser #coding #logic
-2027-01-03,16:00,quant,QQ22-one-siren-for-five-houses-22,Quant: Blueprint,MILLENNIUM,B,,the neighbours are going to love this #simplytk.com #millennium #brainteaser #geometry #coding
-2027-01-03,16:15,normal,611-flow-traders-and-the-flooded-kitchen,Firm merch in the wild,Flow Traders,,1183,she wanted a plumber #simplytk.com #flowtraders #marketmaking #quant #larp
-2027-01-03,16:30,quant,QQ181-the-fussy-round-table-181,Quant: Comic,MAN GROUP,A,,this is why we elope #simplytk.com #mangroup #brainteaser #coding #logic
-2027-01-03,16:45,quant,QQ38-cutting-up-a-baguette-38,Quant: Clay,MACQUARIE,B,,the best bit isn't the best deal #simplytk.com #macquarie #brainteaser #coding #consulting
-2027-01-03,17:00,quant,QQ468-air-in-the-caves-468,Quant: Normal,EY,A,,bring a longer hook #simplytk.com #ey #brainteaser #coding #puzzle
-2027-01-03,17:15,quant,QQ6-seven-rings-6,Quant: Hacker,OLD MISSION,B,,it gets worse every ring #simplytk.com #oldmission #brainteaser #puzzle #coding
-2027-01-03,17:30,normal,N08-playground-market-maker,Finance explained,N/A,,1160,he's got a bigger spread than you #simplytk.com #marketmaking #trading #quant #finance
-2027-01-03,17:45,quant,QQ190-three-busy-shifts-190,Quant: Video call,MAKO,B,,lunch rush maths #simplytk.com #mako #brainteaser #coding #consulting
-2027-01-03,18:00,quant,QQ77-ladder-over-the-box-77,Quant: Blueprint,JANE STREET,A,,"just move the box, honestly #simplytk.com #janestreet #brainteaser #geometry #quant"
-2027-01-03,18:15,quant,QQ223-the-second-best-roads-223,Quant: Village,WORLDQUANT,B,,so what's plan b #simplytk.com #worldquant #brainteaser #coding #consulting
-2027-01-03,18:30,quant,QQ184-the-biggest-code-184,Quant: Noir,CITADEL,A,,skip the small ones #simplytk.com #citadel #brainteaser #coding #puzzle
-2027-01-03,18:45,normal,405-costume-party-blackrock-recruiter,Recruiter costume party,BlackRock,,1058,"She went as a BlackRock recruiter. They own a little bit of everything, so she took home five per cent of Gary. #simplytk.com #blackrock #assetmanagement #finance #internship"
-2027-01-03,19:00,quant,QQ476-swapping-the-ice-floes-476,Quant: Paper,OLIVER WYMAN,B,,check both rows #simplytk.com #oliverwyman #brainteaser #coding #interviewprep
-2027-01-03,19:15,quant,QQ296-one-change-only-296,Quant: Video call,MORGAN STANLEY,B,,cheap flights are never cheap #simplytk.com #morganstanley #brainteaser #coding #interviewprep
-2027-01-03,19:30,quant,QQ459-fitting-in-the-selfie-459,Quant: Blueprint,HUDSON RIVER TRADING,A,,everyone say cheese #simplytk.com #hudsonrivertrading #brainteaser #coding #geometry
-2027-01-03,19:45,quant,QQ361-one-odd-coin-361,Quant: Noir,GOLDMAN SACHS,B,,one of these is chocolate #simplytk.com #goldmansachs #brainteaser #puzzle #quant
-2027-01-03,20:00,normal,W03-goldilocks-and-the-three-cvs,Fairy tale and myth parody,N/A,,1088,one of these is just right #simplytk.com #cv #internship #students #springweek
-2027-01-03,20:15,quant,QQ416-walking-in-the-fog-416,Quant: Noir,KPMG,B,,"left, left, left again #simplytk.com #kpmg #brainteaser #coding #puzzle"
-2027-01-03,20:30,quant,QQ84-eight-stretches-of-road-84,Quant: Video call,BNP PARIBAS,A,,skip the worst bit #simplytk.com #bnpparibas #brainteaser #coding #quant
-2027-01-03,20:45,quant,QQ225-how-big-is-the-lake-225,Quant: Paper,CITADEL SECURITIES,A,,one low bit ruins it #simplytk.com #citadelsecurities #brainteaser #coding #quant
-2027-01-03,21:00,quant,QQ202-six-burgers-one-grill-202,Quant: Clay,OLIVER WYMAN,A,,stop wasting your grill #simplytk.com #oliverwyman #brainteaser #puzzle #consulting
+2027-01-01,00:00,night,207-costume-party-deloitte-recruiter,Overnight filler,,,205,"She went as a Deloitte recruiter. They check everyone's sums, so somebody is going down for that sausage. #simplytk.com #deloitte #big4 #accounting #internship"
+2027-01-01,00:30,night,M01-the-one-yen-typo,Overnight filler,,,206,always check your answer #simplytk.com #trading #stockmarket #finance #quant
+2027-01-01,01:00,night,V07-museum-of-job-hunting-2126,Overnight filler,,,207,look what they used to do #simplytk.com #internship #jobsearch #students #recruiter
+2027-01-01,01:30,night,M06-too-rude-for-the-exchange,Overnight filler,,,208,barred for shouting #simplytk.com #stockmarket #london #trading #finance
+2027-01-01,02:00,night,W01-three-little-pigs-one-oa,Overnight filler,,,209,build it out of bricks #simplytk.com #onlineassessment #internship #students #springweek
+2027-01-01,02:30,night,506-recruiter-runs-a-bakery,Overnight filler,,,210,Recruiters can turn anything into a competition. 400 people applied for one sausage roll. #simplytk.com #recruiter #internship #applications #students
+2027-01-01,03:00,night,X02-things-you-can-do-in-six-seconds,Overnight filler,,,211,six seconds is loads #simplytk.com #optiver #mentalmaths #quant #onlineassessment
+2027-01-01,03:30,night,D04-library-cv-four-stars,SimplyTK feature sketch,N/A,,212,Four stars for Excel. He gave himself the stars. #simplytk.com #cv #excel #internship #students
+2027-01-01,04:00,night,M08-ten-thousand-angry-letters,Overnight filler,,,213,"trust the maths, not the letters #simplytk.com #probability #maths #brainteaser #quant"
+2027-01-01,04:30,night,C08-big-four-counting-sheep,Inside the firm,Various,,214,You got the Big Four internship. You're in a field counting sheep. #simplytk.com #big4 #audit #accounting #internship
+2027-01-01,05:00,night,S10-kebab-man-explains-a-swap,Overnight filler,,,215,3am career advice #simplytk.com #janestreet #nightbus #london #quant
+2027-01-01,05:30,night,U05-the-same-cv-twice,Overnight filler,,,216,rate yours before they do #simplytk.com #cv #internship #students #springweek
+2027-01-01,06:00,night,J04-hirevue-weakness-at-the-doctors,Interview question sketch,Barclays,,217,He told the doctor he's a perfectionist. There's a lot of it going round. #simplytk.com #barclays #hirevue #interviewprep #springweek
+2027-01-01,06:30,night,R02-team-conflict-in-the-ring,Overnight filler,,,218,everyone's got one of these stories #simplytk.com #bankofamerica #hirevue #interviewprep #internship
+2027-01-01,07:00,night,Z03-take-your-time-he-didnt-mean-it,Overnight filler,,,219,he did mind #simplytk.com #interviewprep #mentalmaths #quant #internship
+2027-01-01,07:30,night,B06-superday-final-boss,Job hunt parody,N/A,,220,He turned up to the final boss with a spoon. #simplytk.com #superday #investmentbanking #interviewprep #internship
+2027-01-01,08:00,night,T03-he-owned-up-in-five-minutes,Overnight filler,,,221,own up early #simplytk.com #barclays #internship #investmentbanking #students
+2027-01-01,08:30,normal,K05-cv-vs-fastest-man,Firm stats visualised,N/A,,222,Your CV's in the bin before he finishes the 100 metres. #simplytk.com #cv #recruiter #internship #applications
+2027-01-01,08:40,normal,Y02-the-gym-in-january,New year,N/A,,223,see you in february #simplytk.com #newyear #gym #students #internship
+2027-01-01,08:50,quant,QQ123-keeping-the-raft-level-123,Quant: Blueprint,DRW,B,224,nobody move #simplytk.com #drw #brainteaser #maths #physics
+2027-01-01,09:00,renn,RN09,Renn meme,,,225,let the man eat #simplytk.com #citadel #trading #tradingfloor #aura
+2027-01-01,09:10,quant,QQ237-two-plates-of-biscuits-237,Quant: Clay,OPTIVER,A,226,last biscuit wins #simplytk.com #optiver #brainteaser #gametheory #quant
+2027-01-01,09:20,quant,QQ479-three-lights-at-a-time-479,Quant: Hacker,CITADEL,B,227,there's only one way to do it #simplytk.com #citadel #brainteaser #coding #logic
+2027-01-01,09:30,normal,J08-hirevue-five-years-fortune-teller,Interview question sketch,Deutsche Bank,,228,In five years? In your job. #simplytk.com #deutschebank #hirevue #interviewprep #internship
+2027-01-01,09:40,quant,QQ280-knocking-on-every-door-280,Quant: Village,KPMG,B,229,knock knock #simplytk.com #kpmg #brainteaser #coding #puzzle
+2027-01-01,09:50,quant,QQ299-can-you-still-win-the-league-299,Quant: Video call,CITI,A,230,"last week of the season, get the calculator out #simplytk.com #citi #brainteaser #logic #coding"
+2027-01-01,10:00,quant,QQ17-everybody-next-to-everybody-17,Quant: Comic,MORGAN STANLEY,B,231,worst family photo ever #simplytk.com #morganstanley #brainteaser #maths #quant
+2027-01-01,10:10,quant,QQ397-three-tanks-across-the-desert-397,Quant: Normal,CITADEL SECURITIES,A,232,who packed the petrol #simplytk.com #citadelsecurities #brainteaser #puzzle #quant
+2027-01-01,10:20,normal,G12-jane-street-hoodie-pub-quiz,Firm merch in the wild,Jane Street,,233,Never wear it to a pub quiz. What's thirteen squared? #simplytk.com #janestreet #pubquiz #mentalmaths #larp
+2027-01-01,10:30,quant,QQ245-two-ladders-in-an-alley-245,Quant: Blueprint,FIVE RINGS,A,234,who's holding the ladder #simplytk.com #fiverings #brainteaser #geometry #quant
+2027-01-01,10:40,renn,RN27,Renn meme,,,235,"one page, one word #simplytk.com #cvrater #jpmorgan #cv #aura"
+2027-01-01,10:50,quant,QQ263-money-for-nothing-263,Quant: Video call,HSBC,B,236,"holiday money, but weird #simplytk.com #hsbc #brainteaser #trading #finance"
+2027-01-01,11:00,quant,QQ319-guards-who-see-everything-319,Quant: Vase,AKUNA CAPITAL,A,237,who's watching the corner #simplytk.com #akunacapital #brainteaser #puzzle #coding
+2027-01-01,11:10,quant,QQ74-four-boats-four-roofs-74,Quant: Normal,JPMORGAN CHASE,B,238,somebody's going to be waiting a while #simplytk.com #jpmorgan #brainteaser #maths #consulting
+2027-01-01,11:20,normal,B02-citadel-claw-machine,Job hunt parody,Citadel,,239,You can tighten the claw? #simplytk.com #citadel #quant #hedgefund #internship
+2027-01-01,11:30,quant,QQ491-six-floors-in-a-row-491,Quant: Hacker,MAKO,A,240,someone's kid did this #simplytk.com #mako #brainteaser #coding #interviewprep
+2027-01-01,11:40,quant,QQ394-tidying-the-plates-394,Quant: Comic,MILLENNIUM,B,241,leave the bottom ones alone #simplytk.com #millennium #brainteaser #coding #puzzle
+2027-01-01,11:50,quant,QQ1-get-out-in-time-1,Quant: Normal,SQUAREPOINT CAPITAL,A,242,leave the cat. or don't #simplytk.com #squarepoint #brainteaser #coding #quant
+2027-01-01,12:00,quant,QQ366-candles-in-a-power-cut-366,Quant: Paper,MAVEN SECURITIES,B,243,happy birthday to nobody #simplytk.com #mavensecurities #brainteaser #maths #quant
+2027-01-01,12:10,normal,A10-flow-traders-nine-blank,Application lessons,Flow Traders,,244,She left nine blank and beat him. #simplytk.com #flowtraders #onlineassessment #quant #trading
+2027-01-01,12:20,renn,RN11,Renn meme,,,245,he took the short way #simplytk.com #citadel #superday #aura #nonchalant
+2027-01-01,12:30,quant,QQ287-fewest-buses-287,Quant: Village,MCKINSEY COMPANY,A,246,"quicker to walk, probably #simplytk.com #mckinsey #brainteaser #coding #interviewprep"
+2027-01-01,12:40,quant,QQ350-burgers-or-wraps-350,Quant: Video call,NOMURA,B,247,the menu is a maths problem #simplytk.com #nomura #brainteaser #maths #consulting
+2027-01-01,12:50,quant,QQ242-stacking-the-plates-242,Quant: Vase,MAN GROUP,A,248,there's more in the sink #simplytk.com #mangroup #brainteaser #coding #quant
+2027-01-01,13:00,quant,QQ301-cutting-off-the-flood-301,Quant: Blueprint,SIG,B,249,not every road matters #simplytk.com #sig #brainteaser #coding #quant
+2027-01-01,13:10,normal,C06-inside-mckinsey-the-sandwich,Inside the firm,McKinsey,,250,He has a sandwich. He needs alignment before he can eat it. #simplytk.com #mckinsey #consulting #caseinterview #internship
+2027-01-01,13:20,quant,QQ407-five-used-tickets-407,Quant: Noir,TWO SIGMA,A,251,follow the tickets #simplytk.com #twosigma #brainteaser #logic #coding
+2027-01-01,13:30,quant,QQ252-the-tallest-arch-252,Quant: Paper,STANDARD CHARTERED,A,252,bridge builders will argue about this #simplytk.com #standardchartered #brainteaser #coding #puzzle
+2027-01-01,13:40,quant,QQ393-ten-hats-393,Quant: Comic,DEUTSCHE BANK,A,253,shout a colour and hope #simplytk.com #deutschebank #brainteaser #logic #quant
+2027-01-01,13:50,quant,QQ447-boats-round-the-pier-447,Quant: Poster,CITI,B,254,parking a boat is an art #simplytk.com #citi #brainteaser #coding #puzzle
+2027-01-01,14:00,renn,RN12,Renn meme,,,255,the model didn't account for him #simplytk.com #twosigma #probability #aura #nonchalant
+2027-01-01,14:10,normal,H05-market-on-hairs,Make a market on X,N/A,,256,There's two. They've got names. #simplytk.com #marketmaking #trading #quant #interviewprep
+2027-01-01,14:20,quant,QQ172-five-dishes-172,Quant: Clay,KEARNEY,B,257,one of these should go back to the kitchen #simplytk.com #kearney #brainteaser #coding #interviewprep
+2027-01-01,14:30,quant,QQ70-snowed-in-junctions-70,Quant: Village,G-RESEARCH,A,258,one snowdrift and it's over #simplytk.com #gresearch #brainteaser #coding #interviewprep
+2027-01-01,14:40,quant,QQ72-fifteen-people-seven-days-72,Quant: Vase,JUMP TRADING,B,259,nobody gets the same buddy twice #simplytk.com #jumptrading #brainteaser #maths #quant
+2027-01-01,14:50,quant,QQ11-frogs-up-the-beach-11,Quant: Paper,QRT,A,260,very determined frogs #simplytk.com #qrt #brainteaser #maths #quant
+2027-01-01,15:00,normal,Z02-dads-1987-job-advice,Relatable student life,N/A,,261,"sorry, dad #simplytk.com #dad #jobsearch #internship #students"
+2027-01-01,15:10,quant,QQ154-couples-at-the-table-154,Quant: Noir,JANE STREET,B,262,the seating plan is a lie #simplytk.com #janestreet #brainteaser #coding #interviewprep
+2027-01-01,15:20,quant,QQ439-pulling-out-the-blocks-439,Quant: Poster,HSBC,A,263,wait for the big one #simplytk.com #hsbc #brainteaser #coding #puzzle
+2027-01-01,15:30,quant,QQ477-finding-the-door-in-the-dark-477,Quant: Normal,HUDSON RIVER TRADING,B,264,works for finding your keys too #simplytk.com #hudsonrivertrading #brainteaser #coding #quant
+2027-01-01,15:40,renn,RN13,Renn meme,,,265,still not late #simplytk.com #optiver #pressure #aura #nonchalant
+2027-01-01,15:50,quant,QQ465-three-shopping-bags-465,Quant: Clay,ROLAND BERGER,A,266,eggs on top #simplytk.com #rolandberger #brainteaser #coding #consulting
+2027-01-01,16:00,normal,406-costume-party-goldman-recruiter,Recruiter costume party,Goldman Sachs,,267,"He went as a Goldman recruiter. They work long hours, so he got there on Tuesday. #simplytk.com #goldmansachs #investmentbanking #internship #finance"
+2027-01-01,16:10,quant,QQ269-books-on-the-shelf-269,Quant: Clay,BAIN COMPANY,B,268,"tall books together, please #simplytk.com #bain #brainteaser #coding #interviewprep"
+2027-01-01,16:20,quant,QQ330-two-buttons-330,Quant: Comic,CITADEL,A,269,brakes not included #simplytk.com #citadel #brainteaser #coding #interviewprep
+2027-01-01,16:30,quant,QQ433-one-bracket-too-many-433,Quant: Hacker,FLOW TRADERS,B,270,it was the bracket. it's always the bracket #simplytk.com #flowtraders #brainteaser #coding #interviewprep
+2027-01-01,16:40,quant,QQ18-crossing-the-ice-18,Quant: Paper,WINTON,A,271,the long way round is safer #simplytk.com #winton #brainteaser #coding #interviewprep
+2027-01-01,16:50,quant,QQ484-three-taxis-home-484,Quant: Noir,DA VINCI,B,272,always bring more cash #simplytk.com #davinci #brainteaser #coding #finance
+2027-01-01,17:00,quant,QQ425-magic-stepping-stones-425,Quant: Hacker,POINT72,A,273,there's a shortcut #simplytk.com #point72 #brainteaser #coding #puzzle
+2027-01-01,17:10,quant,QQ408-liars-in-the-boats-408,Quant: Vase,JANE STREET,B,274,somebody in this fleet is lying #simplytk.com #janestreet #brainteaser #logic #coding
+2027-01-01,17:20,quant,QQ116-how-many-different-racks-116,Quant: Poster,OLD MISSION,A,275,spin it and look again #simplytk.com #oldmission #brainteaser #maths #quant
+2027-01-01,17:30,quant,QQ89-getting-everyone-to-the-hill-89,Quant: Village,BLACKROCK,B,276,we should've left earlier #simplytk.com #blackrock #brainteaser #coding #consulting
+2027-01-01,23:30,night,A12-drw-i-dont-know,Application lessons,DRW,,277,What's the population of Peru? He said twelve. #simplytk.com #drw #quant #interviewprep #trading
+2027-01-02,00:00,night,W06-the-trojan-horse-into-goldman,Overnight filler,,,278,bro built a horse for this #simplytk.com #goldmansachs #investmentbanking #internship #students
+2027-01-02,00:30,night,510-recruiter-plays-hide-and-seek,Overnight filler,,,279,Recruiters are the best in the world at hide and seek. You'll know why. #simplytk.com #recruiter #internship #springweek #students
+2027-01-02,01:00,night,419-if-airport-security-interviewed-you,Overnight filler,,,280,take your buzzwords out of the bag #simplytk.com #cv #cvtips #internship #students
+2027-01-02,01:30,night,V01-who-killed-the-cv,Overnight filler,,,281,everyone's a suspect #simplytk.com #cv #recruiter #internship #students
+2027-01-02,02:00,night,U03-first-date-make-a-market,Overnight filler,,,282,loser pays #simplytk.com #1v1 #firstdate #marketmaking #students
+2027-01-02,02:30,night,B04-jane-street-four-planks,Job hunt parody,Jane Street,,283,You said you'd wing the maths. You don't have wings. #simplytk.com #janestreet #quant #trading #internship
+2027-01-02,03:00,night,206-costume-party-sig-recruiter,Overnight filler,,,284,"He went as a SIG recruiter. They train their traders with poker, so he hasn't smiled since Tuesday. #simplytk.com #sig #quant #poker #trading"
+2027-01-02,03:30,night,415-if-your-nan-interviewed-you,Overnight filler,,,285,she asks better questions than hr #simplytk.com #interviewprep #nan #internship #students
+2027-01-02,04:00,night,S02-jane-street-apron-at-a-barbecue,Overnight filler,,,286,bro thinks jane street is a butcher's #simplytk.com #janestreet #quant #bbq #larp
+2027-01-02,04:30,night,W07-sisyphus-and-the-careers-portal,Overnight filler,,,287,upload your cv again #simplytk.com #applications #internship #students #jobsearch
+2027-01-02,05:00,night,X03-the-cv-tower-and-the-sandwich,Overnight filler,,,288,that's a lot of paper #simplytk.com #citadel #hedgefund #internship #quant
+2027-01-02,05:30,night,W05-ug-invents-the-stock-market,Overnight filler,,,289,bro invented trading #simplytk.com #stockmarket #trading #finance #history
+2027-01-02,06:00,night,603-two-sigma-at-the-school-gates,Overnight filler,,,290,wrong crowd for that hoodie #simplytk.com #twosigma #quant #hedgefund #larp
+2027-01-02,06:30,night,416-if-a-self-checkout-interviewed-you,Overnight filler,,,291,please wait for assistance #simplytk.com #cv #cvtips #internship #students
+2027-01-02,07:00,night,V10-the-recruiter-seance,Overnight filler,,,292,is anybody there #simplytk.com #ghosted #recruiter #internship #students
+2027-01-02,07:30,night,N03-grandads-pumpkin-put,Overnight filler,,,293,grandad knew what he was doing #simplytk.com #options #trading #finance #investing
+2027-01-02,08:00,night,U04-nan-wins-the-memory-1v1,Overnight filler,,,294,nan's ready for the optiver test #simplytk.com #optiver #memory #onlineassessment #nan
+2027-01-02,08:30,normal,K06-jane-street-pay-in-meal-deals,Firm stats visualised,Jane Street,,295,"One meal deal every nine minutes, including while you're asleep. #simplytk.com #janestreet #mealdeal #salary #quant"
+2027-01-02,08:40,quant,QQ300-what-should-you-hire-300,Quant: Video call,ROLAND BERGER,B,296,the brisket was a trap #simplytk.com #rolandberger #brainteaser #coding #consulting
+2027-01-02,08:50,quant,QQ369-three-hats-on-the-plank-369,Quant: Noir,SIG,A,297,saying nothing says a lot #simplytk.com #sig #brainteaser #logic #quant
+2027-01-02,09:00,renn,RN14,Renn meme,,,298,they had to order a new mountain #simplytk.com #janestreet #interview #aura #nonchalant
+2027-01-02,09:10,quant,QQ144-eight-jobs-two-people-144,Quant: Video call,BANK OF AMERICA,B,299,the slow one decides everything #simplytk.com #bankofamerica #brainteaser #coding #consulting
+2027-01-02,09:20,quant,QQ273-sprinklers-along-the-garden-273,Quant: Normal,BLOOMBERG,A,300,not the washing #simplytk.com #bloomberg #brainteaser #coding #interviewprep
+2027-01-02,09:30,normal,J07-hirevue-sell-me-this-pen-dragon,Interview question sketch,Citi,,301,"Sell me this pen, but it's a dragon. #simplytk.com #citi #sellmethispen #interviewprep #internship"
+2027-01-02,09:40,quant,QQ374-fifty-one-dents-374,Quant: Blueprint,QRT,A,302,insurance will not believe you #simplytk.com #qrt #brainteaser #maths #quant
+2027-01-02,09:50,quant,QQ163-mopping-the-floor-163,Quant: Poster,JPMORGAN CHASE,A,303,"one room, one mop #simplytk.com #jpmorgan #brainteaser #logic #puzzle"
+2027-01-02,10:00,quant,QQ370-eight-jars-in-a-row-370,Quant: Vase,DRW,B,304,harder than sudoku #simplytk.com #drw #brainteaser #puzzle #logic
+2027-01-02,10:10,quant,QQ388-a-thousand-keys-388,Quant: Noir,IMC TRADING,A,305,try not to lose count #simplytk.com #imctrading #brainteaser #coding #quant
+2027-01-02,10:20,normal,G15-citadel-gilet-price-tag,Firm merch in the wild,Citadel,,306,The group chat zoomed in. It's still got the price tag on. #simplytk.com #citadel #hedgefund #groupchat #larp
+2027-01-02,10:30,quant,QQ347-two-shelters-347,Quant: Vase,VIRTU FINANCIAL,A,307,who's getting rained on #simplytk.com #virtu #brainteaser #maths #quant
+2027-01-02,10:40,renn,RN28,Renn meme,,,308,visible from space #simplytk.com #oaprep #optiver #mentalmaths #aura
+2027-01-02,10:50,quant,QQ58-one-go-on-the-scales-58,Quant: Noir,GOLDMAN SACHS,B,309,"weigh it once, get it right #simplytk.com #goldmansachs #brainteaser #puzzle #quant"
+2027-01-02,11:00,quant,QQ289-berries-before-dark-289,Quant: Paper,BAIN COMPANY,A,310,greedy bear loses #simplytk.com #bain #brainteaser #coding #interviewprep
+2027-01-02,11:10,quant,QQ39-coats-in-the-dark-39,Quant: Noir,MAN GROUP,B,311,you never have to find them #simplytk.com #mangroup #brainteaser #puzzle #quant
+2027-01-02,11:20,normal,B05-optiver-platform-80,Job hunt parody,Optiver,,312,The tie got the offer. You didn't. #simplytk.com #optiver #mentalmaths #onlineassessment #quant
+2027-01-02,11:30,quant,QQ44-a-cake-for-three-44,Quant: Clay,UBS,A,313,this ends friendships #simplytk.com #ubs #brainteaser #gametheory #maths
+2027-01-02,11:40,quant,QQ281-who-can-you-see-281,Quant: Poster,NOMURA,B,314,tall people ruin everything #simplytk.com #nomura #brainteaser #coding #interviewprep
+2027-01-02,11:50,quant,QQ327-even-cables-327,Quant: Hacker,AKUNA CAPITAL,A,315,every plug has a friend #simplytk.com #akunacapital #brainteaser #coding #logic
+2027-01-02,12:00,quant,QQ275-sandbags-in-layers-275,Quant: Poster,MAVEN SECURITIES,B,316,you only pay when it goes up #simplytk.com #mavensecurities #brainteaser #coding #interviewprep
+2027-01-02,12:10,normal,A07-sig-poker-player-lost,Application lessons,SIG,,317,He could feel heads. It was tails. #simplytk.com #sig #quant #poker #trading
+2027-01-02,12:20,renn,RN15,Renn meme,,,318,the vault opened out of respect #simplytk.com #morganstanley #firstday #aura #nonchalant
+2027-01-02,12:30,quant,QQ158-where-to-put-the-depot-158,Quant: Village,MCKINSEY COMPANY,B,319,everyone wants it on their street #simplytk.com #mckinsey #brainteaser #coding #consulting
+2027-01-02,12:40,quant,QQ358-same-temperature-on-both-sides-358,Quant: Blueprint,D. E. SHAW,A,320,pack for both sides of the planet #simplytk.com #deshaw #brainteaser #maths #quant
+2027-01-02,12:50,quant,QQ488-the-last-biscuits-a-chilli-one-488,Quant: Clay,IMC TRADING,B,321,somebody's crying after this one #simplytk.com #imctrading #brainteaser #gametheory #quant
+2027-01-02,13:00,quant,QQ451-furthest-from-help-451,Quant: Normal,JPMORGAN CHASE,A,322,check before you buy the house #simplytk.com #jpmorgan #brainteaser #geometry #consulting
+2027-01-02,13:10,normal,C09-inside-a-hedge-fund-the-dog,Inside the firm,N/A,,323,The dog runs the fund now. The analyst walks him. #simplytk.com #hedgefund #trading #quant #dog
+2027-01-02,13:20,quant,QQ345-seven-steps-round-the-ring-345,Quant: Vase,FLOW TRADERS,A,324,you'll get dizzy before you count them #simplytk.com #flowtraders #brainteaser #maths #quant
+2027-01-02,13:30,quant,QQ182-where-should-they-meet-182,Quant: Village,ACCENTURE,B,325,he is not moving #simplytk.com #accenture #brainteaser #maths #consulting
+2027-01-02,13:40,quant,QQ378-one-bad-day-forgiven-378,Quant: Video call,BARCLAYS,A,326,we all have one bad day #simplytk.com #barclays #brainteaser #trading #coding
+2027-01-02,13:50,quant,QQ498-cutting-up-the-tree-498,Quant: Paper,WINTON,B,327,mind your head #simplytk.com #winton #brainteaser #coding #maths
+2027-01-02,14:00,renn,RN16,Renn meme,,,328,one clap was enough #simplytk.com #mckinsey #presentation #aura #nonchalant
+2027-01-02,14:10,normal,H01-market-on-pigeons,Make a market on X,N/A,,329,How many pigeons are in Trafalgar Square? Comment your bid and offer. #simplytk.com #marketmaking #trading #quant #interviewprep
+2027-01-02,14:20,quant,QQ146-one-very-hot-tin-146,Quant: Comic,JUMP TRADING,A,330,do not volunteer for this #simplytk.com #jumptrading #brainteaser #puzzle #quant
+2027-01-02,14:30,quant,QQ206-stepping-stones-206,Quant: Paper,FIVE RINGS,B,331,harder than it looks #simplytk.com #fiverings #brainteaser #puzzle #coding
+2027-01-02,14:40,quant,QQ83-vacuum-on-the-table-83,Quant: Hacker,TWO SIGMA,A,332,it does this at home too #simplytk.com #twosigma #brainteaser #coding #interviewprep
+2027-01-02,14:50,quant,QQ376-four-ambulances-in-a-row-376,Quant: Blueprint,OPTIVER,B,333,"queue jumping, but fair #simplytk.com #optiver #brainteaser #coding #quant"
+2027-01-02,15:00,normal,W04-the-offer-in-the-stone,Fairy tale and myth parody,N/A,,334,everyone's had a go #simplytk.com #internship #offer #students #springweek
+2027-01-02,15:10,quant,QQ15-five-squares-15,Quant: Poster,MAKO,A,335,you know some of these already #simplytk.com #mako #brainteaser #puzzle #geometry
+2027-01-02,15:20,quant,QQ59-hands-across-the-table-59,Quant: Vase,NOMURA,B,336,elbows in #simplytk.com #nomura #brainteaser #maths #quant
+2027-01-02,15:30,quant,QQ367-the-cat-in-five-boxes-367,Quant: Village,JANE STREET,A,337,"cats, basically #simplytk.com #janestreet #brainteaser #logic #quant"
+2027-01-02,15:40,renn,RN17,Renn meme,,,338,what bridge #simplytk.com #blackrock #commute #aura #nonchalant
+2027-01-02,15:50,quant,QQ219-the-wet-floor-219,Quant: Normal,HUDSON RIVER TRADING,B,339,the sign was right there #simplytk.com #hudsonrivertrading #brainteaser #coding #puzzle
+2027-01-02,16:00,normal,404-costume-party-bcg-recruiter,Recruiter costume party,BCG,,340,"He went as a BCG recruiter. They sort everything into four boxes, so the dog got promoted before you did. #simplytk.com #bcg #consulting #internship #students"
+2027-01-02,16:10,quant,QQ99-making-the-text-fit-99,Quant: Hacker,QRT,B,341,the first line was perfect. that's the problem #simplytk.com #qrt #brainteaser #coding #interviewprep
+2027-01-02,16:20,quant,QQ143-the-longest-stream-143,Quant: Paper,WORLDQUANT,B,342,it only goes one way #simplytk.com #worldquant #brainteaser #coding #interviewprep
+2027-01-02,16:30,quant,QQ337-six-people-six-rafts-337,Quant: Comic,XTX MARKETS,B,343,six rafts and a lot of opinions #simplytk.com #xtxmarkets #brainteaser #logic #coding
+2027-01-02,16:40,quant,QQ208-half-a-pizza-208,Quant: Clay,GOLDMAN SACHS,A,344,how to win at sharing #simplytk.com #goldmansachs #brainteaser #geometry #puzzle
+2027-01-02,16:50,normal,Z05-five-people-at-every-assessment-centre,Relatable student life,N/A,,345,which one are you #simplytk.com #assessmentcentre #internship #students #springweek
+2027-01-02,17:00,quant,QQ297-the-tiny-car-park-297,Quant: Comic,OPTIVER,A,346,worst car park in london #simplytk.com #optiver #brainteaser #puzzle #coding
+2027-01-02,17:10,quant,QQ279-forty-boxes-in-a-corner-279,Quant: Blueprint,CITADEL SECURITIES,B,347,never helping anyone move again #simplytk.com #citadelsecurities #brainteaser #puzzle #coding
+2027-01-02,17:20,quant,QQ45-cutting-the-bar-45,Quant: Video call,DELOITTE,A,348,start in the wrong place and it costs you #simplytk.com #deloitte #brainteaser #coding #interviewprep
+2027-01-02,17:30,quant,QQ121-sixteen-doors-and-one-lie-121,Quant: Hacker,D. E. SHAW,B,349,"he lied, you just don't know when #simplytk.com #deshaw #brainteaser #logic #quant"
+2027-01-02,23:30,night,V06-hirevue-safety-demonstration,Overnight filler,,,350,brace for the question #simplytk.com #hirevue #interviewprep #internship #students
+2027-01-03,00:00,night,702-inside-jane-street-the-biscuit,Overnight filler,,,351,"one biscuit, nine traders #simplytk.com #janestreet #quant #trading #internship"
+2027-01-03,00:30,night,408-costume-party-bloomberg-recruiter,Overnight filler,,,352,"He went as a Bloomberg recruiter. Traders pay a fortune for a screen nobody can use, so nobody could work the karaoke. #simplytk.com #bloomberg #trading #finance #internship"
+2027-01-03,01:00,night,N02-a-call-option-on-trainers,Overnight filler,,,353,learn options before Friday #simplytk.com #options #trading #sneakers #finance
+2027-01-03,01:30,night,411-if-a-toddler-interviewed-you,Overnight filler,,,354,toughest interviewer in London #simplytk.com #interviewprep #internship #students #quant
+2027-01-03,02:00,night,N05-leverage-and-a-racing-pigeon,Overnight filler,,,355,never borrow off Kev #simplytk.com #leverage #trading #finance #investing
+2027-01-03,02:30,night,208-everyone-came-as-a-recruiter,Overnight filler,,,356,"The theme was ""something scary"", so everyone came as a recruiter. The ghost is the normal one. #simplytk.com #recruiter #internship #springweek #students"
+2027-01-03,03:00,night,601-qrt-hoodie-at-nans,Overnight filler,,,357,nan's told the whole street #simplytk.com #qrt #quant #larp #internship
+2027-01-03,03:30,night,T02-ten-minutes-a-day-vs-eight-hours,Overnight filler,,,358,get prepared with #simplytk.com #optiver #quant #onlineassessment #internship
+2027-01-03,04:00,night,407-costume-party-aldi-recruiter,Overnight filler,,,359,"She went as an Aldi recruiter. They scan things at the speed of light, so everyone was in and out in nine seconds. #simplytk.com #aldi #graduatejobs #internship #students"
+2027-01-03,04:30,night,V04-shopping-channel-unpaid-experience,Overnight filler,,,360,"call now, no payment ever #simplytk.com #internship #students #cv #jobsearch"
+2027-01-03,05:00,night,M03-the-sailor-who-ate-a-house,Overnight filler,,,361,worst breakfast in history #simplytk.com #trading #bubble #finance #stockmarket
+2027-01-03,05:30,night,413-if-a-driving-examiner-interviewed-you,Overnight filler,,,362,he's already writing something down #simplytk.com #interviewprep #internship #drivingtest #students
+2027-01-03,06:00,night,U02-silent-library-1v1-sequences,Overnight filler,,,363,"1v1 your mates, quietly #simplytk.com #1v1 #library #students #quant"
+2027-01-03,06:30,night,409-costume-party-monzo-recruiter,Overnight filler,,,364,"He went as a Monzo recruiter. Their app splits every bill, so he charged her for the hug. #simplytk.com #monzo #fintech #internship #students"
+2027-01-03,07:00,night,W02-cinderella-and-the-11-59-deadline,Overnight filler,,,365,don't leave it till 11:59 #simplytk.com #deadline #internship #students #springweek
+2027-01-03,07:30,night,403-costume-party-google-recruiter,Overnight filler,,,366,"She went as a Google recruiter. They're known for endless interviews, so it took four rounds to get in the door. #simplytk.com #google #techinterview #internship #students"
+2027-01-03,08:00,night,M07-isaac-newton-had-fomo,Overnight filler,,,367,even Isaac bought the top #simplytk.com #isaacnewton #stockmarket #fomo #finance
+2027-01-03,08:30,normal,J06-hirevue-explain-a-share-to-a-five-year-old,Interview question sketch,HSBC,,368,We tried explaining a share to a five-year-old. She's telling her mum. #simplytk.com #hsbc #hirevue #stocks #interviewprep
+2027-01-03,08:40,quant,QQ443-ants-on-a-stick-443,Quant: Comic,TWO SIGMA,B,369,"follow the flag, not the ant #simplytk.com #twosigma #brainteaser #logic #quant"
+2027-01-03,08:50,quant,QQ454-join-your-two-sides-454,Quant: Vase,CITADEL,A,370,it's all fun until somebody blocks you #simplytk.com #citadel #brainteaser #gametheory #quant
+2027-01-03,09:00,renn,RN18,Renn meme,,,371,the view is better now #simplytk.com #janestreet #office #aura #nonchalant
+2027-01-03,09:10,quant,QQ81-one-free-road-81,Quant: Hacker,SQUAREPOINT CAPITAL,B,372,don't fix the good one #simplytk.com #squarepoint #brainteaser #coding #interviewprep
+2027-01-03,09:20,quant,QQ148-evening-out-the-slices-148,Quant: Clay,BCG,A,373,pass it down #simplytk.com #bcg #brainteaser #coding #puzzle
+2027-01-03,09:30,normal,G18-the-dog-got-the-interview,Firm merch in the wild,Optiver,,374,The dog got a first round. You didn't. #simplytk.com #optiver #dog #quant #internship
+2027-01-03,09:40,quant,QQ29-the-raft-with-three-sides-29,Quant: Blueprint,JANE STREET,B,375,spin it and it solves itself #simplytk.com #janestreet #brainteaser #geometry #quant
+2027-01-03,09:50,quant,QQ85-most-rocks-on-one-line-85,Quant: Poster,HSBC,A,376,the obvious line isn't the best one #simplytk.com #hsbc #brainteaser #coding #geometry
+2027-01-03,10:00,quant,QQ195-loading-the-boat-195,Quant: Vase,DEUTSCHE BANK,B,377,put the heavy one where exactly #simplytk.com #deutschebank #brainteaser #coding #maths
+2027-01-03,10:10,quant,QQ52-how-many-ways-across-52,Quant: Village,JPMORGAN CHASE,A,378,you'll be late whichever way you go #simplytk.com #jpmorgan #brainteaser #maths #coding
+2027-01-03,10:20,normal,B07-the-goldman-that-got-away,Job hunt parody,Goldman Sachs,,379,Grandad nearly had Goldman once. It was this big. #simplytk.com #goldmansachs #interviewprep #fishing #internship
+2027-01-03,10:30,quant,QQ145-paying-exactly-145,Quant: Video call,SIG,A,380,exact change only #simplytk.com #sig #brainteaser #coding #finance
+2027-01-03,10:40,renn,RN30,Renn meme,,,381,they picked him #simplytk.com #oaprep #morganstanley #onlineassessment #aura
+2027-01-03,10:50,quant,QQ187-do-they-fit-perfectly-187,Quant: Poster,DELOITTE,B,382,tetris people will get it #simplytk.com #deloitte #brainteaser #coding #geometry
+2027-01-03,11:00,quant,QQ78-fewest-smoke-alarms-78,Quant: Village,TOWER RESEARCH CAPITAL,A,383,and one of them still needs a battery #simplytk.com #towerresearch #brainteaser #puzzle #coding
+2027-01-03,11:10,quant,QQ286-sorting-the-queue-286,Quant: Comic,BLACKROCK,B,384,"two birds, one swap #simplytk.com #blackrock #brainteaser #coding #interviewprep"
+2027-01-03,11:20,normal,A08-hrt-six-lines,Application lessons,Hudson River Trading,,385,It works on his machine. #simplytk.com #hudsonrivertrading #coding #quant #techinterview
+2027-01-03,11:30,quant,QQ334-who-do-you-ring-first-334,Quant: Village,AKUNA CAPITAL,B,386,start the rumour here #simplytk.com #akunacapital #brainteaser #coding #logic
+2027-01-03,11:40,quant,QQ448-shuffling-the-queue-448,Quant: Comic,FIVE RINGS,A,387,somehow you're still not at the front #simplytk.com #fiverings #brainteaser #coding #logic
+2027-01-03,11:50,quant,QQ5-five-plates-three-spots-5,Quant: Clay,FLOW TRADERS,B,388,you will hate the small plate #simplytk.com #flowtraders #brainteaser #puzzle #coding
+2027-01-03,12:00,quant,QQ312-changing-the-wheels-312,Quant: Vase,D. E. SHAW,A,389,pit stop maths #simplytk.com #deshaw #brainteaser #coding #consulting
+2027-01-03,12:10,normal,C07-what-happens-to-your-cv,Inside the firm,J.P. Morgan,,390,Your CV is near the bottom of the pile. It's waving. #simplytk.com #jpmorgan #cv #recruiter #internship
+2027-01-03,12:20,renn,RN19,Renn meme,,,391,they used last year's photo #simplytk.com #goldmansachs #analyst #aura #nonchalant
+2027-01-03,12:30,quant,QQ7-rooftop-escape-7,Quant: Normal,OPTIVER,A,392,do not look down #simplytk.com #optiver #brainteaser #coding #quant
+2027-01-03,12:40,quant,QQ157-one-pump-157,Quant: Poster,BARCLAYS,B,393,"one pump, choose carefully #simplytk.com #barclays #brainteaser #coding #interviewprep"
+2027-01-03,12:50,quant,QQ147-the-safe-dial-147,Quant: Hacker,HUDSON RIVER TRADING,A,394,"a safe, but for snacks #simplytk.com #hudsonrivertrading #brainteaser #coding #puzzle"
+2027-01-03,13:00,quant,QQ101-up-and-then-down-101,Quant: Normal,VIRTU FINANCIAL,B,395,"parkour, but with rules #simplytk.com #virtu #brainteaser #coding #interviewprep"
+2027-01-03,13:10,normal,H06-market-on-this-interview,Make a market on X,N/A,,396,Never bet on the length of your own interview. #simplytk.com #marketmaking #trading #quant #interviewprep
+2027-01-03,13:20,quant,QQ160-saving-the-strawberries-160,Quant: Paper,IMC TRADING,A,397,check the bottom of the box #simplytk.com #imctrading #brainteaser #coding #puzzle
+2027-01-03,13:30,quant,QQ251-human-chain-251,Quant: Normal,MORGAN STANLEY,B,398,only as strong as dave #simplytk.com #morganstanley #brainteaser #coding #puzzle
+2027-01-03,13:40,quant,QQ119-the-secret-alphabet-119,Quant: Noir,POINT72,A,399,you can read this without knowing a word #simplytk.com #point72 #brainteaser #coding #logic
+2027-01-03,13:50,quant,QQ22-one-siren-for-five-houses-22,Quant: Blueprint,MILLENNIUM,B,400,the neighbours are going to love this #simplytk.com #millennium #brainteaser #geometry #coding
+2027-01-03,14:00,renn,RN20,Renn meme,,,401,that was lunch #simplytk.com #deloitte #productivity #aura #nonchalant
+2027-01-03,14:10,normal,611-flow-traders-and-the-flooded-kitchen,Firm merch in the wild,Flow Traders,,402,she wanted a plumber #simplytk.com #flowtraders #marketmaking #quant #larp
+2027-01-03,14:20,quant,QQ181-the-fussy-round-table-181,Quant: Comic,MAN GROUP,A,403,this is why we elope #simplytk.com #mangroup #brainteaser #coding #logic
+2027-01-03,14:30,quant,QQ38-cutting-up-a-baguette-38,Quant: Clay,MACQUARIE,B,404,the best bit isn't the best deal #simplytk.com #macquarie #brainteaser #coding #consulting
+2027-01-03,14:40,quant,QQ468-air-in-the-caves-468,Quant: Normal,EY,A,405,bring a longer hook #simplytk.com #ey #brainteaser #coding #puzzle
+2027-01-03,14:50,quant,QQ6-seven-rings-6,Quant: Hacker,OLD MISSION,B,406,it gets worse every ring #simplytk.com #oldmission #brainteaser #puzzle #coding
+2027-01-03,15:00,normal,N08-playground-market-maker,Finance explained,N/A,,407,he's got a bigger spread than you #simplytk.com #marketmaking #trading #quant #finance
+2027-01-03,15:10,quant,QQ190-three-busy-shifts-190,Quant: Video call,MAKO,B,408,lunch rush maths #simplytk.com #mako #brainteaser #coding #consulting
+2027-01-03,15:20,quant,QQ77-ladder-over-the-box-77,Quant: Blueprint,JANE STREET,A,409,"just move the box, honestly #simplytk.com #janestreet #brainteaser #geometry #quant"
+2027-01-03,15:30,quant,QQ223-the-second-best-roads-223,Quant: Village,WORLDQUANT,B,410,so what's plan b #simplytk.com #worldquant #brainteaser #coding #consulting
+2027-01-03,15:40,renn,RN31,Renn meme,,,411,the leaderboard bowed #simplytk.com #climb #janestreet #mentalmaths #aura
+2027-01-03,15:50,quant,QQ184-the-biggest-code-184,Quant: Noir,CITADEL,A,412,skip the small ones #simplytk.com #citadel #brainteaser #coding #puzzle
+2027-01-03,16:00,normal,405-costume-party-blackrock-recruiter,Recruiter costume party,BlackRock,,413,"She went as a BlackRock recruiter. They own a little bit of everything, so she took home five per cent of Gary. #simplytk.com #blackrock #assetmanagement #finance #internship"
+2027-01-03,16:10,quant,QQ476-swapping-the-ice-floes-476,Quant: Paper,OLIVER WYMAN,B,414,check both rows #simplytk.com #oliverwyman #brainteaser #coding #interviewprep
+2027-01-03,16:20,quant,QQ296-one-change-only-296,Quant: Video call,MORGAN STANLEY,B,415,cheap flights are never cheap #simplytk.com #morganstanley #brainteaser #coding #interviewprep
+2027-01-03,16:30,quant,QQ459-fitting-in-the-selfie-459,Quant: Blueprint,HUDSON RIVER TRADING,A,416,everyone say cheese #simplytk.com #hudsonrivertrading #brainteaser #coding #geometry
+2027-01-03,16:40,quant,QQ361-one-odd-coin-361,Quant: Noir,GOLDMAN SACHS,B,417,one of these is chocolate #simplytk.com #goldmansachs #brainteaser #puzzle #quant
+2027-01-03,16:50,normal,W03-goldilocks-and-the-three-cvs,Fairy tale and myth parody,N/A,,418,one of these is just right #simplytk.com #cv #internship #students #springweek
+2027-01-03,17:00,quant,QQ416-walking-in-the-fog-416,Quant: Noir,KPMG,B,419,"left, left, left again #simplytk.com #kpmg #brainteaser #coding #puzzle"
+2027-01-03,17:10,quant,QQ84-eight-stretches-of-road-84,Quant: Video call,BNP PARIBAS,A,420,skip the worst bit #simplytk.com #bnpparibas #brainteaser #coding #quant
+2027-01-03,17:20,quant,QQ225-how-big-is-the-lake-225,Quant: Paper,CITADEL SECURITIES,A,421,one low bit ruins it #simplytk.com #citadelsecurities #brainteaser #coding #quant
+2027-01-03,17:30,quant,QQ202-six-burgers-one-grill-202,Quant: Clay,OLIVER WYMAN,A,422,stop wasting your grill #simplytk.com #oliverwyman #brainteaser #puzzle #consulting
