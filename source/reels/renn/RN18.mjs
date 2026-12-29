@@ -8,7 +8,7 @@ const BX = .5, BZ = -5.6, LX = 5, LZ = -31;   // where the office stands, and wh
 const D = {};
 D.RN18 = {
   mood: 'day', apron: false, look: { bgt: [.40, .60, .93], bgb: [.93, .90, .84] },
-  title: 'NEVER ASK RENN TO\nHELP YOU *MOVE*', music: 'renn*.45', gap: { 2: 0.7, 3: 0.5, 4: 1, 5: 1, 6: 1.3, 7: 2, 8: 4, 9: 1.3, 10: 2, 11: 0.8 },
+  title: 'NEVER ASK RENN TO\nHELP YOU *MOVE*', music: 'funk*.35', drop: 'renn*.7', dropWho: 'renn', gap: { 2: 0.7, 3: 0.5, 4: 1, 5: 1, 6: 1.3, 7: 2, 8: 4, 9: 1.3, 10: 2, 11: 0.8 },
   end: { mode: 'hire', who: 'renn,b', arm: ['inpockets', 'shrug'] }, stk: { q: 'How would you move an office?' },
   cast: {
     renn: [RENN, -1.15, 1.2, 14, { arm: 'inpockets', x: 'flat' }],

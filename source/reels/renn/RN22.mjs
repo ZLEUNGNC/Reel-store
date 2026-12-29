@@ -7,7 +7,7 @@ const OR = '#f0562a', NV = '#15233f';
 const D22 = {};
 D22.RN22 = {
   mood: 'dawn', look: { sun: [.6, .6, .7], key: [1.35, 1.02, .82], sky: [.50, .48, .68], ground: [.32, .28, .30], bgt: [.24, .28, .58], bgb: [1, .66, .52] },
-  title: 'NEVER *1V1*\nRENN', music: 'western*.6',
+  title: 'NEVER *1V1*\nRENN', music: 'lofi*.35', drop: 'renn*.7', dropWho: 'renn',
   gap: { 2: .6, 3: .5, 4: .5, 5: .5, 6: 1.2, 7: .6, 8: 1.4, 9: 3, 10: 1.3, 11: 1.2, 12: 4, 13: .5 },
   end: { mode: '1v1', who: 'renn,a', arm: ['inpockets', 'shrug'], x: ['smug', 'shock'] }, stk: { s: [41, 80], names: ['You', 'Renn'] },
   cast: {

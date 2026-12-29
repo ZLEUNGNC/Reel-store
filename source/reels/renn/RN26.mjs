@@ -7,7 +7,7 @@ const BX = 40;   // the bedroom stands well away from the barn
 const D = {};
 D.RN26 = {
   mood: 'night', apron: false, look: { key: [.90, .96, 1.32], sky: [.42, .46, .70], ground: [.30, .24, .34], exp: 1.18 },
-  title: 'NEVER TRY TO\n*DODGE* RENN', music: 'renn*.45',
+  title: 'NEVER TRY TO\n*DODGE* RENN', music: 'heist*.35', drop: 'renn*.7', dropWho: 'renn',
   gap: { 2: .9, 3: 1, 4: .9, 5: 1, 6: 1.3, 7: 4, 8: 1.3, 9: 1.4, 10: 1 },
   end: { mode: '1v1', who: 'renn,a', arm: ['inpockets', 'shrug'] }, stk: { s: [51, 60], names: ['Them', 'Renn'] },
   cast: {

@@ -8,7 +8,7 @@ const NW = 15, SW = 1.5;   // slices of wave and their width
 const D = {};
 D.RN13 = {
   mood: 'sea', apron: false,
-  title: 'NEVER TELL RENN\nTO *RUN*', music: 'renn*.45', gap: { 2: 0.7, 3: 0.9, 4: 1.9, 5: 0.9, 6: 1, 7: 4, 8: 1.3, 9: 1.3, 10: 2, 11: 0.8 },
+  title: 'NEVER TELL RENN\nTO *RUN*', music: 'funk*.35', drop: 'renn*.7', dropWho: 'renn', gap: { 2: 0.7, 3: 0.9, 4: 1.9, 5: 0.9, 6: 1, 7: 4, 8: 1.3, 9: 1.3, 10: 2, 11: 0.8 },
   end: { mode: 'puzzle', who: 'renn,a', arm: ['inpockets', 'shrug'] }, stk: { q: 'A wave is coming. What first?', a: ['Run', 'Stay calm and think', 'Shout'], ok: 1 },
   cast: { renn: [RENN, 0, 3.6, 180, { arm: 'inpockets', talk: 'inpockets', x: 'flat' }], a: ['s5 h:crop/black t:shirt/white tie:#ff8a1f l:char f:black firm:OPTIVER', 1.75, -2.6, -10, { to: 'renn', arm: 'rest' }] },
   set(s) {

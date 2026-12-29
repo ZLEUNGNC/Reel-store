@@ -12,7 +12,7 @@ const path = (i, r) => { const P = []; const L = DIGITS[i]; for (let k = 0; k < 
 const D = {};
 D.RN28 = {
   mood: 'office', apron: false,
-  title: 'NEVER GIVE RENN\nA MATHS *TEST*', music: 'renn*.45', gap: { 2: .7, 3: .9, 4: .9, 5: 1.1, 6: 2.0, 7: 1.4, 8: 4, 9: 1, 10: 1.2, 11: .8 },
+  title: 'NEVER GIVE RENN\nA MATHS *TEST*', music: 'funk*.35', drop: 'renn*.7', dropWho: 'renn', gap: { 2: .7, 3: .9, 4: .9, 5: 1.1, 6: 2.0, 7: 1.4, 8: 4, 9: 1, 10: 1.2, 11: .8 },
   end: { mode: 'oa', who: 'renn,ex', arm: ['inpockets', 'shrug'], x: ['flat', 'worry'] },
   cast: { renn: [RENN, -1.1, 1.9, 165, { arm: 'inpockets', talk: 'inpockets', x: 'flat', noblink: 1 }], ex: ['s3 h:parted/sand t:suit/char/white tie:#f0562a l:char f:black g lan:orange/OPTIVER firm:OPTIVER', 1.85, -1.7, -20, { to: 'renn', arm: 'rest' }] },
   set(s) {

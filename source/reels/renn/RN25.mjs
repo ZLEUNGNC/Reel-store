@@ -11,7 +11,7 @@ const ROWS = [['A creator', 57, '10M followers'], ['A quant', 48, 'Quant'], ['An
 const D = {};
 D.RN25 = {
   mood: 'dusk', apron: false,
-  title: 'NEVER ASK RENN\nHIS *CLIMB* SCORE', music: 'renn*.45', word: 'CLIMB', wordfor: 'for an invite',
+  title: 'NEVER ASK RENN\nHIS *CLIMB* SCORE', music: 'quirky*.35', drop: 'renn*.7', dropWho: 'renn', word: 'CLIMB', wordfor: 'for an invite',
   gap: { 2: .9, 3: .9, 4: .9, 5: 1.3, 6: 4, 7: 1, 8: 2.6, 9: 1.3, 10: 1.3, 11: .8 },
   end: { mode: 'climb', who: 'renn,cr', arm: ['inpockets', 'shrug'] }, stk: { per: .9 },
   cast: {

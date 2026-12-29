@@ -7,7 +7,7 @@ const CX = 1.55, CZ = 2.5;   // where the tripod stands
 const D = {};
 D.RN19 = {
   mood: 'snow', apron: false, look: { key: [.80, .84, .95], sky: [.50, .53, .62], ground: [.40, .42, .48], bgt: [.42, .45, .52], bgb: [.62, .64, .70] },
-  title: 'NEVER TELL RENN\nTO *SMILE*', music: 'renn*.45', gap: { 2: 0.6, 3: 0.5, 4: 0.9, 5: 1.4, 6: 1, 7: 1.3, 8: 4, 9: 1.6, 10: 2, 11: 0.8 },
+  title: 'NEVER TELL RENN\nTO *SMILE*', music: 'doc*.35', drop: 'renn*.7', dropWho: 'renn', gap: { 2: 0.6, 3: 0.5, 4: 0.9, 5: 1.4, 6: 1, 7: 1.3, 8: 4, 9: 1.6, 10: 2, 11: 0.8 },
   end: { mode: 'oa', who: 'renn,ph', arm: ['inpockets', 'shrug'], x: ['smug', 'shock'] }, stk: { n0: 80, rate: 9 },
   cast: {
     renn: [RENN, 0, .35, 6, { arm: 'inpockets', x: 'flat' }],
