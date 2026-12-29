@@ -12,7 +12,7 @@ const OUT_ = [2, 2, 2, 2, 2, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 2];
 const D = {};
 D.RN01 = {
   mood: 'snow', look: { key: [1.12, 1.05, .98], sky: [.52, .60, .80], ground: [.42, .46, .58] },
-  title: 'NEVER MAKE RENN\nPICK A *DOOR*', music: 'renn*.45', end: { mode: 'puzzle', who: 'renn,host', arm: ['pocket', 'shrug'] }, stk: { q: 'Three doors. Do you switch?', a: ['Yes, switch', 'No, stay', 'No difference'], ok: 0 },
+  title: 'NEVER MAKE RENN\nPICK A *DOOR*', music: 'renn*.45', gap: { 2: 1.0, 3: .6, 4: .8, 5: .6, 6: .8, 7: 1.3, 8: 1.2, 9: .8, 10: 1.0, 11: 2.2, 12: 1.2, 13: 1.3, 14: 1.5, 15: .8 }, end: { mode: 'puzzle', who: 'renn,host', arm: ['pocket', 'shrug'] }, stk: { q: 'Three doors. Do you switch?', a: ['Yes, switch', 'No, stay', 'No difference'], ok: 0 },
   cast: { renn: [RENN, 0, .7, 0, { arm: 'pocket', x: 'flat' }], host: ['s3 h:slick/black t:robe/#6b4228/#8a5a34 l:black f:black mo:black firm:JANE_STREET', -1.55, .2, 30, { to: 'renn', arm: 'rest' }] },
   set(s) {
     const W = G(), snow = '#dce6f4';
@@ -94,29 +94,23 @@ D.RN01 = {
   },
   shots: `
 1 cam rev static | - | #wind:.6
-2 mcu host push | host:smug | #tick
-3 cam gates | host:present | !all@Three ; #ding@Three
-.@Pick cu host crash | host:smile+point>renn | !dark
-4 low renn orbit long f26 | renn:nod@nodded | -
-.@door cam g1 | - | !l1@one ; #ding@one
-5 cu host | host:smug+tilt | !off1
-.@opened cam g3 | host:present | #creak
-.@goat cam g3c push | - | !bleat ; #goat
-6 cu host | host:smile+tilt | #tick
+2 mcu host push long | host:smug | #tick
+3 cam gates long | host:present | !all@Three ; #ding@Three
+4 low renn orbit long f26 | renn:nod@nodded | !l1@one ; #ding@one
+5 cam g3 long | host:present | !off1 ; #creak@opened
+.@goat cam g3c push long | - | !bleat ; #goat
+6 cu host long | host:smile+tilt | #tick
 7 xcu renn static dutch long | renn:flat | #ding
-8 cam gates | host:proud | !l2@Switching ; pop:2 IN 3~yellow~300@two
-.@Everybody cu host | host:smug+nod | !off2
-9 low renn orbit- long f30 | renn:walk>w0~3.2@Renn, host:sus | !l2@two
-10 cam wallc | - | #tick@walked
-.@through cam wallc shake | renn:walk>w1~2.1, host:shock+gasp2 | !crumble ; #crash ; #boom ; #rumble
-.@three cam hole push | - | #whoosh
-11 cu host crash | host:shock+headhold | #tick
-.@both cam both | - | -
+8 cam gates long | host:proud | !l2@Switching ; pop:2 IN 3~yellow~300@two ; !off2@Everybody
+9 low renn orbit- long f30 | renn:walk>w0~4.2@Renn, host:sus | !l2@two
+10 cam wallc long | - | #tick@walked
+.@through cam wallc shake long | renn:walk>w1~3.0, host:shock+gasp2 | !crumble ; #crash ; #boom ; #rumble
+.@three cam hole push long | - | #whoosh
+11 cam both long | host:shock+headhold | #tick
 12 low renn orbit long f24 dutch- | renn:smug | #ding
-13 cam home | renn:walk>hm~3.1 | !off2
-.@goat cam home push | - | !bleat ; #goat
+13 cam home long | renn:walk>hm~4.5 | !off2 ; !bleat@goat ; #goat@goat
 14 low renn orbit- long f28 | renn:flat | #tick
-15 mcu host | host:tired+droop, renn:at>hm | #wah:.6
+15 mcu host long | host:tired+droop, renn:at>hm | #wah:.6
 `,
 };
 export default D;

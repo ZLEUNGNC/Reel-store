@@ -54,7 +54,7 @@ def stretch(x, rate, pitch):   # faster or slower without changing pitch; second
         r = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', af, '-f', 'f32le', '-ar', str(SR), '-'], input=x.astype(np.float32).tobytes(), capture_output=True).stdout
         if len(r) > 2000: return np.frombuffer(r, np.float32).copy()
     return x
-def process(name, role, keep=.17, slow=False):   # slow: question reels, whoever is talking
+def process(name, role, keep=.17, slow=False, aura=False):   # aura: Renn reels, everyone a touch slower and calmer   # slow: question reels, whoever is talking
     """trim, shorten dead air, pace. returns audio, map(original time -> new time), align"""
     p, d = clip(name); al = json.load(open(os.path.join(B, 'align', f'{d}_{name}.json'))); a = load(p); pk = np.abs(a).max() + 1e-6
     if name.startswith('sung'): return a / (np.abs(a).max() + 1e-9) * .5, (lambda t: t), al
@@ -76,7 +76,7 @@ def process(name, role, keep=.17, slow=False):   # slow: question reels, whoever
     segs.append((q, s1)); out = []; mp = []; T = 0
     for a0, a1 in segs:
         c = a[a0 * h:a1 * h].copy(); f = min(96, len(c) // 4); c[:f] *= np.linspace(0, 1, f); c[-f:] *= np.linspace(1, 0, f); out.append(c); mp.append((a0 * h / SR, a1 * h / SR, T)); T += len(c) / SR
-    x = np.concatenate(out); wps = al['n'] / T; tgt = WPS.get(role, 3.8) * (.92 if slow and role != 'calm' else 1); rate = float(np.clip(tgt / wps, .88 if role == 'calm' or slow else .94, 1.32 if role == 'bro' else 1.2)) if al['n'] > 3 else float(np.clip(tgt / wps, .97, 1.08))
+    x = np.concatenate(out); wps = al['n'] / T; tgt = WPS.get(role, 3.8) * (.92 if slow and role != 'calm' else 1) * (.86 if aura else 1); rate = float(np.clip(tgt / wps, .8 if aura else .88 if role == 'calm' or slow else .94, 1.32 if role == 'bro' else 1.2)) if al['n'] > 3 else (.9 if aura else float(np.clip(tgt / wps, .97, 1.08)))
     pitch = 1.0
     if role == 'kid': pitch = 1.30
     if role == 'toff': pitch = 1.17   # the same RP voice, a boarding school size smaller
@@ -104,7 +104,7 @@ def build(ids):
         for k, l in enumerate(s['lines'], 1):
             role = s['voices'][l['who']]; gq = gap.get(k, 0); t = max(t, U[-1]['s'] + float(gq[1:])) if isinstance(gq, str) else t + gq; X = []; tmap = None   # '=6' starts this line six seconds after the last one began
             for j, f in enumerate(l['files']):
-                x, tm, al = process(f, 'crowd' if role == 'crowd' else role, slow=i.startswith('QQ')); src.add(clip(f)[1])
+                x, tm, al = process(f, 'crowd' if role == 'crowd' else role, slow=i.startswith('QQ'), aura=i.startswith('RN')); src.add(clip(f)[1])
                 if j == 0: tmap, al0 = tm, al
                 X.append(x)
             if len(X) > 1: n = max(map(len, X)) + 2400; y = np.zeros(n); rg = np.random.default_rng(k); [y.__setitem__(slice(o, o + len(x)), y[o:o + len(x)] + x * .5) for x, o in zip(X, [0] + [int(v) for v in rg.integers(200, 2000, len(X) - 1)])]; x = y
