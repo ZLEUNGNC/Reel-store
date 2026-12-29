@@ -20,7 +20,7 @@ const fsign = (w, x, y, z) => { const [a, b, c] = PAL.OPTIVER; return G(R(w + .1
 const sheet = (head, big, c) => texq(.34, .44, (g, W, H) => { g.fillStyle = '#fffdf7'; g.fillRect(0, 0, W, H); block(g, head, W * .07, H * .04, W * .86, H * .13, { font: 'InterX', c: INK }); if (big) { g.strokeStyle = c; g.lineWidth = W * .035; g.beginPath(); g.ellipse(W / 2, H * .52, W * .43, H * .2, -.08, 0, TAU); g.stroke(); block(g, big, W * .13, H * .36, W * .74, H * .32, { font: 'InterX', c }); for (let i = 0; i < 3; i++) block(g, '✓ ✓ ✓ ✓ ✓', W * .1, H * (.74 + i * .075), W * .8, H * .07, { font: 'InterX', c: '#1f8a4c' }); } else for (let i = 0; i < 9; i++) { g.fillStyle = '#c3c8d4'; g.fillRect(W * .09, H * (.22 + i * .083), W * .5, H * .022); g.strokeStyle = '#8a90a0'; g.lineWidth = 2; g.strokeRect(W * .68, H * (.205 + i * .083), W * .23, H * .05); } }, 0, 0, 0, 0, { res: 800 });
 
 export default { RN05: {
-  mood: 'court', title: 'NEVER TIME\n*RENN*', music: 'renn*.8', look: { key: [1.3, 1.12, .9] },
+  mood: 'court', title: 'NEVER TIME\n*RENN*', music: 'renn*.45', look: { key: [1.3, 1.12, .9] },
   end: { mode: 'oa', who: 'renn,p', arm: ['pocket', 'facepalm'], x: ['smug', 'shock'] }, stk: { n0: 80, rate: 9 },
   cast: {
     renn: [RENN, .55, 1.0, -48, { seat: .46, base: 'sit', arm: 'pocket', x: 'flat', to: 'p' }],

@@ -5,7 +5,7 @@ import { RENN } from './_renn.mjs';
 const PX = [-2.55, -.95, .95, 2.55], PZ = -2.5, NK = 5, DH = .86;   // pillar places, and each pillar's stack of drums
 const D = {};
 D.RN02 = {
-  mood: 'dusk', look: { key: [1.12, .76, .58], sky: [.40, .36, .62] }, title: 'NEVER SHAKE\nRENN\'S *HAND*', music: 'renn*.8',
+  mood: 'dusk', look: { key: [1.12, .76, .58], sky: [.40, .36, .62] }, title: 'NEVER SHAKE\nRENN\'S *HAND*', music: 'renn*.45',
   end: { mode: 'hire', who: 'renn,md', arm: ['pocket', 'thumbs'] }, stk: { q: 'Why should we hire you?' },
   cast: { renn: [RENN, -.5, .55, 74, { to: 'md', arm: 'pocket', x: 'flat' }], md: ['s2 h:slick/blond t:suit/navy/white/#6b4228 l:navy f:black g firm:J.P._MORGAN', .5, .55, -74, { to: 'renn' }] },
   set(s) {

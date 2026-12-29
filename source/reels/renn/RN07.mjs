@@ -16,7 +16,7 @@ const LEN = ROAD.slice(1).map((p, i) => p.distanceTo(ROAD[i])), TOT = LEN.reduce
 const along = d => { d = cl(d, 0, TOT - .001); let i = 0; while (d > LEN[i]) { d -= LEN[i]; i++; } const a = ROAD[i], b = ROAD[i + 1]; return { p: a.clone().lerp(b, d / LEN[i]), dx: b.x - a.x, dz: b.z - a.z }; };
 
 export default { RN07: {
-  mood: 'snow', title: 'NEVER FLIP A COIN\nWITH *RENN*', music: 'renn*.8', look: { key: [1.25, 1.14, 1.0] },
+  mood: 'snow', title: 'NEVER FLIP A COIN\nWITH *RENN*', music: 'renn*.45', look: { key: [1.25, 1.14, 1.0] },
   end: { mode: 'puzzle', who: 'renn,king', arm: ['pocket', 'shrug'], x: ['smug', 'shock'] }, stk: { q: 'A fair coin. What is the chance of heads?', a: ['A half', 'A third', 'Ask the king'], ok: 0 },
   cast: {
     renn: [RENN, .82, .85, -38, { arm: 'pocket', x: 'flat', to: 'king' }],
