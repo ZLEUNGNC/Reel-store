@@ -45,7 +45,7 @@ n: See what yours scores. Comment *SimplyTK* below for the link.
 # RN24 | renn-never-send-him-an-online-test | Citadel | NEVER SEND RENN AN ONLINE TEST
 voices n=calm renn=deep rc=scot
 n: In this town, you never send Renn an online *test*.
-n: Optiver sent him one. Then Morgan Stanley. Then *Citadel*.
+n: Optiver sent him one. Then Morgan Stanley. Citadel was *next*.
 n: simplytk has test guides for sixty-nine *firms*. Renn had done every *one*.
 rc: How long do you need to *prepare*?
 renn: *Already* did.
