@@ -342,7 +342,7 @@ def mix(i, cues, out):
         if q['n'] == 'mogged': a0, a1 = int(max(0, q['t'] - .02) * SR), int((q['t'] + 1.5) * SR); bed[:, a0:a1] *= .04
     s = np.zeros((2, n + SR * 4))
     vp = loudest(v) if np.abs(v).max() > 0 else -14
-    for q in c['sfx']: x = fx(q['n']); x = x * 10 ** ((vp + LV.get(q['n'], -11) - loudest(x)) / 20) * min(1.4, q['g']); k = int(max(0, q['t']) * SR); p = ((zlib.crc32(q['n'].encode()) % 7) - 3) * .08; s[0, k:k + len(x)] += x * (1 - p) if k + len(x) <= s.shape[1] else 0; s[1, k:k + len(x)] += x * (1 + p) if k + len(x) <= s.shape[1] else 0
+    for q in c['sfx']: x = fx(q['n']); x = x * 10 ** ((vp + LV.get(q['n'], -11) - loudest(x)) / 20) * min(1.4, q.get('g', 1)); k = int(max(0, q['t']) * SR); p = ((zlib.crc32(q['n'].encode()) % 7) - 3) * .08; s[0, k:k + len(x)] += x * (1 - p) if k + len(x) <= s.shape[1] else 0; s[1, k:k + len(x)] += x * (1 + p) if k + len(x) <= s.shape[1] else 0
     rest = bed + s[:, :n]
     if np.abs(v).max() > 0:   # words stay clear: wherever somebody talks, music and effects are held 10 dB under the voice in the speech band (300 Hz to 5 kHz); deep booms keep their weight
         from scipy.ndimage import maximum_filter1d
