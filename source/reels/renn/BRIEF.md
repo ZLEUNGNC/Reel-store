@@ -26,7 +26,7 @@ One file per reel: `reels/renn/RNxx.mjs`, exporting `default { RNxx: { ... } }`.
 
 `import { RENN } from './_renn.mjs';` and use `RENN` as his cast spec. Never change his look.
 - Face: mostly `flat` (half-lidded, bored) or `smug`. Never shocked, never laughing.
-- Arms: `pocket` nearly always. Only when the script says he uses a hand: `pocket1` (open palm), `pocketgive` (handshake), `pocketpoint`, `pocketup`. Then straight back to `pocket`.
+- Arms: `inpockets` ALWAYS (hands hidden in his trouser pockets, bulges at his sides). From RN11 on his hands never come out, ever. Never use `pocket`.
 - He never runs, jumps or waves. He walks slowly, or doesn't move at all. Everyone else moves a lot.
 - His lines are tiny. Give each one a close-up.
 - His straw is the group `person.straw` on his head (see `has('straw')` in `core/people.mjs`). You may tilt it in your scene's update (for a sip, or a twitch at the payoff), never remove it.
@@ -73,3 +73,26 @@ bash build/sheet.sh /tmp/RNxx.jpg RNxx      # every shot on one picture
 ## Finish with
 
 One line per reel (done, or what's left), and any script line that's wrong or unclear.
+
+
+## RN11 to RN20: the aura style (ZL loved this, it wins over anything above)
+
+Scripts: `reels/renn_2.txt`. **Copy the camera and pacing of `reels/renn/RN01.mjs`** (read its `shots` and its `gap`):
+- Renn is shot from low down looking up: `low renn orbit long f26`, `low renn orbit- long f30`, `xcu renn static dutch long`. Slow orbits, long holds. Never a crash or snap on Renn.
+- Fewer cuts: every shot line has `long` (or `static`), and use few `.@word` cuts. Aim for 2.5 to 3.5 s per shot on average (the sheet header shows it).
+- Pauses: a `gap: { line: seconds }` in the def, like RN01: about 1 to 1.5 s before each Renn line and before "And that's why", and 2 to 3 s right after the big feat so the spectacle plays with no talking. Feats get footage: a long shot, things happening, sound.
+- Everyone else can panic, snap and crash. Renn never moves fast and never takes his hands out.
+- The feat is HUGE and readable: the earth splitting, a meteor stopping, a wave freezing, a mountain cracking. Debris, dust, shake, a wide shot that shows the scale, then a low shot of Renn not caring.
+
+| Reel | Firm | Place and feat |
+|-|-|-|
+| RN11 | Citadel | A long straight road through snowy fields to a glass office, a trader blocking it. Renn's boot tap: the earth splits down the road, a chasm opens between the trader and the office. |
+| RN12 | Two Sigma | A town square at dusk, a quant with a tablet showing 99%. A burning meteor fills the sky; people run. Renn looks up; it stops dead, then flies back up. |
+| RN13 | Optiver | A seafront office. The sea rises into a giant wave over the building. It freezes solid into ice; Renn walks underneath it to the door. |
+| RN14 | Jane Street | An office with a huge window onto a mountain. Two chairs facing, a staring contest, a clock speeding up. Renn blinks once: the mountain splits in half behind the interviewer. |
+| RN15 | Morgan Stanley | A bank basement with a giant round vault door. He looks at it: it falls off its hinges flat, then the whole wall behind falls over. |
+| RN16 | McKinsey | A glass-walled meeting room high up, a partner with slides. Everyone claps. Renn nods: a shockwave ring, every window in the street shatters in sequence, projector dies. |
+| RN17 | BlackRock | A river gorge, a broken bridge, a guard. Renn walks off the edge; chunks of bridge rise out of the water under each step and drop behind him. |
+| RN18 | Jane Street | A street with an office building, people carrying boxes. The whole building lifts off, floats over town and lands by a river; camera follows. |
+| RN19 | Goldman Sachs | A snowy grey valley, analysts lined up for a photo, a photographer with a tripod camera. Renn half-smiles: clouds part, snow melts in a wave, flowers spread across the valley, the camera explodes. |
+| RN20 | Deloitte | An office with a window onto a town. At "Look outside": the town shown cleared of snow, the river straight, a mountain sliding to a better spot. |

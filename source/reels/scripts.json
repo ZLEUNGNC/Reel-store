@@ -74664,5 +74664,907 @@
 ]
 }
 ]
+},
+{
+"id": "RN21",
+"slug": "renn-never-challenge-him-on-climb",
+"firm": "Jane Street",
+"title": "NEVER CHALLENGE RENN ON CLIMB",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"q": "mafia"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never challenge Renn on *Climb*.",
+"files": [
+"rp_d66806d94bac"
+]
+},
+{
+"who": "n",
+"text": "Forty-five seconds of mental maths. Plus three for a right answer. Minus one for a *wrong* one.",
+"files": [
+"rp_632740487d39"
+]
+},
+{
+"who": "n",
+"text": "And your first finish is the one that *counts*.",
+"files": [
+"rp_07e30c167c70"
+]
+},
+{
+"who": "q",
+"text": "Fifty points. Jane Street's best. Beat *that*.",
+"files": [
+"mafia_8be1fcf29ed0"
+]
+},
+{
+"who": "n",
+"text": "Renn didn't take his hands out. He looked at the *screen*.",
+"files": [
+"rp_e9bf4ecd7a33"
+]
+},
+{
+"who": "n",
+"text": "Every answer landed before the question finished *loading*.",
+"files": [
+"rp_cbecd3c2cf66"
+]
+},
+{
+"who": "n",
+"text": "Twenty right. No misses. Sixty points. The *summit*.",
+"files": [
+"rp_543cf9d168d2"
+]
+},
+{
+"who": "n",
+"text": "The mountain behind the town grew a new peak. Just to fit his *name*.",
+"files": [
+"rp_2c53ae1c45f5"
+]
+},
+{
+"who": "q",
+"text": "You didn't even *touch* it.",
+"files": [
+"mafia_ada19e4fb8c8"
+]
+},
+{
+"who": "renn",
+"text": "It knew the *answers*.",
+"files": [
+"deep_b00ce0284675"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Think you can beat him? Comment *Climb* for an invite.",
+"files": [
+"rp_c8243a61971c"
+]
+}
+]
+},
+{
+"id": "RN22",
+"slug": "renn-never-1v1-him",
+"firm": "Optiver",
+"title": "NEVER 1V1 RENN",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"a": "jack",
+"b": "cock",
+"boss": "german"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never one v one *Renn*.",
+"files": [
+"rp_56d6ebe62f99"
+]
+},
+{
+"who": "n",
+"text": "Three of them tried. In one *day*.",
+"files": [
+"rp_16ae224114ff"
+]
+},
+{
+"who": "a",
+"text": "Me first. Mental maths. One ranked run *each*.",
+"files": [
+"jack_a7408f0820bf"
+]
+},
+{
+"who": "n",
+"text": "Renn played his run. Hands in his *pockets*.",
+"files": [
+"rp_dd672b7d8be8"
+]
+},
+{
+"who": "n",
+"text": "The first one saw his score, and logged *off*.",
+"files": [
+"rp_8ede18ab7268"
+]
+},
+{
+"who": "b",
+"text": "My turn. I've been practising for Optiver all *year*.",
+"files": [
+"cock_409c1fefe1bb"
+]
+},
+{
+"who": "n",
+"text": "The second one saw his score, and moved to another *country*.",
+"files": [
+"rp_85fa5406ee1f"
+]
+},
+{
+"who": "n",
+"text": "Then the third one came. Bigger than the *mountain*.",
+"files": [
+"rp_852725367489"
+]
+},
+{
+"who": "boss",
+"text": "I am the final *boss*.",
+"files": [
+"german_aec19b8ad836"
+]
+},
+{
+"who": "renn",
+"text": "*Next*.",
+"files": [
+"deep_222e4d2a2cbf"
+]
+},
+{
+"who": "n",
+"text": "The final boss played his run. Then asked Renn for *lessons*.",
+"files": [
+"rp_dbf1c9cd7273"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Race your friends at mental maths. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_00bc208c176d"
+]
+}
+]
+},
+{
+"id": "RN23",
+"slug": "renn-never-rate-his-cv",
+"firm": "Goldman Sachs",
+"title": "NEVER RATE RENN'S CV",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"hr": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never rate Renn's *CV*.",
+"files": [
+"rp_db6533d58da1"
+]
+},
+{
+"who": "n",
+"text": "The CV Rater scores you out of a *hundred*. And tells you which lines to change *first*.",
+"files": [
+"rp_e69b120e05ca"
+]
+},
+{
+"who": "n",
+"text": "A Goldman recruiter watched him upload it. One *line*.",
+"files": [
+"rp_e5c351322ae9"
+]
+},
+{
+"who": "n",
+"text": "The score went to a hundred. Then a hundred and *one*. Then the counter *broke*.",
+"files": [
+"rp_e33c249d2f8e"
+]
+},
+{
+"who": "hr",
+"text": "So which lines should he *change*?",
+"files": [
+"liz_3ef7dddade23"
+]
+},
+{
+"who": "n",
+"text": "The rater thought about it for a long *time*.",
+"files": [
+"rp_b0302226f7d4"
+]
+},
+{
+"who": "n",
+"text": "Then it told the recruiter to change *hers*.",
+"files": [
+"rp_c57b2cb620b5"
+]
+},
+{
+"who": "renn",
+"text": "*Fair*.",
+"files": [
+"deep_7da344b72b44"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "See what yours scores. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_e5763fc75611"
+]
+}
+]
+},
+{
+"id": "RN24",
+"slug": "renn-never-send-him-an-online-test",
+"firm": "Citadel",
+"title": "NEVER SEND RENN AN ONLINE TEST",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"rc": "scot"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never send Renn an online *test*.",
+"files": [
+"rp_7980c623fa39"
+]
+},
+{
+"who": "n",
+"text": "Optiver sent him one. Then Morgan Stanley. Then *Citadel*.",
+"files": [
+"rp_8388a1380e20"
+]
+},
+{
+"who": "n",
+"text": "simplytk has test guides for sixty-nine *firms*. Renn had done every *one*.",
+"files": [
+"rp_a8bdb0d57351"
+]
+},
+{
+"who": "rc",
+"text": "How long do you need to *prepare*?",
+"files": [
+"scot_a7d799fdc2f0"
+]
+},
+{
+"who": "renn",
+"text": "*Already* did.",
+"files": [
+"deep_56dd3a9d2296"
+]
+},
+{
+"who": "n",
+"text": "The tests saw him coming. They marked *themselves*.",
+"files": [
+"rp_f170bd157ab6"
+]
+},
+{
+"who": "n",
+"text": "Every inbox in town lit up at *once*. Offers.",
+"files": [
+"rp_d4eb7fff1b0d"
+]
+},
+{
+"who": "rc",
+"text": "We haven't even sent you the *link*.",
+"files": [
+"scot_875837afa95d"
+]
+},
+{
+"who": "renn",
+"text": "Check your *inbox*.",
+"files": [
+"deep_1c55eb9f633d"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Know your firm's test before it lands. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_54fc06257f5e"
+]
+}
+]
+},
+{
+"id": "RN25",
+"slug": "renn-never-ask-his-climb-score",
+"firm": "Citadel",
+"title": "NEVER ASK RENN HIS CLIMB SCORE",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"cr": "roblox"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never ask Renn his Climb *score*.",
+"files": [
+"rp_98ed04931fb8"
+]
+},
+{
+"who": "n",
+"text": "Students, quants and creators. All on one *leaderboard*.",
+"files": [
+"rp_2517484f73f6"
+]
+},
+{
+"who": "cr",
+"text": "I'm number one. Ten million *followers*.",
+"files": [
+"roblox_a0fdd2be03ad"
+]
+},
+{
+"who": "n",
+"text": "Renn took his go. Forty-five *seconds*.",
+"files": [
+"rp_496355257021"
+]
+},
+{
+"who": "n",
+"text": "The leaderboard turned into a real *mountain*.",
+"files": [
+"rp_a740322a7847"
+]
+},
+{
+"who": "n",
+"text": "Everyone stood on their score. The creator, near the *top*.",
+"files": [
+"rp_9417239ed36e"
+]
+},
+{
+"who": "n",
+"text": "Renn's name was so high, it was in *orbit*.",
+"files": [
+"rp_283955028fd3"
+]
+},
+{
+"who": "cr",
+"text": "How do I get up *there*?",
+"files": [
+"roblox_a91d8438374e"
+]
+},
+{
+"who": "renn",
+"text": "You *don't*.",
+"files": [
+"deep_a28592dd7ec0"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Your first finish counts. Comment *Climb* for an invite.",
+"files": [
+"rp_8ff66c3e28c8"
+]
+}
+]
+},
+{
+"id": "RN26",
+"slug": "renn-never-dodge-him",
+"firm": "Morgan Stanley",
+"title": "NEVER TRY TO DODGE RENN",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"a": "sam"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never try to dodge *Renn*.",
+"files": [
+"rp_3bdb822e73ba"
+]
+},
+{
+"who": "n",
+"text": "In a one v one, you each get one ranked run. Even hours *apart*.",
+"files": [
+"rp_5a7ccce8b98c"
+]
+},
+{
+"who": "a",
+"text": "I'll play mine at three in the morning. He'll be *asleep*.",
+"files": [
+"sam_a7faa0f306e3"
+]
+},
+{
+"who": "n",
+"text": "Three in the morning. He played his run. His best *ever*.",
+"files": [
+"rp_62a0dae83290"
+]
+},
+{
+"who": "n",
+"text": "Then he saw Renn's *score*.",
+"files": [
+"rp_06515a2def0c"
+]
+},
+{
+"who": "n",
+"text": "Renn was asleep on a hay bale. Snoring. *First* place.",
+"files": [
+"rp_b10ee77d78f4"
+]
+},
+{
+"who": "a",
+"text": "You played it *asleep*?",
+"files": [
+"sam_b12bd97295cc"
+]
+},
+{
+"who": "renn",
+"text": "*Again*?",
+"files": [
+"deep_e5bfb7d045ab"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Challenge a friend, whenever they're awake. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_776f6be79b97"
+]
+}
+]
+},
+{
+"id": "RN27",
+"slug": "renn-never-call-his-cv-short",
+"firm": "J.P. Morgan",
+"title": "NEVER CALL RENN'S CV SHORT",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"md": "mafia"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never tell Renn his CV's too *short*.",
+"files": [
+"rp_088bcc4c0a31"
+]
+},
+{
+"who": "md",
+"text": "One page? Mine's *six*.",
+"files": [
+"mafia_0d73fccedbdd"
+]
+},
+{
+"who": "n",
+"text": "They both put their CVs through the CV *Rater*.",
+"files": [
+"rp_12d534a838bc"
+]
+},
+{
+"who": "n",
+"text": "The banker's six pages scored forty-*one*.",
+"files": [
+"rp_5a5cd8787961"
+]
+},
+{
+"who": "n",
+"text": "Renn's one page scored a *hundred*.",
+"files": [
+"rp_782a461c9c20"
+]
+},
+{
+"who": "md",
+"text": "What's even *on* it?",
+"files": [
+"mafia_a027799720d4"
+]
+},
+{
+"who": "renn",
+"text": "*Read* it.",
+"files": [
+"deep_d9e7521cb70d"
+]
+},
+{
+"who": "n",
+"text": "It said \"Renn\". That's all. In *gold*.",
+"files": [
+"rp_59c4d65a2f23"
+]
+},
+{
+"who": "n",
+"text": "The banker's CV quietly folded itself in *half*.",
+"files": [
+"rp_27a268febec8"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Find out which lines to change first. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_3d6887095207"
+]
+}
+]
+},
+{
+"id": "RN28",
+"slug": "renn-never-give-him-a-maths-test",
+"firm": "Optiver",
+"title": "NEVER GIVE RENN A MATHS TEST",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"ex": "german"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never give Renn a maths *test*.",
+"files": [
+"rp_c5a5bab16a9c"
+]
+},
+{
+"who": "n",
+"text": "Optiver's mental maths. The first question came *up*.",
+"files": [
+"rp_27a585100aef"
+]
+},
+{
+"who": "ex",
+"text": "Seventeen times *nineteen*.",
+"files": [
+"german_8094201575ca"
+]
+},
+{
+"who": "n",
+"text": "Renn didn't *blink*.",
+"files": [
+"rp_3e329fb996cc"
+]
+},
+{
+"who": "renn",
+"text": "Three two *three*.",
+"files": [
+"deep_68c45c7e0302"
+]
+},
+{
+"who": "n",
+"text": "The ground split open across the whole *valley*. In the shape of a three. A two. And another *three*.",
+"files": [
+"rp_fdb8a5002c5e"
+]
+},
+{
+"who": "n",
+"text": "You could see it from *space*.",
+"files": [
+"rp_db50db35c79a"
+]
+},
+{
+"who": "ex",
+"text": "You could have just typed *it*.",
+"files": [
+"german_21706fb43075"
+]
+},
+{
+"who": "renn",
+"text": "Hands are *busy*.",
+"files": [
+"deep_841d8e4be569"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Practise the tests your firm uses. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_2d13ff22ba6b"
+]
+}
+]
+},
+{
+"id": "RN29",
+"slug": "renn-never-ask-if-youre-faster",
+"firm": "Jane Street",
+"title": "ARE YOU FASTER THAN RENN?",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"st": "priya"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never ask if you're faster than *Renn*.",
+"files": [
+"rp_5c2b4cf74e48"
+]
+},
+{
+"who": "st",
+"text": "I'm faster than a quant. *Watch*.",
+"files": [
+"priya_050764f8aaa3"
+]
+},
+{
+"who": "n",
+"text": "Climb. Forty-five seconds. Plus three, minus *one*.",
+"files": [
+"rp_75ef388ecc2e"
+]
+},
+{
+"who": "n",
+"text": "She got forty points. A really good *score*.",
+"files": [
+"rp_81e76f672b32"
+]
+},
+{
+"who": "n",
+"text": "Renn stepped up. He didn't take his hands *out*.",
+"files": [
+"rp_f0d14d135fd6"
+]
+},
+{
+"who": "n",
+"text": "The questions got scared, and answered *themselves*.",
+"files": [
+"rp_219cacdde41c"
+]
+},
+{
+"who": "n",
+"text": "Sixty points. The *summit*. The clouds moved off the mountain to watch.",
+"files": [
+"rp_80037a0607be"
+]
+},
+{
+"who": "st",
+"text": "Okay. Faster than a quant. Not faster than *Renn*.",
+"files": [
+"priya_f541a6c7c5a0"
+]
+},
+{
+"who": "renn",
+"text": "Nobody *is*.",
+"files": [
+"deep_05a77c8a1abe"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Forty in practice. Think you can beat that? Comment *Climb* for an invite.",
+"files": [
+"rp_3877a71e3425"
+]
+}
+]
+},
+{
+"id": "RN30",
+"slug": "renn-never-make-him-pick-a-firm",
+"firm": "Morgan Stanley",
+"title": "NEVER MAKE RENN PICK A FIRM",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"car": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never ask Renn to pick a *firm*.",
+"files": [
+"rp_5a560c1cb8fd"
+]
+},
+{
+"who": "car",
+"text": "There are test guides for sixty-nine firms. Pick *one*.",
+"files": [
+"liz_72c20da19183"
+]
+},
+{
+"who": "renn",
+"text": "*Yes*.",
+"files": [
+"deep_36c505d37d0b"
+]
+},
+{
+"who": "n",
+"text": "All sixty-nine guides came off the shelf at *once*.",
+"files": [
+"rp_43abe81a2612"
+]
+},
+{
+"who": "n",
+"text": "They stacked into a tower. Up through the *clouds*.",
+"files": [
+"rp_12eb5ad19069"
+]
+},
+{
+"who": "n",
+"text": "He finished every practice test before the tower stopped *growing*.",
+"files": [
+"rp_c89bc00495d7"
+]
+},
+{
+"who": "car",
+"text": "I said pick *one*.",
+"files": [
+"liz_e80248c876f4"
+]
+},
+{
+"who": "renn",
+"text": "They picked *me*.",
+"files": [
+"deep_06f210ba11db"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Find your firm's tests. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_54abd3f023ea"
+]
+}
+]
 }
 ]
