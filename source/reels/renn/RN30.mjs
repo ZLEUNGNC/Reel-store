@@ -7,7 +7,7 @@ const COLS = ['#2f5bff', '#c8322b', '#1f8a5a', '#e0a526', '#6a3fa0', '#1d8a96', 
 const D = {};
 D.RN30 = {
   mood: 'court', apron: false,
-  title: 'NEVER MAKE RENN\nPICK A *FIRM*', music: 'doc*.35', drop: 'renn*.7', dropWho: 'renn', gap: { 2: 1.0, 3: 1.2, 4: 1.4, 5: 1.1, 6: 1.0, 7: 4, 8: 1.3, 9: 1.2, 10: .8 },
+  title: 'NEVER MAKE RENN\nPICK A *FIRM*', music: 'doc*.35', drop: 'renn*.7', dropWho: 'renn', endWho: 'renn', gap: { 2: 1.0, 3: 1.2, 4: 1.4, 5: 1.1, 6: 1.0, 7: 4, 8: 1.3, 9: 1.2, 10: .8 },
   end: { mode: 'firms', who: 'renn,car', arm: ['inpockets', 'shrug'], x: ['flat', 'worry'] }, stk: { firm: 'Morgan Stanley' },
   cast: {
     renn: [RENN, -2.5, 2.6, 160, { arm: 'inpockets', talk: 'inpockets', x: 'flat' }],

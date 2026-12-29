@@ -7,7 +7,7 @@ const J = N(NS + 2, i => i ? [.22, -.18, .3, -.26, .08, -.3, .24, -.1][i % 8] : 
 const D = {};
 D.RN11 = {
   mood: 'snow', look: { key: [1.14, 1.06, .98], sky: [.52, .62, .82], ground: [.42, .46, .58] }, apron: false,
-  title: 'NEVER STAND IN\nRENN\'S *WAY*', music: 'lofi*.35', drop: 'renn*.7', dropWho: 'renn', gap: { 2: 0.8, 3: 0.6, 4: 1, 5: 0.8, 6: 1.3, 7: 4, 8: 0.9, 9: 1.3, 10: 1.3, 11: 2, 12: 0.8 },
+  title: 'NEVER STAND IN\nRENN\'S *WAY*', music: 'lofi*.35', drop: 'renn*.7', dropWho: 'renn', endWho: 'renn', endCam: 'low renn orbit long f26 y-45', gap: { 2: 0.8, 3: 0.6, 4: 1, 5: 0.8, 6: 1.3, 7: 4, 8: 0.9, 9: 1.3, 10: 1.3, 11: 2, 12: 0.8 },
   end: { mode: 'puzzle', who: 'renn,tr', arm: ['inpockets', 'shrug'] }, stk: { q: 'The road forks. Which way?', a: ['The fast one', 'The long one', 'Practise first'], ok: 2 },
   cast: { renn: [RENN, 0, 6.6, 180, { arm: 'inpockets', talk: 'inpockets', x: 'flat' }], tr: ['s3 h:slick/black t:suit/navy/white tie:#c8322b l:navy f:black firm:CITADEL', -.85, -3.4, 0, { to: 'renn', arm: 'cross', x: 'smug' }] },
   set(s) {

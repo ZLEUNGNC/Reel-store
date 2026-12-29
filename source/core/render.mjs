@@ -11,7 +11,7 @@ const seenWin = async (s, who) => { const THREE = await import('three'); const P
     cam.fov = q.fov; cam.position.set(...q.eye); cam.up.set(0, 1, 0); cam.lookAt(...q.look); cam.rotateZ(q.roll || 0); cam.updateProjectionMatrix(); cam.updateMatrixWorld(true);
     let vis = false; if (P.root.visible) { const pts = [s.headW(P)]; const v = new THREE.Vector3(); P.torso.getWorldPosition(v); pts.push(v.clone().add(new THREE.Vector3(0, .35, 0))); for (const w of pts) { const n = w.clone().project(cam); if (n.z > -1 && n.z < 1 && Math.abs(n.x) < .97 && Math.abs(n.y) < .97) vis = true; } }
     if (vis && on === null) on = t; if (!vis && on !== null) { if (t - on > .25) W2.push([+on.toFixed(3), +t.toFixed(3)]); on = null; } }
-  if (on !== null) W2.push([+on.toFixed(3), +s.tEnd.toFixed(3)]); return W2; };
+  if (on !== null) W2.push([+on.toFixed(3), +s.tEnd.toFixed(3)]); if (s.def.endWho) { const e0 = s.u[s.u.length - 2].s - .05; while (W2.length && W2[W2.length - 1][1] >= e0) { const w = W2.pop(); if (w[0] < e0) { W2.push([w[0], e0]); break; } } W2.push([+e0.toFixed(3), +s.dur.toFixed(3)]); } return W2; };   // with endWho the phonk also plays from the ending to the very last frame, end card included
 const load = async id => { const k = id[0]; if (!defs[k]) defs[k] = (await load_('def_' + k + '.mjs')).default; if (!defs[k][id]) throw new Error('no definition for ' + id); return new Show(id, defs[k][id], SC[id], timing(id)); };
 const TMP = process.platform === 'win32' ? path.join(ROOT, 'build', 'stills') : '/tmp/s'; const SFXN = new Set(); const buf = new Uint8ClampedArray(W * H * 4); const cv = createCanvas(W, H), g = cv.getContext('2d'); const u8 = new Uint8Array(buf.buffer);
 const ov = createCanvas(W, H), og = ov.getContext('2d');

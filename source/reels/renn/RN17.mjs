@@ -6,7 +6,7 @@ const E0 = .2, E1 = -10.2, WY = -6, RX = -.2, FAR = -12.2;   // the two broken e
 const D = {};
 D.RN17 = {
   mood: 'dawn', look: { bgt: [.36, .52, .86], bgb: [1, .82, .66] }, apron: false,
-  title: 'NEVER TELL RENN THE\nBRIDGE IS *OUT*', music: 'quirky*.35', drop: 'renn*.7', dropWho: 'renn', gap: { 2: 0.5, 3: 0.7, 4: 1.3, 5: 1, 6: 1.6, 7: 1, 8: 4, 9: 1.2, 10: 2, 11: 0.6 },
+  title: 'NEVER TELL RENN THE\nBRIDGE IS *OUT*', music: 'quirky*.35', drop: 'renn*.7', dropWho: 'renn', endWho: 'renn', gap: { 2: 0.5, 3: 0.7, 4: 1.3, 5: 1, 6: 1.6, 7: 1, 8: 4, 9: 1.2, 10: 2, 11: 0.6 },
   end: { mode: 'hire', who: 'renn,g', arm: ['inpockets', 'shrug'], x: ['smug', 'shock'] }, stk: { q: 'How would you get across?' },
   cast: {
     renn: [RENN, RX, 3.4, 180, { arm: 'inpockets', x: 'flat' }],

@@ -6,7 +6,7 @@ const NV = '#0e1330', SW = 3.6, SH = 4.32, SZ = -9, SY = 2.0;   // the board at 
 const D24 = {};
 D24.RN24 = {
   mood: 'night', look: { key: [.78, .84, 1.18], sky: [.32, .36, .58], ground: [.22, .20, .30], bloom: .5 },
-  title: 'NEVER SEND RENN\nAN *ONLINE TEST*', music: 'doc*.35', drop: 'renn*.7', dropWho: 'renn',
+  title: 'NEVER SEND RENN\nAN *ONLINE TEST*', music: 'doc*.35', drop: 'renn*.7', dropWho: 'renn', endWho: 'renn',
   gap: { 2: .6, 3: .9, 4: .8, 5: .9, 6: .9, 7: 1.0, 8: 4, 9: 1.1, 10: 1.2, 11: .5 },
   end: { mode: 'firms', who: 'renn,rc', arm: ['inpockets', 'shrug'], x: ['smug', 'shock'] }, stk: { firm: 'Citadel' },
   cast: { renn: [RENN, .65, .7, -10, { arm: 'inpockets', x: 'flat' }], rc: ['s2 h:side/ginger t:suit/char/white tie:#0d2a55 l:char f:black g firm:CITADEL', -1.05, -.1, 28, { to: 'renn' }] },

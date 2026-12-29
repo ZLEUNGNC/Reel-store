@@ -7,7 +7,7 @@ const GY = -6, RX = 2.2;   // the ground outside, and where the river ends up
 const D = {};
 D.RN20 = {
   mood: 'office', apron: false, look: { bgt: [.45, .58, .86], bgb: [.98, .84, .72] },
-  title: 'NEVER CALL RENN\n*LAZY*', music: 'heist*.35', drop: 'renn*.7', dropWho: 'renn', gap: { 2: 0.6, 3: 0.6, 4: 1, 5: 1.3, 6: 1.7, 7: 1.4, 8: 4, 9: 1.3, 10: 2, 11: 0.8 },
+  title: 'NEVER CALL RENN\n*LAZY*', music: 'heist*.35', drop: 'renn*.7', dropWho: 'renn', endWho: 'renn', gap: { 2: 0.6, 3: 0.6, 4: 1, 5: 1.3, 6: 1.7, 7: 1.4, 8: 4, 9: 1.3, 10: 2, 11: 0.8 },
   end: { mode: 'hire', who: 'renn,mg', arm: ['inpockets', 'shrug'], x: ['smug', 'shock'] }, stk: { q: 'Tell us when you went above and beyond.' },
   cast: {
     renn: [RENN, -.45, .35, 58, { arm: 'inpockets', x: 'flat', base: 'sit', seat: .52 }],

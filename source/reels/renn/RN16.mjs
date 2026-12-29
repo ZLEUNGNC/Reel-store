@@ -6,7 +6,7 @@ const GZ = -2.8, LOW_Y = -16;
 const D = {};
 D.RN16 = {
   mood: 'cool', look: { bgt: [.30, .50, .86], bgb: [.86, .92, .98] }, apron: false,
-  title: 'NEVER ASK RENN\nTO *CLAP*', music: 'lofi*.35', drop: 'renn*.7', dropWho: 'renn', gap: { 2: 0.5, 3: 0.5, 4: 1.3, 5: 1.3, 6: 1.1, 7: 1, 8: 4, 9: 0.9, 10: 1.3, 11: 2, 12: 0.6 },
+  title: 'NEVER ASK RENN\nTO *CLAP*', music: 'lofi*.35', drop: 'renn*.7', dropWho: 'renn', endWho: 'renn', gap: { 2: 0.5, 3: 0.5, 4: 1.3, 5: 1.3, 6: 1.1, 7: 1, 8: 4, 9: 0.9, 10: 1.3, 11: 2, 12: 0.6 },
   end: { mode: 'hire', who: 'renn,p', arm: ['inpockets', 'clap'], x: ['smug', 'shock'] }, stk: { q: 'Present your recommendation.' },
   cast: {
     renn: [RENN, .35, 1.35, -8, { arm: 'inpockets', x: 'flat' }],

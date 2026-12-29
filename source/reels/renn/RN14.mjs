@@ -8,7 +8,7 @@ const CUT = [[0, BY], [.5, -2], [-.3, -.2], [.55, 1.6], [-.4, 3.3], [.3, 4.9], [
 const D = {};
 D.RN14 = {
   mood: 'cool', apron: false,
-  title: 'NEVER\nOUTSTARE *RENN*', music: 'doc*.35', drop: 'renn*.7', dropWho: 'renn', gap: { 2: 0.7, 3: 0.8, 4: 1, 5: 0.9, 6: 1.2, 7: 1.7, 8: 4, 9: 1.3, 10: 1.3, 11: 2, 12: 0.8 },
+  title: 'NEVER\nOUTSTARE *RENN*', music: 'doc*.35', drop: 'renn*.7', dropWho: 'renn', endWho: 'renn', gap: { 2: 0.7, 3: 0.8, 4: 1, 5: 0.9, 6: 1.2, 7: 1.7, 8: 4, 9: 1.3, 10: 1.3, 11: 2, 12: 0.8 },
   end: { mode: 'puzzle', who: 'renn,int', arm: ['inpockets', 'shrug'] }, stk: { q: 'First to blink loses. Your move?', a: ['Blink first', 'Stay calm', 'Close your eyes'], ok: 1 },
   cast: {
     renn: [RENN, 1.05, .1, -52, { arm: 'inpockets', talk: 'inpockets', x: 'flat', seat: .46, base: 'sit', noblink: true, nolook: 1, look: 'int' }],

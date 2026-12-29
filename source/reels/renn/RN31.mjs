@@ -6,7 +6,7 @@ const NV = '#0e1330', SW = 4.6, SH = 5.06, SY = 3.0, SZ = -8, NS = 8;   // the b
 const D31 = {};
 D31.RN31 = {
   mood: 'day', look: { key: [1.3, 1.14, .9], sky: [.56, .64, .86], ground: [.42, .34, .30], bgt: [.34, .58, .98], bgb: [.86, .94, 1] },
-  title: 'NEVER LET HIM\nGO *LAST*', music: 'lofi*.35', drop: 'renn*.7', dropWho: 'renn', word: 'CLIMB', wordfor: 'for an invite',
+  title: 'NEVER LET HIM\nGO *LAST*', music: 'lofi*.35', drop: 'renn*.7', dropWho: 'renn', endWho: 'renn', word: 'CLIMB', wordfor: 'for an invite',
   gap: { 3: .2, 4: .2, 5: .2, 6: .3, 7: .6, 8: .5, 9: .5, 10: 3.2, 11: 1.6, 12: 1.0, 13: 1.1, 14: .4 },
   end: { mode: 'climb', who: 'renn,c', arm: ['inpockets', 'shrug'], x: ['smug', 'shock'] }, stk: { per: .8 },
   cast: {

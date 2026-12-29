@@ -7,7 +7,7 @@ const QS = [['17 × 19', ['303', '313', '323', '333'], 2], ['52 − 18', ['32', 
 const D = {};
 D.RN29 = {
   mood: 'day', apron: false, word: 'CLIMB', wordfor: 'for an invite',
-  title: 'ARE YOU FASTER\nTHAN *HIM*?', music: 'quirky*.35', drop: 'renn*.7', dropWho: 'renn', gap: { 2: .7, 3: .8, 4: .8, 5: 1.2, 6: 1.3, 7: .9, 8: 4, 9: 1.3, 10: 1.2, 11: .8 },
+  title: 'ARE YOU FASTER\nTHAN *HIM*?', music: 'quirky*.35', drop: 'renn*.7', dropWho: 'renn', endWho: 'renn', gap: { 2: .7, 3: .8, 4: .8, 5: 1.2, 6: 1.3, 7: .9, 8: 4, 9: 1.3, 10: 1.2, 11: .8 },
   end: { mode: 'climb', who: 'renn,st', arm: ['inpockets', 'clap'], x: ['flat', 'happy'] }, stk: { climb: { done: 1.3, score: 60, right: 20, per: .3 } },
   cast: {
     renn: [RENN, 3.6, .4, -80, { arm: 'inpockets', talk: 'inpockets', x: 'flat' }],

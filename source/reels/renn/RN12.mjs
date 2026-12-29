@@ -7,7 +7,7 @@ const Q = 'firm:TWO_SIGMA';
 const D = {};
 D.RN12 = {
   mood: 'dusk', apron: false,
-  title: 'NEVER BET\nAGAINST *RENN*', music: 'quirky*.35', drop: 'renn*.7', dropWho: 'renn', gap: { 2: 0.8, 3: 0.8, 4: 1, 5: 1.2, 6: 1.6, 7: 4, 8: 2.2, 9: 1.3, 10: 2, 11: 0.8 },
+  title: 'NEVER BET\nAGAINST *RENN*', music: 'quirky*.35', drop: 'renn*.7', dropWho: 'renn', endWho: 'renn', gap: { 2: 0.8, 3: 0.8, 4: 1, 5: 1.2, 6: 1.6, 7: 4, 8: 2.2, 9: 1.3, 10: 2, 11: 0.8 },
   end: { mode: 'puzzle', who: 'renn,q', arm: ['inpockets', 'shrug'] }, stk: { q: '99% it hits. Do you bet on it?', a: ['Bet it hits', 'Ask who is there', 'Sell the town'], ok: 1 },
   cast: {
     renn: [RENN, 0, .6, 0, { arm: 'inpockets', talk: 'inpockets', x: 'flat' }],
