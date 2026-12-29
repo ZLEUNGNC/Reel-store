@@ -72715,5 +72715,1026 @@
 ]
 }
 ]
+},
+{
+"id": "RN01",
+"slug": "renn-never-make-him-pick-a-door",
+"firm": "Jane Street",
+"title": "NEVER MAKE RENN PICK A DOOR",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"host": "jack"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never make Renn pick a *door*.",
+"files": [
+"rp_14c9d990e9cc"
+]
+},
+{
+"who": "n",
+"text": "A Jane Street interviewer did it *once*.",
+"files": [
+"rp_4b0a9f9aac0a"
+]
+},
+{
+"who": "host",
+"text": "Three doors. A prize behind *one*. Pick.",
+"files": [
+"jack_2d9e2b1f9c37"
+]
+},
+{
+"who": "n",
+"text": "Renn nodded at door *one*.",
+"files": [
+"rp_c635b97cfd86"
+]
+},
+{
+"who": "n",
+"text": "The host knows where the prize is. He opened door three. A *goat*.",
+"files": [
+"rp_c1b274b068a3"
+]
+},
+{
+"who": "host",
+"text": "Want to *switch*?",
+"files": [
+"jack_5ad9342172aa"
+]
+},
+{
+"who": "renn",
+"text": "*Always*.",
+"files": [
+"deep_73d7f269ca6e"
+]
+},
+{
+"who": "n",
+"text": "Switching wins two times out of *three*. Everybody knows that.",
+"files": [
+"rp_89ffe74ea63a"
+]
+},
+{
+"who": "n",
+"text": "But Renn didn't walk to door *two*.",
+"files": [
+"rp_a33cd973f6a2"
+]
+},
+{
+"who": "n",
+"text": "He walked straight through the wall between doors two and *three*.",
+"files": [
+"rp_119dfee3bbc8"
+]
+},
+{
+"who": "host",
+"text": "That's... *both* doors.",
+"files": [
+"jack_b9b589f69b58"
+]
+},
+{
+"who": "renn",
+"text": "Two out of *three*.",
+"files": [
+"deep_7d6b20087783"
+]
+},
+{
+"who": "n",
+"text": "The goat followed him *home*.",
+"files": [
+"rp_b5f77debbf0b"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Interviewers love this one. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_069092a0cd8c"
+]
+}
+]
+},
+{
+"id": "RN02",
+"slug": "renn-never-shake-his-hand",
+"firm": "J.P. Morgan",
+"title": "NEVER SHAKE RENN'S HAND",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"md": "mafia"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never ask to shake Renn's *hand*.",
+"files": [
+"rp_7655c16e57c8"
+]
+},
+{
+"who": "n",
+"text": "A J.P. Morgan banker said a firm handshake gets you the *job*.",
+"files": [
+"rp_2f3e77bae5f9"
+]
+},
+{
+"who": "md",
+"text": "Come on. Hands out of your *pockets*.",
+"files": [
+"mafia_98915b966b96"
+]
+},
+{
+"who": "n",
+"text": "Renn took out *one*.",
+"files": [
+"rp_6e2dd26b2764"
+]
+},
+{
+"who": "n",
+"text": "The handshake was *firm*. The bank's front pillars were *not*.",
+"files": [
+"rp_d93ba09df080"
+]
+},
+{
+"who": "md",
+"text": "That was... a *lot*.",
+"files": [
+"mafia_04942a72a711"
+]
+},
+{
+"who": "n",
+"text": "Every window on the street fell out at the same *time*.",
+"files": [
+"rp_b4b342492dfe"
+]
+},
+{
+"who": "md",
+"text": "And the *other* hand?",
+"files": [
+"mafia_0d2cdb93edcb"
+]
+},
+{
+"who": "renn",
+"text": "*Firmer*.",
+"files": [
+"deep_517e1560645b"
+]
+},
+{
+"who": "md",
+"text": "Keep it in. Keep it *in*.",
+"files": [
+"mafia_8d72798fffb7"
+]
+},
+{
+"who": "n",
+"text": "He got the job by *email*. They didn't want him back in the *building*.",
+"files": [
+"rp_8a5f223cb90c"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "The rest, you can practise. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_cd723461a10a"
+]
+}
+]
+},
+{
+"id": "RN03",
+"slug": "renn-never-let-him-roll-the-dice",
+"firm": "SIG",
+"title": "NEVER LET RENN ROLL THE DICE",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"sh": "scot"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never let Renn roll the *dice*.",
+"files": [
+"rp_c2c53c527ea8"
+]
+},
+{
+"who": "n",
+"text": "A trader from SIG put one on the *table*.",
+"files": [
+"rp_3481f2ba1fa6"
+]
+},
+{
+"who": "sh",
+"text": "One roll. I pay you whatever number *lands*. What's that worth?",
+"files": [
+"scot_32351362da24"
+]
+},
+{
+"who": "n",
+"text": "The fair price is three and a *half*. That's the average roll.",
+"files": [
+"rp_ea43e08ec032"
+]
+},
+{
+"who": "n",
+"text": "Renn didn't pick it up. He just watched it *roll*.",
+"files": [
+"rp_0161b259cc06"
+]
+},
+{
+"who": "n",
+"text": "It landed on three. And on four. At the same *time*.",
+"files": [
+"rp_996ef8aeb5fe"
+]
+},
+{
+"who": "n",
+"text": "It had split clean in *half*.",
+"files": [
+"rp_abffd97f792d"
+]
+},
+{
+"who": "sh",
+"text": "Three and a... *half*?",
+"files": [
+"scot_027474642b96"
+]
+},
+{
+"who": "renn",
+"text": "Pay me.",
+"files": [
+"deep_91dc5b696db1"
+]
+},
+{
+"who": "n",
+"text": "The trader paid him three pounds and a *half*. Of a pound *coin*.",
+"files": [
+"rp_e0c954433aec"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Know what a bet's worth before you take it. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_5d1c20373042"
+]
+}
+]
+},
+{
+"id": "RN04",
+"slug": "renn-whats-his-weakness",
+"firm": "Goldman Sachs",
+"title": "WHAT'S RENN'S WEAKNESS?",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"int": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never ask Renn his biggest *weakness*.",
+"files": [
+"rp_a8502dd9040f"
+]
+},
+{
+"who": "n",
+"text": "Goldman Sachs asked him in the final *round*.",
+"files": [
+"rp_8ced94cbb20e"
+]
+},
+{
+"who": "int",
+"text": "So. What's your biggest *weakness*?",
+"files": [
+"liz_3dbb7e76707f"
+]
+},
+{
+"who": "renn",
+"text": "One *second*.",
+"files": [
+"deep_76f6ba062fd8"
+]
+},
+{
+"who": "n",
+"text": "Renn looked for *one*.",
+"files": [
+"rp_8b45eebeacb8"
+]
+},
+{
+"who": "n",
+"text": "The snow melted. The trees grew *apples*. The snow came *back*.",
+"files": [
+"rp_72a833991738"
+]
+},
+{
+"who": "n",
+"text": "The interviewer got promoted. *Twice*.",
+"files": [
+"rp_22592cabb221"
+]
+},
+{
+"who": "int",
+"text": "Anything?",
+"files": [
+"liz_4f0ccc6a5d91"
+]
+},
+{
+"who": "renn",
+"text": "Still *looking*.",
+"files": [
+"deep_849a963a0f33"
+]
+},
+{
+"who": "n",
+"text": "Goldman's still holding the job open. Just in *case*.",
+"files": [
+"rp_73f72db195b4"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Have your answer ready before they ask. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_6417344c1fbd"
+]
+}
+]
+},
+{
+"id": "RN05",
+"slug": "renn-never-time-him",
+"firm": "Optiver",
+"title": "NEVER TIME RENN",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"p": "german"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never *time* Renn.",
+"files": [
+"rp_6b2ac54d5d8a"
+]
+},
+{
+"who": "n",
+"text": "Optiver's maths test is eighty questions in eight *minutes*. One examiner tried to time him.",
+"files": [
+"rp_3280185e034f"
+]
+},
+{
+"who": "p",
+"text": "Pencils *ready*.",
+"files": [
+"german_ef26ab621e5f"
+]
+},
+{
+"who": "n",
+"text": "Renn didn't take his hands out of his *pockets*.",
+"files": [
+"rp_8d8d27380c44"
+]
+},
+{
+"who": "p",
+"text": "Three. Two...",
+"files": [
+"german_c3eb0aae2477"
+]
+},
+{
+"who": "renn",
+"text": "*Done*.",
+"files": [
+"deep_f66e25b3d489"
+]
+},
+{
+"who": "p",
+"text": "I haven't started the *clock*.",
+"files": [
+"german_a6a80388d54c"
+]
+},
+{
+"who": "renn",
+"text": "I know.",
+"files": [
+"deep_86ca972f01ae"
+]
+},
+{
+"who": "n",
+"text": "Eighty out of eighty. In minus two *seconds*.",
+"files": [
+"rp_153dd655ecff"
+]
+},
+{
+"who": "n",
+"text": "The clock tower started running *backwards*. It's been yesterday there ever *since*.",
+"files": [
+"rp_3e04c3280db2"
+]
+},
+{
+"who": "p",
+"text": "Can you do it *again*?",
+"files": [
+"german_4ed5ff628c35"
+]
+},
+{
+"who": "renn",
+"text": "I did. *Tomorrow*.",
+"files": [
+"deep_4f4f04eebe52"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "You won't be Renn. But you can be *fast*. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_090f015bc5e0"
+]
+}
+]
+},
+{
+"id": "RN06",
+"slug": "renn-never-give-him-two-eggs",
+"firm": "Google",
+"title": "NEVER GIVE RENN TWO EGGS",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"ex": "southern"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never give Renn two *eggs*.",
+"files": [
+"rp_715ca52b9b95"
+]
+},
+{
+"who": "n",
+"text": "Google gave him the old interview *puzzle*.",
+"files": [
+"rp_bda4fcb1536a"
+]
+},
+{
+"who": "ex",
+"text": "A hundred floors. Two eggs. Find the lowest floor where an egg *breaks*.",
+"files": [
+"southern_8434753c23f9"
+]
+},
+{
+"who": "n",
+"text": "The best plan takes fourteen drops, at *worst*.",
+"files": [
+"rp_fdca7a73d5e5"
+]
+},
+{
+"who": "n",
+"text": "Renn went up to the top *floor*. And dropped one *egg*.",
+"files": [
+"rp_1a29f280ae11"
+]
+},
+{
+"who": "n",
+"text": "The egg was *fine*.",
+"files": [
+"rp_938a110689a8"
+]
+},
+{
+"who": "n",
+"text": "The pavement *wasn't*.",
+"files": [
+"rp_c8bb9772ec81"
+]
+},
+{
+"who": "ex",
+"text": "So... which *floor*?",
+"files": [
+"southern_369d48534cb2"
+]
+},
+{
+"who": "renn",
+"text": "None of them.",
+"files": [
+"deep_f9deaa12fcde"
+]
+},
+{
+"who": "ex",
+"text": "And the other *egg*?",
+"files": [
+"southern_3824eabaf39b"
+]
+},
+{
+"who": "renn",
+"text": "*Breakfast*.",
+"files": [
+"deep_7ea4e15ed736"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "The real answer's fourteen. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_d84c532cb68d"
+]
+}
+]
+},
+{
+"id": "RN07",
+"slug": "renn-never-flip-a-coin-with-him",
+"firm": "Two Sigma",
+"title": "NEVER FLIP A COIN WITH RENN",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"king": "grandpa"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never flip a coin with *Renn*.",
+"files": [
+"rp_b25bee677147"
+]
+},
+{
+"who": "n",
+"text": "The king of Two Sigma *tried*.",
+"files": [
+"rp_d692f8e8f829"
+]
+},
+{
+"who": "king",
+"text": "Heads, I win. Tails, you *lose*.",
+"files": [
+"grandpa_ae0f24f2cbe3"
+]
+},
+{
+"who": "n",
+"text": "Renn noticed. Of course he *noticed*.",
+"files": [
+"rp_8f0fe160af96"
+]
+},
+{
+"who": "renn",
+"text": "*Edge*.",
+"files": [
+"deep_8b4dbb814c63"
+]
+},
+{
+"who": "king",
+"text": "That's not an *option*.",
+"files": [
+"grandpa_f51853b44030"
+]
+},
+{
+"who": "n",
+"text": "The coin landed on its *edge*. And stayed *there*.",
+"files": [
+"rp_7407ada17250"
+]
+},
+{
+"who": "n",
+"text": "Then it rolled out of the castle, and down the *mountain*.",
+"files": [
+"rp_3985e0700c64"
+]
+},
+{
+"who": "king",
+"text": "Where's it *going*?",
+"files": [
+"grandpa_a4f861d56ad1"
+]
+},
+{
+"who": "renn",
+"text": "To find a fair *bet*.",
+"files": [
+"deep_9e11776dc6d6"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Spot the bad bet before you take it. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_723ab31b0d79"
+]
+}
+]
+},
+{
+"id": "RN08",
+"slug": "renn-never-ask-him-to-make-a-market",
+"firm": "Jane Street",
+"title": "NEVER ASK RENN TO MAKE A MARKET",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"tr": "cock"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never ask Renn to make a *market*.",
+"files": [
+"rp_c83fe43a8590"
+]
+},
+{
+"who": "tr",
+"text": "Make me a market. Tomorrow's top temperature. In *degrees*.",
+"files": [
+"cock_a48e34f80a0c"
+]
+},
+{
+"who": "n",
+"text": "A trader gives two prices. One to buy at, one to sell at. With a gap in *between*.",
+"files": [
+"rp_2055deb598ac"
+]
+},
+{
+"who": "renn",
+"text": "Ten. *Ten*.",
+"files": [
+"deep_bb522de2dea1"
+]
+},
+{
+"who": "tr",
+"text": "No gap? You'll get *destroyed*.",
+"files": [
+"cock_3cad2e9dfa83"
+]
+},
+{
+"who": "n",
+"text": "Renn didn't answer. He looked at the *sky*.",
+"files": [
+"rp_38857ea9f1fd"
+]
+},
+{
+"who": "n",
+"text": "The clouds moved out of the *way*.",
+"files": [
+"rp_ebb6a7312eae"
+]
+},
+{
+"who": "n",
+"text": "The next day, it was ten degrees. Exactly. All *day*.",
+"files": [
+"rp_255f1d211c96"
+]
+},
+{
+"who": "tr",
+"text": "How did you *know*?",
+"files": [
+"cock_5e3a33d0f33c"
+]
+},
+{
+"who": "renn",
+"text": "I told it.",
+"files": [
+"deep_d7178eeff06c"
+]
+},
+{
+"who": "n",
+"text": "That was the last market Jane Street ever asked him to *make*.",
+"files": [
+"rp_704698ac5bac"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "The rest of us leave a gap. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_332b3fcabea9"
+]
+}
+]
+},
+{
+"id": "RN09",
+"slug": "renn-never-interrupt-his-lunch",
+"firm": "Citadel",
+"title": "NEVER INTERRUPT RENN'S LUNCH",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"tr": "sam"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never interrupt Renn's *lunch*.",
+"files": [
+"rp_3d4c649c4151"
+]
+},
+{
+"who": "n",
+"text": "A Citadel trader ran into the canteen *shouting*.",
+"files": [
+"rp_89741eca0877"
+]
+},
+{
+"who": "tr",
+"text": "Renn! Price this! *Now*!",
+"files": [
+"sam_1151200ffdfd"
+]
+},
+{
+"who": "n",
+"text": "Renn didn't take his hands out. He drank his soup through his *straw*.",
+"files": [
+"rp_4047d9d940f8"
+]
+},
+{
+"who": "tr",
+"text": "The market's *moving*!",
+"files": [
+"sam_7570f4fae2eb"
+]
+},
+{
+"who": "n",
+"text": "One *sip*.",
+"files": [
+"rp_ddce39d92043"
+]
+},
+{
+"who": "n",
+"text": "Every screen on the trading floor flipped to the same *number*.",
+"files": [
+"rp_b6a54d333aec"
+]
+},
+{
+"who": "tr",
+"text": "Is that... *right*?",
+"files": [
+"sam_0a02856443f7"
+]
+},
+{
+"who": "renn",
+"text": "It's *soup*.",
+"files": [
+"deep_f2ff8a96c41b"
+]
+},
+{
+"who": "n",
+"text": "The market waited for him to *finish*.",
+"files": [
+"rp_c2b00130df73"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Learn to price it fast. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_4a1a6b0a67b2"
+]
+}
+]
+},
+{
+"id": "RN10",
+"slug": "renn-never-put-him-in-a-group-task",
+"firm": "Deloitte",
+"title": "NEVER PUT RENN IN A GROUP TASK",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"a": "jack",
+"b": "priya",
+"c": "roblox"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never put Renn in a group *task*.",
+"files": [
+"rp_a41e50fd455c"
+]
+},
+{
+"who": "n",
+"text": "Deloitte's assessment day. Build the tallest tower you can. Spaghetti, tape and a *marshmallow*.",
+"files": [
+"rp_8ebc3b2eca52"
+]
+},
+{
+"who": "a",
+"text": "I'll *lead*.",
+"files": [
+"jack_286441331e8b"
+]
+},
+{
+"who": "b",
+"text": "No. *I'll* lead.",
+"files": [
+"priya_5732ab91231c"
+]
+},
+{
+"who": "n",
+"text": "Renn put the marshmallow on one piece of *spaghetti*.",
+"files": [
+"rp_1a7e6e6ccfe5"
+]
+},
+{
+"who": "n",
+"text": "Then he let *go*.",
+"files": [
+"rp_167cc21cc713"
+]
+},
+{
+"who": "n",
+"text": "It went past the clouds. Past the *moon*.",
+"files": [
+"rp_02e9b3288639"
+]
+},
+{
+"who": "c",
+"text": "So who was the *leader*?",
+"files": [
+"roblox_36047b11e7a8"
+]
+},
+{
+"who": "n",
+"text": "Everyone pointed at *Renn*. Renn pointed at the *marshmallow*.",
+"files": [
+"rp_407a44871010"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "It's about how you think. Practise that. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_a8350a6a7bce"
+]
+}
+]
 }
 ]

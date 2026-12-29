@@ -1,0 +1,33 @@
+Renn reels: 30 ideas. "In this town, you never ... Renn." Each ends "And that's why." then the SimplyTK line.
+Picked 10 (marked *) go to reels/renn_1.txt as RN01 to RN10. Score = funny /10, how well it fits SimplyTK /10.
+
+*1  Jane Street | NEVER MAKE RENN PICK A DOOR | Monty Hall. He switches by walking through the wall between the other two doors. "Two out of three." | 9 9
+*2  J.P. Morgan | NEVER SHAKE RENN'S HAND | Banker wants a firm handshake. One hand out: the bank's pillars go. "And the other hand?" "Firmer." | 9 7
+*3  SIG | NEVER LET RENN ROLL THE DICE | Fair price of one roll is 3.5. The die lands, splits in half: three and four. "Pay me." | 9 9
+*4  Goldman Sachs | WHAT'S RENN'S WEAKNESS? | "One second." He looks for one. Seasons pass, interviewer promoted twice. "Still looking." | 9 8
+*5  Optiver | NEVER TIME RENN | 80 questions in 8 minutes. "Done." before the clock starts. Clock tower runs backwards. | 8 9
+*6  Google | NEVER GIVE RENN TWO EGGS | 100 floors, two eggs. He drops one from the top. The egg's fine. The pavement isn't. "Breakfast." | 9 9
+*7  Two Sigma | NEVER FLIP A COIN WITH RENN | "Heads I win, tails you lose." Renn: "Edge." The coin stays on its edge, rolls off down the mountain. | 8 9
+*8  Jane Street | NEVER ASK RENN TO MAKE A MARKET | Tomorrow's temperature. "Ten. Ten." No spread. He looks at the sky. "I told it." | 8 9
+*9  Citadel | NEVER INTERRUPT RENN'S LUNCH | "Price this, now!" He drinks soup through his straw. One sip, every screen flips. "It's soup." | 8 7
+*10 Deloitte | NEVER PUT RENN IN A GROUP TASK | Spaghetti tower. Two want to lead. He puts the marshmallow on one strand and lets go: past the moon. | 8 7
+11  Optiver | NEVER HAND RENN A CALCULATOR | It switches off, packs a tiny bag and leaves. Every calculator in town follows. | 8 7
+12  SIG | NEVER BLUFF RENN | All in. He hasn't looked. "Call." "You haven't looked." "You have." Table walks out. | 8 8
+13  Citadel | NEVER TELL RENN HE'S WRONG | Red cross on question four. "Check again." The textbook grows a new page that agrees. | 7 8
+14  Jane Street | NEVER ASK RENN TO SHOW HIS WORKING | One line, and the board, the wall, then the whole town fills with maths. | 7 8
+15  Morgan Stanley | NEVER SEND RENN A HIREVUE | He just looks at the webcam. Light goes gold. "Strong yes. Please." | 7 9
+16  McKinsey | NEVER ASK RENN TO ESTIMATE | Tennis balls in a room. He taps his boot, the room fills. "I counted." | 7 8
+17  Jane Street | NEVER TELL RENN IT CAN'T BE DONE | Seven bridges, cross each once: Euler said no. He walks over the river, it freezes: eight. | 7 9
+18  HRT | NEVER ASK RENN TO GUESS YOUR NUMBER | One to a hundred, seven guesses is best. "Sixty-three." First go. "You think loudly." | 7 8
+19  Barclays | NEVER SPLIT THE BILL WITH RENN | Seven friends, an awkward bill. He says each share before the card machine wakes up. | 6 7
+20  IMC | NEVER COUNT SQUARES WITH RENN | Chessboard: most say 64. He says 204. The pieces bow. | 6 8
+21  Goldman Sachs | NEVER ARM WRESTLE RENN | Hands stay in pockets. The banker wrestles the air, and loses. | 7 5
+22  Jane Street | NEVER WAKE RENN UP | Asleep on the hay during the superday. They wake him for the last question. He answers in his sleep. | 6 6
+23  KPMG | NEVER ASK RENN TO SIGN | Hands in pockets, so he signs with his straw. The signature is better than the contract. | 7 5
+24  Citadel | NEVER FIND THE FAKE COIN WITH RENN | Twelve coins, three weighings. He looks at the scales once; it tips at the fake by itself. | 6 8
+25  BlackRock | NEVER ASK RENN ABOUT THE GAP IN HIS CV | "What were you doing in 2025?" "Waiting." The CV gap turns out to be a canyon. | 6 5
+26  Optiver | NEVER ASK RENN FOR THE SQUARE ROOT OF TWO | "To how many places?" "All." The banner unrolls out of town. | 6 7
+27  Bain | NEVER GIVE RENN A COFFEE CHAT | Fifteen minutes. He answers everything in one word, done in nine seconds. They sit in silence for fourteen minutes. | 7 6
+28  UBS | NEVER CUT THE QUEUE AT RENN | Queue for the lift on superday. Somebody pushes in. The lift refuses to move until they get out. | 5 4
+29  Amazon | NEVER GIVE RENN A DEADLINE | "Friday." "Which one?" It was done last Friday. | 5 5
+30  Jane Street | NEVER PICK A CARD WITH RENN | Magician: "Pick a card." "Yours. Seven of hearts." One in fifty-two, every time. | 6 6

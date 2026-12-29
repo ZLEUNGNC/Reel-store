@@ -1,0 +1,156 @@
+# RN01 | renn-never-make-him-pick-a-door | Jane Street | NEVER MAKE RENN PICK A DOOR
+voices n=calm renn=deep host=jack
+n: In this town, you never make Renn pick a *door*.
+n: A Jane Street interviewer did it *once*.
+host: Three doors. A prize behind *one*. Pick.
+n: Renn nodded at door *one*.
+n: The host knows where the prize is. He opened door three. A *goat*.
+host: Want to *switch*?
+renn: *Always*.
+n: Switching wins two times out of *three*. Everybody knows that.
+n: But Renn didn't walk to door *two*.
+n: He walked straight through the wall between doors two and *three*.
+host: That's... *both* doors.
+renn: Two out of *three*.
+n: The goat followed him *home*.
+n: And that's *why*.
+n: Interviewers love this one. Comment *SimplyTK* below for the link.
+
+# RN02 | renn-never-shake-his-hand | J.P. Morgan | NEVER SHAKE RENN'S HAND
+voices n=calm renn=deep md=mafia
+n: In this town, you never ask to shake Renn's *hand*.
+n: A J.P. Morgan banker said a firm handshake gets you the *job*.
+md: Come on. Hands out of your *pockets*.
+n: Renn took out *one*.
+n: The handshake was *firm*. The bank's front pillars were *not*.
+md: That was... a *lot*.
+n: Every window on the street fell out at the same *time*.
+md: And the *other* hand?
+renn: *Firmer*.
+md: Keep it in. Keep it *in*.
+n: He got the job by *email*. They didn't want him back in the *building*.
+n: And that's *why*.
+n: The rest, you can practise. Comment *SimplyTK* below for the link.
+
+# RN03 | renn-never-let-him-roll-the-dice | SIG | NEVER LET RENN ROLL THE DICE
+voices n=calm renn=deep sh=scot
+n: In this town, you never let Renn roll the *dice*.
+n: A trader from SIG put one on the *table*.
+sh: One roll. I pay you whatever number *lands*. What's that worth?
+n: The fair price is three and a *half*. That's the average roll.
+n: Renn didn't pick it up. He just watched it *roll*.
+n: It landed on three. And on four. At the same *time*.
+n: It had split clean in *half*.
+sh: Three and a... *half*?
+renn: Pay me.
+n: The trader paid him three pounds and a *half*. Of a pound *coin*.
+n: And that's *why*.
+n: Know what a bet's worth before you take it. Comment *SimplyTK* below for the link.
+
+# RN04 | renn-whats-his-weakness | Goldman Sachs | WHAT'S RENN'S WEAKNESS?
+voices n=calm renn=deep int=liz
+n: In this town, you never ask Renn his biggest *weakness*.
+n: Goldman Sachs asked him in the final *round*.
+int: So. What's your biggest *weakness*?
+renn: One *second*.
+n: Renn looked for *one*.
+n: The snow melted. The trees grew *apples*. The snow came *back*.
+n: The interviewer got promoted. *Twice*.
+int: Anything?
+renn: Still *looking*.
+n: Goldman's still holding the job open. Just in *case*.
+n: And that's *why*.
+n: Have your answer ready before they ask. Comment *SimplyTK* below for the link.
+
+# RN05 | renn-never-time-him | Optiver | NEVER TIME RENN
+voices n=calm renn=deep p=german
+n: In this town, you never *time* Renn.
+n: Optiver's maths test is eighty questions in eight *minutes*. One examiner tried to time him.
+p: Pencils *ready*.
+n: Renn didn't take his hands out of his *pockets*.
+p: Three. Two...
+renn: *Done*.
+p: I haven't started the *clock*.
+renn: I know.
+n: Eighty out of eighty. In minus two *seconds*.
+n: The clock tower started running *backwards*. It's been yesterday there ever *since*.
+p: Can you do it *again*?
+renn: I did. *Tomorrow*.
+n: And that's *why*.
+n: You won't be Renn. But you can be *fast*. Comment *SimplyTK* below for the link.
+
+# RN06 | renn-never-give-him-two-eggs | Google | NEVER GIVE RENN TWO EGGS
+voices n=calm renn=deep ex=southern
+n: In this town, you never give Renn two *eggs*.
+n: Google gave him the old interview *puzzle*.
+ex: A hundred floors. Two eggs. Find the lowest floor where an egg *breaks*.
+n: The best plan takes fourteen drops, at *worst*.
+n: Renn went up to the top *floor*. And dropped one *egg*.
+n: The egg was *fine*.
+n: The pavement *wasn't*.
+ex: So... which *floor*?
+renn: None of them.
+ex: And the other *egg*?
+renn: *Breakfast*.
+n: And that's *why*.
+n: The real answer's fourteen. Comment *SimplyTK* below for the link.
+
+# RN07 | renn-never-flip-a-coin-with-him | Two Sigma | NEVER FLIP A COIN WITH RENN
+voices n=calm renn=deep king=grandpa
+n: In this town, you never flip a coin with *Renn*.
+n: The king of Two Sigma *tried*.
+king: Heads, I win. Tails, you *lose*.
+n: Renn noticed. Of course he *noticed*.
+renn: *Edge*.
+king: That's not an *option*.
+n: The coin landed on its *edge*. And stayed *there*.
+n: Then it rolled out of the castle, and down the *mountain*.
+king: Where's it *going*?
+renn: To find a fair *bet*.
+n: And that's *why*.
+n: Spot the bad bet before you take it. Comment *SimplyTK* below for the link.
+
+# RN08 | renn-never-ask-him-to-make-a-market | Jane Street | NEVER ASK RENN TO MAKE A MARKET
+voices n=calm renn=deep tr=cock
+n: In this town, you never ask Renn to make a *market*.
+tr: Make me a market. Tomorrow's top temperature. In *degrees*.
+n: A trader gives two prices. One to buy at, one to sell at. With a gap in *between*.
+renn: Ten. *Ten*.
+tr: No gap? You'll get *destroyed*.
+n: Renn didn't answer. He looked at the *sky*.
+n: The clouds moved out of the *way*.
+n: The next day, it was ten degrees. Exactly. All *day*.
+tr: How did you *know*?
+renn: I told it.
+n: That was the last market Jane Street ever asked him to *make*.
+n: And that's *why*.
+n: The rest of us leave a gap. Comment *SimplyTK* below for the link.
+
+# RN09 | renn-never-interrupt-his-lunch | Citadel | NEVER INTERRUPT RENN'S LUNCH
+voices n=calm renn=deep tr=sam
+n: In this town, you never interrupt Renn's *lunch*.
+n: A Citadel trader ran into the canteen *shouting*.
+tr: Renn! Price this! *Now*!
+n: Renn didn't take his hands out. He drank his soup through his *straw*.
+tr: The market's *moving*!
+n: One *sip*.
+n: Every screen on the trading floor flipped to the same *number*.
+tr: Is that... *right*?
+renn: It's *soup*.
+n: The market waited for him to *finish*.
+n: And that's *why*.
+n: Learn to price it fast. Comment *SimplyTK* below for the link.
+
+# RN10 | renn-never-put-him-in-a-group-task | Deloitte | NEVER PUT RENN IN A GROUP TASK
+voices n=calm renn=deep a=jack b=priya c=roblox
+n: In this town, you never put Renn in a group *task*.
+n: Deloitte's assessment day. Build the tallest tower you can. Spaghetti, tape and a *marshmallow*.
+a: I'll *lead*.
+b: No. *I'll* lead.
+n: Renn put the marshmallow on one piece of *spaghetti*.
+n: Then he let *go*.
+n: It went past the clouds. Past the *moon*.
+c: So who was the *leader*?
+n: Everyone pointed at *Renn*. Renn pointed at the *marshmallow*.
+n: And that's *why*.
+n: It's about how you think. Practise that. Comment *SimplyTK* below for the link.
