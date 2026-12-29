@@ -4,6 +4,15 @@
 
 ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly over the 11 styles and over two endings, on top of the 25 already made.
 
+**State, 29 Dec 05:00, Renn reels (this wins over everything below):**
+
+- ZL, 29 Dec 04:28: "yes go" on the Renn memes. His character: green top, brown trousers, boots, **red and gold scarf**, a straw in his mouth, hands in his pockets, "the look should be close". He says the 12 Renn videos he sent are his own.
+- Format, from those videos: "In this town, you never [X] Renn." Somebody does. Renn wins with one tiny move and a huge result. Deadpan line. "And that's why." Then the SimplyTK line.
+- 30 ideas: `kit/short/renn/all30.txt`. The best 10 are `reels/renn_1.txt`, ids **RN01 to RN10**, one firm each. Voices: `voices/add_renn.py` (like add_quant), being recorded on GitHub. Captions: `kit/short/renn/captions.txt`.
+- Renn's look is `reels/renn/_renn.mjs` (`RENN` spec). New in `core/people.mjs`: `straw`, `bell`, `flake`, and arm poses `pocket1`, `pocketgive`, `pocketpoint`, `pocketup`. Nothing else uses them.
+- Scenes: one file per reel in `reels/renn/`, loaded by `reels/renn.mjs` from `def_R.mjs`. Writers' brief with a different place for each reel: `reels/renn/BRIEF.md`. `kit/draft_renn.py` makes estimated timings.
+- Next: real timings (`ONLY=RN01,.. python3 core/voice.py align`, then `python3 core/voice.py build RN01,..`), look at every sheet, add to `gpu/queue.txt`, ZL's window draws them (it's open). Nothing goes on Coconut or `quant-reels` until he's seen them.
+
 **State, 28 Dec 02:10, new Claude (this wins over everything below):**
 
 - **28 Dec, noon: batch b3 is FINISHED.** All 120 are drawn, checked, on `quant-reels` and in the tracker. **29 Dec to 3 Jan is all scheduled on Coconut** (301 posts, 8:45 to 21:00, plans in `plan-28-31-dec.csv` and `plan-1-3-jan.csv`). Nothing is planned after 3 Jan. Coconut only lists the next 200 posts. Nobody has listened to the 120. The six repeats taken out are in `kit/short/later/`. **Never reuse scene layouts to save usage: ZL wants reels kept different.**
