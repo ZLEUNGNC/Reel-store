@@ -13,6 +13,13 @@ ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly 
 - Scenes: one file per reel in `reels/renn/`, loaded by `reels/renn.mjs` from `def_R.mjs`. Writers' brief with a different place for each reel: `reels/renn/BRIEF.md`. `kit/draft_renn.py` makes estimated timings.
 - **05:06: all 10 are drawn on the laptop and checked** (eight moments each, every Renn line, sound transcribed back, sizes). In `finished\gpu` as `RN01-...mp4` to `RN10-...mp4`, 26 to 34 seconds. RN02's last word was re-recorded as "Even firmer" (heard as "fermor"). RN03 was drawn twice (`RN03#2`) so the split dice read as two halves.
 - **09:47: all 10 drawn again with ZL's own phonk track** (`assets/music/renn.flac`, `music: 'renn*.8'`; `core/sound.py` now plays a real file if `assets/music/NAME.flac` exists).
+- **29 Dec 11:30: 21 more Renn reels drawn and checked**, all in `finished\gpu`:
+  - RN11-RN20 (`reels/renn_2.txt`): aura-farmer feats (earth split, meteor, wave, mountain...), slow RN01 pacing.
+  - RN21-RN30 (`reels/renn_3.txt`): the features ZL wants pushed: **Climb, 1v1, CV Rater, OA prep**. Climb ones end "Comment Climb for an invite" (def `word: 'CLIMB', wordfor`). New Climb app screen in `core/screens2.mjs`.
+  - RN31 (`reels/renn_4.txt`): fast cuts on normal music, phonk only on shots whose camera has `aura` (def `drop: 'renn*.7'`, mixed in `core/sound.py` `drops`).
+  - His hands: pose `inpockets` (arms down, hands hidden, bulges in the trouser pockets). Music: ZL's phonk `assets/music/renn.flac` at .45. Voices for RN reels are slower (`aura` in `core/voice.py`).
+  - `every.mjs` runs out of memory here on RN26 and RN27 (7 GB machine); the laptop drew them fine.
+- Coconut connector was down all morning (502). ZL: "don't post any renn stuff yet".
 - **Not on `quant-reels` or Coconut.** Waiting for ZL to watch them. Captions are ready. The other 20 ideas are in `all30.txt` if he wants more.
 
 **State, 28 Dec 02:10, new Claude (this wins over everything below):**
