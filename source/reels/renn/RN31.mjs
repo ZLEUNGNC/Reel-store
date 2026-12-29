@@ -1,4 +1,4 @@
-// RN31: market day, the whole square on Climb. Everyone else: fast, shaky cuts. Renn: the town freezes, the camera gets low and slow (camera word aura = phonk), and the board bows.
+// RN31: market day, the whole square on Climb. Everyone else: fast, shaky cuts. Renn: hidden until his turn, then the town freezes, the camera gets low and slow, and the board bows.
 import { PR, U, G, B, R, C, S, T, D, sign, texq, block, poly, stall, bunting, flag, N, sin, cos, abs, PI, TAU, cl, lerp, eio, eo, back, rng, shade, rod } from '../../core/base2.mjs';
 import { RENN } from './_renn.mjs';
 
@@ -6,7 +6,7 @@ const NV = '#0e1330', SW = 4.6, SH = 5.06, SY = 3.0, SZ = -8, NS = 8;   // the b
 const D31 = {};
 D31.RN31 = {
   mood: 'day', look: { key: [1.3, 1.14, .9], sky: [.56, .64, .86], ground: [.42, .34, .30], bgt: [.34, .58, .98], bgb: [.86, .94, 1] },
-  title: 'NEVER LET RENN\nGO *LAST*', music: 'lofi*.35', drop: 'renn*.7', dropWho: 'renn', word: 'CLIMB', wordfor: 'for an invite',
+  title: 'NEVER LET HIM\nGO *LAST*', music: 'lofi*.35', drop: 'renn*.7', dropWho: 'renn', word: 'CLIMB', wordfor: 'for an invite',
   gap: { 3: .2, 4: .2, 5: .2, 6: .3, 7: .6, 8: .5, 9: .5, 10: 3.2, 11: 1.6, 12: 1.0, 13: 1.1, 14: .4 },
   end: { mode: 'climb', who: 'renn,c', arm: ['inpockets', 'shrug'], x: ['smug', 'shock'] }, stk: { per: .8 },
   cast: {
@@ -72,10 +72,12 @@ D31.RN31 = {
     s.cams.bow = (t, lt, k) => ({ eye: [lerp(7.6, 6.8, eio(k)), 2.3, lerp(10.4, 11, k)], look: [-2.3, 4.0, -7], fov: 52, deep: 60 });
     s.sfx.push({ n: 'gong', t: A.sx }, { n: 'level', t: A.sx }, { n: 'creak', t: A.bow }, { n: 'boom', t: A.bow + .9, g: .8 });
     for (let i = 0; i < 20; i += 2) s.sfx.push({ n: 'tick', t: A.go + .1 + i * (A.sx - A.go - .1) / 20, g: .6 });
+    // he isn't in the picture at all until "Then it was his turn". While he has his go (and says his line) the town holds its breath
+    const show = s.wt(7) - .08, HOLD = [[show, s.wt(11) - .08], [s.wt(12) - .08, s.wt(13) - .08]];
     return (t, c) => {
-      // while an aura shot is on, the town holds its breath: crowd and paper stop where they were
-      const cuts = s.cuts || [], cur = cuts.find(q => t >= q.t && t < q.e), aura = !!cur && /\baura\b/.test(cur.cam);
-      let t0 = t; if (aura) { let i = cuts.indexOf(cur); while (i > 0 && /\baura\b/.test(cuts[i - 1].cam)) i--; t0 = cuts[i].t - .02; s.extrasTick(t0); }
+      s.P.renn.root.visible = t >= show;
+      const hold = HOLD.find(([a, b]) => t >= a && t < b);
+      let t0 = t; if (hold) { t0 = hold[0]; s.extrasTick(t0); }   // crowd and paper stop where they were
       bits.forEach(o => { const y = ((o.y - t0 * o.v) % 6 + 6) % 6; o.m.position.set(o.x + .25 * sin(t0 * 1.3 + o.p), y, o.z); o.m.rotation.set(t0 * 3 + o.p, o.p, t0 * 2); });
       calls.forEach(o => { const p = s.P[o.k]; o.q.visible = t >= o.t && t < A.n7; o.q.position.set(p.root.position.x, 2.38 + .05 * abs(sin(t * 9)), p.root.position.z + .1); o.q.scale.setScalar(Math.max(.01, back((t - o.t) / .25))); });
       // the bow: every strip leans a little further than the one under it
@@ -108,15 +110,15 @@ D31.RN31 = {
 .@nan mcu nan crash hand | nan:fist+proud | #pop
 .@thirty cu nan whip hand | nan:phone+smug | #boing
 .@end+.05 cam right whip hand | b:phone+happy | #whoosh
-7 low renn orbit long f26 aura | a:rest+sus+look>renn, b:rest+sus+look>renn, c:rest+worry+look>renn, nan:rest+sus+look>renn | #heart
-8 cam quiet long aura | renn:flat | -
-9 cam fill long aura | a:shock, b:shock, c:gasp, nan:shock | -
-.@end+.5 low renn orbit- long f28 aura | renn:smug | -
-10 cam bow long aura | a:shock+gasp2, c:shock, nan:star | -
+7 low renn orbit long f26 | a:rest+sus+look>renn, b:rest+sus+look>renn, c:rest+worry+look>renn, nan:rest+sus+look>renn | #heart
+8 cam quiet long | renn:flat | -
+9 cam fill long | a:shock, b:shock, c:gasp, nan:shock | -
+.@end+.5 low renn orbit- long f28 | renn:smug | -
+10 cam bow long | a:shock+gasp2, c:shock, nan:star | -
 11 mcu c crash hand | c:beg+worry | #pop
 .@again cu b whip hand | b:phone+scared | #pop
 .@end+.1 cam sq crash hand | - | #whoosh
-12 xcu renn static dutch long aura | renn:smug | #ding
+12 xcu renn static dutch long | renn:smug | #ding
 13 cam crowd crash hand | a:cheer+laugh, b:cheer+happy, c:slowclap+happy, nan:clap+grin | #cheer:.6
 .@why cu nan whip hand | nan:fist+grin | #pop
 14 cam scr crash hand | - | #ding

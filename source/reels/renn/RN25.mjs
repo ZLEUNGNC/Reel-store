@@ -11,7 +11,7 @@ const ROWS = [['A creator', 57, '10M followers'], ['A quant', 48, 'Quant'], ['An
 const D = {};
 D.RN25 = {
   mood: 'dusk', apron: false,
-  title: 'NEVER ASK RENN\nHIS *CLIMB* SCORE', music: 'quirky*.35', drop: 'renn*.7', dropWho: 'renn', word: 'CLIMB', wordfor: 'for an invite',
+  title: 'NEVER ASK HIM\nHIS *CLIMB* SCORE', music: 'quirky*.35', drop: 'renn*.7', dropWho: 'renn', word: 'CLIMB', wordfor: 'for an invite',
   gap: { 2: .9, 3: .9, 4: .9, 5: 1.3, 6: 4, 7: 1, 8: 2.6, 9: 1.3, 10: 1.3, 11: .8 },
   end: { mode: 'climb', who: 'renn,cr', arm: ['inpockets', 'shrug'] }, stk: { per: .9 },
   cast: {
@@ -63,6 +63,9 @@ D.RN25 = {
     const launch = s.wt(7) - .1;
     s.sfx.push({ n: 'rumble', t: rise, g: 1 }, { n: 'boom', t: rise + .1, g: .8 }, { n: 'rumble', t: rise + 2, g: .9 }, { n: 'crash', t: rise + 3.6, g: .6 }, { n: 'swoop', t: launch + .2, g: 1 }, { n: 'riser', t: launch, g: .7 });
     const nameY = t => lerp(4, 56, eio((t - launch) / 2.6));
+    // he isn't in the picture at all until "Then he took his go"
+    const show = s.wt(4) - .08;
+    s.cams.pair = (t, lt, k) => ({ eye: [lerp(-.5, -.9, k), 1.5, lerp(2.6, 2.1, k)], look: [-2.2, .95, -3.2], fov: 38 });
     s.cams.open = { eye: [.5, 2.5, 10.2], look: [0, 2.15, -3.5], fov: 44 };
     s.cams.scr = { eye: [0, 2.8, .5], look: [0, 2.55, -6.6], fov: 39 };
     s.cams.grow = (t, lt, k) => { const q = eio((t - rise) / 4.4); return { eye: [lerp(.6, -1.5, q), lerp(1.3, 3, q), lerp(9, 17.5, q)], look: [0, lerp(1.8, 6.2, q), -5], fov: 48 }; };
@@ -72,6 +75,7 @@ D.RN25 = {
     s.cams.after = { eye: [-4, 5, 17], look: [0, 5.6, -5], fov: 46 };
     return (t, c) => {
       const q = cl((t - rise) / 4);
+      s.P.renn.root.visible = t >= show && !(t >= s.wt(7) - .08 && t < s.wt(8) - 1.48);   // (and not peeking in under the orbit shot)
       bd.position.y = -5.6 * eio((t - rise) / 1.8); bd.visible = t < rise + 1.9;
       const lift = eio((t - rise - .25) / 3.6);
       for (const [n, o] of Object.entries(cols)) { const y = o.h * lift; o.g.position.y = y; o.g.visible = t >= rise; const who = n === 'cr' ? s.P.cr.root : folk[n]; who.position.set(o.x, t >= rise ? y + .02 : 0, o.z); }
@@ -90,11 +94,11 @@ D.RN25 = {
   },
   shots: `
 1 cam open long | cr:smug | #wind:.6
-.@ask low renn orbit long f28 | renn:flat | #tick
+.@ask cam pair long | - | #tick
 2 cam scr static long | - | #pop@leaderboard
 3 mcu cr push long | cr:happy+point | #ding@Ten
-4 xcu renn static dutch long d1.15 | renn:flat | #tick
-.@took cam scr static long | - | #typefast ; #ding@seconds
+4 low renn orbit long f26 | renn:flat | #boom:.7
+.@Forty-five cam scr static long | - | #typefast ; #ding@seconds
 5 cam grow long | cr:shock | #whoosh@turned
 6+-1.8 cam side long | cr:shock+headhold | #gasp
 6 cam ledges long | cr:look>up+worry | #tick

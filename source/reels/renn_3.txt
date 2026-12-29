@@ -1,4 +1,4 @@
-# RN21 | renn-never-challenge-him-on-climb | Jane Street | NEVER CHALLENGE RENN ON CLIMB
+# RN21 | renn-never-challenge-him-on-climb | Jane Street | NEVER CHALLENGE HIM ON CLIMB
 voices n=calm renn=deep q=mafia
 n: In this town, you never challenge *him* on Climb.
 n: Forty-five seconds of mental maths. Plus three for a right answer. Minus one for a *wrong* one.
@@ -13,7 +13,7 @@ renn: It knew the *answers*.
 n: And that's *why*.
 n: Think you can beat him? Comment *Climb* for an invite.
 
-# RN22 | renn-never-1v1-him | Optiver | NEVER 1V1 RENN
+# RN22 | renn-never-1v1-him | Optiver | NEVER 1V1 HIM
 voices n=calm renn=deep a=jack b=cock boss=german
 n: In this town, you never one v one *him*.
 n: Three of them tried. In one *day*.
@@ -56,7 +56,7 @@ renn: Check your *inbox*.
 n: And that's *why*.
 n: Know your firm's test before it lands. Comment *SimplyTK* below for the link.
 
-# RN25 | renn-never-ask-his-climb-score | Citadel | NEVER ASK RENN HIS CLIMB SCORE
+# RN25 | renn-never-ask-his-climb-score | Citadel | NEVER ASK HIM HIS CLIMB SCORE
 voices n=calm renn=deep cr=roblox
 n: In this town, you never ask *him* his Climb score.
 n: Students, quants and creators. All on one *leaderboard*.
@@ -111,7 +111,7 @@ renn: Hands are *busy*.
 n: And that's *why*.
 n: Practise the tests your firm uses. Comment *SimplyTK* below for the link.
 
-# RN29 | renn-never-ask-if-youre-faster | Jane Street | ARE YOU FASTER THAN RENN?
+# RN29 | renn-never-ask-if-youre-faster | Jane Street | ARE YOU FASTER THAN HIM?
 voices n=calm renn=deep st=priya
 n: In this town, you never ask if you're faster than *him*.
 st: I'm faster than a quant. *Watch*.

@@ -7,7 +7,7 @@ const OR = '#f0562a', NV = '#15233f';
 const D22 = {};
 D22.RN22 = {
   mood: 'dawn', look: { sun: [.6, .6, .7], key: [1.35, 1.02, .82], sky: [.50, .48, .68], ground: [.32, .28, .30], bgt: [.24, .28, .58], bgb: [1, .66, .52] },
-  title: 'NEVER *1V1*\nRENN', music: 'lofi*.35', drop: 'renn*.7', dropWho: 'renn',
+  title: 'NEVER *1V1*\nHIM', music: 'lofi*.35', drop: 'renn*.7', dropWho: 'renn',
   gap: { 2: .6, 3: .5, 4: .5, 5: .5, 6: 1.2, 7: .6, 8: 1.4, 9: 3, 10: 1.3, 11: 1.2, 12: 4, 13: .5 },
   end: { mode: '1v1', who: 'renn,a', arm: ['inpockets', 'shrug'], x: ['smug', 'shock'] }, stk: { s: [41, 80], names: ['You', 'Renn'] },
   cast: {
@@ -29,7 +29,7 @@ D22.RN22 = {
     const fires = [-1, 1].map(q => { const f = PR.flame(.55); f.position.set(q * 2.5, .75, -2.2); s.add(C(.1, .22, .7, '#2a2b33', q * 2.5, 0, -2.2, 10), C(.3, .18, .18, '#3a3a46', q * 2.5, .62, -2.2, 14), f); return f; });
     // the 1v1 screen
     const SW = 3.6, SH = 4.32, A = {};
-    const who = (g, w, h, name, sc, t0, t) => U.screen(g, w, h, '1v1', Math.max(0, t - t0), { s: sc, names: [name, 'Renn'], game: 'Mental Maths · one ranked run each', d: .9 });
+    const who = (g, w, h, name, sc, t0, t) => U.screen(g, w, h, '1v1', Math.max(0, t - t0), { s: sc, names: [name, t >= A.in ? 'Renn' : '???'], game: 'Mental Maths · one ranked run each', d: .9 });
     const run = (g, w, h, t) => U.screen(g, w, h, 'oa', t, { lab: "Renn's 1v1 run", title: 'Mental Maths', per: .45, n0: 1, of: 40, clock: 45, rate: 1 });
     const draw = (g, w, h, t) => {
       if (t >= A.r3) return who(g, w, h, 'Boss', [52, 80], A.r3, t);
@@ -55,7 +55,7 @@ D22.RN22 = {
     const dust = [-6, -2, 2, 6].map((x, i) => { const d = PR.puff(14, 2.2, '#e8d0c0', { up: 2, sc: .9, sp: .55, seed: 'b' + i }); d.position.set(x - .5, 6, -27); s.add(d); return d; });
     const thud = [-4, -1.5, 1.5, 4].map((x, i) => { const d = PR.puff(14, 1.6, '#e8d0c0', { up: 1.4, sc: .7, sp: .6, seed: 'k' + i }); d.position.set(x, .3, -10); s.add(d); return d; });
     const wave = T(1, .05, '#ffe9b0!', 0, .06, -.6, 56).rx(PI / 2); s.add(wave);
-    A.a = s.wt(3); A.run = s.wt(4); A.r1 = s.wt(5, 'saw'); A.p2 = s.wt(6); A.r2 = s.wt(7, 'saw'); A.p3 = s.wt(9); A.r3 = s.wt(11, 'played');
+    A.a = s.wt(3); A.run = s.wt(4); A.r1 = s.wt(5, 'saw'); A.p2 = s.wt(6); A.r2 = s.wt(7, 'saw'); A.p3 = s.wt(9); A.r3 = s.wt(11, 'played'); A.in = s.wt(4) - .07;   // he isn't there at all until his line
     const come = s.wt(8, 'third'), big = s.wt(8, 'mountain') + .3, knee = s.wt(11, 'asked'), gone = s.wt(7, 'moved'), inn = s.wt(5, 'off', 1, 'e') + .2;
     s.mark('aoff', -5.2, -1.2, -90); s.mark('bin', -1.2, .5, 26); s.mark('boff', -4.6, -1.5, -90);
     s.cams.est = { eye: [1.4, 2.6, 13], look: [0, 3.7, -4], fov: 42, deep: 60 };
@@ -68,6 +68,7 @@ D22.RN22 = {
     s.cams.kneel = (t, lt, k) => ({ eye: [lerp(-3.6, -1.6, eio(k)), 2.4, 12.5], look: [.2, 5.4, -13], fov: 50, deep: 120 });
     const base = { bgt: s.lk.bgt, bgb: s.lk.bgb, key: s.lk.key }, dark = { bgt: [.10, .05, .20], bgb: [.75, .24, .20], key: [1.25, .76, .62] };
     return (t, c) => {
+      s.P.renn.root.visible = t >= A.in && !(t >= s.wt(9) - .07 && t < s.wt(10) - .07);   // and not peeping in at the edge of the boss's close shot
       fires.forEach((f, i) => f.flick(t + i)); ban.forEach((b, i) => b.rotation.x = .08 * sin(t * 2 + i * 2) + (t > big && t < big + 2 ? .25 * sin(t * 14) : 0));
       // the sky goes dark as he comes, and warms again once he is on his knee
       const d = eio((t - come + .3) / 1.6) * (1 - .7 * eio((t - knee - .5) / 2)); for (const k in base) s.lk[k] = base[k].map((v, i) => lerp(v, dark[k][i], d));

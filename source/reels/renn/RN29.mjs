@@ -7,7 +7,7 @@ const QS = [['17 × 19', ['303', '313', '323', '333'], 2], ['52 − 18', ['32', 
 const D = {};
 D.RN29 = {
   mood: 'day', apron: false, word: 'CLIMB', wordfor: 'for an invite',
-  title: 'ARE YOU FASTER\nTHAN *RENN*?', music: 'quirky*.35', drop: 'renn*.7', dropWho: 'renn', gap: { 2: .7, 3: .8, 4: .8, 5: 1.2, 6: 1.3, 7: .9, 8: 4, 9: 1.3, 10: 1.2, 11: .8 },
+  title: 'ARE YOU FASTER\nTHAN *HIM*?', music: 'quirky*.35', drop: 'renn*.7', dropWho: 'renn', gap: { 2: .7, 3: .8, 4: .8, 5: 1.2, 6: 1.3, 7: .9, 8: 4, 9: 1.3, 10: 1.2, 11: .8 },
   end: { mode: 'climb', who: 'renn,st', arm: ['inpockets', 'clap'], x: ['flat', 'happy'] }, stk: { climb: { done: 1.3, score: 60, right: 20, per: .3 } },
   cast: {
     renn: [RENN, 3.6, .4, -80, { arm: 'inpockets', talk: 'inpockets', x: 'flat' }],
@@ -51,9 +51,13 @@ D.RN29 = {
     s.cams.sq = t => ({ eye: [1.2, 2.5, lerp(11.5, 9.6, eio(t / 4))], look: [0, 3.0, -4], fov: 46 });
     s.cams.scr = { eye: [0, 1.8, 6.4], look: [0, 1.85, SZ], fov: 37 };
     s.cams.mtn = t => ({ eye: [0, 1.0, lerp(10.5, 12, eio((t - mv) / 4))], look: [0, lerp(5.6, 4.8, eio((t - mv) / 3)), -5], fov: 47 });
+    // the reveal: down at his boots, in front of him, as he walks in
+    s.cams.step = (t, lt, k) => ({ eye: [lerp(.1, -.2, eio(k)), .4, lerp(-1.7, -2.0, eio(k))], look: [2.75, 1.45, -.05], fov: 40 });
     s.mark('m', 2.1, -.5, -35); s.mark('by', -1.9, -.8, 40);
+    // he isn't in the picture at all until "Then he stepped up"
+    const show = s.wt(5) - .08;
     return (t, c) => {
-      s.now = t;
+      s.now = t; s.P.renn.root.visible = t >= show;
       petals.forEach((o, i) => { const y = ((o.y - t * .35) % 4 + 4) % 4; o.m.position.set(o.x + .3 * sin(t * .9 + i), y, o.z); o.m.rotation.set(t + i, i, 0); });
       summit.visible = t >= b1; summit.scale.setScalar(Math.max(.01, back((t - b1) / .4)));
       chips.forEach(o => { const t0 = b0 + .1 + o.i * (b1 - b0 - 1.2) / 10, u = (t - t0) / 1.15; o.m.visible = u > 0 && u < 1; if (!o.m.visible) return; const side = o.i % 2 ? 1 : -1, x0 = side * (2.3 + (o.i % 3) * .25), y0 = 1.2 + (o.i * 1.37) % 3, in_ = eio(cl((u - .55) / .45)); const done = u > .4; o.q.visible = !done; o.a.visible = done; o.m.position.set(lerp(x0 - side * .7 * eo(cl(u / .4)), 0, in_) + (done ? 0 : .05 * sin(t * 40 + o.i)), lerp(y0, 2.6, in_) + .12 * sin(u * 9), lerp(SZ + 1.2, SZ + .2, in_)); o.m.scale.setScalar(Math.max(.01, back(u / .18) * 1.5 * (1 - in_ * .8))); o.m.rotation.z = done ? 0 : .12 * sin(t * 26 + o.i); });
@@ -62,12 +66,12 @@ D.RN29 = {
     };
   },
   shots: `
-1 cam sq long | st:point>renn, q:cross | #wind:.3
+1 cam sq long | st:hips+smug, q:cross | #wind:.3
 2 mcu st push long | st:smug+hips | #tick
 3 cam scr long push | st:at>by+typefast | -
 4 cam scr long | - | -
 .@good mcu st long | st:grin+cheer | #tick
-5 low renn orbit long f26 | renn:walk>m~2.6, st:sus+rest | -
+5 cam step long | renn:walk>m~2.6, st:sus+rest | -
 .@take xcu renn static dutch long | renn:flat | #ding
 6 cam scr long | st:shock+headhold, q:shock+rest | -
 6@themselves+.1 low renn orbit- long f28 | renn:flat | -

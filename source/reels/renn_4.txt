@@ -1,4 +1,4 @@
-# RN31 | renn-never-let-him-go-last | Jane Street | NEVER LET RENN GO LAST
+# RN31 | renn-never-let-him-go-last | Jane Street | NEVER LET HIM GO LAST
 voices n=calm renn=deep a=jack b=cock c=priya
 n: In this town, you never let *him* go last.
 n: The whole town was playing Climb. Forty-five seconds. Plus three, minus *one*.
