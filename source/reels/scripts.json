@@ -73736,5 +73736,933 @@
 ]
 }
 ]
+},
+{
+"id": "RN11",
+"slug": "renn-never-stand-in-his-way",
+"firm": "Citadel",
+"title": "NEVER STAND IN RENN'S WAY",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"tr": "mafia"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never stand in Renn's *way*.",
+"files": [
+"rp_283f31777f18"
+]
+},
+{
+"who": "n",
+"text": "A Citadel trader blocked the road to the *superday*.",
+"files": [
+"rp_5aaed6910b4f"
+]
+},
+{
+"who": "tr",
+"text": "Nobody gets past *me*.",
+"files": [
+"mafia_4769f07326dc"
+]
+},
+{
+"who": "n",
+"text": "Renn didn't stop walking. He didn't take his hands *out*.",
+"files": [
+"rp_05065dbebc49"
+]
+},
+{
+"who": "n",
+"text": "He tapped the road with his *boot*. Once.",
+"files": [
+"rp_8b1b0355093b"
+]
+},
+{
+"who": "n",
+"text": "The earth split in *two*.",
+"files": [
+"rp_0f6fd4b15aca"
+]
+},
+{
+"who": "n",
+"text": "Right down the middle of the *road*.",
+"files": [
+"rp_0b86e1ec1956"
+]
+},
+{
+"who": "n",
+"text": "The trader on one side. The office on the *other*.",
+"files": [
+"rp_293e20164a91"
+]
+},
+{
+"who": "tr",
+"text": "How am I meant to get to *work*?",
+"files": [
+"mafia_97a591754326"
+]
+},
+{
+"who": "renn",
+"text": "The long *way*.",
+"files": [
+"deep_11bc51d1c10d"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "The fast way in is practice. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_47e2133709e4"
+]
+}
+]
+},
+{
+"id": "RN12",
+"slug": "renn-never-trust-the-model-over-him",
+"firm": "Two Sigma",
+"title": "NEVER BET AGAINST RENN",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"q": "german"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never bet against *Renn*.",
+"files": [
+"rp_610a319c7845"
+]
+},
+{
+"who": "n",
+"text": "A meteor was heading straight for the *town*.",
+"files": [
+"rp_59f020f6fd31"
+]
+},
+{
+"who": "q",
+"text": "Two Sigma's model says ninety-nine per cent it *hits*.",
+"files": [
+"german_6fe7c803320f"
+]
+},
+{
+"who": "n",
+"text": "Everyone *ran*.",
+"files": [
+"rp_9dbda5fbd926"
+]
+},
+{
+"who": "n",
+"text": "Renn stayed. Hands in his *pockets*. He looked *up*.",
+"files": [
+"rp_f2507323d1a0"
+]
+},
+{
+"who": "n",
+"text": "The meteor *stopped*. In the middle of the *sky*.",
+"files": [
+"rp_b011c85cbdc5"
+]
+},
+{
+"who": "n",
+"text": "Then it turned round, and went back where it came *from*.",
+"files": [
+"rp_259ccacf90e6"
+]
+},
+{
+"who": "q",
+"text": "That's... the one per *cent*?",
+"files": [
+"german_c5f9fbd169d4"
+]
+},
+{
+"who": "renn",
+"text": "That's *me*.",
+"files": [
+"deep_fb2974c11536"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Know the odds. Then beat them. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_7c485d10f282"
+]
+}
+]
+},
+{
+"id": "RN13",
+"slug": "renn-never-tell-him-to-run",
+"firm": "Optiver",
+"title": "NEVER TELL RENN TO RUN",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"a": "cock"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never tell Renn to *run*.",
+"files": [
+"rp_7f6a82f29109"
+]
+},
+{
+"who": "n",
+"text": "The Optiver office was right by the *sea*.",
+"files": [
+"rp_89d60497ada5"
+]
+},
+{
+"who": "n",
+"text": "One morning, the sea stood up. A wave, taller than the *building*.",
+"files": [
+"rp_d85e8c20620a"
+]
+},
+{
+"who": "a",
+"text": "Renn! *Run*!",
+"files": [
+"cock_d55b75290ff3"
+]
+},
+{
+"who": "n",
+"text": "Renn didn't run. Renn doesn't *run*.",
+"files": [
+"rp_6372475764c0"
+]
+},
+{
+"who": "n",
+"text": "He looked at the wave. The wave froze *solid*.",
+"files": [
+"rp_1e2ae463fbd6"
+]
+},
+{
+"who": "n",
+"text": "He walked underneath it, to his *desk*.",
+"files": [
+"rp_ddb1f746b9e6"
+]
+},
+{
+"who": "a",
+"text": "You could've *died*!",
+"files": [
+"cock_7e9b8af2cd1f"
+]
+},
+{
+"who": "renn",
+"text": "I was *early*.",
+"files": [
+"deep_28d7985e7e49"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Stay calm under pressure. Practise it. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_1b87c2a27141"
+]
+}
+]
+},
+{
+"id": "RN14",
+"slug": "renn-never-have-a-staring-contest",
+"firm": "Jane Street",
+"title": "NEVER OUTSTARE RENN",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"int": "scot"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never try to outstare *Renn*.",
+"files": [
+"rp_13e1e47ca821"
+]
+},
+{
+"who": "n",
+"text": "A Jane Street interviewer *tried*.",
+"files": [
+"rp_ee89a11a82e2"
+]
+},
+{
+"who": "int",
+"text": "First to blink loses the *job*.",
+"files": [
+"scot_3a0c92702bd3"
+]
+},
+{
+"who": "n",
+"text": "An hour. Two *hours*.",
+"files": [
+"rp_279ce0f712a4"
+]
+},
+{
+"who": "n",
+"text": "The interviewer's eyes *watered*. Renn's didn't *move*.",
+"files": [
+"rp_d13e31fedceb"
+]
+},
+{
+"who": "n",
+"text": "Then Renn blinked. *Once*.",
+"files": [
+"rp_0a5492e76b71"
+]
+},
+{
+"who": "n",
+"text": "The mountain behind the office cracked *in half*.",
+"files": [
+"rp_741c3541656a"
+]
+},
+{
+"who": "int",
+"text": "You... blinked. You *lose*.",
+"files": [
+"scot_b2516fb07ab4"
+]
+},
+{
+"who": "renn",
+"text": "Look *behind* you.",
+"files": [
+"deep_b33c635f2be0"
+]
+},
+{
+"who": "n",
+"text": "They gave him the job. And a new *mountain*.",
+"files": [
+"rp_71ae5a75e88d"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Interviews are staring contests. Win yours. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_6bb566d93683"
+]
+}
+]
+},
+{
+"id": "RN15",
+"slug": "renn-never-ask-him-to-open-the-vault",
+"firm": "Morgan Stanley",
+"title": "NEVER ASK RENN TO OPEN THE VAULT",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"md": "grandpa"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never ask Renn to open a *door*.",
+"files": [
+"rp_8b55dd6e0fcb"
+]
+},
+{
+"who": "n",
+"text": "Morgan Stanley's vault jammed on his first *day*.",
+"files": [
+"rp_e3eba6a13a9e"
+]
+},
+{
+"who": "md",
+"text": "Give it a pull, would you?",
+"files": [
+"grandpa_e125896aa1da"
+]
+},
+{
+"who": "renn",
+"text": "My hands are *busy*.",
+"files": [
+"deep_e16fcb8cf118"
+]
+},
+{
+"who": "md",
+"text": "Busy *doing* what?",
+"files": [
+"grandpa_e0b83f6d7b98"
+]
+},
+{
+"who": "renn",
+"text": "Being in my *pockets*.",
+"files": [
+"deep_45d496b01130"
+]
+},
+{
+"who": "n",
+"text": "He looked at the vault door. Just *looked*.",
+"files": [
+"rp_e6abb89d2b4d"
+]
+},
+{
+"who": "n",
+"text": "It came off its hinges, and fell *flat*.",
+"files": [
+"rp_b486486fe50d"
+]
+},
+{
+"who": "n",
+"text": "Then the wall behind it fell *over*. Out of *respect*.",
+"files": [
+"rp_8badd86e012c"
+]
+},
+{
+"who": "md",
+"text": "I said *pull*.",
+"files": [
+"grandpa_cec0e8e92dd8"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Some doors open with practice. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_d0846182f83a"
+]
+}
+]
+},
+{
+"id": "RN16",
+"slug": "renn-never-ask-him-to-clap",
+"firm": "McKinsey",
+"title": "NEVER ASK RENN TO CLAP",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"p": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never ask Renn to *clap*.",
+"files": [
+"rp_608c6c3bf164"
+]
+},
+{
+"who": "n",
+"text": "The McKinsey partner finished her *slides*.",
+"files": [
+"rp_116578401acf"
+]
+},
+{
+"who": "n",
+"text": "Everyone *clapped*. Except Renn.",
+"files": [
+"rp_756b13ac3302"
+]
+},
+{
+"who": "p",
+"text": "Renn. Clap.",
+"files": [
+"liz_526d1b244585"
+]
+},
+{
+"who": "n",
+"text": "Renn didn't take his hands *out*. He nodded. *Once*.",
+"files": [
+"rp_0c578a277788"
+]
+},
+{
+"who": "n",
+"text": "The sound of one clap went through the *building*.",
+"files": [
+"rp_e0fbcfe3c435"
+]
+},
+{
+"who": "n",
+"text": "Every window in the street *shattered*.",
+"files": [
+"rp_3d2a528486c5"
+]
+},
+{
+"who": "n",
+"text": "The projector turned itself *off*.",
+"files": [
+"rp_1ca821e6f6b4"
+]
+},
+{
+"who": "p",
+"text": "...Thank you?",
+"files": [
+"liz_592cfb0de460"
+]
+},
+{
+"who": "renn",
+"text": "*Good* slides.",
+"files": [
+"deep_827820c74a2d"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Want the room on your side? Comment *SimplyTK* below for the link.",
+"files": [
+"rp_41695cf34ad9"
+]
+}
+]
+},
+{
+"id": "RN17",
+"slug": "renn-never-tell-him-the-bridge-is-out",
+"firm": "BlackRock",
+"title": "NEVER TELL RENN THE BRIDGE IS OUT",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"g": "jack"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never tell Renn the bridge is *out*.",
+"files": [
+"rp_49394b42d5c4"
+]
+},
+{
+"who": "n",
+"text": "The bridge to BlackRock fell into the river that *morning*.",
+"files": [
+"rp_12eb85452944"
+]
+},
+{
+"who": "g",
+"text": "Bridge is out, mate. Nobody's crossing *today*.",
+"files": [
+"jack_dd14f9a36adb"
+]
+},
+{
+"who": "n",
+"text": "Renn kept *walking*.",
+"files": [
+"rp_b643f4bd4302"
+]
+},
+{
+"who": "n",
+"text": "Off the edge. Into the *air*.",
+"files": [
+"rp_146fd99b3c34"
+]
+},
+{
+"who": "n",
+"text": "The broken pieces rose up out of the river to meet his *boots*. One step at a *time*.",
+"files": [
+"rp_8bdab52e36a5"
+]
+},
+{
+"who": "n",
+"text": "Behind him, they fell back *down*.",
+"files": [
+"rp_0539116a6ef7"
+]
+},
+{
+"who": "g",
+"text": "How did you *do* that?",
+"files": [
+"jack_3e1496bbd0bf"
+]
+},
+{
+"who": "renn",
+"text": "Do *what*?",
+"files": [
+"deep_3148c37292a0"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Don't wait for the bridge. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_8e060b91db4d"
+]
+}
+]
+},
+{
+"id": "RN18",
+"slug": "renn-never-ask-him-to-help-you-move",
+"firm": "Jane Street",
+"title": "NEVER ASK RENN TO HELP YOU MOVE",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"b": "southern"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never ask Renn to help you *move*.",
+"files": [
+"rp_9d38319983c7"
+]
+},
+{
+"who": "n",
+"text": "Jane Street was moving office. Everyone was carrying *boxes*.",
+"files": [
+"rp_35386547c73d"
+]
+},
+{
+"who": "b",
+"text": "Renn! Grab a *box*!",
+"files": [
+"southern_66c9c8e5cd80"
+]
+},
+{
+"who": "n",
+"text": "Renn didn't take his hands out of his *pockets*.",
+"files": [
+"rp_8d8d27380c44"
+]
+},
+{
+"who": "n",
+"text": "He looked at the *building*.",
+"files": [
+"rp_4cd8b8f60559"
+]
+},
+{
+"who": "n",
+"text": "The whole office lifted off the ground. Boxes, desks and *people*.",
+"files": [
+"rp_8e359f08222d"
+]
+},
+{
+"who": "n",
+"text": "It floated across town, and landed by the *river*.",
+"files": [
+"rp_6c7f820ae2bc"
+]
+},
+{
+"who": "b",
+"text": "We only needed the *boxes* moving.",
+"files": [
+"southern_b885538c7250"
+]
+},
+{
+"who": "renn",
+"text": "Better *view*.",
+"files": [
+"deep_5cd98cff475f"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Work smarter, not harder. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_fa26647d6d60"
+]
+}
+]
+},
+{
+"id": "RN19",
+"slug": "renn-never-tell-him-to-smile",
+"firm": "Goldman Sachs",
+"title": "NEVER TELL RENN TO SMILE",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"ph": "jack"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never tell Renn to *smile*.",
+"files": [
+"rp_177ef3db33ad"
+]
+},
+{
+"who": "n",
+"text": "Goldman Sachs was taking the new analyst *photo*.",
+"files": [
+"rp_4565dcc83946"
+]
+},
+{
+"who": "ph",
+"text": "Everybody smile! Renn! *Smile*!",
+"files": [
+"jack_07340521770b"
+]
+},
+{
+"who": "n",
+"text": "It was minus ten. Grey sky. Snow on *everything*.",
+"files": [
+"rp_fc243288c2dc"
+]
+},
+{
+"who": "n",
+"text": "Renn smiled. A *little*.",
+"files": [
+"rp_ba6e0bcec570"
+]
+},
+{
+"who": "n",
+"text": "The clouds moved out of the *way*. The snow *melted*.",
+"files": [
+"rp_81fe650d1405"
+]
+},
+{
+"who": "n",
+"text": "Flowers came up across the whole *valley*.",
+"files": [
+"rp_73f0396d2bca"
+]
+},
+{
+"who": "n",
+"text": "The camera couldn't take it. It *exploded*.",
+"files": [
+"rp_b64d27f7a762"
+]
+},
+{
+"who": "ph",
+"text": "We'll... just use last year's.",
+"files": [
+"jack_626432de517d"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "First impressions count. Practise yours. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_ea5463a68d78"
+]
+}
+]
+},
+{
+"id": "RN20",
+"slug": "renn-never-call-him-lazy",
+"firm": "Deloitte",
+"title": "NEVER CALL RENN LAZY",
+"voices": {
+"n": "calm",
+"renn": "deep",
+"mg": "mafia"
+},
+"lines": [
+{
+"who": "n",
+"text": "In this town, you never call Renn *lazy*.",
+"files": [
+"rp_653926c97a05"
+]
+},
+{
+"who": "n",
+"text": "A Deloitte manager walked past his desk at *five*.",
+"files": [
+"rp_ca20c30775bd"
+]
+},
+{
+"who": "mg",
+"text": "You haven't done a thing *all* day.",
+"files": [
+"mafia_a7934da75a71"
+]
+},
+{
+"who": "n",
+"text": "Renn didn't look *up*.",
+"files": [
+"rp_7218c2459f20"
+]
+},
+{
+"who": "renn",
+"text": "Look *outside*.",
+"files": [
+"deep_050d4d9f452f"
+]
+},
+{
+"who": "n",
+"text": "The snow was cleared off every road in *town*.",
+"files": [
+"rp_716dda215ae7"
+]
+},
+{
+"who": "n",
+"text": "The river was *straight*. The mountain had moved, for a better *view*.",
+"files": [
+"rp_cf7ee436a70c"
+]
+},
+{
+"who": "mg",
+"text": "That was... *you*?",
+"files": [
+"mafia_6bc21432a3a3"
+]
+},
+{
+"who": "renn",
+"text": "That was *lunch*.",
+"files": [
+"deep_9e08170ed06a"
+]
+},
+{
+"who": "n",
+"text": "And that's *why*.",
+"files": [
+"rp_2164b96949e2"
+]
+},
+{
+"who": "n",
+"text": "Do more than they expect. Comment *SimplyTK* below for the link.",
+"files": [
+"rp_28d8fd64d689"
+]
+}
+]
 }
 ]

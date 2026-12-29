@@ -1,0 +1,143 @@
+# RN11 | renn-never-stand-in-his-way | Citadel | NEVER STAND IN RENN'S WAY
+voices n=calm renn=deep tr=mafia
+n: In this town, you never stand in Renn's *way*.
+n: A Citadel trader blocked the road to the *superday*.
+tr: Nobody gets past *me*.
+n: Renn didn't stop walking. He didn't take his hands *out*.
+n: He tapped the road with his *boot*. Once.
+n: The earth split in *two*.
+n: Right down the middle of the *road*.
+n: The trader on one side. The office on the *other*.
+tr: How am I meant to get to *work*?
+renn: The long *way*.
+n: And that's *why*.
+n: The fast way in is practice. Comment *SimplyTK* below for the link.
+
+# RN12 | renn-never-trust-the-model-over-him | Two Sigma | NEVER BET AGAINST RENN
+voices n=calm renn=deep q=german
+n: In this town, you never bet against *Renn*.
+n: A meteor was heading straight for the *town*.
+q: Two Sigma's model says ninety-nine per cent it *hits*.
+n: Everyone *ran*.
+n: Renn stayed. Hands in his *pockets*. He looked *up*.
+n: The meteor *stopped*. In the middle of the *sky*.
+n: Then it turned round, and went back where it came *from*.
+q: That's... the one per *cent*?
+renn: That's *me*.
+n: And that's *why*.
+n: Know the odds. Then beat them. Comment *SimplyTK* below for the link.
+
+# RN13 | renn-never-tell-him-to-run | Optiver | NEVER TELL RENN TO RUN
+voices n=calm renn=deep a=cock
+n: In this town, you never tell Renn to *run*.
+n: The Optiver office was right by the *sea*.
+n: One morning, the sea stood up. A wave, taller than the *building*.
+a: Renn! *Run*!
+n: Renn didn't run. Renn doesn't *run*.
+n: He looked at the wave. The wave froze *solid*.
+n: He walked underneath it, to his *desk*.
+a: You could've *died*!
+renn: I was *early*.
+n: And that's *why*.
+n: Stay calm under pressure. Practise it. Comment *SimplyTK* below for the link.
+
+# RN14 | renn-never-have-a-staring-contest | Jane Street | NEVER OUTSTARE RENN
+voices n=calm renn=deep int=scot
+n: In this town, you never try to outstare *Renn*.
+n: A Jane Street interviewer *tried*.
+int: First to blink loses the *job*.
+n: An hour. Two *hours*.
+n: The interviewer's eyes *watered*. Renn's didn't *move*.
+n: Then Renn blinked. *Once*.
+n: The mountain behind the office cracked *in half*.
+int: You... blinked. You *lose*.
+renn: Look *behind* you.
+n: They gave him the job. And a new *mountain*.
+n: And that's *why*.
+n: Interviews are staring contests. Win yours. Comment *SimplyTK* below for the link.
+
+# RN15 | renn-never-ask-him-to-open-the-vault | Morgan Stanley | NEVER ASK RENN TO OPEN THE VAULT
+voices n=calm renn=deep md=grandpa
+n: In this town, you never ask Renn to open a *door*.
+n: Morgan Stanley's vault jammed on his first *day*.
+md: Give it a pull, would you?
+renn: My hands are *busy*.
+md: Busy *doing* what?
+renn: Being in my *pockets*.
+n: He looked at the vault door. Just *looked*.
+n: It came off its hinges, and fell *flat*.
+n: Then the wall behind it fell *over*. Out of *respect*.
+md: I said *pull*.
+n: And that's *why*.
+n: Some doors open with practice. Comment *SimplyTK* below for the link.
+
+# RN16 | renn-never-ask-him-to-clap | McKinsey | NEVER ASK RENN TO CLAP
+voices n=calm renn=deep p=liz
+n: In this town, you never ask Renn to *clap*.
+n: The McKinsey partner finished her *slides*.
+n: Everyone *clapped*. Except Renn.
+p: Renn. Clap.
+n: Renn didn't take his hands *out*. He nodded. *Once*.
+n: The sound of one clap went through the *building*.
+n: Every window in the street *shattered*.
+n: The projector turned itself *off*.
+p: ...Thank you?
+renn: *Good* slides.
+n: And that's *why*.
+n: Want the room on your side? Comment *SimplyTK* below for the link.
+
+# RN17 | renn-never-tell-him-the-bridge-is-out | BlackRock | NEVER TELL RENN THE BRIDGE IS OUT
+voices n=calm renn=deep g=jack
+n: In this town, you never tell Renn the bridge is *out*.
+n: The bridge to BlackRock fell into the river that *morning*.
+g: Bridge is out, mate. Nobody's crossing *today*.
+n: Renn kept *walking*.
+n: Off the edge. Into the *air*.
+n: The broken pieces rose up out of the river to meet his *boots*. One step at a *time*.
+n: Behind him, they fell back *down*.
+g: How did you *do* that?
+renn: Do *what*?
+n: And that's *why*.
+n: Don't wait for the bridge. Comment *SimplyTK* below for the link.
+
+# RN18 | renn-never-ask-him-to-help-you-move | Jane Street | NEVER ASK RENN TO HELP YOU MOVE
+voices n=calm renn=deep b=southern
+n: In this town, you never ask Renn to help you *move*.
+n: Jane Street was moving office. Everyone was carrying *boxes*.
+b: Renn! Grab a *box*!
+n: Renn didn't take his hands out of his *pockets*.
+n: He looked at the *building*.
+n: The whole office lifted off the ground. Boxes, desks and *people*.
+n: It floated across town, and landed by the *river*.
+b: We only needed the *boxes* moving.
+renn: Better *view*.
+n: And that's *why*.
+n: Work smarter, not harder. Comment *SimplyTK* below for the link.
+
+# RN19 | renn-never-tell-him-to-smile | Goldman Sachs | NEVER TELL RENN TO SMILE
+voices n=calm renn=deep ph=jack
+n: In this town, you never tell Renn to *smile*.
+n: Goldman Sachs was taking the new analyst *photo*.
+ph: Everybody smile! Renn! *Smile*!
+n: It was minus ten. Grey sky. Snow on *everything*.
+n: Renn smiled. A *little*.
+n: The clouds moved out of the *way*. The snow *melted*.
+n: Flowers came up across the whole *valley*.
+n: The camera couldn't take it. It *exploded*.
+ph: We'll... just use last year's.
+n: And that's *why*.
+n: First impressions count. Practise yours. Comment *SimplyTK* below for the link.
+
+# RN20 | renn-never-call-him-lazy | Deloitte | NEVER CALL RENN LAZY
+voices n=calm renn=deep mg=mafia
+n: In this town, you never call Renn *lazy*.
+n: A Deloitte manager walked past his desk at *five*.
+mg: You haven't done a thing *all* day.
+n: Renn didn't look *up*.
+renn: Look *outside*.
+n: The snow was cleared off every road in *town*.
+n: The river was *straight*. The mountain had moved, for a better *view*.
+mg: That was... *you*?
+renn: That was *lunch*.
+n: And that's *why*.
+n: Do more than they expect. Comment *SimplyTK* below for the link.
