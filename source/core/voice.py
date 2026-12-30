@@ -98,7 +98,7 @@ def process(name, role, keep=.17, slow=False, aura=False, fast=False, lesson=Fal
 FX = {'phone': 'highpass=f=380,lowpass=f=3300,volume=1.5', 'radio': 'highpass=f=300,lowpass=f=4200,acrusher=level_in=1:level_out=1:bits=12:mode=log:aa=1,volume=1.2', 'hall': 'aecho=0.85:0.6:38|71|113:0.22|0.15|0.09', 'cave': 'aecho=0.8:0.7:60|130|210:0.35|0.25|0.16', 'trailer': 'equalizer=f=110:t=q:w=1:g=5,aecho=0.85:0.6:55|95|160:0.2|0.13|0.08', 'tannoy': 'highpass=f=350,lowpass=f=3600,aecho=0.8:0.6:90|180:0.35|0.2', 'boss': 'equalizer=f=120:t=q:w=1:g=6,aecho=0.8:0.6:25|50:0.35|0.2', 'far': 'lowpass=f=2600,aecho=0.8:0.5:45|90:0.25|0.15,volume=0.8'}
 def fxd(x, f):
     r = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', FX[f], '-ac', '1', '-f', 'f32le', '-'], input=x.astype(np.float32).tobytes(), capture_output=True).stdout; return np.frombuffer(r, np.float32).copy()
-TEASED = {x['id'] for f in glob.glob(os.path.join(R, 'kit', 'short', 'b*', 'info.json')) for x in json.load(open(f, encoding='utf-8')) if x.get('tease')}   # quant reels that end on a teaser line
+TEASED = {x['id'] for f in glob.glob(os.path.join(R, 'kit', 'short', 'b*', 'info.json')) for x in json.load(open(f, encoding='utf-8')) if x.get('tease')}; TEASED |= {i + 'H' for i in TEASED}   # (H: the same reel with a new hook and CTA)   # quant reels that end on a teaser line
 def build(ids):
     S = {s['id']: s for s in json.load(open(os.path.join(R, 'reels', 'scripts.json'), encoding='utf-8'))}; M = json.load(open(os.path.join(B, 'meta.json'))) if os.path.exists(os.path.join(B, 'meta.json')) else {}
     for i in ids:

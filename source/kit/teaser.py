@@ -17,7 +17,8 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W, H, FPS = 1080, 1920, 30
 SPEED = 3.5            # how much faster the next reel's working plays
 HIT = .85              # seconds of success effect at the end
-FONT = os.path.join(R, 'core', 'fonts', 'Anton.ttf')
+SANS = os.environ.get('VARY') == 'font'   # kit/vary.py, variation 6
+FONT = os.path.join(R, 'core', 'fonts', 'Bricolage-800.ttf' if SANS else 'Anton.ttf'); CAPF = os.path.join(R, 'core', 'fonts', 'Bricolage-800.ttf' if SANS else 'lmroman10-bold.otf')
 
 def chain():
     "teased reel -> the reel it teases"
@@ -102,7 +103,7 @@ class Subs:
     shadow, each word dim until it is spoken). One sentence at a time, split in two if it won't fit on one line"""
     def __init__(s, words, T, bw, bh, size=54):
         from PIL import Image, ImageDraw, ImageFilter, ImageFont
-        maxw = bw - 56; font = lambda z: ImageFont.truetype(os.path.join(R, 'core', 'fonts', 'lmroman10-bold.otf'), z)
+        maxw = bw - 56; font = lambda z: ImageFont.truetype(CAPF, z)
         f = font(size); sp = f.getlength(' ') * 1.05; wid = lambda c: sum(f.getlength(x[0]) for x in c) + sp * (len(c) - 1)
         def fit(c):
             if wid(c) <= maxw or len(c) == 1: return [c]
@@ -195,7 +196,7 @@ def remix(i, segs, dur, extra, hold=None):
         if not os.path.exists(cues) or os.path.getmtime(cues) < os.path.getmtime(tj):
             c = subprocess.run(['node', 'core/render.mjs', 'cues', i], cwd=R, check=True, capture_output=True, text=True, encoding='utf-8').stdout; open(cues, 'w', encoding='utf-8').write(c)
         if abs(json.load(open(cues, encoding='utf-8'))['dur'] - dur) > .15: return None
-        out = os.path.join(R, 'build', 'tmp', f'{i}.{"teaser" if hold is None else "cut"}.wav'); sound.mix(i, cues, out, arrange=(segs, HOLD if hold is None else hold, extra)); return out
+        out = os.path.join(R, 'build', 'tmp', f'{i}.{"teaser" if hold is None else "cut"}{os.environ.get("VTAG", "")}.wav'); sound.mix(i, cues, out, arrange=(segs, HOLD if hold is None else hold, extra)); return out
     except Exception as e: print('teaser: could not mix the sound again for', i, '-', str(e)[-200:], flush=True); return None
 def make(mp4, tjson, nxt_mp4, nxt_window, out, rid=None):
     """write out: the reel with the teaser inside its end card (ZL, 30 Dec 15:45): "And that's about it." -> the next reel

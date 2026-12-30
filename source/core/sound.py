@@ -341,7 +341,7 @@ def arranged(x, segs, hold, fade=.03):
 def mix(i, cues, out, arrange=None):
     """arrange = (segs, hold, extra): the voice and effects are cut into those pieces (kit/teaser.py: the teaser sits inside the end card),
     and the music is laid fresh under the new order, so it runs on without a jump (ZL 30 Dec 19:13: the music cut at the preview and the CTA). extra: effects at new times"""
-    c = json.load(open(cues)); v, _ = sf.read(os.path.join(R, 'build', 'voice', i + '.wav')); n = int(c['dur'] * SR); v = np.pad(v, (0, max(0, n - len(v))))[:n] * (0 if os.environ.get('NOVOICE') else 1); m = c.get('music') or 'quirky'; st, gain = (m.split('*') + ['1'])[:2]; bed = np.zeros((2, n))
+    c = json.load(open(cues)); v, _ = sf.read(os.path.join(R, 'build', 'voice', i + '.wav')); n = int(c['dur'] * SR); v = np.pad(v, (0, max(0, n - len(v))))[:n] * (0 if os.environ.get('NOVOICE') else 1); m = os.environ.get('MUSIC') or c.get('music') or 'quirky'; st, gain = (m.split('*') + ['1'])[:2]; bed = np.zeros((2, n))
     if np.abs(v).max() > 0: v = v * 10 ** ((-17.8 - lufs(np.stack([v, v]))) / 20)   # same voice level in every reel, so music and effects always sit the same way under it
     s = np.zeros((2, n + SR * 4))
     vp = loudest(v) if np.abs(v).max() > 0 else -14

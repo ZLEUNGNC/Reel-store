@@ -20,4 +20,6 @@ Draws check pictures and finished reels on the graphics card of ZL's laptop (RTX
 3. If the laptop doesn't answer: `python3 reels/tools/lines.py QQ27`, as before.
 4. When a reel is good, add it to `gpu/queue.txt` (not `queue.txt`, which is the old loop).
 
+**Variations of a finished quant reel** (`kit/vary.py`): `QQ501V` in `gpu/queue.txt` makes seven variants, one change each, in `finished\gpu\variations\QQ501`. On the laptop without Claude: `python kit/vary.py DIR QQ501` (or `QQ501 2,3,7` for some). Only number 4 (new hook and CTA) needs writing first: `reels/vary_hooks.txt`, then `voices/add_vary.py`, push, and `core/voice.py align`.
+
 If the card can't draw a reel, `core/make.py` draws it the old way by itself.

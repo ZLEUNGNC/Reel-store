@@ -13,6 +13,7 @@ S = {s['id']: s for s in json.load(open('reels/scripts.json', encoding='utf-8'))
 try:   # variants cut from finished reels (kit/cut.py, reels/cuts.txt) aren't drawn: the step after drawing makes them
     sys.path.insert(0, 'kit'); import cut as _cut; CUT = _cut.IDS(); ids = [i for i in ids if i not in CUT]
 except Exception: CUT = set()
+VARY = [i[:-1] for i in ids if re.fullmatch(r'QQ\d+V', i)]; ids = [i for i in ids if not re.fullmatch(r'QQ\d+V', i)]   # QQ501V: seven variants of the finished QQ501 (kit/vary.py)
 def renderer():   # the native renderer must run and draw the same picture as the portable one, else use the portable one
     import numpy as np
     got = {}
@@ -90,6 +91,11 @@ if __name__ == '__main__':
     try:   # variants cut from finished reels, music mixed again (kit/cut.py, reels/cuts.txt)
         for x in _cut.pending(OUT): print('cut:', x, flush=True)
     except Exception as e: print('cut step failed:', str(e)[-300:], flush=True)
+    for v in VARY:
+        try:
+            sys.path.insert(0, 'kit'); import vary
+            for x in vary.run(v, OUT): print('variant:', x, flush=True)
+        except Exception as e: print('variation step failed:', str(e)[-300:], flush=True)
     try:   # plain copies of the videos listed in gpu/stage.txt, for checking from the cloud (kit/stage.py)
         import stage
         for x in stage.stage(OUT): print('stage:', x, flush=True)

@@ -85,5 +85,5 @@ export const lesson = d => {
           g.restore(); }
       }
       if (d.over && out > 0) d.over(k); g.restore();
-      const e = fin(g, s, t, { ...(S.fin || {}), rows: d.feats || S.fin.rows }); const U = s.u[q - 1]; const hush = t > U.s - .05 && t < U.e + .25; if (S.capt.plate && t < M.e + .3) { const a = (1 - cl((t - M.e) / .3)) * (t < U.s ? cl((U.s - t) / .2) : cl((t - U.e - .05) / .2)); if (a > 0) { g.save(); g.globalAlpha = a; S.capt.plate(g); g.restore(); } } if (!hush) { const cp = { ...S.capt, num: {} }; say(g, s, t, e > .5 ? { ...cp, sc: null, sw: 0, ...(S.capt2 || {}) } : cp); }
+      const e = fin(g, s, t, { ...(S.fin || {}), rows: s.def.feats || d.feats || S.fin.rows }); const U = s.u[q - 1]; const hush = t > U.s - .05 && t < U.e + .25; if (S.capt.plate && t < M.e + .3) { const a = (1 - cl((t - M.e) / .3)) * (t < U.s ? cl((U.s - t) / .2) : cl((t - U.e - .05) / .2)); if (a > 0) { g.save(); g.globalAlpha = a; S.capt.plate(g); g.restore(); } } if (!hush) { const cp = { ...S.capt, num: {} }; say(g, s, t, e > .5 ? { ...cp, sc: null, sw: 0, ...(S.capt2 || {}) } : cp); }
     } }; };

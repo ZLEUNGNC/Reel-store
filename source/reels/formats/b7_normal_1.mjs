@@ -76,7 +76,7 @@ F.QQ501 = teased({
     if (t < 2.0 || t > U(11) - .85) return;
     const bz = m.boatZ(t), hz = m.hatZ(t), M = m.M(t);
     const hatP = [HX, .2, hz];
-    if (t > m.blow + .5 && t < m.got && !(t >= w(7, 'water') - .1 && t < U(8))) pill(k, 'your hat', Math.min(P(hatP)[0] + 165, 930), P(hatP)[1], 'r', cl((t - m.blow - .5) / .3), 44);
+    if (t > m.blow + .5 && t < m.got && !(t >= w(7, 'water') - .1 && t < U(8))) pill(k, 'your hat', process.env.VARY === 'mirror' ? Math.max(P(hatP)[0] - 165, 150) : Math.min(P(hatP)[0] + 165, 930), P(hatP)[1], 'r', cl((t - m.blow - .5) / .3), 44);
     if (t >= w(2, 'river') && t < w(3, '10') - .3) { const a = P([-1.6, 0, -2.6]), b = P([-1.6, 0, -.9]); k.arrow(a[0], a[1], b[0], b[1], 'b', 13, { k: on('2@against', .4) }); if (t >= w(2, 'against')) pill(k, 'current', a[0], a[1] - 50, 'b', on('2@against', .3), 44); }
     // the clock
     const clock = (str, c, q = 1) => pill(k, str, 880, 560, c, q, 50);
