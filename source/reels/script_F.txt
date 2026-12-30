@@ -21,11 +21,11 @@ n: The gilet. Zipped right up to the chin. Even in the *gym*.
 n: Say "the fund" instead of where you work. Never say *which* fund.
 c: Can't talk about it. *The fund*.
 n: Check your phone like it's the market. It's the group chat. Nobody's *replied*.
-n: Then the guy on the next bench leans over.
+n: Then the guy in the next seat leans over.
 b: Citadel? Lovely. What's thirty seven times *forty three*?
 c: ...I'm on *leave*.
 b: Fifteen ninety one. I'm a *plumber*.
-n: The test is the one bit you can't larp. Eighty questions. All *timed*.
+n: The test is the one bit you can't larp. Every question is *timed*.
 n: Practise the OA your firm actually sends, on SimplyTK. Comment *SimplyTK* below for the link.
 
 # NB03 | larping-goldman | Goldman Sachs | LARPING: GOLDMAN SACHS
@@ -60,12 +60,12 @@ voices n=rp tf=priya pm=mafia
 n: The Tooth Fairy pays a pound a tooth. Everywhere. Except *Citadel*.
 n: She flew into a portfolio manager's flat. Tooth under the pillow. Easy *money*.
 n: He was awake. He's *always* awake.
-pm: A pound? For a *molar*? I'm bidding two *fifty*.
+pm: A pound? For a *molar*? I'm asking two *fifty*.
 tf: It's a pound. It's always been a *pound*.
 pm: Then I'll sell it to *Jane Street*.
 n: By morning, there was a market in teeth. Wisdom teeth at a premium. Baby teeth bundled into *funds*.
 n: She hasn't been back since. She's not allowed to say why. *Compliance*.
-n: You can't haggle with the OA. It's the same test for everyone. Practise the one your firm sends, on SimplyTK. Comment *SimplyTK* below for the link.
+n: You can't haggle with the OA. Practise the one your firm sends, on SimplyTK. Comment *SimplyTK* below for the link.
 
 # NB06 | hrt-cap-at-the-darts | HRT | HRT CAP AT THE DARTS
 voices n=jack b=cock d=sam crowd=crowd
@@ -74,7 +74,7 @@ n: A man dressed as a banana sees the cap.
 b: Hudson River Trading? You're *maths*, then.
 d: I mean... a *bit*.
 b: He's on a hundred and twenty *one*. What's he going for?
-n: Dan freezes. The banana *doesn't*.
+n: Dan stops dead. The banana *doesn't*.
 b: Treble twenty. Leaves sixty one. Treble fifteen. Leaves sixteen. Double *eight*.
 crowd: *Ooooohhhh!*
 n: Darts fans have been doing interview maths in their heads for fifty years. After six *pints*.

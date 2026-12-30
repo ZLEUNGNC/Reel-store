@@ -20,7 +20,7 @@ voices n=priya f=liz
 n: {D E Shaw|D. E. Shaw} asked this question in a real interview.
 n: You and a friend agree to meet at a fountain. You each turn up at a random time between {twelve|12} and {one|1}.
 n: Whoever gets there first waits {fifteen|15} minutes. If the other one hasn't come, they leave.
-n: What's the chance you meet?
+n: What's the chance you see each other?
 n: Pause the video, put your answer in the comments, and follow for more puzzles.
 n: Draw a square. Your time goes along the bottom, and your friend's goes up the side. Every dot is one way the day can go.
 n: You meet if you arrive within {fifteen|15} minutes of each other. That's a strip down the middle.

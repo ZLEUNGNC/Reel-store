@@ -28,6 +28,6 @@ n: Half the time they pick jar {one|1}. That's red for certain.
 n: The other half, they pick jar {two|2}. That's {forty nine|49} out of {ninety nine|99}. Just under half.
 n: So altogether, that's a half, plus a quarter, near enough.
 n: So the answer is {one|1} red on its own. That's about {seventy five|75} per cent.
-j: My jar's very lonely.
+j: It's very lonely in this jar.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
 n: The how drops next. Follow so you don't miss it.

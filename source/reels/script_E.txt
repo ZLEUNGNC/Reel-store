@@ -317,7 +317,7 @@ n: Comps value a company by looking at similar ones that already have a *price*.
 n: It's how estate agents price a house. The three on your street sold for about the same. So yours is probably close.
 n: For companies, you compare a multiple. A common one is enterprise value, divided by *EBITDA*.
 n: Say three coffee chains are each worth about ten times their EBITDA.
-n: Our coffee shop makes a hundred and fifty thousand pounds of EBITDA. Ten times that is about *one and a half million*.
+n: Our coffee shop makes a hundred and fifty thousand pounds of EBITDA. Ten times that is *one and a half million*.
 n: It's fast, and it shows what the market is paying *right now*.
 n: The skill is picking the right comparisons. A coffee chain isn't a tech company, even if it has an *app*.
 n: Bankers usually show comps and a DCF *side by side*, and see where they agree.

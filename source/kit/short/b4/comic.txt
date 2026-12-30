@@ -20,4 +20,4 @@ Half the time they pick jar 1. That's red for certain.
 The other half, they pick jar 2. That's 49 out of 99. Just under half.
 So altogether, that's a half, plus a quarter, near enough.
 So the answer is 1 red on its own. That's about 75 per cent.
-j: My jar's very lonely.
+j: It's very lonely in this jar.

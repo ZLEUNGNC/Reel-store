@@ -13,7 +13,7 @@ p: Y'all are letting the heat out.
 ## 516 A DE | Meet me at the fountain | f=liz
 You and a friend agree to meet at a fountain. You each turn up at a random time between 12 and 1.
 Whoever gets there first waits 15 minutes. If the other one hasn't come, they leave.
-? What's the chance you meet?
+? What's the chance you see each other?
 Draw a square. Your time goes along the bottom, and your friend's goes up the side. Every dot is one way the day can go.
 You meet if you arrive within 15 minutes of each other. That's a strip down the middle.
 Look at the 2 corners outside it. Each one's a triangle, 3 quarters wide and 3 quarters tall.
