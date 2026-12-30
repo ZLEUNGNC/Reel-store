@@ -10,6 +10,9 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R); PY
 if no: sys.exit('\n'.join(no))
 CPU = os.cpu_count() or 2
 S = {s['id']: s for s in json.load(open('reels/scripts.json', encoding='utf-8'))}; subprocess.run(['node', 'core/render.mjs', 'meta'], check=True); M = json.load(open('build/meta.json')); ids = [i for i in S if i in M] if sys.argv[1] == 'all' else sys.argv[1].split(','); OUT = os.path.join(os.environ.get('OUTDIR', 'finished'), *(['gpu'] if os.environ.get('GPU') else [])); os.makedirs(OUT, exist_ok=True); os.makedirs('build/tmp', exist_ok=True); W = int(os.environ.get('W') or (2 if CPU <= 4 else min(16, CPU // 2)))
+try:   # variants cut from finished reels (kit/cut.py, reels/cuts.txt) aren't drawn: the step after drawing makes them
+    sys.path.insert(0, 'kit'); import cut as _cut; CUT = _cut.IDS(); ids = [i for i in ids if i not in CUT]
+except Exception: CUT = set()
 def renderer():   # the native renderer must run and draw the same picture as the portable one, else use the portable one
     import numpy as np
     got = {}
@@ -84,6 +87,9 @@ if __name__ == '__main__':
         sys.path.insert(0, 'kit'); import teaser
         for x in teaser.pending(OUT): print('teaser:', x, flush=True)
     except Exception as e: print('teaser step failed:', str(e)[-300:], flush=True)
+    try:   # variants cut from finished reels, music mixed again (kit/cut.py, reels/cuts.txt)
+        for x in _cut.pending(OUT): print('cut:', x, flush=True)
+    except Exception as e: print('cut step failed:', str(e)[-300:], flush=True)
     try:   # a sorted copy of each batch, one folder per type, inside the finished folder (kit/sort.py)
         import sort
         for x in sort.sort(OUT): print('sorted:', x, flush=True)

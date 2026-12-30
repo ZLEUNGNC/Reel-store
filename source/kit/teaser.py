@@ -123,7 +123,7 @@ def split_at(i, t, mp4):
     return c1, quiet(mp4, max(c1 + .02, w[n][0] - .3), w[n][0] + .02)   # ...and back in just before "Over", so the old caption barely shows
 
 FADE, HOLD = .03, .6      # tiny sound fades at each join; the end card holds this long after the last word
-def remix(i, segs, dur, extra):
+def remix(i, segs, dur, extra, hold=None):
     """the reel's sound mixed again from its voice track and effects, cut into segs, with one unbroken music bed under it (core/sound.py).
     None if the voice track or the cues are missing or don't match the video, so make() falls back to cutting the finished sound"""
     try:
@@ -133,7 +133,7 @@ def remix(i, segs, dur, extra):
         if not os.path.exists(cues) or os.path.getmtime(cues) < os.path.getmtime(tj):
             c = subprocess.run(['node', 'core/render.mjs', 'cues', i], cwd=R, check=True, capture_output=True, text=True, encoding='utf-8').stdout; open(cues, 'w', encoding='utf-8').write(c)
         if abs(json.load(open(cues, encoding='utf-8'))['dur'] - dur) > .15: return None
-        out = os.path.join(R, 'build', 'tmp', f'{i}.teaser.wav'); sound.mix(i, cues, out, arrange=(segs, HOLD, extra)); return out
+        out = os.path.join(R, 'build', 'tmp', f'{i}.{"teaser" if hold is None else "cut"}.wav'); sound.mix(i, cues, out, arrange=(segs, HOLD if hold is None else hold, extra)); return out
     except Exception as e: print('teaser: could not mix the sound again for', i, '-', str(e)[-200:], flush=True); return None
 def make(mp4, tjson, nxt_mp4, nxt_window, out, rid=None):
     """write out: the reel with the teaser inside its end card (ZL, 30 Dec 15:45): "And that's about it." -> the next reel

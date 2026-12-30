@@ -1,0 +1,2 @@
+# Variants cut from finished reels (kit/cut.py): NEW SRC LINE [LINE ...] drops those spoken lines from SRC's video. SRC stays as it is.
+OL01AB OL01A 2    # variant B (ZL 30 Dec 19:48): no "268 of the best teenagers..." line, straight from "IMO?" to "Here it is."

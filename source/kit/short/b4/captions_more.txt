@@ -75,5 +75,4 @@ OL12A|five dots, one ball, one clever cut. part 1|putnam geometry olympiad maths
 OL12B|the whole trick is where you cut. part 2|putnam geometry olympiad maths
 OL13A|everyone thought the answer was obvious. part 1|cambridge puzzle geometry maths
 OL13B|how to outrun a lion forever. part 2|cambridge puzzle geometry maths
-OL14A|the very first imo problem ever set. part 1|imo puzzle numbertheory maths
-OL14B|it fits in two lines. part 2|imo puzzle numbertheory maths
+OL01AB|four professors, six hours, zero solutions. part 1 (variant b)|imo olympiad numbertheory maths
