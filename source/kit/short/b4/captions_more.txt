@@ -1,0 +1,77 @@
+# b4 captions for the lessons, normal reels, mog battles and two-part problems: ID|caption|tags (kit/tracker_b4.py adds #simplytk.com and the firm's tag)
+LT01|part 1 of 16 of becoming a quant trader. every bet has a price|quanttrader expectedvalue probability
+LT02|part 2 of 16. the shortcut that makes scary questions easy|quanttrader probability interviewprep
+LT03|part 3 of 16. same average, very different ride|quanttrader variance statistics
+LT04|part 4 of 16. they don't guess where the price goes. they just quote both sides|quanttrader marketmaking trading
+LT05|part 5 of 16. the interview question that sounds like small talk|quanttrader makeamarket interviewprep
+LT06|part 6 of 16. one new fact changes the whole answer|quanttrader probability interviewprep
+LT07|part 7 of 16. the test came back positive. don't panic yet|quanttrader bayes probability
+LT08|part 8 of 16. an edge is useless if you bet the wrong amount|quanttrader kelly riskmanagement
+LT09|part 9 of 16. the right, but never the duty|quanttrader options trading
+LR01|part 1 of 16 of becoming a quant researcher. find the pattern before anyone else does|quantresearcher datascience quant
+LR02|part 2 of 16. one billionaire walks in and the average stops meaning anything|quantresearcher statistics datascience
+LR03|part 3 of 16. ice cream doesn't cause sunburn|quantresearcher correlation statistics
+LR04|part 4 of 16. the best straight line through the mess|quantresearcher regression statistics
+LR05|part 5 of 16. a perfect fit is usually a bad sign|quantresearcher overfitting machinelearning
+LR06|part 6 of 16. a return means nothing until you know the risk|quantresearcher sharperatio riskmanagement
+LR07|part 7 of 16. why everything ends up a bell curve|quantresearcher normaldistribution statistics
+LR08|part 8 of 16. your backtest is lying to you|quantresearcher backtesting trading
+LB01|part 1 of 16 of becoming an investment banker. what the job actually is|investmentbanking ib finance
+LB02|part 2 of 16. every company tells its story three ways|investmentbanking accounting financialstatements
+LB03|part 3 of 16. the profit number bankers actually quote|investmentbanking ebitda accounting
+LB04|part 4 of 16. what it really costs to buy the whole company|investmentbanking enterprisevalue valuation
+LB05|part 5 of 16. why £100 today beats £100 next year|investmentbanking finance valuation
+LB06|part 6 of 16. a company is worth its future, in today's money|investmentbanking dcf valuation
+LB07|part 7 of 16. price it like the ones next door|investmentbanking comps valuation
+LB08|part 8 of 16. how to buy a company with mostly borrowed money|investmentbanking lbo privateequity
+NB01|step one: buy the hoodie. step five: take it off|larping 1v1 quant
+NB02|the test is the one bit you can't larp|larping oaprep onlineassessment
+NB03|it's very passionate|larping cvrater investmentbanking
+NB04|he goes to optiver now. they let him say the ten|newyearseve climb mentalmaths
+NB05|she's not allowed to say why. compliance|toothfairy oaprep onlineassessment
+NB06|forty five seconds a day, son|darts climb mentalmaths
+NB07|she never found her coat|januarysales oaprep mentalmaths
+NB08|the bag was full of cheese he didn't want|boroughmarket climb mentalmaths
+NB09|and you? you're on the sofa. for now|flatmates oaprep internship students
+NB10|you did the bibliography|groupproject cvrater university students
+NB11|only one of these resolutions actually works|newyearsresolutions climb mentalmaths students
+NB12|nobody will tell you where your actual desk is|firstday 1v1 internship
+NB13|never bet a trader on lunch|firstday climb mentalmaths
+NB14|careful what you slag off. they probably own it|firstday cvrater internship
+NB15|i've told the vicar|proudparents 1v1 internship
+NB16|eighty questions. eight minutes. go to sleep|oaprep onlineassessment internship
+NB17|lost by one. never again|1v1 mentalmaths students quant
+NB18|comment your score out of seven|playalong climb mentalmaths
+NB19|mum. it's an application|unilife cvrater internship
+805|four years of rowing and he's never once seen where he's going|mogbattle oxford imperial mogging
+806|the bridge has bolts, hugo|mogbattle cambridge lse mogging
+807|it's woxbridge, actually|mogbattle cambridge warwick mogging
+808|she didn't even put her glasses on|mogbattle oxford warwick mogging
+809|they're waiting for spring|mogbattle kings imperial mogging
+810|he's mogging a bookshelf|mogbattle ucl lse mogging
+OL01A|four professors, six hours, zero solutions. part 1|imo olympiad numbertheory maths
+OL01B|the solution that beat four professors. part 2|imo olympiad numbertheory maths
+OL02A|390 of the best teenagers in the world scored zero. part 1|imo olympiad geometry maths
+OL02B|how the windmill keeps turning forever. part 2|imo olympiad geometry maths
+OL03A|how many ways can the trick work? part 1|imo olympiad combinatorics maths
+OL03B|the magic is just maths. part 2|imo olympiad combinatorics maths
+OL04A|more than seven in ten scored zero on this. part 1|imo olympiad puzzle maths
+OL04B|three colours settle it. part 2|imo olympiad puzzle maths
+OL05A|four random dots on a ball. what are the odds? part 1|putnam probability geometry maths
+OL05B|everyone says half. part 2|putnam probability geometry maths
+OL06A|change one number and nobody on earth knows the answer. part 1|putnam ramseytheory combinatorics maths
+OL06B|every party of six has a secret. part 2|putnam ramseytheory combinatorics maths
+OL07A|the answer has 315 digits. part 1|imo olympiad numbertheory maths
+OL07B|why three is the magic number. part 2|imo olympiad numbertheory maths
+OL08A|only 12 of 210 got full marks. part 1|imo olympiad algebra maths
+OL08B|it always stops. here's the proof. part 2|imo olympiad algebra maths
+OL09A|five trillion ways to pick, and it works every time. part 1|imo olympiad pigeonhole maths
+OL09B|more pigeons than holes. part 2|imo olympiad pigeonhole maths
+OL10A|over ninety years old, and still not fully solved. part 1|erdos geometry olympiad maths
+OL10B|why it's called the happy ending problem. part 2|erdos geometry olympiad maths
+OL11A|drop a needle, find pi. part 1|buffonsneedle pi probability maths
+OL11B|3408 drops. suspiciously perfect. part 2|buffonsneedle pi probability maths
+OL12A|five dots, one ball, one clever cut. part 1|putnam geometry olympiad maths
+OL12B|the whole trick is where you cut. part 2|putnam geometry olympiad maths
+OL13A|everyone thought the answer was obvious. part 1|cambridge puzzle geometry maths
+OL13B|how to outrun a lion forever. part 2|cambridge puzzle geometry maths

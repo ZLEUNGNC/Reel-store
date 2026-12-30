@@ -13,7 +13,7 @@ for x in I:
     i=x['id']
     if i not in CAP: bad.append(i); continue
     c,t=CAP[i]; f=f'build/timing/{i}.json'; d=max(u['e'] for u in json.load(open(f))['u'])+1.1 if os.path.exists(f) else None
-    r=by.get(i) or dict.fromkeys(T[0],''); r.update(id=i,file=f"{i}-{S[i]['slug']}.mp4",format='Quant question: '+NAME[x['style']],variant=x['cta'],cta=CTA[x['cta']],simplytk_feature=', '.join(F.get(i) or []),firm=x['firm'],length=f'{round(d)}s' if d else '',caption=f"{c} #simplytk.com #{TAG.get(x['firm'],re.sub(r'[^a-z0-9]','',x['firm'].lower()))} #brainteaser "+' '.join('#'+z for z in t))
+    r=by.get(i) or dict.fromkeys(T[0],''); r.update(id=i,file=f"{i}-{S[i]['slug']}.mp4",format='Quant question: '+NAME[x['style']],variant=x['cta'],cta=CTA[x['cta']],simplytk_feature=', '.join(F.get(i) or []),firm=x['firm'],length=f'{round(d)}s' if d else '',caption=f"{c} #simplytk.com #{TAG.get(x['firm'],re.sub(r'[^a-z0-9]','',x['firm'].lower()))} "+' '.join('#'+z for z in list(dict.fromkeys(['brainteaser']+t+['quant']))[:3]))
     r['status']=r['status'] or 'waiting to be drawn'
     if i not in by: T.append(r); by[i]=r; n+=1
 w=csv.DictWriter(open(p,'w',newline='',encoding='utf-8-sig'),fieldnames=list(T[0])); w.writeheader(); w.writerows(T)
