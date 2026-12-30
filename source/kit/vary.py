@@ -1,6 +1,6 @@
 """The variation engine (ZL 30 Dec 21:43): seven variants of one finished quant reel, one change each. The prime reel is never touched.
   python3 kit/vary.py DIR QQ501          all seven        python3 kit/vary.py DIR QQ501 2,3,7     only these
-DIR is the finished folder (finished/gpu). Or put QQ501V in gpu/queue.txt (QQ501V#2 does it again): core/make.py calls run() after drawing.
+DIR is the finished folder (finished/gpu). Or put QQ501V in gpu/queue.txt (QQ501V#2 does it again, QQ501V5 makes only number 5): core/make.py calls run() after drawing.
 Out: DIR/variations/QQ501/QQ501-0-prime.mp4 (a copy) and QQ501-1-mirrored.mp4 ... QQ501-7-brighter.mp4
   1 mirrored    drawn again: the scene and the labels pinned to it swap sides, words still read properly (core/gfx.mjs, VARY=mirror)
   2 speed       1.1x, voice keeps its pitch
@@ -10,7 +10,7 @@ Out: DIR/variations/QQ501/QQ501-0-prime.mp4 (a copy) and QQ501-1-mirrored.mp4 ..
   6 font        drawn again in a modern sans (VARY=font)
   7 brighter    gamma up
 Only number 4 needs somebody to write something. Everything else is code on this computer."""
-import glob, json, os, shutil, subprocess, sys, time
+import glob, json, os, shutil, subprocess, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(R, 'kit')); PY = sys.executable
 import teaser
@@ -32,6 +32,9 @@ def _tease(src, i, out):
 def cues(i):
     f = os.path.join(R, 'build', 'tmp', f'{i}.json'); c = sh(['node', 'core/render.mjs', 'cues', i])
     open(f, 'w', encoding='utf-8').write(c); return f
+PREVIEW = threading.Lock()   # the preview step holds a gigabyte or two of pictures, so one at a time
+def lengths(p):
+    j = json.loads(sh(['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_type,duration', '-of', 'json', p]))['streams']; return [float(next(s['duration'] for s in j if s['codec_type'] == t)) for t in ('video', 'audio')]
 def one(k, i, prime, src, D, tmp, out):
     fin = lambda a, vf, af: sh(['ffmpeg', '-v', 'error', '-y', '-i', a, *(['-vf', vf] if vf else []), *(['-af', af, '-c:a', 'aac', '-b:a', '256k'] if af else ['-c:a', 'copy']), *(X264 if vf else ['-c:v', 'copy']), *META, out])
     if k == 2: return fin(prime, f'setpts=PTS/{SPEED},fps=30', f'atempo={SPEED}')
@@ -50,7 +53,12 @@ def one(k, i, prime, src, D, tmp, out):
         else: env['VARY'] = {1: 'mirror', 6: 'font'}[k]
         sh(['node', 'gpu/draw.mjs', 'video', j, v], **env)
         sh(['ffmpeg', '-v', 'error', '-y', '-i', v, '-i', wav or src, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', *(['-c:a', 'aac', '-b:a', '256k'] if wav else ['-c:a', 'copy']), base])
-    t = os.path.join(tmp, f'{k}.t.mp4'); sh([PY, 'kit/vary.py', '--tease', base, j, t], **env); fin(t, None, None)
+    t = os.path.join(tmp, f'{k}.t.mp4'); 
+    for n in range(2):   # once (30 Dec) the preview's pictures went missing without an error, so the lengths are compared and it is made again
+        with PREVIEW: sh([PY, 'kit/vary.py', '--tease', base, j, t], **env)
+        a, b = lengths(t)
+        if abs(a - b) < .15: return fin(t, None, None)
+    raise RuntimeError(f'picture {a:.2f}s and sound {b:.2f}s do not match, tried twice')
 def run(i, D, ks=None):
     D = os.path.abspath(D); prime = first(os.path.join(D, f'{i}-*.mp4'))
     if not prime: return [f'{i}: not drawn yet, so there is nothing to vary']
@@ -62,6 +70,8 @@ def run(i, D, ks=None):
             if k in (1, 5, 6) and not src: return f'{i}-{k}: skipped, the reel without its preview is not in _teaser_src'
             m = one(k, i, prime, src, D, tmp, part)
             if m and m.startswith('skipped'): return f'{i}-{k}: {m}'
+            a, b = lengths(part)
+            if abs(a - b) >= .15: raise RuntimeError(f'picture {a:.2f}s and sound {b:.2f}s do not match')
             os.replace(part, out); return f'{os.path.basename(out)} ({teaser.probe(out)[0]:.1f}s) made in {time.time() - t:.0f}s'
         except Exception as e: return f'{i}-{k}: FAILED {str(e)[-300:]}'
     with ThreadPoolExecutor(3) as ex: done = list(ex.map(go, ks or range(1, 8)))
