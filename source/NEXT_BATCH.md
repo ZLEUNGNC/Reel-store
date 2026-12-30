@@ -19,3 +19,4 @@ ZL, 28 Dec: **a new chat for each batch**, and **every script checked for missin
 **Limits:** never draw full videos in the cloud, never use his Downloads folder, never touch the Fish key, nothing private in this repo (it's public).
 
 **Laptop folders (ZL 30 Dec 22:55):** `finished\gpu\Reel bank` = made reels no week uses yet; `finished\gpu\sorted\week of ...\Day` = one week each. `kit/sort.py` builds both. New batch: add its ids to `kit/weeks/bank.txt`. New week: a CSV in `kit/weeks` and a line in WEEKS. No new mog battles: 2 of the made ones a week, 1 MIT vs Imperial every other week.
+The ideas for each week are next to its CSV in `kit/weeks` (Excel and JSON). New quants are half our style, half simplytk.quant_uk (ZL 30 Dec 23:03).
