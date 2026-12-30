@@ -1,0 +1,2 @@
+# The GitHub repository new reels are uploaded to (kit/up.py). One name, e.g. reels-week-2027-01-04. No name: Reel-store, branch quant-reels.
+# Reels that are already on quant-reels always stay there.
