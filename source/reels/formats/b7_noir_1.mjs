@@ -110,7 +110,7 @@ const SY = -30;
 F.QQ508 = teased({
   skin: SK.noir, n: 14, ask: 5, feats: ['Probability', 'Interview questions', 'Quant puzzles'], mood: 'stage', look: LOOK, post: noir, music: 'spy*.6', cy: [820, 880, 645], y0: 992, rowZ: 45, rowH: 63,
   facts: [['2@85', '', '85 green'], ['2@15', '', '15 blue'], ['4@80', '', 'right 80 in 100', 'g']],
-  cast: { w: ['s2 h:curly/black lash t:dress/grey l:char f:black nomark', 3.5, -1, -20, { to: 'cam', arm: 'rest' }] }, acts: { 3: 'w:shock@hits, w:point@witness', 13: 'w:smug+hips' },
+  cast: { w: ['s2 h:curly/brown lash t:dress/grey l:char f:black nomark', 3.5, -1, -20, { to: 'cam', arm: 'rest' }] }, acts: { 3: 'w:shock@hits, w:point@witness', 13: 'w:smug+hips' },
   work: [['8@12', 'blue, called blue: {g|12}'], ['9@17', 'green, called blue: {g|17}'], ['10@29', 'she says blue: 12 + 17 = {g|29}'], ['11@12', '12 ÷ 29 ≈ {g|41%}']], answer: ['12@41', '41%'],
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o;
@@ -169,9 +169,9 @@ F.QQ508 = teased({
       if (t >= M.said) k.tag('"it was blue"', P([2.6, SY + 4.75, 0]), 'w', { k: cl((t - M.said) / .3), z: 52 });
       if (t >= M.tests && !past(5)) {
         const q = cl((t - M.tests) / .3);
-        for (let i = 0; i < 10; i++) { const p = P([-3.15 + i * .7, SY + 6.3, 0]), ok = i < 8, a = ok ? M.r80 + i * .05 : M.w20 + (i - 8) * .1; k.disc('', p[0], p[1], 27, '#2a2a2c', { k: q }); if (t >= a) { if (ok) k.tick(p[0], p[1], 15, 'g', cl((t - a) / .25), 8); else k.cross(p[0], p[1], 13, 'w', cl((t - a) / .25), 8); } }
-        if (t >= M.r80) say('right: 80 in 100', -1.2, SY + 7.1, 'g', cl((t - M.r80) / .3), 46);
-        if (t >= M.w20) say('wrong: 20', 2.75, SY + 7.1, 'w', cl((t - M.w20) / .3), 46);
+        for (let i = 0; i < 10; i++) { const p = P([-3.15 + i * .7, SY + 7.15, 0]), ok = i < 8, a = ok ? M.r80 + i * .05 : M.w20 + (i - 8) * .1; k.disc('', p[0], p[1], 27, '#2a2a2c', { k: q }); if (t >= a) { if (ok) k.tick(p[0], p[1], 15, 'g', cl((t - a) / .25), 8); else k.cross(p[0], p[1], 13, 'w', cl((t - a) / .25), 8); } }
+        if (t >= M.r80) say('right: 80 in 100', -1.2, SY + 7.85, 'g', cl((t - M.r80) / .3), 46);
+        if (t >= M.w20) say('wrong: 20', 2.75, SY + 7.85, 'w', cl((t - M.w20) / .3), 46);
       }
       if (past(5) && t < M.most) k.tag('really blue?', P([-2.2, SY + 3.1, 1]), 'g', { k: on(5, .3), z: 56 });
       if (t >= M.most) k.tag('"80%"?', P([-2.2, SY + 3.1, 1]), 'w', { k: cl((t - M.most) / .3), z: 60 });
@@ -215,12 +215,14 @@ F.QQ519 = teased({
     // the two measures on a long table
     s.add(B(10.4, .3, 2, '#4a4a4a', 0, BY - .3, -.3), B(9.6, 6, .3, '#151515', 0, BY - 6.3, -.2));
     const bars = [BX1, BX2].map(x => { const white = B(1.5, 1, .5, '#dcdcdc!', 0, 0, 0), gold = B(1.5, 1, .5, GO + '!', 0, 0, 0), grey = B(1.5, 1, .5, '#555555!', 0, 0, 0), dg = B(1.5, 1, .5, '#6e5316', 0, 0, 0); const cuts = N(24, i => B(1.5, .025, .04, '#3a2a08!', 0, 0, .28)); const g = G(white, gold, grey, dg, ...cuts).at(x, BY, 0); s.add(g); return { white, gold, grey, dg, cuts }; });
-    const faces = N(6, i => { const d = die(.34); d.g.position.set(BX1 + (i - 2.5) * .42, BY - .72, .7); s.add(d.g); return d; });
-    const cells = N(36, i => { const m = B(.15, .15, .1, i === 35 ? GO + '!' : '#dcdcdc!', BX2 + (i % 12 - 5.5) * .19, BY - .52 - Math.floor(i / 12) * .19, .7); s.add(m); return m; });
+    const faces = N(6, i => { const d = die(.4); d.g.position.set(BX1 + (i - 2.5) * .45, BY - .74, .7); s.add(d.g); return d; });
+    const cells = N(36, i => { const m = B(.17, .17, .1, i === 35 ? GO + '!' : '#dcdcdc!', BX2 + (i % 12 - 5.5) * .21, BY - .52 - Math.floor(i / 12) * .21, .7); s.add(m); return m; });
     const coin = G(C(.3, .3, .09, GO + '!', 0, 0, 0, 22).rx(PI / 2), T(.21, .02, '#4a350c!', 0, 0, .1, 22)); s.add(coin);
+    // line 2: the gambler himself, with what each bet is played with
+    const pre = [[DX, 1.3, 1.3], [.88 - .58, 1.3, 1], [.88 + .58, 1.3, 1]].map(([x, y, sz]) => { const d = die(sz); s.add(d.g); return { d, x, y, sz }; });
     const T_ = s.my = {
       two: w(2, '2'), b1: w(3, 'Bet'), four: w(3, '4'), six: w(3, '6'), b2: w(4, 'Bet'), n24: w(4, '24'), dbl: w(4, 'double'), same: w(7, 'same'), rarer: w(7, 'rarer'), goes: w(7, 'goes', -.5), never: w(8, 'never'), down: s.u[7].s + .25,
-      f5: w(9, '5'), r4: w(9, '4'), p48: w(9, '48'), p52: w(9, '52'), f35: w(10, '35'), r24: w(10, '24'), p51: w(10, '51'), p49: w(10, '49'), ans: s.u[10].s, slow: w(11, 'loses'),
+      f5: w(9, '5'), r4: w(9, '4'), p48: w(9, '48'), p52: w(9, '52'), f35: w(10, '35'), r24: w(10, '24'), p51: w(10, '51'), p49: w(10, '49'), ans: s.u[10].s, slow: w(11, 'less'),
     };
     // how many throws have been taken off each measure
     const step1 = i => lerp(T_.r4, T_.p48 - .25, i / 3), step2 = i => lerp(T_.r24, T_.p51 - .3, i / 23);
@@ -232,6 +234,9 @@ F.QQ519 = teased({
     const roll = (d, t, a, n, look, x, y, sz) => { const e = cl((t - a) / .45); d.g.visible = e > 0; d.g.position.set(x, y + .5 * sin(PI * e), .1); d.g.rotation.z = (1 - eo(e)) * 3.5; d.g.scale.setScalar(sz * Math.max(.01, Math.min(1, e * 2.5))); d.set(e < .8 ? 1 + Math.floor(t * 13 + x * 3) % 6 : n, look); };
     return t => {
       const q = g_(t);
+      // he stands there for line 2, then steps down out of the way of his dice
+      const leave = ei((t - s.u[2].s + .35) / .35); if (t < s.u[2].s) { const P_ = s.P.g.root, come = eo((t - Math.max(2.4, s.u[1].s - .4)) / .5); P_.visible = come > 0; place(s, t, P_, { x: 540, y: 1100 + 800 * leave + 800 * (1 - come), h: 225, roll: .012 * sin(t * 2.1) }); }
+      pre.forEach((c, i) => { const e = cl((t - T_.two - i * .08) / .35), until = i ? T_.b2 : T_.four; c.d.g.visible = e > 0 && t < until; c.d.g.position.set(c.x, c.y, .1); c.d.g.scale.setScalar(c.sz * Math.max(.01, back(e))); c.d.set([6, 6, 6][i], i && between(t, T_.b1, T_.b2) ? 'd' : 'w'); });
       flames.forEach((f, i) => f.scale.set(.8, 1.7 + .25 * sin(t * 9 + i * 2), .8));
       const only1 = between(t, T_.b1, T_.b2), only2 = between(t, T_.b2, s.u[4].s);
       one.forEach((d, i) => { const n = [2, 5, 6, 3][i]; let look = only2 ? 'd' : 'w'; if (n === 6 && t >= T_.six && t < s.u[6].s && !only2) look = 'g'; roll(d, t, T_.four + i * .14, n, look, DX, DY(i), .85); });
@@ -266,17 +271,17 @@ F.QQ519 = teased({
     if (t < M.down + 1) return;
     const two = between(t, s.u[9].s, s.u[10].s), end = t >= M.ans;
     say('bet 1', BX1, BY + BH + .5, two ? 's' : end ? 'g' : 'w', 1, 52); say('bet 2', BX2, BY + BH + .5, t < s.u[9].s || end ? 's' : 'w', 1, 52);
-    if (t < s.u[8].s) { say('all games', BX1, BY + 2.9, INK, on('8@never', .3), 42); say('all games', BX2, BY + 2.9, INK, on('8@never', .3), 42); }
+    if (t < s.u[8].s) { for (const x of [BX1, BX2]) ['all', 'games'].forEach((w, i) => k.tag(w, P([x, BY + 3.15 - i * .5, .3]), INK, { k: on('8@never', .3), z: 46, plain: true })); }
     // the half way line: under it, you win more often than not
     if (t >= M.p48) { const q = cl((t - M.p48) / .3); k.line([BX1 - 1.1, BY + BH / 2, .32], [BX2 + 1.1, BY + BH / 2, .32], 's', 6, { k: q, dash: [18, 14] }); say('half', 0, BY + BH / 2, 's', q, 38); }
     // bet 1: a slice for every throw
-    if (between(t, M.f5, s.u[9].s)) say('no 6: 5 in 6', BX1 - 2.45, BY - .72, 'w', cl((t - M.f5) / .3), 38);
+    if (between(t, M.f5, s.u[9].s)) say('no 6: 5 in 6', BX1 - 2.6, BY - .72, 'w', cl((t - M.f5) / .3), 38);
     if (t >= M.r4) {
       const lv = [83, 69, 58, 48]; let last = -1; for (let i = 0; i < 4; i++) if (t >= M.step1(i)) last = i;
       if (last >= 0 && t < M.p52) say(`throw ${last + 1}: ${lv[last]}%`, BX1 - 2.35, BY + BH * Math.pow(5 / 6, last + 1), 'w', 1, 40);
       if (t >= M.p52) { say('no win 48%', BX1 - 2.25, BY + 1.1, two ? 's' : 'w', cl((t - M.p52) / .3), 42); say('win 52%', BX1 - 2.25, BY + 3.45, two ? 's' : 'g', cl((t - M.p52) / .3), 50); }
     }
-    if (t >= M.f35 && t < s.u[10].s) say('no: 35 in 36', BX2 + 2.45, BY - .72, 'w', cl((t - M.f35) / .3), 38);
+    if (t >= M.f35 && t < s.u[10].s) say('no: 35 in 36', BX2 + 2.55, BY - .72, 'w', cl((t - M.f35) / .3), 38);
     if (t >= M.r24) {
       const n = Math.floor(M.n2(t) + .01);
       if (t < M.p49) say(t >= M.p51 ? 'no win 51%' : `throw ${n}: ${Math.round(100 * Math.pow(35 / 36, n))}%`, BX2 + 2.35, BY + BH * Math.pow(35 / 36, n) - (t >= M.p51 ? .9 : 0), 'w', 1, 40);

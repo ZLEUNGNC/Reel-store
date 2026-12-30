@@ -21,12 +21,12 @@ w: Or you could just eat it.
 ## 523 A JP | Two tickets | t=jack
 Two shares both cost £100 today. Tomorrow, share A will be either £90 or £110. Share B will be either £50 or £150.
 For each one, it's fifty-fifty. And interest is zero.
-A ticket lets you buy the share tomorrow for £100, if you want to. If it's lower, you just don't use it.
+Each share has its own ticket. It lets you buy that share tomorrow for £100, if you want to. If it's lower, you just don't use it.
 ? Which ticket's worth more, and how much more?
 Most people say they're the same. Both shares average £100.
 But look at what each ticket pays. If A goes to £110, you buy at 100 and get £10. If it goes to £90, you just don't use it. So you get nothing.
 That's half the time £10, half the time nothing. So ticket A is worth £5.
 Ticket B pays £50 half the time, and nothing the other half. So it's worth £25.
-The ticket can never lose more than nothing. So the bigger the swings, the more it's worth.
+A ticket's worst case is just zero. So the bigger the swings, the more it's worth.
 So the answer is ticket B, at 5 times as much.
 t: So I want the scary one.

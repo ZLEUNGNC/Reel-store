@@ -29,5 +29,5 @@ He thought they were the same. A double 6 is 6 times rarer, and he gets 6 times 
 But don't count the wins. Count the chance of never winning.
 In bet 1, the chance of no 6 in one roll is 5 in 6. 4 times in a row, that's 48 per cent. So you win 52 per cent of the time.
 In bet 2, the chance of no double 6 is 35 in 36. 24 times in a row, that's 51 per cent. So you only win 49 per cent of the time.
-So the answer is bet 1. Bet 2 loses money, slowly.
+So the answer is bet 1. Bet 2 wins less than half the time.
 g: Nobody told me this in {sixteen fifty four|1654}.

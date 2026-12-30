@@ -42,7 +42,7 @@ n: He thought they were the same. A double {six|6} is {six|6} times rarer, and h
 n: But don't count the wins. Count the chance of never winning.
 n: In bet {one|1}, the chance of no {six|6} in one roll is {five|5} in {six|6}. {four|4} times in a row, that's {forty eight|48} per cent. So you win {fifty two|52} per cent of the time.
 n: In bet {two|2}, the chance of no double {six|6} is {thirty five|35} in {thirty six|36}. {twenty four|24} times in a row, that's {fifty one|51} per cent. So you only win {forty nine|49} per cent of the time.
-n: So the answer is bet {one|1}. Bet {two|2} loses money, slowly.
+n: So the answer is bet {one|1}. Bet {two|2} wins less than half the time.
 g: Nobody told me this in {sixteen fifty four|1654}.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
 n: Next problem's already solved. Follow, or you'll miss how.

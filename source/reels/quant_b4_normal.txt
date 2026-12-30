@@ -33,14 +33,14 @@ voices n=calm t=jack
 n: {J P Morgan|JPMorgan} asked this question in a real interview.
 n: Two shares both cost {one hundred pounds|£100} today. Tomorrow, share A will be either {ninety pounds|£90} or {one hundred and ten pounds|£110}. Share B will be either {fifty pounds|£50} or {one hundred and fifty pounds|£150}.
 n: For each one, it's fifty-fifty. And interest is zero.
-n: A ticket lets you buy the share tomorrow for {one hundred pounds|£100}, if you want to. If it's lower, you just don't use it.
+n: Each share has its own ticket. It lets you buy that share tomorrow for {one hundred pounds|£100}, if you want to. If it's lower, you just don't use it.
 n: Which ticket's worth more, and how much more?
 n: Pause the video, try it yourself, and follow for more puzzles.
 n: Most people say they're the same. Both shares average {one hundred pounds|£100}.
 n: But look at what each ticket pays. If A goes to {one hundred and ten pounds|£110}, you buy at {one hundred|100} and get {ten pounds|£10}. If it goes to {ninety pounds|£90}, you just don't use it. So you get nothing.
 n: That's half the time {ten pounds|£10}, half the time nothing. So ticket A is worth {five pounds|£5}.
 n: Ticket B pays {fifty pounds|£50} half the time, and nothing the other half. So it's worth {twenty five pounds|£25}.
-n: The ticket can never lose more than nothing. So the bigger the swings, the more it's worth.
+n: A ticket's worst case is just zero. So the bigger the swings, the more it's worth.
 n: So the answer is ticket B, at {five|5} times as much.
 t: So I want the scary one.
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

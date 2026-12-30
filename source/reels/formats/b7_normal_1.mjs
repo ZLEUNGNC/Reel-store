@@ -1,5 +1,7 @@
 // The normal format, seventh batch: a river with a stone bridge, a trattoria table by candlelight and two fairground towers at night. The firm's sign stands in each place. Runs on core/lesson.mjs
 import { sign, PR, Tex, G, B, R, C, S, T, Q, D, poly, texq, N, sin, cos, abs, PI, TAU, cl, lerp, eio, eo, ei, back, rng, shade, mix, rod, setRod, rr, bake, fuse, mat, THREE } from '../../core/base2.mjs'; import { lesson, orbit, plate, guest } from '../../core/lesson.mjs'; import * as SK from '../../core/skins.mjs'; import { posePerson } from '../../core/people.mjs';
+// the script's last line is the fast teaser: kit/teaser.py paints over it, so the reel is run without it and the end card stays up
+const teased = d => { const r = lesson(d); return { ...r, set(s, sc) { while (s.u.length > d.n) s.u.pop(); return r.set(s, sc); } }; };
 const F = {}; const NC = { cast: false }, V3 = p => new THREE.Vector3(...p);
 // the firm's sign on two posts. It is where the reel starts, then it goes up and away
 const board = (s, firm, title, x, y, z, w, h, o) => { const g = G(plate(firm, title, w, h, o), ...[-1, 1].map(q => C(.07, .07, 5, '#8a90a0', q * w * .36, -h / 2 - 5, -.08, 8))).at(x, y, z); s.add(g); s.gone = t => eio((t - 1.5) / 1.1); return t => { const k = ei((t - 1.5) / 1.1); g.position.y = y + 9 * k; g.visible = k < 1; }; };
@@ -17,8 +19,8 @@ const pill = (k, str, x, y, c, q = 1, z = 48) => k.tag(str, [x, y], c, { k: q, z
 
 // ------------------------------------------------------------------ 501 · hat in the river. Upstream is up the picture. r = river, v = rowing, both in units a minute. The camera really does ride with the hat
 const RV = .22, VV = .55, Z0 = .7, HX = .85;
-F.QQ501 = lesson({
-  skin: SK.night, n: 13, ask: 4, feats: ['Quant puzzles', 'Brainteasers', 'Interview questions'], mood: 'day', music: 'folk*.55', cy: [820, 900, 700], y0: 1052, rowH: 54, rowZ: 43,
+F.QQ501 = teased({
+  skin: SK.night, n: 12, ask: 4, feats: ['Quant puzzles', 'Brainteasers', 'Interview questions'], mood: 'day', music: 'folk*.55', cy: [820, 900, 700], y0: 1052, rowH: 54, rowZ: 43,
   look: { sun: [-.5, .9, .4], key: [1.2, 1.08, .92], sky: [.55, .6, .75], ground: [.34, .38, .34], bloom: .1, vig: .18, exp: 1.0, fog: [.62, .72, .8], fogn: 40, fogf: 120, fogm: .5 },
   headA: k => cl((k.t - 2.2) / .4),
   facts: [['3@10', 'noticed after', '10 min', 'g'], ['3@exactly', 'rowing speed', 'same both ways', 'b']],
@@ -50,7 +52,7 @@ F.QQ501 = lesson({
     s.sfx.push({ n: 'swish', t: blow, g: .5 }, { n: 'splash', t: blow + .55, g: .35 }, { n: 'oar', t: w(3, 'turn'), g: .4 }, { n: 'oar', t: w(9, 'row'), g: .4 }, { n: 'ding', t: got, g: .5 });
     // the camera: on the bridge, then riding with the hat from line 7
     const Qt = s.u[10].s - .8, endZ = Z0 + RV * 23;
-    const base = orbit(s, [signKey(0, 4.6, -6, 5.2), [{ t: .95 }, { at: [0, 0, -.5], az: 0, el: 58, h: 14.5, fov: 30 }, 1.8], [{ t: t7 }, { at: [0, 0, -1.9], az: 0, el: 62, h: 13.6, fov: 30 }, 1.2], [{ t: w(10, 'answer') - .1 }, { at: [0, 0, -2.3], az: 0, el: 60, h: 14.8, fov: 30 }, 1.0], [{ t: Qt }, { at: [0, .6, -.1], az: 180, el: 20, h: 4.0, fov: 30 }, 1.1]], .15);
+    const base = orbit(s, [signKey(0, 4.6, -6, 5.2), [{ t: .95 }, { at: [0, 0, -.5], az: 0, el: 58, h: 14.5, fov: 30 }, 1.8], [{ t: U(3) }, { at: [0, 0, .25], az: 0, el: 59, h: 15.6, fov: 30 }, 2.0], [{ t: t7 }, { at: [0, 0, -1.9], az: 0, el: 62, h: 13.6, fov: 30 }, 1.2], [{ t: w(10, 'answer') - .1 }, { at: [0, 0, -2.3], az: 0, el: 60, h: 14.8, fov: 30 }, 1.0], [{ t: Qt }, { at: [0, .6, -.1], az: 180, el: 20, h: 4.0, fov: 30 }, 1.1]], .15);
     const ride = track([[t7, 0], [t7 + 1.2, 1]]);
     s.cams.path = t => { const c = base(t), k = eio(ride(t)), dz = t < Qt ? k * (hatZ(Math.max(t, t7)) - .2) : lerp(k * (hatZ(t) - .2), endZ, eio((t - Qt) / 1.1)); return { ...c, eye: [c.eye[0], c.eye[1], c.eye[2] + dz], look: [c.look[0], c.look[1], c.look[2] + dz] }; };
     const flow = t => { const a = .1 * Math.min(t, t7) + RV * (Math.max(0, M(Math.min(t, t7))) - 0); return t < t7 ? a : a + hatZ(t) - hatZ(t7) + (t > Qt ? .1 * (t - Qt) : 0); };
@@ -74,14 +76,14 @@ F.QQ501 = lesson({
     if (t < 2.0 || t > U(11) - .85) return;
     const bz = m.boatZ(t), hz = m.hatZ(t), M = m.M(t);
     const hatP = [HX, .2, hz];
-    if (t > m.blow + .5 && t < m.got) pill(k, 'your hat', Math.min(P(hatP)[0] + 165, 930), P(hatP)[1], 'r', cl((t - m.blow - .5) / .3), 44);
+    if (t > m.blow + .5 && t < m.got && !(t >= w(7, 'water') - .1 && t < U(8))) pill(k, 'your hat', Math.min(P(hatP)[0] + 165, 930), P(hatP)[1], 'r', cl((t - m.blow - .5) / .3), 44);
     if (t >= w(2, 'river') && t < w(3, '10') - .3) { const a = P([-1.6, 0, -2.6]), b = P([-1.6, 0, -.9]); k.arrow(a[0], a[1], b[0], b[1], 'b', 13, { k: on('2@against', .4) }); if (t >= w(2, 'against')) pill(k, 'current', a[0], a[1] - 50, 'b', on('2@against', .3), 44); }
     // the clock
     const clock = (str, c, q = 1) => pill(k, str, 880, 560, c, q, 50);
     if (t >= w(3, '10') - .3 && t < U(6)) clock(`${Math.round(cl(M, 0, 10))} min`, 'g');
     if (t >= w(3, 'same') - .1 && t < U(4)) pill(k, 'same speed in the water', 540, P([0, 0, bz - 1.4])[1] - 20, 'b', on('3@same', .3), 46);
     // the river's speed: asked for, never given, not needed
-    if (t >= w(6, 'river') - .2 && t < U(7)) { const c = P([-1.55, 0, -1.2]); pill(k, 'river speed = ?', c[0] + 30, c[1], 'b', on('6@river', .3), 46); if (t >= w(6, 'nobody')) pill(k, 'never told', c[0] + 30, c[1] + 80, 's', on('6@nobody', .3), 42); if (t >= w(6, 'need')) k.cross(c[0] + 30, c[1], 44, 'r', on('6@need', .35), 13); }
+    if (t >= w(6, 'river') - .2 && t < U(7)) { const c = P([-1.55, 0, -1.2]); pill(k, 'river speed = ?', c[0] + 30, c[1], 'b', on('6@river', .3), 46); if (t >= w(6, 'nobody')) pill(k, 'never told', c[0] + 30, c[1] + 80, 's', on('6@nobody', .3), 42); if (t >= w(6, 'need')) k.cross(c[0] + 30, c[1] - 95, 40, 'r', on('6@need', .35), 13); }
     // the water carries both the same
     if (t >= w(7, 'water') - .1 && t < U(8)) { const q = on('7@water', .35), q2 = on('7@you', .35), A = (z, x, qq) => { const a = P([x, .3, z - .55]), b = P([x, .3, z + .55]); k.arrow(a[0], a[1], b[0], b[1], 'b', 16, { k: qq, h: 32 }); return a; }; A(hz, 1.75, q); A(bz, -1.05, q2); if (q2 > 0) pill(k, 'same push', 540, P([0, 0, Math.min(bz, hz) - 1.6])[1], 'b', q2, 50); }
     if (t >= w(8, 'river') - .1 && t < w(8, 'rowed') - .2) pill(k, 'from the hat: still water', 540, P([0, 0, hz - 2.8])[1], 'b', on('8@river', .3), 50);
@@ -98,20 +100,20 @@ F.QQ501 = lesson({
 });
 
 // ------------------------------------------------------------------ 511 · breadstick in three. A trattoria table. The triangle's height is exactly the breadstick's length, so the 3 distances really are the pieces
-const BL = 4.8, SIDE = BL * 2 / Math.sqrt(3), BZ1 = -3.25, TA = [0, -2.35], TL = [-SIDE / 2, -2.35 + BL], TR = [SIDE / 2, -2.35 + BL], TY = .09, PC = ['#ffb01f', '#2f8fe8', '#2fb56a'], PK = ['g', 'b', 'n'];
+const BL = 4.8, SIDE = BL * 2 / Math.sqrt(3), BZ1 = -3.0, TA = [0, -2.35], TL = [-SIDE / 2, -2.35 + BL], TR = [SIDE / 2, -2.35 + BL], TY = .09, PC = ['#ffb01f', '#2f8fe8', '#2fb56a'], PK = ['g', 'b', 'n'];
 // the dot, given the three distances (to the bottom, the right side, the left side). They always add up to BL
 const dotAt = d => { const u = d[0] / BL, l = d[1] / BL, r = d[2] / BL; return [TL[0] * l + TR[0] * r + TA[0] * u, TL[1] * l + TR[1] * r + TA[1] * u]; };
 // the foot of the dot on each side
 const foot = (p, a, b) => { const dx = b[0] - a[0], dz = b[1] - a[1], q = ((p[0] - a[0]) * dx + (p[1] - a[1]) * dz) / (dx * dx + dz * dz); return [a[0] + dx * q, a[1] + dz * q]; };
 const mixD = (a, b, q) => a.map((v, i) => lerp(v, b[i], eio(q)));
-F.QQ511 = lesson({
-  skin: SK.night, n: 13, ask: 4, feats: ['Probability', 'Quant puzzles', 'Interview questions'], mood: 'night', music: 'waltz*.5', cy: [840, 920, 680], y0: 1052, rowH: 54, rowZ: 43,
+F.QQ511 = teased({
+  skin: SK.night, n: 12, ask: 4, feats: ['Probability', 'Quant puzzles', 'Interview questions'], mood: 'night', music: 'waltz*.5', cy: [840, 920, 680], y0: 1052, rowH: 54, rowZ: 43,
   look: { sun: [-.4, .9, .4], key: [1.15, 1.0, .82], sky: [.52, .46, .55], ground: [.3, .22, .2], bloom: .18, vig: .24, exp: 1.0 },
   headA: k => cl((k.t - 2.2) / .4),
   facts: [['2@2', 'snaps', '2', 'g'], ['3@3', 'pieces', '3', 'b'], ['3@triangle', 'make', 'a triangle', 'n']],
   work: [['6@half', 'every piece {r|shorter than half}'], ['7@dot', 'one dot = one way to snap'], ['8@4', '{g|4} equal triangles'], ['9@middle', 'only the {n|middle one} works']], answer: ['10@1', '1 in 4'],
   cast: { w: ['s3 h:slick/black t:vest/black l:char f:black mo:black nomark', 0, 0, 0, { to: 'cam' }] },
-  acts: { 11: 'w:smug' },
+  acts: { 11: 'w:smug+eat' },
   set(s) {
     const w = (n, q, o = 0) => s.wt(n, q) + o, U = n => s.u[n - 1].s;
     s.add(B(40, .2, 40, '#4a2216', 0, -.6, 0, NC), B(8.6, .4, 11.4, '#8a2a2e', 0, -.4, .2, NC));
@@ -141,10 +143,10 @@ F.QQ511 = lesson({
     const snap1 = w(2, '2') - .05, snap2 = w(2, 'places') + .15, L6 = U(6), N7 = U(7) - .2;
     s.my = { dist, snap1, snap2, N7 };
     s.sfx.push({ n: 'creak', t: snap1, g: .5 }, { n: 'creak', t: snap2, g: .5 }, { n: 'wrong', t: w(6, 'reach'), g: .35 }, { n: 'paper', t: N7, g: .4 }, { n: 'ding', t: w(9, 'middle#1'), g: .3 });
-    const g = guest(s, 'w', { y: 900, h: 330, up: 1.3 });
-    const bread = G(C(.035, .035, .55, '#d9a04e', 0, -.1, 0, 10), S(.037, '#c68a3c', 0, .45, 0, 1)); s.P.w.arms[0].h.add(bread);
+    const g = guest(s, 'w', { y: 730, h: 330, up: 1.3 });
+    const bread = G(C(.075, .075, 1.0, '#e6ad55', 0, -.2, 0, 10), S(.078, '#c68a3c', 0, .8, 0, 1)); s.P.w.arms[0].h.add(bread);
     const bs = board(s, 'TWO SIGMA', 'Breadstick in three #511', 0, 5.0, -6.5, 5.2, 2.8, { bg: '#1c1014', frame: '#e8c27a' });
-    orbit(s, [signKey(0, 5.0, -6.5, 5.2), [{ t: .95 }, { at: [0, 0, -.6], az: 0, el: 64, h: 14.6, fov: 30 }, 1.8], [{ t: U(6) - .3 }, { at: [0, 0, -.4], az: 0, el: 72, h: 14.6, fov: 30 }, 1.0], [{ t: U(8) - .3 }, { at: [0, 0, -.35], az: 0, el: 74, h: 14.8, fov: 30 }, .8]], .12);
+    orbit(s, [signKey(0, 5.0, -6.5, 5.2), [{ t: .95 }, { at: [0, 0, 0], az: 0, el: 64, h: 11.5, fov: 30 }, 1.8], [{ t: U(6) - .82 }, { at: [0, 0, .6], az: 0, el: 72, h: 11.2, fov: 30 }, 1.0], [{ t: U(7) - .3 }, { at: [0, 0, -.85], az: 0, el: 72, h: 17, fov: 30 }, 1.0]], .12);
     return t => {
       bs(t);
       // the napkin opens out
@@ -175,7 +177,7 @@ F.QQ511 = lesson({
     if (t >= w(2, 'random') - .1 && t < w(3, 'lay') - .3) pill(k, 'random snaps', 540, P([0, .3, -1.3])[1], 'r', on('2@random', .3), 50);
     if (t >= w(3, 'triangle') && t < U(6)) pill(k, 'end to end', 540, P([0, .3, 1.5])[1], 'n', on('3@end', .3), 46);
     // half the stick
-    if (t >= w(6, 'shorter') - .2 && t < m.N7) { const y = P([0, .3, 1.55]); k.dim([-1.2, .3, 1.55], [1.2, .3, 1.55], 'half', 'w', { k: on('6@half', .4), dy: 46, z: 46 }); if (t >= w(6, 'longer')) pill(k, 'longer than half', 540, P([0, .3, 2.6])[1], 'r', on('6@longer', .3), 48); if (t >= w(6, 'reach') - .1) { const a = P([-.95, .3, .5]), b = P([.55, .3, .5]); k.arrow((a[0] + b[0]) / 2, a[1], a[0] + 20, a[1], 'r', 9); k.arrow((a[0] + b[0]) / 2, a[1], b[0] - 20, a[1], 'r', 9); pill(k, 'gap', (a[0] + b[0]) / 2, a[1] - 62, 'r', on('6@reach', .3), 46); } }
+    if (t >= w(6, 'shorter') - .2 && t < m.N7) { const y = P([0, .3, 1.55]); k.dim([-1.2, .3, 1.55], [1.2, .3, 1.55], 'half', 'w', { k: on('6@half', .4), dy: 46, z: 46 }); if (t >= w(6, 'longer')) pill(k, 'longer than half', 540, P([0, .3, -.8])[1], 'r', on('6@longer', .3), 48); if (t >= w(6, 'reach') - .1) { const a = P([-.95, .3, .5]), b = P([.55, .3, .5]); k.arrow((a[0] + b[0]) / 2, a[1], a[0] + 20, a[1], 'r', 9); k.arrow((a[0] + b[0]) / 2, a[1], b[0] - 20, a[1], 'r', 9); pill(k, 'gap', (a[0] + b[0]) / 2, a[1] - 62, 'r', on('6@reach', .3), 46); } }
     if (t < m.N7 + .5) return;
     // the outline and its sides
     const V = (p, y = .12) => [p[0], y, p[1]];
@@ -187,21 +189,21 @@ F.QQ511 = lesson({
     const showD = t >= w(7, 'distances') - .1 && t < U(8);
     if (showD || (t >= w(9, 'corner') && t < w(9, 'Only'))) F_.forEach((f, i) => { if (!showD && i !== long_) return; k.line(V(p, .2), V(f, .2), showD ? PC[i] : '#d9251c', 13, { k: showD ? qd : 1, casing: '#3a2a1c' }); });
     // each piece's colour and length, beside the stick
-    let x = -BL / 2; d.forEach((v, i) => { const cx = x + v / 2; x += v; if (t < w(7, '3#2') - .2) return; const bad = v > BL / 2 + .02 && t >= w(9, 'corner'); if (bad) { const a = P([cx - v / 2, .3, BZ1 + .38]), b = P([cx + v / 2, .3, BZ1 + .38]); k.seg(a[0], a[1], b[0], b[1], 'r', 14); } });
+    let x = -BL / 2; d.forEach((v, i) => { const cx = x + v / 2; x += v; if (t < w(7, '3#2') - .2) return; const bad = v > BL / 2 + .02 && t >= w(9, 'corner'); if (bad) { const a = P([cx - v / 2, .3, BZ1 - .38]), b = P([cx + v / 2, .3, BZ1 - .38]); k.seg(a[0], a[1], b[0], b[1], 'r', 14); } });
     // half mark on the stick
-    if (t >= w(9, 'corner')) { const a = P([0, .3, BZ1 - .42]), b = P([0, .3, BZ1 + .55]); k.seg(a[0], a[1], b[0], b[1], 'w', 8, { dash: [14, 10] }); pill(k, 'half', a[0], a[1] - 34, 'w', 1, 40); }
+    if (t >= w(9, 'corner')) { const a = P([0, .3, BZ1 - .3]), b = P([0, .3, BZ1 + .45]); k.seg(a[0], a[1], b[0], b[1], 'w', 8, { dash: [14, 10] }); k.dim([-BL / 2, .3, BZ1 + .45], [0, .3, BZ1 + .45], 'half', 'w', { dy: 48, z: 42 }); }
     if (t >= w(7, 'add') - .2 && t < U(8)) pill(k, 'always 1 whole stick', 540, P([0, .3, BZ1])[1] - 80, 'g', on('7@add', .3), 46);
     if (t >= w(8, '4') - .1 && t < U(9)) [[0, mid(AL, AR)], [1, mid(AL, LR)], [2, mid(AR, LR)]].length && [[TA, AL, AR], [TR, AR, LR], [TL, LR, AL], [AL, AR, LR]].forEach((q, i) => { const c = P(V([(q[0][0] + q[1][0] + q[2][0]) / 3, (q[0][1] + q[1][1] + q[2][1]) / 3], .15)); k.disc(String(i + 1), c[0], c[1], 40, '#f3c14a', { k: cl((t - w(8, '4') - i * .18) / .25) }); });
-    if (t >= w(9, 'longer') && t < w(9, 'Only')) pill(k, 'too long', 540, P([0, .3, BZ1])[1] - 110, 'r', 1, 48);
-    if (t >= w(9, 'Only') && t < U(10)) { const c = P(V(mid(AL, AR), .2)); pill(k, 'works', c[0], c[1] - 70, 'n', on('9@Only', .3), 48); }
-    if (t >= U(10)) { const c = P(V([0, TL[1] - BL / 4], .2)); pill(k, '1 of 4', c[0], c[1] + 40, 'n', on('10@1', .3), 56); }
+    if (t >= w(9, 'longer') && t < w(9, 'Only')) pill(k, 'too long', 850, P([0, .3, BZ1])[1] + 105, 'r', 1, 48);
+    if (t >= w(9, 'Only') && t < U(10)) { const c = P(V(mid(AL, AR), .2)); pill(k, 'works', 900, c[1] + 40, 'n', on('9@Only', .3), 48); }
+    if (t >= U(10)) { const c = P(V([0, TL[1] - BL / 4], .2)); pill(k, '1 of 4', 900, c[1] - 30, 'n', on('10@1', .3), 56); }
   },
 });
 
 // ------------------------------------------------------------------ 523 · two tickets. A fairground at night. Each share is a ride car on a tower, and its height is its price. The gold rail is £100
-const PY = p => p * .05, AX = -1.85, BX_ = 1.85, Y100 = PY(100);
-F.QQ523 = lesson({
-  skin: SK.night, n: 15, ask: 5, feats: ['Probability', 'Make a market', 'Interview questions'], mood: 'night', music: 'quirky*.5', cy: [820, 900, 700], y0: 1062, rowH: 52, rowZ: 43,
+const PY = p => p * .05, AX = -2.2, BX_ = 2.2, Y100 = PY(100);
+F.QQ523 = teased({
+  skin: SK.night, n: 14, ask: 5, feats: ['Probability', 'Make a market', 'Interview questions'], mood: 'night', music: 'quirky*.5', cy: [820, 900, 700], y0: 1062, rowH: 52, rowZ: 43,
   look: { sun: [-.4, .7, .7], key: [1.1, 1.0, .95], sky: [.48, .46, .72], ground: [.28, .24, .38], bloom: .28, vig: .22, exp: 1.02, fog: [.14, .12, .3], fogn: 40, fogf: 120, fogm: .6 },
   headA: k => cl((k.t - 2.2) / .4),
   facts: [['2@£100', 'today', '£100', 'g'], ['3@fifty-fifty', 'odds', '50 : 50', 'b'], ['3@zero', 'interest', '0', 's'], ['4@£100', 'ticket: buy at', '£100', 'g']],
@@ -213,35 +215,35 @@ F.QQ523 = lesson({
     sky(s, [[0, '#2b2252'], [.4, '#4a3478'], [.52, '#b0648a'], [.62, '#453878'], [1, '#141338']]);
     s.add(B(60, .2, 60, '#2c2443', 0, -.2, 0, NC));
     // behind: a big wheel, striped tents and strings of bulbs
-    const wheel = G(T(3.1, .08, '#6a5aa8', 0, 0, 0, 40), T(2.5, .04, '#6a5aa8', 0, 0, 0, 40), ...N(6, i => B(.06, 6.2, .06, '#584a90', 0, -3.1, 0).rz(i * PI / 6)), ...N(12, i => S(.2, ['#ffd66a!', '#ff7aa0!', '#7ad8ff!'][i % 3], 3.1 * cos(i * TAU / 12), 3.1 * sin(i * TAU / 12), .1, 0))).at(-3.2, 3.4, -13); s.add(wheel);
+    const wheel = G(T(3.1, .08, '#4a3c80', 0, 0, 0, 40), T(2.5, .04, '#4a3c80', 0, 0, 0, 40), ...N(6, i => B(.06, 6.2, .06, '#43367a', 0, -3.1, 0).rz(i * PI / 6)), ...N(12, i => S(.13, ['#b89a5a', '#a86080', '#5a90b0'][i % 3], 3.1 * cos(i * TAU / 12), 3.1 * sin(i * TAU / 12), .1, 0))).at(-4, 2.4, -16); s.add(wheel);
     s.add(...[[-6, -8], [5.5, -9], [2.6, -14], [8, -5]].map(([x, z], i) => G(C(1.2, 1.2, 1.3, i % 2 ? '#c8485a' : '#3f7ab0', 0, 0, 0, 10), C(0, 1.5, 1.1, '#e8dcc8', 0, 1.3, 0, 10), S(.12, '#ffd66a!', 0, 2.5, 0, 0)).at(x, 0, z)));
     s.add(bake(N(30, i => [.12, .12, .12, i % 2 ? '#ffd66a!' : '#ff9ab0!', -7 + i * .48, 1.9 - .35 * abs(sin(i * PI / 6)), -5.5]), NC));
     // the two towers
     const tower = (x, c) => { const g = G(...[-1, 1].map(q => B(.1, 8.1, .1, '#cfd3e4', q * .3, 0, -.3)), ...N(16, i => B(.6, .05, .06, '#8e93b0', 0, .2 + i * .5, -.3)), B(1.2, .25, 1, shade(c, .7), 0, 0, -.2), S(.22, c + '!', 0, 8.25, -.3, 1)).at(x, 0, 0); s.add(g); return g; };
     tower(AX, '#4fb0ff'); tower(BX_, '#ff6a5a');
-    const car = c => { const g = G(R(1.15, .42, .6, c, 0, -.21, 0, .12), R(1.0, .5, .14, shade(c, .7), 0, .05, -.28, .06), B(1.18, .07, .64, '#f4f1ec', 0, .18, 0), ...[-1, 1].map(q => S(.07, '#ffe9a0!', q * .42, -.06, .31, 1))); s.add(g); return g; };
+    const car = c => { const g = G(R(1.15, .42, .6, c, 0, -.21, 0, .12), R(1.0, .5, .14, shade(c, .7), 0, .05, -.28, .06), B(1.18, .07, .64, '#f4f1ec', 0, .18, 0), ...[-1, 1].map(q => S(.07, '#ffe9a0!', q * .42, -.06, .31, 1))); g.scale.setScalar(1.25); s.add(g); return g; };
     const cA = car('#2f86d8'), cB = car('#e0473c');
     // the £100 rail
-    s.add(B(5.3, .07, .08, '#ffc845!', 0, Y100 - .035, .33));
+    s.add(B(6.0, .07, .08, '#ffc845!', 0, Y100 - .035, .33));
     // little marks where each car can end up
     const mark = (x, p, c) => { const g = G(B(1.3, .07, .08, c, 0, -.035, 0)).at(x, PY(p), .36); s.add(g); return g; };
     const marks = [mark(AX, 110, '#bfe4ff!'), mark(AX, 90, '#bfe4ff!'), mark(BX_, 150, '#ffc2b8!'), mark(BX_, 50, '#ffc2b8!')];
     // what the ticket pays: a gold block standing on the rail
-    const gold = x => { const g = G(B(.34, 1, .2, '#ffd257', 0, 0, 0)).at(x, Y100, .36); s.add(g); return g; }, gA = gold(AX + .85), gB = gold(BX_ - .85);
-    const slices = N(4, i => { const o = B(.4, .035, .24, '#5a3a10', BX_ - .85, Y100 + PY(5) * (i + 1) - .017, .37); s.add(o); return o; });
+    const gold = x => { const g = G(B(.34, 1, .2, '#ffd257', 0, 0, 0)).at(x, Y100, .36); s.add(g); return g; }, gA = gold(AX + 1.1), gB = gold(BX_ - 1.1);
+    const slices = N(4, i => { const o = B(.4, .035, .24, '#5a3a10', BX_ - 1.1, Y100 + PY(5) * (i + 1) - .017, .37); s.add(o); return o; });
     const bs = board(s, 'JPMORGAN', 'Two tickets #523', 0, 9.6, 0, 5.2, 2.8, { bg: '#10131f', frame: '#ffca45' });
     const tA = track([[w(2, '£90') - .45, 100], [w(2, '£90'), 90], [w(2, '£110') - .45, 90], [w(2, '£110'), 110], [w(2, 'Share#2') - .1, 110], [w(2, 'Share#2') + .3, 100],
       [w(4, 'lower') - .3, 100], [w(4, 'lower') + .2, 90], [U(5) - .2, 90], [U(5) + .2, 100],
       [w(8, '£110') - .4, 100], [w(8, '£110'), 110], [w(8, '£90') - .4, 110], [w(8, '£90'), 90], [w(9, "That's"), 90], [w(9, "That's") + .5, 100],
-      [w(11, 'bigger'), 100], [w(11, 'bigger') + .5, 110], [w(11, 'more#2'), 90], [w(11, 'more#2') + .5, 100]]);
+      [w(11, 'bigger'), 100], [w(11, 'bigger') + .5, 110], [w(11, 'more'), 90], [w(11, 'more') + .5, 100]]);
     const tB = track([[w(2, '£50') - .5, 100], [w(2, '£50'), 50], [w(2, '£150') - .5, 50], [w(2, '£150'), 150], [s.u[1].e, 150], [U(3) + .5, 100],
       [w(10, '£50') - .5, 100], [w(10, '£50'), 150], [w(10, 'nothing') - .4, 150], [w(10, 'nothing'), 50], [w(10, 'worth'), 50], [w(10, 'worth') + .5, 100],
-      [w(11, 'bigger'), 100], [w(11, 'bigger') + .5, 150], [w(11, 'more#2'), 50], [w(11, 'more#2') + .6, 100]]);
+      [w(11, 'bigger'), 100], [w(11, 'bigger') + .5, 150], [w(11, 'more'), 50], [w(11, 'more') + .6, 100]]);
     s.my = { tA, tB };
     s.sfx.push({ n: 'slideup', t: w(2, '£110') - .4, g: .3 }, { n: 'slidedown', t: w(2, '£50') - .5, g: .3 }, { n: 'coin', t: w(8, '£10'), g: .4 }, { n: 'coin', t: w(10, '£50'), g: .4 }, { n: 'bell', t: w(12, '5'), g: .4 });
     const g = guest(s, 't', { y: 870, h: 330, up: 1.3 });
     const stub = sign('TICKET B', .5, .26, { bg: '#ffd257', c: '#3a1810', font: 'InterX', d: .02 }); s.P.t.root.add(stub);
-    orbit(s, [signKey(0, 9.6, 0, 5.2), [{ t: .95 }, { at: [0, 4.4, 0], az: 0, el: 4, h: 15.6, fov: 30 }, 1.8], [{ t: U(5) - .8 }, { at: [0, 4.7, 0], az: 0, el: 4, h: 15.8, fov: 30 }, 1.0], [{ t: U(8) - .3 }, { at: [AX + .7, 5.0, 0], az: -8, el: 4, h: 12.4, fov: 30 }, 1.0], [{ t: U(10) - .3 }, { at: [BX_ - .7, 5.1, 0], az: 8, el: 4, h: 15.4, fov: 30 }, 1.0], [{ t: U(11) - .3 }, { at: [0, 4.8, 0], az: 0, el: 4, h: 15.6, fov: 30 }, 1.0]], .15);
+    orbit(s, [signKey(0, 9.6, 0, 5.2), [{ t: .95 }, { at: [0, 4.4, 0], az: 0, el: 4, h: 15.6, fov: 30 }, 1.8], [{ t: U(5) - .8 }, { at: [0, 4.7, 0], az: 0, el: 4, h: 15.8, fov: 30 }, 1.0], [{ t: U(7) - .82 }, { at: [0, 5.2, 0], az: 0, el: 4, h: 17, fov: 30 }, 1.0]], .15);
     return t => {
       bs(t); wheel.rotation.z = t * .08;
       cA.position.set(AX, PY(tA(t)), 0); cB.position.set(BX_, PY(tB(t)), 0);
@@ -265,28 +267,29 @@ F.QQ523 = lesson({
     const tagAt = (x, p, str, c, q = 1, z = 46, dx = 0, dy = 0) => k.tag(str, [x, PY(p), .5], c, { k: q, z, dx, dy });
     const solo = t >= U(8) - .2 && t < U(10) - .2 ? 'A' : t >= U(10) - .2 && t < U(11) ? 'B' : null;
     const inA = solo !== 'B', inB = solo !== 'A';
-    if (inA) tagAt(AX, a, 'A', 'b', 1, 52, -112); if (inB) tagAt(BX_, b, 'B', 'r', 1, 52, 112);
+    if (solo) { const c = P([solo === 'A' ? BX_ : AX, PY(100), 0]), q = cl((t - U(solo === 'A' ? 8 : 10) + .2) / .3); g.save(); g.globalAlpha *= q; g.translate(c[0], 690); g.scale(1, 2.1); const fade = g.createRadialGradient(0, 0, 0, 0, 0, 250); fade.addColorStop(0, 'rgba(14,10,40,.72)'); fade.addColorStop(.6, 'rgba(14,10,40,.6)'); fade.addColorStop(1, 'rgba(14,10,40,0)'); g.fillStyle = fade; g.fillRect(-250, -250, 500, 500); g.restore(); }
+    for (const [x, p, str] of [[AX, a, 'A'], [BX_, b, 'B']]) k.tag(str, [x, PY(p) - .02, .5], 'w', { z: 52, plain: true });
     if (!solo) k.tag('£100', [0, PY(100), .5], 'g', { z: 46, dy: -38 });
     else tagAt(0, 100, '£100', 'g', 1, 44, 0, 38);
     // where each can finish
     const M_ = [[AX, 110, '£110', 'b', '2@£110', -1], [AX, 90, '£90', 'b', '2@£90', -1], [BX_, 150, '£150', 'r', '2@£150', 1], [BX_, 50, '£50', 'r', '2@£50', 1]];
-    M_.forEach(([x, p, str, c, at, side], i) => { if (t < s.wt(2, at.slice(2)) - .05 || (i < 2 ? !inA : !inB)) return; const half = t >= w(3, 'fifty-fifty') && t < U(4); tagAt(x + side * 1.0, p, half ? `${str}  ½` : str, c, cl((t - s.wt(2, at.slice(2)) + .05) / .25), 42, side * (half ? 24 : 0), p === 90 ? 22 : p === 110 ? -22 : 0); });
+    M_.forEach(([x, p, str, c, at, side], i) => { if (t < s.wt(2, at.slice(2)) - .05 || (i < 2 ? !inA : !inB)) return; const half = t >= w(3, 'fifty-fifty') && t < U(4); const q = cl((t - s.wt(2, at.slice(2)) + .05) / .25); tagAt(x + side * 1.15, p, str, c, q, 42, 0, p === 90 ? 22 : p === 110 ? -22 : 0); if (half) tagAt(x + side * 1.15, p, '½', 'w', on('3@fifty-fifty', .3), 42, 0, p > 100 ? -82 : 82); });
     // the ticket
-    if (t >= w(4, 'ticket') - .1 && t < U(5) - .2) { const p = P([0, PY(128), .5]); if (t < w(4, 'lower')) pill(k, 'ticket: buy for £100', p[0], p[1], 'g', on('4@ticket', .3), 50); else { pill(k, "below £100: don't use it", p[0], p[1], 's', on('4@lower', .3), 48); const c = P([AX, PY(a), .5]); if (t >= w(4, "don't")) k.cross(c[0], c[1], 40, 'r', on("4@don't", .35), 12); } }
+    if (t >= w(4, 'ticket') - .1 && t < U(5) - .2) { const p = P([0, PY(128), .5]); if (t < w(4, 'lower')) pill(k, 'ticket: buy for £100', p[0], p[1], 'g', on('4@ticket', .3), 50); else { pill(k, "below £100: don't use it", p[0], p[1], 's', on('4@lower', .3), 48); const c = P([AX + 1.0, PY(a), .5]); if (t >= w(4, "don't")) k.cross(c[0], c[1], 40, 'r', on("4@don't", .35), 12); } }
     // the tempting answer
-    if (t >= w(7, 'same') - .1 && t < U(8) - .2) { const p = P([0, PY(132), .5]); pill(k, 'same ticket?', p[0], p[1], 'w', on('7@same', .3), 52); if (t >= w(7, 'average')) { tagAt(AX, 100, 'average £100', 'b', on('7@average', .3), 42, -20, 68); tagAt(BX_, 100, 'average £100', 'r', on('7@average', .3), 42, 20, 68); } }
+    if (t >= w(7, 'same') - .1 && t < U(8) - .2) { const p = P([0, PY(132), .5]); pill(k, 'same ticket?', p[0], p[1], 'w', on('7@same', .3), 52); if (t >= w(7, 'average')) { tagAt(AX + .9, 80, 'average £100', 'b', on('7@average', .3), 42); tagAt(BX_ - .9, 80, 'average £100', 'r', on('7@average', .3), 42); } }
     // ticket A
     const L = (x, p, str, c, q) => tagAt(x, p, str, c, q, 48);
-    if (solo === 'A') { const X = AX + 2.2;
-      if (t >= w(8, '£10') - .1 && t < w(8, '£90') - .4) L(X, 108, 'pays £10', 'g', on('8@£10', .25));
-      if (t >= w(8, 'use') - .1 && t < w(9, "That's")) L(X, 90, t >= w(8, 'nothing') - .1 ? 'pays £0' : "don't use it", 's', on('8@use', .25));
+    if (solo === 'A') { const X = 0;
+      if (t >= w(8, '£10') - .1 && t < w(8, '£90') - .4) L(X, 113, 'pays £10', 'g', on('8@£10', .25));
+      if (t >= w(8, 'use') - .1 && t < w(9, "That's")) L(X, 82, t >= w(8, 'nothing') - .1 ? 'pays £0' : "don't use it", 's', on('8@use', .25));
       if (t >= w(9, "That's")) { if (t < w(9, '£5') - .3) { L(X, 118, '½ the time £10', 'g', on("9@That's", .3)); if (t >= w(9, 'nothing') - .5) L(X, 110, '½ the time £0', 's', on('9@nothing', .3)); } else L(X, 106, 'worth £5', 'g', on('9@£5', .3)); } }
-    if (solo === 'B') { const X = BX_ - 2.45;
+    if (solo === 'B') { const X = -.1;
       if (t >= w(10, '£50') - .1 && t < w(10, 'nothing') - .4) L(X, 135, '½: pays £50', 'g', on('10@£50', .25));
       if (t >= w(10, 'nothing') - .1 && t < w(10, '£25') - .3) L(X, 72, '½: pays £0', 's', on('10@nothing', .25));
       if (t >= w(10, '£25') - .1) L(X, 116, 'worth £25', 'g', on('10@£25', .3)); }
     if (t >= U(11)) {
-      if (t < U(12) - .1) { const p = P([0, PY(70), .5]); if (t >= w(11, 'never') - .2) pill(k, 'worst a ticket pays: £0', p[0], p[1], 's', on('11@never', .3), 46); if (t >= w(11, 'bigger')) { k.dim([AX + .85, PY(90), .5], [AX + .85, PY(110), .5], '', 'b', { k: on('11@bigger', .4) }); k.dim([BX_ - .85, PY(50), .5], [BX_ - .85, PY(150), .5], '', 'r', { k: on('11@bigger', .4) }); } if (t >= w(11, 'worth')) { const q = P([0, PY(143), .5]); pill(k, 'bigger swing, more worth', q[0], q[1], 'g', on('11@worth', .3), 46); } }
+      if (t < U(12) - .1) { const p = P([0, PY(70), .5]); if (t >= w(11, 'never') - .2) pill(k, 'worst a ticket pays: £0', p[0], p[1], 's', on('11@never', .3), 46); if (t >= w(11, 'bigger')) { k.dim([AX + 1.1, PY(90), .5], [AX + 1.1, PY(110), .5], '', 'b', { k: on('11@bigger', .4) }); k.dim([BX_ - 1.1, PY(50), .5], [BX_ - 1.1, PY(150), .5], '', 'r', { k: on('11@bigger', .4) }); } if (t >= w(11, 'worth')) { const q = P([0, PY(143), .5]); pill(k, 'bigger swing, more worth', q[0], q[1], 'g', on('11@worth', .3), 46); } }
       else { L(AX, 112, '£5', 'g', 1); L(BX_, 132, '£25', 'g', 1); if (t >= w(12, '5')) { const q = P([0, PY(143), .5]); pill(k, '5 × £5 = £25', q[0], q[1], 'g', on('12@5', .3), 56); } }
     }
   },
