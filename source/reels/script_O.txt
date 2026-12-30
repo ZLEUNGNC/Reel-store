@@ -385,3 +385,32 @@ n: So he starts near enough to the middle, keeps running forever, and never reac
 n: The lion gets close. It never *catches* him.
 q: Sounds lovely. I'd still rather not *test* it.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for problems like this. Comment *SimplyTK* for the link.
+
+# OL14A | first-imo-problem-part-1 | IMO 1959 | THE FIRST IMO PROBLEM EVER. PART 1
+voices n=funny
+n: In {nineteen fifty nine|1959}, seven countries sent their best teenagers to Romania for the first ever {I M O|IMO}. Can you solve the very first problem they were *set*?
+n: The {I M O|IMO} is the Olympics of maths, for school students. And this is where it *started*.
+n: Pick any whole number. Call it n. Work out twenty one n plus four, and fourteen n plus three. Put one over the other, as a *fraction*.
+n: Prove that this fraction can *never* be simplified. Whatever n you pick.
+n: Try n equals one. Twenty five over seventeen. Nothing goes into *both*.
+n: n equals two. Forty six over thirty one. Thirty one is prime. Still *stuck*.
+n: n equals ten. Two hundred and fourteen over a hundred and forty three. That's two times a hundred and seven, over eleven times *thirteen*. Nothing in common.
+n: But you can't try every number. There are *infinitely* many.
+n: So you need one reason that works for all of them at *once*. And it fits in two lines.
+n: Pause here, and comment how you'd prove it.
+n: Part two shows it. Follow so you don't miss it.
+
+# OL14B | first-imo-problem-part-2 | IMO 1959 | THE FIRST IMO PROBLEM EVER. PART 2
+voices n=funny q=jack
+n: Part two. Prove that twenty one n plus four, over fourteen n plus three, can never be *simplified*.
+n: Simplifying means some number bigger than one goes into the top *and* the bottom. Call it d.
+n: If d goes into two numbers, it goes into their difference *too*.
+n: Top minus bottom. Twenty one n plus four, minus fourteen n plus three. That's seven n plus *one*. So d goes into that.
+n: Now take the bottom, and subtract seven n plus one, *twice*. Fourteen n plus three, minus fourteen n plus two.
+n: Everything cancels, except *one*.
+n: So d goes into one. But d was meant to be bigger than *one*.
+n: So there's no such d, and the fraction can never be simplified. For every n, *forever*.
+n: Check it on n equals one. Twenty five and seventeen. The difference is eight. Seventeen minus two eights, is *one*.
+n: This trick, taking differences until something tiny is left, is over two thousand years old. Euclid wrote it down.
+q: So the hardest maths competition in the world started with *subtraction*.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for problems like this. Comment *SimplyTK* for the link.

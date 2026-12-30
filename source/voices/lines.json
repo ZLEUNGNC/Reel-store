@@ -51733,5 +51733,120 @@
 "file": "rp_84f7a17d1e46",
 "voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
 "text": "Next up: what is WACC? Don't miss out. Follow for part nine."
+},
+{
+"file": "funny_7a096ae6ed50",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "In nineteen fifty nine, seven countries sent their best teenagers to Romania for the first ever I M O. Can you solve the very first problem they were set?"
+},
+{
+"file": "funny_b190e536ea14",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "The I M O is the Olympics of maths, for school students. And this is where it started."
+},
+{
+"file": "funny_c71bcdb96e21",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Pick any whole number. Call it n. Work out twenty one n plus four, and fourteen n plus three. Put one over the other, as a fraction."
+},
+{
+"file": "funny_0e25fc405307",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Prove that this fraction can never be simplified. Whatever n you pick."
+},
+{
+"file": "funny_4e0c96beedc2",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Try n equals one. Twenty five over seventeen. Nothing goes into both."
+},
+{
+"file": "funny_70e150b4212e",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "n equals two. Forty six over thirty one. Thirty one is prime. Still stuck."
+},
+{
+"file": "funny_f31e4bb2ff30",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "n equals ten. Two hundred and fourteen over a hundred and forty three. That's two times a hundred and seven, over eleven times thirteen. Nothing in common."
+},
+{
+"file": "funny_17e2c8c909ef",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "But you can't try every number. There are infinitely many."
+},
+{
+"file": "funny_119b68265cd9",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "So you need one reason that works for all of them at once. And it fits in two lines."
+},
+{
+"file": "funny_2b9abb2c0976",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Pause here, and comment how you'd prove it."
+},
+{
+"file": "funny_7824e28e6a40",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Part two shows it. Follow so you don't miss it."
+},
+{
+"file": "funny_5e8318790927",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Part two. Prove that twenty one n plus four, over fourteen n plus three, can never be simplified."
+},
+{
+"file": "funny_8e2c4ad3d4a8",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Simplifying means some number bigger than one goes into the top and the bottom. Call it d."
+},
+{
+"file": "funny_f7f5014b5be6",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "If d goes into two numbers, it goes into their difference too."
+},
+{
+"file": "funny_b0ac2547c696",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Top minus bottom. Twenty one n plus four, minus fourteen n plus three. That's seven n plus one. So d goes into that."
+},
+{
+"file": "funny_b8ed52650db8",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Now take the bottom, and subtract seven n plus one, twice. Fourteen n plus three, minus fourteen n plus two."
+},
+{
+"file": "funny_cee4176f7af6",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Everything cancels, except one."
+},
+{
+"file": "funny_3ec76c597efb",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "So d goes into one. But d was meant to be bigger than one."
+},
+{
+"file": "funny_7b49a58edddb",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "So there's no such d, and the fraction can never be simplified. For every n, forever."
+},
+{
+"file": "funny_ce31d2351ca3",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Check it on n equals one. Twenty five and seventeen. The difference is eight. Seventeen minus two eights, is one."
+},
+{
+"file": "funny_4f468d8a70a4",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "This trick, taking differences until something tiny is left, is over two thousand years old. Euclid wrote it down."
+},
+{
+"file": "jack_72c2c6e4bb69",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "So the hardest maths competition in the world started with subtraction."
+},
+{
+"file": "funny_fc5e31761455",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "And that's about it. Over fifteen thousand students use Simply T K dot com for problems like this. Comment Simply T K for the link."
 }
 ]

@@ -86798,5 +86798,189 @@
 ]
 }
 ]
+},
+{
+"id": "OL14A",
+"slug": "first-imo-problem-part-1",
+"firm": "IMO 1959",
+"title": "THE FIRST IMO PROBLEM EVER. PART 1",
+"voices": {
+"n": "funny"
+},
+"lines": [
+{
+"who": "n",
+"text": "In {nineteen fifty nine|1959}, seven countries sent their best teenagers to Romania for the first ever {I M O|IMO}. Can you solve the very first problem they were *set*?",
+"files": [
+"funny_7a096ae6ed50"
+]
+},
+{
+"who": "n",
+"text": "The {I M O|IMO} is the Olympics of maths, for school students. And this is where it *started*.",
+"files": [
+"funny_b190e536ea14"
+]
+},
+{
+"who": "n",
+"text": "Pick any whole number. Call it n. Work out twenty one n plus four, and fourteen n plus three. Put one over the other, as a *fraction*.",
+"files": [
+"funny_c71bcdb96e21"
+]
+},
+{
+"who": "n",
+"text": "Prove that this fraction can *never* be simplified. Whatever n you pick.",
+"files": [
+"funny_0e25fc405307"
+]
+},
+{
+"who": "n",
+"text": "Try n equals one. Twenty five over seventeen. Nothing goes into *both*.",
+"files": [
+"funny_4e0c96beedc2"
+]
+},
+{
+"who": "n",
+"text": "n equals two. Forty six over thirty one. Thirty one is prime. Still *stuck*.",
+"files": [
+"funny_70e150b4212e"
+]
+},
+{
+"who": "n",
+"text": "n equals ten. Two hundred and fourteen over a hundred and forty three. That's two times a hundred and seven, over eleven times *thirteen*. Nothing in common.",
+"files": [
+"funny_f31e4bb2ff30"
+]
+},
+{
+"who": "n",
+"text": "But you can't try every number. There are *infinitely* many.",
+"files": [
+"funny_17e2c8c909ef"
+]
+},
+{
+"who": "n",
+"text": "So you need one reason that works for all of them at *once*. And it fits in two lines.",
+"files": [
+"funny_119b68265cd9"
+]
+},
+{
+"who": "n",
+"text": "Pause here, and comment how you'd prove it.",
+"files": [
+"funny_2b9abb2c0976"
+]
+},
+{
+"who": "n",
+"text": "Part two shows it. Follow so you don't miss it.",
+"files": [
+"funny_7824e28e6a40"
+]
+}
+]
+},
+{
+"id": "OL14B",
+"slug": "first-imo-problem-part-2",
+"firm": "IMO 1959",
+"title": "THE FIRST IMO PROBLEM EVER. PART 2",
+"voices": {
+"n": "funny",
+"q": "jack"
+},
+"lines": [
+{
+"who": "n",
+"text": "Part two. Prove that twenty one n plus four, over fourteen n plus three, can never be *simplified*.",
+"files": [
+"funny_5e8318790927"
+]
+},
+{
+"who": "n",
+"text": "Simplifying means some number bigger than one goes into the top *and* the bottom. Call it d.",
+"files": [
+"funny_8e2c4ad3d4a8"
+]
+},
+{
+"who": "n",
+"text": "If d goes into two numbers, it goes into their difference *too*.",
+"files": [
+"funny_f7f5014b5be6"
+]
+},
+{
+"who": "n",
+"text": "Top minus bottom. Twenty one n plus four, minus fourteen n plus three. That's seven n plus *one*. So d goes into that.",
+"files": [
+"funny_b0ac2547c696"
+]
+},
+{
+"who": "n",
+"text": "Now take the bottom, and subtract seven n plus one, *twice*. Fourteen n plus three, minus fourteen n plus two.",
+"files": [
+"funny_b8ed52650db8"
+]
+},
+{
+"who": "n",
+"text": "Everything cancels, except *one*.",
+"files": [
+"funny_cee4176f7af6"
+]
+},
+{
+"who": "n",
+"text": "So d goes into one. But d was meant to be bigger than *one*.",
+"files": [
+"funny_3ec76c597efb"
+]
+},
+{
+"who": "n",
+"text": "So there's no such d, and the fraction can never be simplified. For every n, *forever*.",
+"files": [
+"funny_7b49a58edddb"
+]
+},
+{
+"who": "n",
+"text": "Check it on n equals one. Twenty five and seventeen. The difference is eight. Seventeen minus two eights, is *one*.",
+"files": [
+"funny_ce31d2351ca3"
+]
+},
+{
+"who": "n",
+"text": "This trick, taking differences until something tiny is left, is over two thousand years old. Euclid wrote it down.",
+"files": [
+"funny_4f468d8a70a4"
+]
+},
+{
+"who": "q",
+"text": "So the hardest maths competition in the world started with *subtraction*.",
+"files": [
+"jack_72c2c6e4bb69"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for problems like this. Comment *SimplyTK* for the link.",
+"files": [
+"funny_fc5e31761455"
+]
+}
+]
 }
 ]
