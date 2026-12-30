@@ -1,2 +1,3 @@
 # reel ids whose finished video the laptop keeps a plain copy of in finished/gpu/_stage (kit/stage.py), for checking from the cloud
 816 817 819 820 OL01AB OL05A OL05B
+LT01 LT02 LT03 LT04 LT05 LT06 LT07 LT08 LT09 LR01 LR02 LR03 LR04 LR05 LR06 LR07 LR08 LB01 LB02 LB03 LB04 LB05 LB06 LB07 LB08
