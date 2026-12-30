@@ -23,7 +23,7 @@ n: Write it out, and it's a quadratic in a. a squared, minus k b times a, plus b
 n: A quadratic has two answers, and they add up to k times b. So the other answer is k times b, minus *a*.
 n: For our pair, that's four times thirty, minus a hundred and twelve. *Eight*. And eight and thirty works too. We've jumped down a *rung*.
 n: Now thirty's the bigger one, so jump that. Four times eight, minus thirty. *Two*. Then four times two, minus eight. *Zero*.
-n: And when one number's zero, the sum is just b squared, over one. Here that's two squared. *Four*. A square.
+n: And when one number's zero, the fraction is just b squared, over one. Here that's two squared. *Four*. A square.
 n: Why does that always happen? Three facts about the new number.
 n: One. It's a whole number, because it's k b minus a.
 n: Two. It's never negative. If it were, the bottom of the fraction would be zero or less, while the top is positive. Then k couldn't be a positive whole number.

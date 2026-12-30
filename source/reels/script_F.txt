@@ -222,16 +222,16 @@ n: Practise all week. Then sleep the night before. OA prep by firm, on SimplyTK.
 
 # NB17 | when-you-almost-win-the-1v1 | 1v1 | WHEN YOU ALMOST WIN THE 1V1
 voices n=roblox hero=deep o=jack
-hero: Three seconds left. *Thirty four* each.
+hero: Three seconds left. I'm on *thirty four*. He got thirty *five*.
 n: One more question. Seventeen times *six*.
 hero: One... oh... *two*.
-n: He types it. And his opponent hits enter *first*.
+n: He types it. And the timer hits zero *first*.
 n: Lost by one. One *question*.
 hero: I will never forget... *seventeen times six*.
 n: Same guy. One week of 1v1s every *night*.
 n: Seventeen times six. He doesn't even *look*.
 hero: One oh *two*.
-n: Thirty five. He wins by *one*.
+n: Thirty six. He wins by *one*.
 o: *Rematch*?
 hero: *Always*.
 n: Don't lose by one. 1v1 your mates on SimplyTK. Comment *SimplyTK* below for the link.
@@ -253,7 +253,7 @@ n: Two to the power of ten.
 n: One oh two four.
 n: Forty eight times twenty five.
 n: Twelve hundred.
-n: Comment your score out of seven. Then beat it on *Climb*.
+n: Comment your score out of seven. Then try *Climb*.
 n: Climb on SimplyTK. Forty five seconds, as many as you can. Comment *Climb* for an invite.
 
 # NB19 | came-home-from-uni-morgan-stanley | Morgan Stanley | CAME HOME FROM UNI. MUM'S TOLD EVERYONE.
