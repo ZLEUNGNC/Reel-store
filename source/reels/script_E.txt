@@ -143,7 +143,7 @@ voices n=priya
 n: {Part two of sixteen|Part 2 of 16} of becoming a quant *researcher*.
 n: The mean and the median are both averages. But they can tell you *completely different* stories.
 n: Ten people in a pub each earn thirty thousand pounds a year. The mean is thirty thousand. And the median, the middle value, is thirty thousand *too*.
-n: Then a billionaire walks in, earning a *billion* a year.
+n: Then a billionaire walks in. He makes a *billion* a year.
 n: Now the mean income in the pub is over *ninety million* pounds. Nobody in there feels any *richer*.
 n: But the median? Still *thirty thousand*. The middle person hasn't changed.
 n: The mean listens to *everyone*, including the one huge outlier. The median just finds the *middle*.
