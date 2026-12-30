@@ -349,7 +349,7 @@ def mix(i, cues, out, arrange=None):
         x = fx(q['n']); x = x * 10 ** ((vp + LV.get(q['n'], -11) - loudest(x)) / 20) * min(1.4, q.get('g', 1)); k = int(max(0, q['t']) * SR); p = ((zlib.crc32(q['n'].encode()) % 7) - 3) * .08; s[0, k:k + len(x)] += x * (1 - p) if k + len(x) <= s.shape[1] else 0; s[1, k:k + len(x)] += x * (1 + p) if k + len(x) <= s.shape[1] else 0
     for q in c['sfx']: put(q)
     if arrange:
-        segs, hold, extra = arrange; v = arranged(v, segs, hold); s = arranged(s, segs, hold); n = len(v); c = {**c, 'dur': n / SR}; s = np.pad(s, ((0, 0), (0, SR * 4)))
+        segs, hold, extra = arrange; v = arranged(v, segs, hold); s = arranged(s, segs, hold); n = len(v); c = {**c, 'dur': (n + .5) / SR}; s = np.pad(s, ((0, 0), (0, SR * 4)))
         for q in extra: put(q)
     bed = np.zeros((2, n))
     if st != 'none':

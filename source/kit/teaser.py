@@ -133,7 +133,9 @@ class Subs:
         from PIL import Image, ImageFilter
         reg = img[y0:y0 + s.bh, x0:x0 + s.bw]
         if reg.shape[:2] != (s.bh, s.bw): return
-        small = Image.fromarray(np.clip(reg, 0, 255).astype(np.uint8)).resize((s.bw // 8, s.bh // 8), Image.BILINEAR).filter(ImageFilter.GaussianBlur(2))
+        wy = np.linspace(0, 1, s.bh, dtype=np.float32)[:, None, None]                    # rebuilt from the picture just above and below the old
+        fill = reg[:5].mean(0)[None] * (1 - wy) + reg[-5:].mean(0)[None] * wy           # captions, so no trace of their words is left
+        small = Image.fromarray(np.clip(fill, 0, 255).astype(np.uint8)).resize((s.bw // 8, s.bh // 8), Image.BILINEAR).filter(ImageFilter.GaussianBlur(2))
         blur = np.asarray(small.resize((s.bw, s.bh), Image.BICUBIC)).astype(np.float32) * .55
         reg[:] = reg * (1 - s.round) + blur * s.round
         for a, e, starts, masks, sh in s.ch:
@@ -202,7 +204,7 @@ def make(mp4, tjson, nxt_mp4, nxt_window, out, rid=None):
     """write out: the reel with the teaser inside its end card (ZL, 30 Dec 15:45): "And that's about it." -> the next reel
     sped up, over the teaser line -> "Over 15,000 students use simplytk.com... Comment SimplyTK for the link." on the end card.
     nxt_window = (a, b) seconds in nxt_mp4. Without a place to split, the teaser goes at the very end, as before."""
-    t = json.load(open(tjson)); dur, _ = probe(mp4); cut = max(0, t['u'][-1]['s'] - .12)
+    t = json.load(open(tjson)); dur, _ = probe(mp4); cut = max(0, t['u'][-1]['s'] - .12); make.mixed = False
     c1, c3 = (split_at(rid, t, mp4) if rid else None) or (None, None)
     if c1 is not None: cut = quiet(mp4, max(c3 + .5, t['u'][-2]['w'][-1][0] + .12), t['u'][-1]['s'] + .04)   # between the CTA and the teaser line
     T = dur - cut; clip = tease_clip(nxt_mp4, nxt_window[0], nxt_window[1], T, said(rid, t, cut))
@@ -217,6 +219,7 @@ def make(mp4, tjson, nxt_mp4, nxt_window, out, rid=None):
         fc = (f'[0:v]split=2[va][vb];[va]trim=0:{c1:.3f},setpts=PTS-STARTPTS,format=yuv420p[v1];[1:v]format=yuv420p[v2];'
               f'[vb]trim={c3:.3f}:{cut:.3f},setpts=PTS-STARTPTS,format=yuv420p,tpad=stop_mode=clone:stop_duration={HOLD}[v3];[v1][v2][v3]concat=n=3:v=1:a=0[v]')
         wav = remix(rid, [(0, c1), (cut, dur), (c3, cut)], dur, [{'n': 'whoosh', 't': c1 - .06, 'g': .9}, {'n': 'ding', 't': c1 + T - HIT, 'g': .9}]) if rid else None
+        make.mixed = bool(wav)
         if wav:   # the reel's own sound, mixed again in the new order: music runs on under the preview and the CTA (ZL 30 Dec 19:13)
             cmd = ['ffmpeg', '-v', 'error', '-y', '-i', mp4, *raw, '-i', wav, '-filter_complex', fc, '-map', '[v]', '-map', '2:a', *enc, '-c:a', 'aac', '-b:a', '256k', '-t', f'{tot:.3f}', out]
         else:     # no voice track to mix from: cut the finished sound instead (the music jumps at the joins)
@@ -236,13 +239,14 @@ def pending(d, only=None):
         keep = os.path.join(src, os.path.basename(a)); rec = keep + '.json'
         if probe(a)[1].get('comment') != 'teased': shutil.copy2(a, keep)                        # a fresh draw: keep it as the source
         elif not os.path.exists(keep): continue
-        stamp = {'v': 5, 'src': os.path.getmtime(keep), 'next': os.path.getmtime(b if probe(b)[1].get('comment') != 'teased' else os.path.join(src, os.path.basename(b)))}
-        if os.path.exists(a) and os.path.exists(rec) and json.load(open(rec)) == stamp: continue
+        stamp = {'v': 6, 'src': os.path.getmtime(keep), 'next': os.path.getmtime(b if probe(b)[1].get('comment') != 'teased' else os.path.join(src, os.path.basename(b)))}
+        old = json.load(open(rec)) if os.path.exists(rec) else {}
+        if os.path.exists(a) and {k: old.get(k) for k in stamp} == stamp: continue
         nb = b if probe(b)[1].get('comment') != 'teased' else os.path.join(src, os.path.basename(b))   # the next reel's own picture, not its teaser
         T = probe(keep)[0] - json.load(open(os.path.join(R, 'build', 'timing', f'{n}.json')))['u'][-1]['s'] + .12
         if not 1.5 < T < 9: done.append(f'{n}: SKIPPED, its last line is {T:.1f}s from the end (timings and video differ?)'); continue
         tl = make(keep, os.path.join(R, 'build', 'timing', f'{n}.json'), nb, window(m, probe(keep)[0] - json.load(open(os.path.join(R, 'build', 'timing', f'{n}.json')))['u'][-1]['s'] + .12), a + '.part.mp4', n)
-        os.replace(a + '.part.mp4', a); json.dump(stamp, open(rec, 'w')); done.append(f'{n} -> {m} ({tl:.1f}s)')
+        os.replace(a + '.part.mp4', a); json.dump({**stamp, 'mixed': make.mixed}, open(rec, 'w')); done.append(f'{n} -> {m} ({tl:.1f}s)')
     return done
 
 if __name__ == '__main__':
