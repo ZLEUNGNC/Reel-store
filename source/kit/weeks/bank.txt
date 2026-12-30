@@ -1,0 +1,1 @@
+# made reels for the Reel bank folder that are not in batch b4: ID|quant, lessons, two-part or normal (kit/sort.py). A reel in a week CSV leaves the bank by itself.

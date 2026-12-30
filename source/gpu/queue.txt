@@ -512,3 +512,5 @@ QQ536
 QQ537
 OL01AB#s5
 VARY
+# run the folder step again, nothing to draw (30 Dec: Reel bank and sorted folders)
+VARY#2

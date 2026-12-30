@@ -17,3 +17,5 @@ ZL, 28 Dec: **a new chat for each batch**, and **every script checked for missin
 8. `kit/tracker.py`, `kit/plan.py`. Schedule only days ZL has said yes to. A Sonnet worker a day can do the Coconut calls from a list; then compare Coconut with the plan yourself.
 
 **Limits:** never draw full videos in the cloud, never use his Downloads folder, never touch the Fish key, nothing private in this repo (it's public).
+
+**Laptop folders (ZL 30 Dec 22:55):** `finished\gpu\Reel bank` = made reels no week uses yet; `finished\gpu\sorted\week of ...\Day` = one week each. `kit/sort.py` builds both. New batch: add its ids to `kit/weeks/bank.txt`. New week: a CSV in `kit/weeks` and a line in WEEKS. No new mog battles: 2 of the made ones a week, 1 MIT vs Imperial every other week.
