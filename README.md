@@ -11,5 +11,5 @@ Finished reels, hosted here so Coconut can fetch them.
   - `quant/QQ501`-`QQ526`: 26 quant questions in all 11 styles. Each one ends on a sped-up preview of the next reel, placed after "And that's about it" and before the CTA. QQ526 waits for the next batch, because its preview is the next batch's first reel.
   - `lessons/`: LT01-09 (becoming a quant trader), LR01-08 (quant researcher), LB01-08 (investment banker), parts 1-9 of 16.
   - `normal/`: NB01-19, on past hit topics, pushing 1v1, CV rater, Climb and OA prep.
-  - `mog/`: mog battles 805-810, and the MIT vs Imperial five, 816-820 (15 fps, 540x960 on purpose).
-  - `problems/`: OL01A/B-OL13A/B, 13 two-part olympiad and Putnam problems.
+  - `mog/`: mog battles 805-810, and the MIT vs Imperial five, 816-820 (818 is 15 fps, 540x960 on purpose; the other four are full size, 30 fps).
+  - `problems/`: OL01A/B-OL13A/B, 13 two-part olympiad and Putnam problems, plus OL01AB (OL01A without the "268 teenagers" line). OL05A/B are in the paper format.
