@@ -1,29 +1,29 @@
 # b4 captions for the lessons, normal reels, mog battles and two-part problems: ID|caption|tags (kit/tracker_b4.py adds #simplytk.com and the firm's tag)
-LT01|part 1 of 16 of becoming a quant trader. every bet has a price|quanttrader expectedvalue probability
-LT02|part 2 of 16. the shortcut that makes scary questions easy|quanttrader probability interviewprep
-LT03|part 3 of 16. same average, very different ride|quanttrader variance statistics
-LT04|part 4 of 16. they don't guess where the price goes. they just quote both sides|quanttrader marketmaking trading
-LT05|part 5 of 16. the interview question that sounds like small talk|quanttrader makeamarket interviewprep
-LT06|part 6 of 16. one new fact changes the whole answer|quanttrader probability interviewprep
-LT07|part 7 of 16. the test came back positive. don't panic yet|quanttrader bayes probability
-LT08|part 8 of 16. an edge is useless if you bet the wrong amount|quanttrader kelly riskmanagement
-LT09|part 9 of 16. the right, but never the duty|quanttrader options trading
-LR01|part 1 of 16 of becoming a quant researcher. find the pattern before anyone else does|quantresearcher datascience quant
-LR02|part 2 of 16. one billionaire walks in and the average stops meaning anything|quantresearcher statistics datascience
-LR03|part 3 of 16. ice cream doesn't cause sunburn|quantresearcher correlation statistics
-LR04|part 4 of 16. the best straight line through the mess|quantresearcher regression statistics
-LR05|part 5 of 16. a perfect fit is usually a bad sign|quantresearcher overfitting machinelearning
-LR06|part 6 of 16. a return means nothing until you know the risk|quantresearcher sharperatio riskmanagement
-LR07|part 7 of 16. why everything ends up a bell curve|quantresearcher normaldistribution statistics
-LR08|part 8 of 16. your backtest is lying to you|quantresearcher backtesting trading
-LB01|part 1 of 16 of becoming an investment banker. what the job actually is|investmentbanking ib finance
-LB02|part 2 of 16. every company tells its story three ways|investmentbanking accounting financialstatements
-LB03|part 3 of 16. the profit number bankers actually quote|investmentbanking ebitda accounting
-LB04|part 4 of 16. what it really costs to buy the whole company|investmentbanking enterprisevalue valuation
-LB05|part 5 of 16. why £100 today beats £100 next year|investmentbanking finance valuation
-LB06|part 6 of 16. a company is worth its future, in today's money|investmentbanking dcf valuation
-LB07|part 7 of 16. price it like the ones next door|investmentbanking comps valuation
-LB08|part 8 of 16. how to buy a company with mostly borrowed money|investmentbanking lbo privateequity
+LT01|part 1 of 100 of becoming a quant trader. every bet has a price|quanttrader expectedvalue probability
+LT02|part 2 of 100. the shortcut that makes scary questions easy|quanttrader probability interviewprep
+LT03|part 3 of 100. same average, very different ride|quanttrader variance statistics
+LT04|part 4 of 100. they don't guess where the price goes. they just quote both sides|quanttrader marketmaking trading
+LT05|part 5 of 100. the interview question that sounds like small talk|quanttrader makeamarket interviewprep
+LT06|part 6 of 100. one new fact changes the whole answer|quanttrader probability interviewprep
+LT07|part 7 of 100. the test came back positive. don't panic yet|quanttrader bayes probability
+LT08|part 8 of 100. an edge is useless if you bet the wrong amount|quanttrader kelly riskmanagement
+LT09|part 9 of 100. the right, but never the duty|quanttrader options trading
+LR01|part 1 of 100 of becoming a quant researcher. find the pattern before anyone else does|quantresearcher datascience quant
+LR02|part 2 of 100. one billionaire walks in and the average stops meaning anything|quantresearcher statistics datascience
+LR03|part 3 of 100. ice cream doesn't cause sunburn|quantresearcher correlation statistics
+LR04|part 4 of 100. the best straight line through the mess|quantresearcher regression statistics
+LR05|part 5 of 100. a perfect fit is usually a bad sign|quantresearcher overfitting machinelearning
+LR06|part 6 of 100. a return means nothing until you know the risk|quantresearcher sharperatio riskmanagement
+LR07|part 7 of 100. why everything ends up a bell curve|quantresearcher normaldistribution statistics
+LR08|part 8 of 100. your backtest is lying to you|quantresearcher backtesting trading
+LB01|part 1 of 100 of becoming an investment banker. what the job actually is|investmentbanking ib finance
+LB02|part 2 of 100. every company tells its story three ways|investmentbanking accounting financialstatements
+LB03|part 3 of 100. the profit number bankers actually quote|investmentbanking ebitda accounting
+LB04|part 4 of 100. what it really costs to buy the whole company|investmentbanking enterprisevalue valuation
+LB05|part 5 of 100. why £100 today beats £100 next year|investmentbanking finance valuation
+LB06|part 6 of 100. a company is worth its future, in today's money|investmentbanking dcf valuation
+LB07|part 7 of 100. price it like the ones next door|investmentbanking comps valuation
+LB08|part 8 of 100. how to buy a company with mostly borrowed money|investmentbanking lbo privateequity
 NB01|step one: buy the hoodie. step five: take it off|larping 1v1 quant
 NB02|the test is the one bit you can't larp|larping oaprep onlineassessment
 NB03|it's very passionate|larping cvrater investmentbanking
