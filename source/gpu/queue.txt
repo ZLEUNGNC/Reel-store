@@ -512,11 +512,9 @@ QQ536
 QQ537
 OL01AB#s5
 VARY
-# run the folder step again, nothing to draw (30 Dec: Reel bank and sorted folders)
 VARY#2
 VARY#3
 QQ501V#2
-# speed tests (Optimization thread, 30 Dec 23:40): writes finished/_bench.txt, changes nothing
 BENCH
 QQ503V6
 QQ506V6
