@@ -157,7 +157,7 @@ n: Whatever the third dot is, exactly one of those four ways makes a triangle ro
 n: Now the ball. Pick three random lines through the centre, and then the fourth dot.
 n: Each line has two ends. So there are two times two times two. Eight ways to choose the first three *dots*.
 n: And for any fourth dot, exactly *one* of those eight traps the centre.
-n: Here's why. To trap the centre, each of the three dots has to be on the far side from where the fourth dot is pulling. For each line, only one end is on the far side. So there's exactly one choice that works.
+n: Here's why. To trap the centre, the three dots together have to pull exactly against the fourth. Along three lines, there's only one way to make that pull, and it picks one end of each line. So there's exactly one choice that works.
 n: And picking a random line, then a random end, is just the same as picking a random dot. So all eight are equally likely.
 n: So the answer is one in *eight*. Twelve and a half per cent.
 q: One in eight. I'd have said *half*. Everyone says *half*.
@@ -219,7 +219,7 @@ n: Nineteen seventy six divided by three is six hundred and fifty eight, remaind
 n: So the answer is six hundred and fifty eight threes, and one two. Two, times three to the power six hundred and fifty *eight*.
 n: That number has three hundred and fifteen *digits*.
 n: Check it on ten. Ten is three threes and a one, but a one's no good. So it's two threes and two twos. Thirty six. Same as part *one*.
-q: In Austria, we had one year to find this. It was *nineteen seventy six*.
+q: Six hundred and fifty eight bags of three. And I just wanted *one* sweet.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for problems like this. Comment *SimplyTK* for the link.
 
 # OL08A | imo-1986-pentagon-part-1 | IMO 1986 | THE PENTAGON GAME. PART 1
