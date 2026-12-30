@@ -92,6 +92,8 @@ if __name__ == '__main__':
     try:   # variants cut from finished reels, music mixed again (kit/cut.py, reels/cuts.txt)
         for x in _cut.pending(OUT): print('cut:', x, flush=True)
     except Exception as e: print('cut step failed:', str(e)[-300:], flush=True)
+    if os.environ.get('GPU'):   # the factory's clone fetches only its own branch and never stops to tidy up (same as in gpu/factory.py, for a window that was started before that)
+        for k, v in (('remote.origin.fetch', '+refs/heads/reel-source:refs/remotes/origin/reel-source'), ('gc.auto', '0'), ('maintenance.auto', 'false')): subprocess.run(['git', 'config', '--replace-all', k, v], capture_output=True)
     if BENCH:   # speed tests on this computer (kit/bench.py), written to finished/_bench.txt
         try: subprocess.run([PY, 'kit/bench.py', OUT])
         except Exception as e: print('bench failed:', str(e)[-300:], flush=True)
