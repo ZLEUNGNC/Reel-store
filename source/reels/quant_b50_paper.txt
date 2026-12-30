@@ -1,7 +1,7 @@
 # QQ534 | fold-it-six-times-534 | D. E. SHAW | Fold it six times #534
 voices n=calm w=sam
 n: {D E Shaw|D. E. Shaw} asked this question in a real interview.
-n: You fold a long strip of paper in half {six|6} times. Always the same way, right over left. Then you open it out flat.
+n: You fold a long strip of paper in half {six|6} times. Always the same way, right over left. Then you open it out flat, the same way up.
 n: Some of the creases stick up, like a roof. The others dip down, like a valley.
 n: How many creases stick up, and how many dip down?
 n: Pause the video, put your answer in the comments, and follow for more problems.
