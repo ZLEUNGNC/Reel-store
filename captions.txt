@@ -752,79 +752,79 @@ QQ516-meet-me-at-the-fountain-516.mp4  (ending A)
 fifteen minutes is the rule #simplytk.com #deshaw #brainteaser #probability #geometry
 
 LT01-lesson-expected-value.mp4
-part 1 of 16 of becoming a quant trader. every bet has a price #simplytk.com #janestreet #quanttrader #expectedvalue #probability
+part 1 of 100 of becoming a quant trader. every bet has a price #simplytk.com #janestreet #quanttrader #expectedvalue #probability
 
 LT02-lesson-linearity-of-expectation.mp4
-part 2 of 16. the shortcut that makes scary questions easy #simplytk.com #optiver #quanttrader #probability #interviewprep
+part 2 of 100. the shortcut that makes scary questions easy #simplytk.com #optiver #quanttrader #probability #interviewprep
 
 LT03-lesson-variance.mp4
-part 3 of 16. same average, very different ride #simplytk.com #citadel #quanttrader #variance #statistics
+part 3 of 100. same average, very different ride #simplytk.com #citadel #quanttrader #variance #statistics
 
 LT04-lesson-market-maker.mp4
-part 4 of 16. they don't guess where the price goes. they just quote both sides #simplytk.com #optiver #quanttrader #marketmaking #trading
+part 4 of 100. they don't guess where the price goes. they just quote both sides #simplytk.com #optiver #quanttrader #marketmaking #trading
 
 LT05-lesson-make-a-market.mp4
-part 5 of 16. the interview question that sounds like small talk #simplytk.com #janestreet #quanttrader #makeamarket #interviewprep
+part 5 of 100. the interview question that sounds like small talk #simplytk.com #janestreet #quanttrader #makeamarket #interviewprep
 
 LT06-lesson-conditional-probability.mp4
-part 6 of 16. one new fact changes the whole answer #simplytk.com #hrt #quanttrader #probability #interviewprep
+part 6 of 100. one new fact changes the whole answer #simplytk.com #hrt #quanttrader #probability #interviewprep
 
 LT07-lesson-bayes-theorem.mp4
-part 7 of 16. the test came back positive. don't panic yet #simplytk.com #twosigma #quanttrader #bayes #probability
+part 7 of 100. the test came back positive. don't panic yet #simplytk.com #twosigma #quanttrader #bayes #probability
 
 LT08-lesson-kelly-criterion.mp4
-part 8 of 16. an edge is useless if you bet the wrong amount #simplytk.com #deshaw #quanttrader #kelly #riskmanagement
+part 8 of 100. an edge is useless if you bet the wrong amount #simplytk.com #deshaw #quanttrader #kelly #riskmanagement
 
 LT09-lesson-what-is-an-option.mp4
-part 9 of 16. the right, but never the duty #simplytk.com #citadel #quanttrader #options #trading
+part 9 of 100. the right, but never the duty #simplytk.com #citadel #quanttrader #options #trading
 
 LR01-lesson-what-quant-researchers-do.mp4
-part 1 of 16 of becoming a quant researcher. find the pattern before anyone else does #simplytk.com #twosigma #quantresearcher #datascience #quant
+part 1 of 100 of becoming a quant researcher. find the pattern before anyone else does #simplytk.com #twosigma #quantresearcher #datascience #quant
 
 LR02-lesson-mean-vs-median.mp4
-part 2 of 16. one billionaire walks in and the average stops meaning anything #simplytk.com #deshaw #quantresearcher #statistics #datascience
+part 2 of 100. one billionaire walks in and the average stops meaning anything #simplytk.com #deshaw #quantresearcher #statistics #datascience
 
 LR03-lesson-correlation.mp4
-part 3 of 16. ice cream doesn't cause sunburn #simplytk.com #twosigma #quantresearcher #correlation #statistics
+part 3 of 100. ice cream doesn't cause sunburn #simplytk.com #twosigma #quantresearcher #correlation #statistics
 
 LR04-lesson-linear-regression.mp4
-part 4 of 16. the best straight line through the mess #simplytk.com #millennium #quantresearcher #regression #statistics
+part 4 of 100. the best straight line through the mess #simplytk.com #millennium #quantresearcher #regression #statistics
 
 LR05-lesson-overfitting.mp4
-part 5 of 16. a perfect fit is usually a bad sign #simplytk.com #citadel #quantresearcher #overfitting #machinelearning
+part 5 of 100. a perfect fit is usually a bad sign #simplytk.com #citadel #quantresearcher #overfitting #machinelearning
 
 LR06-lesson-sharpe-ratio.mp4
-part 6 of 16. a return means nothing until you know the risk #simplytk.com #millennium #quantresearcher #sharperatio #riskmanagement
+part 6 of 100. a return means nothing until you know the risk #simplytk.com #millennium #quantresearcher #sharperatio #riskmanagement
 
 LR07-lesson-normal-distribution.mp4
-part 7 of 16. why everything ends up a bell curve #simplytk.com #deshaw #quantresearcher #normaldistribution #statistics
+part 7 of 100. why everything ends up a bell curve #simplytk.com #deshaw #quantresearcher #normaldistribution #statistics
 
 LR08-lesson-backtesting-traps.mp4
-part 8 of 16. your backtest is lying to you #simplytk.com #hrt #quantresearcher #backtesting #trading
+part 8 of 100. your backtest is lying to you #simplytk.com #hrt #quantresearcher #backtesting #trading
 
 LB01-lesson-what-investment-bankers-do.mp4
-part 1 of 16 of becoming an investment banker. what the job actually is #simplytk.com #goldmansachs #investmentbanking #ib #finance
+part 1 of 100 of becoming an investment banker. what the job actually is #simplytk.com #goldmansachs #investmentbanking #ib #finance
 
 LB02-lesson-three-statements.mp4
-part 2 of 16. every company tells its story three ways #simplytk.com #jpmorgan #investmentbanking #accounting #financialstatements
+part 2 of 100. every company tells its story three ways #simplytk.com #jpmorgan #investmentbanking #accounting #financialstatements
 
 LB03-lesson-ebitda.mp4
-part 3 of 16. the profit number bankers actually quote #simplytk.com #morganstanley #investmentbanking #ebitda #accounting
+part 3 of 100. the profit number bankers actually quote #simplytk.com #morganstanley #investmentbanking #ebitda #accounting
 
 LB04-lesson-enterprise-value.mp4
-part 4 of 16. what it really costs to buy the whole company #simplytk.com #blackrock #investmentbanking #enterprisevalue #valuation
+part 4 of 100. what it really costs to buy the whole company #simplytk.com #blackrock #investmentbanking #enterprisevalue #valuation
 
 LB05-lesson-time-value-of-money.mp4
-part 5 of 16. why £100 today beats £100 next year #simplytk.com #jpmorgan #investmentbanking #finance #valuation
+part 5 of 100. why £100 today beats £100 next year #simplytk.com #jpmorgan #investmentbanking #finance #valuation
 
 LB06-lesson-dcf.mp4
-part 6 of 16. a company is worth its future, in today's money #simplytk.com #goldmansachs #investmentbanking #dcf #valuation
+part 6 of 100. a company is worth its future, in today's money #simplytk.com #goldmansachs #investmentbanking #dcf #valuation
 
 LB07-lesson-comparable-companies.mp4
-part 7 of 16. price it like the ones next door #simplytk.com #morganstanley #investmentbanking #comps #valuation
+part 7 of 100. price it like the ones next door #simplytk.com #morganstanley #investmentbanking #comps #valuation
 
 LB08-lesson-lbo.mp4
-part 8 of 16. how to buy a company with mostly borrowed money #simplytk.com #goldmansachs #investmentbanking #lbo #privateequity
+part 8 of 100. how to buy a company with mostly borrowed money #simplytk.com #goldmansachs #investmentbanking #lbo #privateequity
 
 NB01-larping-jane-street.mp4
 step one: buy the hoodie. step five: take it off #simplytk.com #janestreet #larping #1v1 #quant
