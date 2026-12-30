@@ -7,7 +7,7 @@ import { U } from '../../core/player.mjs';
 import { logoFor, drawLogo } from '../../core/logos.mjs';
 import { fit, wrap, rr, back, cl, eo, eio, sin, abs, PI, TAU, rng } from '../../core/kit.mjs';
 
-const W = 1080, H = 1920, OF = 16;
+const W = 1080, H = 1920, OF = 100;
 export const LOOKS = {
   T: { name: 'BECOMING A QUANT TRADER', bg: ['#04100b', '#0b2117'], ink: '#ffffff', acc: '#3dff8b', sub: '#8fe8b6', logo: '#ffffff', font: 'Anton', small: 'Mono', tagBg: '#06140e', tagInk: '#3dff8b' },
   R: { name: 'BECOMING A QUANT RESEARCHER', bg: ['#f7f1e1', '#efe6cf'], ink: '#1b2a63', acc: '#d7402f', sub: '#55608c', logo: '#1b2a63', font: 'Type', small: 'Type', tagBg: '#fbf6e8', tagInk: '#1b2a63' },

@@ -1,6 +1,6 @@
 # LT01 | lesson-expected-value | JANE STREET | WHAT IS EXPECTED VALUE?
-voices n=deep
-n: {Part one of sixteen|Part 1 of 16} of becoming a quant *trader*.
+voices n=ukchad
+n: {Part one of a hundred|Part 1 of 100} of becoming a quant *trader*.
 n: Expected value is what a bet is worth on average, if you could play it *forever*.
 n: Here's a game. Roll a dice. Get a six, and I pay you *ten* pounds. Anything else, you pay me *one*.
 n: Most people ask, will I win? A trader asks something else. What's it worth, *per roll*?
@@ -10,11 +10,11 @@ n: You'll lose most rolls. But play it six hundred times, and you're up about *f
 n: That's the whole job. Not being right every time. Being right on *average*, again and again.
 n: So whenever someone offers you a bet, work out the expected value *before* you say yes.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: linearity of expectation. Follow for part *two*.
+n: Next up: linearity of expectation. Don't miss out. Follow for part *two*.
 
 # LT02 | lesson-linearity-of-expectation | OPTIVER | WHAT IS LINEARITY OF EXPECTATION?
-voices n=deep
-n: {Part two of sixteen|Part 2 of 16} of becoming a quant *trader*.
+voices n=ukchad
+n: {Part two of a hundred|Part 2 of 100} of becoming a quant *trader*.
 n: Linearity of expectation says the average of a total is just the total of the *averages*. Even when everything's *tangled up*.
 n: Ten people leave their coats at a party. At the end, the coats get handed back at *random*.
 n: On average, how many people get their *own* coat back?
@@ -25,11 +25,11 @@ n: It doesn't matter that if I get your coat, you can't get *yours*. Averages ju
 n: And it works with a hundred people, or a million. The answer's always *one*.
 n: Interviewers love this, because it turns a horrible question into *one line*.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: variance. Follow for part *three*.
+n: Next up: variance. Don't miss out. Follow for part *three*.
 
 # LT03 | lesson-variance | CITADEL | WHAT IS VARIANCE?
-voices n=deep
-n: {Part three of sixteen|Part 3 of 16} of becoming a quant *trader*.
+voices n=ukchad
+n: {Part three of a hundred|Part 3 of 100} of becoming a quant *trader*.
 n: Variance measures how far things *swing* from the average.
 n: Bet one. Flip a coin. Heads, you win a pound. Tails, you lose a *pound*.
 n: Bet two. Same coin. But it's a hundred pounds *either way*.
@@ -39,11 +39,11 @@ n: For bet one, that's one. For bet two, it's *ten thousand*.
 n: Take the square root, and you get the standard deviation. One pound, and a hundred *pounds*. That's the typical swing.
 n: Traders don't just ask what a trade's worth. They ask how much it can *hurt*.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: what is a market maker? Follow for part *four*.
+n: Next up: what is a market maker? Don't miss out. Follow for part *four*.
 
 # LT04 | lesson-market-maker | OPTIVER | WHAT IS A MARKET MAKER?
-voices n=deep b=jack
-n: {Part four of sixteen|Part 4 of 16} of becoming a quant *trader*.
+voices n=ukchad b=jack
+n: {Part four of a hundred|Part 4 of 100} of becoming a quant *trader*.
 n: A market maker always gives *two* prices. One to buy at, and one to *sell* at.
 n: Think of a stall outside a gig. The guy shouts:
 b: I'll buy tickets at *ninety*. I'll sell them at a *hundred*.
@@ -53,11 +53,11 @@ n: The danger is when everyone wants to do the same thing. If the band cancels, 
 n: So the job is to keep the spread tight enough to get the trades, and wide enough to survive the *surprises*.
 n: Firms like Optiver do this on millions of trades a day, in fractions of a *second*.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: how to make a market in an interview. Follow for part *five*.
+n: Next up: how to make a market in an interview. Don't miss out. Follow for part *five*.
 
 # LT05 | lesson-make-a-market | JANE STREET | HOW DO YOU MAKE A MARKET IN AN INTERVIEW?
-voices n=deep i=mafia y=sam
-n: {Part five of sixteen|Part 5 of 16} of becoming a quant *trader*.
+voices n=ukchad i=mafia y=sam
+n: {Part five of a hundred|Part 5 of 100} of becoming a quant *trader*.
 n: In trading interviews, you'll hear one question more than any *other*.
 i: Make me a market on how many *windows* this building has.
 n: They don't want the right answer. They want two prices, and a *reason*.
@@ -69,11 +69,11 @@ y: Then I'm *seven fifty*, at *nine fifty*.
 n: Every trade they make is a clue. Good traders listen, move their prices, and narrow the gap as they *learn*.
 n: The worst answer is a single number. The second worst is a gap so wide nobody would ever *trade*.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: conditional probability. Follow for part *six*.
+n: Next up: conditional probability. Don't miss out. Follow for part *six*.
 
 # LT06 | lesson-conditional-probability | HUDSON RIVER TRADING | WHAT IS CONDITIONAL PROBABILITY?
-voices n=deep
-n: {Part six of sixteen|Part 6 of 16} of becoming a quant *trader*.
+voices n=ukchad
+n: {Part six of a hundred|Part 6 of 100} of becoming a quant *trader*.
 n: Conditional probability is the chance of something, once you already know *something else*.
 n: Roll two dice. What's the chance of a double? Six ways out of thirty six. One in *six*.
 n: Now someone peeks and tells you, they add up to at least *ten*.
@@ -83,11 +83,11 @@ n: Two of those are doubles. So now it's two in six. One in *three*.
 n: The rule is: shrink the world down to what you know, then count again inside *it*.
 n: Markets are full of this. What's the chance a share goes up, *given* the news that just came out?
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: Bayes' theorem. Follow for part *seven*.
+n: Next up: Bayes' theorem. Don't miss out. Follow for part *seven*.
 
 # LT07 | lesson-bayes-theorem | TWO SIGMA | WHAT IS BAYES' THEOREM?
-voices n=deep
-n: {Part seven of sixteen|Part 7 of 16} of becoming a quant *trader*.
+voices n=ukchad
+n: {Part seven of a hundred|Part 7 of 100} of becoming a quant *trader*.
 n: Bayes' theorem is how you *update* what you believe, when new evidence comes in.
 n: One in a hundred people has a rare illness. The test catches nine out of ten people who have it.
 n: But it also wrongly says yes to nine in a hundred people who *don't*.
@@ -97,11 +97,11 @@ n: Nine hundred and ninety don't have it. But nine in a hundred of them test pos
 n: So ninety eight positive tests. And only nine of them are real. That's about *nine* per cent.
 n: Start with how common it is, then let the evidence move you. Don't let it *replace* everything.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: how much should you bet? Follow for part *eight*.
+n: Next up: how much should you bet? Don't miss out. Follow for part *eight*.
 
 # LT08 | lesson-kelly-criterion | D. E. SHAW | HOW MUCH SHOULD YOU BET?
-voices n=deep
-n: {Part eight of sixteen|Part 8 of 16} of becoming a quant *trader*.
+voices n=ukchad
+n: {Part eight of a hundred|Part 8 of 100} of becoming a quant *trader*.
 n: Finding a good bet is only half the job. The other half is how much to *bet*.
 n: Here's a coin that lands heads sixty per cent of the time. Heads, you double your stake. Tails, you lose *it*.
 n: That's a great bet. So bet *everything*? One tails, and you've got *nothing*. Forever.
@@ -110,11 +110,11 @@ n: For this kind of bet, the Kelly rule says: bet your edge. Sixty per cent minu
 n: Over a long time, that grows your money faster than any other fixed fraction.
 n: Real traders often bet *half* of Kelly. Because if you've got your edge slightly wrong, betting too much is far riskier than betting too *little*.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: what is an option? Follow for part *nine*.
+n: Next up: what is an option? Don't miss out. Follow for part *nine*.
 
 # LT09 | lesson-what-is-an-option | CITADEL | WHAT IS AN OPTION?
-voices n=deep
-n: {Part nine of sixteen|Part 9 of 16} of becoming a quant *trader*.
+voices n=ukchad
+n: {Part nine of a hundred|Part 9 of 100} of becoming a quant *trader*.
 n: Buying an option gives you the *right* to buy or sell something at a fixed price. But never the *duty*.
 n: A share costs a hundred pounds. You pay two pounds for an option to buy it at a hundred and ten, any time in the next month.
 n: If it shoots up to a hundred and thirty, you buy at a hundred and ten, and it's worth *twenty*. Minus your two. You're up *eighteen*.
@@ -123,11 +123,11 @@ n: That's why people love them. The most you can lose is what you *paid*.
 n: This one's called a call. It's the right to *buy*.
 n: Pricing options is one of the biggest parts of an options trader's day. And it starts with the expected value from *part one*.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: what is a put? Follow for part *ten*.
+n: Next up: what is a put? Don't miss out. Follow for part *ten*.
 
 # LR01 | lesson-what-quant-researchers-do | TWO SIGMA | WHAT DOES A QUANT RESEARCHER DO?
 voices n=priya
-n: {Part one of sixteen|Part 1 of 16} of becoming a quant *researcher*.
+n: {Part one of a hundred|Part 1 of 100} of becoming a quant *researcher*.
 n: A quant researcher hunts for patterns in data that can *predict* prices.
 n: Here's an idea. When a share drops a lot in one week, maybe it *bounces back* the next.
 n: You can't just believe it. So you test it. On twenty years of *data*. Thousands of companies.
@@ -136,11 +136,11 @@ n: Most ideas look amazing on day one, and *die* in testing. That's normal.
 n: The few that survive become signals. Then they get combined, sized and handed to the trading *systems*.
 n: So the job is ninety per cent proving yourself *wrong*. And ten per cent being right in a way nobody else has *noticed*.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: mean, median, and why one billionaire breaks everything. Follow for part *two*.
+n: Next up: mean, median, and why one billionaire breaks everything. Don't miss out. Follow for part *two*.
 
 # LR02 | lesson-mean-vs-median | D. E. SHAW | MEAN OR MEDIAN?
 voices n=priya
-n: {Part two of sixteen|Part 2 of 16} of becoming a quant *researcher*.
+n: {Part two of a hundred|Part 2 of 100} of becoming a quant *researcher*.
 n: The mean and the median are both averages. But they can tell you *completely different* stories.
 n: Ten people in a pub each earn thirty thousand pounds a year. The mean is thirty thousand. And the median, the middle value, is thirty thousand *too*.
 n: Then a billionaire walks in. He makes a *billion* a year.
@@ -149,11 +149,11 @@ n: But the median? Still *thirty thousand*. The middle person hasn't changed.
 n: The mean listens to *everyone*, including the one huge outlier. The median just finds the *middle*.
 n: Market data is full of billionaires walking into pubs. One crash day can drag the mean miles away. So researchers always check *both*.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: correlation. Follow for part *three*.
+n: Next up: correlation. Don't miss out. Follow for part *three*.
 
 # LR03 | lesson-correlation | TWO SIGMA | WHAT IS CORRELATION?
 voices n=priya
-n: {Part three of sixteen|Part 3 of 16} of becoming a quant *researcher*.
+n: {Part three of a hundred|Part 3 of 100} of becoming a quant *researcher*.
 n: Correlation measures how much two things *move together*. It goes from minus one, to *one*.
 n: Plus one means a perfect straight line going up. Minus one, a perfect straight line going down. And zero means there's no straight line *at all*.
 n: Ice cream sales and sunburn are strongly *correlated*. When one goes up, so does the *other*.
@@ -162,11 +162,11 @@ n: That's the trap. Correlation tells you things move together. It never tells y
 n: In markets, two airline shares can move together closely. Not because of each other. Because of the price of *oil*.
 n: Researchers spend a lot of their time hunting for the hidden *sun*.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: linear regression. Follow for part *four*.
+n: Next up: linear regression. Don't miss out. Follow for part *four*.
 
 # LR04 | lesson-linear-regression | MILLENNIUM | WHAT IS LINEAR REGRESSION?
 voices n=priya
-n: {Part four of sixteen|Part 4 of 16} of becoming a quant *researcher*.
+n: {Part four of a hundred|Part 4 of 100} of becoming a quant *researcher*.
 n: Linear regression draws the *best straight line* through a cloud of points.
 n: Plot hours of revision along the bottom, and test scores up the side. Every dot is one *student*.
 n: You could draw lots of lines through them. So which one is *best*?
@@ -176,11 +176,11 @@ n: Now the slope means something. Say it's two. That means every extra hour of r
 n: And you can predict. Someone revises ten hours? Read it off the *line*.
 n: Researchers do this with prices, using hundreds of things at once instead of one. But it's the same *idea*.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: overfitting. Follow for part *five*.
+n: Next up: overfitting. Don't miss out. Follow for part *five*.
 
 # LR05 | lesson-overfitting | CITADEL | WHAT IS OVERFITTING?
 voices n=priya
-n: {Part five of sixteen|Part 5 of 16} of becoming a quant *researcher*.
+n: {Part five of a hundred|Part 5 of 100} of becoming a quant *researcher*.
 n: Overfitting is when a model *memorises* the past, instead of *learning* from it.
 n: Here are ten points. A straight line goes near most of them. But not *exactly*.
 n: Now draw a wiggly curve that goes through *every single one*. It's perfect. On these ten points.
@@ -189,11 +189,11 @@ n: The wiggles weren't patterns. They were *noise*. And the curve learned the no
 n: So researchers hide some data away. Build the model on one part, and only test it on the part it's never *seen*.
 n: If it's brilliant on the first part, and rubbish on the hidden part, it's *overfit*. Throw it away.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: the Sharpe ratio. Follow for part *six*.
+n: Next up: the Sharpe ratio. Don't miss out. Follow for part *six*.
 
 # LR06 | lesson-sharpe-ratio | MILLENNIUM | WHAT IS THE SHARPE RATIO?
 voices n=priya
-n: {Part six of sixteen|Part 6 of 16} of becoming a quant *researcher*.
+n: {Part six of a hundred|Part 6 of 100} of becoming a quant *researcher*.
 n: The Sharpe ratio tells you how much return you get for each unit of *risk*.
 n: Fund A made twenty per cent last year. Fund B only made *ten*.
 n: Easy, A is better? Not yet. A swings around twenty per cent a year. B only swings *five*.
@@ -202,11 +202,11 @@ n: Fund A: twenty divided by twenty. That's *one*. Fund B: ten divided by five. 
 n: B is the better fund. You could borrow and put twice as much in it. Then you'd make twenty per cent, with only a ten per cent swing.
 n: Firms like Millennium judge strategies on this. Return alone means nothing without the *risk*.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: the normal distribution. Follow for part *seven*.
+n: Next up: the normal distribution. Don't miss out. Follow for part *seven*.
 
 # LR07 | lesson-normal-distribution | D. E. SHAW | WHY IS EVERYTHING A BELL CURVE?
 voices n=priya
-n: {Part seven of sixteen|Part 7 of 16} of becoming a quant *researcher*.
+n: {Part seven of a hundred|Part 7 of 100} of becoming a quant *researcher*.
 n: Roll one dice a thousand times. Every number comes up about the same. The chart is *flat*.
 n: Now roll two, and add them. Sevens come up most. The chart's a *triangle*.
 n: Add up ten dice at a time. Now it's a smooth hill. A *bell curve*.
@@ -215,11 +215,11 @@ n: And bells follow a rule. About sixty eight per cent of results land within on
 n: But here's the catch. Markets crash much more often than a bell curve says they *should*.
 n: Researchers call those fat tails. Trusting the bell too much is how funds *blow up*.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: the traps in backtesting. Follow for part *eight*.
+n: Next up: the traps in backtesting. Don't miss out. Follow for part *eight*.
 
 # LR08 | lesson-backtesting-traps | HUDSON RIVER TRADING | WHY DO BACKTESTS LIE?
 voices n=priya
-n: {Part eight of sixteen|Part 8 of 16} of becoming a quant *researcher*.
+n: {Part eight of a hundred|Part 8 of 100} of becoming a quant *researcher*.
 n: A backtest checks how a strategy *would* have done in the past. And they lie *all the time*.
 n: Trap one. Using information you didn't *have* yet. Like trading at nine in the morning on profits that weren't announced until *lunch*.
 n: The backtest looks incredible. Because it's *cheating*.
@@ -228,11 +228,11 @@ n: Pick today's biggest companies, and pretend you bought them twenty years ago.
 n: But you skipped every company that went *bust* along the way. Back then, you couldn't have known which ones *survived*.
 n: Good researchers rebuild the world exactly as it looked on each day. No peeking at the *future*.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: what is a p value? Follow for part *nine*.
+n: Next up: what is a p value? Don't miss out. Follow for part *nine*.
 
 # LB01 | lesson-what-investment-bankers-do | GOLDMAN SACHS | WHAT DOES AN INVESTMENT BANKER DO?
 voices n=rp
-n: {Part one of sixteen|Part 1 of 16} of becoming an investment *banker*.
+n: {Part one of a hundred|Part 1 of 100} of becoming an investment *banker*.
 n: Investment bankers help companies with their *biggest* money moments.
 n: One. Buying or selling a whole company. That's mergers and *acquisitions*. M and A.
 n: Two. Raising money. Selling shares to the public for the first time, in an IPO. Or borrowing from big investors, with *bonds*.
@@ -241,11 +241,11 @@ n: As a junior, you build the spreadsheets that say what a company is worth. And
 n: The hours are long, because deals have *deadlines*. And a deadline doesn't move because it's midnight.
 n: Everything else in this series is the toolkit for that *job*.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: the three financial statements. Follow for part *two*.
+n: Next up: the three financial statements. Don't miss out. Follow for part *two*.
 
 # LB02 | lesson-three-statements | JPMORGAN CHASE | WHAT ARE THE THREE FINANCIAL STATEMENTS?
 voices n=rp
-n: {Part two of sixteen|Part 2 of 16} of becoming an investment *banker*.
+n: {Part two of a hundred|Part 2 of 100} of becoming an investment *banker*.
 n: Every company tells its story in three *statements*. Picture a lemonade stand.
 n: One. The income statement. Over the summer, you sold a thousand pounds of lemonade. Lemons and cups cost six hundred. Profit: *four hundred*.
 n: Two. The balance sheet. A snapshot of one moment. You own a stand worth two hundred, and you've got four hundred cash in the tin. You owe your mum a hundred.
@@ -254,11 +254,11 @@ n: Three. The cash flow statement. Where the cash actually went. Profit isn't ca
 n: The three are linked. Profit flows into the balance sheet. The cash statement explains why the tin *changed*.
 n: In interviews, they'll ask you to walk through how one change moves *all three*.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: revenue, profit and EBITDA. Follow for part *three*.
+n: Next up: revenue, profit and EBITDA. Don't miss out. Follow for part *three*.
 
 # LB03 | lesson-ebitda | MORGAN STANLEY | WHAT IS EBITDA?
 voices n=rp
-n: {Part three of sixteen|Part 3 of 16} of becoming an investment *banker*.
+n: {Part three of a hundred|Part 3 of 100} of becoming an investment *banker*.
 n: Revenue, profit and EBITDA. Three numbers people mix up *all the time*.
 n: A coffee shop sells five hundred thousand pounds of coffee in a year. That's revenue. Everything that came *in*.
 n: Staff, beans and milk cost three hundred and fifty thousand. What's left is a hundred and fifty thousand. That's *EBITDA*.
@@ -267,11 +267,11 @@ n: The coffee machines wear out. Spread that over the year, and it's twenty thou
 n: Interest on the loan is ten. Tax is thirty. What's left at the very bottom is *ninety thousand*. That's net profit.
 n: Bankers love EBITDA, because it lets you compare two coffee shops, even when one has a big loan and the other *doesn't*.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: enterprise value. Follow for part *four*.
+n: Next up: enterprise value. Don't miss out. Follow for part *four*.
 
 # LB04 | lesson-enterprise-value | BLACKROCK | WHAT IS ENTERPRISE VALUE?
 voices n=rp
-n: {Part four of sixteen|Part 4 of 16} of becoming an investment *banker*.
+n: {Part four of a hundred|Part 4 of 100} of becoming an investment *banker*.
 n: Enterprise value is what it really costs to buy a *whole* company.
 n: Start with a house. It's worth five hundred thousand. But it has a three hundred thousand pound *mortgage*.
 n: The owner's share is only two hundred thousand. That's like *equity value*. But to take over the whole house, you'd have to pay off the mortgage too.
@@ -281,11 +281,11 @@ n: But it has a hundred million of cash sitting in the bank. Which the buyer *ge
 n: So enterprise value is eight hundred, plus three hundred, minus a hundred. That's *one billion*.
 n: Equity value is what the shareholders get. Enterprise value is the price of the whole *business*.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: the time value of money. Follow for part *five*.
+n: Next up: the time value of money. Don't miss out. Follow for part *five*.
 
 # LB05 | lesson-time-value-of-money | JPMORGAN CHASE | WHY IS £100 TODAY WORTH MORE?
 voices n=rp
-n: {Part five of sixteen|Part 5 of 16} of becoming an investment *banker*.
+n: {Part five of a hundred|Part 5 of 100} of becoming an investment *banker*.
 n: A hundred pounds today is worth more than a hundred pounds in a *year*.
 n: Not just because of prices going up. If you had it today, you could put it somewhere that pays *interest*.
 n: Say interest is five per cent. A hundred pounds today becomes a hundred and five in a year.
@@ -294,11 +294,11 @@ n: That's called discounting. Money in the future gets shrunk, to compare it wit
 n: And the further away it is, the more it shrinks. A hundred pounds in ten years is only worth about sixty one today.
 n: Every company valuation is built on this one *idea*.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: the DCF. Follow for part *six*.
+n: Next up: the DCF. Don't miss out. Follow for part *six*.
 
 # LB06 | lesson-dcf | GOLDMAN SACHS | WHAT IS A DCF?
 voices n=rp
-n: {Part six of sixteen|Part 6 of 16} of becoming an investment *banker*.
+n: {Part six of a hundred|Part 6 of 100} of becoming an investment *banker*.
 n: A DCF values something by adding up all the cash it'll make, *shrunk* back to today.
 n: A machine makes a hundred pounds of cash a year, for three years. Then it *dies*.
 n: Is it worth three hundred? No. Because later money is worth *less*. Last time, we discounted.
@@ -308,11 +308,11 @@ n: Add them up. The machine is worth about *two hundred and forty nine* pounds t
 n: A company is just a much bigger machine. Bankers forecast its cash for years ahead, discount every year, and add a value for everything *after*.
 n: Change the discount rate a little, and the answer moves a *lot*. That's what the arguments are about.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: comparable companies. Follow for part *seven*.
+n: Next up: comparable companies. Don't miss out. Follow for part *seven*.
 
 # LB07 | lesson-comparable-companies | MORGAN STANLEY | WHAT ARE COMPS?
 voices n=rp
-n: {Part seven of sixteen|Part 7 of 16} of becoming an investment *banker*.
+n: {Part seven of a hundred|Part 7 of 100} of becoming an investment *banker*.
 n: Comps value a company by looking at similar ones that already have a *price*.
 n: It's how estate agents price a house. The three on your street sold for about the same. So yours is probably close.
 n: For companies, you compare a multiple. A common one is enterprise value, divided by *EBITDA*.
@@ -322,11 +322,11 @@ n: It's fast, and it shows what the market is paying *right now*.
 n: The skill is picking the right comparisons. A coffee chain isn't a tech company, even if it has an *app*.
 n: Bankers usually show comps and a DCF *side by side*, and see where they agree.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: the LBO. Follow for part *eight*.
+n: Next up: the LBO. Don't miss out. Follow for part *eight*.
 
 # LB08 | lesson-lbo | GOLDMAN SACHS | WHAT IS AN LBO?
 voices n=rp
-n: {Part eight of sixteen|Part 8 of 16} of becoming an investment *banker*.
+n: {Part eight of a hundred|Part 8 of 100} of becoming an investment *banker*.
 n: An LBO is buying a company using mostly *borrowed* money.
 n: A buyer pays a hundred million pounds for a company. Thirty million is their own. Seventy million is *debt*.
 n: And here's the trick. The company's own cash pays the debt back, *year after year*.
@@ -336,4 +336,4 @@ n: They put in thirty. They got ninety back. That's *three times* their money, f
 n: That's the power of debt. It works the other way too. If things go badly, the debt doesn't *shrink*.
 n: Private equity firms live on this. And bankers advise them on every *step*.
 n: Comment *SimplyTK* for the practice questions.
-n: Next up: what is WACC? Follow for part *nine*.
+n: Next up: what is WACC? Don't miss out. Follow for part *nine*.

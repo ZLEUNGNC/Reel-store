@@ -51138,5 +51138,600 @@
 "file": "ukchad_21a1d34aef63",
 "voice": "fc24b343f33e41a58b593a33d17a008d",
 "text": "She's a mammal."
+},
+{
+"file": "ukchad_40c95bf69e07",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Part one of a hundred of becoming a quant trader."
+},
+{
+"file": "ukchad_6ab011ed2714",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Expected value is what a bet is worth on average, if you could play it forever."
+},
+{
+"file": "ukchad_7ab3d677c4e9",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Here's a game. Roll a dice. Get a six, and I pay you ten pounds. Anything else, you pay me one."
+},
+{
+"file": "ukchad_bf7fccade808",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Most people ask, will I win? A trader asks something else. What's it worth, per roll?"
+},
+{
+"file": "ukchad_b75e100c92c6",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "One time in six, you win ten. Five times in six, you lose one."
+},
+{
+"file": "ukchad_2f74f9e7dc8e",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "So each roll is worth ten sixths, minus five sixths. Five sixths of a pound. About eighty three pence."
+},
+{
+"file": "ukchad_1b4c45bf2e83",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "You'll lose most rolls. But play it six hundred times, and you're up about five hundred pounds."
+},
+{
+"file": "ukchad_fed192cd1f84",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "That's the whole job. Not being right every time. Being right on average, again and again."
+},
+{
+"file": "ukchad_bd4b3a5b9ebb",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "So whenever someone offers you a bet, work out the expected value before you say yes."
+},
+{
+"file": "ukchad_ae9bc86444ef",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Comment Simply T K for the practice questions."
+},
+{
+"file": "ukchad_bdcd6f7b8420",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Next up: linearity of expectation. Don't miss out. Follow for part two."
+},
+{
+"file": "ukchad_c3e61159c993",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Part two of a hundred of becoming a quant trader."
+},
+{
+"file": "ukchad_c5b099d2b345",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Linearity of expectation says the average of a total is just the total of the averages. Even when everything's tangled up."
+},
+{
+"file": "ukchad_513789fddece",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Ten people leave their coats at a party. At the end, the coats get handed back at random."
+},
+{
+"file": "ukchad_c81e88751374",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "On average, how many people get their own coat back?"
+},
+{
+"file": "ukchad_1c094352484b",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Trying to list every way the coats can go is a nightmare. There are over three and a half million."
+},
+{
+"file": "ukchad_70d2716ea427",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "So look at one person at a time. Each person has a one in ten chance of getting their own coat. That's point one."
+},
+{
+"file": "ukchad_6bd969c3d010",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Now add up all ten people. Point one, ten times. That's one."
+},
+{
+"file": "ukchad_8252ed9d4cf5",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "It doesn't matter that if I get your coat, you can't get yours. Averages just add."
+},
+{
+"file": "ukchad_f0fcbe716532",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "And it works with a hundred people, or a million. The answer's always one."
+},
+{
+"file": "ukchad_9a9fe0a1c966",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Interviewers love this, because it turns a horrible question into one line."
+},
+{
+"file": "ukchad_a12038e2d4e9",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Next up: variance. Don't miss out. Follow for part three."
+},
+{
+"file": "ukchad_b0eb5bcdc009",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Part three of a hundred of becoming a quant trader."
+},
+{
+"file": "ukchad_f22f67a29733",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Variance measures how far things swing from the average."
+},
+{
+"file": "ukchad_c3844b43dedd",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Bet one. Flip a coin. Heads, you win a pound. Tails, you lose a pound."
+},
+{
+"file": "ukchad_aecf2be6cc08",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Bet two. Same coin. But it's a hundred pounds either way."
+},
+{
+"file": "ukchad_239ef867db34",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Both bets are worth exactly nothing on average. But they don't feel the same, do they?"
+},
+{
+"file": "ukchad_e7179898568b",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "So for each outcome, take how far it is from the average, and square it. Then average those."
+},
+{
+"file": "ukchad_702119794e04",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "For bet one, that's one. For bet two, it's ten thousand."
+},
+{
+"file": "ukchad_e3d3d41ec1f7",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Take the square root, and you get the standard deviation. One pound, and a hundred pounds. That's the typical swing."
+},
+{
+"file": "ukchad_9cebd1e1e170",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Traders don't just ask what a trade's worth. They ask how much it can hurt."
+},
+{
+"file": "ukchad_bd8dc96d9720",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Next up: what is a market maker? Don't miss out. Follow for part four."
+},
+{
+"file": "ukchad_f3b59a80338d",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Part four of a hundred of becoming a quant trader."
+},
+{
+"file": "ukchad_45aef81b613c",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "A market maker always gives two prices. One to buy at, and one to sell at."
+},
+{
+"file": "ukchad_122f5363b835",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Think of a stall outside a gig. The guy shouts:"
+},
+{
+"file": "ukchad_f5ea3fb6decd",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Ninety is his bid. A hundred is his ask. The ten pound gap is the spread."
+},
+{
+"file": "ukchad_83ac0989bf5b",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "One fan sells him a ticket for ninety. Another buys one for a hundred. He's made ten pounds, and he never had to guess who's playing."
+},
+{
+"file": "ukchad_d9ce74de191e",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "The danger is when everyone wants to do the same thing. If the band cancels, everyone sells. And he's stuck holding the tickets."
+},
+{
+"file": "ukchad_42badb072d93",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "So the job is to keep the spread tight enough to get the trades, and wide enough to survive the surprises."
+},
+{
+"file": "ukchad_a03616dcfdec",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Firms like Optiver do this on millions of trades a day, in fractions of a second."
+},
+{
+"file": "ukchad_14eebc34c757",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Next up: how to make a market in an interview. Don't miss out. Follow for part five."
+},
+{
+"file": "ukchad_547251f4b16a",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Part five of a hundred of becoming a quant trader."
+},
+{
+"file": "ukchad_924847372c79",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "In trading interviews, you'll hear one question more than any other."
+},
+{
+"file": "ukchad_226d0b2f61ae",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "They don't want the right answer. They want two prices, and a reason."
+},
+{
+"file": "ukchad_ce3fe54e51e8",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Wide, because you're not sure. That's fine."
+},
+{
+"file": "ukchad_e57c162e1d58",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Now they've told you something. They think it's more. So you move up."
+},
+{
+"file": "ukchad_f502a7d1ad7a",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Every trade they make is a clue. Good traders listen, move their prices, and narrow the gap as they learn."
+},
+{
+"file": "ukchad_cf74643b7598",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "The worst answer is a single number. The second worst is a gap so wide nobody would ever trade."
+},
+{
+"file": "ukchad_b05fdcfe17f2",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Next up: conditional probability. Don't miss out. Follow for part six."
+},
+{
+"file": "ukchad_7cc0e5f266ac",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Part six of a hundred of becoming a quant trader."
+},
+{
+"file": "ukchad_5a2357002193",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Conditional probability is the chance of something, once you already know something else."
+},
+{
+"file": "ukchad_7810675f8937",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Roll two dice. What's the chance of a double? Six ways out of thirty six. One in six."
+},
+{
+"file": "ukchad_56d522c856de",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Now someone peeks and tells you, they add up to at least ten."
+},
+{
+"file": "ukchad_cf3e953ca183",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "That changes everything. Forget the thirty six. Only six ways are left."
+},
+{
+"file": "ukchad_c209318fcfa4",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Four and six. Five and five. Six and four. Five and six. Six and five. And six and six."
+},
+{
+"file": "ukchad_190c27aaa336",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Two of those are doubles. So now it's two in six. One in three."
+},
+{
+"file": "ukchad_45975683ec55",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "The rule is: shrink the world down to what you know, then count again inside it."
+},
+{
+"file": "ukchad_38f4e69be82f",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Markets are full of this. What's the chance a share goes up, given the news that just came out?"
+},
+{
+"file": "ukchad_7001a37ebfb4",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Next up: Bayes' theorem. Don't miss out. Follow for part seven."
+},
+{
+"file": "ukchad_f450c6441867",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Part seven of a hundred of becoming a quant trader."
+},
+{
+"file": "ukchad_79579e2a3e7d",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Bayes' theorem is how you update what you believe, when new evidence comes in."
+},
+{
+"file": "ukchad_88663e441d9e",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "One in a hundred people has a rare illness. The test catches nine out of ten people who have it."
+},
+{
+"file": "ukchad_966332657c3d",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "But it also wrongly says yes to nine in a hundred people who don't."
+},
+{
+"file": "ukchad_41ff0ef34b36",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "You test positive. Most people think, ninety per cent chance I've got it. Let's count."
+},
+{
+"file": "ukchad_1f760dff1fde",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Take a thousand people. Ten have it, and nine of them test positive."
+},
+{
+"file": "ukchad_13ef6b62b8e0",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Nine hundred and ninety don't have it. But nine in a hundred of them test positive too. That's about eighty nine."
+},
+{
+"file": "ukchad_1a49b30c6c98",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "So ninety eight positive tests. And only nine of them are real. That's about nine per cent."
+},
+{
+"file": "ukchad_968ac8e0c843",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Start with how common it is, then let the evidence move you. Don't let it replace everything."
+},
+{
+"file": "ukchad_f58e5e2f42dd",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Next up: how much should you bet? Don't miss out. Follow for part eight."
+},
+{
+"file": "ukchad_1b4f9d7480df",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Part eight of a hundred of becoming a quant trader."
+},
+{
+"file": "ukchad_32b7a4820f22",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Finding a good bet is only half the job. The other half is how much to bet."
+},
+{
+"file": "ukchad_c168433ca251",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Here's a coin that lands heads sixty per cent of the time. Heads, you double your stake. Tails, you lose it."
+},
+{
+"file": "ukchad_2f130f3fb7d2",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "That's a great bet. So bet everything? One tails, and you've got nothing. Forever."
+},
+{
+"file": "ukchad_db4ecd4e23d2",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Bet one per cent? You'll never go bust. But you'll get rich very, very slowly."
+},
+{
+"file": "ukchad_11149f547b8f",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "For this kind of bet, the Kelly rule says: bet your edge. Sixty per cent minus forty per cent. That's twenty per cent of what you've got, every time."
+},
+{
+"file": "ukchad_aa083610ceca",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Over a long time, that grows your money faster than any other fixed fraction."
+},
+{
+"file": "ukchad_732fa4496a18",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Real traders often bet half of Kelly. Because if you've got your edge slightly wrong, betting too much is far riskier than betting too little."
+},
+{
+"file": "ukchad_afa66c4d2512",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Next up: what is an option? Don't miss out. Follow for part nine."
+},
+{
+"file": "ukchad_69c7ae8af564",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Part nine of a hundred of becoming a quant trader."
+},
+{
+"file": "ukchad_6436eec4ce43",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Buying an option gives you the right to buy or sell something at a fixed price. But never the duty."
+},
+{
+"file": "ukchad_8eab37c9dd3b",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "A share costs a hundred pounds. You pay two pounds for an option to buy it at a hundred and ten, any time in the next month."
+},
+{
+"file": "ukchad_21cac6b4eb57",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "If it shoots up to a hundred and thirty, you buy at a hundred and ten, and it's worth twenty. Minus your two. You're up eighteen."
+},
+{
+"file": "ukchad_e3d952f68cbb",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "If it falls to ninety, you just don't use it. You lose your two pounds. And that's all."
+},
+{
+"file": "ukchad_7ded4531087f",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "That's why people love them. The most you can lose is what you paid."
+},
+{
+"file": "ukchad_0cf4678c531c",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "This one's called a call. It's the right to buy."
+},
+{
+"file": "ukchad_e4b637bf6a17",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Pricing options is one of the biggest parts of an options trader's day. And it starts with the expected value from part one."
+},
+{
+"file": "ukchad_d35a997ecb89",
+"voice": "fc24b343f33e41a58b593a33d17a008d",
+"text": "Next up: what is a put? Don't miss out. Follow for part ten."
+},
+{
+"file": "priya_49d83f757e74",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Part one of a hundred of becoming a quant researcher."
+},
+{
+"file": "priya_9e610a579654",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Next up: mean, median, and why one billionaire breaks everything. Don't miss out. Follow for part two."
+},
+{
+"file": "priya_772afe9261c5",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Part two of a hundred of becoming a quant researcher."
+},
+{
+"file": "priya_4aaa6248cd89",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Next up: correlation. Don't miss out. Follow for part three."
+},
+{
+"file": "priya_713ef957a029",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Part three of a hundred of becoming a quant researcher."
+},
+{
+"file": "priya_edb96443e2bd",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Next up: linear regression. Don't miss out. Follow for part four."
+},
+{
+"file": "priya_da85365c9b47",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Part four of a hundred of becoming a quant researcher."
+},
+{
+"file": "priya_ec93a2be7c7d",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Next up: overfitting. Don't miss out. Follow for part five."
+},
+{
+"file": "priya_90051eb12f15",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Part five of a hundred of becoming a quant researcher."
+},
+{
+"file": "priya_88e82478e52f",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Next up: the Sharpe ratio. Don't miss out. Follow for part six."
+},
+{
+"file": "priya_7d12bcecd884",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Part six of a hundred of becoming a quant researcher."
+},
+{
+"file": "priya_0c6fde5ca0dd",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Next up: the normal distribution. Don't miss out. Follow for part seven."
+},
+{
+"file": "priya_8a251038e503",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Part seven of a hundred of becoming a quant researcher."
+},
+{
+"file": "priya_67bc7434e197",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Next up: the traps in backtesting. Don't miss out. Follow for part eight."
+},
+{
+"file": "priya_7fe1db350f9b",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Part eight of a hundred of becoming a quant researcher."
+},
+{
+"file": "priya_6800f81334bb",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Next up: what is a p value? Don't miss out. Follow for part nine."
+},
+{
+"file": "rp_7af51391350a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Part one of a hundred of becoming an investment banker."
+},
+{
+"file": "rp_0d298da39d92",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Next up: the three financial statements. Don't miss out. Follow for part two."
+},
+{
+"file": "rp_af89c6237bce",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Part two of a hundred of becoming an investment banker."
+},
+{
+"file": "rp_4e74f64cd8a1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Next up: revenue, profit and EBITDA. Don't miss out. Follow for part three."
+},
+{
+"file": "rp_339b0ac66fe9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Part three of a hundred of becoming an investment banker."
+},
+{
+"file": "rp_1ce2730314d1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Next up: enterprise value. Don't miss out. Follow for part four."
+},
+{
+"file": "rp_ae076cf6e28a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Part four of a hundred of becoming an investment banker."
+},
+{
+"file": "rp_ec2427ebce07",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Next up: the time value of money. Don't miss out. Follow for part five."
+},
+{
+"file": "rp_d19f30d96a7d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Part five of a hundred of becoming an investment banker."
+},
+{
+"file": "rp_833bb791ec17",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Next up: the D C F. Don't miss out. Follow for part six."
+},
+{
+"file": "rp_5de1b5838d28",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Part six of a hundred of becoming an investment banker."
+},
+{
+"file": "rp_af6c70f1f106",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Next up: comparable companies. Don't miss out. Follow for part seven."
+},
+{
+"file": "rp_b0d7f14dee6b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Part seven of a hundred of becoming an investment banker."
+},
+{
+"file": "rp_69ce0c24eb2d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Next up: the LBO. Don't miss out. Follow for part eight."
+},
+{
+"file": "rp_ec35ed68a080",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Part eight of a hundred of becoming an investment banker."
+},
+{
+"file": "rp_84f7a17d1e46",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Next up: what is WACC? Don't miss out. Follow for part nine."
 }
 ]
