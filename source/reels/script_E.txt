@@ -32,7 +32,7 @@ voices n=ukchad
 n: {Part three of a hundred|Part 3 of 100} of becoming a quant *trader*.
 n: Variance measures how far things *swing* from the average.
 n: Bet one. Flip a coin. Heads, you win a pound. Tails, you lose a *pound*.
-n: Bet two. Same coin. But it's a hundred pounds *either way*.
+n: Bet number two. Same coin. But it's a hundred pounds *either way*.
 n: Both bets are worth exactly *nothing* on average. But they don't feel the *same*, do they?
 n: So for each outcome, take how far it is from the average, and *square* it. Then average those.
 n: For bet one, that's one. For bet two, it's *ten thousand*.
