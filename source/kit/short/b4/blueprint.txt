@@ -6,10 +6,10 @@ But list every way that has at least one 6. The first is a 6, and the second is 
 Or the second is a 6, and the first is anything. That's 6 more. But double 6 got counted twice. So that's 11.
 Which of them add up to 7? 6 and 1. And 1 and 6. That's 2.
 So the answer is 2 in 11.
-f: I can't believe you didn't trust me.
+f: I could have just told you the total.
 ## 520 B BR | Line across the floor | t=scot
 A floor is 6 tiles long and 4 tiles wide. You draw a straight line from one corner, to the opposite corner.
-A tile counts if the line goes through the middle of it, not just a corner.
+A tile counts if the line goes through the inside of it, not just a corner.
 ? How many tiles does it go through?
 Every time the line crosses a grid line, it goes into a new tile.
 There are 5 grid lines going across, and 3 going down. So that's 8 crossings. Plus the tile you started in. That's 9.

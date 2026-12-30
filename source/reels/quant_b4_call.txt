@@ -12,5 +12,6 @@ l: And to be sure of {eighty nine|89}, I want {seventy eight|78}. It's always {e
 s: So you go first, and say {one|1}.
 l: Then whatever you add, I add enough to make {eleven|11}. {twelve|12}, {twenty three|23}, {thirty four|34}. All the way to {one hundred|100}.
 m: So the answer is, go first, say {one|1}, and always add up to {eleven|11} together.
+s: Fine. Next time, we play to a hundred and one.
 m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
 m: That's the next problem. Follow, and I'll show you how.

@@ -9,14 +9,14 @@ n: But list every way that has at least one {six|6}. The first is a {six|6}, and
 n: Or the second is a {six|6}, and the first is anything. That's {six|6} more. But double {six|6} got counted twice. So that's {eleven|11}.
 n: Which of them add up to {seven|7}? {six|6} and {one|1}. And {one|1} and {six|6}. That's {two|2}.
 n: So the answer is {two|2} in {eleven|11}.
-f: I can't believe you didn't trust me.
+f: I could have just told you the total.
 n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
 n: Coming up next: this problem. Follow so you don't miss how it's done.
 # QQ520 | line-across-the-floor-520 | BLACKROCK | Line across the floor #520
 voices n=calm t=scot
 n: BlackRock asked this question in a real interview.
 n: A floor is {six|6} tiles long and {four|4} tiles wide. You draw a straight line from one corner, to the opposite corner.
-n: A tile counts if the line goes through the middle of it, not just a corner.
+n: A tile counts if the line goes through the inside of it, not just a corner.
 n: How many tiles does it go through?
 n: Pause the video, put your answer in the comments, and follow for more puzzles.
 n: Every time the line crosses a grid line, it goes into a new tile.

@@ -9,3 +9,4 @@ l: And to be sure of 89, I want 78. It's always 11 less. 67, 56, all the way dow
 s: So you go first, and say 1.
 l: Then whatever you add, I add enough to make 11. 12, 23, 34. All the way to 100.
 So the answer is, go first, say 1, and always add up to 11 together.
+s: Fine. Next time, we play to a hundred and one.
