@@ -40,6 +40,7 @@ def needed(D):
     "reel id -> why it has to stay for now"
     import teaser, vary, cut
     why = {}
+    if not lines('reels', 'vary_todo.txt'): raise RuntimeError('reels/vary_todo.txt is empty, so it is not known which reels still need variations')
     for l in lines('reels', 'vary_todo.txt'):
         w = l.split(); ks = [int(k) for k in w[1]] if len(w) > 1 else range(1, 8)
         no = [k for k in ks if not os.path.exists(os.path.join(D, 'variations', w[0], f'{w[0]}-{k}-{vary.NAMES[k]}.mp4'))]
