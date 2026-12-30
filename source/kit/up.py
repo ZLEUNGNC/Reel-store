@@ -78,6 +78,15 @@ def week(name, home=None, url=None):
         g('-C', d, 'sparse-checkout', 'set', '--no-cone', '/README.md', '/tracker.csv', '/captions.txt'); r = g('-C', d, 'checkout', '-q', 'main')
         if r.returncode: return None, r.stderr[-160:]
     return d, ''
+def try_host(home=None, url=None):
+    "once per repository name: can this computer clone it and push to it with the saved sign-in? Nothing is uploaded. None when that is already known to work"
+    name = host(); ok = os.path.join(R, 'build', 'tmp', 'host_ok.txt')
+    if not name or os.path.exists(ok) and open(ok).read().strip() == name: return None
+    d, why = week(name, home, url)
+    if not d: return f'{name}: could not be fetched: {why}'
+    r = subprocess.run(['git', '-C', d, '-c', 'credential.interactive=false', 'push', '--dry-run', 'origin', 'main'], capture_output=True, text=True)
+    if r.returncode: return f'{name}: this computer may not push to it: {r.stderr[-200:]}'
+    open(ok, 'w').write(name); return f'{name}: ready, this computer can upload to it'
 def auto(made, rep, qr=None, home=None):
     """made: {id: path} from this job; rep: kit/check.py's report lines. One-time setup on the laptop (PowerShell):
       cd ~; git clone --filter=blob:none --no-checkout --single-branch -b quant-reels https://github.com/ZLEUNGNC/Reel-store quant-reels

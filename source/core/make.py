@@ -110,6 +110,9 @@ if __name__ == '__main__':
         if MADE: rep = check.check(OUT, MADE); print(f'check: {sum(l.endswith(" ok") for l in rep)} of {len(rep)} videos ok, report in {OUT}/_check/latest.txt', flush=True)
     except Exception as e: print('check step failed:', str(e)[-300:], flush=True)
     try:   # straight to GitHub: what passed the check and is already there or listed in gpu/upload.txt (kit/up.py auto)
+        if os.environ.get('GPU'):
+            import up; x = up.try_host()
+            if x: print('github:', x, flush=True)
         if MADE and os.environ.get('GPU'):
             import up
             for x in up.auto(MADE, rep): print('github:', x, flush=True)
