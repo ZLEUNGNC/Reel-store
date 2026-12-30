@@ -117,7 +117,7 @@ def left(D):   # [(reel, [numbers still to make])]. reels/vary_todo.txt: one ree
     for l in open(os.path.join(R, 'reels', 'vary_todo.txt'), encoding='utf-8') if os.path.exists(os.path.join(R, 'reels', 'vary_todo.txt')) else []:
         w = l.split('#')[0].split()
         if not w: continue
-        h = S.get(w[0] + 'H'); ready = h and all(os.path.exists(os.path.join(R, 'voices', 'fish', f + '.mp3')) for u in h['lines'] for f in u['files'])
+        h = S.get(w[0] + 'H'); ready = h and os.path.exists(timing(w[0] + 'H')) and all(os.path.exists(os.path.join(R, 'voices', 'fish', f + '.mp3')) for u in h['lines'] for f in u['files'])
         ks = [k for k in (map(int, w[1]) if len(w) > 1 else range(1, 8)) if not os.path.exists(os.path.join(D, 'variations', w[0], f'{w[0]}-{k}-{NAMES[k]}.mp4')) and (k != 4 or ready)]
         if ks and first(os.path.join(D, f'{w[0]}-*.mp4')): out.append((w[0], ks))
     return out
@@ -160,7 +160,11 @@ def backlog(D, ROOM=15e9, AT=int(os.environ.get('VARYS') or 4)):
                 for q in open_[:]:
                     if all(f.done() for f in q[1]):
                         for f in q[1]: m = f.result(); made += ' made in ' in m; say(m)
-                        shutil.rmtree(os.path.join(R, 'build', 'tmp', f'vary_{q[0]}'), ignore_errors=True); open_.remove(q); say(f'{q[0]} done, {len(left(D))} reels left, {made} videos in {(time.time() - t0) / 60:.0f} minutes')
+                        shutil.rmtree(os.path.join(R, 'build', 'tmp', f'vary_{q[0]}'), ignore_errors=True); open_.remove(q)
+                        try:   # the same report and picture sheet as the window's own jobs (kit/check.py), in variations/_check
+                            import check; V = os.path.join(D, 'variations'); rep = check.check(V, {os.path.basename(p)[:-4]: p for p in sorted(glob.glob(os.path.join(V, q[0], '*.mp4'))) if '.part.' not in p}, q[0]); say('check: ' + '; '.join(l for l in rep if not l.endswith(' ok')) if any(not l.endswith(' ok') for l in rep) else f'check: all {len(rep)} ok')
+                        except Exception as e: say('check failed: ' + str(e)[-200:])
+                        say(f'{q[0]} done, {len(left(D))} reels left, {made} videos in {(time.time() - t0) / 60:.0f} minutes')
                 time.sleep(2)
         say(f'finished: {made} videos made, {len(left(D))} reels still have something missing')
     finally:
