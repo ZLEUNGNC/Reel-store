@@ -1,0 +1,15 @@
+# QQ534 | fold-it-six-times-534 | D. E. SHAW | Fold it six times #534
+voices n=calm w=sam
+n: {D E Shaw|D. E. Shaw} asked this question in a real interview.
+n: You fold a long strip of paper in half {six|6} times. Always the same way, right over left. Then you open it out flat.
+n: Some of the creases stick up, like a roof. The others dip down, like a valley.
+n: How many creases stick up, and how many dip down?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Count all the creases first. Every fold goes through all the layers at once, and makes {one|1} crease in each.
+n: The first fold goes through {one|1} layer. Then {two|2}, {four|4}, {eight|8}, {sixteen|16} and {thirty two|32}. That's {sixty three|63} creases.
+n: The very first one dips down. After that, half of the layers are always upside down.
+n: So when you fold, half of the new creases go one way, and half go the other.
+n: There are {sixty two|62} creases after the first one. So {thirty one|31} stick up, and {thirty one|31} dip down. Then add the first one.
+n: So the answer is {thirty one|31} up, and {thirty two|32} down.
+w: It was meant to be a swan.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

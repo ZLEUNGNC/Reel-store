@@ -1,0 +1,16 @@
+# QQ529 | a-hundred-balls-529 | JANE STREET | A hundred balls #529
+voices n=liz r=scot
+n: Jane Street asked this question in a real interview.
+n: A bag has {one|1} red ball and {one|1} blue ball. You take one out at random. Then you put it back, with a new one of the same colour.
+n: You keep doing that until there are {one hundred|100} balls in the bag.
+n: What's the chance that exactly {fifty|50} of them are red?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Start small. With {three|3} balls, you've got {one|1} red or {two|2} red. That's a half each.
+n: Now go to {four|4} balls. To get {three|3} red, you have to pick red twice. That's a half, times {two|2} thirds. So it's {one|1} third.
+n: {three|3} blue is the same, so that's {one|1} third too. That leaves {one|1} third for {two|2} of each.
+n: So every mix is equally likely. The more red there is, the more red you pick. And that stops it settling in the middle.
+n: It's the same every time you add a ball. With {five|5} balls, there are {four|4} possible mixes, and each one's a quarter.
+n: With {one hundred|100} balls, there can be anything from {one|1} red to {ninety nine|99} red. That's {ninety nine|99} mixes, all equally likely.
+n: So the answer is {one|1} in {ninety nine|99}.
+r: So the rich get richer.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

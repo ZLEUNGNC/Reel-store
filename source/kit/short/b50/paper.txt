@@ -1,0 +1,11 @@
+## 534 B DE | Fold it six times | w=sam
+You fold a long strip of paper in half 6 times. Always the same way, right over left. Then you open it out flat.
+Some of the creases stick up, like a roof. The others dip down, like a valley.
+? How many creases stick up, and how many dip down?
+Count all the creases first. Every fold goes through all the layers at once, and makes 1 crease in each.
+The first fold goes through 1 layer. Then 2, 4, 8, 16 and 32. That's 63 creases.
+The very first one dips down. After that, half of the layers are always upside down.
+So when you fold, half of the new creases go one way, and half go the other.
+There are 62 creases after the first one. So 31 stick up, and 31 dip down. Then add the first one.
+So the answer is 31 up, and 32 down.
+w: It was meant to be a swan.

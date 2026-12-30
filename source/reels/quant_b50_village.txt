@@ -1,0 +1,15 @@
+# QQ537 | the-last-house-537 | IMC TRADING | The last house #537
+voices n=priya f=liz
+n: {I M C|IMC} asked this question in a real interview.
+n: {ten|10} houses stand in a ring. A postman starts at one of them. Each go, he walks to the house next door, left or right, at random.
+n: He keeps going until he's been to all {ten|10}.
+n: What's the chance that the last new house he gets to is the one opposite where he started?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Wait until he's right next door to the opposite house for the first time.
+n: For it to be last, he can't go in yet. He has to get all the way round the ring, to the house on its other side.
+n: Now pick any other house, and wait until he's right next door to that one. It's exactly the same walk. All the way round, to its other side.
+n: So every house has the same chance of being last. Even the ones right beside where he started.
+n: There are {nine|9} houses he hasn't been to at the start. And one of them has to be last.
+n: So the answer is {one|1} in {nine|9}.
+f: So that's why my parcel's late.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

@@ -1,0 +1,11 @@
+## 535 A CS | Up half, down half | t=jack
+You put £100 into a share. Every day, it either goes up by 50 per cent, or down by 50 per cent. It's fifty-fifty.
+? After 10 days, what's the chance you've got more than £100?
+It sounds like about half. And on average, you do end up with £100.
+But put a good day and a bad day together. £100 goes up to £150. Then it halves, to £75.
+So every pair like that loses you a quarter, whichever day comes first.
+With 5 good days and 5 bad ones, you've got about £24. With 6 good days, it's about £71. With 7, it's about £214.
+So you need at least 7 good days out of 10.
+There are 1,024 ways the 10 days can go. Only 176 of them have 7 good days or more.
+So the answer is about 17 per cent. A few people get rich, and everybody else loses.
+t: I'm everybody else.

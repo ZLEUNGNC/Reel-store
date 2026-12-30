@@ -1,0 +1,13 @@
+# QQ527 | coin-on-the-tiles-527 | TOWER RESEARCH CAPITAL | Coin on the tiles #527
+voices n=calm m=uncle
+n: Tower Research asked this question in a real interview.
+n: A floor is covered in square tiles, {five|5} centimetres wide. You drop a coin, {two|2} centimetres wide, at a random spot.
+n: What's the chance that the coin lands completely inside one tile?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Forget the coin. Just watch its centre.
+n: The coin reaches {one|1} centimetre out from its centre. So if the centre's closer than that to a line, the coin's over the line.
+n: So take {one|1} centimetre off all {four|4} sides of the tile. That leaves a smaller square, {three|3} centimetres wide.
+n: The centre has to land in there. That's {nine|9} square centimetres, out of {twenty five|25}.
+n: So the answer is {nine|9} in {twenty five|25}. That's {thirty six|36} per cent.
+m: Can I have my coin back?
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

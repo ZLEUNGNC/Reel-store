@@ -1,0 +1,15 @@
+# QQ536 | the-worse-archer-536 | SIG | The worse archer #536
+voices n=calm g=german
+n: {S I G|SIG} asked this question in a real interview.
+n: {two|2} archers take turns to shoot at a target. Red hits it {one|1} time in {three|3}. Black hits it {one|1} time in {two|2}.
+n: Red shoots first. Whoever hits the target first wins.
+n: What's the chance that red wins?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Just look at one round. That's {one|1} shot each.
+n: Red hits straight away {one|1} time in {three|3}.
+n: The other {two|2} thirds of the time, red misses, and black gets a shot. Black hits half of those. So black wins {one|1} time in {three|3} as well.
+n: The last third of the time, they both miss. Then red shoots again, and it's just like the start.
+n: So a round where they both miss doesn't help anyone. In every other round, red and black are equally likely to win.
+n: So the answer is a half. Going first makes it fair.
+g: Can I stand further away?
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

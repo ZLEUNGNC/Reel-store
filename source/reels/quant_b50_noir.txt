@@ -1,0 +1,14 @@
+# QQ532 | after-the-first-king-532 | CITADEL | After the first king #532
+voices n=deep d=mafia
+n: Citadel asked this question in a real interview.
+n: You shuffle a deck of {fifty two|52} cards, and turn them over one at a time. You stop at the very first king.
+n: Which is more likely to be the next card, the ace of spades or the king of spades?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Most people say the ace. The king of spades might be the one you've just turned over.
+n: But take the ace of spades out, and shuffle the other {fifty one|51} cards. Then slide it back in at random.
+n: There are {fifty two|52} gaps it could go in. Only {one|1} of them is straight after the first king. So that's {one|1} in {fifty two|52}.
+n: Now do the same with the king of spades. Take it out, shuffle the other {fifty one|51}, and slide it back in.
+n: There are still {three|3} kings in there. So there's still a first king, and still only {one|1} gap straight after it. That's {one|1} in {fifty two|52} again.
+n: So the answer is neither. They're exactly as likely as each other.
+d: The king always comes back.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

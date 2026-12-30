@@ -1,0 +1,15 @@
+# QQ531 | counting-the-ones-531 | HUDSON RIVER TRADING | Counting the ones #531
+voices n=calm m=uncle
+n: Hudson River Trading asked this question in a real interview.
+n: Take every number from {zero|0} to {one thousand and twenty three|1,023}. Write each one in binary, so it's just ones and zeros. Use {ten|10} digits every time.
+n: How many ones do you write altogether?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Don't count them. Pair the numbers up.
+n: Take any number, and flip every digit. The ones turn into zeros, and the zeros turn into ones. That's always another number on the list.
+n: So {zero|0} goes with {one thousand and twenty three|1,023}. {one|1} goes with {one thousand and twenty two|1,022}. And every number has a partner.
+n: Now look at one pair. In every place, one of them has a one, and the other has a zero. So a pair always has {ten|10} ones.
+n: There are {one thousand and twenty four|1,024} numbers. That's {five hundred and twelve|512} pairs.
+n: And {five hundred and twelve|512} times {ten|10} is {five thousand, one hundred and twenty|5,120}.
+n: So the answer is {five thousand, one hundred and twenty|5,120} ones.
+m: I've worn out the button.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

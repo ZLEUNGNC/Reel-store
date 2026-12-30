@@ -1,0 +1,11 @@
+## 536 B SI | The worse archer | g=german
+2 archers take turns to shoot at a target. Red hits it 1 time in 3. Black hits it 1 time in 2.
+Red shoots first. Whoever hits the target first wins.
+? What's the chance that red wins?
+Just look at one round. That's 1 shot each.
+Red hits straight away 1 time in 3.
+The other 2 thirds of the time, red misses, and black gets a shot. Black hits half of those. So black wins 1 time in 3 as well.
+The last third of the time, they both miss. Then red shoots again, and it's just like the start.
+So a round where they both miss doesn't help anyone. In every other round, red and black are equally likely to win.
+So the answer is a half. Going first makes it fair.
+g: Can I stand further away?

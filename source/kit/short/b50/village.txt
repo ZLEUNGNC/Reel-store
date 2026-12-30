@@ -1,0 +1,11 @@
+## 537 A IM | The last house | f=liz
+10 houses stand in a ring. A postman starts at one of them. Each go, he walks to the house next door, left or right, at random.
+He keeps going until he's been to all 10.
+? What's the chance that the last new house he gets to is the one opposite where he started?
+Wait until he's right next door to the opposite house for the first time.
+For it to be last, he can't go in yet. He has to get all the way round the ring, to the house on its other side.
+Now pick any other house, and wait until he's right next door to that one. It's exactly the same walk. All the way round, to its other side.
+So every house has the same chance of being last. Even the ones right beside where he started.
+There are 9 houses he hasn't been to at the start. And one of them has to be last.
+So the answer is 1 in 9.
+f: So that's why my parcel's late.

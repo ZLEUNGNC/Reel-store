@@ -1,0 +1,11 @@
+## 531 A HR | Counting the ones | m=uncle
+Take every number from 0 to 1,023. Write each one in binary, so it's just ones and zeros. Use 10 digits every time.
+? How many ones do you write altogether?
+Don't count them. Pair the numbers up.
+Take any number, and flip every digit. The ones turn into zeros, and the zeros turn into ones. That's always another number on the list.
+So 0 goes with 1,023. 1 goes with 1,022. And every number has a partner.
+Now look at one pair. In every place, one of them has a one, and the other has a zero. So a pair always has 10 ones.
+There are 1,024 numbers. That's 512 pairs.
+And 512 times 10 is 5,120.
+So the answer is 5,120 ones.
+m: I've worn out the button.

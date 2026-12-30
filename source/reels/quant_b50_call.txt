@@ -1,0 +1,16 @@
+# QQ528 | name-one-price-528 | OPTIVER | Name one price #528
+voices m=priya s=sam l=frgirl
+m: Optiver asked this question in a real interview.
+m: I roll a dice, and only I can see it. You name one price, before you know the number.
+m: Then I choose. I either buy from you at your price, or sell to you at your price. What we're trading is worth the number on the dice, in pounds.
+m: What price loses you the least, and how much do you lose on average?
+m: Pause the video, put your answer in the comments, and follow for more puzzles.
+s: {three|3} and a half. That's the average roll. So I break even.
+l: You don't. She can see the dice. If it's higher than your price, she buys. If it's lower, she sells.
+l: So you always lose the gap. At {three|3} and a half, a {one|1} or a {six|6} costs you {two pounds fifty|£2.50}. A {two|2} or a {five|5} costs {one pounds fifty|£1.50}. A {three|3} or a {four|4} costs {fifty pence|50p}.
+s: So I lose {one pounds fifty|£1.50} on average.
+l: Now try {four|4}. The gaps are {three|3}, {two|2}, {one|1}, {zero|0}, {one|1} and {two|2}. That's {nine|9}, over {six|6} rolls. Still {one pounds fifty|£1.50}.
+l: At {five|5}, they add up to {eleven|11}. That's worse. Going below {three|3} is just as bad.
+m: So the answer is any price from {three|3} to {four|4}. And you lose {one pounds fifty|£1.50} a go.
+s: So I'm paying you to roll a dice.
+m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

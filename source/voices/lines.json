@@ -51863,5 +51863,560 @@
 "file": "rp_97e85383e318",
 "voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
 "text": "And that's about it. Now send this to a friend, then one V one them on Simply T K dot com. Comment Simply T K for the link."
+},
+{
+"file": "rp_c721012477d7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A floor is covered in square tiles, five centimetres wide. You drop a coin, two centimetres wide, at a random spot."
+},
+{
+"file": "rp_27c3147fef5a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the chance that the coin lands completely inside one tile?"
+},
+{
+"file": "rp_2526988a3942",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Forget the coin. Just watch its centre."
+},
+{
+"file": "rp_6992aaf0bbf4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The coin reaches one centimetre out from its centre. So if the centre's closer than that to a line, the coin's over the line."
+},
+{
+"file": "rp_5ac11e159bb4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So take one centimetre off all four sides of the tile. That leaves a smaller square, three centimetres wide."
+},
+{
+"file": "rp_631ed4fefe6f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The centre has to land in there. That's nine square centimetres, out of twenty five."
+},
+{
+"file": "rp_d0a62233b3ad",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is nine in twenty five. That's thirty six per cent."
+},
+{
+"file": "uncle_458b48765cab",
+"voice": "8c220d312c914148aa00ce1f9f780c44",
+"text": "Can I have my coin back?"
+},
+{
+"file": "priya_d5fddb07540b",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "I roll a dice, and only I can see it. You name one price, before you know the number."
+},
+{
+"file": "priya_1131662c7857",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Then I choose. I either buy from you at your price, or sell to you at your price. What we're trading is worth the number on the dice, in pounds."
+},
+{
+"file": "priya_cea22d89d029",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "What price loses you the least, and how much do you lose on average?"
+},
+{
+"file": "sam_028c93a55f25",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "three and a half. That's the average roll. So I break even."
+},
+{
+"file": "frgirl_464c7b136869",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "You don't. She can see the dice. If it's higher than your price, she buys. If it's lower, she sells."
+},
+{
+"file": "frgirl_c17f33f71523",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "So you always lose the gap. At three and a half, a one or a six costs you two pounds fifty. A two or a five costs one pounds fifty. A three or a four costs fifty pence."
+},
+{
+"file": "sam_9fef2dce0d1d",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "So I lose one pounds fifty on average."
+},
+{
+"file": "frgirl_f910c2d97327",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "Now try four. The gaps are three, two, one, zero, one and two. That's nine, over six rolls. Still one pounds fifty."
+},
+{
+"file": "frgirl_6585f2e3e9e3",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "At five, they add up to eleven. That's worse. Going below three is just as bad."
+},
+{
+"file": "priya_30daee525a5b",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So the answer is any price from three to four. And you lose one pounds fifty a go."
+},
+{
+"file": "sam_b82a8e841e5b",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "So I'm paying you to roll a dice."
+},
+{
+"file": "liz_452dbbe805fa",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "A bag has one red ball and one blue ball. You take one out at random. Then you put it back, with a new one of the same colour."
+},
+{
+"file": "liz_6e10561a4f88",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "You keep doing that until there are one hundred balls in the bag."
+},
+{
+"file": "liz_bd06dc550c02",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "What's the chance that exactly fifty of them are red?"
+},
+{
+"file": "liz_a045bad45a35",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Start small. With three balls, you've got one red or two red. That's a half each."
+},
+{
+"file": "liz_dae9df0303b7",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Now go to four balls. To get three red, you have to pick red twice. That's a half, times two thirds. So it's one third."
+},
+{
+"file": "liz_5412d3e9702d",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "three blue is the same, so that's one third too. That leaves one third for two of each."
+},
+{
+"file": "liz_976eecee0323",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "So every mix is equally likely. The more red there is, the more red you pick. And that stops it settling in the middle."
+},
+{
+"file": "liz_a98a22ef98ee",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "It's the same every time you add a ball. With five balls, there are four possible mixes, and each one's a quarter."
+},
+{
+"file": "liz_47c7e52d22d4",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "With one hundred balls, there can be anything from one red to ninety nine red. That's ninety nine mixes, all equally likely."
+},
+{
+"file": "liz_5400006a741c",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "So the answer is one in ninety nine."
+},
+{
+"file": "scot_c6e2802d3a57",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "So the rich get richer."
+},
+{
+"file": "rp_9892a23bd0e9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You've got one hundred cards, numbered one to one hundred. Pick any two, and throw them away. Then write one new card. It's their total, minus one."
+},
+{
+"file": "rp_363ccbd9ae7e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You keep going until there's only one card left."
+},
+{
+"file": "rp_7bcc9859c4a8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What number is on the last card?"
+},
+{
+"file": "rp_a62f4ba87b25",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You'd think it depends which ones you pick. But don't watch the cards. Watch the total of all of them."
+},
+{
+"file": "rp_c5b721dc083a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Say you pick three and five. That's eight. The new card says seven. So the whole total drops by one."
+},
+{
+"file": "rp_2db8f22aad55",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That happens every time, whichever cards you pick."
+},
+{
+"file": "rp_c340fc575459",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every go leaves you with one card fewer. So getting from one hundred cards down to one takes ninety nine goes. And the total drops by ninety nine."
+},
+{
+"file": "rp_e24d6c34bc20",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "At the start, one to one hundred adds up to five thousand and fifty. That's fifty pairs, and each pair makes one hundred and one."
+},
+{
+"file": "rp_5feb766169dd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Take away ninety nine, and you get four thousand, nine hundred and fifty one."
+},
+{
+"file": "rp_2a52c21cfa6b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is four thousand, nine hundred and fifty one. Every single time."
+},
+{
+"file": "cock_9243e6a3a11e",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "I've got a paper cut."
+},
+{
+"file": "rp_0e5309231a5a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Take every number from zero to one thousand and twenty three. Write each one in binary, so it's just ones and zeros. Use ten digits every time."
+},
+{
+"file": "rp_99c9d7d6ecae",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many ones do you write altogether?"
+},
+{
+"file": "rp_deec7cd77778",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Don't count them. Pair the numbers up."
+},
+{
+"file": "rp_3e069a2184ac",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Take any number, and flip every digit. The ones turn into zeros, and the zeros turn into ones. That's always another number on the list."
+},
+{
+"file": "rp_76c9c29ca08f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So zero goes with one thousand and twenty three. one goes with one thousand and twenty two. And every number has a partner."
+},
+{
+"file": "rp_fdfa0f9fbfb5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now look at one pair. In every place, one of them has a one, and the other has a zero. So a pair always has ten ones."
+},
+{
+"file": "rp_8efae9769b35",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are one thousand and twenty four numbers. That's five hundred and twelve pairs."
+},
+{
+"file": "rp_943a7a7b6bc1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And five hundred and twelve times ten is five thousand, one hundred and twenty."
+},
+{
+"file": "rp_66e0ea1eb189",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is five thousand, one hundred and twenty ones."
+},
+{
+"file": "uncle_c65df31e6963",
+"voice": "8c220d312c914148aa00ce1f9f780c44",
+"text": "I've worn out the button."
+},
+{
+"file": "deep_5e859848b8c7",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "You shuffle a deck of fifty two cards, and turn them over one at a time. You stop at the very first king."
+},
+{
+"file": "deep_43c771f6d11d",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Which is more likely to be the next card, the ace of spades or the king of spades?"
+},
+{
+"file": "deep_7fabd746cfd2",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Most people say the ace. The king of spades might be the one you've just turned over."
+},
+{
+"file": "deep_29c61eda2c82",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "But take the ace of spades out, and shuffle the other fifty one cards. Then slide it back in at random."
+},
+{
+"file": "deep_e9933afe6cfd",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "There are fifty two gaps it could go in. Only one of them is straight after the first king. So that's one in fifty two."
+},
+{
+"file": "deep_c0f7637096a5",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Now do the same with the king of spades. Take it out, shuffle the other fifty one, and slide it back in."
+},
+{
+"file": "deep_6f51a893cf94",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "There are still three kings in there. So there's still a first king, and still only one gap straight after it. That's one in fifty two again."
+},
+{
+"file": "deep_cc31dfcd11ab",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "So the answer is neither. They're exactly as likely as each other."
+},
+{
+"file": "mafia_e9732872e6ee",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "The king always comes back."
+},
+{
+"file": "rp_36c889abce1f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "In chess, a knight jumps two squares one way, and one to the side. This one starts in the corner of an empty board."
+},
+{
+"file": "rp_75da522584ae",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Each go, it looks at every jump it can make, and picks one at random."
+},
+{
+"file": "rp_efb6bafb0d72",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "On average, how many jumps until it's back in that corner?"
+},
+{
+"file": "rp_e999a9bf2d39",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Let it jump around for ages, and ask how often it's in the corner."
+},
+{
+"file": "rp_81464e3b421b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every jump works backwards too. So the more jumps a square has, the more often the knight lands on it."
+},
+{
+"file": "rp_620b1b51b8db",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A square with eight jumps gets four times as many visits as a square with two."
+},
+{
+"file": "rp_c826f468e3d2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So count the jumps from every square. Each corner only has two. The ones in the middle have eight. Over the whole board, that's three hundred and thirty six."
+},
+{
+"file": "rp_fdf3a638a842",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The corner has two of those three hundred and thirty six. So the knight's there one time in every one hundred and sixty eight."
+},
+{
+"file": "rp_137e2bfd0c41",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is one hundred and sixty eight jumps."
+},
+{
+"file": "jack_31857c9c8d68",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "I only popped out for some hay."
+},
+{
+"file": "rp_6bab36ba99ca",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You fold a long strip of paper in half six times. Always the same way, right over left. Then you open it out flat."
+},
+{
+"file": "rp_a633012a94c2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Some of the creases stick up, like a roof. The others dip down, like a valley."
+},
+{
+"file": "rp_8e287e1eccc9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many creases stick up, and how many dip down?"
+},
+{
+"file": "rp_880eaa3d5811",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Count all the creases first. Every fold goes through all the layers at once, and makes one crease in each."
+},
+{
+"file": "rp_2a7cb09cc44b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The first fold goes through one layer. Then two, four, eight, sixteen and thirty two. That's sixty three creases."
+},
+{
+"file": "rp_2d202a2b7d0e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The very first one dips down. After that, half of the layers are always upside down."
+},
+{
+"file": "rp_ecfc9518fd4b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So when you fold, half of the new creases go one way, and half go the other."
+},
+{
+"file": "rp_b4afa3060856",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are sixty two creases after the first one. So thirty one stick up, and thirty one dip down. Then add the first one."
+},
+{
+"file": "rp_3c607cef9892",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is thirty one up, and thirty two down."
+},
+{
+"file": "sam_402f5fda719d",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "It was meant to be a swan."
+},
+{
+"file": "rp_e97f1ea2bd9c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You put one hundred pounds into a share. Every day, it either goes up by fifty per cent, or down by fifty per cent. It's fifty-fifty."
+},
+{
+"file": "rp_51308474e619",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "After ten days, what's the chance you've got more than one hundred pounds?"
+},
+{
+"file": "rp_4da5b99add72",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It sounds like about half. And on average, you do end up with one hundred pounds."
+},
+{
+"file": "rp_75258f9f7d94",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But put a good day and a bad day together. one hundred pounds goes up to one hundred and fifty pounds. Then it halves, to seventy five pounds."
+},
+{
+"file": "rp_bb1b7ce1baca",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So every pair like that loses you a quarter, whichever day comes first."
+},
+{
+"file": "rp_25d2e38e28d4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "With five good days and five bad ones, you've got about twenty four pounds. With six good days, it's about seventy one pounds. With seven, it's about two hundred and fourteen pounds."
+},
+{
+"file": "rp_8ba99801d408",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So you need at least seven good days out of ten."
+},
+{
+"file": "rp_0edad7d2839a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are one thousand and twenty four ways the ten days can go. Only one hundred and seventy six of them have seven good days or more."
+},
+{
+"file": "rp_e13eb5e95d57",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is about seventeen per cent. A few people get rich, and everybody else loses."
+},
+{
+"file": "jack_6d446d012d6b",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "I'm everybody else."
+},
+{
+"file": "rp_5916f2e6e919",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "two archers take turns to shoot at a target. Red hits it one time in three. Black hits it one time in two."
+},
+{
+"file": "rp_860ad9d49d67",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Red shoots first. Whoever hits the target first wins."
+},
+{
+"file": "rp_66582ec919c2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the chance that red wins?"
+},
+{
+"file": "rp_a86385bab151",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Just look at one round. That's one shot each."
+},
+{
+"file": "rp_b2f9b8db9cb1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Red hits straight away one time in three."
+},
+{
+"file": "rp_9687e1600a74",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The other two thirds of the time, red misses, and black gets a shot. Black hits half of those. So black wins one time in three as well."
+},
+{
+"file": "rp_ff13fd969fbe",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The last third of the time, they both miss. Then red shoots again, and it's just like the start."
+},
+{
+"file": "rp_cf935a4e87ae",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So a round where they both miss doesn't help anyone. In every other round, red and black are equally likely to win."
+},
+{
+"file": "rp_86c9e424ecc3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is a half. Going first makes it fair."
+},
+{
+"file": "german_2beb872d67a1",
+"voice": "cbd6119e1e274ea1ae02fcdb6540e399",
+"text": "Can I stand further away?"
+},
+{
+"file": "priya_22a3facec2f7",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "I M C asked this question in a real interview."
+},
+{
+"file": "priya_d78c8671fedc",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "ten houses stand in a ring. A postman starts at one of them. Each go, he walks to the house next door, left or right, at random."
+},
+{
+"file": "priya_05fc8723b6f5",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "He keeps going until he's been to all ten."
+},
+{
+"file": "priya_df68348d109d",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "What's the chance that the last new house he gets to is the one opposite where he started?"
+},
+{
+"file": "priya_225e6cc33670",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Wait until he's right next door to the opposite house for the first time."
+},
+{
+"file": "priya_e86b93ec19f5",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "For it to be last, he can't go in yet. He has to get all the way round the ring, to the house on its other side."
+},
+{
+"file": "priya_3630ec1e4067",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Now pick any other house, and wait until he's right next door to that one. It's exactly the same walk. All the way round, to its other side."
+},
+{
+"file": "priya_d56081fde4e0",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So every house has the same chance of being last. Even the ones right beside where he started."
+},
+{
+"file": "priya_743ba326caf4",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "There are nine houses he hasn't been to at the start. And one of them has to be last."
+},
+{
+"file": "priya_b7e3cd4c6dfa",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So the answer is one in nine."
+},
+{
+"file": "liz_5a464f7f23c1",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "So that's why my parcel's late."
 }
 ]

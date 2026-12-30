@@ -1,0 +1,11 @@
+## 533 A TS | The knight comes home | r=jack
+In chess, a knight jumps 2 squares one way, and 1 to the side. This one starts in the corner of an empty board.
+Each go, it looks at every jump it can make, and picks one at random.
+? On average, how many jumps until it's back in that corner?
+Let it jump around for ages, and ask how often it's in the corner.
+Every jump works backwards too. So the more jumps a square has, the more often the knight lands on it.
+A square with 8 jumps gets 4 times as many visits as a square with 2.
+So count the jumps from every square. Each corner only has 2. The ones in the middle have 8. Over the whole board, that's 336.
+The corner has 2 of those 336. So the knight's there 1 time in every 168.
+So the answer is 168 jumps.
+r: I only popped out for some hay.

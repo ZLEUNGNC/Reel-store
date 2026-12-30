@@ -1,0 +1,15 @@
+# QQ535 | up-half-down-half-535 | CITADEL SECURITIES | Up half, down half #535
+voices n=calm t=jack
+n: Citadel Securities asked this question in a real interview.
+n: You put {one hundred pounds|£100} into a share. Every day, it either goes up by {fifty|50} per cent, or down by {fifty|50} per cent. It's fifty-fifty.
+n: After {ten|10} days, what's the chance you've got more than {one hundred pounds|£100}?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: It sounds like about half. And on average, you do end up with {one hundred pounds|£100}.
+n: But put a good day and a bad day together. {one hundred pounds|£100} goes up to {one hundred and fifty pounds|£150}. Then it halves, to {seventy five pounds|£75}.
+n: So every pair like that loses you a quarter, whichever day comes first.
+n: With {five|5} good days and {five|5} bad ones, you've got about {twenty four pounds|£24}. With {six|6} good days, it's about {seventy one pounds|£71}. With {seven|7}, it's about {two hundred and fourteen pounds|£214}.
+n: So you need at least {seven|7} good days out of {ten|10}.
+n: There are {one thousand and twenty four|1,024} ways the {ten|10} days can go. Only {one hundred and seventy six|176} of them have {seven|7} good days or more.
+n: So the answer is about {seventeen|17} per cent. A few people get rich, and everybody else loses.
+t: I'm everybody else.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

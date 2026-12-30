@@ -1,0 +1,16 @@
+# QQ530 | throw-two-away-530 | AKUNA CAPITAL | Throw two away #530
+voices n=calm j=cock
+n: Akuna asked this question in a real interview.
+n: You've got {one hundred|100} cards, numbered {one|1} to {one hundred|100}. Pick any {two|2}, and throw them away. Then write one new card. It's their total, minus {one|1}.
+n: You keep going until there's only {one|1} card left.
+n: What number is on the last card?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: You'd think it depends which ones you pick. But don't watch the cards. Watch the total of all of them.
+n: Say you pick {three|3} and {five|5}. That's {eight|8}. The new card says {seven|7}. So the whole total drops by {one|1}.
+n: That happens every time, whichever cards you pick.
+n: Every go leaves you with {one|1} card fewer. So getting from {one hundred|100} cards down to {one|1} takes {ninety nine|99} goes. And the total drops by {ninety nine|99}.
+n: At the start, {one|1} to {one hundred|100} adds up to {five thousand and fifty|5,050}. That's {fifty|50} pairs, and each pair makes {one hundred and one|101}.
+n: Take away {ninety nine|99}, and you get {four thousand, nine hundred and fifty one|4,951}.
+n: So the answer is {four thousand, nine hundred and fifty one|4,951}. Every single time.
+j: I've got a paper cut.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.

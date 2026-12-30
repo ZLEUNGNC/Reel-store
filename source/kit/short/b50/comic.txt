@@ -1,0 +1,12 @@
+## 530 B AK | Throw two away | j=cock
+You've got 100 cards, numbered 1 to 100. Pick any 2, and throw them away. Then write one new card. It's their total, minus 1.
+You keep going until there's only 1 card left.
+? What number is on the last card?
+You'd think it depends which ones you pick. But don't watch the cards. Watch the total of all of them.
+Say you pick 3 and 5. That's 8. The new card says 7. So the whole total drops by 1.
+That happens every time, whichever cards you pick.
+Every go leaves you with 1 card fewer. So getting from 100 cards down to 1 takes 99 goes. And the total drops by 99.
+At the start, 1 to 100 adds up to 5,050. That's 50 pairs, and each pair makes 101.
+Take away 99, and you get 4,951.
+So the answer is 4,951. Every single time.
+j: I've got a paper cut.

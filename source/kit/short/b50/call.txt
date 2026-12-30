@@ -1,0 +1,12 @@
+## 528 B OP | Name one price |
+I roll a dice, and only I can see it. You name one price, before you know the number.
+Then I choose. I either buy from you at your price, or sell to you at your price. What we're trading is worth the number on the dice, in pounds.
+? What price loses you the least, and how much do you lose on average?
+s: 3 and a half. That's the average roll. So I break even.
+l: You don't. She can see the dice. If it's higher than your price, she buys. If it's lower, she sells.
+l: So you always lose the gap. At 3 and a half, a 1 or a 6 costs you £2.50. A 2 or a 5 costs £1.50. A 3 or a 4 costs {fifty pence|50p}.
+s: So I lose £1.50 on average.
+l: Now try 4. The gaps are 3, 2, 1, 0, 1 and 2. That's 9, over 6 rolls. Still £1.50.
+l: At 5, they add up to 11. That's worse. Going below 3 is just as bad.
+So the answer is any price from 3 to 4. And you lose £1.50 a go.
+s: So I'm paying you to roll a dice.

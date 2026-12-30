@@ -1,0 +1,15 @@
+# QQ533 | the-knight-comes-home-533 | TWO SIGMA | The knight comes home #533
+voices n=calm r=jack
+n: Two Sigma asked this question in a real interview.
+n: In chess, a knight jumps {two|2} squares one way, and {one|1} to the side. This one starts in the corner of an empty board.
+n: Each go, it looks at every jump it can make, and picks one at random.
+n: On average, how many jumps until it's back in that corner?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Let it jump around for ages, and ask how often it's in the corner.
+n: Every jump works backwards too. So the more jumps a square has, the more often the knight lands on it.
+n: A square with {eight|8} jumps gets {four|4} times as many visits as a square with {two|2}.
+n: So count the jumps from every square. Each corner only has {two|2}. The ones in the middle have {eight|8}. Over the whole board, that's {three hundred and thirty six|336}.
+n: The corner has {two|2} of those {three hundred and thirty six|336}. So the knight's there {one|1} time in every {one hundred and sixty eight|168}.
+n: So the answer is {one hundred and sixty eight|168} jumps.
+r: I only popped out for some hay.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.

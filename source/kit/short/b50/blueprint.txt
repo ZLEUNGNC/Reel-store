@@ -1,0 +1,9 @@
+## 527 A TR | Coin on the tiles | m=uncle
+A floor is covered in square tiles, 5 centimetres wide. You drop a coin, 2 centimetres wide, at a random spot.
+? What's the chance that the coin lands completely inside one tile?
+Forget the coin. Just watch its centre.
+The coin reaches 1 centimetre out from its centre. So if the centre's closer than that to a line, the coin's over the line.
+So take 1 centimetre off all 4 sides of the tile. That leaves a smaller square, 3 centimetres wide.
+The centre has to land in there. That's 9 square centimetres, out of 25.
+So the answer is 9 in 25. That's 36 per cent.
+m: Can I have my coin back?

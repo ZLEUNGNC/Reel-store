@@ -1,0 +1,12 @@
+## 529 A JS | A hundred balls | r=scot
+A bag has 1 red ball and 1 blue ball. You take one out at random. Then you put it back, with a new one of the same colour.
+You keep doing that until there are 100 balls in the bag.
+? What's the chance that exactly 50 of them are red?
+Start small. With 3 balls, you've got 1 red or 2 red. That's a half each.
+Now go to 4 balls. To get 3 red, you have to pick red twice. That's a half, times 2 thirds. So it's 1 third.
+3 blue is the same, so that's 1 third too. That leaves 1 third for 2 of each.
+So every mix is equally likely. The more red there is, the more red you pick. And that stops it settling in the middle.
+It's the same every time you add a ball. With 5 balls, there are 4 possible mixes, and each one's a quarter.
+With 100 balls, there can be anything from 1 red to 99 red. That's 99 mixes, all equally likely.
+So the answer is 1 in 99.
+r: So the rich get richer.
