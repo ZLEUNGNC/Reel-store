@@ -21,8 +21,9 @@ const paint = (s, key, col) => { const P = s.P[key], old = P.skin; P.root.traver
 const flat = (h = 19.2, at = [0, 0, 0], az = 0, fov = 7) => ({ at, az, el: 0, fov, h });
 const V = (u, v, z = 0) => [u / 100, -v / 100, z];
 const slab = (s, col, z = 0, d = .3) => { const m = B(1, 1, 1, col); s.add(m); m.visible = false; return (u0, v0, u1, v1, on = true) => { m.visible = on && u1 - u0 > 2 && v1 - v0 > 2; if (!m.visible) return; m.position.set((u0 + u1) / 200, -v1 / 100, z); m.scale.set((u1 - u0) / 100, (v1 - v0) / 100, d); return m; }; };
-const tools = k => { const { g, P } = k; const at = (u, v, z = .25) => P(V(u, v, z)); const m = () => (P([1, 0, .25])[0] - P([0, 0, .25])[0]) / 100;
-  return { at, m, txt(str, u, v, z, c, q = 1, halo, al) { if (q <= 0) return; const p = at(u, v); ink(g, str, p[0], p[1], z * m(), c, q, al || 'center', halo); },
+const tools = k => { const { g, P } = k; const at = (u, v, z = .25) => P(V(u, v, z)); const m = () => Math.abs(P([1, 0, .25])[0] - P([0, 0, .25])[0]) / 100, flip = process.env.VARY === 'mirror' ? { left: 'right', right: 'left' } : {};   // mirrored: words that start at a point run the other way
+ 
+  return { at, m, txt(str, u, v, z, c, q = 1, halo, al) { if (q <= 0) return; const p = at(u, v); ink(g, str, p[0], p[1], z * m(), c, q, flip[al] || al || 'center', halo); },
     box(u0, v0, u1, v1, c, lw = 8, dash, q = 1) { if (q <= 0) return; const a = at(u0, v0), b = at(u1, v1); g.save(); g.globalAlpha *= cl(q); if (dash) g.setLineDash(dash); g.strokeStyle = c; g.lineWidth = lw; g.strokeRect(a[0], a[1], b[0] - a[0], b[1] - a[1]); g.restore(); },
     fill(u0, v0, u1, v1, c, al = 1) { const a = at(u0, v0), b = at(u1, v1); g.save(); g.globalAlpha *= al; g.fillStyle = c; g.fillRect(a[0], a[1], b[0] - a[0], b[1] - a[1]); g.restore(); },
     line(u0, v0, u1, v1, c, w = 8, q = 1, dash) { if (q <= 0) return; const a = at(u0, v0), b = at(u1, v1); k.seg(a[0], a[1], lerp(a[0], b[0], q), lerp(a[1], b[1], q), c, w, { dash, cap: 'butt' }); } }; };

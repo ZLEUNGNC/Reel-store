@@ -7,6 +7,7 @@ const F = {};
 const sign_ = (firm, title) => plate(firm, title, 2.8, 1.5, { bg: WH, c: K_, c2: K_, frame: K_, res: 640, fz: .1, lw: .74, ly: .4 });
 const cam = (x, y, p, el = 3, az = 0, z = 0) => ({ at: [x, y, z], el, az, h: 1920 / p });
 // a speech or thought balloon with one or more lines; the tail points at (tx, ty)
+const MX_ = x => process.env.VARY === 'mirror' ? 1080 - x : x;   // screen places beside somebody in the scene swap sides in the mirrored version (kit/vary.py)
 const say_ = (k, lines, x, y, tx, ty, q, z = 46, c = K_) => { if (q <= 0) return; const { g } = k; g.save(); g.font = `${z}px Bang`; const w = Math.max(...lines.map(l => g.measureText(l).width)) / 2 + 26, h = lines.length * z * .56 + 20; const e = Math.max(.01, q >= 1 ? 1 : back(q)); g.translate(x, y); g.scale(e, e); g.lineJoin = 'round';
   const box = () => { g.beginPath(); g.roundRect(-w, -h, w * 2, h * 2, 34); }, tail = () => { const d = ty > y ? 1 : -1, bx = Math.max(-w + 40, Math.min(w - 40, (tx - x) * .5)); g.beginPath(); g.moveTo(bx - 20, d * (h - 6)); g.lineTo(tx - x, ty - y); g.lineTo(bx + 20, d * (h - 6)); g.closePath(); };
   g.strokeStyle = K_; g.lineWidth = 12; box(); g.stroke(); tail(); g.stroke(); g.fillStyle = WH; box(); g.fill(); tail(); g.fill(); g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = c; lines.forEach((l, i) => g.fillText(l, 0, (i - (lines.length - 1) / 2) * z * 1.05 + z * .06)); g.restore(); };
@@ -82,7 +83,7 @@ F.QQ507 = teased({
   },
   draw(k) {
     const { g, t, s, on, past, P } = k, J = s.J; const near = 1 - cl((t - J.gst) / .2); if (near <= 0) return;
-    const U = P([1, YC, 0])[0] - P([0, YC, 0])[0];
+    const U = Math.abs(P([1, YC, 0])[0] - P([0, YC, 0])[0]);
     const card = i => { const c = SLOT[i]; return [c[0], c[1]]; }, cell = (i, j) => { const [x, y] = card(i), [a, b] = cellAt(j); return P([x + a, y + b, .09]); };
     const txt = (str, x, y, z, c, a = 1) => { g.save(); g.globalAlpha *= a; g.font = `${z}px Bang`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = c; g.fillText(str, x, y + z * .06); g.restore(); };
     const dot = (x, y, r, c) => { g.beginPath(); g.arc(x, y, Math.max(.1, r), 0, TAU); g.fillStyle = c; g.fill(); g.strokeStyle = K_; g.lineWidth = 5; g.stroke(); };
@@ -102,10 +103,10 @@ F.QQ507 = teased({
     });
     const M_ = P([MX, MY, 0]);
     // the two of us: somebody picks, the magician answers
-    if (t >= J.pick && t < J.l5) { const p = P([-1.95, -.12, .5]); k.tag('you', [p[0] - 128, p[1] - 60], 'w', { k: cl((t - J.pick - .15) / .25), z: 46 });
-      if (t < J.which) say_(k, ['?'], 390, p[1] - 130, 300, p[1] - 110, cl((t - J.pick - .2) / .3), 80, K_);
-      else say_(k, ["IT'S ON THESE 3"], 500, p[1] - 185, 320, p[1] - 110, cl((t - J.which) / .3), 46);
-      if (t >= J.tells) say_(k, ['YOUR NUMBER IS ... !'], 730, p[1] - 90, M_[0], M_[1] + 6, cl((t - J.tells) / .3), 42, RD); }
+    if (t >= J.pick && t < J.l5) { const p = P([-1.95, -.12, .5]); k.tag('you', [p[0] + MX_(412) - 540, p[1] - 60], 'w', { k: cl((t - J.pick - .15) / .25), z: 46 });
+      if (t < J.which) say_(k, ['?'], MX_(390), p[1] - 130, MX_(300), p[1] - 110, cl((t - J.pick - .2) / .3), 80, K_);
+      else say_(k, ["IT'S ON THESE 3"], MX_(500), p[1] - 185, MX_(320), p[1] - 110, cl((t - J.which) / .3), 46);
+      if (t >= J.tells) say_(k, ['YOUR NUMBER IS ... !'], MX_(730), p[1] - 90, M_[0], M_[1] + 6, cl((t - J.tells) / .3), 42, RD); }
     if (t >= J.l5 && t < s.u[5].s) k.tag('?', [M_[0] + 130, M_[1] - 190], 'r', { k: cl((t - J.l5) / .3), z: 100 });
     // ---- the sums, in a balloon over the magician
     const bx = M_[0] - 8, by = P([MX, YC - .28, 0])[1], tail = [M_[0] - 10, by + 68];
@@ -169,7 +170,7 @@ F.QQ518 = teased({
   },
   draw(k) {
     const { g, t, s, on, past, P } = k, J = s.J;
-    const o = P([0, TOP, 0]), U = P([1, TOP, 0])[0] - o[0], X_ = (x, y) => P([x, y, 0]);
+    const o = P([0, TOP, 0]), U = Math.abs(P([1, TOP, 0])[0] - o[0]), X_ = (x, y) => P([x, y, 0]);
     const zoom = eio((t - J.gst) / 1), away = cl((t - J.gst) / .3);
     g.save(); if (t < 2.7) { const sb = P([0, 3 + 7 * ei((t - 1.5) / 1.1) - .76, 2.6])[1]; g.beginPath(); g.rect(0, Math.max(0, sb), 1080, 1920); g.clip(); }
     // which jar the words are about: 1 lit, 0 washed out
@@ -184,7 +185,7 @@ F.QQ518 = teased({
     else if (t >= J.sum && t < J.near) lit = t < J.quart ? [1, 0] : [0, 1];
     else if (t >= J.gst) lit = [1, 0];
     const qj = back(cl((t - J.jars) / .45)) || 0;
-    const jar = (j, front) => { const cx = (j ? 1 : -1) * JX, drop = (1 - cl(qj)) * 3.5, a = X_(cx - JW / 2, RIM + drop), b = X_(cx + JW / 2, TOP + drop); if (t < J.jars) return; const W_ = b[0] - a[0], H = b[1] - a[1];
+    const jar = (j, front) => { const cx = (j ? 1 : -1) * JX, drop = (1 - cl(qj)) * 3.5, a = X_(cx - JW / 2, RIM + drop), b = X_(cx + JW / 2, TOP + drop); if (t < J.jars) return; if (a[0] > b[0]) [a[0], b[0]] = [b[0], a[0]]; const W_ = b[0] - a[0], H = b[1] - a[1];
       g.save(); g.lineJoin = 'round';
       if (!front) { g.beginPath(); g.roundRect(a[0], a[1], W_, H, [.1 * U, .1 * U, .32 * U, .32 * U]); g.fillStyle = lit[j] ? 'rgba(230,248,255,.82)' : 'rgba(150,175,215,.72)'; g.fill(); }
       else { g.beginPath(); g.roundRect(a[0], a[1], W_, H, [.1 * U, .1 * U, .32 * U, .32 * U]); g.strokeStyle = K_; g.lineWidth = 9; g.stroke(); g.beginPath(); g.roundRect(a[0] - .1 * U, a[1] - .14 * U, W_ + .2 * U, .18 * U, .07 * U); g.fillStyle = lit[j] ? YL : '#8d93b8'; g.fill(); g.stroke(); g.strokeStyle = WH; g.lineWidth = 10; g.lineCap = 'round'; g.beginPath(); g.moveTo(a[0] + .14 * U, a[1] + .28 * U); g.lineTo(a[0] + .14 * U, a[1] + H * .5); g.stroke(); }

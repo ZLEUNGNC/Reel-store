@@ -177,7 +177,7 @@ F.QQ515 = teased({
     const h = A / 2;
     // one metre each way
     const m = during(t, J.one, J.goal - .1); if (m > 0) { k.dim([-h, -.17, h + .1], [h, -.17, h + .1], '1 m', 'w', { a: m, k: cl((t - J.one) / .4), z: 46 }); k.dim([-h - .16, 0, h], [-h - .16, A, h], '1 m', 'w', { a: m, k: cl((t - J.one - .2) / .4), z: 46 }); k.dim([-h - .16, A, h], [-h - .16, A, -h], '1 m', 'w', { a: m, k: cl((t - J.one - .4) / .4), z: 46 }); }
-    const gp = N_(1, 2, .05); ring(gp, 52, during(t, J.goal, J.e1 - .3)); tag('opposite corner', [gp[0] - 60, gp[1] - 100], 'r', J.goal, J.out - .1, 46);
+    const gp = N_(1, 2, .05); ring(gp, 52, during(t, J.goal, J.e1 - .3)); tag('opposite corner', [Math.max(230, gp[0] - 60), gp[1] - 100], 'r', J.goal, J.out - .1, 46);
     // outside only: the three faces we can see, one after another
     const out = during(t, J.out, s.u[3].s - .1); if (out > 0) { [[[-h, 0, h], [h, 0, h], [h, A, h], [-h, A, h]], [[-h, A, h], [h, A, h], [h, A, -h], [-h, A, -h]], [[h, 0, h], [h, 0, -h], [h, A, -h], [h, A, h]]].forEach((q, i) => k.pts(q.map(P), 'r', 11, { close: 1, a: out * cl((t - J.out - i * .25) / .2) })); tag('outside only', P([0, -.35, h]), 'r', J.out, s.u[3].s - .1); }
     // three edges, a metre each

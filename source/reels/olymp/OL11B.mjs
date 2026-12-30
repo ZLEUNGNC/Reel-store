@@ -46,7 +46,7 @@ const hud = (g, t, c, S_) => {
     if (on(5, 'wide') && !on(6)) tag(540, 1490, on(5, 'exactly#2') ? (on(5, 'Every') ? 'EVERY time: exactly 2' : 'crosses exactly 2 times') : 'a wire circle, 1 board across', on(5, 'exactly#2') ? GOLD : PAPER, INK, 58);
     if (on(6, 'pi') && !on(8)) {
       for (let i = 1; i <= 3; i++) { const q = p('m' + i); if (q) tag(q[0], q[1] + 85, '' + i, PAPER, INK, 48); }
-      const q = p('m4'); if (q) tag(Math.min(q[0], 900), q[1] - 85, 'π = 3.14…', GOLD, INK, 48);
+      const q = p('m4'); if (q) tag(Math.max(180, Math.min(q[0], 900)), q[1] - 85, 'π = 3.14…', GOLD, INK, 48);
       tag(540, 1490, on(7) ? 'our needle = 1 of those π boards' : 'the circle, unrolled: π boards', PAPER, INK, 52);
       if (on(7, 'one')) tag(p('m1') ? p('m1')[0] - 130 : 300, 1060, 'our needle', RED, '#fff', 48);
     }

@@ -14,9 +14,10 @@ todo = []
 for i, w in want.items():
     a = next(s for s in S if s['id'] == i); b = copy.deepcopy(a); b['id'] = i + 'H'; b['slug'] = a['slug'] + '-new-hook'; b['chips'] = [x.strip() for x in w.get('chips', '').split('|') if x.strip()]
     if not b['chips']: del b['chips']
-    c = next(k for k, l in enumerate(b['lines']) if l['text'].startswith("And that's about it")); assert w.get('cta', b['lines'][c]['text']).startswith("And that's about it. Now "), i
-    for k, key in ((0, 'hook'), (c, 'cta'), (len(b['lines']) - 1, 'tease')):
-        if key in w and (key != 'tease' or k > c):
+    if 'over' in w: b['over'] = w['over']
+    n = len(b['lines']); c = next((k for k, l in enumerate(b['lines']) if i.startswith('QQ') and l['text'].startswith("And that's about it")), n - 2 if i[:2] in ('LT', 'LR', 'LB') else n - 1)
+    for k, key in ((0, 'hook'), (c, 'cta'), (n - 1, 'tease' if i.startswith('QQ') else 'last')):
+        if key in w and (key == 'hook' or key == 'cta' or k > c):
             l = b['lines'][k]; v = b['voices'][l['who']]; v = ALIAS.get(v, v); t = say(w[key]); f = f'{v}_{hashlib.sha1((FISH[v] + t).encode()).hexdigest()[:12]}'; l['text'] = w[key]; l['files'] = [f]
             if f not in have: have.add(f); L.append({'file': f, 'voice': FISH[v], 'text': t})
     S = [s for s in S if s['id'] != b['id']]; S.insert(next(n for n, s in enumerate(S) if s['id'] == i) + 1, b)

@@ -53,7 +53,7 @@ F.QQ505 = teased({
   },
   draw(k) {
     const { g, t, s, on, past, P, at } = k, m = s.my; if (t < 2.05) return;
-    const u = P([.5, 0, 0])[0] - P([-.5, 0, 0])[0];
+    const u = Math.abs(P([.5, 0, 0])[0] - P([-.5, 0, 0])[0]);
     // which coins are lit, and which are dimmed
     let lit = [], focus = null;
     if (past('3@end') && !past(4)) lit = [0, 9];
@@ -145,7 +145,7 @@ F.QQ517 = teased({
   },
   draw(k) {
     const { g, t, s, on, past, P, at } = k, m = s.my; if (t < 2.05) return;
-    const u = P([.5, 2, .55])[0] - P([-.5, 2, .55])[0];
+    const u = Math.abs(P([.5, 2, .55])[0] - P([-.5, 2, .55])[0]);
     const face = (i, y = HT(i) - .27) => P([X(i), Math.max(.25, y), .56]);
     // the numbers on the stairs: which stair it is, along the floor
     if (past('2@10+-.2')) N(10, n => { const i = n + 1, p = P([X(i), -.32, .8]); mono(g, String(i), p[0], p[1], 42, (past('5@top') && i === 10) ? AM : '#7fc79c', 'center', cl((t - at('2@10') - n * .07 + .2) / .2)); });

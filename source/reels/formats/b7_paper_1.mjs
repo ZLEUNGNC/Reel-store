@@ -218,7 +218,7 @@ F.QQ524 = teased({
     const n = T.sizes(t), S_ = T.SIZES[n];
     if (t > s.wt(6, '5') - .1) N(5, r => { const v = P([-3.0, RY(r), .5]); const on = t < s.u[7].s - .1 || r === 0; k.disc(String(r + 1), v[0], v[1], 27, on ? 'b' : 's', { k: q(s.wt(6, '5') - .1 + r * .08, .25), tc: '#fffaf0' }); });
     // where each group sits
-    if (t < s.u[6].s) { const tagAt = (str, r, a, b) => { if (t >= a - .1 && t < b) k.tag(str, P([3.05, RY(r), .9]), 'g', { z: 40, al: 'right', k: q(a - .1, .25) }); };
+    if (t < s.u[6].s) { const tagAt = (str, r, a, b) => { if (t >= a - .1 && t < b) k.tag(str, P([3.05, RY(r), .9]), 'g', { z: 40, al: process.env.VARY === 'mirror' ? 'left' : 'right', k: q(a - .1, .25) }); };
       tagAt('before', 0, s.wt(6, 'Before'), s.wt(6, 'between') - .1); tagAt('between', 2, s.wt(6, 'between'), s.wt(6, 'after') - .1); tagAt('after', 4, s.wt(6, 'after'), s.u[6].s); }
     // how many are in each group
     if (t >= s.u[6].s && t < T.even) { const big = Math.max(...S_); N(5, r => k.tag(String(S_[r]), P([2.65, RY(r), .9]), S_[r] === big ? 'r' : 'w', { z: 44, k: q(Math.max(s.u[6].s, n ? T.shuf[n - 1] + .25 : 0), .2) })); }

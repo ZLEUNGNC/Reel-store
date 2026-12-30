@@ -14,6 +14,7 @@ const games = s => {
   G_.push({ t: 0, cells: three, moves: [[w(4, 'beyond'), [0, 0], [2, 0], w(4, 'off')]] });
   G_.push({ t: w(5), cells: three, moves: [] });
   G_.push({ t: w(7), cells: sq(-1, 0, 0, 1), moves: [[w(7, 'jumps'), [-1, 1], [1, 1]], [w(7, 'jumps#2'), [-1, 0], [1, 0]], [w(8, 'jumps'), [1, 1], [1, -1]]] });
+  if (process.env.VARY === 'mirror') { const G2 = G_[2], f = ([i, j]) => [-i, j]; G2.cells = G2.cells.map(f); G2.moves = G2.moves.map(([t, a, b, ...r]) => [t, f(a), f(b), ...r]); }   // the words say "top left", so this one keeps its sides
   const stuck = [[[-1, 0], [-1, 2]], [[0, -1], [2, -1]], [[0, 0], [2, 0]], [[1, 1], [-1, 1]], [[-1, 2], [-1, 0]], [[-1, -1], [-1, 1]], [[2, -1], [2, 1]]];
   const a = w(9, 'counters', 'e') + .15, b = w(9, 'more');
   G_.push({ t: w(9), cells: three, moves: stuck.map(([p, q], k) => [a + (b - a) * k / stuck.length, p, q]), dur: Math.min(.34, (b - a) / stuck.length * .9) });

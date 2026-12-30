@@ -98,7 +98,7 @@ export function frame(scene, cam, look, time, out) {
     if ((i + 1) * 26 > draws.length) { const b = new Float32Array(draws.length * 2); b.set(draws); draws = b; }
     const o = i * 26, e = r[8]; draws[o] = r[0]; draws[o + 1] = r[1]; draws[o + 2] = r[2]; draws[o + 3] = r[3]; draws[o + 4] = r[4]; draws[o + 5] = r[5]; draws[o + 6] = r[6]; draws[o + 7] = r[7];
     draws[o + 8] = e[0]; draws[o + 9] = e[1]; draws[o + 10] = e[2]; draws[o + 11] = e[4]; draws[o + 12] = e[5]; draws[o + 13] = e[6]; draws[o + 14] = e[8]; draws[o + 15] = e[9]; draws[o + 16] = e[10]; draws[o + 17] = e[12]; draws[o + 18] = e[13]; draws[o + 19] = e[14];
-    let u = r[9]; if (MIRROR && r[2] >= 0) { u = u || [1, 1, 0, 0]; u = [-u[0], u[1], u[2] + u[0], u[3]]; } draws[o + 20] = u ? u[0] : 1; draws[o + 21] = u ? u[1] : 1; draws[o + 22] = u ? u[2] : 0; draws[o + 23] = u ? u[3] : 0;
+    let u = r[9]; if (MIRROR && r[2] >= 0) { u = u || [1, 1, 0, 0]; u = MIR.turn ? [-u[0], -u[1], u[2] + u[0], u[3] + u[1]] : [-u[0], u[1], u[2] + u[0], u[3]]; } draws[o + 20] = u ? u[0] : 1; draws[o + 21] = u ? u[1] : 1; draws[o + 22] = u ? u[2] : 0; draws[o + 23] = u ? u[3] : 0;
   };
   setCam(cam); walk(scene, 1); blend.sort((a, b) => b.d - a.d); for (const r of blend) put(r, n++);
   const fr = new Float32Array(96); const S = (i, a) => { for (let k = 0; k < a.length; k++) fr[i + k] = a[k]; };
@@ -106,12 +106,13 @@ export function frame(scene, cam, look, time, out) {
   S(13, nrm(L.sun)); S(16, L.key); S(19, L.sky); S(22, L.ground); S(25, nrm(L.back)); S(28, L.backc); S(31, L.fog.map(x => x * x)); fr[34] = L.fogn; fr[35] = L.fogf; fr[36] = L.fogm; S(37, L.bgt); S(40, L.bgb); S(43, L.shc); fr[46] = L.shr; fr[47] = L.sh; fr[48] = L.ao; fr[49] = L.focus; fr[50] = L.range; fr[51] = L.blur; fr[52] = L.bloom; fr[53] = L.vig; fr[54] = L.exp; fr[55] = L.sat; fr[56] = L.con; S(57, L.tint); fr[60] = L.aor; fr[62] = L.bias;
   if (KEY.on) KEY.last = print(fr, draws, n); if (!KEY.skip) F.frame(fr, draws, n, out); return n;
 }
-const MIRROR = process.env.VARY === 'mirror';   // kit/vary.py, variation 1: the scene and every label pinned to it swap sides, the words still read the right way
+const MIRROR = process.env.VARY === 'mirror'; export const MIR = { on: MIRROR, turn: false };   // turn: a reel that says "clockwise" turns its view from above half way round instead
+//   // kit/vary.py, variation 1: the scene and every label pinned to it swap sides, the words still read the right way
 function setCam(c) {   // eye, look, fov, roll -> basis
   const f = nrm([c.look[0] - c.eye[0], c.look[1] - c.eye[1], c.look[2] - c.eye[2]]); let r = nrm([-f[2], 0, f[0]]); if (Math.abs(f[1]) > .999) r = [1, 0, 0];
   let u = [r[1] * f[2] - r[2] * f[1], r[2] * f[0] - r[0] * f[2], r[0] * f[1] - r[1] * f[0]];
   if (c.roll) { const a = Math.cos(c.roll), b = Math.sin(c.roll); const r2 = r.map((x, i) => x * a + u[i] * b), u2 = u.map((x, i) => x * a - r[i] * b); r = r2; u = u2; }
-  c.r = MIRROR ? r.map(x => -x) : r; c.u = u; c.f = f;
+  c.r = MIRROR ? r.map(x => -x) : r; c.u = MIRROR && MIR.turn ? u.map(x => -x) : u; c.f = f;
 }
 export function project(c, p) { const d = [p[0] - c.eye[0], p[1] - c.eye[1], p[2] - c.eye[2]]; const dt = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2]; const z = dt(d, c.f), k = H / 2 / Math.tan(c.fov * Math.PI / 360) / Math.max(z, .01); return [W / 2 + dt(d, c.r) * k, H / 2 - dt(d, c.u) * k, z, k]; }
 export const ntri = () => F.ntri();

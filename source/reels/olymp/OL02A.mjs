@@ -1,5 +1,5 @@
 // OL02A: IMO 2011 problem 2, part 1. Dutch tulip fields by day: the dots are posts in a bare patch of soil, the line is a long windmill sail.
-import { K } from '../../core/player.mjs';
+import { K, X } from '../../core/player.mjs';
 const { G, B, R, C, S, T, D, rod, texq, bake, N, rng, rr, fit, cl, eio, eo, back, sin, cos, abs, PI, TAU } = K;
 
 // seven dots (u to the right, v away from the camera): five round the outside, two in the middle
@@ -95,7 +95,7 @@ export default {
       s.cam('fin', [5.5, 6, 9.5], [-1, 1.0, -3], 36);
 
       return (t) => {
-        sails.rotation.z = -t * .5;
+        X.MIR.turn = t >= s.wt(3) - .15 && t < s.wt(11) - .1; sails.rotation.z = -t * .5;   // mirrored (kit/vary.py): the line still has to spin clockwise
         const st = STATE(t), w = (n, x) => s.wt(n, x), from3 = t - w(3, 'dots');
         const line = st.line; sail.visible = !!line;
         if (line) { const [u, v] = P[line.piv]; sail.position.set(u, .29, -v); sail.rotation.y = line.A; sail.scale.set(Math.max(.001, line.k), 1, 1); }

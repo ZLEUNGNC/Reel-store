@@ -317,4 +317,5 @@ D2.O13 = {
 `.replace(' #sail ;', '').replace("b:sus+chin, c:sus+cross, e:tired", "b:sus+chin, c:sus+cross, e:tired").replace(/!c([abce]) ;/g, '!c$1 ;'),
 };
 import { folder } from "./folder.mjs"; Object.assign(D2, await folder("olymp"));   // b4: one file per reel in reels/olymp/
+import { hooks } from "../core/hooks.mjs"; hooks(D2);   // NB03H and so on: new hook and CTA (kit/vary.py)
 export default D2;

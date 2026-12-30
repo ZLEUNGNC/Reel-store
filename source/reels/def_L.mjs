@@ -122,4 +122,5 @@ D2.L04 = {
 `,
 };
 import { folder } from "./folder.mjs"; Object.assign(D2, await folder("lessons"));   // b4: one file per reel in reels/lessons/
+import { hooks } from "../core/hooks.mjs"; hooks(D2);   // NB03H and so on: new hook and CTA (kit/vary.py)
 export default D2;

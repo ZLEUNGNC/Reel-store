@@ -1,7 +1,377 @@
 # New words for variation 4 (kit/vary.py). QQ501H is QQ501's scene with these lines replaced; every other line keeps its recording.
-# Must keep: the same number of lines, "And that's about it. Now ..." and "Comment SimplyTK" in the CTA line. After editing: python3 voices/add_vary.py
+#   hook: the first line    cta: the line that sells SimplyTK (quant: "And that's about it. Now ...", lessons: the "Comment" line, others: the last line)
+#   last: the very last line (lessons)    chips: what the quant end card lists    over: the big words on screen at the start (| = new line)
+# Scenes time things to words in these lines, so keep those words (core/render.mjs dry ID+H says which one is missing). After editing: python3 voices/add_vary.py
 QQ501
 hook: Put the pen down. This Optiver interview question needs no algebra at all.
 cta: And that's about it. Now send this to a friend, then 1v1 them on simplytk.com. Comment SimplyTK for the link.
 tease: Next up. Follow now, or you'll never know how.
 chips: 1v1 battles | Quant puzzles | Interview questions
+QQ502
+hook: Three pounds fifty is the wrong answer to this Jane Street interview question.
+cta: And that's about it. Now send this to a friend, then 1v1 them on simplytk.com. Comment SimplyTK for the link.
+chips: 1v1 battles | Quant puzzles | Interview questions
+QQ503
+hook: Nobody tells you the chances in this Citadel interview question. And you don't need them.
+cta: And that's about it. Now see how far you can Climb on simplytk.com. Comment SimplyTK for the link.
+chips: Climb | Mental maths | Leaderboards
+QQ504
+hook: It sounds like a fifty fifty bet. Two Sigma asked if you'd take it.
+cta: And that's about it. Now practise your firm's online test on simplytk.com. Comment SimplyTK for the link.
+chips: OA prep by firm | Timed tests | Quant puzzles
+QQ505
+hook: There's a trick to this coin game. Millennium asked for it in an interview.
+cta: And that's about it. Now send this to a friend, then 1v1 them on simplytk.com. Comment SimplyTK for the link.
+chips: 1v1 battles | Quant puzzles | Interview questions
+QQ506
+hook: A hundred doors, a hundred people, and one pattern. Morgan Stanley asked for it in an interview.
+cta: And that's about it. Now see how far you can Climb on simplytk.com. Comment SimplyTK for the link.
+chips: Climb | Mental maths | Leaderboards
+QQ507
+hook: This magic trick is really a maths question. Hudson River Trading asked it in an interview.
+cta: And that's about it. Now practise your firm's online test on simplytk.com. Comment SimplyTK for the link.
+chips: OA prep by firm | Timed tests | Quant puzzles
+QQ508
+hook: The witness is usually right. That's the trap in this {D E Shaw|D. E. Shaw} interview question.
+cta: And that's about it. Now send this to a friend, then 1v1 them on simplytk.com. Comment SimplyTK for the link.
+chips: 1v1 battles | Quant puzzles | Interview questions
+QQ509
+hook: It sounds like you can beat this Jane Street interview question. Can you?
+cta: And that's about it. Now see how far you can Climb on simplytk.com. Comment SimplyTK for the link.
+chips: Climb | Mental maths | Leaderboards
+QQ510
+hook: Guess how many rolls it takes to see every side of a dice. Goldman Sachs asked it in an interview.
+cta: And that's about it. Now practise your firm's online test on simplytk.com. Comment SimplyTK for the link.
+chips: OA prep by firm | Timed tests | Quant puzzles
+QQ511
+hook: All you need for this Two Sigma interview question is a breadstick.
+cta: And that's about it. Now send this to a friend, then 1v1 them on simplytk.com. Comment SimplyTK for the link.
+chips: 1v1 battles | Quant puzzles | Interview questions
+QQ512
+hook: You can win this game every single time. Citadel asked how in an interview.
+cta: And that's about it. Now see how far you can Climb on simplytk.com. Comment SimplyTK for the link.
+chips: Climb | Mental maths | Leaderboards
+QQ513
+hook: You could solve this {J P Morgan|JPMorgan} interview question while standing on an escalator.
+cta: And that's about it. Now practise your firm's online test on simplytk.com. Comment SimplyTK for the link.
+chips: OA prep by firm | Timed tests | Quant puzzles
+QQ514
+hook: The obvious answer is one in six. It's wrong. This is a BlackRock interview question.
+cta: And that's about it. Now send this to a friend, then 1v1 them on simplytk.com. Comment SimplyTK for the link.
+chips: 1v1 battles | Quant puzzles | Interview questions
+QQ515
+hook: The ant can't fly. That's what makes this Hudson River Trading interview question hard.
+cta: And that's about it. Now see how far you can Climb on simplytk.com. Comment SimplyTK for the link.
+chips: Climb | Mental maths | Leaderboards
+QQ516
+hook: You can solve this {D E Shaw|D. E. Shaw} interview question by drawing a square.
+cta: And that's about it. Now practise your firm's online test on simplytk.com. Comment SimplyTK for the link.
+chips: OA prep by firm | Timed tests | Quant puzzles
+QQ517
+hook: Guess how many ways there are to go up ten stairs. Morgan Stanley asked it in an interview.
+cta: And that's about it. Now send this to a friend, then 1v1 them on simplytk.com. Comment SimplyTK for the link.
+chips: 1v1 battles | Quant puzzles | Interview questions
+QQ518
+hook: One marble changes everything in this Goldman Sachs interview question.
+cta: And that's about it. Now see how far you can Climb on simplytk.com. Comment SimplyTK for the link.
+chips: Climb | Mental maths | Leaderboards
+QQ519
+hook: This gambling question is over three hundred and fifty years old. Optiver still ask it in interviews.
+cta: And that's about it. Now practise your firm's online test on simplytk.com. Comment SimplyTK for the link.
+chips: OA prep by firm | Timed tests | Quant puzzles
+QQ520
+hook: Don't count the tiles. There's a quicker way to do this BlackRock interview question.
+cta: And that's about it. Now send this to a friend, then 1v1 them on simplytk.com. Comment SimplyTK for the link.
+chips: 1v1 battles | Quant puzzles | Interview questions
+QQ521
+hook: Two dice games, and one's worth more. Millennium asked which in an interview.
+cta: And that's about it. Now see how far you can Climb on simplytk.com. Comment SimplyTK for the link.
+chips: Climb | Mental maths | Leaderboards
+QQ522
+hook: Fifty two cards, and you only care about two. This is a Citadel interview question.
+cta: And that's about it. Now practise your firm's online test on simplytk.com. Comment SimplyTK for the link.
+chips: OA prep by firm | Timed tests | Quant puzzles
+QQ523
+hook: Both shares cost the same. The tickets don't. {J P Morgan|JPMorgan} asked why in an interview.
+cta: And that's about it. Now send this to a friend, then 1v1 them on simplytk.com. Comment SimplyTK for the link.
+chips: 1v1 battles | Quant puzzles | Interview questions
+QQ524
+hook: This Jane Street interview question takes ten seconds, if you spot the trick.
+cta: And that's about it. Now see how far you can Climb on simplytk.com. Comment SimplyTK for the link.
+chips: Climb | Mental maths | Leaderboards
+QQ525
+hook: It's a fair coin. So why will you probably go broke? This is a Hudson River Trading interview question.
+cta: And that's about it. Now practise your firm's online test on simplytk.com. Comment SimplyTK for the link.
+chips: OA prep by firm | Timed tests | Quant puzzles
+LT01
+hook: Traders work this out before every single bet. {Part one of a hundred|Part 1 of 100} of becoming a quant *trader*.
+cta: Then get your mental maths up to speed, on Climb. Comment *SimplyTK* for the link.
+last: Part two is next: linearity of expectation. Follow now, or you'll have a gap in your *notes*.
+LT02
+hook: This trick turns a horrible question into one line. {Part two of a hundred|Part 2 of 100} of becoming a quant *trader*.
+cta: Then get your mental maths up to speed, on Climb. Comment *SimplyTK* for the link.
+last: Part three is next: variance. Follow, so you don't have to come *looking* for it.
+LT03
+hook: Two bets can be worth the same, and one can still ruin you. {Part three of a hundred|Part 3 of 100} of becoming a quant *trader*.
+cta: Then get your mental maths up to speed, on Climb. Comment *SimplyTK* for the link.
+last: Part four is next: what is a market maker? Follow, and don't skip *class*.
+LT04
+hook: Why would anyone buy and sell the same thing all day? {Part four of a hundred|Part 4 of 100} of becoming a quant *trader*.
+cta: Then get your mental maths up to speed, on Climb. Comment *SimplyTK* for the link.
+last: Part five is next: how to make a market in an interview. Follow now, or you'll have a gap in your *notes*.
+LT05
+hook: Make me a market. Get used to hearing that. {Part five of a hundred|Part 5 of 100} of becoming a quant *trader*.
+cta: Then get your mental maths up to speed, on Climb. Comment *SimplyTK* for the link.
+last: Part six is next: conditional probability. Follow, so you don't have to come *looking* for it.
+LT06
+hook: One new fact can change every number. {Part six of a hundred|Part 6 of 100} of becoming a quant *trader*.
+cta: Then get your mental maths up to speed, on Climb. Comment *SimplyTK* for the link.
+last: Part seven is next: Bayes' theorem. Follow, and don't skip *class*.
+LT07
+hook: Changing your mind has a formula. {Part seven of a hundred|Part 7 of 100} of becoming a quant *trader*.
+cta: Then get your mental maths up to speed, on Climb. Comment *SimplyTK* for the link.
+last: Part eight is next: how much should you bet? Follow now, or you'll have a gap in your *notes*.
+LT08
+hook: You can go broke making good bets. {Part eight of a hundred|Part 8 of 100} of becoming a quant *trader*.
+cta: Then get your mental maths up to speed, on Climb. Comment *SimplyTK* for the link.
+last: Part nine is next: what is an option? Follow, so you don't have to come *looking* for it.
+LT09
+hook: What would you pay, just to be able to change your mind? {Part nine of a hundred|Part 9 of 100} of becoming a quant *trader*.
+cta: Then get your mental maths up to speed, on Climb. Comment *SimplyTK* for the link.
+last: Part ten is next: what is a put? Follow, and don't skip *class*.
+LR01
+hook: Most of the patterns you find are fake. {Part one of a hundred|Part 1 of 100} of becoming a quant *researcher*.
+cta: Then practise your firm's online test. Comment *SimplyTK* for the link.
+last: Part two is next: mean, median, and why one billionaire breaks everything. Follow now, or you'll have a gap in your *notes*.
+LR02
+hook: One billionaire can ruin a whole dataset. {Part two of a hundred|Part 2 of 100} of becoming a quant *researcher*.
+cta: Then practise your firm's online test. Comment *SimplyTK* for the link.
+last: Part three is next: correlation. Follow, so you don't have to come *looking* for it.
+LR03
+hook: Two things can move together, and have nothing to do with each other. {Part three of a hundred|Part 3 of 100} of becoming a quant *researcher*.
+cta: Then practise your firm's online test. Comment *SimplyTK* for the link.
+last: Part four is next: linear regression. Follow, and don't skip *class*.
+LR04
+hook: The most useful line in research is a straight one. {Part four of a hundred|Part 4 of 100} of becoming a quant *researcher*.
+cta: Then practise your firm's online test. Comment *SimplyTK* for the link.
+last: Part five is next: overfitting. Follow now, or you'll have a gap in your *notes*.
+LR05
+hook: Your model can be perfect, and completely useless. {Part five of a hundred|Part 5 of 100} of becoming a quant *researcher*.
+cta: Then practise your firm's online test. Comment *SimplyTK* for the link.
+last: Part six is next: the Sharpe ratio. Follow, so you don't have to come *looking* for it.
+LR06
+hook: The person who made the most money isn't always the best investor. {Part six of a hundred|Part 6 of 100} of becoming a quant *researcher*.
+cta: Then practise your firm's online test. Comment *SimplyTK* for the link.
+last: Part seven is next: the normal distribution. Follow, and don't skip *class*.
+LR07
+hook: This shape turns up everywhere. Until the day it doesn't. {Part seven of a hundred|Part 7 of 100} of becoming a quant *researcher*.
+cta: Then practise your firm's online test. Comment *SimplyTK* for the link.
+last: Part eight is next: the traps in backtesting. Follow now, or you'll have a gap in your *notes*.
+LR08
+hook: If it looks that good in testing, be suspicious. {Part eight of a hundred|Part 8 of 100} of becoming a quant *researcher*.
+cta: Then practise your firm's online test. Comment *SimplyTK* for the link.
+last: Part nine is next: what is a p value? Follow, so you don't have to come *looking* for it.
+LB01
+hook: Everyone wants this job. Hardly anyone can explain it. {Part one of a hundred|Part 1 of 100} of becoming an investment *banker*.
+cta: Then get your CV rated in seconds. Comment *SimplyTK* for the link.
+last: Part two is next: the three financial statements. Follow now, or you'll have a gap in your *notes*.
+LB02
+hook: A lemonade stand can teach you accounting. {Part two of a hundred|Part 2 of 100} of becoming an investment *banker*.
+cta: Then get your CV rated in seconds. Comment *SimplyTK* for the link.
+last: Part three is next: revenue, profit and EBITDA. Follow, so you don't have to come *looking* for it.
+LB03
+hook: A company can sell millions, and still lose money. {Part three of a hundred|Part 3 of 100} of becoming an investment *banker*.
+cta: Then get your CV rated in seconds. Comment *SimplyTK* for the link.
+last: Part four is next: enterprise value. Follow, and don't skip *class*.
+LB04
+hook: The price on the tag isn't the price you pay. {Part four of a hundred|Part 4 of 100} of becoming an investment *banker*.
+cta: Then get your CV rated in seconds. Comment *SimplyTK* for the link.
+last: Part five is next: the time value of money. Follow now, or you'll have a gap in your *notes*.
+LB05
+hook: Would you rather have a hundred pounds now, or in a year? {Part five of a hundred|Part 5 of 100} of becoming an investment *banker*.
+cta: Then get your CV rated in seconds. Comment *SimplyTK* for the link.
+last: Part six is next: the DCF. Follow, so you don't have to come *looking* for it.
+LB06
+hook: How do you price money that doesn't exist yet? {Part six of a hundred|Part 6 of 100} of becoming an investment *banker*.
+cta: Then get your CV rated in seconds. Comment *SimplyTK* for the link.
+last: Part seven is next: comparable companies. Follow, and don't skip *class*.
+LB07
+hook: You already know how to value a company. It's how you'd price a house. {Part seven of a hundred|Part 7 of 100} of becoming an investment *banker*.
+cta: Then get your CV rated in seconds. Comment *SimplyTK* for the link.
+last: Part eight is next: the LBO. Follow now, or you'll have a gap in your *notes*.
+LB08
+hook: How do you buy a company with somebody else's money? {Part eight of a hundred|Part 8 of 100} of becoming an investment *banker*.
+cta: Then get your CV rated in seconds. Comment *SimplyTK* for the link.
+last: Part nine is next: what is WACC? Follow, so you don't have to come *looking* for it.
+NB01
+hook: How to look like you work at *Jane Street*.
+cta: Or just win one. 1v1 your flatmate on SimplyTK. Comment *SimplyTK* below for the link.
+over: HOW TO LOOK LIKE|*JANE STREET*
+NB02
+hook: How to convince the gym you work at *Citadel*.
+cta: Don't larp the test. Pick your firm, and practise its OA on SimplyTK. Comment *SimplyTK* below for the link.
+over: HOW TO FAKE|*CITADEL*
+NB03
+hook: How to sound like *Goldman Sachs*, without the job.
+cta: Find out what's wrong with your CV before they do. The SimplyTK CV rater takes seconds. Comment *SimplyTK* below for the link.
+over: HOW TO FAKE|*GOLDMAN SACHS*
+NB04
+hook: Father Time visits every office at midnight on New Year's Eve. Except *Jane Street*.
+cta: Could you keep up? Climb on SimplyTK. Forty five seconds. Three points right, minus one wrong. Comment *Climb* for an invite.
+over: THE ONE OFFICE|*FATHER TIME AVOIDS*
+NB05
+hook: A pound a tooth. That's the Tooth Fairy's price *everywhere*. Except *Citadel*.
+cta: The OA doesn't haggle either. Practise your firm's one on SimplyTK. Comment *SimplyTK* below for the link.
+over: THE TOOTH FAIRY|*VS CITADEL*
+NB06
+hook: Never wear an HRT cap to the darts. Dan did. Ally Pally. Thousands of people in fancy *dress*.
+cta: Be the banana. Climb on SimplyTK. Forty five seconds, as many as you can. Comment *Climb* for an invite.
+over: NEVER WEAR THIS|*TO THE DARTS*
+NB07
+hook: Priya only wanted a coat. But she wore her Optiver cap to the *January sales*. Big mistake.
+cta: Want to be the one they queue for? Practise your firm's OA on SimplyTK. Comment *SimplyTK* below for the link.
+over: SHE ONLY WANTED|*A COAT*
+NB08
+hook: Tom only wanted lunch at Borough Market. But he'd brought his D. E. Shaw tote bag. Every stall *noticed*.
+cta: Don't get caught out by an oyster. Climb on SimplyTK, forty five seconds a day. Comment *Climb* for an invite.
+over: HE ONLY WANTED|*LUNCH*
+NB09
+hook: Which finance firm would be your worst *flatmate*?
+cta: Every firm's different, and they don't all send the same test. On SimplyTK, you pick the firm, and practise *its* OA. Comment *SimplyTK* below for the link.
+over: WHICH FIRM IS YOUR|*WORST FLATMATE?*
+NB10
+hook: Every finance firm is in your group project. Good *luck*.
+cta: It still goes on your CV. So make it count. The SimplyTK CV rater tells you which lines to fix first. Comment *SimplyTK* below for the link.
+over: YOUR GROUP PROJECT|*HAS EVERY FIRM IN IT*
+NB11
+hook: New year, new you. Unless you're a finance *firm*.
+cta: Pick the one you'll keep. Climb on SimplyTK, forty five seconds a day. Comment *Climb* for an invite.
+over: NEW YEAR, NEW YOU.|*UNLESS YOU'RE A FIRM*
+NB12
+hook: You're ten seconds into your first day at *Citadel*, and you're in the wrong *chair*.
+cta: Win the chair. 1v1 your mates on SimplyTK. One go each, highest score wins. Comment *SimplyTK* below for the link.
+over: 10 SECONDS IN.|*WRONG CHAIR.*
+NB13
+hook: At *Jane Street*, even the queue for lunch is a *bet*. And it's only your second day.
+cta: Stop paying for everyone's lunch. Climb on SimplyTK. Forty five seconds, as many as you can. Comment *Climb* for an invite.
+over: EVEN THE LUNCH QUEUE|*IS A BET*
+NB14
+hook: Your new manager at *BlackRock* asks what you think of the market. Be *careful*.
+cta: Get the job before you insult anyone. The SimplyTK CV rater tells you what to fix, in seconds. Comment *SimplyTK* below for the link.
+over: WHAT NOT TO SAY|*AT BLACKROCK*
+NB15
+hook: Did I tell you my daughter's going to *Jane Street*?
+cta: Make your dad right. 1v1 your mates on SimplyTK. Comment *SimplyTK* below for the link.
+over: NEVER TELL YOUR DAD|*ABOUT JANE STREET*
+NB16
+hook: Eighty questions. Eight minutes. The *Optiver test* is *tomorrow*.
+cta: Counting sheep won't help. OA prep by firm will. It's all on SimplyTK. Comment *SimplyTK* below for the link.
+over: THE OPTIVER TEST|*IS TOMORROW*
+NB17
+hook: He got thirty five. I'm on *thirty four*. And there's three seconds *left*.
+cta: Some questions you never forget. 1v1 your mates on SimplyTK. Comment *SimplyTK* below for the link.
+over: 3 SECONDS LEFT.|*1 POINT DOWN.*
+NB18
+hook: This is *Jane Street's pace*. Seven questions. Five seconds each. It gets *harder*. Ready?
+cta: Want more than seven? Climb on SimplyTK. Forty five seconds, as many as you can. Comment *Climb* for an invite.
+over: 7 QUESTIONS.|*5 SECONDS EACH.*
+NB19
+hook: Mum's told the whole family you work at *Morgan Stanley*. You just came home for the *holidays*.
+cta: Make Mum right. The SimplyTK CV rater tells you what to fix, in seconds. Comment *SimplyTK* below for the link.
+over: MUM THINKS YOU WORK|*AT MORGAN STANLEY*
+805
+hook: Oxford sent a rowing *Blue* to mog *Imperial*. This is the London mog battle, {twenty twenty six|*2026*}.
+cta: 1v1s. Climb. OA leaderboards. Look where you're going on simplytk.com. Comment *SimplyTK* below for the link.
+806
+hook: LSE got invited to the *Mathematical Bridge*. Cambridge said, come and get *mogged*.
+cta: Interview questions. CV rater. OA prep by firm. Get your facts straight on simplytk.com. Comment *SimplyTK* below for the link.
+807
+hook: Cambridge. Warwick. Two *punts*. Only one of them stays *dry*.
+cta: 1v1s. OA prep by firm. HireVue prep. Don't fall in on simplytk.com. Comment *SimplyTK* below for the link.
+808
+hook: Warwick versus Oxford. At the Radcliffe *Camera*. And Warwick just wanted a *photo*.
+cta: OA leaderboards. Climb. 1v1s. Take on your nan on simplytk.com. Comment *SimplyTK* below for the link.
+809
+hook: Tonight, the London mog battle is on *ice*. The Somerset House rink. Right next door to *King's*. Can Imperial even *skate*?
+cta: Daily challenges. Climb. OA leaderboards. Break the ice on simplytk.com. Comment *SimplyTK* below for the link.
+810
+hook: You can't shout in this mog battle. Tonight it's in the LSE *library*. One of the biggest social science libraries in the *world*.
+cta: OA leaderboards. 1v1s. OA prep by firm. Keep it down on simplytk.com. Comment *SimplyTK* below for the link.
+OL01A
+hook: Six hours. Four of Australia's best number theorists. And none of them solved it. Can you solve this problem from the {nineteen eighty eight|1988} {I M O|IMO}?
+cta: The full answer's in part *two*. Have a go first, then follow so you don't miss it.
+OL01B
+hook: Part two. Four professors couldn't solve this olympiad problem. Here's how you *do* it.
+cta: And that's about it. Over {fifteen thousand|15,000} students are on simplytk.com. Go and 1v1 one of them. Comment *SimplyTK* for the link.
+OL02A
+hook: Five hundred and sixty three brilliant teenagers sat down to this. Three hundred and ninety of them walked out with *zero*. Can you solve this problem from the {twenty eleven|2011} {I M O|IMO}?
+cta: The full answer's in part *two*. Have a go first, then follow so you don't miss it.
+OL02B
+hook: Part two. Can the *windmill* really hit every dot?
+cta: And that's about it. Now practise against a friend, in a 1v1 on simplytk.com. Comment *SimplyTK* for the link.
+OL03A
+hook: Fewer than one in five got full marks on this. And they were the best teenagers in the world. Can you solve this problem from the {two thousand|2000} {I M O|IMO}?
+cta: The full answer's in part *two*. Have a go first, then follow so you don't miss it.
+OL03B
+hook: Part two. A hundred cards, three boxes, and the magician's other *trick*.
+cta: And that's about it. Over {fifteen thousand|15,000} students are on simplytk.com. Go and 1v1 one of them. Comment *SimplyTK* for the link.
+OL04A
+hook: The best teenagers in the world tried this, and more than seven in ten of them scored *zero*. Can you solve this problem from the {nineteen ninety three|1993} {I M O|IMO}?
+cta: The full answer's in part *two*. Have a go first, then follow so you don't miss it.
+OL04B
+hook: Part two. Can you get down to one counter, on a board that goes on *forever*?
+cta: And that's about it. Now practise against a friend, in a 1v1 on simplytk.com. Comment *SimplyTK* for the link.
+OL05A
+hook: On America's hardest maths exam for university students, half the people usually score one point or less, out of a hundred and twenty. It's called the Putnam. Can you solve this problem from the {nineteen ninety two|1992} Putnam?
+cta: Have a guess first. Then follow, because part two solves *it*.
+OL05B
+hook: Part two. Four random dots on a ball. Here's the clever way to see *it*.
+cta: And that's about it. Over {fifteen thousand|15,000} students are on simplytk.com. Go and 1v1 one of them. Comment *SimplyTK* for the link.
+OL06A
+hook: Change one number in this, and nobody on Earth knows the answer. It's from the Putnam, America's hardest maths exam for university students. Can you solve this problem from the {nineteen fifty three|1953} Putnam?
+cta: The full answer's in part *two*. Have a go first, then follow so you don't miss it.
+OL06B
+hook: Part two. Why every *party* of six has three friends, or three strangers.
+cta: And that's about it. Now practise against a friend, in a 1v1 on simplytk.com. Comment *SimplyTK* for the link.
+OL07A
+hook: Three hundred and fifteen *digits*. That's how long the answer to this is. Can you solve this problem from the {nineteen seventy six|1976} {I M O|IMO}?
+cta: The full answer's in part *two*. Have a go first, then follow so you don't miss it.
+OL07B
+hook: Part two. How big can you make that *product*?
+cta: And that's about it. Over {fifteen thousand|15,000} students are on simplytk.com. Go and 1v1 one of them. Comment *SimplyTK* for the link.
+OL08A
+hook: Two hundred and ten of the best teenagers in the world tried this. Only *twelve* got full marks. Can you solve this problem from the {nineteen eighty six|1986} {I M O|IMO}?
+cta: The full answer's in part *two*. Have a go first, then follow so you don't miss it.
+OL08B
+hook: Part two. Can the pentagon game go on *forever*?
+cta: And that's about it. Now practise against a friend, in a 1v1 on simplytk.com. Comment *SimplyTK* for the link.
+OL09A
+hook: This works every single time. And there are more than five *trillion* ways to pick the numbers. Can you solve this problem from the {nineteen seventy two|1972} {I M O|IMO}?
+cta: The full answer's in part *two*. Have a go first, then follow so you don't miss it.
+OL09B
+hook: Part two. *Any* ten two digit numbers. Here's why it can't *fail*.
+cta: And that's about it. Over {fifteen thousand|15,000} students are on simplytk.com. Go and 1v1 one of them. Comment *SimplyTK* for the link.
+OL10A
+hook: Part of this problem is still *unsolved*, more than ninety years later. Can you solve this problem from Budapest, {nineteen thirty three|1933}?
+cta: Follow for part two. It proves it, and tells you why it's called the Happy Ending *problem*.
+OL10B
+hook: Part two. Five dots, and one rubber *band*.
+cta: And that's about it. Now practise against a friend, in a 1v1 on simplytk.com. Comment *SimplyTK* for the link.
+OL11A
+hook: Did this Italian mathematician cheat? In {nineteen oh one|1901}, he said he'd got pi to six decimal places, just by dropping a needle on the floor. Most mathematicians think he fiddled it. Can you solve this problem from the *seventeen hundreds*?
+cta: The full answer's in part *two*. Have a go first, then follow so you don't miss it.
+OL11B
+hook: Part two. How a *needle* on the floor gives you pi.
+cta: And that's about it. Over {fifteen thousand|15,000} students are on simplytk.com. Go and 1v1 one of them. Comment *SimplyTK* for the link.
+OL12A
+hook: By {twenty twenty one|2021}, in more than eighty years, only five people had ever got full marks on America's hardest maths exam for university students. Can you solve this problem from the {two thousand and two|2002} Putnam?
+cta: The full answer's in part *two*. Have a go first, then follow so you don't miss it.
+OL12B
+hook: Part two. Five dots, and one good slice through the *ball*.
+cta: And that's about it. Now practise against a friend, in a 1v1 on simplytk.com. Comment *SimplyTK* for the link.
+OL13A
+hook: The answer to this looked obvious for years. Then a Cambridge mathematician proved everyone *wrong*. Can you solve this problem from Cambridge's most famous puzzle *book*?
+cta: The full answer's in part *two*. Have a go first, then follow so you don't miss it.
+OL13B
+hook: Part two. How the man gets away from the *lion*.
+cta: And that's about it. Over {fifteen thousand|15,000} students are on simplytk.com. Go and 1v1 one of them. Comment *SimplyTK* for the link.

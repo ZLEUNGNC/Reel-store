@@ -1,4 +1,3 @@
-import { readFileSync } from 'node:fs';
 import { U, PR, randSpec, chalk, STK, card, txt, OUT, YEL, wpos, scrn, lab, live, stall, barrel, crate, candle, hill, lamp, bunting, tomb, house, pillar, bridge, flag, held, GP, mob, vis, stkLogo, stkPoster, G, B, R, C, S, T, Q, D, poly, sign, texq, block, N, sin, cos, abs, PI, TAU, cl, lerp, eio, eo, ei, back, bounce, rng, shade, mix, tube, rod, setRod, bake, noise, wedge, lathe, fuse, THREE, fit, wrap, rr } from '../core/base2.mjs';
 const D2 = {};
 D2.Q01 = {
@@ -108,6 +107,5 @@ D2.Q04 = {
 `,
 };
 import DQ from "./quant.mjs"; import DQ2 from "./quant2.mjs"; Object.assign(D2, DQ, DQ2);
-// QQ501H: the scene of QQ501 with a new hook and CTA (reels/vary_hooks.txt, kit/vary.py)
-for (const s of JSON.parse(readFileSync(new URL('./scripts.json', import.meta.url), 'utf8'))) { const b = /^(QQ\d+)H$/.exec(s.id); if (b && D2[b[1]]) D2[s.id] = s.chips ? { ...D2[b[1]], feats: s.chips } : D2[b[1]]; }
+import { hooks } from "../core/hooks.mjs"; hooks(D2);   // QQ501H and so on: new hook and CTA
 export default D2;
