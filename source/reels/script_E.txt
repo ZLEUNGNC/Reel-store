@@ -142,8 +142,8 @@ n: Next up: mean, median, and why one billionaire breaks everything. Follow for 
 voices n=priya
 n: {Part two of sixteen|Part 2 of 16} of becoming a quant *researcher*.
 n: The mean and the median are both averages. But they can tell you *completely different* stories.
-n: Ten people in a pub each earn thirty thousand pounds a year. The mean is thirty thousand. And the median, the middle person, is thirty thousand *too*.
-n: Then a billionaire walks in.
+n: Ten people in a pub each earn thirty thousand pounds a year. The mean is thirty thousand. And the median, the middle value, is thirty thousand *too*.
+n: Then a billionaire walks in, earning a *billion* a year.
 n: Now the mean income in the pub is over *ninety million* pounds. Nobody in there feels any *richer*.
 n: But the median? Still *thirty thousand*. The middle person hasn't changed.
 n: The mean listens to *everyone*, including the one huge outlier. The median just finds the *middle*.
@@ -155,11 +155,11 @@ n: Next up: correlation. Follow for part *three*.
 voices n=priya
 n: {Part three of sixteen|Part 3 of 16} of becoming a quant *researcher*.
 n: Correlation measures how much two things *move together*. It goes from minus one, to *one*.
-n: Plus one means they always move the same way. Minus one, always opposite. And zero means there's no straight line *at all*.
+n: Plus one means a perfect straight line going up. Minus one, a perfect straight line going down. And zero means there's no straight line *at all*.
 n: Ice cream sales and sunburn are strongly *correlated*. When one goes up, so does the *other*.
 n: But ice cream doesn't burn you. The *sun* drives both of them.
 n: That's the trap. Correlation tells you things move together. It never tells you *why*.
-n: In markets, two airline shares can move together perfectly. Not because of each other. Because of the price of *oil*.
+n: In markets, two airline shares can move together closely. Not because of each other. Because of the price of *oil*.
 n: Researchers spend a lot of their time hunting for the hidden *sun*.
 n: Comment *SimplyTK* for the practice questions.
 n: Next up: linear regression. Follow for part *four*.
@@ -238,7 +238,7 @@ n: One. Buying or selling a whole company. That's mergers and *acquisitions*. M 
 n: Two. Raising money. Selling shares to the public for the first time, in an IPO. Or borrowing from big investors, with *bonds*.
 n: The bank gets paid a fee, usually a small slice of the *deal*. On a billion pound deal, a small slice is still a lot.
 n: As a junior, you build the spreadsheets that say what a company is worth. And the slides that convince people to *buy*.
-n: The hours are long, because deals have *deadlines*. And nobody cancels a deal because it's late.
+n: The hours are long, because deals have *deadlines*. And a deadline doesn't move because it's midnight.
 n: Everything else in this series is the toolkit for that *job*.
 n: Comment *SimplyTK* for the practice questions.
 n: Next up: the three financial statements. Follow for part *two*.
@@ -248,7 +248,7 @@ voices n=rp
 n: {Part two of sixteen|Part 2 of 16} of becoming an investment *banker*.
 n: Every company tells its story in three *statements*. Picture a lemonade stand.
 n: One. The income statement. Over the summer, you sold a thousand pounds of lemonade. Lemons and cups cost six hundred. Profit: *four hundred*.
-n: Two. The balance sheet. A snapshot of one moment. You own a stand worth two hundred, and you've got cash in the tin. You owe your mum a hundred.
+n: Two. The balance sheet. A snapshot of one moment. You own a stand worth two hundred, and you've got four hundred cash in the tin. You owe your mum a hundred.
 n: What you own, minus what you owe, is what's left for *you*.
 n: Three. The cash flow statement. Where the cash actually went. Profit isn't cash. If a café owes you money for lemonade, that's profit you haven't *got* yet.
 n: The three are linked. Profit flows into the balance sheet. The cash statement explains why the tin *changed*.
@@ -261,7 +261,7 @@ voices n=rp
 n: {Part three of sixteen|Part 3 of 16} of becoming an investment *banker*.
 n: Revenue, profit and EBITDA. Three numbers people mix up *all the time*.
 n: A coffee shop sells five hundred thousand pounds of coffee in a year. That's revenue. Everything that came *in*.
-n: Staff, beans and rent cost three hundred and fifty thousand. What's left is a hundred and fifty thousand. That's *EBITDA*.
+n: Staff, beans and milk cost three hundred and fifty thousand. What's left is a hundred and fifty thousand. That's *EBITDA*.
 n: It stands for earnings before interest, tax, depreciation and amortisation. It's roughly what the business itself *earns*, before the accountants and the lenders get involved.
 n: The coffee machines wear out. Spread that over the year, and it's twenty thousand. Now we're at a hundred and thirty.
 n: Interest on the loan is ten. Tax is thirty. What's left at the very bottom is *ninety thousand*. That's net profit.
