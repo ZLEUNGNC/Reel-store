@@ -1,5 +1,5 @@
 """Speed tests on the laptop (Optimization thread, 30 Dec): what is slow when a reel or its variants are made? Put BENCH in gpu/queue.txt
-(BENCH#2 again). Writes finished/_bench.txt. Waits for the variations list to stop first, then takes a few minutes. Changes no reel."""
+(BENCH#2 again; which tests: DO below). Writes finished/_bench.txt. Waits for the variations list to stop first, then takes a few minutes. Changes no reel."""
 import glob, json, os, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R); OUT = os.path.abspath(sys.argv[1]); TMP = os.path.abspath('build/tmp/bench'); os.makedirs(TMP, exist_ok=True)
@@ -24,14 +24,14 @@ def ff(name, n, args, pre=()):
     say(f'{name:34} x{n}: {N * n / s:6.0f} pictures a second in all{mb} {bad}')
 out = os.path.join(TMP, 'x@.mp4'); Q = lambda p, *m: ['-c:v', 'h264_nvenc', '-preset', p, '-tune', 'hq', '-rc', 'vbr', '-cq', '23', '-b:v', '0', '-maxrate', '60000k', '-bufsize', '120000k', '-spatial-aq', '1', '-profile:v', 'high', *m]
 FULL = ['-temporal-aq', '1', '-rc-lookahead', '20', '-bf', '3', '-pix_fmt', 'yuv420p']; CU = ['-hwaccel', 'cuda', '-hwaccel_output_format', 'cuda']
-if 'video' in os.environ.get('BENCH_DO', ''):
+DO = os.environ.get('BENCH_DO') or 'multi'   # video, draw, preview, multi
+if 'video' in DO:
     say('--- reading and saving video'); ff('read on the processor', 1, ['-f', 'null', '-']); ff('read on the card', 1, ['-f', 'null', '-'], CU)
     for n in (1, 3): ff('x264 medium crf18 (filters now)', n, ['-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', out])
     for p in ('p6', 'p5', 'p4', 'p2'): ff(f'card {p} (p6 = reels now)', 1, [*Q(p), *FULL, out])
     ff('card p4, kept on the card', 1, [*Q('p4'), *FULL[:-2], out], CU); ff('card p6, kept on the card', 1, [*Q('p6'), *FULL[:-2], out], CU)
     for n in (3, 6): ff('card p6', n, [*Q('p6'), *FULL, out]); ff('card p4', n, [*Q('p4'), *FULL, out])
     ff('eq + card p4 (brighter)', 1, ['-vf', 'eq=gamma=1.18:contrast=1.06', *Q('p4'), *FULL, out]); ff('zoom + card p4', 1, ['-vf', 'scale=1134:2016:flags=lanczos,crop=1080:1920', *Q('p4'), *FULL, out])
-say('--- drawing')
 def draw(i, save, k=0, **env):
     c, o, e = sh(['node', 'gpu/draw.mjs', 'video', i, os.path.join(TMP, f'd{k}.mp4') if save not in ('null', 'none') else '-'], SAVE=save, FRAMES=str(N), TIMES='1', **env)
     try: return json.loads(o.strip().splitlines()[-1])
@@ -39,12 +39,26 @@ def draw(i, save, k=0, **env):
 def smi(stop, out):   # how busy the card is: drawing, saving, reading
     while not stop.is_set(): out.append(sh(['nvidia-smi', '--query-gpu=utilization.gpu,utilization.encoder,utilization.decoder,clocks.gr,power.draw,memory.used', '--format=csv,noheader,nounits'])[1].strip()); stop.wait(1.5)
 import threading
-for i in ('QQ504', 'QQ512', 'OL05A', 'NB06'):
-    for save, what in (('none', 'drawn, not sent on'), ('null', 'sent to ffmpeg, not saved')): r = draw(i, save); say(f'{i} {what:26} x1: {r["fps"]:5} a second, {r["start"]}s to start, ms a picture {r["ms"]}')
-for save, p in (('none', ''), ('null', ''), ('gpu', 'p6'), ('gpu', 'p4')):
-    for n in (3, 6, 10):
-        stop, U = threading.Event(), []; th = threading.Thread(target=smi, args=(stop, U)); th.start(); s, r = par(n, lambda k: draw('QQ512', save, k, **({'PRESET': p} if p else {}))); stop.set(); th.join()
-        say(f'QQ512 {save} {p} x{n}: {sum(q["fps"] for q in r):5} a second in all, {s:.0f}s with starting, ms {r[0]["ms"]}, card (draw% save% read% MHz W MB): {U[len(U) // 2] if U else ""}')
-say('--- the preview step'); sys.path.insert(0, 'kit'); import teaser
-w = teaser.window('QQ505', 5.5); b = sorted(glob.glob(os.path.join(OUT, '_teaser_src', 'QQ505-*.mp4')))[0]; t = time.time(); n = sum(1 for _ in teaser.tease_clip(b, *w, 5.5, None)); say(f'preview pictures: {n} in {time.time() - t:.1f}s')
+if 'draw' in DO:
+    say('--- drawing')
+    for i in ('QQ504', 'QQ512', 'OL05A', 'NB06'):
+        for save, what in (('none', 'drawn, not sent on'), ('null', 'sent to ffmpeg, not saved')): r = draw(i, save); say(f'{i} {what:26} x1: {r["fps"]:5} a second, {r["start"]}s to start, ms a picture {r["ms"]}')
+    for save, p in (('none', ''), ('null', ''), ('gpu', 'p6'), ('gpu', 'p4')):
+        for n in (3, 6, 10):
+            stop, U = threading.Event(), []; th = threading.Thread(target=smi, args=(stop, U)); th.start(); s, r = par(n, lambda k: draw('QQ512', save, k, **({'PRESET': p} if p else {}))); stop.set(); th.join()
+            say(f'QQ512 {save} {p} x{n}: {sum(q["fps"] for q in r):5} a second in all, {s:.0f}s with starting, ms {r[0]["ms"]}, card (draw% save% read% MHz W MB): {U[len(U) // 2] if U else ""}')
+if 'preview' in DO:
+    say('--- the preview step'); sys.path.insert(0, 'kit'); import teaser
+    w = teaser.window('QQ505', 5.5); b = sorted(glob.glob(os.path.join(OUT, '_teaser_src', 'QQ505-*.mp4')))[0]; t = time.time(); n = sum(1 for _ in teaser.tease_clip(b, *w, 5.5, None)); say(f'preview pictures: {n} in {time.time() - t:.1f}s')
+if 'multi' in DO:   # the reel, its mirrored and its other-font version from one pass over the scene, against the same three drawn one after the other
+    say('--- three versions in one pass')
+    def many(i, k):
+        c, o, e = sh(['node', 'gpu/draw.mjs', 'multi', i, json.dumps({m: os.path.join(TMP, f'm{k}{m}.mp4') for m in ('prime', 'mirror', 'font')})], FRAMES=str(N), TIMES='1')
+        try: return json.loads(o.strip().splitlines()[-1])
+        except Exception: return {'fps': 0, 'ms': (e or o)[-300:], 'start': 0, 'sameScene': 0}
+    for i in ('QQ504', 'QQ512', 'OL05A', 'NB05'): one, m = draw(i, 'gpu'), many(i, 0); say(f'{i} x1: one version {one["fps"]} pictures a second, three together {m["fps"]} in all, started in {m["start"]}s, font scene the same in {m["sameScene"]} of {N}, ms {m["ms"]}')
+    MIX = ['QQ504', 'NB05', 'QQ520', 'OL05A', 'QQ509', 'NB12']
+    for n in (2, 3, 4, 6):
+        stop, U = threading.Event(), []; th = threading.Thread(target=smi, args=(stop, U)); th.start(); s, r = par(n, lambda k: many(MIX[k], k)); stop.set(); th.join()
+        say(f'three versions x{n} side by side: {3 * N * n / s:4.0f} pictures a second with starting, {sum(q["fps"] for q in r)} without, ms {r[0]["ms"]}, card (draw% save% read% MHz W MB): {U[len(U) // 2] if U else ""}')
 say('done')

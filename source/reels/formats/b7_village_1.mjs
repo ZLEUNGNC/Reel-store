@@ -294,3 +294,4 @@ F.QQ516 = teased({
   },
 });
 export default F;
+// VARY only moves labels here, not the scene, so the mirrored version is drawn together with the others (kit/vary.py own_mirror)

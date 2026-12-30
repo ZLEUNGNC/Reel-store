@@ -6,7 +6,7 @@ const F = path.join(path.dirname(fileURLToPath(import.meta.url)), 'fonts'); for 
 export const W = 1080, H = 1920; const hs = (a, b = 0) => { const q = sin(a * 127.1 + b * 311.7) * 43758.5453; return (q - Math.floor(q)) * 2 - 1; }; export { hs };
 // ---- canvases that are kept between frames
 const LAY = {}; export const layer = (n, w = W, h = H) => { const q = LAY[n] ||= (() => { const c = createCanvas(w, h); return { c, g: c.getContext('2d') }; })(); q.g.setTransform(1, 0, 0, 1, 0, 0); q.g.globalAlpha = 1; q.g.globalCompositeOperation = 'source-over'; q.g.filter = 'none'; q.g.shadowBlur = 0; q.g.clearRect(0, 0, q.c.width, q.c.height); return q; };
-const ONCE = {}; export const once = (n, w, h, f) => ONCE[n] ||= (() => { const c = createCanvas(w, h), g = c.getContext('2d'); f(g, w, h, c); return c; })();
+import { FONT } from './gfx.mjs'; const ONCE = {}; export const once = (n, w, h, f) => ONCE[n + (FONT.on ? '~' : '')] ||= (() => { const c = createCanvas(w, h), g = c.getContext('2d'); f(g, w, h, c); return c; })();
 // speckle: f(x, y, r) -> [r, g, b, a] for every pixel, made once
 export const speck = (n, w, h, f) => once('sp' + n, w, h, (g) => { const d = g.createImageData(w, h), r = rng(n); for (let y = 0, i = 0; y < h; y++) for (let x = 0; x < w; x++, i += 4) { const q = f(x, y, r); d.data[i] = q[0]; d.data[i + 1] = q[1]; d.data[i + 2] = q[2]; d.data[i + 3] = q[3]; } g.putImageData(d, 0, 0); });
 export const paper = (n, base, amt = 9) => once('pp' + n, W, H, g => { g.fillStyle = base; g.fillRect(0, 0, W, H); g.drawImage(speck('gr' + n, 540, 960, (x, y, r) => { const v = r() - .5 + .5 * sin(x * .9 + sin(y * .13) * 3) * .3; return v > 0 ? [255, 255, 255, v * amt * 4] : [60, 40, 20, -v * amt * 3]; }), 0, 0, W, H); });

@@ -7,7 +7,7 @@ async function pick() {   // the Nvidia card if there is one, else whatever is f
   for (const o of [[], ['adapter=NVIDIA']]) { const r = await get(o); if (!r) continue; const nv = /nvidia/i.test(r[1].info.vendor + r[1].info.device + r[1].info.description); if (!a || nv) [gpu, a] = r; if (nv) break; }
   if (!a) throw new Error('no graphics card that this can use'); return [gpu, a];
 }
-export async function open({ W = 1080, H = 1920, SM = 1024, flight = 3 } = {}) {
+export async function open({ W = 1080, H = 1920, SM = 1024, flight = 8 } = {}) {
   const [gpu, ad] = await pick(), lim = ad.limits, dev = await ad.requestDevice({ requiredLimits: { maxBufferSize: lim.maxBufferSize, maxStorageBufferBindingSize: lim.maxStorageBufferBindingSize } }); let bad = null;
   dev.addEventListener('uncapturederror', e => { bad ||= e.error.message; }); dev.lost.then(i => { if (i.reason !== 'destroyed') bad ||= 'the graphics card stopped: ' + i.message; });
   const TU = GPUTextureUsage, BU = GPUBufferUsage, RT = TU.RENDER_ATTACHMENT | TU.TEXTURE_BINDING, ST = TU.STORAGE_BINDING | TU.TEXTURE_BINDING, V = GPUShaderStage.VERTEX, FR = GPUShaderStage.FRAGMENT, q = dev.queue;
@@ -77,11 +77,13 @@ export async function open({ W = 1080, H = 1920, SM = 1024, flight = 3 } = {}) {
     const pl = await dev.createComputePipelineAsync({ layout: 'auto', compute: { module: dev.createShaderModule({ code: SH.EFFECTS[e.kind] }), entryPoint: 'effect' } }), r = []; const uses = SH.EFFECTS[e.kind].split('fn look')[1] + SH.EFFECTS[e.kind].split('fn hash')[1].split('@compute')[0]; if (/P\[/.test(uses)) r.push([0, { buffer: pBuf }]); r.push([1, c0], [2, c1]); if (e.pattern) r.push([3, pic(e.pattern[0], W, H, e.pattern[1])]); if (e.ramp) r.push([4, pic(e.ramp, 256, 1, 3)]);
     const P = new Float32Array(48); (e.inks || []).forEach((c, i) => P.set(c, 4 + i * 4)); return { P, pl, g: group(pl, ...r) };
   }
-  async function finish({ labels, fx, grain = 0, rgba, after }) {   // after(pixels): an effect this can't do itself. The picture goes through the processor and back
+  let lastSrc = 2; async function finish({ labels, fx, grain = 0, rgba, after, more }) {   // more: other labels on the picture that was finished just before
+    if (more) { q.writeTexture({ texture: ovT }, labels, { bytesPerRow: W * 4 }, [W, H]); return fetch(dev.createCommandEncoder(), lastSrc, rgba ? 1 : 0); }
+    //   // after(pixels): an effect this can't do itself. The picture goes through the processor and back
     const had = !!enc; let e = enc || dev.createCommandEncoder(); enc = null; let src = had ? 0 : 2;
     if (after && had) { q.writeTexture({ texture: ovT }, new Uint8Array(PXB), { bytesPerRow: W * 4 }, [W, H]); const px = await fetch(e, 0, 1); after(px); q.writeTexture({ texture: c1T }, px, { bytesPerRow: W * 4 }, [W, H]); e = dev.createCommandEncoder(); src = 1; }
     if (fx && had) { fx.P[0] = grain; q.writeBuffer(pBuf, 0, fx.P); const s = e.beginComputePass(); s.setPipeline(fx.pl); s.setBindGroup(0, fx.g); s.dispatchWorkgroups(W + 7 >> 3, H + 7 >> 3); s.end(); src = 1; }
-    q.writeTexture({ texture: ovT }, labels || new Uint8Array(PXB), { bytesPerRow: W * 4 }, [W, H]); return fetch(e, src, rgba ? 1 : 0);
+    q.writeTexture({ texture: ovT }, labels || new Uint8Array(PXB), { bytesPerRow: W * 4 }, [W, H]); lastSrc = src; return fetch(e, src, rgba ? 1 : 0);
   }
   async function fetch(e, src, rgba) {
     const s = e.beginComputePass(); s.setPipeline(rgba ? pPackP : pPackV); s.setBindGroup(0, packs[rgba][src]); if (rgba) s.dispatchWorkgroups(W + 7 >> 3, H + 7 >> 3); else s.dispatchWorkgroups((W >> 2) + 7 >> 3, (H >> 1) + 7 >> 3); s.end(); const n = rgba ? PXB : NVB;

@@ -3,13 +3,20 @@ import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { createCanvas, GlobalFonts, Path2D } from '@napi-rs/canvas';
 import path from 'node:path'; import { fileURLToPath } from 'node:url';
-import { mat, Tex, col, mix, shade, hex } from './gfx.mjs';
+import { mat, Tex, col, mix, shade, hex, FONT } from './gfx.mjs';
 import { logoFor, drawLogo } from './logos.mjs';
 Tex.canvas = createCanvas;
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 // VARY=font (kit/vary.py): the lettering swaps for something close in width. Inter and Bricolage stay, because the SimplyTK screens and logo use them
 const SWAP = { Lilita: 'Bricolage-800.ttf', Pixel: 'RobotoMono-Bold.ttf', Serif: 'AbrilFatface.ttf', Type: 'Oswald-Bold.ttf', Marker: 'ComicNeue-Bold.ttf', Creep: 'Bangers.ttf', Bang: 'LilitaOne-Regular.ttf', Anton: 'Oswald-Bold.ttf', Script: 'Caveat-Bold.ttf', Mono: 'SpecialElite.ttf', Comic: 'Bricolage-800.ttf', Neon: 'Righteous.ttf', Retro: 'LilitaOne-Regular.ttf', Hand: 'ComicNeue-Bold.ttf', Oswald: 'Anton.ttf', Fat: 'PlayfairDisplay-Black.ttf' };
 for (const [f, n] of [['LilitaOne-Regular.ttf', 'Lilita'], ['Bricolage-800.ttf', 'Bricolage'], ['Inter-Bold.otf', 'InterB'], ['Inter-Black.otf', 'InterX'], ['Inter-Medium.otf', 'InterM'], ['PressStart2P.ttf', 'Pixel'], ['PlayfairDisplay-Black.ttf', 'Serif'], ['SpecialElite.ttf', 'Type'], ['PermanentMarker.ttf', 'Marker'], ['Creepster.ttf', 'Creep'], ['Bangers.ttf', 'Bang'], ['Anton.ttf', 'Anton'], ['Pacifico.ttf', 'Script'], ['RobotoMono-Bold.ttf', 'Mono'], ['ComicNeue-Bold.ttf', 'Comic'], ['Monoton.ttf', 'Neon'], ['Righteous.ttf', 'Retro'], ['Caveat-Bold.ttf', 'Hand'], ['Oswald-Bold.ttf', 'Oswald'], ['AbrilFatface.ttf', 'Fat']]) GlobalFonts.registerFromPath(path.join(HERE, 'fonts', process.env.VARY === 'font' && SWAP[n] || f), n);
+// gpu/draw.mjs multi: every lettering has a second version under the name v_..., used while FONT.on is set
+export const other = (f, n) => { GlobalFonts.registerFromPath(path.join(HERE, 'fonts', f), 'v_' + n); OTHER.add(n); }; const OTHER = new Set();
+if (process.env.MULTI) {
+  for (const [n, f, f2] of [['sBR', 'Bricolage-800.ttf', 'LilitaOne-Regular.ttf'], ['sPX', 'Inter-Black.otf', 'Oswald-Bold.ttf'], ['sIB', 'Inter-Bold.otf', 'Bricolage-800.ttf'], ['sIX', 'Inter-Black.otf', 'Bricolage-800.ttf']]) { GlobalFonts.registerFromPath(path.join(HERE, 'fonts', f), n); other(f2, n); }   // core/skins.mjs
+  for (const [n, f] of Object.entries(SWAP)) other(f, n); const P_ = Object.getPrototypeOf(createCanvas(1, 1).getContext('2d')), D_ = Object.getOwnPropertyDescriptor(P_, 'font'); if (!D_) throw new Error('the canvas has changed: no font to swap');
+  Object.defineProperty(P_, 'font', { ...D_, set(v) { FONT.used = true; D_.set.call(this, FONT.on ? String(v).replace(/(px\s+)(.*)$/, (m, a, b) => a + b.split(',').map(x => { const n = x.trim().replace(/^["']|["']$/g, ''); return OTHER.has(n) ? 'v_' + n : x; }).join(',')) : v); } });
+}
 GlobalFonts.registerFromPath(path.join(HERE, 'fonts', 'LilitaOne-Regular.ttf'), 'AltB'); GlobalFonts.registerFromPath(path.join(HERE, 'fonts', 'Oswald-Bold.ttf'), 'AltX');   // what village, paper and poster quants use instead (core/skins.mjs)
 export { THREE, mat, Tex, col, mix, shade, hex, createCanvas, Path2D };
 const P = THREE.Object3D.prototype;

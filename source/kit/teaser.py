@@ -56,10 +56,10 @@ def frames(p, a, b, n, vf):
     if len(F) < n: F = np.concatenate([F, np.repeat(F[-1:], n - len(F), 0)])
     return F[:n]
 
-def stream(p, a, b, n, vf):
+def stream(p, a, b, n, vf, rate=True):   # rate=False: the video's own pictures from a on, none skipped or doubled
     "the same n frames as frames(), read one at a time, so a preview never holds all of them in memory (three run side by side)"
     w, h = [int(x) for x in re.findall(r'scale=(\d+):(\d+)', vf)[-1]]; sz = w * h * 3; last = np.zeros((h, w, 3), np.uint8); k = 0
-    pr = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', f'{a:.3f}', '-t', f'{b - a:.3f}', '-i', p, '-vf', f'fps={n / max(.01, b - a):.4f},{vf}', '-frames:v', str(n), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
+    pr = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', f'{a:.3f}', '-t', f'{b - a:.3f}', '-i', p, '-vf', (f'fps={n / max(.01, b - a):.4f},' if rate else '') + vf, '-frames:v', str(n), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
     try:
         while k < n:
             buf = pr.stdout.read(sz)
@@ -267,14 +267,26 @@ def end_only(mp4, rid, c1, c3, cut, raw, clip, wav, tot, out):
             try: os.remove(x)
             except OSError: pass
 
-def make(mp4, tjson, nxt_mp4, nxt_window, out, rid=None):
+def cuts(mp4, t, rid, dur):
+    "where make() cuts reel rid: (end of \"And that's about it.\", start of the CTA, end of the CTA), the first two None when there is no place to split"
+    c1, c3 = (split_at(rid, t, mp4) if rid else None) or (None, None); cut = max(0, t['u'][-1]['s'] - .12)
+    if c1 is not None: cut = quiet(mp4, max(c3 + .5, t['u'][-2]['w'][-1][0] + .12), t['u'][-1]['s'] + .04)   # between the CTA and the teaser line
+    return c1, c3, cut
+def arranged(rid, c1, c3, cut, dur): T = dur - cut; return remix(rid, [(0, c1), (cut, dur), (c3, cut)], dur, [{'n': 'whoosh', 't': c1 - .06, 'g': .9}, {'n': 'ding', 't': c1 + T - HIT, 'g': .9}])
+def sound(mp4, tjson, rid):
+    "only the sound make() would give the reel (kit/vary.py number 5: other music under the same picture). None if there is no place to split or nothing to mix from"
+    t = json.load(open(tjson)); dur, _ = probe(mp4); c1, c3, cut = cuts(mp4, t, rid, dur); return arranged(rid, c1, c3, cut, dur) if c1 is not None and 0 < c1 <= c3 < cut else None
+def shown(done, c1, n):
+    "the n pictures of the preview out of a finished reel that was cut in the same places"
+    a = int(np.ceil(round(c1, 3) * FPS - 1e-6)); yield from stream(done, (a - .5) / FPS, (a + n - .5) / FPS, n, f'scale={W}:{H}', rate=False)
+
+def make(mp4, tjson, nxt_mp4, nxt_window, out, rid=None, done=None):
     """write out: the reel with the teaser inside its end card (ZL, 30 Dec 15:45): "And that's about it." -> the next reel
     sped up, over the teaser line -> "Over 15,000 students use simplytk.com... Comment SimplyTK for the link." on the end card.
-    nxt_window = (a, b) seconds in nxt_mp4. Without a place to split, the teaser goes at the very end, as before."""
-    t = json.load(open(tjson)); dur, _ = probe(mp4); cut = max(0, t['u'][-1]['s'] - .12); _tl.mixed = False; _tl.fast = False
-    c1, c3 = (split_at(rid, t, mp4) if rid else None) or (None, None)
-    if c1 is not None: cut = quiet(mp4, max(c3 + .5, t['u'][-2]['w'][-1][0] + .12), t['u'][-1]['s'] + .04)   # between the CTA and the teaser line
-    T = dur - cut; clip = tease_clip(nxt_mp4, nxt_window[0], nxt_window[1], T, said(rid, t, cut))
+    nxt_window = (a, b) seconds in nxt_mp4. done: the same reel finished before, whose preview is used again (its mirrored version, kit/vary.py). Without a place to split, the teaser goes at the very end, as before."""
+    t = json.load(open(tjson)); dur, _ = probe(mp4); _tl.mixed = False; _tl.fast = False; c1, c3, cut = cuts(mp4, t, rid, dur); T = dur - cut
+    pics = lambda: shown(done, c1, int(round(T * FPS))) if done and c1 is not None else tease_clip(nxt_mp4, nxt_window[0], nxt_window[1], T, said(rid, t, cut))
+    clip = pics()
     enc = ['-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-metadata', 'comment=teased']
     raw = ['-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-']
     if c1 is None or not 0 < c1 <= c3 < cut:
@@ -285,12 +297,12 @@ def make(mp4, tjson, nxt_mp4, nxt_window, out, rid=None):
         tot = dur - (c3 - c1) + HOLD
         fc = (f'[0:v]split=2[va][vb];[va]trim=0:{c1:.3f},setpts=PTS-STARTPTS,format=yuv420p[v1];[1:v]format=yuv420p[v2];'
               f'[vb]trim={c3:.3f}:{cut:.3f},setpts=PTS-STARTPTS,format=yuv420p,tpad=stop_mode=clone:stop_duration={HOLD}[v3];[v1][v2][v3]concat=n=3:v=1:a=0[v]')
-        wav = remix(rid, [(0, c1), (cut, dur), (c3, cut)], dur, [{'n': 'whoosh', 't': c1 - .06, 'g': .9}, {'n': 'ding', 't': c1 + T - HIT, 'g': .9}]) if rid else None
+        wav = arranged(rid, c1, c3, cut, dur) if rid else None
         _tl.mixed = bool(wav)
         if wav:   # the reel's own sound, mixed again in the new order: music runs on under the preview and the CTA (ZL 30 Dec 19:13)
             try:
                 if end_only(mp4, rid, c1, c3, cut, raw, clip, wav, tot, out): _tl.fast = True; return T
-            except Exception as e: print('teaser: whole reel encoded instead for', rid, '-', str(e)[-200:], flush=True); clip = tease_clip(nxt_mp4, nxt_window[0], nxt_window[1], T, said(rid, t, cut))
+            except Exception as e: print('teaser: whole reel encoded instead for', rid, '-', str(e)[-200:], flush=True); clip = pics()
             cmd = ['ffmpeg', '-v', 'error', '-y', '-i', mp4, *raw, '-i', wav, '-filter_complex', fc, '-map', '[v]', '-map', '2:a', *enc, '-c:a', 'aac', '-b:a', '256k', '-t', f'{tot:.3f}', out]
         else:     # no voice track to mix from: cut the finished sound instead (the music jumps at the joins)
             fc += (f';[0:a]asplit=3[aa][ab][ac];[aa]{af(0, c1, 0, 1)}[a1];[ab]{af(cut, dur, 1, 1)}[a2];[ac]{af(c3, cut, 1, 0)}[a3];'

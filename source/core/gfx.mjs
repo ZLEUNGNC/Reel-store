@@ -39,6 +39,8 @@ function print(fr, dr, n) {   // things outside both the picture and the shadow 
   return h.digest('hex');
 }
 let W, H, epoch = 0;
+// Several versions from one scene (gpu/draw.mjs multi). FONT.on: lettering is drawn in the other font (kit.mjs swaps it). FONT.used: something set a font since this was last cleared, so there are words
+export const FONT = { on: false, used: false }; const LAST = {};
 export function init(w, h, sm = 1024) { W = w; H = h; F.init(w, h, sm); }
 // ---- colours: '#rgb' '#rrggbb' plus suffixes: ! glow, @.5 opacity, + additive
 const cache = new Map();
@@ -61,11 +63,14 @@ export function mat(c, o = {}) {
 }
 // ---- textures
 export class Tex { constructor(w, h, draw, dynamic) { this.w = w; this.h = h; this.draw = draw; this.dyn = dynamic; this.id = -1; this.cv = null; this.dirty = true; } }
+function fontTex(t, time) {   // the same picture with its words in the other font
+  const f = t.other ||= Object.assign(new Tex(t.w, t.h, t.draw, t.dyn), t.key ? { key: t.key } : {}); if (f.ver !== t.ver) { f.ver = t.ver; f.dirty = true; } FONT.on = true; try { return upTex(f, time); } finally { FONT.on = false; }
+}
 function upTex(t, time) {
   if (t.id >= 0 && !t.dirty && !t.dyn && !t.key) return t.id;
   if (!t.cv) { t.cv = Tex.canvas(t.w, t.h); t.g = t.cv.getContext('2d'); }
   if (t.key) { const k = t.key(time); if (t.id >= 0 && k === t.last && !t.dirty) return t.id; t.last = k; }
-  t.g.setTransform(1, 0, 0, 1, 0, 0); t.g.clearRect(0, 0, t.w, t.h); t.draw(t.g, t.w, t.h, time);
+  t.g.setTransform(1, 0, 0, 1, 0, 0); t.g.clearRect(0, 0, t.w, t.h); FONT.used = false; t.draw(t.g, t.w, t.h, time); t.words ||= FONT.used; t.ver = (t.ver || 0) + 1;
   const d = t.cv.data(); t.id = F.tex(d, t.w, t.h, t.id); if (KEY.on) tk[t.id] = sha(d, t.w + 'x' + t.h); t.dirty = false; return t.id;
 }
 Tex.up = upTex;
@@ -83,20 +88,20 @@ let draws = new Float32Array(26 * 20000);
 export const LOOK = () => ({ sun: [-.55, .9, .65], key: [1.25, 1.14, .95], sky: [.50, .55, .72], ground: [.34, .28, .26], back: [.35, -.0, -1], backc: [.35, .4, .55], fog: [.8, .85, .95], fogn: 8, fogf: 40, fogm: 0, bgt: [.55, .7, .95], bgb: [.9, .93, 1], sh: .85, shc: [0, .6, 0], shr: 6, ao: .55, aor: .22, focus: 5, range: 9, blur: 5, bloom: .35, vig: .35, exp: 1, sat: 1.12, con: 1.05, tint: [1, 1, 1], bias: .012 });
 const nrm = v => { const l = Math.hypot(...v) || 1; return v.map(x => x / l); };
 export function frame(scene, cam, look, time, out) {
-  scene.updateMatrixWorld(); let n = 0; const blend = [];
+  scene.updateMatrixWorld(); let n = 0; const blend = [], pics = LAST.pics = [];
   const walk = (o, op) => {
     if (!o.visible) return; const m = o.material;
     if (o.op !== undefined) op *= o.op;
     if (m && o.geometry && op > .004 && m.op * op > .012) {
       const e = o.matrixWorld.elements; let f = m.f; if (op < .995) f |= FL.BLEND;
-      const rec = [regGeom(o.geometry, m.smooth), f, m.tex ? upTex(m.tex, time) : -1, m.op * op, m.r, m.g, m.b, m.em, e, m.uv];
+      const rec = [regGeom(o.geometry, m.smooth), f, m.tex ? upTex(m.tex, time) : -1, m.op * op, m.r, m.g, m.b, m.em, e, m.uv, m.tex];
       if (f & (FL.BLEND | FL.ADD)) { const dx = e[12] - cam.eye[0], dy = e[13] - cam.eye[1], dz = e[14] - cam.eye[2]; rec.d = dx * cam.f[0] + dy * cam.f[1] + dz * cam.f[2] - (o.renderOrder || 0) * 100; blend.push(rec); } else put(rec, n++);
     }
     for (const c of o.children) walk(c, op);
   };
   const put = (r, i) => {
     if ((i + 1) * 26 > draws.length) { const b = new Float32Array(draws.length * 2); b.set(draws); draws = b; }
-    const o = i * 26, e = r[8]; draws[o] = r[0]; draws[o + 1] = r[1]; draws[o + 2] = r[2]; draws[o + 3] = r[3]; draws[o + 4] = r[4]; draws[o + 5] = r[5]; draws[o + 6] = r[6]; draws[o + 7] = r[7];
+    if (r[2] >= 0) pics.push([i, r[10]]); const o = i * 26, e = r[8]; draws[o] = r[0]; draws[o + 1] = r[1]; draws[o + 2] = r[2]; draws[o + 3] = r[3]; draws[o + 4] = r[4]; draws[o + 5] = r[5]; draws[o + 6] = r[6]; draws[o + 7] = r[7];
     draws[o + 8] = e[0]; draws[o + 9] = e[1]; draws[o + 10] = e[2]; draws[o + 11] = e[4]; draws[o + 12] = e[5]; draws[o + 13] = e[6]; draws[o + 14] = e[8]; draws[o + 15] = e[9]; draws[o + 16] = e[10]; draws[o + 17] = e[12]; draws[o + 18] = e[13]; draws[o + 19] = e[14];
     let u = r[9]; if (MIRROR && r[2] >= 0) { u = u || [1, 1, 0, 0]; u = MIR.turn ? [-u[0], -u[1], u[2] + u[0], u[3] + u[1]] : [-u[0], u[1], u[2] + u[0], u[3]]; } draws[o + 20] = u ? u[0] : 1; draws[o + 21] = u ? u[1] : 1; draws[o + 22] = u ? u[2] : 0; draws[o + 23] = u ? u[3] : 0;
   };
@@ -104,8 +109,17 @@ export function frame(scene, cam, look, time, out) {
   const fr = new Float32Array(96); const S = (i, a) => { for (let k = 0; k < a.length; k++) fr[i + k] = a[k]; };
   S(0, cam.eye); S(3, cam.r); S(6, cam.u); S(9, cam.f); fr[12] = Math.tan(cam.fov * Math.PI / 360); const L = look;
   S(13, nrm(L.sun)); S(16, L.key); S(19, L.sky); S(22, L.ground); S(25, nrm(L.back)); S(28, L.backc); S(31, L.fog.map(x => x * x)); fr[34] = L.fogn; fr[35] = L.fogf; fr[36] = L.fogm; S(37, L.bgt); S(40, L.bgb); S(43, L.shc); fr[46] = L.shr; fr[47] = L.sh; fr[48] = L.ao; fr[49] = L.focus; fr[50] = L.range; fr[51] = L.blur; fr[52] = L.bloom; fr[53] = L.vig; fr[54] = L.exp; fr[55] = L.sat; fr[56] = L.con; S(57, L.tint); fr[60] = L.aor; fr[62] = L.bias;
-  if (KEY.on) KEY.last = print(fr, draws, n); if (!KEY.skip) F.frame(fr, draws, n, out); return n;
+  if (KEY.on) KEY.last = print(fr, draws, n); if (!KEY.skip) F.frame(fr, draws, n, out); LAST.fr = fr; LAST.n = n; LAST.time = time; return n;
 }
+// The scene that was just drawn, once more: mirrored (its pictures and words still read the right way round) or with the words on its pictures in the other font.
+// Gives false, and draws nothing, when the font version would look the same
+export function again({ mirror, font }) {
+  const { fr, n, pics, time } = LAST, swap = font ? pics.filter(([, t]) => t.words) : []; if (!mirror && !swap.length) return false;
+  const d = draws.slice(0, n * 26), f = fr.slice(); for (const [i, t] of swap) d[i * 26 + 2] = fontTex(t, time);
+  if (mirror) { for (const k of [3, 4, 5]) f[k] = -f[k]; if (MIR.turn) for (const k of [6, 7, 8]) f[k] = -f[k]; for (const [i] of pics) { const o = i * 26 + 20; d[o + 2] += d[o]; d[o] = -d[o]; if (MIR.turn) { d[o + 3] += d[o + 1]; d[o + 1] = -d[o + 1]; } } }
+  F.frame(f, d, n); return true;
+}
+export const flipped = c => ({ ...c, r: c.r.map(x => -x), u: MIR.turn ? c.u.map(x => -x) : c.u });   // the same camera for the labels of the mirrored version
 const MIRROR = process.env.VARY === 'mirror'; export const MIR = { on: MIRROR, turn: false };   // turn: a reel that says "clockwise" turns its view from above half way round instead
 //   // kit/vary.py, variation 1: the scene and every label pinned to it swap sides, the words still read the right way
 function setCam(c) {   // eye, look, fov, roll -> basis

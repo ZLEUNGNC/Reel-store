@@ -24,7 +24,7 @@ def line(i, p, LO):
     if not v or not a: return f'{i} MISSING video {len(v)} sound {len(a)}', 0, False
     v = v[0]; dv = float(v.get('duration') or j['format']['duration']); da = float(a[0].get('duration') or dv); b = []
     if (v['width'], v['height']) != ((540, 960) if i in LO else (1080, 1920)): b.append(f"{v['width']}x{v['height']}")
-    if v['r_frame_rate'] != ('15/1' if i in LO else '30/1'): b.append(v['r_frame_rate'])
+    if v['r_frame_rate'] not in (['15/1'] if i in LO else ['30/1', '33/1'] if i.endswith('-2-speed') else ['30/1']): b.append(v['r_frame_rate'])
     if v.get('pix_fmt') != 'yuv420p': b.append(str(v.get('pix_fmt')))
     if abs(dv - da) > .15: b.append(f'picture {dv:.2f}s sound {da:.2f}s')
     if not 30 < dv < 120: b.append(f'{dv:.0f}s long')

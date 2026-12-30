@@ -13,7 +13,7 @@ S = {s['id']: s for s in json.load(open('reels/scripts.json', encoding='utf-8'))
 try:   # variants cut from finished reels (kit/cut.py, reels/cuts.txt) aren't drawn: the step after drawing makes them
     sys.path.insert(0, 'kit'); import cut as _cut; CUT = _cut.IDS(); ids = [i for i in ids if i not in CUT]
 except Exception: CUT = set()
-VARY = [i for i in ids if re.fullmatch(r'[A-Z]*\d+[AB]?V[1-7]*', i)]; BENCH = [k for k in ('BENCH', 'POWER', 'GITCLEAN') if k in ids]; ids = [i for i in ids if i not in VARY and i not in ('VARY', 'BENCH', 'POWER', 'GITCLEAN')]   # QQ501V: seven variants of the finished QQ501 (kit/vary.py)
+VARY = [i for i in ids if re.fullmatch(r'[A-Z]*\d+[AB]?V[1-7]*', i)]; TOOLS = {'BENCH': 'bench', 'POWER': 'power', 'GITCLEAN': 'gitclean', 'CLEAN': 'clean'}; BENCH = [k for k in TOOLS if k in ids]; ids = [i for i in ids if i not in VARY and i != 'VARY' and i not in TOOLS]   # QQ501V: seven variants of the finished QQ501 (kit/vary.py)
 def renderer():   # the native renderer must run and draw the same picture as the portable one, else use the portable one
     import numpy as np
     got = {}
@@ -27,12 +27,16 @@ BUSY = threading.BoundedSemaphore(W); PIECE = [60.0]; LIMIT = 95e6
 def run(cmd, **k):   # never more than W programs at once, however many reels are open
     with BUSY: return subprocess.run(cmd, check=True, capture_output=True, **k)
 GPU = threading.BoundedSemaphore(int(os.environ.get('GPUS') or 5)) if os.environ.get('GPU') else None   # GPU=1: the pictures are drawn and saved by the graphics card (gpu/draw.mjs), GPUS reels at a time
+def together(i):
+    try: import vary; return vary.together(i)
+    except Exception as e: print('   ', i, 'its variations will be drawn later:', str(e)[-200:], flush=True); return {}
 def draw(i, out):    # the picture: drawn in pieces side by side, then joined
     if GPU:
         for n in range(2):   # if the card can't do it, try once more, then draw it the old way
             try:
-                with GPU: r = json.loads(run(['node', 'gpu/draw.mjs', 'video', i, out]).stdout.decode().strip().splitlines()[-1])
-                return f"drew {r['frames']} pictures on the card in {r['s']:.0f}s ({r['fps']} a second), "
+                also = {} if n or i in LOFI else together(i)   # its mirrored and other-font versions in the same pass, when its variations are wanted too
+                with GPU: r = json.loads(run(['node', 'gpu/draw.mjs', *(['multi', i, json.dumps({'prime': out, **also})] if also else ['video', i, out])]).stdout.decode().strip().splitlines()[-1])
+                return f"drew {r['frames']} pictures on the card in {r['s']:.0f}s ({r['fps']} a second{', with ' + ' and '.join(also) + ' versions' if also else ''}), "
             except (subprocess.CalledProcessError, ValueError, IndexError) as e:
                 err = (getattr(e, 'stderr', b'') or b'').decode(errors='replace').strip() or str(e)
                 if 'black and white moment' in err: print('   ', i, 'has a black and white moment (the mog battle freeze), so the processor draws it instead: slower, same picture', flush=True); break
@@ -95,7 +99,7 @@ if __name__ == '__main__':
     if os.environ.get('GPU'):   # the factory's clone fetches only its own branch and never stops to tidy up (same as in gpu/factory.py, for a window that was started before that)
         for k, v in (('remote.origin.fetch', '+refs/heads/reel-source:refs/remotes/origin/reel-source'), ('gc.auto', '0'), ('maintenance.auto', 'false')): subprocess.run(['git', 'config', '--replace-all', k, v], capture_output=True)
     for b in BENCH:   # speed tests on this computer (kit/bench.py, kit/power.py), written to finished/_bench.txt and _power.txt
-        try: subprocess.run([PY, f'kit/{b.lower()}.py', OUT])
+        try: subprocess.run([PY, f'kit/{TOOLS[b]}.py', OUT])
         except Exception as e: print('bench failed:', str(e)[-300:], flush=True)
     for v in VARY:
         try:
@@ -111,8 +115,8 @@ if __name__ == '__main__':
     except Exception as e: print('check step failed:', str(e)[-300:], flush=True)
     try:   # straight to GitHub: what passed the check and is already there or listed in gpu/upload.txt (kit/up.py auto)
         if os.environ.get('GPU'):
-            import up; x = up.try_host()
-            if x: print('github:', x, flush=True)
+            import up
+            for x in up.try_host(): print('github:', x, flush=True)
         if MADE and os.environ.get('GPU'):
             import up
             for x in up.auto(MADE, rep): print('github:', x, flush=True)

@@ -9,14 +9,14 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEST = lambda i: 'quant' if i.startswith('QQ') else 'lessons' if i[:2] in ('LT', 'LR', 'LB') else 'normal' if i[:2] in ('NB', 'NR') else 'problems' if i.startswith('OL') else 'mog'
 LIMIT = 99.5e6
 
-def upload(files, qr, log=print, pull=False, branch='quant-reels'):
-    "files: {id: path}. Copies each into its folder in the clone qr and pushes about 350 MB at a time. Returns the ids pushed"
+def upload(files, qr, log=print, pull=False, branch='quant-reels', where=None):
+    "files: {id: path}. where: {id: folder}, or DEST's folders. Copies each into its folder in the clone qr and pushes about 350 MB at a time. Returns the ids pushed"
     g = lambda *a: subprocess.run(['git', '-C', qr, *a], capture_output=True, text=True)
-    batch, size, done = [], 0, []
+    batch, size, done = [], 0, []; spot = lambda i: (where or {}).get(i) or DEST(i); rel = lambda i: spot(i) + '/' + os.path.basename(files[i])
     def push():
         nonlocal batch, size
         if not batch: return
-        g('add', '--sparse', *sorted(set(DEST(x) for x in batch))); g('commit', '-q', '-m', 'Reels: ' + ' '.join(batch))
+        g('add', '--sparse', '--', *[rel(x) for x in batch]); g('commit', '-q', '-m', 'Reels: ' + ' '.join(batch))
         for k in range(5):
             if pull: g('pull', '-q', '--rebase', 'origin', branch)   # the cloud pushes to this branch too
             r = g('push', '-q', 'origin', branch)
@@ -28,7 +28,7 @@ def upload(files, qr, log=print, pull=False, branch='quant-reels'):
         s = os.path.getsize(p)
         if s >= LIMIT: log(f'{i} not uploaded: {s / 1e6:.0f} MB is over the 99 MB GitHub takes'); continue
         if size + s > 350e6: push()
-        os.makedirs(os.path.join(qr, DEST(i)), exist_ok=True); d = os.path.join(qr, DEST(i), os.path.basename(p))
+        d = os.path.join(qr, *rel(i).split('/')); os.makedirs(os.path.dirname(d), exist_ok=True)
         if not os.path.exists(d) or os.path.getsize(d) != s: shutil.copy(p, d)
         batch.append(i); size += s
     push(); return done
@@ -65,10 +65,18 @@ def listed():
     p = os.path.join(R, 'gpu', 'upload.txt')
     return {t for l in open(p, encoding='utf-8') if not l.lstrip().startswith('#') for t in re.split(r'[\s,]+', l.split(' #')[0]) if t} if os.path.exists(p) else set()
 
-def host():
-    "gpu/host.txt: the GitHub repository new reels go to (name, or owner/name). Empty: Reel-store's quant-reels branch, like the older ones"
-    p = os.path.join(R, 'gpu', 'host.txt'); L = [l.split('#')[0].strip() for l in open(p, encoding='utf-8')] if os.path.exists(p) else []; n = next((l for l in L if l), '')
-    return n if not n or '/' in n else 'ZLEUNGNC/' + n
+def hosts():
+    """gpu/host.txt: where new reels go, one line a week, 'week of 4 Jan 2027|repository' (name, or owner/name), newest last -> {week: owner/name}.
+    No lines: Reel-store's quant-reels branch, like the older reels"""
+    p = os.path.join(R, 'gpu', 'host.txt'); L = [l.split('#')[0].strip() for l in open(p, encoding='utf-8')] if os.path.exists(p) else []
+    return {w.strip(): n.strip() if '/' in n else 'ZLEUNGNC/' + n.strip() for w, n in (l.split('|') for l in L if '|' in l)}
+def places():
+    "reel id -> (its week, or None for the bank; its folder under finished/gpu), exactly as kit/sort.py files it on the laptop (ZL 30 Dec 23:41)"
+    import sort
+    out = {}
+    for top, f in sort.BATCHES.items():
+        for i, kind in f().items(): out[i] = (top.split('/', 1)[1] if top.startswith(sort.SORTED + '/') else None, f'{top}/{kind}')
+    return out
 def week(name, home=None, url=None):
     "the laptop's small clone (no videos) of a new-reels repository, made the first time it is needed. Returns (folder, '') or (None, why not)"
     d = os.path.join(home or os.path.expanduser('~'), name.split('/')[1]); g = lambda *a: subprocess.run(['git', *a], capture_output=True, text=True)
@@ -79,14 +87,16 @@ def week(name, home=None, url=None):
         if r.returncode: return None, r.stderr[-160:]
     return d, ''
 def try_host(home=None, url=None):
-    "once per repository name: can this computer clone it and push to it with the saved sign-in? Nothing is uploaded. None when that is already known to work"
-    name = host(); ok = os.path.join(R, 'build', 'tmp', 'host_ok.txt')
-    if not name or os.path.exists(ok) and open(ok).read().strip() == name: return None
-    d, why = week(name, home, url)
-    if not d: return f'{name}: could not be fetched: {why}'
-    r = subprocess.run(['git', '-C', d, '-c', 'credential.interactive=false', 'push', '--dry-run', 'origin', 'main'], capture_output=True, text=True)
-    if r.returncode: return f'{name}: this computer may not push to it: {r.stderr[-200:]}'
-    open(ok, 'w').write(name); return f'{name}: ready, this computer can upload to it'
+    "once per repository: can this computer clone it and push to it with the saved sign-in? Nothing is uploaded. [] when that is already known to work"
+    ok = os.path.join(R, 'build', 'tmp', 'host_ok.txt'); known = set(open(ok).read().split()) if os.path.exists(ok) else set(); out = []
+    for name in dict.fromkeys(hosts().values()):
+        if name in known: continue
+        d, why = week(name, home, url)
+        if not d: out.append(f'{name}: could not be fetched: {why}'); continue
+        r = subprocess.run(['git', '-C', d, '-c', 'credential.interactive=false', 'push', '--dry-run', 'origin', 'main'], capture_output=True, text=True)
+        if r.returncode: out.append(f'{name}: this computer may not push to it: {r.stderr[-200:]}'); continue
+        open(ok, 'a').write(name + '\n'); out.append(f'{name}: ready, this computer can upload to it')
+    return out
 def auto(made, rep, qr=None, home=None):
     """made: {id: path} from this job; rep: kit/check.py's report lines. One-time setup on the laptop (PowerShell):
       cd ~; git clone --filter=blob:none --no-checkout --single-branch -b quant-reels https://github.com/ZLEUNGNC/Reel-store quant-reels
@@ -95,24 +105,33 @@ def auto(made, rep, qr=None, home=None):
     qr = qr or os.environ.get('QR') or os.path.join(os.path.expanduser('~'), 'quant-reels')
     if not os.path.isdir(os.path.join(qr, '.git')): return ['not set up (no quant-reels clone in ' + qr + ')']
     def ready(d, branch):   # newest state of a clone -> the names of the videos in it
-        g = lambda *a: subprocess.run(['git', '-C', d, *a], capture_output=True, text=True)
+        g = lambda *a: subprocess.run(['git', '-C', d, *a], capture_output=True, text=True, encoding='utf-8')
         g('config', 'user.name', 'reel factory'); g('config', 'user.email', '329737009+ZLEUNGNC@users.noreply.github.com')
         g('config', 'credential.interactive', 'false')   # never wait for a sign-in window in the middle of a job
-        g('pull', '-q', '--rebase', 'origin', branch); return {os.path.basename(x) for x in g('ls-tree', '-r', '--name-only', 'HEAD').stdout.split()}
-    ok = {l.split()[0] for l in rep if l.endswith(' ok')}; L = listed(); out = []; name = host(); good = {i: p for i, p in made.items() if i in ok}
+        g('pull', '-q', '--rebase', 'origin', branch); return {x.rsplit('/', 1)[-1]: x.rsplit('/', 1)[0] for x in g('ls-tree', '-r', '-z', '--name-only', 'HEAD').stdout.split('\0') if '/' in x}   # video -> its folder
+    ok = {l.split()[0] for l in rep if l.endswith(' ok')}; L = listed(); out = []; H = hosts(); good = {i: p for i, p in made.items() if i in ok}
     old = ready(qr, 'quant-reels'); A = {i: p for i, p in good.items() if os.path.basename(p) in old}   # a reel stays where it already is, so its link never changes
-    rest = {i: p for i, p in good.items() if i not in A}; jobs = [[A, qr, 'quant-reels']]
-    if not name: A.update({i: p for i, p in rest.items() if i in L})
+    rest = {i: p for i, p in good.items() if i not in A}; jobs = [[A, qr, 'quant-reels', None, 'Reel-store']]
+    if not H: A.update({i: p for i, p in rest.items() if i in L})
     elif rest:
-        d, why = week(name, home)
-        if d: new = ready(d, 'main'); jobs.append([{i: p for i, p in rest.items() if os.path.basename(p) in new or i in L}, d, 'main'])
-        elif set(rest) & L: out.append(f"{name} can't be used yet, so these wait on the laptop: {' '.join(sorted(set(rest) & L))} ({why})")
-    for i in sorted(set(made) - {i for f, _, _ in jobs for i in f}): out.append(f'{i}: kept on the laptop' + ('' if i in ok else ' (its check failed)'))
-    for files, d, branch in jobs:
+        P = places(); to = {}
+        for i, p in rest.items():
+            w, folder = P.get(i, (None, None)); name = H.get(w) if w else list(H.values())[-1]   # its own week's repository. A reel in the bank goes to the newest one
+            if folder and name: to.setdefault(name, {})[i] = folder
+            elif i in L: out.append(f"{i} waits on the laptop: {'gpu/host.txt has no repository for the ' + w if w else 'it is in no week and not in the bank (kit/weeks)'}")
+        for name, F in to.items():
+            d, why = week(name, home); mine = set(F) & L
+            if not d:
+                if mine: out.append(f"{name} can't be used yet, so these wait on the laptop: {' '.join(sorted(mine))} ({why})")
+                continue
+            new = ready(d, 'main'); at = {i: new.get(os.path.basename(rest[i])) or F[i] for i in F}   # one that is already there is replaced where it is, so its link never changes
+            jobs.append([{i: rest[i] for i in F if os.path.basename(rest[i]) in new or i in L}, d, 'main', at, name])
+    for i in sorted(set(made) - {i for J in jobs for i in J[0]}): out.append(f'{i}: kept on the laptop' + ('' if i in ok else ' (its check failed)'))
+    for files, d, branch, at, name in jobs:
         if not files: continue
-        done = upload(files, d, log=lambda m: out.append(m), pull=True, branch=branch)
+        done = upload(files, d, log=lambda m: out.append(m), pull=True, branch=branch, where=at)
         subprocess.run(['git', '-C', d, 'sparse-checkout', 'reapply'], capture_output=True)   # the copies leave the clone again once they're on GitHub
-        out.append(f"{len(done)} of {len(files)} uploaded to GitHub ({'Reel-store' if branch == 'quant-reels' else name})")
+        out.append(f"{len(done)} of {len(files)} uploaded to GitHub ({name})")
         try: out += tracker({i: files[i] for i in done}, d, branch)
         except Exception as e: out.append('tracker: not updated: ' + str(e)[-200:])
     return out

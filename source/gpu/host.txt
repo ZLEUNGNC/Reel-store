@@ -1,3 +1,3 @@
-# The GitHub repository new reels are uploaded to (kit/up.py). One name, e.g. reels-week-2027-01-04. No name: Reel-store, branch quant-reels.
-# Reels that are already on quant-reels always stay there.
-reels-week-2027-01-04
+# Where new reels are uploaded (kit/up.py), one line a week, newest last: the week's name in kit/sort.py|the GitHub repository. No lines: Reel-store, branch quant-reels.
+# Reels that are already on quant-reels always stay there. Reels in no week (Reel bank) go to the newest one.
+week of 4 Jan 2027|reels-week-2027-01-04

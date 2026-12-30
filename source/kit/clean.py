@@ -16,7 +16,7 @@ def lines(*p):
     p = os.path.join(R, *p); return [x for x in (l.split('#')[0].strip() for l in open(p, encoding='utf-8')) if x] if os.path.exists(p) else []
 def get(u):
     with urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'reel-factory'}), timeout=60) as r: return r.read().decode('utf-8-sig')
-def places(): return [('ZLEUNGNC/Reel-store', b) for b in ('quant-reels', 'main', 'older-reels', 'christmas-reels')] + [(n if '/' in n else 'ZLEUNGNC/' + n, 'main') for n in lines('gpu', 'host.txt')]
+def places(): return [('ZLEUNGNC/Reel-store', b) for b in ('quant-reels', 'main', 'older-reels', 'christmas-reels')] + [(n if '/' in n else 'ZLEUNGNC/' + n, 'main') for n in (l.split('|')[-1].strip() for l in lines('gpu', 'host.txt'))]
 def github():
     "file name -> {(size, checksum)} on GitHub now, and the file names a tracker says are published"
     have, pub = {}, set()
