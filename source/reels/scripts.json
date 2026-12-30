@@ -84321,5 +84321,2468 @@
 ]
 }
 ]
+},
+{
+"id": "OL01A",
+"slug": "imo-1988-p6-part-1",
+"firm": "IMO 1988",
+"title": "4 PROFESSORS COULDN'T SOLVE IT. PART 1",
+"voices": {
+"n": "rp"
+},
+"lines": [
+{
+"who": "n",
+"text": "In {nineteen eighty eight|1988}, four of Australia's best number theorists got six hours to solve one problem from the International Maths Olympiad. None of them could. Can *you*?",
+"files": [
+"rp_f1484ba4d039"
+]
+},
+{
+"who": "n",
+"text": "Two hundred and sixty eight of the best teenagers in the world tried it. Only *eleven* got full marks.",
+"files": [
+"rp_c0df2248e05c"
+]
+},
+{
+"who": "n",
+"text": "Here it is. Take two whole numbers, a and b. Work out a squared plus b squared. Then divide that by a times b, plus *one*.",
+"files": [
+"rp_3f573cedb313"
+]
+},
+{
+"who": "n",
+"text": "Most of the time, it doesn't divide. You get a *fraction*.",
+"files": [
+"rp_a1068ea0fd66"
+]
+},
+{
+"who": "n",
+"text": "But sometimes it does. Prove that whenever it does, the answer is a *square* number.",
+"files": [
+"rp_a300e77166d9"
+]
+},
+{
+"who": "n",
+"text": "Let's try some. One and one. One plus one is two. One times one, plus one, is two. Two over two is *one*. A square.",
+"files": [
+"rp_82004638422c"
+]
+},
+{
+"who": "n",
+"text": "Two and eight. Four plus sixty four is sixty eight. Sixteen plus one is seventeen. Sixty eight over seventeen is *four*. Square again.",
+"files": [
+"rp_1d30ea2ab36e"
+]
+},
+{
+"who": "n",
+"text": "Three and twenty seven gives *nine*. Eight and thirty gives *four*. Thirty and a hundred and twelve, four *again*.",
+"files": [
+"rp_f800cfd43ad8"
+]
+},
+{
+"who": "n",
+"text": "Look at the fours. Two and eight. Eight and thirty. Thirty and a hundred and twelve. Each pair shares a number with the next one, like rungs on a *ladder*.",
+"files": [
+"rp_d2c53b5b18ca"
+]
+},
+{
+"who": "n",
+"text": "That ladder is the whole *secret*.",
+"files": [
+"rp_b379a9addc33"
+]
+},
+{
+"who": "n",
+"text": "Pause here and have a go. How would you prove it's *always* a square?",
+"files": [
+"rp_38c4dc291817"
+]
+},
+{
+"who": "n",
+"text": "Part two has the full solution. Follow so you don't miss it.",
+"files": [
+"rp_d4a949ef1992"
+]
+}
+]
+},
+{
+"id": "OL01B",
+"slug": "imo-1988-p6-part-2",
+"firm": "IMO 1988",
+"title": "4 PROFESSORS COULDN'T SOLVE IT. PART 2",
+"voices": {
+"n": "rp",
+"q": "grandpa"
+},
+"lines": [
+{
+"who": "n",
+"text": "Part two. The olympiad problem that beat four *professors*.",
+"files": [
+"rp_0c92f0e82304"
+]
+},
+{
+"who": "n",
+"text": "a squared plus b squared, over a b plus one. If that's a whole number, prove it's a *square*.",
+"files": [
+"rp_9c3b311cd579"
+]
+},
+{
+"who": "n",
+"text": "Call the answer k. Take a pair that works, and let a be the *bigger* number. Say a hundred and twelve and thirty, where k is *four*.",
+"files": [
+"rp_5fcb0c2a5b8c"
+]
+},
+{
+"who": "n",
+"text": "Here's the trick. Keep b and k the same, and ask: what *other* number could go where a is?",
+"files": [
+"rp_3d93d4961768"
+]
+},
+{
+"who": "n",
+"text": "Write it out, and it's a quadratic in a. a squared, minus k b times a, plus b squared, minus k, equals *zero*.",
+"files": [
+"rp_d2848152eab4"
+]
+},
+{
+"who": "n",
+"text": "A quadratic has two answers, and they add up to k times b. So the other answer is k times b, minus *a*.",
+"files": [
+"rp_e4ffa22ccdcb"
+]
+},
+{
+"who": "n",
+"text": "For our pair, that's four times thirty, minus a hundred and twelve. *Eight*. And eight and thirty works too. We've jumped down a *rung*.",
+"files": [
+"rp_51729413cda2"
+]
+},
+{
+"who": "n",
+"text": "Now thirty's the bigger one, so jump that. Four times eight, minus thirty. *Two*. Then four times two, minus eight. *Zero*.",
+"files": [
+"rp_91b3bb06bf92"
+]
+},
+{
+"who": "n",
+"text": "And when one number's zero, the sum is just b squared, over one. Here that's two squared. *Four*. A square.",
+"files": [
+"rp_250d4b4c0dc0"
+]
+},
+{
+"who": "n",
+"text": "Why does that always happen? Three facts about the new number.",
+"files": [
+"rp_206fecd9c1a1"
+]
+},
+{
+"who": "n",
+"text": "One. It's a whole number, because it's k b minus a.",
+"files": [
+"rp_9d001f9a04c7"
+]
+},
+{
+"who": "n",
+"text": "Two. It's never negative. If it were, the bottom of the fraction would be zero or less, while the top is positive. Then k couldn't be a positive whole number.",
+"files": [
+"rp_c3a62ef9b7bb"
+]
+},
+{
+"who": "n",
+"text": "Three. It's smaller than a. The two answers multiply to b squared minus k, which is less than b squared. So the new one is less than b, and b is no bigger than *a*.",
+"files": [
+"rp_13e3cd16ada5"
+]
+},
+{
+"who": "n",
+"text": "So every jump lands on a smaller pair, with the same k. Whole numbers can't keep getting smaller forever. So you always end up at *zero*.",
+"files": [
+"rp_c647f14c1611"
+]
+},
+{
+"who": "n",
+"text": "And at zero, k is b squared. A *square*. Every time.",
+"files": [
+"rp_9a65fee0b9c8"
+]
+},
+{
+"who": "n",
+"text": "The trick's called Vieta jumping. It got famous because of this *problem*.",
+"files": [
+"rp_5e338f2a7ce1"
+]
+},
+{
+"who": "q",
+"text": "Four professors, six hours. I'd have asked for *seven*.",
+"files": [
+"grandpa_a891148b9660"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for problems like this. Comment *SimplyTK* for the link.",
+"files": [
+"rp_a34f2b136aae"
+]
+}
+]
+},
+{
+"id": "OL02A",
+"slug": "imo-2011-windmill-part-1",
+"firm": "IMO 2011",
+"title": "THE WINDMILL. PART 1",
+"voices": {
+"n": "deep"
+},
+"lines": [
+{
+"who": "n",
+"text": "At the {twenty eleven|2011} International Maths Olympiad, five hundred and sixty three of the best teenagers in the world tried this problem. Three hundred and ninety of them scored *zero*. Can you solve it?",
+"files": [
+"deep_e73494b6b1c0"
+]
+},
+{
+"who": "n",
+"text": "It's about a *windmill*.",
+"files": [
+"deep_bfdc4f06ddbc"
+]
+},
+{
+"who": "n",
+"text": "You've got some dots on a page. No three of them are ever on one straight *line*.",
+"files": [
+"deep_9edf357bfae4"
+]
+},
+{
+"who": "n",
+"text": "Draw a line through one dot. That dot is the *pivot*. Now the line spins clockwise, around the pivot.",
+"files": [
+"deep_d3ceba13c1dc"
+]
+},
+{
+"who": "n",
+"text": "When it hits another dot, that dot becomes the new pivot. And the line keeps spinning, around the new one. *Forever*.",
+"files": [
+"deep_bb93542bd9c1"
+]
+},
+{
+"who": "n",
+"text": "The question. Can you always choose where to start, so that every single dot gets to be the pivot, again and again, *forever*?",
+"files": [
+"deep_d99e9cbb31c0"
+]
+},
+{
+"who": "n",
+"text": "Here's why it's hard. Start on a dot at the edge, with the line just touching the outside of the group. Watch.",
+"files": [
+"deep_5c47c88646d1"
+]
+},
+{
+"who": "n",
+"text": "It goes round the outside. Edge dot, to edge dot, to edge *dot*. The dots in the middle never get a *turn*.",
+"files": [
+"deep_4db076d951d1"
+]
+},
+{
+"who": "n",
+"text": "So where you start matters. Where would you start?",
+"files": [
+"deep_7ad6838bcb2e"
+]
+},
+{
+"who": "n",
+"text": "Pause here and have a go. Comment where you'd start.",
+"files": [
+"deep_25cf4f1d1a39"
+]
+},
+{
+"who": "n",
+"text": "Part two has the full solution. Follow so you don't miss it.",
+"files": [
+"deep_722359355f5c"
+]
+}
+]
+},
+{
+"id": "OL02B",
+"slug": "imo-2011-windmill-part-2",
+"firm": "IMO 2011",
+"title": "THE WINDMILL. PART 2",
+"voices": {
+"n": "deep",
+"q": "frman"
+},
+"lines": [
+{
+"who": "n",
+"text": "Part two. The *windmill*.",
+"files": [
+"deep_471cebebe07a"
+]
+},
+{
+"who": "n",
+"text": "The trick is to start in the middle. Not the middle of the page. The middle of the *dots*.",
+"files": [
+"deep_82a15b209f8e"
+]
+},
+{
+"who": "n",
+"text": "Say there are seven dots. Start with a line through one dot, so there are three dots on each side. Three on the left, three on the *right*.",
+"files": [
+"deep_3de41c3e15e0"
+]
+},
+{
+"who": "n",
+"text": "Now watch what happens when the pivot changes. Just before the line hits the new dot, that dot is on one side. Say the right.",
+"files": [
+"deep_1c7c9d1f63c5"
+]
+},
+{
+"who": "n",
+"text": "After the switch, the old pivot ends up on that *same* side. It takes the new pivot's *place*.",
+"files": [
+"deep_b32d0c88b674"
+]
+},
+{
+"who": "n",
+"text": "So the count never changes. Three and three, *forever*.",
+"files": [
+"deep_e28314f1ee4d"
+]
+},
+{
+"who": "n",
+"text": "Now pick any dot you like. Spin a line around it. As it turns half way round, left and right swap over. So at some angle in between, it has three dots on each *side*.",
+"files": [
+"deep_28eed5216b95"
+]
+},
+{
+"who": "n",
+"text": "And for any direction, there's only one line pointing that way, through a dot, with three on each side. Slide a line that way across the page, and only the middle dot gives three and three.",
+"files": [
+"deep_ffccff9271d7"
+]
+},
+{
+"who": "n",
+"text": "The windmill's line is always three and three. So when it points in that direction, it has to be that exact line. And your dot is the *pivot*.",
+"files": [
+"deep_22457eac3d81"
+]
+},
+{
+"who": "n",
+"text": "The windmill spins forever, so it points every way, again and again. Every dot gets its turn, again and *again*.",
+"files": [
+"deep_15cca5621671"
+]
+},
+{
+"who": "n",
+"text": "With an even number of dots, one side gets one extra dot. The same idea works, over a full turn.",
+"files": [
+"deep_4dbd84973ec0"
+]
+},
+{
+"who": "q",
+"text": "In Amsterdam, we keep the windmills. Not the *problems*.",
+"files": [
+"frman_1f29130d178c"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now practise the next one at simplytk.com. Comment *SimplyTK* for the link.",
+"files": [
+"deep_f17383ccdbc6"
+]
+}
+]
+},
+{
+"id": "OL03A",
+"slug": "imo-2000-magician-part-1",
+"firm": "IMO 2000",
+"title": "THE MAGICIAN'S 100 CARDS. PART 1",
+"voices": {
+"n": "sam",
+"m": "frman"
+},
+"lines": [
+{
+"who": "n",
+"text": "At the {two thousand|2000} International Maths Olympiad, fewer than one in five of the best teenagers in the world got full marks on this magic trick. Can you work it *out*?",
+"files": [
+"sam_87a01b61f20b"
+]
+},
+{
+"who": "n",
+"text": "A magician has a hundred cards, numbered one to a hundred. He puts them into three boxes. A red one, a white one, and a blue one. Every box gets at least one card.",
+"files": [
+"sam_a9e6d7d57e2e"
+]
+},
+{
+"who": "n",
+"text": "You pick two of the boxes. You take one card from each, and tell him only the *total*.",
+"files": [
+"sam_d6c74b2a28c6"
+]
+},
+{
+"who": "n",
+"text": "From the total alone, he tells you which box you *didn't* touch.",
+"files": [
+"sam_b765396ebc19"
+]
+},
+{
+"who": "n",
+"text": "The question. How many ways can he put the cards in the boxes, so the trick always works, whatever you pick?",
+"files": [
+"sam_984206b3e975"
+]
+},
+{
+"who": "m",
+"text": "A magician never tells. But this one, I will *show* you.",
+"files": [
+"frman_5a249480badb"
+]
+},
+{
+"who": "n",
+"text": "Here's one way. Card one alone in red. Card one hundred alone in white. Everything else, two to ninety nine, in *blue*.",
+"files": [
+"sam_aa0dc7c2a066"
+]
+},
+{
+"who": "n",
+"text": "Red and blue: one, plus two up to ninety nine. That's three, up to a *hundred*.",
+"files": [
+"sam_cc624216ddf0"
+]
+},
+{
+"who": "n",
+"text": "White and blue: a hundred, plus two up to ninety nine. A hundred and two, up to a hundred and ninety *nine*.",
+"files": [
+"sam_890e8c268776"
+]
+},
+{
+"who": "n",
+"text": "Red and white: one plus a hundred. A hundred and one. *Only* ever a hundred and one.",
+"files": [
+"sam_dec7ff395926"
+]
+},
+{
+"who": "n",
+"text": "No total can come from two different pairs of boxes. So it always *works*.",
+"files": [
+"sam_5e7205cb13b2"
+]
+},
+{
+"who": "n",
+"text": "Swap the colours round, and that's six ways. But are there more?",
+"files": [
+"sam_0ccb3af41618"
+]
+},
+{
+"who": "n",
+"text": "Pause here, and comment how many ways you think there are.",
+"files": [
+"sam_d021a45f1158"
+]
+},
+{
+"who": "n",
+"text": "Part two has the full answer. Follow so you don't miss it.",
+"files": [
+"sam_006ec8767dbb"
+]
+}
+]
+},
+{
+"id": "OL03B",
+"slug": "imo-2000-magician-part-2",
+"firm": "IMO 2000",
+"title": "THE MAGICIAN'S 100 CARDS. PART 2",
+"voices": {
+"n": "sam",
+"m": "frman"
+},
+"lines": [
+{
+"who": "n",
+"text": "Part two. The magician's hundred *cards*.",
+"files": [
+"sam_babc72da9144"
+]
+},
+{
+"who": "n",
+"text": "We had one trick. Card one alone, card a hundred alone, the rest together. Six ways, once you swap the colours.",
+"files": [
+"sam_bb59df4d2783"
+]
+},
+{
+"who": "n",
+"text": "Here's a completely different one. Use the remainder when you divide by *three*.",
+"files": [
+"sam_0e7af311aaf1"
+]
+},
+{
+"who": "n",
+"text": "Red gets one, four, seven, and so on. White gets two, five, eight. Blue gets three, six, *nine*.",
+"files": [
+"sam_9d43c5d5a6ef"
+]
+},
+{
+"who": "n",
+"text": "Red plus white always leaves remainder zero. Red plus blue leaves one. White plus blue leaves *two*.",
+"files": [
+"sam_0ce5590e8cf0"
+]
+},
+{
+"who": "n",
+"text": "So the remainder tells him the pair, and the pair tells him the box you missed. That's six more ways. *Twelve* so far.",
+"files": [
+"sam_0aa530cbca23"
+]
+},
+{
+"who": "n",
+"text": "Now, why there aren't any others. Somewhere, two numbers in a row must be in different boxes. Say seven's in red, and eight's in white.",
+"files": [
+"sam_3f4eea13ce3c"
+]
+},
+{
+"who": "n",
+"text": "Take any blue card. Call it c. Seven plus c is a red and blue total. Eight plus c minus one is the same *total*.",
+"files": [
+"sam_c9ece6399b79"
+]
+},
+{
+"who": "n",
+"text": "So c minus one can't be red or blue, or the magician couldn't tell. It has to be *white*. And the same way, c plus one has to be *red*.",
+"files": [
+"sam_4cf2024bb7ff"
+]
+},
+{
+"who": "n",
+"text": "So any blue card in the middle sits between a white and a red. Three in a row, in three different boxes.",
+"files": [
+"sam_e81661d1b633"
+]
+},
+{
+"who": "n",
+"text": "And three in a row in three boxes forces the next one too. Try putting it anywhere else, and two pairs give the same total. That's the remainder pattern, all the way *along*.",
+"files": [
+"sam_2254f08aa623"
+]
+},
+{
+"who": "n",
+"text": "The only way out is for blue to hold just end cards: one, or a hundred. And the same kind of clash leaves only the first trick. Card one alone, and card a hundred *alone*.",
+"files": [
+"sam_73c7ec573a53"
+]
+},
+{
+"who": "n",
+"text": "So the answer is *twelve*. Six from the remainders, six from the ends.",
+"files": [
+"sam_2cc41dad4676"
+]
+},
+{
+"who": "m",
+"text": "Twelve ways. And the audience still thinks it's *magic*.",
+"files": [
+"frman_d269eac5c935"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for problems like this. Comment *SimplyTK* for the link.",
+"files": [
+"sam_147475c1a0b8"
+]
+}
+]
+},
+{
+"id": "OL04A",
+"slug": "imo-1993-counters-part-1",
+"firm": "IMO 1993",
+"title": "ONE COUNTER LEFT. PART 1",
+"voices": {
+"n": "scot"
+},
+"lines": [
+{
+"who": "n",
+"text": "At the {nineteen ninety three|1993} International Maths Olympiad, more than seven in ten of the best teenagers in the world scored zero on this board game. Can you beat it?",
+"files": [
+"scot_be1843472a5e"
+]
+},
+{
+"who": "n",
+"text": "The board is squares, going on forever in every direction. In the middle, there's a square block of counters. Say, three by *three*.",
+"files": [
+"scot_e6a6fa6de617"
+]
+},
+{
+"who": "n",
+"text": "A move is a jump. A counter jumps over the one right next to it, up, down, left or right, onto the empty square just *beyond*. The counter it jumped over comes *off*.",
+"files": [
+"scot_1feeb8308454"
+]
+},
+{
+"who": "n",
+"text": "No diagonal jumps. And you can only land on an *empty* square.",
+"files": [
+"scot_3b953d8f807b"
+]
+},
+{
+"who": "n",
+"text": "So every move takes one counter off. The question. For which sizes of block can you end up with just *one* counter left?",
+"files": [
+"scot_226d2576b304"
+]
+},
+{
+"who": "n",
+"text": "Try two by two. Four counters. Top left jumps over top right, and lands on the empty square beyond. Then bottom left jumps over bottom right, the same way.",
+"files": [
+"scot_e1b96ce82518"
+]
+},
+{
+"who": "n",
+"text": "That leaves two counters, one above the other. One jumps over the other. *One* left. So two by two works.",
+"files": [
+"scot_c997862419be"
+]
+},
+{
+"who": "n",
+"text": "Now try three by three. Nine counters. However you play it, you get stuck with more than *one*.",
+"files": [
+"scot_3b22c842450d"
+]
+},
+{
+"who": "n",
+"text": "Why? The answer's about *colours*.",
+"files": [
+"scot_d1a3a05b2f4a"
+]
+},
+{
+"who": "n",
+"text": "Pause here, and comment which sizes you think work.",
+"files": [
+"scot_acd69b69995e"
+]
+},
+{
+"who": "n",
+"text": "Part two has the full answer. Follow so you don't miss it.",
+"files": [
+"scot_b4dba190291c"
+]
+}
+]
+},
+{
+"id": "OL04B",
+"slug": "imo-1993-counters-part-2",
+"firm": "IMO 1993",
+"title": "ONE COUNTER LEFT. PART 2",
+"voices": {
+"n": "scot",
+"q": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "Part two. Counters on a board that goes on *forever*.",
+"files": [
+"scot_b4f7a323dff2"
+]
+},
+{
+"who": "n",
+"text": "The answer: every size works, *except* multiples of three. Three by three, six by six, nine by nine. They're *impossible*.",
+"files": [
+"scot_3346c3bf175e"
+]
+},
+{
+"who": "n",
+"text": "First, why. Colour the board in diagonal stripes, in three colours. Red, white, blue, red, white, *blue*.",
+"files": [
+"scot_9f56cf72c5d6"
+]
+},
+{
+"who": "n",
+"text": "Now any three squares in a row, across or down, have one of *each* colour.",
+"files": [
+"scot_db66e0af41e4"
+]
+},
+{
+"who": "n",
+"text": "A jump uses three squares in a row. Two counters start on two of the colours. One counter ends up on the third.",
+"files": [
+"scot_4f96a962661f"
+]
+},
+{
+"who": "n",
+"text": "So two colours lose a counter each, and the third colour gains one. Every colour changes by *one*.",
+"files": [
+"scot_d7cb60123d34"
+]
+},
+{
+"who": "n",
+"text": "That means all three counts flip between odd and even, *together*, every single move.",
+"files": [
+"scot_b6778009a4a5"
+]
+},
+{
+"who": "n",
+"text": "A block that's a multiple of three has the same number of each colour. Three by three has three, three and three. So all three counts start odd, or all start even.",
+"files": [
+"scot_0b4cd3d1e905"
+]
+},
+{
+"who": "n",
+"text": "They flip together, so they always stay *matching*.",
+"files": [
+"scot_d061e4ffff1c"
+]
+},
+{
+"who": "n",
+"text": "But one counter left means one, zero and zero. One odd, two even. They don't match. So it can *never* happen.",
+"files": [
+"scot_b96e16159371"
+]
+},
+{
+"who": "n",
+"text": "Now why the other sizes work. One by one is done already. Two by two, we did in part *one*.",
+"files": [
+"scot_09b075ea5451"
+]
+},
+{
+"who": "n",
+"text": "For bigger blocks, there's a short pattern of jumps that clears a line of three, using a counter next to it. Use it along two edges, and the block shrinks by three each way. Four by four becomes one by one. Five by five becomes two by two.",
+"files": [
+"scot_c893a782a1dd"
+]
+},
+{
+"who": "n",
+"text": "So every block works, unless its side is a multiple of *three*.",
+"files": [
+"scot_269602dc4bc1"
+]
+},
+{
+"who": "q",
+"text": "I've played this every Christmas. Now I know why I *lose*.",
+"files": [
+"liz_55191cd9020d"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now practise the next one at simplytk.com. Comment *SimplyTK* for the link.",
+"files": [
+"scot_9c41831e4369"
+]
+}
+]
+},
+{
+"id": "OL05A",
+"slug": "putnam-1992-a6-part-1",
+"firm": "Putnam 1992",
+"title": "4 RANDOM DOTS ON A BALL. PART 1",
+"voices": {
+"n": "priya"
+},
+"lines": [
+{
+"who": "n",
+"text": "The Putnam is America's hardest maths exam for university students. In most years, half the people who sit it score one point or less, out of a hundred and twenty. Can you solve this one?",
+"files": [
+"priya_4750dffca0cb"
+]
+},
+{
+"who": "n",
+"text": "In {nineteen ninety two|1992}, this was problem A six. The last, and hardest, problem of the morning.",
+"files": [
+"priya_c78fe1330cd0"
+]
+},
+{
+"who": "n",
+"text": "Put four dots at random on a ball. Anywhere on the surface, every spot equally likely.",
+"files": [
+"priya_79134ede7366"
+]
+},
+{
+"who": "n",
+"text": "Join them up, and you get a pyramid with four triangle *faces*.",
+"files": [
+"priya_40ac6ee058bf"
+]
+},
+{
+"who": "n",
+"text": "What's the chance the centre of the ball is *inside* the pyramid?",
+"files": [
+"priya_f13d608e3ff4"
+]
+},
+{
+"who": "n",
+"text": "Let's start flatter. Three dots at random on a circle make a triangle. What's the chance it goes round the centre?",
+"files": [
+"priya_f777ece25b02"
+]
+},
+{
+"who": "n",
+"text": "Fix the first two dots. From each one, draw a line through the centre, to the other side of the circle.",
+"files": [
+"priya_167a69834f51"
+]
+},
+{
+"who": "n",
+"text": "The triangle goes round the centre only if the third dot lands on the arc between those two far ends.",
+"files": [
+"priya_413ce251b3a6"
+]
+},
+{
+"who": "n",
+"text": "That arc is always the same size as the gap between the first two dots. And on average, that gap is a quarter of the circle.",
+"files": [
+"priya_99653b37e80e"
+]
+},
+{
+"who": "n",
+"text": "So for the circle, it's one in *four*.",
+"files": [
+"priya_afa4a411f8fb"
+]
+},
+{
+"who": "n",
+"text": "Pause here, and comment your guess for the ball.",
+"files": [
+"priya_b4682a3063a3"
+]
+},
+{
+"who": "n",
+"text": "Part two solves it. Follow so you don't miss it.",
+"files": [
+"priya_2e7dd7c38bbc"
+]
+}
+]
+},
+{
+"id": "OL05B",
+"slug": "putnam-1992-a6-part-2",
+"firm": "Putnam 1992",
+"title": "4 RANDOM DOTS ON A BALL. PART 2",
+"voices": {
+"n": "priya",
+"q": "jack"
+},
+"lines": [
+{
+"who": "n",
+"text": "Part two. Four random dots on a *ball*.",
+"files": [
+"priya_3febc594bfd9"
+]
+},
+{
+"who": "n",
+"text": "Here's a cleverer way to see the circle answer. Instead of picking dots, pick lines through the centre. Each line has *two* ends.",
+"files": [
+"priya_cc9dd025994d"
+]
+},
+{
+"who": "n",
+"text": "Pick two random lines through the centre, and the third dot. Then choose an end of each line for the first two dots. That's two times two. Four *ways*.",
+"files": [
+"priya_4c5e849215b3"
+]
+},
+{
+"who": "n",
+"text": "Whatever the third dot is, exactly one of those four ways makes a triangle round the centre. So it's one in *four*. Same as before.",
+"files": [
+"priya_64219def592a"
+]
+},
+{
+"who": "n",
+"text": "Now the ball. Pick three random lines through the centre, and then the fourth dot.",
+"files": [
+"priya_16fba1c2e029"
+]
+},
+{
+"who": "n",
+"text": "Each line has two ends. So there are two times two times two. Eight ways to choose the first three *dots*.",
+"files": [
+"priya_2fd67253fda7"
+]
+},
+{
+"who": "n",
+"text": "And for any fourth dot, exactly *one* of those eight traps the centre.",
+"files": [
+"priya_bb9a92838311"
+]
+},
+{
+"who": "n",
+"text": "Here's why. To trap the centre, each of the three dots has to be on the far side from where the fourth dot is pulling. For each line, only one end is on the far side. So there's exactly one choice that works.",
+"files": [
+"priya_dd4c6aafa005"
+]
+},
+{
+"who": "n",
+"text": "And picking a random line, then a random end, is just the same as picking a random dot. So all eight are equally likely.",
+"files": [
+"priya_a959cc29b0fd"
+]
+},
+{
+"who": "n",
+"text": "So the answer is one in *eight*. Twelve and a half per cent.",
+"files": [
+"priya_ac1af9434f9c"
+]
+},
+{
+"who": "q",
+"text": "One in eight. I'd have said *half*. Everyone says *half*.",
+"files": [
+"jack_cc564665b1bb"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for problems like this. Comment *SimplyTK* for the link.",
+"files": [
+"priya_ad09d933e96d"
+]
+}
+]
+},
+{
+"id": "OL06A",
+"slug": "putnam-1953-party-part-1",
+"firm": "Putnam 1953",
+"title": "SIX PEOPLE AT A PARTY. PART 1",
+"voices": {
+"n": "jack"
+},
+"lines": [
+{
+"who": "n",
+"text": "The Putnam is America's hardest maths exam for university students. In {nineteen fifty three|1953}, it asked about a party. Change one number in it, and nobody on Earth knows the answer. Can you solve the *original*?",
+"files": [
+"jack_d77de88f7927"
+]
+},
+{
+"who": "n",
+"text": "At this party, every two people are either friends, or strangers. Nothing in *between*.",
+"files": [
+"jack_c8ceb7696938"
+]
+},
+{
+"who": "n",
+"text": "Prove that with six people, you can always find three who are all friends with each other. Or three who are all *strangers*.",
+"files": [
+"jack_c877f5029b70"
+]
+},
+{
+"who": "n",
+"text": "With five people, it can fail. Sit them in a circle. Everyone's friends with the two next to them, and a stranger to the two across.",
+"files": [
+"jack_c75d8343925b"
+]
+},
+{
+"who": "n",
+"text": "Pick any three. You never get three friends, and you never get three strangers. So five isn't *enough*.",
+"files": [
+"jack_afcd22074bf1"
+]
+},
+{
+"who": "n",
+"text": "Why is six always enough?",
+"files": [
+"jack_a12da9269cb0"
+]
+},
+{
+"who": "n",
+"text": "And here's the wild part. Change it to *five* friends, or five strangers. How many people do you need then? Nobody knows. It's somewhere from forty three to forty *six*.",
+"files": [
+"jack_210931bbb051"
+]
+},
+{
+"who": "n",
+"text": "The mathematician Paul Erdős said, if aliens threatened to destroy the Earth unless we found that number, we should put every mathematician and computer on it.",
+"files": [
+"jack_e1fea6a02e55"
+]
+},
+{
+"who": "n",
+"text": "But if they asked for *six*, we should attack the *aliens*.",
+"files": [
+"jack_1976cbfbff3d"
+]
+},
+{
+"who": "n",
+"text": "Pause here, and have a go at the six person party.",
+"files": [
+"jack_d5eeab8c3a32"
+]
+},
+{
+"who": "n",
+"text": "Part two proves it. Follow so you don't miss it.",
+"files": [
+"jack_81f8cba2151f"
+]
+}
+]
+},
+{
+"id": "OL06B",
+"slug": "putnam-1953-party-part-2",
+"firm": "Putnam 1953",
+"title": "SIX PEOPLE AT A PARTY. PART 2",
+"voices": {
+"n": "jack",
+"q": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "Part two. Six people at a *party*.",
+"files": [
+"jack_d554c2e31f97"
+]
+},
+{
+"who": "n",
+"text": "Pick anyone. Call her Amy. Each of the other five is her friend, or a *stranger*.",
+"files": [
+"jack_ce938aa87802"
+]
+},
+{
+"who": "n",
+"text": "Five people, two groups. One group must have at least three. If both had two or fewer, that's only *four* people.",
+"files": [
+"jack_254c2be119bf"
+]
+},
+{
+"who": "n",
+"text": "Say Amy's friends with at least three of them. Ben, Cal and *Dev*.",
+"files": [
+"jack_b765eacd0392"
+]
+},
+{
+"who": "n",
+"text": "Now look at those three. If any two of them are friends, say Ben and Cal, then Amy, Ben and Cal are three friends. *Done*.",
+"files": [
+"jack_14dfe5e29f53"
+]
+},
+{
+"who": "n",
+"text": "If no two of them are friends, then Ben, Cal and Dev are three strangers. *Done*.",
+"files": [
+"jack_90669f9ae559"
+]
+},
+{
+"who": "n",
+"text": "And if Amy's a stranger to three of them, it's exactly the same, with friends and strangers swapped.",
+"files": [
+"jack_69c8542f7bae"
+]
+},
+{
+"who": "n",
+"text": "So six people is always enough. Five isn't. Mathematicians call six a *Ramsey* number.",
+"files": [
+"jack_3117054ab85b"
+]
+},
+{
+"who": "n",
+"text": "For four friends or four strangers, you need eighteen people. That was proved in {nineteen fifty five|1955}.",
+"files": [
+"jack_fe605dcd56b7"
+]
+},
+{
+"who": "n",
+"text": "For five, it's still *unknown*.",
+"files": [
+"jack_3dc8da41e552"
+]
+},
+{
+"who": "q",
+"text": "Six people, and three are strangers. That's every party I've ever *been* to.",
+"files": [
+"liz_230f3abda6a2"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now practise the next one at simplytk.com. Comment *SimplyTK* for the link.",
+"files": [
+"jack_ffda2c1e7437"
+]
+}
+]
+},
+{
+"id": "OL07A",
+"slug": "imo-1976-p4-part-1",
+"firm": "IMO 1976",
+"title": "SPLIT 1976. PART 1",
+"voices": {
+"n": "sam"
+},
+"lines": [
+{
+"who": "n",
+"text": "The answer to this olympiad problem has three hundred and fifteen digits. Can you find it?",
+"files": [
+"sam_67d6b8bfc697"
+]
+},
+{
+"who": "n",
+"text": "It's from the {nineteen seventy six|1976} International Maths Olympiad. And it uses the year *itself*.",
+"files": [
+"sam_3ccb3003f229"
+]
+},
+{
+"who": "n",
+"text": "Split nineteen seventy six into whole numbers that add up to it. Then multiply them all together.",
+"files": [
+"sam_987e6f539efb"
+]
+},
+{
+"who": "n",
+"text": "What's the *biggest* answer you can get?",
+"files": [
+"sam_07805d335638"
+]
+},
+{
+"who": "n",
+"text": "Try a smaller one first. Split *ten*.",
+"files": [
+"sam_262d76c0b514"
+]
+},
+{
+"who": "n",
+"text": "Five and five. Twenty five. Five twos. Thirty two. Three, three and four. Thirty *six*. Three, three, two and two. Also thirty six.",
+"files": [
+"sam_7e40fcebb83d"
+]
+},
+{
+"who": "n",
+"text": "Ten on its own is just ten. And a one is useless. It uses up part of the total, but multiplying by one does *nothing*.",
+"files": [
+"sam_ef952bd623fa"
+]
+},
+{
+"who": "n",
+"text": "So pieces that are too big are bad, and pieces that are too small are bad. What's the *best* size of piece?",
+"files": [
+"sam_a27e36e326b8"
+]
+},
+{
+"who": "n",
+"text": "Pause here, and comment your answer for nineteen seventy six.",
+"files": [
+"sam_ac741aac89c8"
+]
+},
+{
+"who": "n",
+"text": "Part two finds it. Follow so you don't miss it.",
+"files": [
+"sam_c3277a590c61"
+]
+}
+]
+},
+{
+"id": "OL07B",
+"slug": "imo-1976-p4-part-2",
+"firm": "IMO 1976",
+"title": "SPLIT 1976. PART 2",
+"voices": {
+"n": "sam",
+"q": "german"
+},
+"lines": [
+{
+"who": "n",
+"text": "Part two. Split nineteen seventy six, and make the product as big as *possible*.",
+"files": [
+"sam_2ce7c001e70e"
+]
+},
+{
+"who": "n",
+"text": "Three rules.",
+"files": [
+"sam_fc7676d67ac0"
+]
+},
+{
+"who": "n",
+"text": "Rule one. No ones. Add the one to another piece instead. A one and a four multiply to four. A five on its own is *five*.",
+"files": [
+"sam_262f7b766d5f"
+]
+},
+{
+"who": "n",
+"text": "Rule two. Nothing bigger than four. Split a five into two and three, and two times three is six. That beats five. Any piece bigger than four does better split into a two and the *rest*.",
+"files": [
+"sam_a02a8e4e2882"
+]
+},
+{
+"who": "n",
+"text": "And a four is the same as two twos. Two times two is four. So we only need twos and *threes*.",
+"files": [
+"sam_259aa5151166"
+]
+},
+{
+"who": "n",
+"text": "Rule three. Never three twos. Three twos add to six, and so do two threes. But two times two times two is eight, and three times three is *nine*. So swap them.",
+"files": [
+"sam_7e24e87709aa"
+]
+},
+{
+"who": "n",
+"text": "So use as many threes as you can, with at most two *twos*.",
+"files": [
+"sam_5a740fb696de"
+]
+},
+{
+"who": "n",
+"text": "Nineteen seventy six divided by three is six hundred and fifty eight, remainder *two*.",
+"files": [
+"sam_22c7124308d1"
+]
+},
+{
+"who": "n",
+"text": "So the answer is six hundred and fifty eight threes, and one two. Two, times three to the power six hundred and fifty *eight*.",
+"files": [
+"sam_169502e3b837"
+]
+},
+{
+"who": "n",
+"text": "That number has three hundred and fifteen *digits*.",
+"files": [
+"sam_df4f04deada6"
+]
+},
+{
+"who": "n",
+"text": "Check it on ten. Ten is three threes and a one, but a one's no good. So it's two threes and two twos. Thirty six. Same as part *one*.",
+"files": [
+"sam_07e3f44fe6a7"
+]
+},
+{
+"who": "q",
+"text": "In Austria, we had one year to find this. It was *nineteen seventy six*.",
+"files": [
+"german_d179ec7eefe5"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for problems like this. Comment *SimplyTK* for the link.",
+"files": [
+"sam_147475c1a0b8"
+]
+}
+]
+},
+{
+"id": "OL08A",
+"slug": "imo-1986-pentagon-part-1",
+"firm": "IMO 1986",
+"title": "THE PENTAGON GAME. PART 1",
+"voices": {
+"n": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "At the {nineteen eighty six|1986} International Maths Olympiad, only twelve of two hundred and ten of the best teenagers in the world got full marks on this game. Can you solve it?",
+"files": [
+"liz_637be483ebbd"
+]
+},
+{
+"who": "n",
+"text": "Write a whole number at each corner of a pentagon. Some can be negative. But all five add up to more than *zero*.",
+"files": [
+"liz_1dc168e0b269"
+]
+},
+{
+"who": "n",
+"text": "Here's the move. Find a negative number. Call it y. Its two neighbours are x and *z*.",
+"files": [
+"liz_c9b0357b796b"
+]
+},
+{
+"who": "n",
+"text": "Add y to both neighbours, and make y positive. So x, y, z becomes x plus y, minus y, and z plus *y*.",
+"files": [
+"liz_2442549cb252"
+]
+},
+{
+"who": "n",
+"text": "The total stays the same. You've just moved things *around*.",
+"files": [
+"liz_7c90a336c28a"
+]
+},
+{
+"who": "n",
+"text": "You keep going, as long as there's a negative number anywhere. If there are several, you pick *which*.",
+"files": [
+"liz_ab366c63a7ef"
+]
+},
+{
+"who": "n",
+"text": "The question. Does it always stop? Or could it go round and round *forever*?",
+"files": [
+"liz_bec2ffe1baee"
+]
+},
+{
+"who": "n",
+"text": "Try it. Start with two, three, minus four, one, minus one. Fix the minus four. Three becomes minus one, the four goes positive, and one becomes minus three.",
+"files": [
+"liz_853898d04f8a"
+]
+},
+{
+"who": "n",
+"text": "That made *two* new negatives. It looks like it could go on for *ever*.",
+"files": [
+"liz_56070889acb4"
+]
+},
+{
+"who": "n",
+"text": "Pause here, and comment whether you think it always stops.",
+"files": [
+"liz_b5ddbd6e91c7"
+]
+},
+{
+"who": "n",
+"text": "Part two has the answer. Follow so you don't miss it.",
+"files": [
+"liz_736fa6fd32ae"
+]
+}
+]
+},
+{
+"id": "OL08B",
+"slug": "imo-1986-pentagon-part-2",
+"firm": "IMO 1986",
+"title": "THE PENTAGON GAME. PART 2",
+"voices": {
+"n": "liz",
+"q": "priya"
+},
+"lines": [
+{
+"who": "n",
+"text": "Part two. The pentagon *game*.",
+"files": [
+"liz_071d2af423a4"
+]
+},
+{
+"who": "n",
+"text": "It always stops. And here's how you prove it.",
+"files": [
+"liz_5ff1a0c4d2f8"
+]
+},
+{
+"who": "n",
+"text": "Find a score that goes down with every move, but can never go below zero. Then it can't go down *forever*.",
+"files": [
+"liz_1d8818656e60"
+]
+},
+{
+"who": "n",
+"text": "Here's the score. Take each pair of corners that are *not* next to each other. A pentagon has five of those pairs.",
+"files": [
+"liz_c6db746a2739"
+]
+},
+{
+"who": "n",
+"text": "For each pair, find the difference, and square it. Add up all five *squares*.",
+"files": [
+"liz_f76f3ff11d34"
+]
+},
+{
+"who": "n",
+"text": "Every move, that score goes down by exactly two, times the total, times the size of the negative number you fixed.",
+"files": [
+"liz_b265371e5c0e"
+]
+},
+{
+"who": "n",
+"text": "The total is at least one, and the negative number is at least one. So the score drops by at least *two*, every move.",
+"files": [
+"liz_0c54dc71176f"
+]
+},
+{
+"who": "n",
+"text": "And a sum of squares can never go below zero. So you can only make so many *moves*.",
+"files": [
+"liz_b173b6aaa189"
+]
+},
+{
+"who": "n",
+"text": "In our example, the total is one, and we fixed a minus four. The score starts at sixty six. After the move, it's fifty *eight*. Down by two, times one, times four. *Eight*.",
+"files": [
+"liz_5246c43a5c39"
+]
+},
+{
+"who": "n",
+"text": "So the game always *ends*.",
+"files": [
+"liz_384146c2b6eb"
+]
+},
+{
+"who": "q",
+"text": "So it always stops. My group chat doesn't.",
+"files": [
+"priya_0778d4009918"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now practise the next one at simplytk.com. Comment *SimplyTK* for the link.",
+"files": [
+"liz_8499d6f7bf86"
+]
+}
+]
+},
+{
+"id": "OL09A",
+"slug": "imo-1972-p1-part-1",
+"firm": "IMO 1972",
+"title": "ANY 10 NUMBERS. PART 1",
+"voices": {
+"n": "grandpa"
+},
+"lines": [
+{
+"who": "n",
+"text": "There are more than five *trillion* ways to pick the numbers in this olympiad problem. It works for every single one. Can you prove *why*?",
+"files": [
+"grandpa_c2c0c4d38b74"
+]
+},
+{
+"who": "n",
+"text": "It's from the {nineteen seventy two|1972} International Maths Olympiad, in *Poland*.",
+"files": [
+"grandpa_4242942fbb3a"
+]
+},
+{
+"who": "n",
+"text": "Pick any ten different two digit numbers. Anything from ten, up to ninety *nine*.",
+"files": [
+"grandpa_01b0665986c4"
+]
+},
+{
+"who": "n",
+"text": "Prove you can always find two groups from your ten, with no number in both, that add up to the *same* total.",
+"files": [
+"grandpa_01ccbc72dc69"
+]
+},
+{
+"who": "n",
+"text": "Let's try it. Thirteen, twenty two, thirty seven, forty one, fifty six, sixty four, seventy two, eighty five, ninety, and ninety *eight*.",
+"files": [
+"grandpa_9858ba0ee0f4"
+]
+},
+{
+"who": "n",
+"text": "Thirteen plus seventy two is eighty five. And eighty five's on the list too. Two groups, nothing shared, same *total*.",
+"files": [
+"grandpa_af38da08ebdf"
+]
+},
+{
+"who": "n",
+"text": "It seems to work every time. But you can't check five trillion of them.",
+"files": [
+"grandpa_1c3f059431d3"
+]
+},
+{
+"who": "n",
+"text": "Pause here, and have a go. Why must it always work?",
+"files": [
+"grandpa_278dc858e101"
+]
+},
+{
+"who": "n",
+"text": "Part two proves it, without checking a single one. Follow so you don't miss it.",
+"files": [
+"grandpa_2d9e24357205"
+]
+}
+]
+},
+{
+"id": "OL09B",
+"slug": "imo-1972-p1-part-2",
+"firm": "IMO 1972",
+"title": "ANY 10 NUMBERS. PART 2",
+"voices": {
+"n": "grandpa",
+"q": "cock"
+},
+"lines": [
+{
+"who": "n",
+"text": "Part two. Any ten two digit *numbers*.",
+"files": [
+"grandpa_da3a57e9ca2f"
+]
+},
+{
+"who": "n",
+"text": "First, count the groups. Each of the ten numbers is either in, or out. That's two to the power ten. One thousand and twenty *four*.",
+"files": [
+"grandpa_4eadc5abe1d9"
+]
+},
+{
+"who": "n",
+"text": "Take away the empty group. One thousand and twenty three *groups*.",
+"files": [
+"grandpa_ea446675acfe"
+]
+},
+{
+"who": "n",
+"text": "Now count the totals. The biggest group total is ninety to ninety nine added up. Nine hundred and forty *five*. The smallest is ten.",
+"files": [
+"grandpa_ff5344d0d66b"
+]
+},
+{
+"who": "n",
+"text": "So there are at most nine hundred and thirty six different *totals*.",
+"files": [
+"grandpa_8ee0f88c067a"
+]
+},
+{
+"who": "n",
+"text": "One thousand and twenty three groups. Only nine hundred and thirty six totals. So two different groups *must* have the same total. Like more pigeons than *holes*.",
+"files": [
+"grandpa_159d8b312d13"
+]
+},
+{
+"who": "n",
+"text": "But those two groups might share some numbers. Easy. Take the shared numbers out of *both*.",
+"files": [
+"grandpa_a8d7989c7f9f"
+]
+},
+{
+"who": "n",
+"text": "Both totals drop by the same amount, so they're still *equal*. And now no number's in both.",
+"files": [
+"grandpa_4c82270a7645"
+]
+},
+{
+"who": "n",
+"text": "Neither group can end up empty. If one did, the other would have to add up to zero. And every number's at least *ten*.",
+"files": [
+"grandpa_d72fe5fa803a"
+]
+},
+{
+"who": "n",
+"text": "So it always works. For any ten two digit numbers you could *ever* pick.",
+"files": [
+"grandpa_69aad40d12ae"
+]
+},
+{
+"who": "q",
+"text": "More pigeons than holes. Story of my *flat*.",
+"files": [
+"cock_5907d65246b4"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for problems like this. Comment *SimplyTK* for the link.",
+"files": [
+"grandpa_22083883e34e"
+]
+}
+]
+},
+{
+"id": "OL10A",
+"slug": "happy-ending-part-1",
+"firm": "Budapest 1933",
+"title": "THE HAPPY ENDING PROBLEM. PART 1",
+"voices": {
+"n": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "This problem is ninety three years old, and part of it is still unsolved. Can you solve the part that *isn't*?",
+"files": [
+"liz_9f943650fcf9"
+]
+},
+{
+"who": "n",
+"text": "Budapest, {nineteen thirty three|1933}. A group of young mathematicians meets up to swap problems. One of them, Esther Klein, shows the others *this*.",
+"files": [
+"liz_49a5e1c3eed2"
+]
+},
+{
+"who": "n",
+"text": "Put five dots on a page, with no three in a straight line. Prove that four of them always make a four sided shape with no *dent*.",
+"files": [
+"liz_afd13e3f60f0"
+]
+},
+{
+"who": "n",
+"text": "No dent means every corner points *outwards*. Like a kite, not an arrowhead.",
+"files": [
+"liz_5b0c50ec1062"
+]
+},
+{
+"who": "n",
+"text": "With four dots, it can fail. Put three in a triangle, and one in the middle. However you join them up, there's a *dent*.",
+"files": [
+"liz_4d8101e9ccf9"
+]
+},
+{
+"who": "n",
+"text": "But Esther said with five dots, you always get one. Two of her friends, Paul Erdős and George Szekeres, couldn't stop thinking about it.",
+"files": [
+"liz_111f68429f76"
+]
+},
+{
+"who": "n",
+"text": "It turned into one of the most famous problems in *maths*.",
+"files": [
+"liz_f68be3533491"
+]
+},
+{
+"who": "n",
+"text": "Pause here, and have a go. Why do five dots always work?",
+"files": [
+"liz_f98acf76e882"
+]
+},
+{
+"who": "n",
+"text": "Part two proves it, and tells you why it's called the Happy Ending problem. Follow so you don't miss it.",
+"files": [
+"liz_39fcac92255a"
+]
+}
+]
+},
+{
+"id": "OL10B",
+"slug": "happy-ending-part-2",
+"firm": "Budapest 1933",
+"title": "THE HAPPY ENDING PROBLEM. PART 2",
+"voices": {
+"n": "liz"
+},
+"lines": [
+{
+"who": "n",
+"text": "Part two. Five dots, no three in a *line*.",
+"files": [
+"liz_522b5d4f0d71"
+]
+},
+{
+"who": "n",
+"text": "Stretch a rubber band around all five dots. Three things can *happen*.",
+"files": [
+"liz_6063e1484a8e"
+]
+},
+{
+"who": "n",
+"text": "One. The band touches all five. Then any four of them make a shape with no *dent*.",
+"files": [
+"liz_bf228a51ed41"
+]
+},
+{
+"who": "n",
+"text": "Two. The band touches four. Those four are your *shape*.",
+"files": [
+"liz_4a5ee2601baa"
+]
+},
+{
+"who": "n",
+"text": "Three. The band touches only three. So there's a triangle, with two dots *inside*.",
+"files": [
+"liz_f5610dd25f65"
+]
+},
+{
+"who": "n",
+"text": "Draw a line through the two inside dots. It cuts across the triangle, so two of the corners are on the same side of it.",
+"files": [
+"liz_cdf26102e16f"
+]
+},
+{
+"who": "n",
+"text": "Those two corners, and the two inside dots, make a shape with no *dent*.",
+"files": [
+"liz_92aff07fddf2"
+]
+},
+{
+"who": "n",
+"text": "So five dots *always* work.",
+"files": [
+"liz_795778ee2864"
+]
+},
+{
+"who": "n",
+"text": "Now the name. George Szekeres fell in love with Esther Klein, and they got married. So Erdős called it the Happy Ending *problem*.",
+"files": [
+"liz_6bdf37452573"
+]
+},
+{
+"who": "n",
+"text": "And it keeps going. For a five sided shape with no dent, you need nine dots. For six sides, seventeen. That wasn't proved until {two thousand and six|2006}, with a *computer*.",
+"files": [
+"liz_146e7ab6a3a6"
+]
+},
+{
+"who": "n",
+"text": "For seven sides, nobody knows. Not even *now*.",
+"files": [
+"liz_b3b156951581"
+]
+},
+{
+"who": "n",
+"text": "And the happy ending? George and Esther were married for sixty eight years. In {two thousand and five|2005}, they died on the same day, within an hour of each *other*.",
+"files": [
+"liz_6202fc027bc4"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now practise the next one at simplytk.com. Comment *SimplyTK* for the link.",
+"files": [
+"liz_8499d6f7bf86"
+]
+}
+]
+},
+{
+"id": "OL11A",
+"slug": "buffons-needle-part-1",
+"firm": "Buffon 1777",
+"title": "DROP A NEEDLE, FIND PI. PART 1",
+"voices": {
+"n": "deep",
+"b": "frman"
+},
+"lines": [
+{
+"who": "n",
+"text": "In {nineteen oh one|1901}, an Italian mathematician said he'd worked out pi to six decimal places, just by dropping a needle on the floor. Most mathematicians think he fiddled it. Can you work out the real *answer*?",
+"files": [
+"deep_e3bf6ba31c4a"
+]
+},
+{
+"who": "n",
+"text": "The question itself is almost three hundred years old. A French count called Buffon asked it.",
+"files": [
+"deep_dcd7d24c286d"
+]
+},
+{
+"who": "n",
+"text": "The floor is wooden boards. Every board is exactly as wide as the needle is long.",
+"files": [
+"deep_3db061738463"
+]
+},
+{
+"who": "n",
+"text": "Drop the needle, anywhere, at any angle. What's the chance it lands across a crack between two *boards*?",
+"files": [
+"deep_488cb2a985bf"
+]
+},
+{
+"who": "b",
+"text": "The answer has pi in it. On a floor with no *circles*.",
+"files": [
+"frman_655c5df58aa9"
+]
+},
+{
+"who": "n",
+"text": "That means you could work out pi, just by dropping *needles*.",
+"files": [
+"deep_006b85ad7b9b"
+]
+},
+{
+"who": "n",
+"text": "The Italian was Mario Lazzarini. He said he dropped his needle three thousand four hundred and eight times. Most people think he chose when to stop, to get the answer he *wanted*.",
+"files": [
+"deep_2625ac4245cf"
+]
+},
+{
+"who": "n",
+"text": "So, is the chance more than a half, or less?",
+"files": [
+"deep_39fd4c6412e9"
+]
+},
+{
+"who": "n",
+"text": "Pause here, and comment your guess.",
+"files": [
+"deep_b56f5f9009d0"
+]
+},
+{
+"who": "n",
+"text": "Part two works it out, with no hard maths at all. Follow so you don't miss it.",
+"files": [
+"deep_30b1aa6d3996"
+]
+}
+]
+},
+{
+"id": "OL11B",
+"slug": "buffons-needle-part-2",
+"firm": "Buffon 1777",
+"title": "DROP A NEEDLE, FIND PI. PART 2",
+"voices": {
+"n": "deep",
+"b": "frman"
+},
+"lines": [
+{
+"who": "n",
+"text": "Part two. Buffon's *needle*.",
+"files": [
+"deep_3d9b17ea4220"
+]
+},
+{
+"who": "n",
+"text": "Here's a trick. Instead of the chance, count *crossings*. Our needle can cross a crack zero times, or once. So its average number of crossings is the same as the *chance*.",
+"files": [
+"deep_46213006c51c"
+]
+},
+{
+"who": "n",
+"text": "Now bend the needle. A bent needle is just two straight bits joined together. And its average crossings is the average for each bit, added *up*.",
+"files": [
+"deep_902756406cfd"
+]
+},
+{
+"who": "n",
+"text": "So the average only depends on the *length*, not the shape. Twice as long, twice as many crossings.",
+"files": [
+"deep_bd33e290b03b"
+]
+},
+{
+"who": "n",
+"text": "Now bend a wire into a circle, exactly as wide as one board. Drop it anywhere, and it crosses the cracks exactly *twice*. Every *time*.",
+"files": [
+"deep_d8cc80a0bcd5"
+]
+},
+{
+"who": "n",
+"text": "That circle is pi boards long. So pi boards of wire gives two crossings, on *average*.",
+"files": [
+"deep_f46f8b4cac0f"
+]
+},
+{
+"who": "n",
+"text": "Our needle is one board long. So it gives two divided by pi crossings. About {nought point six four|0.64}.",
+"files": [
+"deep_8f04291761fb"
+]
+},
+{
+"who": "n",
+"text": "So the chance is two over pi. About sixty four per *cent*.",
+"files": [
+"deep_15a8b8781ddb"
+]
+},
+{
+"who": "n",
+"text": "Drop enough needles, count the crossings, and you can work out *pi*.",
+"files": [
+"deep_afe051ee24fc"
+]
+},
+{
+"who": "n",
+"text": "Lazzarini's answer was three hundred and fifty five, over a hundred and thirteen. That's pi to six decimal places. Suspiciously *perfect*.",
+"files": [
+"deep_7b21e581acda"
+]
+},
+{
+"who": "b",
+"text": "Three thousand four hundred and eight needles. And not *one* more.",
+"files": [
+"frman_cf68add3d1e4"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for problems like this. Comment *SimplyTK* for the link.",
+"files": [
+"deep_ba6c0abc9a77"
+]
+}
+]
+},
+{
+"id": "OL12A",
+"slug": "putnam-2002-a2-part-1",
+"firm": "Putnam 2002",
+"title": "FIVE DOTS ON A BALL. PART 1",
+"voices": {
+"n": "southern"
+},
+"lines": [
+{
+"who": "n",
+"text": "The Putnam is America's hardest maths exam for university students. By {twenty twenty one|2021}, in more than eighty years, only five people had ever got full marks. Can you solve this one?",
+"files": [
+"southern_79b6b3dc20d2"
+]
+},
+{
+"who": "n",
+"text": "In {two thousand and two|2002}, this one was on the *first* paper.",
+"files": [
+"southern_1184e30dfeb3"
+]
+},
+{
+"who": "n",
+"text": "Put any five dots on a ball. Prove that some half of the ball holds at least *four* of them.",
+"files": [
+"southern_f06da68da3e2"
+]
+},
+{
+"who": "n",
+"text": "A half means you slice the ball straight through the centre. And each half *includes* the circle where you cut. So a dot on the cut counts for both halves.",
+"files": [
+"southern_d445a16ede2c"
+]
+},
+{
+"who": "n",
+"text": "Try three dots on a circle. Some half of the circle always holds two of them. That one's easy.",
+"files": [
+"southern_9b73ef95155d"
+]
+},
+{
+"who": "n",
+"text": "But five on a ball is harder. Slice it at random, and the dots might split three and *two*.",
+"files": [
+"southern_ad13f0569361"
+]
+},
+{
+"who": "n",
+"text": "And four isn't always possible for *four* dots. Put four dots at the corners of a perfect pyramid inside the ball. Every half misses at least one.",
+"files": [
+"southern_0e1ed444d49b"
+]
+},
+{
+"who": "n",
+"text": "So why does five always work?",
+"files": [
+"southern_1342a1e532ad"
+]
+},
+{
+"who": "n",
+"text": "Pause here and have a go. Comment how you'd slice it.",
+"files": [
+"southern_eb6c958ea6b8"
+]
+},
+{
+"who": "n",
+"text": "Part two has the solution. Follow so you don't miss it.",
+"files": [
+"southern_0f982820392c"
+]
+}
+]
+},
+{
+"id": "OL12B",
+"slug": "putnam-2002-a2-part-2",
+"firm": "Putnam 2002",
+"title": "FIVE DOTS ON A BALL. PART 2",
+"voices": {
+"n": "southern",
+"q": "mark"
+},
+"lines": [
+{
+"who": "n",
+"text": "Part two. Five dots on a *ball*.",
+"files": [
+"southern_31650b65238d"
+]
+},
+{
+"who": "n",
+"text": "Pick any two of the five dots. There's always a slice through the centre that goes through *both* of them.",
+"files": [
+"southern_e27e864e0dde"
+]
+},
+{
+"who": "n",
+"text": "Those two dots are on the cut. So they count for *both* halves.",
+"files": [
+"southern_8a1ba2b7d740"
+]
+},
+{
+"who": "n",
+"text": "Now the other three dots. Each one's in one half or the other, or on the cut, which counts for both.",
+"files": [
+"southern_f077095dbef8"
+]
+},
+{
+"who": "n",
+"text": "Three dots, two halves. So one half must get at least *two* of them.",
+"files": [
+"southern_34d2385e623d"
+]
+},
+{
+"who": "n",
+"text": "That half has the two dots on the cut, plus at least two more. *Four*. Done.",
+"files": [
+"southern_5bb80f9b1a06"
+]
+},
+{
+"who": "n",
+"text": "The whole trick was choosing *where* to cut. Not at random. Through two of the dots.",
+"files": [
+"southern_41bc5a4f1d02"
+]
+},
+{
+"who": "n",
+"text": "And remember the pyramid from part one? Four dots at its corners, and no half holds all four. Because the centre's inside the pyramid.",
+"files": [
+"southern_a90d6c05fb44"
+]
+},
+{
+"who": "n",
+"text": "Any half that held all four would have to hold the centre on its edge, with every dot on the cut. And four corners of a pyramid can't all sit on one circle.",
+"files": [
+"southern_9adcf31646d0"
+]
+},
+{
+"who": "q",
+"text": "Two dots on the line. That's not cheating. That's just *thinking*.",
+"files": [
+"mark_44fe7758f624"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now practise the next one at simplytk.com. Comment *SimplyTK* for the link.",
+"files": [
+"southern_aacca1f9e794"
+]
+}
+]
+},
+{
+"id": "OL13A",
+"slug": "lion-and-man-part-1",
+"firm": "Cambridge",
+"title": "CAN THE LION CATCH HIM? PART 1",
+"voices": {
+"n": "scot"
+},
+"lines": [
+{
+"who": "n",
+"text": "For years, everyone thought this one had an obvious answer. Then a Cambridge mathematician proved them all wrong. Can *you*?",
+"files": [
+"scot_6390e020caec"
+]
+},
+{
+"who": "n",
+"text": "Richard Rado asked it in the *nineteen twenties*. And John Littlewood, at Cambridge, put it in his famous book of maths puzzles.",
+"files": [
+"scot_201d803aea36"
+]
+},
+{
+"who": "n",
+"text": "A lion and a man are in a round arena, with a wall all the way round. They both run at exactly the same top speed. And they can always see each *other*.",
+"files": [
+"scot_5c44fbb52c76"
+]
+},
+{
+"who": "n",
+"text": "Can the lion always catch the *man*?",
+"files": [
+"scot_516417b13272"
+]
+},
+{
+"who": "n",
+"text": "Most people say yes. Here's the lion's plan. Go to the centre. Then always stay on the straight line from the centre, out to the *man*.",
+"files": [
+"scot_1cbbcec075ce"
+]
+},
+{
+"who": "n",
+"text": "If the man runs round the edge, the lion's circle is smaller than his. So the lion keeps up easily, and slowly moves out *towards* him.",
+"files": [
+"scot_f0332098c828"
+]
+},
+{
+"who": "n",
+"text": "It looks like the lion always closes in. For years, *everyone* agreed.",
+"files": [
+"scot_54ee7caea894"
+]
+},
+{
+"who": "n",
+"text": "Pause here, and comment how the man could survive.",
+"files": [
+"scot_94e4805516ba"
+]
+},
+{
+"who": "n",
+"text": "Part two shows how he does it. Follow so you don't miss it.",
+"files": [
+"scot_317a90bed21c"
+]
+}
+]
+},
+{
+"id": "OL13B",
+"slug": "lion-and-man-part-2",
+"firm": "Cambridge",
+"title": "CAN THE LION CATCH HIM? PART 2",
+"voices": {
+"n": "scot",
+"q": "rp"
+},
+"lines": [
+{
+"who": "n",
+"text": "Part two. The lion and the *man*.",
+"files": [
+"scot_8da22d5ecb4c"
+]
+},
+{
+"who": "n",
+"text": "The escape was found by another Cambridge mathematician, Abram *Besicovitch*.",
+"files": [
+"scot_f01e9344f4c7"
+]
+},
+{
+"who": "n",
+"text": "The man runs in short straight bursts. In each burst, he runs at right angles to the line between him and the *lion*.",
+"files": [
+"scot_2ed8025a85fa"
+]
+},
+{
+"who": "n",
+"text": "Why does that work? When he's run a distance, he's further than that distance from where the lion was. And the lion can only run the same distance. So it can't be where he is, during that *burst*.",
+"files": [
+"scot_5133b6482fb7"
+]
+},
+{
+"who": "n",
+"text": "Then he picks a new direction, at right angles again, and goes. He always picks the way that doesn't take him closer to the *wall*.",
+"files": [
+"scot_c1c0b695531d"
+]
+},
+{
+"who": "n",
+"text": "The bursts get shorter. A half, then a third, then a quarter, a fifth, and so *on*.",
+"files": [
+"scot_8de3f8647533"
+]
+},
+{
+"who": "n",
+"text": "Two facts make it work. One. Add up a half, a third, a quarter, and so on, forever, and the total never stops growing. So he can keep running *forever*.",
+"files": [
+"scot_e3cb1f2b5b82"
+]
+},
+{
+"who": "n",
+"text": "Two. Because he runs sideways, never outwards, each burst only pushes him out from the centre a tiny bit. The bits add up like a quarter, plus a ninth, plus a sixteenth. And that, forever, stays below *one*.",
+"files": [
+"scot_05de95aedcb3"
+]
+},
+{
+"who": "n",
+"text": "So he starts near enough to the middle, keeps running forever, and never reaches the *wall*.",
+"files": [
+"scot_c0165e95fcd8"
+]
+},
+{
+"who": "n",
+"text": "The lion gets close. It never *catches* him.",
+"files": [
+"scot_7035925a997f"
+]
+},
+{
+"who": "q",
+"text": "Sounds lovely. I'd still rather not *test* it.",
+"files": [
+"rp_ce68d63de74f"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for problems like this. Comment *SimplyTK* for the link.",
+"files": [
+"scot_3e04f2794957"
+]
+}
+]
 }
 ]

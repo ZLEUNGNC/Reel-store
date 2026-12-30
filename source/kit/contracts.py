@@ -36,6 +36,15 @@ for i, s in S.items():
         if not re.search(r'Comment \*?(SimplyTK|Climb)\*?', ' '.join(L[-2:])): no(i, 'no comment ask at the end')
         if 'Climb' in s['firm'] or 'climb' in s['slug']:
             if 'Comment *Climb* for an invite.' not in L[-1]: no(i, 'Climb reels end "Comment *Climb* for an invite."')
+for i, s in S.items():
+    L = [l['text'] for l in s['lines']]; P = [plain(t) for t in L]
+    if re.fullmatch(r'OL\d\d[AB]', i):
+        if i.endswith('A'):
+            if 'Can ' not in ' '.join(P[:2]): no(i, 'part one must open with the hook, then "Can you...?" in the first two lines')
+            if L[-1] != "Part two has the full solution. Follow so you don't miss it." and not re.fullmatch(r"Part two .+\. Follow so you don't miss it\.", L[-1]): no(i, "part one must end: Part two ... Follow so you don't miss it.")
+        else:
+            if not L[0].startswith('Part two.'): no(i, 'part two must open "Part two."')
+            if not L[-1].endswith('Comment *SimplyTK* for the link.'): no(i, 'part two must end with the SimplyTK comment line')
 TZ = {}
 for b in sorted(os.listdir('kit/short')):
     f = f'kit/short/{b}/info.json'
