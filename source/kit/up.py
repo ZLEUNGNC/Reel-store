@@ -33,6 +33,32 @@ def upload(files, qr, log=print, pull=False):
         batch.append(i); size += s
     push(); return done
 
+def seconds(p): return float(json.loads(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'json', p], capture_output=True, text=True).stdout)['format']['duration'])
+def lengths(text, dur):
+    """tracker.csv's text (UTF-8 with a mark at the start, Windows line ends) with the length column filled in for {id: seconds}.
+    Returns (new text, [ids changed], [ids without a row]). Nothing else in the file changes"""
+    import csv, io
+    rows = list(csv.reader(io.StringIO(text.lstrip('\ufeff'), newline=''))); n = rows[0].index('length'); seen = set(); ch = []
+    for r in rows[1:]:
+        if r and r[0] in dur:
+            seen.add(r[0]); v = f'{round(dur[r[0]])}s'
+            if r[n] != v: r[n] = v; ch.append(r[0])
+    o = io.StringIO(newline=''); csv.writer(o, lineterminator='\r\n').writerows(rows); return ('\ufeff' if text.startswith('\ufeff') else '') + o.getvalue(), ch, sorted(set(dur) - seen)
+def tracker(files, qr):
+    "the lengths of the videos just uploaded, straight into tracker.csv, in a commit of its own (ZL 30 Dec 23:07). Works from the newest tracker each time, so it never undoes somebody else's edit"
+    g = lambda *a: subprocess.run(['git', '-C', qr, *a], capture_output=True, text=True); dur = {i: seconds(p) for i, p in files.items()}; f = os.path.join(qr, 'tracker.csv'); err = ''
+    for k in range(4):
+        r = g('pull', '-q', '--rebase', 'origin', 'quant-reels')
+        if r.returncode: g('rebase', '--abort'); return ['tracker: not updated, could not get the newest one: ' + r.stderr[-160:]]
+        with open(f, encoding='utf-8', newline='') as h: new, ch, no = lengths(h.read(), dur)
+        note = [f"tracker: no row yet for {' '.join(no)}"] if no else []
+        if not ch: return ['tracker: lengths were right already'] * (len(no) < len(dur)) + note
+        with open(f, 'w', encoding='utf-8', newline='') as h: h.write(new)
+        g('commit', '-q', '-m', 'Tracker: lengths of ' + ' '.join(ch), '--', 'tracker.csv'); r = g('push', '-q', 'origin', 'quant-reels')
+        if r.returncode == 0: return [f"tracker: length filled in for {' '.join(ch)}"] + note
+        err = r.stderr[-160:]; g('reset', '-q', '--keep', 'HEAD~1'); time.sleep(4 * (k + 1))   # somebody pushed in between: take that first, then do it again
+    return ['tracker: not updated: ' + err]
+
 def listed():
     "gpu/upload.txt: ids of new reels that may go up as soon as they're made (one or more per line, # for notes)"
     p = os.path.join(R, 'gpu', 'upload.txt')
@@ -57,6 +83,8 @@ def auto(made, rep, qr=None, log=print):
         done = upload(go, qr, log=lambda m: out.append(m), pull=True)
         g('sparse-checkout', 'reapply')   # the copies leave the clone again once they're on GitHub
         out.append(f'{len(done)} of {len(go)} uploaded to GitHub')
+        try: out += tracker({i: go[i] for i in done}, qr)
+        except Exception as e: out.append('tracker: not updated: ' + str(e)[-200:])
     return out
 
 if __name__ == '__main__':
