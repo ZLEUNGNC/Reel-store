@@ -90,6 +90,10 @@ if __name__ == '__main__':
     try:   # variants cut from finished reels, music mixed again (kit/cut.py, reels/cuts.txt)
         for x in _cut.pending(OUT): print('cut:', x, flush=True)
     except Exception as e: print('cut step failed:', str(e)[-300:], flush=True)
+    try:   # plain copies of the videos listed in gpu/stage.txt, for checking from the cloud (kit/stage.py)
+        import stage
+        for x in stage.stage(OUT): print('stage:', x, flush=True)
+    except Exception as e: print('stage step failed:', str(e)[-300:], flush=True)
     try:   # a sorted copy of each batch, one folder per type, inside the finished folder (kit/sort.py)
         import sort
         for x in sort.sort(OUT): print('sorted:', x, flush=True)

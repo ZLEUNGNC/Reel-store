@@ -1,0 +1,2 @@
+# reel ids whose finished video the laptop keeps a plain copy of in finished/gpu/_stage (kit/stage.py), for checking from the cloud
+816 817 819 820 OL01AB OL05A OL05B
