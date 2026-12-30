@@ -106,22 +106,22 @@ n: Finding a good bet is only half the job. The other half is how much to *bet*.
 n: Here's a coin that lands heads sixty per cent of the time. Heads, you double your stake. Tails, you lose *it*.
 n: That's a great bet. So bet *everything*? One tails, and you've got *nothing*. Forever.
 n: Bet one per cent? You'll never go bust. But you'll get rich very, very *slowly*.
-n: The Kelly rule says: bet your edge. Sixty per cent minus forty per cent. That's *twenty* per cent of what you've got, every time.
+n: For this kind of bet, the Kelly rule says: bet your edge. Sixty per cent minus forty per cent. That's *twenty* per cent of what you've got, every time.
 n: Over a long time, that grows your money faster than any other fixed fraction.
-n: Real traders often bet *half* of Kelly. Because if you've got your edge slightly wrong, betting too much hurts much more than betting too *little*.
+n: Real traders often bet *half* of Kelly. Because if you've got your edge slightly wrong, betting too much is far riskier than betting too *little*.
 n: Comment *SimplyTK* for the practice questions.
 n: Next up: what is an option? Follow for part *nine*.
 
 # LT09 | lesson-what-is-an-option | CITADEL | WHAT IS AN OPTION?
 voices n=deep
 n: {Part nine of sixteen|Part 9 of 16} of becoming a quant *trader*.
-n: An option is the *right* to buy or sell something at a fixed price. But never the *duty*.
+n: Buying an option gives you the *right* to buy or sell something at a fixed price. But never the *duty*.
 n: A share costs a hundred pounds. You pay two pounds for an option to buy it at a hundred and ten, any time in the next month.
 n: If it shoots up to a hundred and thirty, you buy at a hundred and ten, and it's worth *twenty*. Minus your two. You're up *eighteen*.
 n: If it falls to ninety, you just don't use it. You lose your two pounds. And that's *all*.
 n: That's why people love them. The most you can lose is what you *paid*.
 n: This one's called a call. It's the right to *buy*.
-n: Pricing options is one of the biggest parts of a trader's day. And it starts with the expected value from *part one*.
+n: Pricing options is one of the biggest parts of an options trader's day. And it starts with the expected value from *part one*.
 n: Comment *SimplyTK* for the practice questions.
 n: Next up: what is a put? Follow for part *ten*.
 
@@ -197,7 +197,7 @@ n: {Part six of sixteen|Part 6 of 16} of becoming a quant *researcher*.
 n: The Sharpe ratio tells you how much return you get for each unit of *risk*.
 n: Fund A made twenty per cent last year. Fund B only made *ten*.
 n: Easy, A is better? Not yet. A swings around twenty per cent a year. B only swings *five*.
-n: To keep it simple, say cash pays nothing. The Sharpe ratio is the return, divided by the *swing*.
+n: To keep it simple, say cash pays nothing, and borrowing is free. The Sharpe ratio is the return, divided by the *swing*.
 n: Fund A: twenty divided by twenty. That's *one*. Fund B: ten divided by five. That's *two*.
 n: B is the better fund. You could borrow and put twice as much in it. Then you'd make twenty per cent, with only a ten per cent swing.
 n: Firms like Millennium judge strategies on this. Return alone means nothing without the *risk*.

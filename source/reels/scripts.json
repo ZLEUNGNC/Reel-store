@@ -79157,9 +79157,9 @@
 },
 {
 "who": "n",
-"text": "The Kelly rule says: bet your edge. Sixty per cent minus forty per cent. That's *twenty* per cent of what you've got, every time.",
+"text": "For this kind of bet, the Kelly rule says: bet your edge. Sixty per cent minus forty per cent. That's *twenty* per cent of what you've got, every time.",
 "files": [
-"deep_830cabf1ce9f"
+"deep_860b504aa77c"
 ]
 },
 {
@@ -79171,9 +79171,9 @@
 },
 {
 "who": "n",
-"text": "Real traders often bet *half* of Kelly. Because if you've got your edge slightly wrong, betting too much hurts much more than betting too *little*.",
+"text": "Real traders often bet *half* of Kelly. Because if you've got your edge slightly wrong, betting too much is far riskier than betting too *little*.",
 "files": [
-"deep_bba0f216e2f8"
+"deep_0bcdc01b7eec"
 ]
 },
 {
@@ -79210,9 +79210,9 @@
 },
 {
 "who": "n",
-"text": "An option is the *right* to buy or sell something at a fixed price. But never the *duty*.",
+"text": "Buying an option gives you the *right* to buy or sell something at a fixed price. But never the *duty*.",
 "files": [
-"deep_ea3538468159"
+"deep_1a0b1c4034de"
 ]
 },
 {
@@ -79252,9 +79252,9 @@
 },
 {
 "who": "n",
-"text": "Pricing options is one of the biggest parts of a trader's day. And it starts with the expected value from *part one*.",
+"text": "Pricing options is one of the biggest parts of an options trader's day. And it starts with the expected value from *part one*.",
 "files": [
-"deep_da0513cf4829"
+"deep_37ef97827048"
 ]
 },
 {
@@ -79724,9 +79724,9 @@
 },
 {
 "who": "n",
-"text": "To keep it simple, say cash pays nothing. The Sharpe ratio is the return, divided by the *swing*.",
+"text": "To keep it simple, say cash pays nothing, and borrowing is free. The Sharpe ratio is the return, divided by the *swing*.",
 "files": [
-"priya_52685fdb872a"
+"priya_8f97ef4dc790"
 ]
 },
 {
