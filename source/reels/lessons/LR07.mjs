@@ -7,6 +7,7 @@ const { G, B, R, C, S, T, D, rod, tube, texq, sign, N, rng, rr, fit, cl, lerp, e
 const GOLD = '#ffd23f', CREAM = '#fff3dc', TEAL = '#5fd8c8', RED = '#ff5a4e', INK = '#1b1626', BRASS = '#d0a548';
 const Y0 = 1.35, TOPY = 4.2, BW = 3.0;   // bins floor, where balls are let go, width of the bins
 const curve = (i, sd = 2.7) => Math.exp(-((i - 10) ** 2) / (2 * sd * sd));
+const MIRR = process.env.VARY === 'mirror';   // mirrored (kit/vary.py): right and left, crash and boom swap
 const MODES = {
   one: { n: 6, k: 5, d: .09, c: N(6, i => [70, 69, 71, 70, 68, 70][i]) },
   two: { n: 11, k: 3, d: .08, c: N(11, i => 9 * (6 - abs(i - 5))) },
@@ -56,7 +57,7 @@ export default {
         two: axis(p => N(11, i => p(String(i + 2), binX('two', i)))),
         ten: axis(p => [0, 5, 10, 15, 20].forEach(i => p(String(15 + i * 2), binX('ten', i)))),
         sd: axis(p => [['−2', 5], ['−1', 7.6], ['0', 10], ['+1', 12.4], ['+2', 15]].forEach(([t, i]) => p(t, binX('ten', i)))),
-        mkt: axis(p => { p('◄ CRASH', -1.1, '#c3271c'); p('NORMAL DAY', 0); p('BOOM ►', 1.1); }),
+        mkt: axis(p => { p(MIRR ? '◄ BOOM' : '◄ CRASH', -1.1, MIRR ? undefined : '#c3271c'); p('NORMAL DAY', 0); p(MIRR ? 'CRASH ►' : 'BOOM ►', 1.1, MIRR ? '#c3271c' : undefined); }),
       };
 
       // ---- the balls: a pool, each with a coat of every colour
@@ -86,9 +87,9 @@ export default {
       const bellTag = tag('BELL CURVE', 1.5, .34, 0, 3.5, { bg: CREAM, c: INK, font: 'Anton' });
       // line 5
       const STEPS = [1, -1, 1, 1, -1, 1, -1, 1, 1, 1];
-      const tally = N(11, k => { const m = tag(k ? STEPS.slice(0, k).map(v => v > 0 ? 'R' : 'L').join(' ') : '·', 1.7, .22, -.55, 3.15, { bg: INK, c: GOLD, font: 'Mono', z: .2 }); return m; });
+      const tally = N(11, k => { const m = tag(k ? STEPS.slice(0, k).map(v => v > 0 !== MIRR ? 'R' : 'L').join(' ') : '·', 1.7, .22, -.55, 3.15, { bg: INK, c: GOLD, font: 'Mono', z: .2 }); return m; });
       const tallyHead = tag('each peg: left or right', 1.7, .2, -.55, 3.42, { bg: CREAM, c: INK, z: .2 });
-      const total = tag('total: 7 R, 3 L', 1.15, .2, .95, 2.85, { bg: GOLD, c: INK, z: .2 });
+      const total = tag(MIRR ? 'total: 3 R, 7 L' : 'total: 7 R, 3 L', 1.15, .2, .95, 2.85, { bg: GOLD, c: INK, z: .2 });
       const demo = G(S(.075, GOLD + '!', 0, 0, 0, 2)); s.add(demo);
       const clt = tag('LOTS OF RANDOM PUSHES → A BELL', 2.7, .26, 0, 3.55, { bg: INK, c: '#fff', z: .2 });
       const fine = tag('(independent, none of them huge)', 1.9, .17, 0, 3.27, { bg: CREAM, c: INK, z: .2 });

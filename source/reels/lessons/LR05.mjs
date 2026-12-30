@@ -4,7 +4,8 @@ import { K, PR } from '../../core/player.mjs';
 import { lesson } from './_series.mjs';
 const { G, B, R, C, S, T, D, rod, setRod, tube, lathe, texq, sign, N, rng, rr, fit, wrap, cl, lerp, eio, eo, back, sin, cos, abs, PI, TAU, shade } = K;
 
-const BZ = -1.6, X = x => -1.45 + x / 15 * 2.9, Y = v => 1.3 + v / 14 * 2.35;
+const M = process.env.VARY === 'mirror' ? -1 : 1;   // mirrored (kit/vary.py): graphs still read from left to right
+const BZ = -1.6, X = x => M * (x / 15 * 2.9 - 1.45), Y = v => 1.3 + v / 14 * 2.35;
 const PX = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11.3, 12.3, 13.3, 14.3];
 const PY = [4.7, 2.5, 5.4, 6.9, 4.0, 6.7, 5.7, 8.9, 9.4, 7.0, 9.2, 9.9, 9.6, 11.0];
 // the straight line: least squares on the first ten
@@ -65,7 +66,7 @@ export default {
       const gS = rod([X(11.3), Y(PY[10]), BZ + .07], [X(11.3), Y(line(11.3)), BZ + .07], .03, '#38e08a!'), gW = rod([0, 0, 0], [0, 1, 0], .022, '#ff3a2a!'); s.add(gS, gW);
       const close = sign('CLOSE', .38, .15, { bg: '#1f7a45', c: '#fff', font: 'InterX' }, X(10.2), Y(11.2), BZ + .12), miles = sign('MILES OFF', .62, .17, { bg: '#c8202f', c: '#fff', font: 'InterX' }, X(13.6), Y(4.2), BZ + .12); s.add(close, miles);
       // the fitting-room curtain over the pins it has not seen
-      const curt = G(...N(8, i => C(.085, .095, Y(14) - Y(0) + .06, i % 2 ? '#8e1f35' : '#b02a44', i * .13, 0, 0, 10)), B(1.06, .07, .05, '#c9a04e', .455, Y(14) - Y(0) + .08)); s.add(curt);
+      const curt = G(...N(8, i => C(.085, .095, Y(14) - Y(0) + .06, i % 2 ? '#8e1f35' : '#b02a44', M * i * .13, 0, 0, 10)), B(1.06, .07, .05, '#c9a04e', M * .455, Y(14) - Y(0) + .08)); s.add(curt);
       const lab = (t, x, v, bg, wd = .8) => { const m = sign(t, wd, .2, { bg, c: '#fff', font: 'InterX' }, X(x), Y(v), BZ + .25); s.add(m); return m; };
       const build = lab('BUILD on this', 4.2, 12.7, '#24346b', 1.05), hid = lab('HIDDEN', 13, 6.6, '#1b1626', .7), good = lab('BRILLIANT ✓', 4.2, 1.7, '#1f7a45', 1.05), bad = lab('RUBBISH ✗', 13, 1.7, '#c8202f', .82);
       const stamp = sign('OVERFIT', 1.7, .55, { bg: '#f7efdc', c: '#c8202f', font: 'Anton', b: .06, bc: '#c8202f' }, 0, 2.55, BZ + .35); stamp.rz(.12); s.add(stamp);
@@ -103,7 +104,7 @@ export default {
         const mi = !reset && t >= w(5, 'miles') && t < w(6) - .1, mi2 = reset && t >= w(8, 'rubbish') && t < w(8, 'Throw'); gW.visible = mi || mi2; miles.visible = mi; if (gW.visible) setRod(gW, [X(11.3), Y(PY[10]), BZ + .07], [X(11.3), Y(Math.max(.25, wig(11.3))), BZ + .07]);
         // the curtain: draws across at "hide", pulls back at "seen"
         const cIn = eo((t - w(7, 'hide')) / .6), cOut = eio((t - w(7, 'seen')) / .7); curt.visible = reset && t >= w(7, 'hide') && cOut < 1;
-        curt.position.set(X(10.65) + (1 - cIn) * 1.2 + cOut * 1.3, Y(0), BZ + .13); curt.scale.x = Math.max(.05, 1 - .85 * cOut);
+        curt.position.set(X(10.65) + M * ((1 - cIn) * 1.2 + cOut * 1.3), Y(0), BZ + .13); curt.scale.x = Math.max(.05, 1 - .85 * cOut);
         build.visible = t >= w(7, 'Build') && t < w(8); hid.visible = curt.visible && t >= w(7, 'hide') + .5 && cOut < .2;
         good.visible = t >= w(8, 'brilliant') && t < w(8, 'Throw'); bad.visible = t >= w(8, 'rubbish') && t < w(8, 'Throw');
         stamp.visible = t >= w(8, 'overfit') && t < w(8, 'Throw'); if (stamp.visible) stamp.scale.setScalar(Math.max(.01, back((t - w(8, 'overfit')) / .22)));

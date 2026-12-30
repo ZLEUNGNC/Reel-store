@@ -62,7 +62,7 @@ export default {
       const arrows = A.map(([at, b, side, dy, jx]) => {
         const col = side > 0 ? '#35c46a' : '#ff5a4a';
         const m = G(rod([0, 0, 0], [0, 0, .5], .016, '#e8d0a0'), S(.038, col + '!', 0, 0, .01, 1), ...[0, 1, 2].map(i => poly([[0, 0], [.09, .06], [.09, .14], [0, .12]], .008, col, 0, 0, 0).rx(PI / 2).at(0, 0, .5).rz(i * TAU / 3))); s.add(m);
-        const from = new THREE.Vector3(TX[b] < 0 ? -.72 : .72, 1.4, .75), to = new THREE.Vector3(TX[b] + side * DX[b] + jx, TY + dy, TZ + .03), dir = from.clone().sub(to).normalize();
+        const from = new THREE.Vector3(TX[b] < 0 ? -.72 : .72, 1.4, .75), to = new THREE.Vector3(TX[b] + (process.env.VARY === 'mirror' ? -1 : 1) * (side * DX[b] + jx), TY + dy, TZ + .03), dir = from.clone().sub(to).normalize();
         m.quaternion.setFromUnitVectors(UP, dir);
         return { m, at, from, to };
       });

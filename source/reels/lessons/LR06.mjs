@@ -4,7 +4,8 @@ import { K, PR } from '../../core/player.mjs';
 import { lesson } from './_series.mjs';
 const { G, B, R, C, S, T, D, rod, setRod, poly, texq, sign, block, N, rng, rr, fit, cl, lerp, eio, eo, back, sin, cos, abs, PI, TAU } = K;
 
-const X0 = -1.7, X1 = 1.45, U = .04, SEG = 60, RED = '#ff4b4b', BLUE = '#2f8cff';
+const M = process.env.VARY === 'mirror' ? -1 : 1;   // mirrored (kit/vary.py): graphs still read from left to right
+const X0 = -1.7 * M, X1 = 1.45 * M, U = .04, SEG = 60, RED = '#ff4b4b', BLUE = '#2f8cff';
 const RIDE = { a: { base: 3.65, ret: 20, sw: 20, z: -.5, c: RED }, b: { base: 2.5, ret: 10, sw: 5, z: .1, c: BLUE } };
 const px = u => lerp(X0, X1, u), py = (r, u, k = 1) => r.base + U * k * (r.ret * u + r.sw * sin(u * TAU * 2.5));
 const trend = (r, u, k = 1) => r.base + U * k * r.ret * u;
@@ -37,15 +38,15 @@ export default {
           rails.forEach((q, i) => q.forEach((m, j) => { const a = P(i / SEG), b = P((i + 1) / SEG); const dz = j ? -.08 : .08; setRod(m, [a[0], a[1], a[2] + dz], [b[0], b[1], b[2] + dz]); }));
           ties.forEach((m, i) => { const p = P(i / SEG); m.position.set(p[0], p[1] - .035, p[2]); });
           posts.forEach((m, i) => { const p = P((i + .5) / 8); setRod(m, [p[0], 0, p[2] - .12], [p[0], p[1] - .03, p[2] - .06]); });
-          dash.forEach((m, i) => { const u = (i + .5) / 22; m.position.set(px(u), trend(r, u, k) - .008, r.z + .16); m.rotation.z = Math.atan2(U * k * r.ret, X1 - X0); });
+          dash.forEach((m, i) => { const u = (i + .5) / 22; m.position.set(px(u), trend(r, u, k) - .008, r.z + .16); m.rotation.z = M * Math.atan2(U * k * r.ret, Math.abs(X1 - X0)); });
           level.forEach((m, i) => m.position.set(px((i + .5) / 24), r.base - .006, r.z + .13));
         }, show(dashOn, levelOn) { dash.forEach(m => m.visible = dashOn); level.forEach(m => m.visible = levelOn); } };
       };
       const A = make(RIDE.a, '#8a6a86'), Bq = make(RIDE.b, '#6a7aa0');
       // letters on the start platforms
-      const tagA = sign('A', .34, .34, { bg: RED, c: '#fff', font: 'Anton' }, X0 - .16, RIDE.a.base - .17, -.3), tagB = sign('B', .34, .34, { bg: BLUE, c: '#fff', font: 'Anton' }, X0 - .16, RIDE.b.base - .17, .3); s.add(tagA, tagB);
+      const tagA = sign('A', .34, .34, { bg: RED, c: '#fff', font: 'Anton' }, X0 - .16 * M, RIDE.a.base - .17, -.3), tagB = sign('B', .34, .34, { bg: BLUE, c: '#fff', font: 'Anton' }, X0 - .16 * M, RIDE.b.base - .17, .3); s.add(tagA, tagB);
       // how far each one finished above where it started
-      const rise = (r, k, label) => { const y = r.base + U * k * r.ret, a = G(rod([X1 + .1, r.base, r.z + .15], [X1 + .1, y, r.z + .15], .022, '#1b1626'), poly([[-.08, 0], [.08, 0], [0, .11]], .03, '#1b1626', X1 + .1, y - .08, r.z + .15)); const l = sign(label, .5, .22, { bg: '#ffd23f', font: 'InterX' }, X1 + .25, y + .06, r.z + .2); s.add(a, l); return [a, l]; };
+      const rise = (r, k, label) => { const y = r.base + U * k * r.ret, a = G(rod([X1 + .1 * M, r.base, r.z + .15], [X1 + .1 * M, y, r.z + .15], .022, '#1b1626'), poly([[-.08, 0], [.08, 0], [0, .11]], .03, '#1b1626', X1 + .1 * M, y - .08, r.z + .15)); const l = sign(label, .5, .22, { bg: '#ffd23f', font: 'InterX' }, X1 + .25 * M, y + .06, r.z + .2); s.add(a, l); return [a, l]; };
       const rA = rise(RIDE.a, 1, '+20%'), rB = rise(RIDE.b, 1, '+10%'), rB2 = rise(RIDE.b, 2, '+20%');
       // the swing: from the middle path to the top of a hump
       const swing = (r, k, label, u = .5) => { const y0 = trend(r, u, k), y1 = py(r, u, k), ly = y1 < y0 ? y1 - .16 : y1 + .15; const g = G(rod([px(u), y0, r.z + .22], [px(u), y1, r.z + .22], .02, '#ffd23f!'), B(.14, .025, .02, '#ffd23f!', px(u), y0, r.z + .22), B(.14, .025, .02, '#ffd23f!', px(u), y1 - .02, r.z + .22)); const l = sign(label, .86, .19, { bg: '#1b1626', c: '#ffd23f', font: 'InterX' }, px(u), ly, r.z + .28); s.add(g, l); return [g, l]; };
@@ -83,7 +84,7 @@ export default {
         const k = 1 + eio((t - w(7, 'twice')) / .9);
         A.draw(1); Bq.draw(k);
         A.show(t >= w(4, 'swings') - .1, t >= w(3, 'twenty')); Bq.show(t >= w(4, 'five') - .1, t >= w(3, 'ten'));
-        for (const [ride, q, sp, k_] of [[A, 0, .2, 1], [Bq, .45, .16, k]]) ride.train.forEach((m, i) => { const u = (((t * sp + q - i * .075) % 1) + 1) % 1, y = py(ride.r, u, k_), y2 = py(ride.r, u + .004, k_); m.position.set(px(u), y + .02, ride.r.z); m.rotation.z = Math.atan2(y2 - y, (X1 - X0) * .004); });
+        for (const [ride, q, sp, k_] of [[A, 0, .2, 1], [Bq, .45, .16, k]]) ride.train.forEach((m, i) => { const u = (((t * sp + q - i * .075) % 1) + 1) % 1, y = py(ride.r, u, k_), y2 = py(ride.r, u + .004, k_); m.position.set(px(u), y + .02, ride.r.z); m.rotation.z = M * Math.atan2(y2 - y, Math.abs(X1 - X0) * .004); });
         const two = t >= w(7, 'twice') + .8;
         rA.forEach(m => m.visible = t >= w(3, 'twenty')); rB.forEach(m => m.visible = t >= w(3, 'ten') && t < w(7, 'twice')); rB2.forEach(m => m.visible = two && t >= w(7, 'twenty'));
         wA.forEach(m => m.visible = t >= w(4, 'swings') && t < w(5)); wB.forEach(m => m.visible = t >= w(4, 'five') && t < w(5));

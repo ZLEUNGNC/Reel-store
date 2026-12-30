@@ -4,7 +4,8 @@ import { K, PR } from '../../core/player.mjs';
 import { lesson } from './_series.mjs';
 const { G, B, R, C, S, T, D, rod, setRod, texq, sign, wedge, N, rng, rr, fit, cl, lerp, eio, eo, back, sin, cos, abs, PI, TAU } = K;
 
-const XH = h => -1.2 + h / 12 * 2.45, YS = v => 1.3 + (v - 35) / 42 * 2.2, BZ = -1.6;
+const M = process.env.VARY === 'mirror' ? -1 : 1;   // mirrored (kit/vary.py): graphs still read from left to right
+const XH = h => .025 + M * (h / 12 * 2.45 - 1.225), YS = v => 1.3 + (v - 35) / 42 * 2.2, BZ = -1.6;
 const RES = [6, -6, -6, 6, -7, 7, 7, -7, 5, -5, -5, 5];            // sums to zero and does not lean with x, so the best line is exactly 45 + 2h
 const PTS = RES.map((r, i) => [i + 1, 45 + 2 * (i + 1) + r]);
 const lineY = (b, h) => 58 + b * (h - 6.5);                          // every line goes through the middle of the cloud
@@ -38,13 +39,13 @@ export default {
       // ---- the graph board on two posts
       s.add(...[-1, 1].map(q => B(.14, 3.75, .14, '#6b4a30', q * 1.66, 0, BZ - .1)), B(3.3, 2.75, .08, '#8a5a34', 0, .9, BZ - .1), B(3.14, 2.6, .04, '#f6efd9', 0, .98, BZ - .05));
       for (let h = 0; h <= 12; h += 2) s.add(B(.008, YS(77) - YS(35), .006, '#b9cfa4', XH(h), YS(35), BZ - .022));
-      for (let v = 35; v <= 75; v += 10) s.add(B(XH(12) - XH(0), .008, .006, '#b9cfa4', (XH(0) + XH(12)) / 2, YS(v), BZ - .022));
-      s.add(B(XH(12) - XH(0) + .1, .03, .02, '#2b3a22', (XH(0) + XH(12)) / 2, YS(35) - .015, BZ - .01), B(.03, YS(76) - YS(35), .02, '#2b3a22', XH(0), YS(35), BZ - .01));
+      for (let v = 35; v <= 75; v += 10) s.add(B(2.45, .008, .006, '#b9cfa4', (XH(0) + XH(12)) / 2, YS(v), BZ - .022));
+      s.add(B(2.55, .03, .02, '#2b3a22', (XH(0) + XH(12)) / 2, YS(35) - .015, BZ - .01), B(.03, YS(76) - YS(35), .02, '#2b3a22', XH(0), YS(35), BZ - .01));
       const small = (t, x, y, wd = .2) => sign(t, wd, .13, { bg: '#f6efd9', c: '#2b3a22', font: 'InterX', d: 0 }, x, y, BZ - .005);
-      s.add(small('0', XH(0), YS(35) - .1), small('5', XH(5), YS(35) - .1), small('10', XH(10), YS(35) - .1), small('50', XH(0) - .09, YS(50), .13), small('70', XH(0) - .09, YS(70), .13));
+      s.add(small('0', XH(0), YS(35) - .1), small('5', XH(5), YS(35) - .1), small('10', XH(10), YS(35) - .1), small('50', XH(0) - .09 * M, YS(50), .13), small('70', XH(0) - .09 * M, YS(70), .13));
       const sun = () => s.tNow < w(3, 'Plot');
       const xl = texq(2.3, .2, (g, W, H) => { g.fillStyle = '#f6efd9'; g.fillRect(0, 0, W, H); g.fillStyle = '#1f5a2a'; g.textAlign = 'center'; g.textBaseline = 'middle'; const q = sun() ? 'HOURS OF SUN →' : 'HOURS OF REVISION →'; fit(g, q, W * .96, H * .8, 'InterX'); g.fillText(q, W / 2, H / 2); }, .08, 1.07, BZ - .002, 0, { key: t => (s.tNow = t) < w(3, 'Plot') ? 0 : 1, res: 320 });
-      const yl = texq(1.7, .15, (g, W, H) => { g.fillStyle = '#f6efd9'; g.fillRect(0, 0, W, H); g.fillStyle = '#1f5a2a'; g.textAlign = 'center'; g.textBaseline = 'middle'; const q = sun() ? 'PLANT HEIGHT →' : 'TEST SCORE →'; fit(g, q, W * .96, H * .8, 'InterX'); g.fillText(q, W / 2, H / 2); }, -1.47, 2.45, BZ - .002, 0, { key: t => (s.tNow = t) < w(3, 'side') ? 0 : 1, res: 320 }).rz(PI / 2);
+      const yl = texq(1.7, .15, (g, W, H) => { g.fillStyle = '#f6efd9'; g.fillRect(0, 0, W, H); g.fillStyle = '#1f5a2a'; g.textAlign = 'center'; g.textBaseline = 'middle'; const q = sun() ? 'PLANT HEIGHT →' : 'TEST SCORE →'; fit(g, q, W * .96, H * .8, 'InterX'); g.fillText(q, W / 2, H / 2); }, M < 0 ? 1.52 : -1.47, 2.45, BZ - .002, 0, { key: t => (s.tNow = t) < w(3, 'side') ? 0 : 1, res: 320 }).rz(PI / 2);
       s.add(xl, yl);
       // the dots: tomatoes
       const dots = PTS.map(([h, v], i) => { const m = G(S(.052, '#d8323c', 0, 0, 0, 1), ...[0, 1, 2].map(k => C(0, .016, .04, '#2f7d3e', 0, .03, .03, 5).rz((k - 1) * .9))).at(XH(h), YS(v), BZ + .03); s.add(m); return m; });
@@ -57,7 +58,7 @@ export default {
       const squares = PTS.map(() => { const g = G(B(1, 1, .006, '#ff5a4a@.3'), B(1, .04, .012, '#c8202f'), B(1, .04, .012, '#c8202f', 0, .96), B(.04, 1, .012, '#c8202f', -.48), B(.04, 1, .012, '#c8202f', .48)); s.add(g); return g; });
       // slope step and the read-off
       const step = G(rod([XH(6), YS(57), BZ + .1], [XH(7), YS(57), BZ + .1], .018, '#e8802c'), rod([XH(7), YS(57), BZ + .1], [XH(7), YS(59), BZ + .1], .018, '#d8323c')); s.add(step);
-      const s1 = sign('+1 hour', .24, .08, { bg: '#e8802c', c: '#fff', font: 'InterX' }, XH(6.5), YS(57) - .07, BZ + .13), s2 = sign('+2 marks', .27, .08, { bg: '#d8323c', c: '#fff', font: 'InterX' }, XH(7) + .17, YS(58), BZ + .13); s.add(s1, s2);
+      const s1 = sign('+1 hour', .24, .08, { bg: '#e8802c', c: '#fff', font: 'InterX' }, XH(6.5), YS(57) - .07, BZ + .13), s2 = sign('+2 marks', .27, .08, { bg: '#d8323c', c: '#fff', font: 'InterX' }, XH(7) + .17 * M, YS(58), BZ + .13); s.add(s1, s2);
       const up = N(9, i => B(.03, .08, .01, '#111a2a', XH(10), lerp(YS(35), YS(65), i / 9), BZ + .09)), across = N(13, i => B(.1, .03, .01, '#111a2a', lerp(XH(10), XH(0), (i + .5) / 13), YS(65) - .015, BZ + .09)); s.add(up, across);
       const hit = S(.07, '#ffd23f!', XH(10), YS(65), BZ + .12, 1); s.add(hit);
       const ten = sign('10 h', .3, .15, { bg: '#111a2a', c: '#fff', font: 'InterX' }, XH(10), YS(35) + .12, BZ + .12), ans = sign('65 marks', .66, .23, { bg: '#ffd23f', font: 'InterX' }, XH(2.6), YS(65) + .14, BZ + .12); s.add(ten, ans);
@@ -116,7 +117,7 @@ export default {
           const ly = YS(lineY(b, h)), py = YS(v), q = eo((t - meas - i * .08) / .3);
           gaps[i].visible = show && t >= meas + i * .08; setRod(gaps[i], [XH(h), ly, BZ + .075], [XH(h), lerp(ly, py, Math.max(.02, q)), BZ + .075]);
           const side = abs(py - ly), m = squares[i], a = eo((t - sq - i * .06) / .35); m.visible = show && t >= sq + i * .06 && side > .01;
-          m.position.set(XH(h) + (h > 9 ? -1 : 1) * side * a / 2, Math.min(ly, py), BZ + .012 + i * .0015); m.scale.set(Math.max(.01, side * a), Math.max(.01, side), 1);
+          m.position.set(XH(h) + M * (h > 9 ? -1 : 1) * side * a / 2, Math.min(ly, py), BZ + .012 + i * .0015); m.scale.set(Math.max(.01, side * a), Math.max(.01, side), 1);
         });
         step.visible = t >= w(7, 'two') && t < w(8); s1.visible = step.visible && t >= w(7, 'extra'); s2.visible = step.visible && t >= w(7, 'two#2');
         const p = t >= w(8, 'ten') && t < w(9); ten.visible = p; up.forEach((m, i) => m.visible = p && t >= w(8, 'ten') + i * .04); across.forEach((m, i) => m.visible = t >= w(8, 'Read') + i * .045 && t < w(9)); hit.visible = t >= w(8, 'Read') && t < w(9); ans.visible = t >= w(8, 'line') && t < w(9);

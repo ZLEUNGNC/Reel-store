@@ -2,6 +2,7 @@
 // the old front pages laid out on the desk and seen from above (the companies that went bust), and a blind over the future.
 import { K, PR } from '../../core/player.mjs';
 import { lesson } from './_series.mjs';
+const M = process.env.VARY === 'mirror' ? -1 : 1;   // mirrored (kit/vary.py): graphs still read from left to right
 const { G, B, R, C, S, T, D, rod, tube, texq, sign, N, rng, rr, fit, cl, lerp, eio, eo, ei, back, sin, cos, abs, PI, TAU } = K;
 
 const INK = '#231c18', PAPER = '#efe4c8', RED = '#d3342b', GOLD = '#ffd23f', GREEN = '#1f8a4c';
@@ -43,7 +44,7 @@ export default {
         txt(g, '2006', W * .12, H * .93, H * .055, INK, 'Mono'); txt(g, '2026', W * .9, H * .93, H * .055, INK, 'Mono');
       };
       const boardA = texq(2.3, 1.9, chart(0), 0, 2.28, -1.39, 0, { res: 330 }), boardB = texq(2.3, 1.9, chart(1), 0, 2.28, -1.385, 0, { res: 330 }); s.add(boardA, boardB);
-      const P = (u, v) => [-1.0 + 2.0 * u, 1.62 + 1.2 * v, -1.35];
+      const P = (u, v) => [M * (2.0 * u - 1), 1.62 + 1.2 * v, -1.35];
       const line = (V, c) => V.slice(1).map((v, i) => { const m = rod(P(i / (V.length - 1), V[i]), P((i + 1) / (V.length - 1), v), .022, c); s.add(m); return m; });
       const honest = line([.08, .14, .1, .22, .2, .3, .27, .36, .42, .38, .5, .55, .52, .62], GREEN + '!');
       const cheat = line([.05, .1, .18, .24, .33, .4, .47, .56, .64, .7, .8, .86, .94, 1.0], '#2fbf66!');
@@ -58,9 +59,9 @@ export default {
       const hh = G(B(.05, .24, .01, INK, 0, -.03, 0)).at(4, 2.95, -1.34), mh = G(B(.03, .36, .01, RED, 0, -.04, 0)).at(4, 2.95, -1.33); s.add(hh, mh, S(.035, INK, 4, 2.95, -1.32, 1));
       const rail = G(rod([2.9, 1.75, -1.36], [5.1, 1.75, -1.36], .02, '#e8e0cc!')); s.add(rail);
       const tick = (x, label) => G(D(.075, '#fff!', x, 1.75, -1.33, 16), sign(label, .62, .2, { bg: PAPER, c: INK, font: 'Mono' }, x, 1.5, -1.34));
-      const nine = tick(3.15, '9:00'), noon = tick(4.85, '12:00'); s.add(nine, noon);
-      const news = G(texq(.8, .86, page('THE LUNCH POST', 'PROFITS UP!', 'out at 12:00', 40), 0, 0, 0, 0, { res: 420 }), S(.035, RED, 0, .39, .02, 1)); news.position.set(4.72, 2.28, -1.3); s.add(news);
-      const bought = sign('BUY', .52, .26, { bg: GREEN, c: '#fff', font: 'Anton' }, 3.15, 2.1, -1.3); s.add(bought);
+      const nine = tick(4 - .85 * M, '9:00'), noon = tick(4 + .85 * M, '12:00'); s.add(nine, noon);
+      const news = G(texq(.8, .86, page('THE LUNCH POST', 'PROFITS UP!', 'out at 12:00', 40), 0, 0, 0, 0, { res: 420 }), S(.035, RED, 0, .39, .02, 1)); news.position.set(4 + .72 * M, 2.28, -1.3); s.add(news);
+      const bought = sign('BUY', .52, .26, { bg: GREEN, c: '#fff', font: 'Anton' }, 4 - .85 * M, 2.1, -1.3); s.add(bought);
       const string = tube([[4.7, 1.88, -1.26], [4.3, 2.3, -1.24], [3.75, 2.38, -1.24], [3.38, 2.2, -1.26]], .018, RED + '!'), head = C(0, .07, .16, RED + '!', 3.36, 2.17, -1.26, 8).rz(PI * .72); s.add(string, head);
       const notYet = sign('NOT KNOWN\nAT 9:00', .84, .4, { bg: RED, c: '#fff', font: 'InterX' }, 3.87, 1.99, -1.3); s.add(notYet);
 
@@ -89,7 +90,7 @@ export default {
       const DAYS = ['3 MAR', '4 MAR', '5 MAR', '6 MAR', '7 MAR', '8 MAR', '9 MAR'];
       s.add(B(1.2, .72, .04, '#fff', X, 2.6, -1.38), B(1.2, .17, .05, RED, X, 3.19, -1.37), ...[-.35, .35].map(q => T(.06, .016, '#8a8f9a', X + q, 3.36, -1.34, 10)));
       const days = DAYS.map(d => { const m = sign(d + ' 2006', 1.12, .4, { bg: '#fff', c: INK, font: 'Anton', d: .004 }, X, 2.87, -1.34); s.add(m); return m; });
-      const W = V => V.map((v, i) => [X - 1.35 + i * .2, 1.25 + v, -1.36]);
+      const W = V => V.map((v, i) => [X + M * (i * .2 - 1.35), 1.25 + v, -1.36]);
       const PTS = W([.3, .42, .36, .55, .5, .66, .6, .78, .7, .92, .86, 1.02, .9, 1.08]);
       const path = PTS.slice(1).map((p, i) => { const m = rod(PTS[i], p, .024, '#24408a!'); s.add(m); return m; });
       const dot = S(.07, RED + '!', 0, 0, 0, 1); s.add(dot);
@@ -111,7 +112,7 @@ export default {
         show(cheat, t >= at(4, 'The') ? cl((t - at(4, 'backtest')) / .9) : 0);
         pop(lies, at(2, 'lie'), at(3, 'Trap')); pop(cheating, at(4, 'cheating'));
         // line 3: nine o'clock, then lunch
-        const h = 9 + 3 * eio((t - at(3, 'profits')) / Math.max(.6, at(3, 'lunch') - at(3, 'profits'))); hh.rotation.z = -(h % 12) / 12 * TAU; mh.rotation.z = -(h % 1) * TAU;
+        const h = 9 + 3 * eio((t - at(3, 'profits')) / Math.max(.6, at(3, 'lunch') - at(3, 'profits'))); hh.rotation.z = -M * (h % 12) / 12 * TAU; mh.rotation.z = -M * (h % 1) * TAU;
         pop(nine, at(3, 'nine') - .2); pop(bought, at(3, 'nine')); pop(noon, at(3, 'lunch') - .1); pop(news, at(3, 'profits'));
         string.visible = head.visible = t >= at(3, 'announced'); pop(notYet, at(3, 'lunch'));
         // lines 5 to 7: the desk
@@ -132,7 +133,7 @@ export default {
         const d0 = at(8, 'rebuild'), d1 = at(8, 'No'), k = cl((t - d0) / Math.max(1, d1 - d0));
         const day = Math.min(6, Math.floor(k * 6.99)); days.forEach((m, i) => m.visible = i === day);
         const n = 3 + day; path.forEach((m, i) => m.visible = i < n); dot.position.set(...PTS[n]); dot.position.z = -1.33;
-        const slam = eo((t - at(8, 'peeking')) / .25), left = PTS[n][0] + .06, right = X + 1.45; blind.position.set((left + right) / 2, 1.12, -1.29); blind.scale.set(right - left, 1 + .05 * sin(slam * PI), 1);
+        const slam = eo((t - at(8, 'peeking')) / .25), left = Math.min(PTS[n][0] + .06 * M, X + 1.45 * M), right = Math.max(PTS[n][0] + .06 * M, X + 1.45 * M); blind.position.set((left + right) / 2, 1.12, -1.29); blind.scale.set(right - left, 1 + .05 * sin(slam * PI), 1);
         q.position.x = (left + right) / 2; q.scale.setScalar(Math.min(1, (right - left) / 1.0));
         pop(nopeek, at(8, 'future'));
       };

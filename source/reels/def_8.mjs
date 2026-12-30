@@ -4,6 +4,7 @@ import * as PR from '../core/props.mjs'; import { STK } from '../core/ui.mjs'; i
 import { mogKit, setMog, sizeOf, poster } from '../core/mog.mjs';
 const brick = (w, h, c, x, y, z, ry = 0) => { const L = []; const r = rng(w * 7 + h); for (let j = 0; j < h / .22; j++) for (let i = 0; i < w / .5; i++) if (r() < .5) L.push([.46, .19, .02, shade(c, .85 + r() * .3), -w / 2 + .25 + i * .5 + (j % 2) * .22, j * .22 + .015, .07]); const g = G(B(w, h, .12, c, 0, 0, 0, { cast: false }), bake(L, { cast: false })).at(x, y, z).ry(ry); g.isWall = true; return g; };
 const D8 = {}; import { folder } from "./folder.mjs"; Object.assign(D8, await folder("mog"));   // b4: one file per reel in reels/mog/
+import { hooks } from "../core/hooks.mjs"; hooks(D8);   // 805H and so on: new hook and CTA (kit/vary.py)
 export default D8;
 // Queen's Tower: pale stone shaft, arched belfry, four turrets and a green copper dome
 const queensTower = () => { const st = '#e9dfca', lt = '#f6efdf', dk = '#4a4152', cu = '#6fb39c', cd = '#4f9480', gd = '#e0b040'; const face = f => N(4, i => { const g = G(); f(g); return g.ry(i * PI / 2); });

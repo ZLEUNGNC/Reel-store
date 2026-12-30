@@ -5,7 +5,7 @@ import { screen } from '../../core/ui.mjs';
 const BX = .75, BY = 2.02, BZ = -3.05, BR = .6;                 // the dartboard
 const TX = 6.4, TZ = -.8, SW = 1.7, SH = 2.1, SY = .62;          // the hall's big screen
 const ORDER = [20, 1, 18, 4, 13, 6, 10, 15, 2, 17, 3, 19, 7, 16, 8, 11, 14, 9, 12, 5];
-const hit = (n, f) => { const a = ORDER.indexOf(n) / 20 * TAU; return [BX + sin(a) * f * BR, BY + cos(a) * f * BR]; };
+const hit = (n, f) => { const a = ORDER.indexOf(n) / 20 * TAU; return [BX + (process.env.VARY === 'mirror' ? -1 : 1) * sin(a) * f * BR, BY + cos(a) * f * BR]; };
 
 const D = {};
 D.NB06 = {
