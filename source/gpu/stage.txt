@@ -1,3 +1,3 @@
 # reel ids whose finished video the laptop keeps a plain copy of in finished/gpu/_stage (kit/stage.py), for checking from the cloud.
 # Empty: the copies are removed after the next drawing job.
-
+QQ501 QQ502 QQ503 QQ504 QQ505 QQ506 QQ507 QQ508 QQ509 QQ510 QQ511 QQ512 QQ513 QQ514 QQ515 QQ516 QQ517 QQ518 QQ519 QQ520 QQ521 QQ522 QQ523 QQ524 QQ525
