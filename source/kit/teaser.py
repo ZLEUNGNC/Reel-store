@@ -1,4 +1,5 @@
-"""The last 3 to 4 seconds of a teased quant reel (ZL, 30 Dec): over its fast teaser line ("Next problem's already solved. Follow, or
+"""The teaser inside a quant reel's end card (ZL, 30 Dec; moved at 15:45 to sit after "And that's about it." and before
+"Over 15,000 students..."): over its fast teaser line ("Next problem's already solved. Follow, or
 you'll miss how."), the picture cuts to the NEXT reel's final working steps, sped up, no build-up, then a success hit: confetti,
 the picture flashes brighter, a shake, and a SOLVED stamp. Sound stays the reel's own (teaser voice and music).
 
@@ -103,14 +104,45 @@ def tease_clip(nxt_mp4, a, b, T):
         out[f] = np.clip(fr, 0, 255).astype(np.uint8)
     return out
 
-def make(mp4, tjson, nxt_mp4, nxt_window, out):
-    "write out: mp4 with its last line's picture replaced by the teaser. nxt_window = (a, b) seconds in nxt_mp4"
-    t = json.load(open(tjson)); dur, _ = probe(mp4); cut = max(0, t['u'][-1]['s'] - .12); T = dur - cut
-    clip = tease_clip(nxt_mp4, nxt_window[0], nxt_window[1], T)
-    cmd = ['ffmpeg', '-v', 'error', '-y', '-i', mp4, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-           '-filter_complex', f'[0:v]trim=0:{cut:.3f},setpts=PTS-STARTPTS,format=yuv420p[h];[1:v]format=yuv420p[t];[h][t]concat=n=2:v=1:a=0[v]',
-           '-map', '[v]', '-map', '0:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart',
-           '-metadata', 'comment=teased', '-shortest', out]
+def quiet(mp4, a, b):
+    "the quietest moment of mp4's sound between a and b seconds (60 ms windows): a safe place to cut between two sentences"
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{a:.3f}', '-t', f'{max(.06, b - a):.3f}', '-i', mp4, '-ac', '1', '-ar', '16000', '-f', 's16le', '-'], capture_output=True).stdout
+    x = np.frombuffer(raw, np.int16).astype(float); e = (x[:len(x) // 160 * 160].reshape(-1, 160) ** 2).mean(1)
+    if len(e) < 6: return (a + b) / 2
+    e = np.convolve(e, np.ones(6) / 6, 'valid'); return a + (int(np.argmin(e)) + 3) * .01
+
+def split_at(i, t, mp4):
+    "(c1, c3): seconds where the end-card line's first sentence (\"And that's about it.\") ends, and where the rest (\"Over 15,000 students...\") starts"
+    L = lines(i); k = next((n for n, x in enumerate(L) if x.startswith("And that's about it")), None)
+    if k is None or k >= len(t['u']): return None
+    said = re.sub(r'\{([^|}]*)\|[^}]*\}', r'\1', L[k]).replace('*', ''); first = re.split(r'(?<=[.?!])\s', said, maxsplit=1)[0]
+    n = len(first.split()); w = t['u'][k]['w']
+    if n >= len(w): return None
+    c1 = quiet(mp4, w[n - 1][0] + .12, w[n][0] + .04)        # whisper often stretches the last word over the pause
+    return c1, quiet(mp4, max(c1 + .02, w[n][0] - .3), w[n][0] + .02)   # ...and back in just before "Over", so the old caption barely shows
+
+FADE, HOLD = .03, .6      # tiny sound fades at each join; the end card holds this long after the last word
+def make(mp4, tjson, nxt_mp4, nxt_window, out, rid=None):
+    """write out: the reel with the teaser inside its end card (ZL, 30 Dec 15:45): "And that's about it." -> the next reel
+    sped up, over the teaser line -> "Over 15,000 students use simplytk.com... Comment SimplyTK for the link." on the end card.
+    nxt_window = (a, b) seconds in nxt_mp4. Without a place to split, the teaser goes at the very end, as before."""
+    t = json.load(open(tjson)); dur, _ = probe(mp4); cut = max(0, t['u'][-1]['s'] - .12)
+    c1, c3 = (split_at(rid, t, mp4) if rid else None) or (None, None)
+    if c1 is not None: cut = quiet(mp4, max(c3 + .5, t['u'][-2]['w'][-1][0] + .12), t['u'][-1]['s'] + .04)   # between the CTA and the teaser line
+    T = dur - cut; clip = tease_clip(nxt_mp4, nxt_window[0], nxt_window[1], T)
+    enc = ['-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-metadata', 'comment=teased']
+    raw = ['-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-']
+    if c1 is None or not 0 < c1 <= c3 < cut:
+        cmd = ['ffmpeg', '-v', 'error', '-y', '-i', mp4, *raw, '-filter_complex', f'[0:v]trim=0:{cut:.3f},setpts=PTS-STARTPTS,format=yuv420p[h];[1:v]format=yuv420p[t];[h][t]concat=n=2:v=1:a=0[v]',
+               '-map', '[v]', '-map', '0:a', *enc, '-c:a', 'copy', '-shortest', out]
+    else:
+        af = lambda a, b, fin, fout: f'atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS' + (f',afade=t=in:d={FADE}' if fin else '') + (f',afade=t=out:st={max(0, b - a - FADE):.3f}:d={FADE}' if fout else '')
+        tot = dur - (c3 - c1) + HOLD
+        fc = (f'[0:v]split=2[va][vb];[va]trim=0:{c1:.3f},setpts=PTS-STARTPTS,format=yuv420p[v1];[1:v]format=yuv420p[v2];'
+              f'[vb]trim={c3:.3f}:{cut:.3f},setpts=PTS-STARTPTS,format=yuv420p,tpad=stop_mode=clone:stop_duration={HOLD}[v3];[v1][v2][v3]concat=n=3:v=1:a=0[v];'
+              f'[0:a]asplit=3[aa][ab][ac];[aa]{af(0, c1, 0, 1)}[a1];[ab]{af(cut, dur, 1, 1)}[a2];[ac]{af(c3, cut, 1, 0)}[a3];'
+              f'[a1][a2][a3]concat=n=3:v=0:a=1,apad=whole_dur={tot:.3f},afade=t=out:st={tot - HOLD - .2:.3f}:d={HOLD + .2:.3f}[a]')
+        cmd = ['ffmpeg', '-v', 'error', '-y', '-i', mp4, *raw, '-filter_complex', fc, '-map', '[v]', '-map', '[a]', *enc, '-c:a', 'aac', '-b:a', '192k', '-t', f'{tot:.3f}', out]
     subprocess.run(cmd, input=clip.tobytes(), check=True); return T
 
 def pending(d, only=None):
@@ -124,12 +156,12 @@ def pending(d, only=None):
         keep = os.path.join(src, os.path.basename(a)); rec = keep + '.json'
         if probe(a)[1].get('comment') != 'teased': shutil.copy2(a, keep)                        # a fresh draw: keep it as the source
         elif not os.path.exists(keep): continue
-        stamp = {'src': os.path.getmtime(keep), 'next': os.path.getmtime(b if probe(b)[1].get('comment') != 'teased' else os.path.join(src, os.path.basename(b)))}
+        stamp = {'v': 2, 'src': os.path.getmtime(keep), 'next': os.path.getmtime(b if probe(b)[1].get('comment') != 'teased' else os.path.join(src, os.path.basename(b)))}
         if os.path.exists(a) and os.path.exists(rec) and json.load(open(rec)) == stamp: continue
         nb = b if probe(b)[1].get('comment') != 'teased' else os.path.join(src, os.path.basename(b))   # the next reel's own picture, not its teaser
         T = probe(keep)[0] - json.load(open(os.path.join(R, 'build', 'timing', f'{n}.json')))['u'][-1]['s'] + .12
         if not 1.5 < T < 9: done.append(f'{n}: SKIPPED, its last line is {T:.1f}s from the end (timings and video differ?)'); continue
-        tl = make(keep, os.path.join(R, 'build', 'timing', f'{n}.json'), nb, window(m, probe(keep)[0] - json.load(open(os.path.join(R, 'build', 'timing', f'{n}.json')))['u'][-1]['s'] + .12), a + '.part.mp4')
+        tl = make(keep, os.path.join(R, 'build', 'timing', f'{n}.json'), nb, window(m, probe(keep)[0] - json.load(open(os.path.join(R, 'build', 'timing', f'{n}.json')))['u'][-1]['s'] + .12), a + '.part.mp4', n)
         os.replace(a + '.part.mp4', a); json.dump(stamp, open(rec, 'w')); done.append(f'{n} -> {m} ({tl:.1f}s)')
     return done
 
