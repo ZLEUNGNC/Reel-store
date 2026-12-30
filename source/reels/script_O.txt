@@ -1,6 +1,6 @@
 # OL01A | imo-1988-p6-part-1 | IMO 1988 | 4 PROFESSORS COULDN'T SOLVE IT. PART 1
 voices n=rp
-n: In {nineteen eighty eight|1988}, four of Australia's best number theorists got six hours to solve one problem from the International Maths Olympiad. None of them could. Can *you*?
+n: Four of Australia's best number theorists got six hours to solve this, and none of them could. Can you solve this problem from the {nineteen eighty eight|1988} International Maths Olympiad?
 n: Two hundred and sixty eight of the best teenagers in the world tried it. Only *eleven* got full marks.
 n: Here it is. Take two whole numbers, a and b. Work out a squared plus b squared. Then divide that by a times b, plus *one*.
 n: Most of the time, it doesn't divide. You get a *fraction*.
@@ -36,7 +36,7 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 
 # OL02A | imo-2011-windmill-part-1 | IMO 2011 | THE WINDMILL. PART 1
 voices n=deep
-n: At the {twenty eleven|2011} International Maths Olympiad, five hundred and sixty three of the best teenagers in the world tried this problem. Three hundred and ninety of them scored *zero*. Can you solve it?
+n: Five hundred and sixty three of the best teenagers in the world tried this, and three hundred and ninety of them scored *zero*. Can you solve this problem from the {twenty eleven|2011} International Maths Olympiad?
 n: It's about a *windmill*.
 n: You've got some dots on a page. No three of them are ever on one straight *line*.
 n: Draw a line through one dot. That dot is the *pivot*. Now the line spins clockwise, around the pivot.
@@ -66,7 +66,8 @@ n: And that's about it. Now practise the next one at simplytk.com. Comment *Simp
 
 # OL03A | imo-2000-magician-part-1 | IMO 2000 | THE MAGICIAN'S 100 CARDS. PART 1
 voices n=sam m=frman
-n: At the {two thousand|2000} International Maths Olympiad, fewer than one in five of the best teenagers in the world got full marks on this magic trick. Can you work it *out*?
+n: Fewer than one in five of the best teenagers in the world got full marks on this. Can you solve this problem from the {two thousand|2000} International Maths Olympiad?
+n: It's a magic *trick*.
 n: A magician has a hundred cards, numbered one to a hundred. He puts them into three boxes. A red one, a white one, and a blue one. Every box gets at least one card.
 n: You pick two of the boxes. You take one card from each, and tell him only the *total*.
 n: From the total alone, he tells you which box you *didn't* touch.
@@ -101,7 +102,8 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 
 # OL04A | imo-1993-counters-part-1 | IMO 1993 | ONE COUNTER LEFT. PART 1
 voices n=scot
-n: At the {nineteen ninety three|1993} International Maths Olympiad, more than seven in ten of the best teenagers in the world scored zero on this board game. Can you beat it?
+n: More than seven in ten of the best teenagers in the world scored *zero* on this. Can you solve this problem from the {nineteen ninety three|1993} International Maths Olympiad?
+n: It's a board *game*.
 n: The board is squares, going on forever in every direction. In the middle, there's a square block of counters. Say, three by *three*.
 n: A move is a jump. A counter jumps over the one right next to it, up, down, left or right, onto the empty square just *beyond*. The counter it jumped over comes *off*.
 n: No diagonal jumps. And you can only land on an *empty* square.
@@ -133,8 +135,8 @@ n: And that's about it. Now practise the next one at simplytk.com. Comment *Simp
 
 # OL05A | putnam-1992-a6-part-1 | Putnam 1992 | 4 RANDOM DOTS ON A BALL. PART 1
 voices n=priya
-n: The Putnam is America's hardest maths exam for university students. In most years, half the people who sit it score one point or less, out of a hundred and twenty. Can you solve this one?
-n: In {nineteen ninety two|1992}, this was problem A six. The last, and hardest, problem of the morning.
+n: The Putnam is America's hardest maths exam for university students. In most years, half the people who sit it score one point or less, out of a hundred and twenty. Can you solve this problem from the {nineteen ninety two|1992} Putnam?
+n: It was problem A six. The last, and hardest, problem of the *morning*.
 n: Put four dots at random on a ball. Anywhere on the surface, every spot equally likely.
 n: Join them up, and you get a pyramid with four triangle *faces*.
 n: What's the chance the centre of the ball is *inside* the pyramid?
@@ -163,7 +165,8 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 
 # OL06A | putnam-1953-party-part-1 | Putnam 1953 | SIX PEOPLE AT A PARTY. PART 1
 voices n=jack
-n: The Putnam is America's hardest maths exam for university students. In {nineteen fifty three|1953}, it asked about a party. Change one number in it, and nobody on Earth knows the answer. Can you solve the *original*?
+n: The Putnam is America's hardest maths exam for university students. Change one number in this problem, and nobody on Earth knows the answer. Can you solve this problem from the {nineteen fifty three|1953} Putnam?
+n: It's about a *party*.
 n: At this party, every two people are either friends, or strangers. Nothing in *between*.
 n: Prove that with six people, you can always find three who are all friends with each other. Or three who are all *strangers*.
 n: With five people, it can fail. Sit them in a circle. Everyone's friends with the two next to them, and a stranger to the two across.
@@ -192,8 +195,8 @@ n: And that's about it. Now practise the next one at simplytk.com. Comment *Simp
 
 # OL07A | imo-1976-p4-part-1 | IMO 1976 | SPLIT 1976. PART 1
 voices n=sam
-n: The answer to this olympiad problem has three hundred and fifteen digits. Can you find it?
-n: It's from the {nineteen seventy six|1976} International Maths Olympiad. And it uses the year *itself*.
+n: The answer to this problem has three hundred and fifteen *digits*. Can you solve this problem from the {nineteen seventy six|1976} International Maths Olympiad?
+n: It uses the year *itself*.
 n: Split nineteen seventy six into whole numbers that add up to it. Then multiply them all together.
 n: What's the *biggest* answer you can get?
 n: Try a smaller one first. Split *ten*.
@@ -221,7 +224,7 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 
 # OL08A | imo-1986-pentagon-part-1 | IMO 1986 | THE PENTAGON GAME. PART 1
 voices n=liz
-n: At the {nineteen eighty six|1986} International Maths Olympiad, only twelve of two hundred and ten of the best teenagers in the world got full marks on this game. Can you solve it?
+n: Only twelve of two hundred and ten of the best teenagers in the world got full marks on this. Can you solve this problem from the {nineteen eighty six|1986} International Maths Olympiad?
 n: Write a whole number at each corner of a pentagon. Some can be negative. But all five add up to more than *zero*.
 n: Here's the move. Find a negative number. Call it y. Its two neighbours are x and *z*.
 n: Add y to both neighbours, and make y positive. So x, y, z becomes x plus y, minus y, and z plus *y*.
@@ -250,8 +253,7 @@ n: And that's about it. Now practise the next one at simplytk.com. Comment *Simp
 
 # OL09A | imo-1972-p1-part-1 | IMO 1972 | ANY 10 NUMBERS. PART 1
 voices n=grandpa
-n: There are more than five *trillion* ways to pick the numbers in this olympiad problem. It works for every single one. Can you prove *why*?
-n: It's from the {nineteen seventy two|1972} International Maths Olympiad, in *Poland*.
+n: There are more than five *trillion* ways to pick the numbers in this, and it works for every single one. Can you solve this problem from the {nineteen seventy two|1972} International Maths Olympiad?
 n: Pick any ten different two digit numbers. Anything from ten, up to ninety *nine*.
 n: Prove you can always find two groups from your ten, with no number in both, that add up to the *same* total.
 n: Let's try it. Thirteen, twenty two, thirty seven, forty one, fifty six, sixty four, seventy two, eighty five, ninety, and ninety *eight*.
@@ -277,8 +279,8 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 
 # OL10A | happy-ending-part-1 | Budapest 1933 | THE HAPPY ENDING PROBLEM. PART 1
 voices n=liz
-n: This problem is ninety three years old, and part of it is still unsolved. Can you solve the part that *isn't*?
-n: Budapest, {nineteen thirty three|1933}. A group of young mathematicians meets up to swap problems. One of them, Esther Klein, shows the others *this*.
+n: This problem is ninety three years old, and part of it is still *unsolved*. Can you solve this problem from Budapest, {nineteen thirty three|1933}?
+n: A group of young mathematicians meets up to swap problems. One of them, Esther Klein, shows the others *this*.
 n: Put five dots on a page, with no three in a straight line. Prove that four of them always make a four sided shape with no *dent*.
 n: No dent means every corner points *outwards*. Like a kite, not an arrowhead.
 n: With four dots, it can fail. Put three in a triangle, and one in the middle. However you join them up, there's a *dent*.
@@ -305,8 +307,8 @@ n: And that's about it. Now practise the next one at simplytk.com. Comment *Simp
 
 # OL11A | buffons-needle-part-1 | Buffon 1777 | DROP A NEEDLE, FIND PI. PART 1
 voices n=deep b=frman
-n: In {nineteen oh one|1901}, an Italian mathematician said he'd worked out pi to six decimal places, just by dropping a needle on the floor. Most mathematicians think he fiddled it. Can you work out the real *answer*?
-n: The question itself is almost three hundred years old. A French count called Buffon asked it.
+n: In {nineteen oh one|1901}, an Italian mathematician said he'd worked out pi to six decimal places, just by dropping a needle on the floor. Most mathematicians think he fiddled it. Can you solve this problem from the *seventeen hundreds*?
+n: A French count called Buffon asked it.
 n: The floor is wooden boards. Every board is exactly as wide as the needle is long.
 n: Drop the needle, anywhere, at any angle. What's the chance it lands across a crack between two *boards*?
 b: The answer has pi in it. On a floor with no *circles*.
@@ -333,8 +335,7 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 
 # OL12A | putnam-2002-a2-part-1 | Putnam 2002 | FIVE DOTS ON A BALL. PART 1
 voices n=southern
-n: The Putnam is America's hardest maths exam for university students. By {twenty twenty one|2021}, in more than eighty years, only five people had ever got full marks. Can you solve this one?
-n: In {two thousand and two|2002}, this one was on the *first* paper.
+n: The Putnam is America's hardest maths exam for university students. By {twenty twenty one|2021}, in more than eighty years, only five people had ever got full marks. Can you solve this problem from the {two thousand and two|2002} Putnam?
 n: Put any five dots on a ball. Prove that some half of the ball holds at least *four* of them.
 n: A half means you slice the ball straight through the centre. And each half *includes* the circle where you cut. So a dot on the cut counts for both halves.
 n: Try three dots on a circle. Some half of the circle always holds two of them. That one's easy.
@@ -360,7 +361,7 @@ n: And that's about it. Now practise the next one at simplytk.com. Comment *Simp
 
 # OL13A | lion-and-man-part-1 | Cambridge | CAN THE LION CATCH HIM? PART 1
 voices n=scot
-n: For years, everyone thought this one had an obvious answer. Then a Cambridge mathematician proved them all wrong. Can *you*?
+n: For years, everyone thought this one had an obvious answer. Then a Cambridge mathematician proved them all wrong. Can you solve this problem from Cambridge's most famous puzzle *book*?
 n: Richard Rado asked it in the *nineteen twenties*. And John Littlewood, at Cambridge, put it in his famous book of maths puzzles.
 n: A lion and a man are in a round arena, with a wall all the way round. They both run at exactly the same top speed. And they can always see each *other*.
 n: Can the lion always catch the *man*?

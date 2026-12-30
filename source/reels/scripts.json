@@ -84333,9 +84333,9 @@
 "lines": [
 {
 "who": "n",
-"text": "In {nineteen eighty eight|1988}, four of Australia's best number theorists got six hours to solve one problem from the International Maths Olympiad. None of them could. Can *you*?",
+"text": "Four of Australia's best number theorists got six hours to solve this, and none of them could. Can you solve this problem from the {nineteen eighty eight|1988} International Maths Olympiad?",
 "files": [
-"rp_f1484ba4d039"
+"rp_2f2a9a7bb62c"
 ]
 },
 {
@@ -84566,9 +84566,9 @@
 "lines": [
 {
 "who": "n",
-"text": "At the {twenty eleven|2011} International Maths Olympiad, five hundred and sixty three of the best teenagers in the world tried this problem. Three hundred and ninety of them scored *zero*. Can you solve it?",
+"text": "Five hundred and sixty three of the best teenagers in the world tried this, and three hundred and ninety of them scored *zero*. Can you solve this problem from the {twenty eleven|2011} International Maths Olympiad?",
 "files": [
-"deep_e73494b6b1c0"
+"deep_d18517341d2a"
 ]
 },
 {
@@ -84758,9 +84758,16 @@
 "lines": [
 {
 "who": "n",
-"text": "At the {two thousand|2000} International Maths Olympiad, fewer than one in five of the best teenagers in the world got full marks on this magic trick. Can you work it *out*?",
+"text": "Fewer than one in five of the best teenagers in the world got full marks on this. Can you solve this problem from the {two thousand|2000} International Maths Olympiad?",
 "files": [
-"sam_87a01b61f20b"
+"sam_b90044115d48"
+]
+},
+{
+"who": "n",
+"text": "It's a magic *trick*.",
+"files": [
+"sam_6972c75c1576"
 ]
 },
 {
@@ -84984,9 +84991,16 @@
 "lines": [
 {
 "who": "n",
-"text": "At the {nineteen ninety three|1993} International Maths Olympiad, more than seven in ten of the best teenagers in the world scored zero on this board game. Can you beat it?",
+"text": "More than seven in ten of the best teenagers in the world scored *zero* on this. Can you solve this problem from the {nineteen ninety three|1993} International Maths Olympiad?",
 "files": [
-"scot_be1843472a5e"
+"scot_2d2a5af2b6c5"
+]
+},
+{
+"who": "n",
+"text": "It's a board *game*.",
+"files": [
+"scot_d5e7099b6bd2"
 ]
 },
 {
@@ -85189,16 +85203,16 @@
 "lines": [
 {
 "who": "n",
-"text": "The Putnam is America's hardest maths exam for university students. In most years, half the people who sit it score one point or less, out of a hundred and twenty. Can you solve this one?",
+"text": "The Putnam is America's hardest maths exam for university students. In most years, half the people who sit it score one point or less, out of a hundred and twenty. Can you solve this problem from the {nineteen ninety two|1992} Putnam?",
 "files": [
-"priya_4750dffca0cb"
+"priya_6dc09e3a3f32"
 ]
 },
 {
 "who": "n",
-"text": "In {nineteen ninety two|1992}, this was problem A six. The last, and hardest, problem of the morning.",
+"text": "It was problem A six. The last, and hardest, problem of the *morning*.",
 "files": [
-"priya_c78fe1330cd0"
+"priya_e43bef4630fe"
 ]
 },
 {
@@ -85380,9 +85394,16 @@
 "lines": [
 {
 "who": "n",
-"text": "The Putnam is America's hardest maths exam for university students. In {nineteen fifty three|1953}, it asked about a party. Change one number in it, and nobody on Earth knows the answer. Can you solve the *original*?",
+"text": "The Putnam is America's hardest maths exam for university students. Change one number in this problem, and nobody on Earth knows the answer. Can you solve this problem from the {nineteen fifty three|1953} Putnam?",
 "files": [
-"jack_d77de88f7927"
+"jack_23b97113980e"
+]
+},
+{
+"who": "n",
+"text": "It's about a *party*.",
+"files": [
+"jack_7f75610f519f"
 ]
 },
 {
@@ -85564,16 +85585,16 @@
 "lines": [
 {
 "who": "n",
-"text": "The answer to this olympiad problem has three hundred and fifteen digits. Can you find it?",
+"text": "The answer to this problem has three hundred and fifteen *digits*. Can you solve this problem from the {nineteen seventy six|1976} International Maths Olympiad?",
 "files": [
-"sam_67d6b8bfc697"
+"sam_15dbfd52db7a"
 ]
 },
 {
 "who": "n",
-"text": "It's from the {nineteen seventy six|1976} International Maths Olympiad. And it uses the year *itself*.",
+"text": "It uses the year *itself*.",
 "files": [
-"sam_3ccb3003f229"
+"sam_c9d29f620856"
 ]
 },
 {
@@ -85748,9 +85769,9 @@
 "lines": [
 {
 "who": "n",
-"text": "At the {nineteen eighty six|1986} International Maths Olympiad, only twelve of two hundred and ten of the best teenagers in the world got full marks on this game. Can you solve it?",
+"text": "Only twelve of two hundred and ten of the best teenagers in the world got full marks on this. Can you solve this problem from the {nineteen eighty six|1986} International Maths Olympiad?",
 "files": [
-"liz_637be483ebbd"
+"liz_ee22fffff656"
 ]
 },
 {
@@ -85932,16 +85953,9 @@
 "lines": [
 {
 "who": "n",
-"text": "There are more than five *trillion* ways to pick the numbers in this olympiad problem. It works for every single one. Can you prove *why*?",
+"text": "There are more than five *trillion* ways to pick the numbers in this, and it works for every single one. Can you solve this problem from the {nineteen seventy two|1972} International Maths Olympiad?",
 "files": [
-"grandpa_c2c0c4d38b74"
-]
-},
-{
-"who": "n",
-"text": "It's from the {nineteen seventy two|1972} International Maths Olympiad, in *Poland*.",
-"files": [
-"grandpa_4242942fbb3a"
+"grandpa_6ebae9e2599a"
 ]
 },
 {
@@ -86102,16 +86116,16 @@
 "lines": [
 {
 "who": "n",
-"text": "This problem is ninety three years old, and part of it is still unsolved. Can you solve the part that *isn't*?",
+"text": "This problem is ninety three years old, and part of it is still *unsolved*. Can you solve this problem from Budapest, {nineteen thirty three|1933}?",
 "files": [
-"liz_9f943650fcf9"
+"liz_0692a98f579c"
 ]
 },
 {
 "who": "n",
-"text": "Budapest, {nineteen thirty three|1933}. A group of young mathematicians meets up to swap problems. One of them, Esther Klein, shows the others *this*.",
+"text": "A group of young mathematicians meets up to swap problems. One of them, Esther Klein, shows the others *this*.",
 "files": [
-"liz_49a5e1c3eed2"
+"liz_981859d87b05"
 ]
 },
 {
@@ -86279,16 +86293,16 @@
 "lines": [
 {
 "who": "n",
-"text": "In {nineteen oh one|1901}, an Italian mathematician said he'd worked out pi to six decimal places, just by dropping a needle on the floor. Most mathematicians think he fiddled it. Can you work out the real *answer*?",
+"text": "In {nineteen oh one|1901}, an Italian mathematician said he'd worked out pi to six decimal places, just by dropping a needle on the floor. Most mathematicians think he fiddled it. Can you solve this problem from the *seventeen hundreds*?",
 "files": [
-"deep_e3bf6ba31c4a"
+"deep_ff7e76b04980"
 ]
 },
 {
 "who": "n",
-"text": "The question itself is almost three hundred years old. A French count called Buffon asked it.",
+"text": "A French count called Buffon asked it.",
 "files": [
-"deep_dcd7d24c286d"
+"deep_982c73d239eb"
 ]
 },
 {
@@ -86456,16 +86470,9 @@
 "lines": [
 {
 "who": "n",
-"text": "The Putnam is America's hardest maths exam for university students. By {twenty twenty one|2021}, in more than eighty years, only five people had ever got full marks. Can you solve this one?",
+"text": "The Putnam is America's hardest maths exam for university students. By {twenty twenty one|2021}, in more than eighty years, only five people had ever got full marks. Can you solve this problem from the {two thousand and two|2002} Putnam?",
 "files": [
-"southern_79b6b3dc20d2"
-]
-},
-{
-"who": "n",
-"text": "In {two thousand and two|2002}, this one was on the *first* paper.",
-"files": [
-"southern_1184e30dfeb3"
+"southern_387411d529ee"
 ]
 },
 {
@@ -86626,9 +86633,9 @@
 "lines": [
 {
 "who": "n",
-"text": "For years, everyone thought this one had an obvious answer. Then a Cambridge mathematician proved them all wrong. Can *you*?",
+"text": "For years, everyone thought this one had an obvious answer. Then a Cambridge mathematician proved them all wrong. Can you solve this problem from Cambridge's most famous puzzle *book*?",
 "files": [
-"scot_6390e020caec"
+"scot_77e2f7cb78bc"
 ]
 },
 {
