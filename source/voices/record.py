@@ -5,6 +5,23 @@ import glob, json, os, sys, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 H = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(H, 'fish'); os.makedirs(OUT, exist_ok=True); KEY = os.environ.get('FISH_API_KEY', '').strip(); CAP = int(os.environ.get('CAP') or 1000)
 if not KEY: sys.exit('There is no FISH_API_KEY secret in this repository yet. Add it under Settings > Secrets and variables > Actions.')
+def describe():
+    "voices/describe.txt: one voice id per line (what is it?) or '?words' (search Fish's public library). Answers go in voices/fish/_models.json: public titles and tags only"
+    p, out = os.path.join(H, 'describe.txt'), os.path.join(OUT, '_models.json')
+    if not os.path.exists(p): return
+    have = json.load(open(out, encoding='utf-8')) if os.path.exists(out) else {}
+    keep = lambda m: {k: m.get(k) for k in ('_id', 'title', 'description', 'languages', 'tags', 'like_count', 'task_count', 'visibility')}
+    for q in [x.strip() for x in open(p, encoding='utf-8') if x.strip()]:
+        if q in have: continue
+        url = 'https://api.fish.audio/model?' + urllib.parse.urlencode({'page_size': 12, 'page_number': 1, 'title': q[1:], 'sort_by': 'score'}) if q.startswith('?') else 'https://api.fish.audio/model/' + q
+        try:
+            j = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={'Authorization': 'Bearer ' + KEY}), timeout=60).read())
+            have[q] = [keep(m) for m in j.get('items', [])] if q.startswith('?') else keep(j)
+        except Exception as e: have[q] = {'error': str(e)[:200]}
+        print('described', q, flush=True)
+    json.dump(have, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+import urllib.parse
+describe()
 want = {x for f in glob.glob(os.path.join(H, 'todo*.txt')) for x in open(f, encoding='utf-8').read().split()}
 L = [l for l in json.load(open(os.path.join(H, 'lines.json'), encoding='utf-8')) if l['file'] in want and not os.path.exists(os.path.join(OUT, l['file'] + '.mp3'))][:CAP]; stop = []; bad = []
 def make(l):
