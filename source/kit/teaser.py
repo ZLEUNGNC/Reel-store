@@ -11,10 +11,13 @@ first of the next batch, and waits until that is drawn). core/make.py calls pend
   python3 kit/teaser.py DIR QQ501           just that one
   python3 kit/teaser.py test A.mp4 A.json B.mp4 B.json OUT.mp4   try it on any two finished reels and their timings
 The untouched video is kept in DIR/_teaser_src/, so a redraw of either reel is picked up and the teaser is made again."""
-import glob, json, os, re, shutil, subprocess, sys
+import glob, json, os, re, shutil, subprocess, sys, threading
+from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W, H, FPS = 1080, 1920, 30
+_tl = threading.local()   # make() notes per thread whether the sound was mixed again
+JOBS = int(os.environ.get('TEASE_JOBS') or 3)   # previews made side by side on the laptop (ZL 30 Dec 22:51: faster)
 SPEED = 3.5            # how much faster the next reel's working plays
 HIT = .85              # seconds of success effect at the end
 SANS = os.environ.get('VARY') == 'font'   # kit/vary.py, variation 6
@@ -52,6 +55,18 @@ def frames(p, a, b, n, vf):
     F = np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3)
     if len(F) < n: F = np.concatenate([F, np.repeat(F[-1:], n - len(F), 0)])
     return F[:n]
+
+def stream(p, a, b, n, vf):
+    "the same n frames as frames(), read one at a time, so a preview never holds all of them in memory (three run side by side)"
+    w, h = [int(x) for x in re.findall(r'scale=(\d+):(\d+)', vf)[-1]]; sz = w * h * 3; last = np.zeros((h, w, 3), np.uint8); k = 0
+    pr = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', f'{a:.3f}', '-t', f'{b - a:.3f}', '-i', p, '-vf', f'fps={n / max(.01, b - a):.4f},{vf}', '-frames:v', str(n), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
+    try:
+        while k < n:
+            buf = pr.stdout.read(sz)
+            if len(buf) < sz: break
+            last = np.frombuffer(buf, np.uint8).reshape(h, w, 3); k += 1; yield last
+    finally: pr.stdout.close(); pr.wait()
+    for _ in range(n - k): yield last
 
 def banner(text, size, fg, bg, pad=28):
     from PIL import Image, ImageDraw, ImageFont
@@ -146,29 +161,29 @@ class Subs:
             reg[:] = reg * (1 - al[..., None]) + 255 * al[..., None]
 
 def tease_clip(nxt_mp4, a, b, T, words=None):
-    "T seconds of picture: the next reel's a..b sped up to T - HIT, then the success hit on its last frame"
+    "T seconds of picture, frame by frame: the next reel's a..b sped up to T - HIT, then the success hit on its last frame"
     n_run = max(1, int(round((T - HIT) * FPS))); n = int(round(T * FPS))
     fw, fh = int(W * PIP) // 2 * 2, int(H * PIP) // 2 * 2; bw, bh = int(W * 1.06) // 2 * 2, int(H * 1.06) // 2 * 2
-    fg = frames(nxt_mp4, a, b, n_run, f'scale={fw}:{fh}')
-    bg = frames(nxt_mp4, a, b, n_run, f'scale=270:480,boxblur=10:2,scale={bw}:{bh}')
+    from PIL import Image
+    fgs = stream(nxt_mp4, a, b, n_run, f'scale={fw}:{fh}'); bgs = stream(nxt_mp4, a, b, n_run, 'scale=270:480,boxblur=10:2')   # the blurred one small, enlarged per frame
     fx, fy = (W - fw) // 2, H - fh - 90; ox, oy = (bw - W) // 2, (bh - H) // 2
     top = banner('NEXT PROBLEM', 96, (255, 255, 255, 255), (20, 22, 38, 240), 30); stamp = banner('SOLVED', 160, (255, 255, 255, 255), (35, 170, 85, 245), 44)
-    conf = Confetti((T - HIT) - .05); out = np.empty((n, H, W, 3), np.uint8); cy0, cy1 = int(CAPS[0] * PIP), int(CAPS[1] * PIP); sub = Subs(words, T, fw - 24, cy1 - cy0) if words else None
+    conf = Confetti((T - HIT) - .05); cy0, cy1 = int(CAPS[0] * PIP), int(CAPS[1] * PIP); sub = Subs(words, T, fw - 24, cy1 - cy0) if words else None
     for f in range(n):
         t = f / FPS; j = min(f, n_run - 1); dt = t - (T - HIT); k = max(0., dt)
+        if f < n_run: fgj = next(fgs); bgj = np.asarray(Image.fromarray(next(bgs)).resize((bw, bh), Image.BICUBIC))
         amp = 30 * np.exp(-5 * k) if dt > 0 else 0       # shake, dying away
         dx, dy = int(amp * np.sin(k * 61)), int(amp * np.cos(k * 47))
-        fr = bg[j][oy + dy:oy + dy + H, ox + dx:ox + dx + W].astype(np.float32) * .45      # the same picture, blurred and dark, behind
+        fr = bgj[oy + dy:oy + dy + H, ox + dx:ox + dx + W].astype(np.float32) * .45      # the same picture, blurred and dark, behind
         y0, x0 = fy + dy, fx + dx
         fr[y0 - 8:y0 + fh + 8, x0 - 8:x0 + fw + 8] = 255                                  # white frame round the next reel
-        fr[y0:y0 + fh, x0:x0 + fw] = fg[j]
+        fr[y0:y0 + fh, x0:x0 + fw] = fgj
         if sub: sub.draw(fr, x0 + 12, y0 + cy0, t)                                      # covers the next reel's own captions
         if dt > 0: fr = fr * (1 + .45 * np.exp(-4 * k)) + 60 * np.exp(-6 * k)            # flash brighter, settle
         blend(fr, top, (W - top.shape[1]) / 2 + dx, 70 + dy - (1 - min(1, t / .18)) * 300)
         conf.draw(fr, t)
         if dt > 0: blend(fr, stamp, (W - stamp.shape[1]) / 2, H * .5 - stamp.shape[0] / 2, min(1, k / .12))
-        out[f] = np.clip(fr, 0, 255).astype(np.uint8)
-    return out
+        yield np.clip(fr, 0, 255).astype(np.uint8)
 
 def quiet(mp4, a, b):
     "the quietest moment of mp4's sound between a and b seconds (60 ms windows): a safe place to cut between two sentences"
@@ -204,7 +219,7 @@ def make(mp4, tjson, nxt_mp4, nxt_window, out, rid=None):
     """write out: the reel with the teaser inside its end card (ZL, 30 Dec 15:45): "And that's about it." -> the next reel
     sped up, over the teaser line -> "Over 15,000 students use simplytk.com... Comment SimplyTK for the link." on the end card.
     nxt_window = (a, b) seconds in nxt_mp4. Without a place to split, the teaser goes at the very end, as before."""
-    t = json.load(open(tjson)); dur, _ = probe(mp4); cut = max(0, t['u'][-1]['s'] - .12); make.mixed = False
+    t = json.load(open(tjson)); dur, _ = probe(mp4); cut = max(0, t['u'][-1]['s'] - .12); _tl.mixed = False
     c1, c3 = (split_at(rid, t, mp4) if rid else None) or (None, None)
     if c1 is not None: cut = quiet(mp4, max(c3 + .5, t['u'][-2]['w'][-1][0] + .12), t['u'][-1]['s'] + .04)   # between the CTA and the teaser line
     T = dur - cut; clip = tease_clip(nxt_mp4, nxt_window[0], nxt_window[1], T, said(rid, t, cut))
@@ -219,18 +234,24 @@ def make(mp4, tjson, nxt_mp4, nxt_window, out, rid=None):
         fc = (f'[0:v]split=2[va][vb];[va]trim=0:{c1:.3f},setpts=PTS-STARTPTS,format=yuv420p[v1];[1:v]format=yuv420p[v2];'
               f'[vb]trim={c3:.3f}:{cut:.3f},setpts=PTS-STARTPTS,format=yuv420p,tpad=stop_mode=clone:stop_duration={HOLD}[v3];[v1][v2][v3]concat=n=3:v=1:a=0[v]')
         wav = remix(rid, [(0, c1), (cut, dur), (c3, cut)], dur, [{'n': 'whoosh', 't': c1 - .06, 'g': .9}, {'n': 'ding', 't': c1 + T - HIT, 'g': .9}]) if rid else None
-        make.mixed = bool(wav)
+        _tl.mixed = bool(wav)
         if wav:   # the reel's own sound, mixed again in the new order: music runs on under the preview and the CTA (ZL 30 Dec 19:13)
             cmd = ['ffmpeg', '-v', 'error', '-y', '-i', mp4, *raw, '-i', wav, '-filter_complex', fc, '-map', '[v]', '-map', '2:a', *enc, '-c:a', 'aac', '-b:a', '256k', '-t', f'{tot:.3f}', out]
         else:     # no voice track to mix from: cut the finished sound instead (the music jumps at the joins)
             fc += (f';[0:a]asplit=3[aa][ab][ac];[aa]{af(0, c1, 0, 1)}[a1];[ab]{af(cut, dur, 1, 1)}[a2];[ac]{af(c3, cut, 1, 0)}[a3];'
                    f'[a1][a2][a3]concat=n=3:v=0:a=1,apad=whole_dur={tot:.3f},afade=t=out:st={tot - HOLD - .2:.3f}:d={HOLD + .2:.3f}[a]')
             cmd = ['ffmpeg', '-v', 'error', '-y', '-i', mp4, *raw, '-filter_complex', fc, '-map', '[v]', '-map', '[a]', *enc, '-c:a', 'aac', '-b:a', '192k', '-t', f'{tot:.3f}', out]
-    subprocess.run(cmd, input=clip.tobytes(), check=True); return T
+    pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    try:
+        for fr in clip: pr.stdin.write(fr.tobytes())
+    except BrokenPipeError: pass
+    finally: pr.stdin.close()
+    if pr.wait(): raise subprocess.CalledProcessError(pr.returncode, cmd)
+    return T
 
 def pending(d, only=None):
     "every teased reel in folder d whose next reel is drawn; keeps the untouched one in d/_teaser_src and redoes it if either changes"
-    src = os.path.join(d, '_teaser_src'); os.makedirs(src, exist_ok=True); done = []
+    src = os.path.join(d, '_teaser_src'); os.makedirs(src, exist_ok=True); done = []; jobs = []
     def find(i): return next(iter(sorted(glob.glob(os.path.join(d, f'{i}-*.mp4')))), None)
     for n, m in chain().items():
         if only and n not in only: continue
@@ -245,8 +266,14 @@ def pending(d, only=None):
         nb = b if probe(b)[1].get('comment') != 'teased' else os.path.join(src, os.path.basename(b))   # the next reel's own picture, not its teaser
         T = probe(keep)[0] - json.load(open(os.path.join(R, 'build', 'timing', f'{n}.json')))['u'][-1]['s'] + .12
         if not 1.5 < T < 9: done.append(f'{n}: SKIPPED, its last line is {T:.1f}s from the end (timings and video differ?)'); continue
-        tl = make(keep, os.path.join(R, 'build', 'timing', f'{n}.json'), nb, window(m, probe(keep)[0] - json.load(open(os.path.join(R, 'build', 'timing', f'{n}.json')))['u'][-1]['s'] + .12), a + '.part.mp4', n)
-        os.replace(a + '.part.mp4', a); json.dump({**stamp, 'mixed': make.mixed}, open(rec, 'w')); done.append(f'{n} -> {m} ({tl:.1f}s)')
+        jobs.append((n, m, a, keep, nb, stamp, rec, T))
+    def one(job):
+        n, m, a, keep, nb, stamp, rec, T = job
+        try:
+            tl = make(keep, os.path.join(R, 'build', 'timing', f'{n}.json'), nb, window(m, T), a + '.part.mp4', n)
+            os.replace(a + '.part.mp4', a); json.dump({**stamp, 'mixed': getattr(_tl, 'mixed', False)}, open(rec, 'w')); return f'{n} -> {m} ({tl:.1f}s)'
+        except Exception as e: return f'{n}: FAILED {str(e)[-200:]}'
+    with ThreadPoolExecutor(max(1, JOBS)) as ex: done += list(ex.map(one, jobs))
     return done
 
 if __name__ == '__main__':

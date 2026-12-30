@@ -1,7 +1,7 @@
 """Records missing voice lines with Fish Audio. Run by GitHub (.github/workflows/record-voices.yml), so no laptop is needed.
 The key comes from the repository's secret FISH_API_KEY. It is never printed or saved.
 Which lines: every file named in voices/todo*.txt that is in voices/lines.json and not yet in voices/fish/."""
-import glob, json, os, sys, time, urllib.error, urllib.request
+import glob, json, os, random, sys, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 H = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(H, 'fish'); os.makedirs(OUT, exist_ok=True); KEY = os.environ.get('FISH_API_KEY', '').strip(); CAP = int(os.environ.get('CAP') or 1000)
 if not KEY: sys.exit('There is no FISH_API_KEY secret in this repository yet. Add it under Settings > Secrets and variables > Actions.')
@@ -23,7 +23,7 @@ def describe():
 import urllib.parse
 describe()
 want = {x for f in glob.glob(os.path.join(H, 'todo*.txt')) for x in open(f, encoding='utf-8').read().split()}
-L = [l for l in json.load(open(os.path.join(H, 'lines.json'), encoding='utf-8')) if l['file'] in want and not os.path.exists(os.path.join(OUT, l['file'] + '.mp3'))][:CAP]; stop = []; bad = []
+L = [l for l in json.load(open(os.path.join(H, 'lines.json'), encoding='utf-8')) if l['file'] in want and not os.path.exists(os.path.join(OUT, l['file'] + '.mp3'))][:CAP]; stop = []; bad = []; busy = []
 def make(l):
     body = json.dumps({'text': l['text'], 'reference_id': l['voice'], 'format': 'mp3', 'mp3_bitrate': 128, 'latency': 'normal'}).encode()
     for n in range(7):
@@ -36,11 +36,14 @@ def make(l):
             if e.code in (401, 402, 403): stop.append({401: 'Fish rejected the key', 402: 'the Fish account is out of credit', 403: 'Fish refused access'}[e.code]); return
             err = f'HTTP {e.code}'
             if e.code in (400, 422): break
+            if e.code == 429: busy.append(1); time.sleep(8 * (n + 1) + random.random() * 4)   # Fish says slow down: wait longer, then try again
         except Exception as e: err = type(e).__name__
         time.sleep(3 * (n + 1))
     bad.append((l['file'], err))
-print(len(L), 'lines to record'); 
-with ThreadPoolExecutor(4) as ex: list(ex.map(make, L))
+WORKERS = int(os.environ.get('WORKERS') or 8)   # lines sent to Fish at once (4 until 30 Dec: about 7 lines a minute)
+print(len(L), 'lines to record,', WORKERS, 'at a time'); t0 = time.time()
+with ThreadPoolExecutor(WORKERS) as ex: list(ex.map(make, L))
+if L: print(f'{len(L) - len(bad)} made in {(time.time() - t0) / 60:.1f} min ({(len(L) - len(bad)) / max(.1, (time.time() - t0) / 60):.1f} a minute), Fish said slow down {len(busy)} times')
 if bad: print('failed:', bad)
 if stop: sys.exit(stop[0])
 sys.exit(1 if bad else 0)
