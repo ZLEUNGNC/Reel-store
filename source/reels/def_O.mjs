@@ -316,4 +316,5 @@ D2.O13 = {
 .@better ins tb d2.2 | - | #coin
 `.replace(' #sail ;', '').replace("b:sus+chin, c:sus+cross, e:tired", "b:sus+chin, c:sus+cross, e:tired").replace(/!c([abce]) ;/g, '!c$1 ;'),
 };
+import { folder } from "./folder.mjs"; Object.assign(D2, await folder("olymp"));   // b4: one file per reel in reels/olymp/
 export default D2;

@@ -121,4 +121,5 @@ D2.L04 = {
 .@You cu you push | you:focus+phone | stk:streak~780 ; #level
 `,
 };
+import { folder } from "./folder.mjs"; Object.assign(D2, await folder("lessons"));   // b4: one file per reel in reels/lessons/
 export default D2;

@@ -3,7 +3,8 @@ import { THREE, bake, G, B, R, C, S, T, Q, D, poly, rod, Tex, texq, sign, block,
 import * as PR from '../core/props.mjs'; import { STK } from '../core/ui.mjs'; import * as U from '../core/ui.mjs'; import { stkLogo, stkPoster, lab } from '../core/base2.mjs'; import { randSpec } from '../core/people.mjs';
 import { mogKit, setMog, sizeOf, poster } from '../core/mog.mjs';
 const brick = (w, h, c, x, y, z, ry = 0) => { const L = []; const r = rng(w * 7 + h); for (let j = 0; j < h / .22; j++) for (let i = 0; i < w / .5; i++) if (r() < .5) L.push([.46, .19, .02, shade(c, .85 + r() * .3), -w / 2 + .25 + i * .5 + (j % 2) * .22, j * .22 + .015, .07]); const g = G(B(w, h, .12, c, 0, 0, 0, { cast: false }), bake(L, { cast: false })).at(x, y, z).ry(ry); g.isWall = true; return g; };
-const D8 = {}; export default D8;
+const D8 = {}; import { folder } from "./folder.mjs"; Object.assign(D8, await folder("mog"));   // b4: one file per reel in reels/mog/
+export default D8;
 // Queen's Tower: pale stone shaft, arched belfry, four turrets and a green copper dome
 const queensTower = () => { const st = '#e9dfca', lt = '#f6efdf', dk = '#4a4152', cu = '#6fb39c', cd = '#4f9480', gd = '#e0b040'; const face = f => N(4, i => { const g = G(); f(g); return g.ry(i * PI / 2); });
   return G(B(2.5, .3, 2.5, '#cfc4ae'), B(2.15, .55, 2.15, '#dccfb6', 0, .3, 0), B(1.7, 6.0, 1.7, st, 0, .6, 0), ...[[-1, -1], [1, -1], [-1, 1], [1, 1]].flatMap(([a, b]) => [B(.34, 6.2, .34, lt, a * .76, .6, b * .76), C(.2, .22, 2.0, lt, a * .74, 6.75, b * .74, 8), C(.25, .25, .08, st, a * .74, 8.7, b * .74, 8), S(.22, cu, a * .74, 8.8, b * .74, 1).sc(1, 1.25, 1), C(.012, .03, .34, gd, a * .74, 9.02, b * .74, 5)]),

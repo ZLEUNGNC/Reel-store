@@ -232,4 +232,5 @@ D2.N09 = {
 9 cu you | you:at>0/1.25/10+cringe+no | #tick
 `,
 };
+import { folder } from "./folder.mjs"; Object.assign(D2, await folder("normal4"));   // b4: one file per reel in reels/normal4/
 export default D2;
