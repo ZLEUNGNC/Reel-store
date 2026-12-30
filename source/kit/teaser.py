@@ -215,11 +215,63 @@ def remix(i, segs, dur, extra, hold=None):
         if abs(json.load(open(cues, encoding='utf-8'))['dur'] - dur) > .15: return None
         out = os.path.join(R, 'build', 'tmp', f'{i}.{"teaser" if hold is None else "cut"}{os.environ.get("VTAG", "")}.wav'); sound.mix(i, cues, out, arrange=(segs, HOLD if hold is None else hold, extra)); return out
     except Exception as e: print('teaser: could not mix the sound again for', i, '-', str(e)[-200:], flush=True); return None
+def avcc(p):
+    "the H.264 settings box of an mp4: two files join without encoding again only if theirs are the same"
+    for tail in (False, True):
+        with open(p, 'rb') as f:
+            if tail: f.seek(max(0, os.path.getsize(p) - 8_000_000))
+            d = f.read(8_000_000)
+        i = d.find(b'avcC')
+        if i >= 4: return d[i - 4:i - 4 + int.from_bytes(d[i - 4:i], 'big')]
+    return None
+
+def encoder(mp4, rid):
+    "the settings the reel was saved with (gpu/draw.mjs: NVENC on the laptop, x264 elsewhere), so a new end can join it unchanged"
+    with open(mp4, 'rb') as f: d = f.read(4_000_000)
+    if b'x264 - core' in d: return ['-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p']
+    D = json.load(open(os.path.join(R, 'build', 'timing', f'{rid}.json')))['dur']; CAP = min(60000, int(88e6 * 8 / D / 1000 - 270))
+    return ['-c:v', 'h264_nvenc', '-preset', os.environ.get('PRESET') or 'p6', '-tune', 'hq', '-rc', 'vbr', '-cq', os.environ.get('CQ') or '23', '-b:v', '0', '-maxrate', f'{CAP}k',
+            '-bufsize', f'{CAP * 2}k', '-spatial-aq', '1', '-temporal-aq', '1', '-rc-lookahead', '20', '-bf', '3', '-profile:v', 'high', '-pix_fmt', 'yuv420p']
+
+def end_only(mp4, rid, c1, c3, cut, raw, clip, wav, tot, out):
+    """ZL 30 Dec 23:07: encode only the end again. The reel up to its last keyframe before the preview is copied exactly as drawn; from
+    there (the last few seconds before "And that's about it.", the preview, the CTA) is encoded with the reel's own settings and the two
+    are joined. Returns False, having used nothing of clip, when that can't be done safely (then the whole reel is encoded, as before)"""
+    keys = [float(x.split(',')[0]) for x in subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-skip_frame', 'nokey', '-show_entries', 'frame=pts_time', '-of', 'csv=p=0', mp4],
+                                             capture_output=True, text=True).stdout.split() if x.split(',')[0].strip()]
+    K = max([k for k in keys if k <= c1 - .02] or [0])
+    if K < 1: return False
+    enc = encoder(mp4, rid); tmp = [out + x for x in ('.probe.mp4', '.head.mp4', '.end.mp4', '.list.txt')]
+    try:
+        r = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mp4, '-frames:v', '1', '-an', *enc, tmp[0]], capture_output=True)
+        if r.returncode or avcc(tmp[0]) != avcc(mp4) or avcc(mp4) is None: return False      # this computer can't save it the same way
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mp4, '-map', '0:v:0', '-c', 'copy', '-frames:v', str(round(K * FPS)), tmp[1]], check=True)
+        fc = (f'[0:v]split=2[va][vb];[va]trim={K:.4f}:{c1:.3f},setpts=PTS-STARTPTS,format=yuv420p[v1];[1:v]format=yuv420p[v2];'
+              f'[vb]trim={c3:.3f}:{cut:.3f},setpts=PTS-STARTPTS,format=yuv420p,tpad=stop_mode=clone:stop_duration={HOLD}[v3];[v1][v2][v3]concat=n=3:v=1:a=0[v]')
+        cmd = ['ffmpeg', '-v', 'error', '-y', '-i', mp4, *raw, '-filter_complex', fc, '-map', '[v]', '-an', *enc, tmp[2]]
+        pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+        try:
+            for fr in clip: pr.stdin.write(fr.tobytes())
+        except BrokenPipeError: pass
+        finally: pr.stdin.close()
+        if pr.wait(): raise subprocess.CalledProcessError(pr.returncode, cmd)
+        if avcc(tmp[2]) != avcc(tmp[1]): raise RuntimeError('the new end was saved differently')
+        open(tmp[3], 'w').write(f"file '{os.path.abspath(tmp[1])}'\nfile '{os.path.abspath(tmp[2])}'\n".replace('\\', '/'))
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', tmp[3], '-i', wav, '-i', mp4, '-map', '0:v', '-map', '1:a', '-map_metadata', '2', '-c:v', 'copy',
+                        '-c:a', 'aac', '-b:a', '256k', '-frames:v', str(round(tot * FPS)), '-t', f'{tot:.3f}', '-metadata', 'comment=teased', '-movflags', '+faststart', out], check=True)
+        n = int(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-count_packets', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', out], capture_output=True, text=True).stdout.strip() or 0)
+        if abs(n - tot * FPS) > 3: raise RuntimeError(f'{n} pictures where {tot * FPS:.0f} were expected')
+        return True
+    finally:
+        for x in tmp:
+            try: os.remove(x)
+            except OSError: pass
+
 def make(mp4, tjson, nxt_mp4, nxt_window, out, rid=None):
     """write out: the reel with the teaser inside its end card (ZL, 30 Dec 15:45): "And that's about it." -> the next reel
     sped up, over the teaser line -> "Over 15,000 students use simplytk.com... Comment SimplyTK for the link." on the end card.
     nxt_window = (a, b) seconds in nxt_mp4. Without a place to split, the teaser goes at the very end, as before."""
-    t = json.load(open(tjson)); dur, _ = probe(mp4); cut = max(0, t['u'][-1]['s'] - .12); _tl.mixed = False
+    t = json.load(open(tjson)); dur, _ = probe(mp4); cut = max(0, t['u'][-1]['s'] - .12); _tl.mixed = False; _tl.fast = False
     c1, c3 = (split_at(rid, t, mp4) if rid else None) or (None, None)
     if c1 is not None: cut = quiet(mp4, max(c3 + .5, t['u'][-2]['w'][-1][0] + .12), t['u'][-1]['s'] + .04)   # between the CTA and the teaser line
     T = dur - cut; clip = tease_clip(nxt_mp4, nxt_window[0], nxt_window[1], T, said(rid, t, cut))
@@ -236,6 +288,9 @@ def make(mp4, tjson, nxt_mp4, nxt_window, out, rid=None):
         wav = remix(rid, [(0, c1), (cut, dur), (c3, cut)], dur, [{'n': 'whoosh', 't': c1 - .06, 'g': .9}, {'n': 'ding', 't': c1 + T - HIT, 'g': .9}]) if rid else None
         _tl.mixed = bool(wav)
         if wav:   # the reel's own sound, mixed again in the new order: music runs on under the preview and the CTA (ZL 30 Dec 19:13)
+            try:
+                if end_only(mp4, rid, c1, c3, cut, raw, clip, wav, tot, out): _tl.fast = True; return T
+            except Exception as e: print('teaser: whole reel encoded instead for', rid, '-', str(e)[-200:], flush=True); clip = tease_clip(nxt_mp4, nxt_window[0], nxt_window[1], T, said(rid, t, cut))
             cmd = ['ffmpeg', '-v', 'error', '-y', '-i', mp4, *raw, '-i', wav, '-filter_complex', fc, '-map', '[v]', '-map', '2:a', *enc, '-c:a', 'aac', '-b:a', '256k', '-t', f'{tot:.3f}', out]
         else:     # no voice track to mix from: cut the finished sound instead (the music jumps at the joins)
             fc += (f';[0:a]asplit=3[aa][ab][ac];[aa]{af(0, c1, 0, 1)}[a1];[ab]{af(cut, dur, 1, 1)}[a2];[ac]{af(c3, cut, 1, 0)}[a3];'
