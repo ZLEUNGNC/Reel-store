@@ -11,7 +11,7 @@ def say(m):
     with LOCK:
         l = time.strftime('%H:%M:%S') + '  ' + m; print(l, flush=True)
         with open(LOG, 'a', encoding='utf-8') as f: f.write(l + '\n')
-def read(p): return [t for l in open(p, encoding='utf-8') for t in re.split(r'[\s,]+', l) if re.fullmatch(r'[A-Za-z0-9]+(#\w+)?', t)] if os.path.exists(p) else []
+def read(p): return [t for l in open(p, encoding='utf-8') if not l.lstrip().startswith('#') for t in re.split(r'[\s,]+', l.split(' #')[0]) if re.fullmatch(r'[A-Za-z0-9]+(#\w+)?', t)] if os.path.exists(p) else []   # a line starting with # is a note, not reels (30 Dec: one was drawn as 12 reels)
 class Done:
     def __init__(s, p): s.p = p; s.k = set(read(p)); s.busy = set()
     def new(s, want): return [t for t in dict.fromkeys(want) if t not in s.k and t not in s.busy]

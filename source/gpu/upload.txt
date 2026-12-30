@@ -1,0 +1,3 @@
+# New reels the laptop may upload to GitHub (quant-reels) as soon as it has made them and they pass kit/check.py (kit/up.py auto()).
+# Reels already on GitHub (a redraw, a new preview) go up by themselves and needn't be listed. Add a batch's ids here only once ZL
+# has cleared it to go up. Ids separated by spaces or new lines; lines starting with # are notes.
