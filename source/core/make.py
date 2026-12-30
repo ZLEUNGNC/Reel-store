@@ -29,7 +29,10 @@ def draw(i, out):    # the picture: drawn in pieces side by side, then joined
             try:
                 with GPU: r = json.loads(run(['node', 'gpu/draw.mjs', 'video', i, out]).stdout.decode().strip().splitlines()[-1])
                 return f"drew {r['frames']} pictures on the card in {r['s']:.0f}s ({r['fps']} a second), "
-            except (subprocess.CalledProcessError, ValueError, IndexError) as e: print('   ', i, 'the card could not draw it:', ((getattr(e, 'stderr', b'') or b'').decode(errors='replace').strip() or str(e))[-300:], flush=True)
+            except (subprocess.CalledProcessError, ValueError, IndexError) as e:
+                err = (getattr(e, 'stderr', b'') or b'').decode(errors='replace').strip() or str(e)
+                if 'black and white moment' in err: print('   ', i, 'has a black and white moment (the mog battle freeze), so the processor draws it instead: slower, same picture', flush=True); break
+                print('   ', i, 'the card could not draw it:', err[-300:], flush=True)
     if os.environ.get('FRESH'): shutil.rmtree(f'build/shots/{i}', ignore_errors=True)   # once, before the pieces start, so they don't delete each other's work
     dur = json.load(open(f'build/timing/{i}.json'))['dur']; n = max(1, round(dur / PIECE[0])); parts = [f'build/tmp/{i}.p{k}.mp4' for k in range(1, n + 1)]
     with ThreadPoolExecutor(n) as ex: R_ = list(ex.map(lambda k: json.loads(run(['node', 'core/render.mjs', 'video', i, parts[k - 1], f'{k}/{n}']).stdout.decode().strip().splitlines()[-1]), range(1, n + 1)))
