@@ -77,5 +77,9 @@ if __name__ == '__main__':
         for i, m in ex.map(one, go):
             n += 1; print(f'[{n}/{len(go)}]', i, m, flush=True)
             if m.startswith(('SKIPPED', 'FAILED')): bad.append(i)
+    try:   # teased quant reels: the next reel's last steps, sped up, over the teaser line (kit/teaser.py), once both are drawn
+        sys.path.insert(0, 'kit'); import teaser
+        for x in teaser.pending(OUT): print('teaser:', x, flush=True)
+    except Exception as e: print('teaser step failed:', str(e)[-300:], flush=True)
     print(f'\n{len(ids) - len(bad)} of {len(ids)} reels are in the "{OUT}" folder.' + (f' Not made: {", ".join(bad)}' if bad else ''))
     sys.exit(1 if bad else 0)

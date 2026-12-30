@@ -1,0 +1,142 @@
+"""The last 3 to 4 seconds of a teased quant reel (ZL, 30 Dec): over its fast teaser line ("Next problem's already solved. Follow, or
+you'll miss how."), the picture cuts to the NEXT reel's final working steps, sped up, no build-up, then a success hit: confetti,
+the picture flashes brighter, a shake, and a SOLVED stamp. Sound stays the reel's own (teaser voice and music).
+
+Which reels: kit/short/bN/info.json entries with "tease"; the next reel is the next number in the batch (the last one teases the
+first of the next batch, and waits until that is drawn). core/make.py calls pending() after drawing, on the laptop.
+  python3 kit/teaser.py DIR                 do every teased reel in DIR whose next reel is there too
+  python3 kit/teaser.py DIR QQ501           just that one
+  python3 kit/teaser.py test A.mp4 A.json B.mp4 B.json OUT.mp4   try it on any two finished reels and their timings
+The untouched video is kept in DIR/_teaser_src/, so a redraw of either reel is picked up and the teaser is made again."""
+import glob, json, os, re, shutil, subprocess, sys
+import numpy as np
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+W, H, FPS = 1080, 1920, 30
+SPEED = 3.5            # how much faster the next reel's working plays
+HIT = .85              # seconds of success effect at the end
+FONT = os.path.join(R, 'core', 'fonts', 'Anton.ttf')
+
+def chain():
+    "teased reel -> the reel it teases"
+    out, batches = {}, []
+    for f in sorted(glob.glob(os.path.join(R, 'kit', 'short', 'b*', 'info.json')), key=lambda p: int(re.sub(r'\D', '', os.path.basename(os.path.dirname(p))) or 0)):
+        batches.append(sorted(json.load(open(f, encoding='utf-8')), key=lambda x: int(re.sub(r'\D', '', x['id']))))
+    flat = [x for b in batches for x in b]
+    for k, x in enumerate(flat):
+        if x.get('tease') and k + 1 < len(flat): out[x['id']] = flat[k + 1]['id']
+    return out
+
+def lines(i):
+    S = {s['id']: s for s in json.load(open(os.path.join(R, 'reels', 'scripts.json'), encoding='utf-8'))}
+    return [l['text'] for l in S[i]['lines']]
+
+def window(i, T):
+    "the stretch of reel i that shows its last working steps: ends where the quip starts, long enough to fill T seconds when sped up"
+    t = json.load(open(os.path.join(R, 'build', 'timing', f'{i}.json'))); L = lines(i); u = t['u']
+    end = next(k for k, x in enumerate(L) if x.startswith("And that's about it")); quip = end - 1
+    pause = next((k for k, x in enumerate(L) if x.startswith('Pause the video')), 1)
+    b = u[quip]['s'] - .15; a = max(u[pause]['e'] + .3, b - SPEED * (T - HIT)); return a, b
+
+def probe(p):
+    j = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-show_streams', '-show_format', '-of', 'json', p], capture_output=True, text=True).stdout)
+    v = next(s for s in j['streams'] if s['codec_type'] == 'video'); return float(j['format']['duration']), j['format'].get('tags', {})
+
+def frames(p, a, b, n, vf):
+    "n frames evenly from a..b of video p, through the ffmpeg filter vf (which sets the size)"
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{a:.3f}', '-t', f'{b - a:.3f}', '-i', p, '-vf', f'fps={n / max(.01, b - a):.4f},{vf}', '-frames:v', str(n), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
+    w, h = [int(x) for x in re.findall(r'scale=(\d+):(\d+)', vf)[-1]]
+    F = np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3)
+    if len(F) < n: F = np.concatenate([F, np.repeat(F[-1:], n - len(F), 0)])
+    return F[:n]
+
+def banner(text, size, fg, bg, pad=28):
+    from PIL import Image, ImageDraw, ImageFont
+    f = ImageFont.truetype(FONT, size); x0, y0, x1, y1 = f.getbbox(text); w, h = x1 - x0 + pad * 2, y1 - y0 + pad * 2
+    im = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im); d.rounded_rectangle([0, 0, w - 1, h - 1], radius=h // 3, fill=bg)
+    d.text((pad - x0, pad - y0), text, font=f, fill=fg); return np.asarray(im).astype(np.float32) / 255
+
+def blend(img, rgba, x, y, k=1.0):
+    h, w = rgba.shape[:2]; x, y = int(x), int(y); x0, y0 = max(0, x), max(0, y); x1, y1 = min(img.shape[1], x + w), min(img.shape[0], y + h)
+    if x1 <= x0 or y1 <= y0: return
+    s = rgba[y0 - y:y1 - y, x0 - x:x1 - x]; al = s[..., 3:4] * k
+    img[y0:y1, x0:x1] = img[y0:y1, x0:x1] * (1 - al) + s[..., :3] * 255 * al
+
+class Confetti:
+    COLS = np.array([[255, 210, 63], [47, 91, 255], [233, 51, 81], [46, 204, 113], [255, 255, 255], [155, 89, 255], [255, 140, 26]], np.float32)
+    def __init__(s, t0, n=340, seed=7):
+        r = np.random.default_rng(seed); s.t0 = t0; side = r.integers(0, 2, n)
+        s.x0 = np.where(side, W * .97, W * .03) + r.normal(0, 25, n); s.y0 = H * .93 + r.normal(0, 30, n)
+        ang = np.radians(np.where(side, 180 - r.uniform(55, 80, n), r.uniform(55, 80, n))); sp = r.uniform(1700, 3000, n)
+        s.vx, s.vy = np.cos(ang) * sp, -np.sin(ang) * sp; s.c = s.COLS[r.integers(0, len(s.COLS), n)]
+        s.w, s.h = r.uniform(20, 36, n), r.uniform(11, 19, n); s.spin = r.uniform(5, 14, n); s.ph = r.uniform(0, 6.3, n)
+    def draw(s, img, t):
+        dt = t - s.t0
+        if dt <= 0: return
+        drag = np.exp(-1.6 * dt); x = s.x0 + s.vx * (1 - drag) / 1.6; y = s.y0 + s.vy * (1 - drag) / 1.6 + 900 * dt * dt
+        fl = np.abs(np.sin(s.spin * dt + s.ph))
+        for k in range(len(x)):
+            w = max(2, int(s.w[k] * (.25 + .75 * fl[k]))); h = int(s.h[k]); xi, yi = int(x[k]), int(y[k])
+            if -30 < xi < W + 30 and -30 < yi < H + 30: img[max(0, yi):max(0, yi + h), max(0, xi):max(0, xi + w)] = s.c[k]
+
+PIP = .84                 # the next reel plays a little smaller, framed, so it reads as a different reel
+def tease_clip(nxt_mp4, a, b, T):
+    "T seconds of picture: the next reel's a..b sped up to T - HIT, then the success hit on its last frame"
+    n_run = max(1, int(round((T - HIT) * FPS))); n = int(round(T * FPS))
+    fw, fh = int(W * PIP) // 2 * 2, int(H * PIP) // 2 * 2; bw, bh = int(W * 1.06) // 2 * 2, int(H * 1.06) // 2 * 2
+    fg = frames(nxt_mp4, a, b, n_run, f'scale={fw}:{fh}')
+    bg = frames(nxt_mp4, a, b, n_run, f'scale=270:480,boxblur=10:2,scale={bw}:{bh}')
+    fx, fy = (W - fw) // 2, H - fh - 90; ox, oy = (bw - W) // 2, (bh - H) // 2
+    top = banner('NEXT PROBLEM', 96, (255, 255, 255, 255), (20, 22, 38, 240), 30); stamp = banner('SOLVED', 160, (255, 255, 255, 255), (35, 170, 85, 245), 44)
+    conf = Confetti((T - HIT) - .05); out = np.empty((n, H, W, 3), np.uint8)
+    for f in range(n):
+        t = f / FPS; j = min(f, n_run - 1); dt = t - (T - HIT); k = max(0., dt)
+        amp = 30 * np.exp(-5 * k) if dt > 0 else 0       # shake, dying away
+        dx, dy = int(amp * np.sin(k * 61)), int(amp * np.cos(k * 47))
+        fr = bg[j][oy + dy:oy + dy + H, ox + dx:ox + dx + W].astype(np.float32) * .45      # the same picture, blurred and dark, behind
+        y0, x0 = fy + dy, fx + dx
+        fr[y0 - 8:y0 + fh + 8, x0 - 8:x0 + fw + 8] = 255                                  # white frame round the next reel
+        fr[y0:y0 + fh, x0:x0 + fw] = fg[j]
+        if dt > 0: fr = fr * (1 + .45 * np.exp(-4 * k)) + 60 * np.exp(-6 * k)            # flash brighter, settle
+        blend(fr, top, (W - top.shape[1]) / 2 + dx, 70 + dy - (1 - min(1, t / .18)) * 300)
+        conf.draw(fr, t)
+        if dt > 0: blend(fr, stamp, (W - stamp.shape[1]) / 2, H * .5 - stamp.shape[0] / 2, min(1, k / .12))
+        out[f] = np.clip(fr, 0, 255).astype(np.uint8)
+    return out
+
+def make(mp4, tjson, nxt_mp4, nxt_window, out):
+    "write out: mp4 with its last line's picture replaced by the teaser. nxt_window = (a, b) seconds in nxt_mp4"
+    t = json.load(open(tjson)); dur, _ = probe(mp4); cut = max(0, t['u'][-1]['s'] - .12); T = dur - cut
+    clip = tease_clip(nxt_mp4, nxt_window[0], nxt_window[1], T)
+    cmd = ['ffmpeg', '-v', 'error', '-y', '-i', mp4, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+           '-filter_complex', f'[0:v]trim=0:{cut:.3f},setpts=PTS-STARTPTS,format=yuv420p[h];[1:v]format=yuv420p[t];[h][t]concat=n=2:v=1:a=0[v]',
+           '-map', '[v]', '-map', '0:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart',
+           '-metadata', 'comment=teased', '-shortest', out]
+    subprocess.run(cmd, input=clip.tobytes(), check=True); return T
+
+def pending(d, only=None):
+    "every teased reel in folder d whose next reel is drawn; keeps the untouched one in d/_teaser_src and redoes it if either changes"
+    src = os.path.join(d, '_teaser_src'); os.makedirs(src, exist_ok=True); done = []
+    def find(i): return next(iter(sorted(glob.glob(os.path.join(d, f'{i}-*.mp4')))), None)
+    for n, m in chain().items():
+        if only and n not in only: continue
+        a, b = find(n), find(m)
+        if not a or not b: continue
+        keep = os.path.join(src, os.path.basename(a)); rec = keep + '.json'
+        if probe(a)[1].get('comment') != 'teased': shutil.copy2(a, keep)                        # a fresh draw: keep it as the source
+        elif not os.path.exists(keep): continue
+        stamp = {'src': os.path.getmtime(keep), 'next': os.path.getmtime(b if probe(b)[1].get('comment') != 'teased' else os.path.join(src, os.path.basename(b)))}
+        if os.path.exists(a) and os.path.exists(rec) and json.load(open(rec)) == stamp: continue
+        nb = b if probe(b)[1].get('comment') != 'teased' else os.path.join(src, os.path.basename(b))   # the next reel's own picture, not its teaser
+        T = probe(keep)[0] - json.load(open(os.path.join(R, 'build', 'timing', f'{n}.json')))['u'][-1]['s'] + .12
+        if not 1.5 < T < 9: done.append(f'{n}: SKIPPED, its last line is {T:.1f}s from the end (timings and video differ?)'); continue
+        tl = make(keep, os.path.join(R, 'build', 'timing', f'{n}.json'), nb, window(m, probe(keep)[0] - json.load(open(os.path.join(R, 'build', 'timing', f'{n}.json')))['u'][-1]['s'] + .12), a + '.part.mp4')
+        os.replace(a + '.part.mp4', a); json.dump(stamp, open(rec, 'w')); done.append(f'{n} -> {m} ({tl:.1f}s)')
+    return done
+
+if __name__ == '__main__':
+    if sys.argv[1] == 'test':
+        A, AJ, B, BJ, OUT = sys.argv[2:7]; t = json.load(open(AJ)); dur, _ = probe(A); T = dur - t['u'][-1]['s'] + .12
+        tb = json.load(open(BJ)); u = tb['u']; b = u[-2]['s'] - .15; a = max(u[2]['e'], b - SPEED * (T - HIT))
+        print('teaser', round(T, 2), 's, next reel', round(a, 1), 'to', round(b, 1)); make(A, AJ, B, (a, b), OUT); print('wrote', OUT)
+    else:
+        for x in pending(sys.argv[1], set(sys.argv[2:]) or None): print('teaser:', x)
