@@ -2,7 +2,8 @@
 "Over 15,000 students..."): over its fast teaser line ("Next problem's already solved. Follow, or
 you'll miss how."), the picture cuts to the NEXT reel's final working steps, sped up, no build-up, then a success hit: confetti,
 the picture flashes brighter, a shake, and a SOLVED stamp. The sound is the reel's own, mixed again in the new order with one unbroken
-music bed (ZL 30 Dec 19:13: the music jumped at the joins), plus a whoosh into the preview and a ding on SOLVED.
+music bed (ZL 30 Dec 19:13: the music jumped at the joins), plus a whoosh into the preview and a ding on SOLVED. The teaser line
+is subtitled in the band under the NEXT PROBLEM banner, above the next reel, so it covers nothing (ZL 30 Dec 21:11).
 
 Which reels: kit/short/bN/info.json entries with "tease"; the next reel is the next number in the batch (the last one teases the
 first of the next batch, and waits until that is drawn). core/make.py calls pending() after drawing, on the laptop.
@@ -80,16 +81,70 @@ class Confetti:
             w = max(2, int(s.w[k] * (.25 + .75 * fl[k]))); h = int(s.h[k]); xi, yi = int(x[k]), int(y[k])
             if -30 < xi < W + 30 and -30 < yi < H + 30: img[max(0, yi):max(0, yi + h), max(0, xi):max(0, xi + w)] = s.c[k]
 
-PIP = .84                 # the next reel plays a little smaller, framed, so it reads as a different reel
-def tease_clip(nxt_mp4, a, b, T):
+PIP = .79                 # the next reel plays a little smaller, framed, so it reads as a different reel
+TOP, BAND = 40, (185, 345)   # NEXT PROBLEM banner at the top; under it, the subtitles of the teaser line; the next reel below them
+
+def said(i, t, cut):
+    "the teaser line (reel i's last line) as shown words with their times in the preview's own seconds: [(word, start, end)]"
+    if not i: return None
+    w = t['u'][-1]['w']; out = []; k = 0
+    for tok in re.findall(r'(?:\{[^}]*\}|[^\s{])+', lines(i)[-1]):
+        spoken = re.sub(r'\{([^|}]*)\|[^}]*\}', r'\1', tok); shown = re.sub(r'\{[^|}]*\|([^}]*)\}', r'\1', tok).replace('*', '')
+        n = max(1, len(spoken.split()))
+        if k >= len(w): break
+        a, e = w[k][0], w[min(k + n, len(w)) - 1][1]; k += n
+        out += [(p, a - cut, e - cut) for p in shown.split()]
+    return out or None
+
+class Subs:
+    """what is being said during the preview (ZL 30 Dec 21:11), in the reel's own caption look: Latin Modern bold, white on a soft
+    dark shadow, each word dim until it is spoken. One sentence at a time, up to two lines, in the band between the banner and the
+    next reel, so it covers nothing of the preview"""
+    def __init__(s, words, T, size=66, maxw=980):
+        from PIL import Image, ImageDraw, ImageFilter, ImageFont
+        chunks, cur = [], []
+        for x in words:
+            cur.append(x)
+            if re.search(r'[.?!]["”]?$', x[0]): chunks.append(cur); cur = []
+        if cur: chunks.append(cur)
+        s.ch = []; bh = BAND[1] - BAND[0]
+        for n, c in enumerate(chunks):
+            z = size
+            while True:
+                f = ImageFont.truetype(os.path.join(R, 'core', 'fonts', 'lmroman10-bold.otf'), z); sp = f.getlength(' ') * 1.05
+                ws = [f.getlength(x[0]) for x in c]; width = lambda a, b: sum(ws[a:b]) + sp * max(0, b - a - 1)
+                if width(0, len(c)) <= maxw or len(c) == 1: rows = [(0, len(c))]
+                else: j = min(range(1, len(c)), key=lambda j: max(width(0, j), width(j, len(c)))); rows = [(0, j), (j, len(c))]
+                if max(width(*r) for r in rows) <= maxw or z < 40: break
+                z -= 2
+            lh = z * 1.22; y0 = bh / 2 - lh * (len(rows) - 1) / 2; masks = []
+            for r, (a, b) in enumerate(rows):
+                x = W / 2 - width(a, b) / 2
+                for j in range(a, b):
+                    im = Image.new('L', (W, bh), 0); ImageDraw.Draw(im).text((x, y0 + r * lh), c[j][0], font=f, fill=255, anchor='lm')
+                    masks.append(np.asarray(im).astype(np.float32) / 255); x += ws[j] + sp
+            allm = Image.fromarray((np.clip(sum(masks), 0, 1) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(8))
+            sh = np.minimum(1, np.asarray(allm).astype(np.float32) / 255 * 1.9)
+            end = chunks[n + 1][0][1] - .02 if n + 1 < len(chunks) else T + 1
+            s.ch.append((c[0][1] - .04, end, [x[1] for x in c], masks, sh))
+    def draw(s, img, t):
+        for a, e, starts, masks, sh in s.ch:
+            if not a <= t < e: continue
+            k = min(1, max(0, (t - a) / .14)); rise = int(round((1 - (1 - (1 - k) ** 3)) * 10)); y = BAND[0] + rise
+            band = img[y:y + sh.shape[0]]; m = sh[:band.shape[0]] * k * .95
+            band[:] = band * (1 - m[..., None]) + np.array([3, 5, 12], np.float32) * m[..., None]
+            al = sum(mk[:band.shape[0]] * (k * (.36 + .64 * min(1, max(0, (t - st + .05) / .12)))) for mk, st in zip(masks, starts))
+            band[:] = band * (1 - al[..., None]) + 255 * al[..., None]
+
+def tease_clip(nxt_mp4, a, b, T, words=None):
     "T seconds of picture: the next reel's a..b sped up to T - HIT, then the success hit on its last frame"
     n_run = max(1, int(round((T - HIT) * FPS))); n = int(round(T * FPS))
     fw, fh = int(W * PIP) // 2 * 2, int(H * PIP) // 2 * 2; bw, bh = int(W * 1.06) // 2 * 2, int(H * 1.06) // 2 * 2
     fg = frames(nxt_mp4, a, b, n_run, f'scale={fw}:{fh}')
     bg = frames(nxt_mp4, a, b, n_run, f'scale=270:480,boxblur=10:2,scale={bw}:{bh}')
-    fx, fy = (W - fw) // 2, H - fh - 90; ox, oy = (bw - W) // 2, (bh - H) // 2
+    fx, fy = (W - fw) // 2, BAND[1] + 25; ox, oy = (bw - W) // 2, (bh - H) // 2
     top = banner('NEXT PROBLEM', 96, (255, 255, 255, 255), (20, 22, 38, 240), 30); stamp = banner('SOLVED', 160, (255, 255, 255, 255), (35, 170, 85, 245), 44)
-    conf = Confetti((T - HIT) - .05); out = np.empty((n, H, W, 3), np.uint8)
+    conf = Confetti((T - HIT) - .05); out = np.empty((n, H, W, 3), np.uint8); sub = Subs(words, T) if words else None
     for f in range(n):
         t = f / FPS; j = min(f, n_run - 1); dt = t - (T - HIT); k = max(0., dt)
         amp = 30 * np.exp(-5 * k) if dt > 0 else 0       # shake, dying away
@@ -99,9 +154,10 @@ def tease_clip(nxt_mp4, a, b, T):
         fr[y0 - 8:y0 + fh + 8, x0 - 8:x0 + fw + 8] = 255                                  # white frame round the next reel
         fr[y0:y0 + fh, x0:x0 + fw] = fg[j]
         if dt > 0: fr = fr * (1 + .45 * np.exp(-4 * k)) + 60 * np.exp(-6 * k)            # flash brighter, settle
-        blend(fr, top, (W - top.shape[1]) / 2 + dx, 70 + dy - (1 - min(1, t / .18)) * 300)
+        blend(fr, top, (W - top.shape[1]) / 2 + dx, TOP + dy - (1 - min(1, t / .18)) * 300)
         conf.draw(fr, t)
         if dt > 0: blend(fr, stamp, (W - stamp.shape[1]) / 2, H * .5 - stamp.shape[0] / 2, min(1, k / .12))
+        if sub: sub.draw(fr, t)                                                            # over the confetti, steady
         out[f] = np.clip(fr, 0, 255).astype(np.uint8)
     return out
 
@@ -142,7 +198,7 @@ def make(mp4, tjson, nxt_mp4, nxt_window, out, rid=None):
     t = json.load(open(tjson)); dur, _ = probe(mp4); cut = max(0, t['u'][-1]['s'] - .12)
     c1, c3 = (split_at(rid, t, mp4) if rid else None) or (None, None)
     if c1 is not None: cut = quiet(mp4, max(c3 + .5, t['u'][-2]['w'][-1][0] + .12), t['u'][-1]['s'] + .04)   # between the CTA and the teaser line
-    T = dur - cut; clip = tease_clip(nxt_mp4, nxt_window[0], nxt_window[1], T)
+    T = dur - cut; clip = tease_clip(nxt_mp4, nxt_window[0], nxt_window[1], T, said(rid, t, cut))
     enc = ['-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-metadata', 'comment=teased']
     raw = ['-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-']
     if c1 is None or not 0 < c1 <= c3 < cut:
@@ -173,7 +229,7 @@ def pending(d, only=None):
         keep = os.path.join(src, os.path.basename(a)); rec = keep + '.json'
         if probe(a)[1].get('comment') != 'teased': shutil.copy2(a, keep)                        # a fresh draw: keep it as the source
         elif not os.path.exists(keep): continue
-        stamp = {'v': 3, 'src': os.path.getmtime(keep), 'next': os.path.getmtime(b if probe(b)[1].get('comment') != 'teased' else os.path.join(src, os.path.basename(b)))}
+        stamp = {'v': 4, 'src': os.path.getmtime(keep), 'next': os.path.getmtime(b if probe(b)[1].get('comment') != 'teased' else os.path.join(src, os.path.basename(b)))}
         if os.path.exists(a) and os.path.exists(rec) and json.load(open(rec)) == stamp: continue
         nb = b if probe(b)[1].get('comment') != 'teased' else os.path.join(src, os.path.basename(b))   # the next reel's own picture, not its teaser
         T = probe(keep)[0] - json.load(open(os.path.join(R, 'build', 'timing', f'{n}.json')))['u'][-1]['s'] + .12
