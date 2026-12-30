@@ -58,7 +58,7 @@ const hud = (g, t, c, S_) => {
     if (on(8) && !on(10)) {
       if (!on(9)) { tag(540, 1460, on(8, 'centre') ? 'the centre is INSIDE the pyramid' : on(8, 'no') ? 'no half holds all 4' : 'the 4-dot pyramid', on(8, 'centre') ? GOLD : ICE, INK, 52); if (on(8, 'centre')) { const q = p('mid'); if (q) tag(q[0], q[1] + 80, 'centre', '#ff8a7a', INK, 40); } }
       else {
-        tag(540, 1460, on(9, 'four') ? 'a circle through 3 corners…' : on(9, 'every') ? 'so all 4 must be ON the cut' : 'to hold all 4…', ICE, INK, 54);
+        tag(540, 1460, on(9, 'four#2') ? 'a circle through 3 corners…' : on(9, 'only') ? 'so all 4 must be ON the cut' : on(9, 'every') ? 'all 4 on or above the floor…' : 'the cut = the floor', ICE, INK, 54);
         if (on(9, 'circle')) tag(540, 1590, '…misses the 4th', RED, '#fff', 62);
       }
     }
@@ -135,9 +135,9 @@ export default {
           if (after(7, 'where')) cut.set(wild.lerp(TWO, k).normalize(), { cap: k >= 1 }); else cut.set(TWO);
           lit = i => k >= 1 && i < 4;
         } else if (pyramid) {
-          if (after(9, 'four')) loop.visible = true;
+          if (after(9, 'four#2')) loop.visible = true;
           const miss = after(9, 'circle') && Math.floor(t * 4) % 2 === 0;
-          tet.forEach((m, i) => { m.lit.visible = after(9, 'four') ? (i > 0 || miss) : false; m.off.visible = !m.lit.visible; });
+          tet.forEach((m, i) => { m.lit.visible = after(9, 'four#2') ? (i > 0 || miss) : false; m.off.visible = !m.lit.visible; });
         } else lit = i => i < 4;
         dots.forEach((m, i) => { m.lit.visible = lit(i); m.off.visible = !m.lit.visible; });
       };
@@ -151,7 +151,7 @@ export default {
 6 cam orb static | - | #tick@two ; #pop@plus ; #ding@Four ; #fanfare:.7@Done
 7 cam orb static | - | #swish@where ; #clack@Through
 8 cam orb static | - | #wrong:.4@no ; #ding@inside
-9 cam orb static | - | #tick@four ; #wrong:.5@circle
+9 cam orb static | - | #tick@four#2 ; #wrong:.5@circle
 10 cam keeper static | q:smug+shrug | #tick
 11 cam moon static | q:happy+wave | #whoosh
 `,

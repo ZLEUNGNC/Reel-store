@@ -22,7 +22,7 @@ const hud = (g, t, c, S_) => {
     box(g, 50, 225, 980, 710, 'rgba(46,34,20,.92)', 36); g.strokeStyle = '#e8c478'; g.lineWidth = 7; rr(g, 68, 243, 944, 674, 24); g.stroke();
     tx(g, 'BUDAPEST, 1933', 540, 335, 92, '#ffd23f', 'Anton', 880);
     if (!on(1, 'Can')) {
-      tx(g, '93 YEARS OLD', 540, 510, 150, '#fff', 'Anton', 880);
+      tx(g, 'OVER 90 YEARS OLD', 540, 510, 150, '#fff', 'Anton', 880);
       if (on(1, 'part')) { tx(g, 'AND PART OF IT IS', 540, 685, 84, '#fff', 'Anton', 880); tx(g, 'STILL UNSOLVED', 540, 815, 130, '#ff7a5a', 'Anton', 880); }
     } else { tx(g, 'CAN YOU', 540, 540, 180, '#fff', 'Anton', 880); tx(g, 'SOLVE IT?', 540, 760, 180, '#ffd23f', 'Anton', 880); }
   }

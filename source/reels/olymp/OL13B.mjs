@@ -68,7 +68,7 @@ const PILL = '#10162e', hud = (g, t, c, S_) => {
   }
   if (on(6, 'half') && !on(8)) [[6, 'half', '1/2'], [6, 'third', '1/3'], [6, 'quarter', '1/4'], [6, 'fifth', '1/5']].forEach(([n, w, str], i) => { if (on(n, w)) { const mid = add(M[i], sub(M[i + 1], M[i]), .5), h = unit(mid); tag(str, add(mid, h, .48), '#fff', PILL, 40); } });
   if (on(8, 'Two') && !on(11)) {
-    const R_ = [[8, 'Two'], [8, 'sideways'], [8, 'quarter'], [8, 'ninth'], [8, 'sixteenth']];
+    const R_ = [[8, 'Two'], [8, 'outwards'], [8, 'quarter'], [8, 'ninth'], [8, 'sixteenth']];
     const at_ = [[-75, -5], [85, 0], [80, 25], [55, 60], [-72, -34]];
     R_.forEach(([n, w], i) => { if (on(n, w)) tag(dist(i), M[i], '#ffd23f', PILL, 34, .05, ...at_[i]); });
     tag('centre', [0, 0], '#fff', PILL, 28, .05, -20, 34);
@@ -181,7 +181,7 @@ export default {
         setRing(reach, why ? x : 0, L[0], .05); disc.visible = why && on(4, 'only') && x > .05; disc.position.set(L[0][0], .02, L[0][1]); disc.scale.set(x, x, 1);
         if (why && on(4, 'further')) lay(hyp, L[0], add(M[0], sub(M[1], M[0]), Math.min(mp, 1)), .065); else hyp.visible = false;
         // distances from the centre
-        const R_ = [[8, 'Two'], [8, 'sideways'], [8, 'quarter'], [8, 'ninth'], [8, 'sixteenth']];
+        const R_ = [[8, 'Two'], [8, 'outwards'], [8, 'quarter'], [8, 'ninth'], [8, 'sixteenth']];
         radii.forEach((o, i) => { if (on(...R_[i]) && !on(11)) lay(o, [0, 0], M[i], .08); else o.visible = false; });
         setRing(limit, on(9, 'never') && !on(11) ? .897 * AR : 0);
       };

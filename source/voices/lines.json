@@ -50888,5 +50888,35 @@
 "file": "german_6274250adbaf",
 "voice": "cbd6119e1e274ea1ae02fcdb6540e399",
 "text": "Six hundred and fifty eight bags of three. And I just wanted one sweet."
+},
+{
+"file": "liz_fe8276218f95",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "This problem is over ninety years old, and part of it is still unsolved. Can you solve this problem from Budapest, nineteen thirty three?"
+},
+{
+"file": "frman_21acac4171e4",
+"voice": "064ff800f88048c29da4ad3d335ecbb7",
+"text": "Three thousand four hundred and eight drops. And not one more."
+},
+{
+"file": "southern_9f85be19c4ca",
+"voice": "772e1ba7da654abeb1b38634093f27a3",
+"text": "And with just four dots, it can fail. Put them at the corners of a perfect pyramid that just fits inside the ball, with a triangle base and all its edges equal. Every half misses at least one."
+},
+{
+"file": "southern_e592d16eae4e",
+"voice": "772e1ba7da654abeb1b38634093f27a3",
+"text": "Think of the cut as a floor. The centre is always on the floor. If every corner is on or above it, the centre can only touch the floor when all four corners touch it too. And four corners of this pyramid can't all sit on one circle."
+},
+{
+"file": "scot_f4d09e85f692",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "Then he picks a new direction, at right angles again, and goes. He always picks the way that isn't heading towards the wall."
+},
+{
+"file": "scot_8cffebe965fd",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "Two. Because he never heads outwards, each burst only pushes him out from the centre a tiny bit. Square his distance from the centre, and each burst adds at most a quarter, then a ninth, then a sixteenth. And that, forever, stays below one."
 }
 ]

@@ -86123,9 +86123,9 @@
 "lines": [
 {
 "who": "n",
-"text": "This problem is ninety three years old, and part of it is still *unsolved*. Can you solve this problem from Budapest, {nineteen thirty three|1933}?",
+"text": "This problem is over ninety years old, and part of it is still *unsolved*. Can you solve this problem from Budapest, {nineteen thirty three|1933}?",
 "files": [
-"liz_0692a98f579c"
+"liz_fe8276218f95"
 ]
 },
 {
@@ -86452,9 +86452,9 @@
 },
 {
 "who": "b",
-"text": "Three thousand four hundred and eight needles. And not *one* more.",
+"text": "Three thousand four hundred and eight drops. And not *one* more.",
 "files": [
-"frman_cf68add3d1e4"
+"frman_21acac4171e4"
 ]
 },
 {
@@ -86512,9 +86512,9 @@
 },
 {
 "who": "n",
-"text": "And four isn't always possible for *four* dots. Put four dots at the corners of a perfect pyramid inside the ball. Every half misses at least one.",
+"text": "And with just *four* dots, it can fail. Put them at the corners of a perfect pyramid that just fits inside the ball, with a triangle base and all its edges equal. Every half misses at least one.",
 "files": [
-"southern_0e1ed444d49b"
+"southern_9f85be19c4ca"
 ]
 },
 {
@@ -86608,9 +86608,9 @@
 },
 {
 "who": "n",
-"text": "Any half that held all four would have to hold the centre on its edge, with every dot on the cut. And four corners of a pyramid can't all sit on one circle.",
+"text": "Think of the cut as a floor. The centre is always on the floor. If every corner is on or above it, the centre can only touch the floor when all four corners touch it too. And four corners of this pyramid can't all sit on one *circle*.",
 "files": [
-"southern_9adcf31646d0"
+"southern_e592d16eae4e"
 ]
 },
 {
@@ -86743,9 +86743,9 @@
 },
 {
 "who": "n",
-"text": "Then he picks a new direction, at right angles again, and goes. He always picks the way that doesn't take him closer to the *wall*.",
+"text": "Then he picks a new direction, at right angles again, and goes. He always picks the way that isn't heading towards the *wall*.",
 "files": [
-"scot_c1c0b695531d"
+"scot_f4d09e85f692"
 ]
 },
 {
@@ -86764,9 +86764,9 @@
 },
 {
 "who": "n",
-"text": "Two. Because he runs sideways, never outwards, each burst only pushes him out from the centre a tiny bit. The bits add up like a quarter, plus a ninth, plus a sixteenth. And that, forever, stays below *one*.",
+"text": "Two. Because he never heads outwards, each burst only pushes him out from the centre a tiny bit. Square his distance from the centre, and each burst adds at most a quarter, then a ninth, then a sixteenth. And that, forever, stays below *one*.",
 "files": [
-"scot_05de95aedcb3"
+"scot_8cffebe965fd"
 ]
 },
 {

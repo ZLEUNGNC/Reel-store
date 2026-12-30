@@ -279,7 +279,7 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 
 # OL10A | happy-ending-part-1 | Budapest 1933 | THE HAPPY ENDING PROBLEM. PART 1
 voices n=liz
-n: This problem is ninety three years old, and part of it is still *unsolved*. Can you solve this problem from Budapest, {nineteen thirty three|1933}?
+n: This problem is over ninety years old, and part of it is still *unsolved*. Can you solve this problem from Budapest, {nineteen thirty three|1933}?
 n: A group of young mathematicians meets up to swap problems. One of them, Esther Klein, shows the others *this*.
 n: Put five dots on a page, with no three in a straight line. Prove that four of them always make a four sided shape with no *dent*.
 n: No dent means every corner points *outwards*. Like a kite, not an arrowhead.
@@ -330,7 +330,7 @@ n: Our needle is one board long. So it gives two divided by pi crossings. About 
 n: So the chance is two over pi. About sixty four per *cent*.
 n: Drop enough needles, count the crossings, and you can work out *pi*.
 n: Lazzarini's answer was three hundred and fifty five, over a hundred and thirteen. That's pi to six decimal places. Suspiciously *perfect*.
-b: Three thousand four hundred and eight needles. And not *one* more.
+b: Three thousand four hundred and eight drops. And not *one* more.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for problems like this. Comment *SimplyTK* for the link.
 
 # OL12A | putnam-2002-a2-part-1 | Putnam 2002 | FIVE DOTS ON A BALL. PART 1
@@ -340,7 +340,7 @@ n: Put any five dots on a ball. Prove that some half of the ball holds at least 
 n: A half means you slice the ball straight through the centre. And each half *includes* the circle where you cut. So a dot on the cut counts for both halves.
 n: Try three dots on a circle. Some half of the circle always holds two of them. That one's easy.
 n: But five on a ball is harder. Slice it at random, and the dots might split three and *two*.
-n: And four isn't always possible for *four* dots. Put four dots at the corners of a perfect pyramid inside the ball. Every half misses at least one.
+n: And with just *four* dots, it can fail. Put them at the corners of a perfect pyramid that just fits inside the ball, with a triangle base and all its edges equal. Every half misses at least one.
 n: So why does five always work?
 n: Pause here and have a go. Comment how you'd slice it.
 n: Part two has the solution. Follow so you don't miss it.
@@ -355,7 +355,7 @@ n: Three dots, two halves. So one half must get at least *two* of them.
 n: That half has the two dots on the cut, plus at least two more. *Four*. Done.
 n: The whole trick was choosing *where* to cut. Not at random. Through two of the dots.
 n: And remember the pyramid from part one? Four dots at its corners, and no half holds all four. Because the centre's inside the pyramid.
-n: Any half that held all four would have to hold the centre on its edge, with every dot on the cut. And four corners of a pyramid can't all sit on one circle.
+n: Think of the cut as a floor. The centre is always on the floor. If every corner is on or above it, the centre can only touch the floor when all four corners touch it too. And four corners of this pyramid can't all sit on one *circle*.
 q: Two dots on the line. That's not cheating. That's just *thinking*.
 n: And that's about it. Now practise the next one at simplytk.com. Comment *SimplyTK* for the link.
 
@@ -377,10 +377,10 @@ n: Part two. The lion and the *man*.
 n: The escape was found by another Cambridge mathematician, Abram *Besicovitch*.
 n: The man runs in short straight bursts. In each burst, he runs at right angles to the line between him and the *lion*.
 n: Why does that work? When he's run a distance, he's further than that distance from where the lion was. And the lion can only run the same distance. So it can't be where he is, during that *burst*.
-n: Then he picks a new direction, at right angles again, and goes. He always picks the way that doesn't take him closer to the *wall*.
+n: Then he picks a new direction, at right angles again, and goes. He always picks the way that isn't heading towards the *wall*.
 n: The bursts get shorter. A half, then a third, then a quarter, a fifth, and so *on*.
 n: Two facts make it work. One. Add up a half, a third, a quarter, and so on, forever, and the total never stops growing. So he can keep running *forever*.
-n: Two. Because he runs sideways, never outwards, each burst only pushes him out from the centre a tiny bit. The bits add up like a quarter, plus a ninth, plus a sixteenth. And that, forever, stays below *one*.
+n: Two. Because he never heads outwards, each burst only pushes him out from the centre a tiny bit. Square his distance from the centre, and each burst adds at most a quarter, then a ninth, then a sixteenth. And that, forever, stays below *one*.
 n: So he starts near enough to the middle, keeps running forever, and never reaches the *wall*.
 n: The lion gets close. It never *catches* him.
 q: Sounds lovely. I'd still rather not *test* it.
