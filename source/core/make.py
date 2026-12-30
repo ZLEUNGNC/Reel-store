@@ -70,6 +70,7 @@ def one(i):
     except subprocess.CalledProcessError as e: return i, 'FAILED ' + ((e.stderr or b'') if isinstance(e.stderr, (bytes, type(None))) else e.stderr.encode()).decode(errors='replace')[-600:]
 if __name__ == '__main__':
     if 'RAST' not in os.environ: os.environ['RAST'] = renderer()
+    T0 = time.time()   # videos written from now on are this job's: copied and checked at the end (kit/stage.py, kit/check.py)
     print(f'{len(ids)} reel{"s" if len(ids) != 1 else ""}, {os.environ["RAST"]} renderer', flush=True); bad = []; n = 0; todo = [i for i in ids if '--force' in sys.argv or i not in S or not os.path.exists(f"{OUT}/{i}-{S[i]['slug']}.mp4")]
     if todo and not os.environ.get('PREVIEW'):
         t = time.time(); P = precheck.check(todo, S, M, W); bad = [i for i in todo if P[i]]
@@ -97,9 +98,12 @@ if __name__ == '__main__':
             for x in vary.run(v.split('V')[0], OUT, [int(k) for k in v.split('V')[1]] or None): print('variant:', x, flush=True)
         except Exception as e: print('variation step failed:', str(e)[-300:], flush=True)
     try:   # plain copies of the videos listed in gpu/stage.txt, for checking from the cloud (kit/stage.py)
-        import stage
-        for x in stage.stage(OUT): print('stage:', x, flush=True)
-    except Exception as e: print('stage step failed:', str(e)[-300:], flush=True)
+        import stage, check; MADE = check.made_since(OUT, T0)
+        for x in stage.stage(OUT, MADE): print('stage:', x, flush=True)
+    except Exception as e: print('stage step failed:', str(e)[-300:], flush=True); MADE = {}
+    try:   # the laptop checks its own work: a short report and picture sheets in finished/_check (kit/check.py)
+        if MADE: rep = check.check(OUT, MADE); print(f'check: {sum(l.endswith(" ok") for l in rep)} of {len(rep)} videos ok, report in {OUT}/_check/latest.txt', flush=True)
+    except Exception as e: print('check step failed:', str(e)[-300:], flush=True)
     try:   # a sorted copy of each batch, one folder per type, inside the finished folder (kit/sort.py)
         import sort
         for x in sort.sort(OUT): print('sorted:', x, flush=True)
