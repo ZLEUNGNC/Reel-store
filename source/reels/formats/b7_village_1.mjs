@@ -261,7 +261,7 @@ F.QQ516 = teased({
     const word_ = (str, x, y, z, c, a, rot) => word(k, str, x, y, z, c, { a: a * out, rot, line: '#ffffff' });
     const tx = cl((t - w(6, 'time') + .1) / .3), ty = cl((t - w(6, 'friend')) / .3), axis = (t < w(8, '3#1') - .1 || t >= u(10).s ? 1 : 0);
     const bl = Q_(0, 0), br = Q_(1, 0), tl = Q_(0, 1);
-    if (tx > 0) { word_('12:00', bl[0] + 10, bl[1] + 45, 40, '#1767dd', tx * axis); word_('your time  →', (bl[0] + br[0]) / 2, bl[1] + 47, 46, '#1767dd', tx * axis); word_('1:00', br[0] - 20, br[1] + 45, 40, '#1767dd', tx * axis); ln([0, -.012], [1, -.012], 'b', 10, cl((t - w(6, 'Your')) / Math.max(.3, w(6, 'bottom') - w(6, 'Your')))); }
+    if (tx > 0) { word_('12:00', bl[0] + 10, bl[1] + 45, 40, '#1767dd', tx * axis); word_(process.env.VARY === 'mirror' ? '←  your time' : 'your time  →', (bl[0] + br[0]) / 2, bl[1] + 47, 46, '#1767dd', tx * axis); word_('1:00', br[0] - 20, br[1] + 45, 40, '#1767dd', tx * axis); ln([0, -.012], [1, -.012], 'b', 10, cl((t - w(6, 'Your')) / Math.max(.3, w(6, 'bottom') - w(6, 'Your')))); }
     if (ty > 0) { word_("friend’s time  →", bl[0] - 44, (bl[1] + tl[1]) / 2, 46, '#c96a00', ty, -PI / 2); word_('1:00', tl[0] - 56, tl[1] + 14, 40, '#c96a00', ty); ln([-.012, 0], [-.012, 1], 'g', 10, cl((t - w(6, 'friend')) / Math.max(.3, w(6, 'side') - w(6, 'friend')))); }
     // the dots
     const dk = (t < w(8, 'corners') - .1 ? 1 : 1 - cl((t - w(9, 'Put') + .25) / .25)) + cl((t - u(11).s - .65) / .3);
