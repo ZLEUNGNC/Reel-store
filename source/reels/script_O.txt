@@ -1,6 +1,6 @@
 # OL01A | imo-1988-p6-part-1 | IMO 1988 | 4 PROFESSORS COULDN'T SOLVE IT. PART 1
 voices n=rp
-n: Four of Australia's best number theorists got six hours to solve this, and none of them could. Can you solve this problem from the {nineteen eighty eight|1988} International Maths Olympiad?
+n: Four of Australia's best number theorists got six hours to solve this, and none of them could. Can you solve this problem from the {nineteen eighty eight|1988} {I M O|IMO}?
 n: Two hundred and sixty eight of the best teenagers in the world tried it. Only *eleven* got full marks.
 n: Here it is. Take two whole numbers, a and b. Work out a squared plus b squared. Then divide that by a times b, plus *one*.
 n: Most of the time, it doesn't divide. You get a *fraction*.
@@ -36,7 +36,7 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 
 # OL02A | imo-2011-windmill-part-1 | IMO 2011 | THE WINDMILL. PART 1
 voices n=deep
-n: Five hundred and sixty three of the best teenagers in the world tried this, and three hundred and ninety of them scored *zero*. Can you solve this problem from the {twenty eleven|2011} International Maths Olympiad?
+n: Five hundred and sixty three of the best teenagers in the world tried this, and three hundred and ninety of them scored *zero*. Can you solve this problem from the {twenty eleven|2011} {I M O|IMO}?
 n: It's about a *windmill*.
 n: You've got some dots on a page. No three of them are ever on one straight *line*.
 n: Draw a line through one dot. That dot is the *pivot*. Now the line spins clockwise, around the pivot.
@@ -66,7 +66,7 @@ n: And that's about it. Now practise the next one at simplytk.com. Comment *Simp
 
 # OL03A | imo-2000-magician-part-1 | IMO 2000 | THE MAGICIAN'S 100 CARDS. PART 1
 voices n=sam m=frman
-n: Fewer than one in five of the best teenagers in the world got full marks on this. Can you solve this problem from the {two thousand|2000} International Maths Olympiad?
+n: Fewer than one in five of the best teenagers in the world got full marks on this. Can you solve this problem from the {two thousand|2000} {I M O|IMO}?
 n: It's a magic *trick*.
 n: A magician has a hundred cards, numbered one to a hundred. He puts them into three boxes. A red one, a white one, and a blue one. Every box gets at least one card.
 n: You pick two of the boxes. You take one card from each, and tell him only the *total*.
@@ -102,7 +102,7 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 
 # OL04A | imo-1993-counters-part-1 | IMO 1993 | ONE COUNTER LEFT. PART 1
 voices n=scot
-n: More than seven in ten of the best teenagers in the world scored *zero* on this. Can you solve this problem from the {nineteen ninety three|1993} International Maths Olympiad?
+n: More than seven in ten of the best teenagers in the world scored *zero* on this. Can you solve this problem from the {nineteen ninety three|1993} {I M O|IMO}?
 n: It's a board *game*.
 n: The board is squares, going on forever in every direction. In the middle, there's a square block of counters. Say, three by *three*.
 n: A move is a jump. A counter jumps over the one right next to it, up, down, left or right, onto the empty square just *beyond*. The counter it jumped over comes *off*.
@@ -195,7 +195,7 @@ n: And that's about it. Now practise the next one at simplytk.com. Comment *Simp
 
 # OL07A | imo-1976-p4-part-1 | IMO 1976 | SPLIT 1976. PART 1
 voices n=sam
-n: The answer to this problem has three hundred and fifteen *digits*. Can you solve this problem from the {nineteen seventy six|1976} International Maths Olympiad?
+n: The answer to this problem has three hundred and fifteen *digits*. Can you solve this problem from the {nineteen seventy six|1976} {I M O|IMO}?
 n: It uses the year *itself*.
 n: Split nineteen seventy six into whole numbers that add up to it. Then multiply them all together.
 n: What's the *biggest* answer you can get?
@@ -224,7 +224,7 @@ n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com
 
 # OL08A | imo-1986-pentagon-part-1 | IMO 1986 | THE PENTAGON GAME. PART 1
 voices n=liz
-n: Only twelve of two hundred and ten of the best teenagers in the world got full marks on this. Can you solve this problem from the {nineteen eighty six|1986} International Maths Olympiad?
+n: Only twelve of two hundred and ten of the best teenagers in the world got full marks on this. Can you solve this problem from the {nineteen eighty six|1986} {I M O|IMO}?
 n: Write a whole number at each corner of a pentagon. Some can be negative. But all five add up to more than *zero*.
 n: Here's the move. Find a negative number. Call it y. Its two neighbours are x and *z*.
 n: Add y to both neighbours, and make y positive. So x, y, z becomes x plus y, minus y, and z plus *y*.
@@ -253,7 +253,7 @@ n: And that's about it. Now practise the next one at simplytk.com. Comment *Simp
 
 # OL09A | imo-1972-p1-part-1 | IMO 1972 | ANY 10 NUMBERS. PART 1
 voices n=grandpa
-n: There are more than five *trillion* ways to pick the numbers in this, and it works for every single one. Can you solve this problem from the {nineteen seventy two|1972} International Maths Olympiad?
+n: There are more than five *trillion* ways to pick the numbers in this, and it works for every single one. Can you solve this problem from the {nineteen seventy two|1972} {I M O|IMO}?
 n: Pick any ten different two digit numbers. Anything from ten, up to ninety *nine*.
 n: Prove you can always find two groups from your ten, with no number in both, that add up to the *same* total.
 n: Let's try it. Thirteen, twenty two, thirty seven, forty one, fifty six, sixty four, seventy two, eighty five, ninety, and ninety *eight*.
