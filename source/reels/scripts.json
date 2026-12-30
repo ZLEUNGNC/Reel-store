@@ -73222,6 +73222,114 @@
 ]
 },
 {
+"id": "QQ501H",
+"slug": "hat-in-the-river-501-new-hook",
+"firm": "OPTIVER",
+"title": "Hat in the river #501",
+"voices": {
+"n": "calm",
+"h": "grandpa"
+},
+"lines": [
+{
+"who": "n",
+"text": "Put the pen down. This Optiver interview question needs no algebra at all.",
+"files": [
+"rp_a8e235fdc2cb"
+]
+},
+{
+"who": "n",
+"text": "You're rowing up a river, against the current. As you go under a bridge, your hat blows off into the water.",
+"files": [
+"rp_b736c27d71d6"
+]
+},
+{
+"who": "n",
+"text": "You don't notice for {ten|10} minutes. Then you turn round, and row after it, at exactly the same speed through the water as before.",
+"files": [
+"rp_576f9881ff54"
+]
+},
+{
+"who": "n",
+"text": "How long does it take you to catch your hat?",
+"files": [
+"rp_3568097bc6e9"
+]
+},
+{
+"who": "n",
+"text": "Pause the video, try it yourself, and follow for more problems.",
+"files": [
+"rp_b240a2ac86b4"
+]
+},
+{
+"who": "n",
+"text": "Most people try to work out how fast the river's going. But nobody told you that. And you don't need it.",
+"files": [
+"rp_76fd2060f07f"
+]
+},
+{
+"who": "n",
+"text": "Forget the bank. Watch it from the hat. The hat's just floating. The water carries it along, and it carries you along by exactly the same amount.",
+"files": [
+"rp_2cfb31542380"
+]
+},
+{
+"who": "n",
+"text": "So from the hat's point of view, the river isn't moving at all. You just rowed away from it for {ten|10} minutes.",
+"files": [
+"rp_ffc9875c3354"
+]
+},
+{
+"who": "n",
+"text": "Then you row back, just as hard. So it takes you {ten|10} minutes to get back to it.",
+"files": [
+"rp_0de5cd756d4c"
+]
+},
+{
+"who": "n",
+"text": "So the answer is {ten|10} minutes. However fast the river's going.",
+"files": [
+"rp_7be4d91e9bdf"
+]
+},
+{
+"who": "h",
+"text": "I've had that hat since {nineteen seventy four|1974}.",
+"files": [
+"grandpa_8ae8a68d4dc4"
+]
+},
+{
+"who": "n",
+"text": "And that's about it. Now send this to a friend, then 1v1 them on simplytk.com. Comment SimplyTK for the link.",
+"files": [
+"rp_97e85383e318"
+]
+},
+{
+"who": "n",
+"text": "Next up. Follow now, or you'll never know how.",
+"files": [
+"rp_33ee30621678"
+]
+}
+],
+"chips": [
+"1v1 battles",
+"Quant puzzles",
+"Interview questions"
+]
+},
+{
 "id": "QQ511",
 "slug": "breadstick-in-three-511",
 "firm": "TWO SIGMA",

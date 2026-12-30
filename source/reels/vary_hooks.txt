@@ -1,0 +1,7 @@
+# New words for variation 4 (kit/vary.py). QQ501H is QQ501's scene with these lines replaced; every other line keeps its recording.
+# Must keep: the same number of lines, "And that's about it. Now ..." and "Comment SimplyTK" in the CTA line. After editing: python3 voices/add_vary.py
+QQ501
+hook: Put the pen down. This Optiver interview question needs no algebra at all.
+cta: And that's about it. Now send this to a friend, then 1v1 them on simplytk.com. Comment SimplyTK for the link.
+tease: Next up. Follow now, or you'll never know how.
+chips: 1v1 battles | Quant puzzles | Interview questions
