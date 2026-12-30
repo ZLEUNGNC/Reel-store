@@ -29,8 +29,8 @@ jobs:
             return 2
           }
           for n in $(seq 1 20); do
-            python3 source/voices/record.py; ok=$?
-            save; got=$?
+            ok=0; python3 source/voices/record.py || ok=$?   # GitHub stops at the first failing line, so failures are caught here: clips made before one are still saved
+            got=0; save || got=$?
             [ $got -eq 2 ] && exit 1
             [ $got -eq 1 ] && exit $ok
           done

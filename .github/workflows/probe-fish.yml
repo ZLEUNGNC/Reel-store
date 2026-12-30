@@ -1,0 +1,18 @@
+# Tests how many voice lines Fish takes at once (source/voices/probe.py). Runs only when source/voices/probe.txt changes. Saves nothing.
+name: Probe Fish
+on:
+  push:
+    branches: [reel-source]
+    paths: ['source/voices/probe.txt']
+permissions:
+  contents: read
+concurrency: { group: record-voices, cancel-in-progress: false }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: reel-source, sparse-checkout: source/voices/, sparse-checkout-cone-mode: true, filter: 'blob:none' }
+      - env: { FISH_API_KEY: '${{ secrets.FISH_API_KEY }}' }
+        run: python3 source/voices/probe.py
