@@ -18,6 +18,8 @@ class Done:
     def add(s, t):
         with LOCK: s.k.add(t); s.busy.discard(t); open(s.p, 'a', encoding='utf-8').write(t + '\n')
 looks, reels = Done('build/tmp/gpu_look_done.txt'), Done('build/tmp/gpu_done.txt')
+# Only this branch, and no tidying up. The clone used to fetch every branch, finished videos too (30 GB by 30 Dec), and git's own tidying then rewrote all of that and held up the jobs for half an hour
+for k, v in (('remote.origin.fetch', '+refs/heads/reel-source:refs/remotes/origin/reel-source'), ('gc.auto', '0'), ('maintenance.auto', 'false')): subprocess.run(['git', 'config', '--replace-all', k, v], capture_output=True)
 def pull():
     subprocess.run(['git', 'checkout', '-q', '--', 'build'], capture_output=True); r = subprocess.run(['git', 'pull', '-q', '--ff-only'], capture_output=True, text=True)
     if r.returncode: subprocess.run(['git', 'fetch', '-q', '--depth', '1', 'origin', 'reel-source'], capture_output=True); r = subprocess.run(['git', 'reset', '-q', '--hard', 'origin/reel-source'], capture_output=True, text=True)
