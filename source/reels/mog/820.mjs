@@ -34,7 +34,7 @@ export default { '820': {
   look: { key: [1.12, 1.08, 1.02], sky: [.62, .68, .84], ground: [.44, .42, .48], bgt: [.34, .58, .94], bgb: [.82, .91, 1] },
   cast: {
     dash: ['s1 h:slick/blond t:tee/wine l:char f:white txt:MIT', -.7, .25, 14, { to: 'cam' }],
-    ife: ['s5 h:pony/black t:hoodie/navy l:grey f:white txt:IMPERIAL', .8, -.1, -8, { to: 'cam', arm: 'offer' }],
+    ife: ['s5 h:buzz/black t:hoodie/navy l:grey f:white txt:IMPERIAL', .8, -.1, -8, { to: 'cam', arm: 'offer' }],
     ref: ['s3 h:side/brown t:stripe/white/black l:black f:black mo:black', .1, -1.7, 0, { to: 'cam' }],
     w: ['s2 h:curly/ginger t:puffer/forest l:navy f:white', 80, .4, 0, { to: 'cam' }],
     slp: ['s1 h:slick/blond t:tee/wine l:char f:white', -40, 1.0, 0, { to: 'cam', x: 'closed' }],
@@ -63,7 +63,7 @@ export default { '820': {
     s.add(blades.at(0, 2.05, 9.6), T(2.12, .14, '#20283a', 0, 2.05, 9.6, 36), D(2.3, '#8d9bb0', 0, 2.05, 9.95, 32).ry(PI));
     const flow = N(14, i => { const q = i / 13 * 2 - 1, x = q * .25, y = .3 - q * q * .2, k = [x * .7 + (r() - .5) * .08, .1 + (r() - .5) * .08, -.34], e = [x * 1.5 + (r() - .5) * .12, .1 + (r() - .5) * .14, -.72];
       const st = G(rod([0, 0, 0], k, .05, i % 3 ? '#e9c45a' : '#f2d477', 5), rod(k, e, .03, '#e9c45a', 5)); st.at(x, y, -.05 - (i % 2) * .08).in(s.P.dash.head); st.visible = false; return st; });
-    // tufts on Ife's rail stream out too
+    // tufts on Femi's rail stream out too
     const tufts = [-.42, -.14, .14, .42].map(x => { const t = G(rod([0, 0, 0], [0, 0, -.34], .009, '#e8502a', 4)); t.at(.82 + x, .98, .34); s.add(t); return t; });
     // ---- the hall outside, for the first look at the thing itself
     const HX = -80;
@@ -154,8 +154,8 @@ export default { '820': {
 .@He mcu dash y-30 long | dash:mog+mew | scan:dash~JAW: HOME MADE^2.2 ; #type
 .@He#2 cam bed push long | - | pop:NECK BRACE~white~300~130@neck ; #ding@neck ; pop:FACING NORTH~yellow~450~130@north. ; #ding@north.
 5 cam gal crash | - | crowd:jump
-6 cu ife push long | ife:worry+offer | tag:ife~IFE~IMPERIAL ; #tick
-.@She's#2 cam rail push long | ife:worry+offer | pop:HOLDING THE RAIL~yellow~330~120@rail. ; #squeak@rail.
+6 cu ife push long | ife:worry+offer | tag:ife~FEMI~IMPERIAL ; #tick
+.@He's#2 cam rail push long | ife:worry+offer | pop:HOLDING THE RAIL~yellow~330~120@rail. ; #squeak@rail.
 7 cu ref | ref:flat+thumbs2 | tier:MTN~300 ; #over
 8 cu dash | dash:sus+look>ife+cross | #tick
 9 cu ife push long | ife:flat+point+look>sgn | #click

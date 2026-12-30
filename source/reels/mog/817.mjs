@@ -34,7 +34,7 @@ export default { '817': {
   look: { key: [1.12, 1.02, .9], sky: [.55, .55, .66], ground: [.40, .33, .28], bgt: [.25, .28, .4], bgb: [.6, .55, .55], vig: .4 },
   cast: {
     log: ['s2 h:side/blond t:hoodie/slate l:tan f:white w:1.14 b:1.02 txt:MIT', 0, 0, 0, { to: 'cam' }],
-    nad: ['s4 h:pony/black t:puffer/teal l:navy f:white lash', 1.0, .65, -38, { to: 'log' }],
+    nad: ['s4 h:crop/black t:puffer/teal l:navy f:white', 1.0, .65, -38, { to: 'log' }],
     ref: ['s6 h:crop/black t:stripe/white/black l:black f:black', -1.15, .2, 34, { to: 'log' }],
     w: ['s8 h:curly/ginger t:sweater/yellow l:navy f:white g', 1.0, -1.2, -10, { to: 'cam', arm: 'rest' }],
   },
@@ -103,7 +103,7 @@ export default { '817': {
 .@Chadlite cu log | log:mog+jaw | tier:CHADLITE~300 ; #rankup
 .@since fs log y20 | log:mog+mogpose+down | pop:SINCE 08:00~yellow~360~130 ; #clock
 .@moisturised xcu log y28 static | log:mog+level | pop:ONE SIDE~white~360~120 ; #spark
-6 ms nad y20 push | nad:smile+hold=crisps+hold+look>cam | tag:nad~NADIA~IMPERIAL
+6 ms nad y20 push | nad:smile+hold=crisps+hold+look>cam | tag:nad~NATE~IMPERIAL
 .@suitcase ins case d1.3 y18 | - | #thud
 .@crisps mcu nad y-15 crash | nad:happy+eat+hold=crisps | #chew
 7 cu ref | ref:flat+shrug | tier:MTN~300 ; #over
@@ -125,7 +125,7 @@ export default { '817': {
 14 cu log y15 crash | log:shock+look>nad | #scratch
 15 ms nad push | nad:smug+show+hold=crisps+look>log | !tell ; #msg
 16 cam hallway long | nad:at>.4/-7/0+hold=cup+hold+smile, nad:walk>by~3.6 | !next ; pop:NEXT DAY~white~360~160 ; #whoosh
-.@Nadia cam hallway d.82 u-.1 long | - | tag:nad~NADIA
+.@Nate cam hallway d.82 u-.1 long | - | tag:nad~NATE
 .@And cam sunny long push | nad:at>.2/-.6/0+smile+hold=cup+hold | !gold ; #harp ; #riser:.6
 .@whole cam dome long rise | - | !dm ; #church
 17 cu ref crash | ref:shock+gasp+look>cam | !unsolo ; !undm ; tier:HTN~300 ; #rankup

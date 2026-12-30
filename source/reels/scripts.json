@@ -83590,8 +83590,8 @@
 "voices": {
 "n": "sam",
 "ref": "mafia",
-"log": "rp",
-"nad": "priya",
+"log": "uschad",
+"nad": "ukchad",
 "w": "bro",
 "crowd": "crowd"
 },
@@ -83621,7 +83621,7 @@
 "who": "log",
 "text": "Wait for the *light*.",
 "files": [
-"rp_e32a5f26dae1"
+"uschad_0fd171011215"
 ]
 },
 {
@@ -83633,9 +83633,9 @@
 },
 {
 "who": "n",
-"text": "And that's Nadia. *Imperial*. She's got a suitcase, and a bag of *crisps*.",
+"text": "And that's Nate. *Imperial*. He's got a suitcase, and a bag of *crisps*.",
 "files": [
-"sam_63171682da3f"
+"sam_ec67e8cda826"
 ]
 },
 {
@@ -83685,35 +83685,35 @@
 "who": "log",
 "text": "Where's the *sun*?",
 "files": [
-"rp_38a85afa85ea"
+"uschad_d12a9df0c374"
 ]
 },
 {
 "who": "nad",
 "text": "That's *tomorrow*.",
 "files": [
-"priya_beb0d9f6bcc9"
+"ukchad_f769326ba139"
 ]
 },
 {
 "who": "log",
 "text": "*What*?",
 "files": [
-"rp_4b931b9b8855"
+"uschad_0ac40259cbdc"
 ]
 },
 {
 "who": "nad",
 "text": "I looked it *up*.",
 "files": [
-"priya_d509a6a17003"
+"ukchad_762851ca82ed"
 ]
 },
 {
 "who": "n",
-"text": "Same corridor. Next *day*. Nadia walks past to get a coffee. And the whole building goes *gold*.",
+"text": "Same corridor. Next *day*. Nate walks past to get a coffee. And the whole building goes *gold*.",
 "files": [
-"sam_f9fe77b797ef"
+"sam_b24a30c3811b"
 ]
 },
 {
@@ -83725,9 +83725,9 @@
 },
 {
 "who": "w",
-"text": "So this girl just, like, walks in, and we felt the mog, like, all the way across the *Infinite Corridor*, to the point where I just... I just *left*.",
+"text": "So this guy just, like, walks in, and we felt the mog, like, all the way across the *Infinite Corridor*, to the point where I just... I just *left*.",
 "files": [
-"mark_aab2f666d097"
+"mark_5f4d168fea26"
 ]
 },
 {
@@ -83764,12 +83764,12 @@
 "id": "818",
 "slug": "mog-battle-mit-card-counter",
 "firm": "MIT vs Imperial",
-"title": "HE COUNTS CARDS. SHE COUNTS HIM.",
+"title": "HE COUNTS CARDS. ZAIN COUNTS HIM.",
 "voices": {
 "n": "roblox",
 "ref": "mafia",
-"tre": "mark",
-"zar": "priya",
+"tre": "usguy",
+"zar": "ukchad",
 "w": "bro",
 "crowd": "crowd"
 },
@@ -83792,7 +83792,7 @@
 "who": "tre",
 "text": "Nowhere. I'm a *tourist*.",
 "files": [
-"mark_548ef873f868"
+"usguy_eb401c005a9b"
 ]
 },
 {
@@ -83829,9 +83829,9 @@
 },
 {
 "who": "n",
-"text": "And that's Zara. She's at *Imperial*. She deals at weekends. She's got a lecture at *nine*.",
+"text": "And that's Zain. He's at *Imperial*. He deals at weekends. He's got a lecture at *nine*.",
 "files": [
-"roblox_439ccac56949"
+"roblox_ab7cc7fa298a"
 ]
 },
 {
@@ -83852,42 +83852,42 @@
 "who": "tre",
 "text": "You can't *read* me.",
 "files": [
-"mark_88f28c82aa62"
+"usguy_eab517399102"
 ]
 },
 {
 "who": "zar",
 "text": "You've got a *ten*.",
 "files": [
-"priya_fcc73da7e02c"
+"ukchad_0a781fe9ecf5"
 ]
 },
 {
 "who": "tre",
 "text": "...*Lucky*.",
 "files": [
-"mark_fb1ca184f660"
+"usguy_c3fc9ab41fa6"
 ]
 },
 {
 "who": "zar",
 "text": "And a *six*. And you want to go to the *toilet*.",
 "files": [
-"priya_5f3536a78205"
+"ukchad_fede7056cb0a"
 ]
 },
 {
 "who": "tre",
 "text": "*How*?",
 "files": [
-"mark_9d016e650583"
+"usguy_8e8d580be23d"
 ]
 },
 {
 "who": "zar",
 "text": "It's your *eyebrow*.",
 "files": [
-"priya_a71132ef39c0"
+"ukchad_1578939342dc"
 ]
 },
 {
@@ -83903,9 +83903,9 @@
 },
 {
 "who": "w",
-"text": "So this girl just, like, deals a card, and we felt the mog, like, all the way across *Leicester Square*, to the point where I just... I just *left*.",
+"text": "So this guy just, like, deals a card, and we felt the mog, like, all the way across *Leicester Square*, to the point where I just... I just *left*.",
 "files": [
-"mark_98307455bd03"
+"mark_c3c9102e1d46"
 ]
 },
 {
@@ -83926,14 +83926,14 @@
 "who": "tre",
 "text": "Something without *faces*! Now!",
 "files": [
-"mark_6df13c3dd2a5"
+"usguy_b9900f071db1"
 ]
 },
 {
 "who": "n",
-"text": "So they do a 1v1 on *SimplyTK*. She wins that as well. She's just good at *numbers*.",
+"text": "So they do a 1v1 on *SimplyTK*. He wins that as well. He's just good at *numbers*.",
 "files": [
-"roblox_2583c409f8dd"
+"roblox_4582c9909520"
 ]
 },
 {
@@ -83967,8 +83967,8 @@
 "voices": {
 "n": "jack",
 "ref": "cock",
-"ryd": "rp",
-"harv": "cool",
+"ryd": "uschad",
+"harv": "ukchad",
 "w": "bro",
 "crowd": "crowd"
 },
@@ -83998,7 +83998,7 @@
 "who": "ryd",
 "text": "Positive *eight*. I don't *flinch*.",
 "files": [
-"rp_8075391f6356"
+"uschad_306760a3bf97"
 ]
 },
 {
@@ -84044,28 +84044,28 @@
 "who": "ryd",
 "text": "*Scared*?",
 "files": [
-"rp_322e8d5225db"
+"uschad_17c5695f8de9"
 ]
 },
 {
 "who": "harv",
 "text": "No. You might want to come over *here*, though.",
 "files": [
-"deep_e8c7b2c00ed7"
+"ukchad_51a1cc40bc17"
 ]
 },
 {
 "who": "ryd",
 "text": "I don't *move*.",
 "files": [
-"rp_f2fd85288d65"
+"uschad_661cc07b387c"
 ]
 },
 {
 "who": "harv",
 "text": "It's about eighteen metres. You've got one point nine *seconds*.",
 "files": [
-"deep_7329efff0602"
+"ukchad_a398680a2b72"
 ]
 },
 {
@@ -84104,14 +84104,14 @@
 "who": "ryd",
 "text": "How are you so *calm*?",
 "files": [
-"rp_be1a8b4d271c"
+"uschad_b6872bfd940c"
 ]
 },
 {
 "who": "harv",
 "text": "I worked it *out*.",
 "files": [
-"deep_046bb68dc569"
+"ukchad_6a6d6c141adc"
 ]
 },
 {
@@ -84145,8 +84145,8 @@
 "voices": {
 "n": "sam",
 "ref": "scot",
-"dash": "rp",
-"ife": "priya",
+"dash": "usguy",
+"ife": "ukchad",
 "w": "bro",
 "crowd": "crowd"
 },
@@ -84169,7 +84169,7 @@
 "who": "dash",
 "text": "Positive nine. It's swept *back*.",
 "files": [
-"rp_0a99173a4f05"
+"usguy_558a0c4ef45f"
 ]
 },
 {
@@ -84192,9 +84192,9 @@
 },
 {
 "who": "n",
-"text": "And that's Ife. She's from *Imperial*. She's holding on to a *rail*.",
+"text": "And that's Femi. He's from *Imperial*. He's holding on to a *rail*.",
 "files": [
-"sam_a1e35e004c30"
+"sam_4856f381a76d"
 ]
 },
 {
@@ -84208,21 +84208,21 @@
 "who": "dash",
 "text": "Why are you holding the *rail*?",
 "files": [
-"rp_8296a04d4f29"
+"usguy_e04d217a1009"
 ]
 },
 {
 "who": "ife",
 "text": "It's on the *sign*.",
 "files": [
-"priya_b2c26083fe90"
+"ukchad_2bbf89f08a8b"
 ]
 },
 {
 "who": "dash",
 "text": "I don't do *signs*.",
 "files": [
-"rp_2eaa73c41cf9"
+"usguy_42586ead3e96"
 ]
 },
 {
@@ -84236,21 +84236,21 @@
 "who": "dash",
 "text": "*Faster*!",
 "files": [
-"rp_6931f72c1d33"
+"usguy_aa583f1f0106"
 ]
 },
 {
 "who": "ife",
 "text": "I *wouldn't*.",
 "files": [
-"priya_ed91a7c660c1"
+"ukchad_277e148426cf"
 ]
 },
 {
 "who": "dash",
 "text": "*Faster*!",
 "files": [
-"rp_6931f72c1d33"
+"usguy_aa583f1f0106"
 ]
 },
 {
@@ -84287,23 +84287,23 @@
 },
 {
 "who": "ref",
-"text": "So she's the last one *standing*. High tier normie. *Chadlite*. That's... that's a *Chad*!",
+"text": "So he's the last one *standing*. High tier normie. *Chadlite*. That's... that's a *Chad*!",
 "files": [
-"scot_c6e66a71278c"
+"scot_8b6e42407ad0"
 ]
 },
 {
 "who": "dash",
 "text": "Hi. I'm in *Slough*.",
 "files": [
-"rp_786bdd8e9818"
+"usguy_26624d4228a0"
 ]
 },
 {
 "who": "ife",
 "text": "Did you read the *sign*?",
 "files": [
-"priya_d927ab3c1e47"
+"ukchad_ece2cb221dc8"
 ]
 },
 {

@@ -11,6 +11,7 @@ FISH = {  # library voices already listed in 06-voices, by role name
  'german': 'cbd6119e1e274ea1ae02fcdb6540e399', 'germangirl': '177c2af48d884a498fe8e3f45a21fde9',
  'mark': 'edb4d200ed2f4eb8b9b58dd042e21c6a', 'southern': '772e1ba7da654abeb1b38634093f27a3',
  'ibra': '93e73be5bcb64e9bad4f249062472c48', 'frman': '064ff800f88048c29da4ad3d335ecbb7', 'frwoman': 'a9bd89d93bd24c91aa18fe2be835d07d',
+ 'uschad': 'd86c974f21fc4836a478758f3993fcf5', 'usguy': '440fb3c75e0844a7819405d9212e16bf', 'ukchad': 'fc24b343f33e41a58b593a33d17a008d',   # Fish library: 'Chad' (deep, American), 'Guy' (confident, American), 'British' (confident, deep, modern British)
  'frgirl': 'c2a6e8045a634648addb761baf6b3857', 'pro': '73770ea2927d46c19e461e7e812b2f95', 'miku': '75cea27272464f8e8a529c9105d40297', 'uncle': '8c220d312c914148aa00ce1f9f780c44',
 }
 ALIAS = {'calm': 'rp', 'kid': 'priya', 'liznan': 'liz', 'bro': 'mark', 'cool': 'deep', 'toff': 'rp', 'father': 'rp'}           # same voice, re-pitched when mixed
