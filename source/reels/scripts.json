@@ -83391,8 +83391,8 @@
 "voices": {
 "n": "jack",
 "ref": "scot",
-"col": "rp",
-"sam": "cool",
+"col": "usguy",
+"sam": "ukchad",
 "w": "bro",
 "crowd": "crowd"
 },
@@ -83415,7 +83415,7 @@
 "who": "col",
 "text": "MIT.",
 "files": [
-"rp_83679a39da8c"
+"usguy_6b53c42087dc"
 ]
 },
 {
@@ -83468,28 +83468,28 @@
 "who": "col",
 "text": "...Iggest jaw in *London*.",
 "files": [
-"rp_878ab947297f"
+"usguy_00391fda3a59"
 ]
 },
 {
 "who": "sam",
 "text": "*Second* biggest.",
 "files": [
-"deep_4baaf0b3a833"
+"ukchad_ac3be33cda8d"
 ]
 },
 {
 "who": "col",
 "text": "Who's *first*?",
 "files": [
-"rp_37096fcb0819"
+"usguy_3de668236627"
 ]
 },
 {
 "who": "sam",
 "text": "She's *behind* you.",
 "files": [
-"deep_8ac2cd6edf62"
+"ukchad_48149e4096d1"
 ]
 },
 {
@@ -83528,14 +83528,14 @@
 "who": "col",
 "text": "What did she *cost*?",
 "files": [
-"rp_d57bc3524303"
+"usguy_5bb24fdbc186"
 ]
 },
 {
 "who": "sam",
 "text": "Two hundred and fifty *quid*.",
 "files": [
-"deep_2f77c7f4ab83"
+"ukchad_a1eb1d4e6c8f"
 ]
 },
 {
@@ -83577,7 +83577,7 @@
 "who": "sam",
 "text": "She's a *mammal*.",
 "files": [
-"deep_d15ea9b11b9f"
+"ukchad_21a1d34aef63"
 ]
 }
 ]
@@ -83764,12 +83764,12 @@
 "id": "818",
 "slug": "mog-battle-mit-card-counter",
 "firm": "MIT vs Imperial",
-"title": "HE COUNTS CARDS. ZAIN COUNTS HIM.",
+"title": "HE COUNTS CARDS. SHE COUNTS HIM.",
 "voices": {
 "n": "roblox",
 "ref": "mafia",
-"tre": "usguy",
-"zar": "ukchad",
+"tre": "mark",
+"zar": "priya",
 "w": "bro",
 "crowd": "crowd"
 },
@@ -83792,7 +83792,7 @@
 "who": "tre",
 "text": "Nowhere. I'm a *tourist*.",
 "files": [
-"usguy_eb401c005a9b"
+"mark_548ef873f868"
 ]
 },
 {
@@ -83829,9 +83829,9 @@
 },
 {
 "who": "n",
-"text": "And that's Zain. He's at *Imperial*. He deals at weekends. He's got a lecture at *nine*.",
+"text": "And that's Zara. She's at *Imperial*. She deals at weekends. She's got a lecture at *nine*.",
 "files": [
-"roblox_ab7cc7fa298a"
+"roblox_439ccac56949"
 ]
 },
 {
@@ -83852,42 +83852,42 @@
 "who": "tre",
 "text": "You can't *read* me.",
 "files": [
-"usguy_eab517399102"
+"mark_88f28c82aa62"
 ]
 },
 {
 "who": "zar",
 "text": "You've got a *ten*.",
 "files": [
-"ukchad_0a781fe9ecf5"
+"priya_fcc73da7e02c"
 ]
 },
 {
 "who": "tre",
 "text": "...*Lucky*.",
 "files": [
-"usguy_c3fc9ab41fa6"
+"mark_fb1ca184f660"
 ]
 },
 {
 "who": "zar",
 "text": "And a *six*. And you want to go to the *toilet*.",
 "files": [
-"ukchad_fede7056cb0a"
+"priya_5f3536a78205"
 ]
 },
 {
 "who": "tre",
 "text": "*How*?",
 "files": [
-"usguy_8e8d580be23d"
+"mark_9d016e650583"
 ]
 },
 {
 "who": "zar",
 "text": "It's your *eyebrow*.",
 "files": [
-"ukchad_1578939342dc"
+"priya_a71132ef39c0"
 ]
 },
 {
@@ -83903,9 +83903,9 @@
 },
 {
 "who": "w",
-"text": "So this guy just, like, deals a card, and we felt the mog, like, all the way across *Leicester Square*, to the point where I just... I just *left*.",
+"text": "So this girl just, like, deals a card, and we felt the mog, like, all the way across *Leicester Square*, to the point where I just... I just *left*.",
 "files": [
-"mark_c3c9102e1d46"
+"mark_98307455bd03"
 ]
 },
 {
@@ -83926,14 +83926,14 @@
 "who": "tre",
 "text": "Something without *faces*! Now!",
 "files": [
-"usguy_b9900f071db1"
+"mark_6df13c3dd2a5"
 ]
 },
 {
 "who": "n",
-"text": "So they do a 1v1 on *SimplyTK*. He wins that as well. He's just good at *numbers*.",
+"text": "So they do a 1v1 on *SimplyTK*. She wins that as well. She's just good at *numbers*.",
 "files": [
-"roblox_4582c9909520"
+"roblox_2583c409f8dd"
 ]
 },
 {

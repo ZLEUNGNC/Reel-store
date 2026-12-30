@@ -50,15 +50,15 @@ const mirrorTex = (g, W, H, t) => {
   g.strokeStyle = '#ff4b3a'; g.lineWidth = W * .025; g.beginPath(); g.moveTo(W * .9, H * .42); g.lineTo(W * .9, H * .22); g.moveTo(W * .87, H * .27); g.lineTo(W * .9, H * .21); g.lineTo(W * .93, H * .27); g.stroke();
   g.fillStyle = 'rgba(255,255,255,.25)'; g.beginPath(); g.moveTo(0, H * .5); g.lineTo(W * .5, 0); g.lineTo(W * .66, 0); g.lineTo(0, H * .66); g.fill();
 };
-const NAMES = { names: ['Zain', 'Trent'], s: [44, 29] };
+const NAMES = { names: ['Zara', 'Trent'], s: [44, 29] };
 
 export default { '818': {
-  mood: 'nightin', title: 'HE COUNTS CARDS.\nZAIN COUNTS HIM.', hook: 'strip', gap: { 17: 2.8 },
+  mood: 'nightin', title: 'HE COUNTS CARDS.\nSHE COUNTS HIM.', hook: 'strip', gap: { 17: 2.8 },
   end: { mode: '1v1', who: 'zar,tre', arm: ['mogpose', 'facepalm'], x: ['smug', 'sad'] }, stk: { '1v1': NAMES }, music: 'spy*.95',
   look: { key: [1.3, 1.1, .86], sky: [.25, .26, .42], ground: [.16, .12, .18], backc: [.45, .55, 1], bgt: [.02, .02, .07], bgb: [.09, .08, .18], vig: .7, bloom: .45 },
   cast: {
     tre: ['s2 h:quiff/blond t:hoodie/char l:black f:white w:1.08 txt:MIT', .98, .45, -42, { to: 'zar' }],
-    zar: ['s5 h:crop/black t:vest/black/white/red l:black f:black', -.02, -.7, 6, { to: 'tre' }],
+    zar: ['s5 h:bun/black t:vest/black/white/red l:black f:black lash', -.02, -.7, 6, { to: 'tre' }],
     ref: ['s3 h:crop/brown t:suit/slate/white/black l:char f:black', -1.3, .0, 46, { to: 'tre' }],
     w: ['s4 h:afro/black t:puffer/rust l:navy f:white', 61.4, -.2, -10, { to: 'cam' }],
   },
@@ -125,7 +125,7 @@ export default { '818': {
 .@practising ins kid d1.15 y8 long | - | #shutter
 .@mum's ins kid d.9 y-6 long | - | pop:SMILES SEEN: 0~white~360~120 ; #sad:.5
 7 cam high long push | tre:mogsmirk+mogpose, ref:wow+gasp2 | crowd:gasp ; #gasp
-8 ms zar y10 push | zar:flat+hold=deck+hold+look>cam | tag:zar~ZAIN~IMPERIAL
+8 ms zar y10 push | zar:flat+hold=deck+hold+look>cam | tag:zar~ZARA~IMPERIAL
 .@deals cu zar y-20 | zar:focus+hold | #cards
 .@lecture mcu zar y15 crash | zar:tired+hold | pop:LECTURE: 09:00~white~360~120 ; #clock
 9 cu ref y20 | ref:flat+shrug | tier:MTN~300 ; #over
@@ -153,8 +153,8 @@ export default { '818': {
 .@There's cam edge long push | - | !solo ; #boing
 21 cam edge d.85 y-18 shake long | tre:rage+fist | !shout ; #squeak ; #squeak@faces
 22 ins pan d.9 y8 long push | zar:smug+desk, ref:flat+rest | !duel ; !unsolo ; #ding
-.@He#1 ins pan d.74 u-.1 static long | - | #level
-.@He's cu zar y25 long | zar:happy+hips+look>cam | !unduel ; #bell
+.@She#1 ins pan d.74 u-.1 static long | - | #level
+.@She's cu zar y25 long | zar:happy+hips+look>cam | !unduel ; #bell
 23 low zar y20 orbit long | zar:smug+mogpose+look>cam | #harp
 .@practice cam felt d1.1 y20 long | - | !top2 ; #cards
 24 ins pan d.82 y-14 long push | - | !duel2 ; !untop2 ; #ding

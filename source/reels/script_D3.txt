@@ -1,5 +1,5 @@
 # 816 | mog-battle-mit-biggest-jaw-in-london | MIT vs Imperial | DON'T LOOK UP
-voices n=jack ref=scot col=rp sam=cool w=bro crowd=crowd
+voices n=jack ref=scot col=usguy sam=ukchad w=bro crowd=crowd
 n: This is the London mog battle, {twenty twenty six|*2026*}. We're in the *Natural History Museum*. It's next door to *Imperial*.
 ref: Where do you *go*?
 col: MIT.
@@ -51,8 +51,8 @@ n: Anyone looks good in the right light. You've got to know when it's *coming*.
 n: On *SimplyTK*, you pick the firm, and it shows you what the test is like. So nothing goes dark on the *day*.
 n: OA prep by firm. HireVue prep. Interview questions. Know what's coming, on simplytk.com. Comment *SimplyTK* below for the link.
 
-# 818 | mog-battle-mit-card-counter | MIT vs Imperial | HE COUNTS CARDS. ZAIN COUNTS HIM.
-voices n=roblox ref=mafia tre=usguy zar=ukchad w=bro crowd=crowd
+# 818 | mog-battle-mit-card-counter | MIT vs Imperial | HE COUNTS CARDS. SHE COUNTS HIM.
+voices n=roblox ref=mafia tre=mark zar=priya w=bro crowd=crowd
 n: This is the London mog battle, {twenty twenty six|*2026*}. It's Leicester Square, it's midnight, and MIT's sent a *card counter*.
 ref: Where do you *go*?
 tre: Nowhere. I'm a *tourist*.
@@ -60,7 +60,7 @@ ref: Your hoodie says *MIT*.
 n: MIT students really did have a blackjack team. They counted cards, and took on the *casinos*.
 n: This is Trent. *Chadlite*. Sunglasses, indoors, at midnight. He's been practising that poker face since he was *eight*. His mum's never seen him *smile*.
 crowd: *Ooooohhhh!*
-n: And that's Zain. He's at *Imperial*. He deals at weekends. He's got a lecture at *nine*.
+n: And that's Zara. She's at *Imperial*. She deals at weekends. She's got a lecture at *nine*.
 ref: Mid tier *normie*.
 n: Trent wins the first hand. The light hits the *cheekbone*. He wins the *second*.
 tre: You can't *read* me.
@@ -70,11 +70,11 @@ zar: And a *six*. And you want to go to the *toilet*.
 tre: *How*?
 zar: It's your *eyebrow*.
 crowd: *Ooooohhhh!*
-w: So this guy just, like, deals a card, and we felt the mog, like, all the way across *Leicester Square*, to the point where I just... I just *left*.
+w: So this girl just, like, deals a card, and we felt the mog, like, all the way across *Leicester Square*, to the point where I just... I just *left*.
 ref: High tier normie. *Chadlite*. That's... that's a *Chad*!
 n: Trent can't see over the table any more. There's just an *eyebrow*.
 tre: Something without *faces*! Now!
-n: So they do a 1v1 on *SimplyTK*. He wins that as well. He's just good at *numbers*.
+n: So they do a 1v1 on *SimplyTK*. She wins that as well. She's just good at *numbers*.
 n: Your face can let you down. Your practice *can't*.
 n: A *SimplyTK* 1v1 is one go each. Highest score wins. No *eyebrows*.
 n: 1v1s. Probability. Make a market. Show your hand on simplytk.com. Comment *SimplyTK* below for the link.
