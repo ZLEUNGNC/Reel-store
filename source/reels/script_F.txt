@@ -121,7 +121,7 @@ n: *Optiver*. Splits every bill to the penny. In about two *seconds*.
 n: *Hudson River Trading*. Nobody's ever seen them. The Wi-Fi is mysteriously *faster*.
 n: *Two Sigma*. Has a model that predicts when you'll take the bins out. It's *right*.
 n: And you? You're on the sofa. For *now*.
-n: Every one of them has a different test. On SimplyTK, you pick the firm, and practise *its* OA. Comment *SimplyTK* below for the link.
+n: Firms don't all send the same test. On SimplyTK, you pick the firm, and practise *its* OA. Comment *SimplyTK* below for the link.
 
 # NB10 | firms-as-your-group-project | firms | FIRMS AS YOUR GROUP PROJECT
 voices n=funny
@@ -134,7 +134,7 @@ n: *Jane Street*. Found a mistake in the marking *scheme*.
 n: *Citadel*. Handed it in a week early. Then asked the lecturer for *feedback*.
 n: *Two Sigma*. Built a model that predicts your mark. It says *sixty two*.
 n: And you? You did the *bibliography*.
-n: When it goes on your CV, make it count. The SimplyTK CV rater tells you what recruiters will skip. Comment *SimplyTK* below for the link.
+n: When it goes on your CV, make it count. The SimplyTK CV rater tells you which lines to fix first. Comment *SimplyTK* below for the link.
 
 # NB11 | firms-as-your-new-years-resolutions | firms | FIRMS AS YOUR NEW YEAR'S RESOLUTIONS
 voices n=sam
@@ -146,7 +146,7 @@ n: *Jane Street*. Learn a new language. It's *OCaml*.
 n: *Optiver*. Read more books. Finishes each one in eight *minutes*.
 n: *Morgan Stanley*. Network more. Has already sent you a LinkedIn *request*.
 n: *Millennium*. Dry January. For the whole team. It's *mandatory*.
-n: And you? Ten minutes of mental maths a day. That one actually *works*.
+n: And you? Mental maths, every day. That one actually *works*.
 n: Start the streak on SimplyTK. Climb. Forty five seconds a day. Comment *Climb* for an invite.
 
 # NB12 | day-1-at-citadel-the-chair | Citadel | DAY 1 AT CITADEL. WRONG CHAIR.
@@ -167,7 +167,7 @@ n: 1v1 your mates on SimplyTK. One go each, highest score wins. Comment *SimplyT
 # NB13 | day-2-at-jane-street-lunch-bet | Jane Street | DAY 2 AT JANE STREET. LUNCH IS A BET.
 voices n=funny t=jack
 n: It's your second day at *Jane Street*, and someone's offered you a bet on *lunch*.
-t: Pick a number. If the queue's longer than that, you pay for *mine*.
+t: Guess the queue. Out by more than five, you pay for *mine*.
 n: You say twelve. There are twenty *three*.
 n: Next day. Same bet. You say thirty. There are *nine*. They moved lunch *earlier*.
 n: By Friday, you owe four people lunch. And you've learned two *things*.

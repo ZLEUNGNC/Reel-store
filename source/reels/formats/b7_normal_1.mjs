@@ -289,7 +289,7 @@ F.QQ523 = teased({
       if (t >= w(10, 'nothing') - .1 && t < w(10, '£25') - .3) L(X, 72, '½: pays £0', 's', on('10@nothing', .25));
       if (t >= w(10, '£25') - .1) L(X, 116, 'worth £25', 'g', on('10@£25', .3)); }
     if (t >= U(11)) {
-      if (t < U(12) - .1) { const p = P([0, PY(70), .5]); if (t >= w(11, 'never') - .2) pill(k, 'worst a ticket pays: £0', p[0], p[1], 's', on('11@never', .3), 46); if (t >= w(11, 'bigger')) { k.dim([AX + 1.1, PY(90), .5], [AX + 1.1, PY(110), .5], '', 'b', { k: on('11@bigger', .4) }); k.dim([BX_ - 1.1, PY(50), .5], [BX_ - 1.1, PY(150), .5], '', 'r', { k: on('11@bigger', .4) }); } if (t >= w(11, 'worth')) { const q = P([0, PY(143), .5]); pill(k, 'bigger swing, more worth', q[0], q[1], 'g', on('11@worth', .3), 46); } }
+      if (t < U(12) - .1) { const p = P([0, PY(70), .5]); if (t >= w(11, 'worst') - .2) pill(k, 'worst a ticket pays: £0', p[0], p[1], 's', on('11@worst', .3), 46); if (t >= w(11, 'bigger')) { k.dim([AX + 1.1, PY(90), .5], [AX + 1.1, PY(110), .5], '', 'b', { k: on('11@bigger', .4) }); k.dim([BX_ - 1.1, PY(50), .5], [BX_ - 1.1, PY(150), .5], '', 'r', { k: on('11@bigger', .4) }); } if (t >= w(11, 'worth')) { const q = P([0, PY(143), .5]); pill(k, 'bigger swing, more worth', q[0], q[1], 'g', on('11@worth', .3), 46); } }
       else { L(AX, 112, '£5', 'g', 1); L(BX_, 132, '£25', 'g', 1); if (t >= w(12, '5')) { const q = P([0, PY(143), .5]); pill(k, '5 × £5 = £25', q[0], q[1], 'g', on('12@5', .3), 56); } }
     }
   },
