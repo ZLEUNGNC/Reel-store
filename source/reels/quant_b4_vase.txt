@@ -9,7 +9,7 @@ n: Most people say it's fifty-fifty. Red, red. Black, black. Red, black. Black, 
 n: But those {four|4} aren't equally likely. Look at the first card. Whatever colour it is, it's gone.
 n: Now there are {fifty one|51} cards left. {twenty five|25} match it, and {twenty six|26} don't.
 n: So the chance they match is {twenty five|25} out of {fifty one|51}. That's {forty nine|49} per cent.
-n: So the answer is no. I win, a little bit, every time.
+n: So the answer is no. Play long enough, and I win.
 w: I knew I didn't trust that helmet.
 n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
 n: Next problem's already solved. Follow, or you'll miss how.

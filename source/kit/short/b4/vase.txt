@@ -6,7 +6,7 @@ Most people say it's fifty-fifty. Red, red. Black, black. Red, black. Black, red
 But those 4 aren't equally likely. Look at the first card. Whatever colour it is, it's gone.
 Now there are 51 cards left. 25 match it, and 26 don't.
 So the chance they match is 25 out of 51. That's 49 per cent.
-So the answer is no. I win, a little bit, every time.
+So the answer is no. Play long enough, and I win.
 w: I knew I didn't trust that helmet.
 ## 515 A HR | Ant on a box | a=kid
 An ant is on one corner of a box. It's a perfect cube, 1 metre on every side.
