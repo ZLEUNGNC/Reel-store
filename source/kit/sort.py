@@ -18,6 +18,7 @@ def week(day):
     "reel id -> 'Monday/quant/our style' and so on, from kit/weeks/YYYY-MM-DD.csv (ZL, 30 Dec: a 'week of' folder, day folders, the 4 types, quant split in 2)"
     return lambda: {r['id']: r['folder'] for r in csv.DictReader(open(os.path.join(R, 'kit', 'weeks', day + '.csv'), encoding='utf-8'))}
 WEEKS = {'week of 4 Jan 2027': '2027-01-04'}
+KINDS = ('quant', 'lessons', 'two-part', 'normal')   # always in the bank, even when one is empty (ZL, 30 Dec 23:05)
 BANK = 'Reel bank'; SORTED = 'sorted'
 MOVED = {'b4 - 107 reels (30 Dec)': BANK, 'week of 4 Jan 2027': SORTED + '/week of 4 Jan 2027'}   # old folder -> where it is now
 def bank():
@@ -32,7 +33,7 @@ BATCHES = {BANK: bank, **{f'{SORTED}/{n}': week(d) for n, d in WEEKS.items()}}
 def same(a, b):
     try: x, y = os.stat(a), os.stat(b); return x.st_ino == y.st_ino and x.st_dev == y.st_dev and x.st_ino != 0
     except OSError: return False
-def tidy(d, top, keep=()):
+def tidy(d, top, keep=(), stay=()):
     "take away links in top that don't belong there any more (keep = the paths that do), then empty folders. Anything that isn't one of our reels stays."
     keep = {os.path.normcase(os.path.abspath(p)) for p in keep}; bad = []
     for at, _, files in os.walk(top, topdown=False):
@@ -42,7 +43,7 @@ def tidy(d, top, keep=()):
             try: os.remove(p)
             except OSError as e: bad.append(f"{f}: couldn't be moved ({e.strerror}; is it open in a player?)")
         try:
-            if not os.listdir(at): os.rmdir(at)
+            if not os.listdir(at) and os.path.basename(at) not in stay: os.rmdir(at)
         except OSError: pass
     return bad
 def sort(d):
@@ -54,7 +55,7 @@ def sort(d):
             except OSError: pass
     for name, f in BATCHES.items():
         top = os.path.join(d, *name.split('/')); n = 0; ids = f(); keep = []
-        for kind in sorted(set(ids.values())): os.makedirs(os.path.join(top, *kind.split('/')), exist_ok=True)
+        for kind in sorted({*ids.values(), *(KINDS if name == BANK else ())}): os.makedirs(os.path.join(top, *kind.split('/')), exist_ok=True)
         for i, kind in ids.items():
             src = next(iter(sorted(glob.glob(os.path.join(d, f'{i}-*.mp4')))), None)
             if not src: continue
@@ -68,7 +69,7 @@ def sort(d):
                     except OSError: shutil.copy2(src, dst)
                 n += 1
             except OSError as e: done.append(f'{i}: not sorted ({e.strerror}; is it open in a player?)')
-        done += tidy(d, top, keep); done.append(f'{name}: {n} reels')
+        done += tidy(d, top, keep, KINDS if name == BANK else ()); done.append(f'{name}: {n} reels')
     for old in MOVED:
         if os.path.isdir(os.path.join(d, old)): done += tidy(d, os.path.join(d, old))
     return done
