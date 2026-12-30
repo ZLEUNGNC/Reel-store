@@ -40,7 +40,7 @@ def make(l):
         except Exception as e: err = type(e).__name__
         time.sleep(3 * (n + 1))
     bad.append((l['file'], err))
-WORKERS = int(os.environ.get('WORKERS') or 8)   # lines sent to Fish at once (4 until 30 Dec: about 7 lines a minute)
+WORKERS = int(os.environ.get('WORKERS') or 45)   # lines sent to Fish at once. Fish's own limit for this account is 50 (tested 30 Dec: 48 at once all came back, 83 a minute; 8 gave 14, 4 gave 7)
 print(len(L), 'lines to record,', WORKERS, 'at a time'); t0 = time.time()
 with ThreadPoolExecutor(WORKERS) as ex: list(ex.map(make, L))
 if L: print(f'{len(L) - len(bad)} made in {(time.time() - t0) / 60:.1f} min ({(len(L) - len(bad)) / max(.1, (time.time() - t0) / 60):.1f} a minute), Fish said slow down {len(busy)} times')
