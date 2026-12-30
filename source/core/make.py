@@ -13,7 +13,7 @@ S = {s['id']: s for s in json.load(open('reels/scripts.json', encoding='utf-8'))
 try:   # variants cut from finished reels (kit/cut.py, reels/cuts.txt) aren't drawn: the step after drawing makes them
     sys.path.insert(0, 'kit'); import cut as _cut; CUT = _cut.IDS(); ids = [i for i in ids if i not in CUT]
 except Exception: CUT = set()
-VARY = [i for i in ids if re.fullmatch(r'[A-Z]*\d+[AB]?V[1-7]*', i)]; ids = [i for i in ids if i not in VARY and i != 'VARY']   # QQ501V: seven variants of the finished QQ501 (kit/vary.py)
+VARY = [i for i in ids if re.fullmatch(r'[A-Z]*\d+[AB]?V[1-7]*', i)]; BENCH = 'BENCH' in ids; ids = [i for i in ids if i not in VARY and i not in ('VARY', 'BENCH')]   # QQ501V: seven variants of the finished QQ501 (kit/vary.py)
 def renderer():   # the native renderer must run and draw the same picture as the portable one, else use the portable one
     import numpy as np
     got = {}
@@ -92,6 +92,9 @@ if __name__ == '__main__':
     try:   # variants cut from finished reels, music mixed again (kit/cut.py, reels/cuts.txt)
         for x in _cut.pending(OUT): print('cut:', x, flush=True)
     except Exception as e: print('cut step failed:', str(e)[-300:], flush=True)
+    if BENCH:   # speed tests on this computer (kit/bench.py), written to finished/_bench.txt
+        try: subprocess.run([PY, 'kit/bench.py', OUT])
+        except Exception as e: print('bench failed:', str(e)[-300:], flush=True)
     for v in VARY:
         try:
             sys.path.insert(0, 'kit'); import vary

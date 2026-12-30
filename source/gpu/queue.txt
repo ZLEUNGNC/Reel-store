@@ -516,3 +516,5 @@ VARY
 VARY#2
 VARY#3
 QQ501V#2
+# speed tests (Optimization thread, 30 Dec 23:40): writes finished/_bench.txt, changes nothing
+BENCH
