@@ -54,7 +54,7 @@ def stretch(x, rate, pitch):   # faster or slower without changing pitch; second
         r = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', af, '-f', 'f32le', '-ar', str(SR), '-'], input=x.astype(np.float32).tobytes(), capture_output=True).stdout
         if len(r) > 2000: return np.frombuffer(r, np.float32).copy()
     return x
-def process(name, role, keep=.17, slow=False, aura=False):   # aura: Renn reels, everyone a touch slower and calmer   # slow: question reels, whoever is talking
+def process(name, role, keep=.17, slow=False, aura=False, fast=False):   # fast: the teaser line at the end of a quant reel (ZL: brief and fast)   # aura: Renn reels, everyone a touch slower and calmer   # slow: question reels, whoever is talking
     """trim, shorten dead air, pace. returns audio, map(original time -> new time), align"""
     p, d = clip(name); al = json.load(open(os.path.join(B, 'align', f'{d}_{name}.json'))); a = load(p); pk = np.abs(a).max() + 1e-6
     if name.startswith('sung'): return a / (np.abs(a).max() + 1e-9) * .5, (lambda t: t), al
@@ -76,7 +76,7 @@ def process(name, role, keep=.17, slow=False, aura=False):   # aura: Renn reels,
     segs.append((q, s1)); out = []; mp = []; T = 0
     for a0, a1 in segs:
         c = a[a0 * h:a1 * h].copy(); f = min(96, len(c) // 4); c[:f] *= np.linspace(0, 1, f); c[-f:] *= np.linspace(1, 0, f); out.append(c); mp.append((a0 * h / SR, a1 * h / SR, T)); T += len(c) / SR
-    x = np.concatenate(out); wps = al['n'] / T; tgt = WPS.get(role, 3.8) * (.92 if slow and role != 'calm' else 1) * (.86 if aura else 1); rate = float(np.clip(tgt / wps, .8 if aura else .88 if role == 'calm' or slow else .94, 1.32 if role == 'bro' else 1.2)) if al['n'] > 3 else (.9 if aura else float(np.clip(tgt / wps, .97, 1.08)))
+    x = np.concatenate(out); wps = al['n'] / T; tgt = WPS.get(role, 3.8) * (.92 if slow and role != 'calm' else 1) * (.86 if aura else 1); rate = float(np.clip(tgt * (1.3 if fast else 1) / wps, .8 if aura else .88 if role == 'calm' or slow else .94, 1.45 if fast else 1.32 if role == 'bro' else 1.2)) if al['n'] > 3 else (.9 if aura else float(np.clip(tgt / wps, .97, 1.08)))
     pitch = 1.0
     if role == 'kid': pitch = 1.30
     if role == 'toff': pitch = 1.17   # the same RP voice, a boarding school size smaller
@@ -97,6 +97,7 @@ def process(name, role, keep=.17, slow=False, aura=False):   # aura: Renn reels,
 FX = {'phone': 'highpass=f=380,lowpass=f=3300,volume=1.5', 'radio': 'highpass=f=300,lowpass=f=4200,acrusher=level_in=1:level_out=1:bits=12:mode=log:aa=1,volume=1.2', 'hall': 'aecho=0.85:0.6:38|71|113:0.22|0.15|0.09', 'cave': 'aecho=0.8:0.7:60|130|210:0.35|0.25|0.16', 'trailer': 'equalizer=f=110:t=q:w=1:g=5,aecho=0.85:0.6:55|95|160:0.2|0.13|0.08', 'tannoy': 'highpass=f=350,lowpass=f=3600,aecho=0.8:0.6:90|180:0.35|0.2', 'boss': 'equalizer=f=120:t=q:w=1:g=6,aecho=0.8:0.6:25|50:0.35|0.2', 'far': 'lowpass=f=2600,aecho=0.8:0.5:45|90:0.25|0.15,volume=0.8'}
 def fxd(x, f):
     r = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', FX[f], '-ac', '1', '-f', 'f32le', '-'], input=x.astype(np.float32).tobytes(), capture_output=True).stdout; return np.frombuffer(r, np.float32).copy()
+TEASED = {x['id'] for f in glob.glob(os.path.join(R, 'kit', 'short', 'b*', 'info.json')) for x in json.load(open(f, encoding='utf-8')) if x.get('tease')}   # quant reels that end on a teaser line
 def build(ids):
     S = {s['id']: s for s in json.load(open(os.path.join(R, 'reels', 'scripts.json'), encoding='utf-8'))}; M = json.load(open(os.path.join(B, 'meta.json'))) if os.path.exists(os.path.join(B, 'meta.json')) else {}
     for i in ids:
@@ -104,7 +105,7 @@ def build(ids):
         for k, l in enumerate(s['lines'], 1):
             role = s['voices'][l['who']]; gq = gap.get(k, 0); t = max(t, U[-1]['s'] + float(gq[1:])) if isinstance(gq, str) else t + gq; X = []; tmap = None   # '=6' starts this line six seconds after the last one began
             for j, f in enumerate(l['files']):
-                x, tm, al = process(f, 'crowd' if role == 'crowd' else role, slow=i.startswith('QQ'), aura=i.startswith('RN')); src.add(clip(f)[1])
+                x, tm, al = process(f, 'crowd' if role == 'crowd' else role, slow=i.startswith('QQ') and not (i in TEASED and k == len(s['lines'])), aura=i.startswith('RN'), fast=i in TEASED and k == len(s['lines'])); src.add(clip(f)[1])
                 if j == 0: tmap, al0 = tm, al
                 X.append(x)
             if len(X) > 1: n = max(map(len, X)) + 2400; y = np.zeros(n); rg = np.random.default_rng(k); [y.__setitem__(slice(o, o + len(x)), y[o:o + len(x)] + x * .5) for x, o in zip(X, [0] + [int(v) for v in rg.integers(200, 2000, len(X) - 1)])]; x = y

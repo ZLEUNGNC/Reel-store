@@ -1,0 +1,47 @@
+# QQ505 | coins-in-a-row-505 | MILLENNIUM | Coins in a row #505
+voices n=calm r=jack
+n: Millennium asked this question in a real interview.
+n: There's a row of {ten|10} coins, all different amounts. You and a friend take turns.
+n: Each go, you take a coin from either end of the row. You go first.
+n: Can you always make sure you get at least half the money?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Grabbing the biggest coin each time doesn't work. It can open up a huge coin for your friend.
+n: So number the coins, {one|1} to {ten|10}. Add up the odd ones, and the even ones. Say the odds win.
+n: Take coin {one|1}. Now both ends are even, {two|2} and {ten|10}. Your friend has to take an even one.
+n: Whatever they take, it leaves an odd coin on that end. So you take it. And your friend's stuck on evens again.
+n: Keep doing that, and you get every odd coin. And if the evens were bigger, you start from the other end.
+n: So the answer is yes. You always get at least half.
+r: My friend doesn't play with me any more.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+n: Next up. Follow now, or you'll never know how.
+# QQ517 | ten-stairs-517 | MORGAN STANLEY | Ten stairs #517
+voices n=calm k=priya
+n: Morgan Stanley asked this question in a real interview.
+n: There are {ten|10} stairs. Each step, you go up either {one|1} stair or {two|2}.
+n: How many different ways are there to get to the top?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Writing them all out takes forever. So start at the top, and think about your last step.
+n: You got to stair {ten|10} either from stair {nine|9}, with a {one|1}, or from stair {eight|8}, with a {two|2}.
+n: So the ways to get to {ten|10} are the ways to get to {nine|9}, plus the ways to get to {eight|8}.
+n: And that works for every stair. {one|1} stair has {one|1} way. {two|2} stairs has {two|2}.
+n: So {three|3} has {three|3}. Then {five|5}, {eight|8}, {thirteen|13}, {twenty one|21}, {thirty four|34}, {fifty five|55}.
+n: And {ten|10} stairs is {thirty four|34}, plus {fifty five|55}. That's {eighty nine|89}.
+n: So the answer is {eighty nine|89} ways.
+k: I took the lift.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+n: This is the next problem, the how drops next. Follow so you don't miss it.
+# QQ526 | three-cards-in-a-hat-526 | D. E. SHAW | Three cards in a hat #526
+voices n=calm p=frman
+n: {D E Shaw|D. E. Shaw} asked this question in a real interview.
+n: There are {three|3} cards in a hat. One's red on both sides. One's white on both sides. And one's red on one side, and white on the other.
+n: You pull one out without looking, and put it flat on the table. The side facing up is red.
+n: What's the chance the other side's red too?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Most people say a half. It's either the red one, or the red and white one.
+n: But don't count cards. Count red sides. There are {three|3} red sides, and you're equally likely to be looking at any of them.
+n: {two|2} of them are on the red card. They both have red on the back.
+n: Only {one|1} is on the mixed card. And that one has white on the back.
+n: So the answer is {two|2} in {three|3}.
+p: I always get the white one.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+n: Next problem's already solved. Follow, or you'll miss how.

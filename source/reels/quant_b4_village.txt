@@ -1,0 +1,33 @@
+# QQ506 | a-hundred-doors-506 | MORGAN STANLEY | A hundred doors #506
+voices n=priya p=southern
+n: Morgan Stanley asked this question in a real interview.
+n: There are {one hundred|100} houses on a street, and every door is shut. {one hundred|100} people walk down the street, one after another.
+n: Person {one|1} opens every door. Person {two|2} goes to every {second|2nd} door, and changes it. If it's open, they shut it. If it's shut, they open it.
+n: Person {three|3} changes every {third|3rd} door. And so on, all the way up to person {one hundred|100}.
+n: How many doors are open at the end?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Pick one door, say door {twelve|12}. Who touches it? Only the people whose number divides into {twelve|12}.
+n: That's {one|1}, {two|2}, {three|3}, {four|4}, {six|6} and {twelve|12}. Those come in pairs. {one|1} and {twelve|12}. {two|2} and {six|6}. {three|3} and {four|4}. So it gets changed {six|6} times, and it ends up shut.
+n: Every door gets changed in pairs like that. Except when the pair is the same number twice.
+n: Door {sixteen|16} has {four|4} times {four|4}. So {four|4} only counts once. It gets changed an odd number of times. So it ends up open.
+n: So the open doors are the square numbers. {one|1}, {four|4}, {nine|9}, all the way up to {one hundred|100}.
+n: So the answer is {ten|10} doors.
+p: Y'all are letting the heat out.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+n: Next problem, already solved. Can you work out how? Follow.
+# QQ516 | meet-me-at-the-fountain-516 | D. E. SHAW | Meet me at the fountain #516
+voices n=priya f=liz
+n: {D E Shaw|D. E. Shaw} asked this question in a real interview.
+n: You and a friend agree to meet at a fountain. You each turn up at a random time between {twelve|12} and {one|1}.
+n: Whoever gets there first waits {fifteen|15} minutes. If the other one hasn't come, they leave.
+n: What's the chance you meet?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Draw a square. Your time goes along the bottom, and your friend's goes up the side. Every dot is one way the day can go.
+n: You meet if you arrive within {fifteen|15} minutes of each other. That's a strip down the middle.
+n: Look at the {two|2} corners outside it. Each one's a triangle, {three|3} quarters wide and {three|3} quarters tall.
+n: Put them together, and that's a square, {three|3} quarters by {three|3} quarters. That's {nine|9} sixteenths of the whole thing.
+n: So you miss each other {nine|9} times in {sixteen|16}. You meet the other {seven|7}.
+n: So the answer is {seven|7} in {sixteen|16}. About {forty four|44} per cent.
+f: I waited {sixteen|16} minutes. Don't tell anyone.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+n: You'll want to see how this one's done. Follow so you don't miss it.

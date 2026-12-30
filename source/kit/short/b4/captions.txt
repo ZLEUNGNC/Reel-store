@@ -1,0 +1,26 @@
+501|grandad's hat has been through worse|brainteaser physics
+502|always pick the bigger one|probability dice
+503|you don't need the odds. honestly|options trading
+504|the house edge is one card|probability cards
+505|be the friend who goes first|gametheory brainteaser
+506|somebody's letting the heat out|brainteaser maths
+507|every kids' party magician hates this|brainteaser binary
+508|your eyes are not as good as you think|probability bayes
+509|there's no system. sorry|probability cards
+510|the last number takes forever|probability dice
+511|never share a breadstick with a quant|probability geometry
+512|go first. always go first|gametheory logic
+513|stand on the right please|brainteaser maths
+514|your friend is not lying, you just did the maths wrong|probability dice
+515|the ant knew all along|geometry brainteaser
+516|fifteen minutes is the rule|probability geometry
+517|or just take the lift|combinatorics maths
+518|the lonely marble does the work|probability brainteaser
+519|this one cost a man his savings in 1654|probability dice
+520|the grout will tell you|geometry combinatorics
+521|squaring is not fair|options probability
+522|it happens more than you think|probability cards
+523|pick the scary one|options trading
+524|you'll be waiting a while|probability cards
+525|fair coin, unfair result|probability gametheory
+526|it's always the white one|probability cards

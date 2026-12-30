@@ -1,0 +1,29 @@
+# QQ514 | one-of-thems-a-six-514 | BLACKROCK | One of them's a six #514
+voices n=calm f=sam
+n: BlackRock asked this question in a real interview.
+n: You roll {two|2} dice, but you can't see them. Your friend looks, and tells you, at least one of them is a {six|6}.
+n: What's the chance they add up to {seven|7}?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Most people say {one|1} in {six|6}. If one is a {six|6}, the other just has to be a {one|1}.
+n: But list every way that has at least one {six|6}. The first is a {six|6}, and the second is anything. That's {six|6}.
+n: Or the second is a {six|6}, and the first is anything. That's {six|6} more. But double {six|6} got counted twice. So that's {eleven|11}.
+n: Which of them add up to {seven|7}? {six|6} and {one|1}. And {one|1} and {six|6}. That's {two|2}.
+n: So the answer is {two|2} in {eleven|11}.
+f: I can't believe you didn't trust me.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+n: Coming up next: this problem. Follow so you don't miss how it's done.
+# QQ520 | line-across-the-floor-520 | BLACKROCK | Line across the floor #520
+voices n=calm t=scot
+n: BlackRock asked this question in a real interview.
+n: A floor is {six|6} tiles long and {four|4} tiles wide. You draw a straight line from one corner, to the opposite corner.
+n: A tile counts if the line goes through the middle of it, not just a corner.
+n: How many tiles does it go through?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Every time the line crosses a grid line, it goes into a new tile.
+n: There are {five|5} grid lines going across, and {three|3} going down. So that's {eight|8} crossings. Plus the tile you started in. That's {nine|9}.
+n: But look at the middle. The line goes exactly through a corner, and crosses {two|2} grid lines at once. That only gets you {one|1} new tile, not {two|2}.
+n: So take that one off.
+n: So the answer is {eight|8} tiles.
+t: I'm not grouting that.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+n: Next up. Follow now, or you'll never know how.

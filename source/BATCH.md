@@ -4,6 +4,15 @@
 
 ZL asked for 200 more quant reels from `reels/questions_500.tsv`, spread evenly over the 11 styles and over two endings, on top of the 25 already made.
 
+**State, 30 Dec 02:15, the 100 (b4) (this wins over everything below):**
+
+- ZL, 30 Dec 01:19: 100 reels in four groups of 25. "DO NOT COMPROMISE ON QUALITY OR VARIETY". Be ready for 100 more in the same split.
+  - **Quant QQ501-QQ526** (`kit/short/b4/`, checks `reels/checks/b4_q.py`, all 26 marked by `kit/rules.py`). Each ends with a teaser line (`kit/short/b4/tease.txt`, `TEASE` in `kit/gen.py`, read fast in `core/voice.py`) over a sped-up clip of the next reel being solved (`kit/teaser.py`, to do). Chain order is by number: post them in that order. Consecutive reels never share a style.
+  - **Lessons LT01-09, LR01-08, LB01-08** (`reels/script_E.txt`): opener card is a firm logo with the question (TITLE); the voice says "Part N of 16 of becoming a quant trader / researcher / an investment banker" and ends "Next up: X. Follow for part N+1."
+  - **Normal NB01-NB19** (`reels/script_F.txt`) and **mog battles 805-810** (`reels/script_D2.txt`). MIT vs Imperial **816-820** (`reels/script_D3.txt`, from the MIT thread) are drawn at 15 fps, 540x960 (`reels/lofi.txt`, done in `core/make.py`). Picture notes: `reels/notes_816_820.md`.
+  - **Two-part harder problems OL01A/B-OL13A/B**: being written. UK audience: say what the competition is in one line.
+- `voices/add_scripts.py script_E ...` adds only those script files (never `build_lines.py`). `kit/contracts.py` checks lesson openers and endings, mog matchups and lines, Climb endings, and that no teased reel is the same style as the next.
+
 **State, 29 Dec 05:00, Renn reels (this wins over everything below):**
 
 - ZL, 29 Dec 04:28: "yes go" on the Renn memes. His character: green top, brown trousers, boots, **red and gold scarf**, a straw in his mouth, hands in his pockets, "the look should be close". He says the 12 Renn videos he sent are his own.

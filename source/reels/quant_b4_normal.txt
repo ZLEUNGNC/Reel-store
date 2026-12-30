@@ -1,0 +1,47 @@
+# QQ501 | hat-in-the-river-501 | OPTIVER | Hat in the river #501
+voices n=calm h=grandpa
+n: Optiver asked this question in a real interview.
+n: You're rowing up a river, against the current. As you go under a bridge, your hat blows off into the water.
+n: You don't notice for {ten|10} minutes. Then you turn round, and row after it, at exactly the same speed through the water as before.
+n: How long does it take you to catch your hat?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Most people try to work out how fast the river's going. But nobody told you that. And you don't need it.
+n: Forget the bank. Watch it from the hat. The hat's just floating. The water carries it along, and it carries you along by exactly the same amount.
+n: So from the hat's point of view, the river isn't moving at all. You just rowed away from it for {ten|10} minutes.
+n: Then you row back, just as hard. So it takes you {ten|10} minutes to get back to it.
+n: So the answer is {ten|10} minutes. However fast the river's going.
+h: I've had that hat since {nineteen seventy four|1974}.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+n: You'll want to see how this one's done. Follow so you don't miss it.
+# QQ511 | breadstick-in-three-511 | TWO SIGMA | Breadstick in three #511
+voices n=calm w=priya
+n: Two Sigma asked this question in a real interview.
+n: You snap a breadstick in {two|2} places. Each snap is at a random point, anywhere along it.
+n: That gives you {three|3} pieces. You want to lay them down as a triangle, end to end.
+n: What's the chance that the {three|3} pieces make a triangle?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: A triangle only works if every piece is shorter than half. If one piece is longer than the other {two|2} put together, they can't reach.
+n: Now draw every way of snapping it as a dot in a triangle. From any dot, the {three|3} distances to the {three|3} sides are the {three|3} pieces. And they always add up to the whole breadstick.
+n: Join up the middles of the sides. That cuts it into {four|4} triangles, all the same size.
+n: In the {three|3} corner ones, one piece is longer than half. Only the middle one works.
+n: So the answer is {one|1} in {four|4}.
+w: Or you could just eat it.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+n: Next problem's already solved. Follow, or you'll miss how.
+# QQ523 | two-tickets-523 | JPMORGAN CHASE | Two tickets #523
+voices n=calm t=jack
+n: {J P Morgan|JPMorgan} asked this question in a real interview.
+n: Two shares both cost {one hundred pounds|£100} today. Tomorrow, share A will be either {ninety pounds|£90} or {one hundred and ten pounds|£110}. Share B will be either {fifty pounds|£50} or {one hundred and fifty pounds|£150}.
+n: For each one, it's fifty-fifty. And interest is zero.
+n: A ticket lets you buy the share tomorrow for {one hundred pounds|£100}, if you want to. If it's lower, you just don't use it.
+n: Which ticket's worth more, and how much more?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Most people say they're the same. Both shares average {one hundred pounds|£100}.
+n: But look at what each ticket pays. If A goes to {one hundred and ten pounds|£110}, you buy at {one hundred|100} and get {ten pounds|£10}. If it goes to {ninety pounds|£90}, you just don't use it. So you get nothing.
+n: That's half the time {ten pounds|£10}, half the time nothing. So ticket A is worth {five pounds|£5}.
+n: Ticket B pays {fifty pounds|£50} half the time, and nothing the other half. So it's worth {twenty five pounds|£25}.
+n: The ticket can never lose more than nothing. So the bigger the swings, the more it's worth.
+n: So the answer is ticket B, at {five|5} times as much.
+t: So I want the scary one.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+n: You'll want to see how this one's done. Follow so you don't miss it.

@@ -1,0 +1,19 @@
+## 509 A JS | Stop on red | o=liz
+A shuffled deck has 26 red cards and 26 black. I turn them over one at a time.
+Whenever you like, you say stop. If the next card is red, you win. If you never say stop, you get the last card.
+? Is there a way to win more than half the time?
+It feels like there should be. If lots of black cards come out, wait, then say stop.
+But think about the next card, and the very last card in the deck. Right now, they're exactly as likely to be red as each other.
+So whenever you say stop, your chance is the same as if you'd bet on the last card instead.
+And the last card is red half the time. However clever your plan is.
+So the answer is no. Every way of playing wins exactly half.
+o: I've been doing it wrong since {nineteen sixty two|1962}.
+## 522 B CI | Two cards side by side | g=southern
+You shuffle a full deck of 52 cards.
+? What's the chance the ace of spades ends up right next to the king of hearts?
+There are loads of ways for that to happen. So glue them together, as if they're one card.
+Now you've got 51 cards to shuffle. And the glued pair can be either way round.
+So the shuffles where they touch are 2 times the ways to shuffle 51 cards.
+Divide by all the ways to shuffle 52. Almost everything cancels, and you're left with 2 out of 52.
+So the answer is 1 in 26. About 4 per cent.
+g: My two always end up together.

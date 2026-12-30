@@ -1,0 +1,6 @@
+# Reels drawn at 15 fps and half size (540x960), at ZL's request. core/make.py converts them after drawing.
+816
+817
+818
+819
+820

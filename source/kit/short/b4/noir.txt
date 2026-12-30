@@ -1,0 +1,33 @@
+## 502 B JS | Higher of two dice | d=mafia
+You roll 2 dice. I'll pay you the higher of the 2 numbers, in pounds. If they're the same, you get that number.
+? What's the most you should pay to play?
+Each dice on its own averages 3 and a half. But you always get the better one, so it's worth more than that.
+There are 36 ways the 2 dice can land. So count how many give each top number.
+For the top to be 1, both have to be 1. That's 1 way. For 2, it's 3 ways. Then 5 ways, 7, 9, and 11 ways for a 6.
+Now multiply each number by its ways. 6 times 11 is 66. 5 times 9 is 45. Then 28, 15, 6 and 1.
+That adds up to 161. Divide that by 36, and you get £4.47.
+So the answer is £4.47. Pay any more than that, and I'm winning.
+d: I've got a third dice, if you're interested.
+## 508 A DE | The blue taxi | w=liz
+In this town, 85 out of every 100 taxis are green. The other 15 are blue.
+One night, a taxi hits a car and drives off. A witness says it was blue.
+Tests show she gets the colour right 80 times out of 100, at night. And 20 times, she gets it wrong.
+? What's the chance the taxi really was blue?
+Most people say 80 per cent. But think about all 100 taxis.
+Of the 15 blue ones, she calls 12 of them blue.
+But of the 85 green ones, she gets 20 out of 100 wrong. So she calls 17 of those blue too.
+So she'd say blue 29 times. And only 12 of them really are blue.
+12 out of 29 is about 41 per cent.
+So the answer is 41 per cent. It's more likely to be green.
+w: I know what I saw, darling.
+## 519 B OP | Paris, 1654 | g=german
+Paris, {sixteen fifty four|1654}. A gambler has 2 favourite bets.
+Bet 1. Roll 1 dice 4 times. You win if at least one 6 comes up.
+Bet 2. Roll 2 dice together, 24 times. You win if double 6 comes up at least once.
+? Which bet is better?
+He thought they were the same. A double 6 is 6 times rarer, and he gets 6 times as many goes.
+But don't count the wins. Count the chance of never winning.
+In bet 1, the chance of no 6 in one roll is 5 in 6. 4 times in a row, that's 48 per cent. So you win 52 per cent of the time.
+In bet 2, the chance of no double 6 is 35 in 36. 24 times in a row, that's 51 per cent. So you only win 49 per cent of the time.
+So the answer is bet 1. Bet 2 loses money, slowly.
+g: Nobody told me this in {sixteen fifty four|1654}.

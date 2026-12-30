@@ -1,0 +1,210 @@
+[
+{
+"id": "QQ514",
+"style": "blueprint",
+"cta": "A",
+"firm": "BLACKROCK",
+"title": "One of them's a six #514",
+"tease": 5
+},
+{
+"id": "QQ520",
+"style": "blueprint",
+"cta": "B",
+"firm": "BLACKROCK",
+"title": "Line across the floor #520",
+"tease": 11
+},
+{
+"id": "QQ512",
+"style": "call",
+"cta": "B",
+"firm": "CITADEL",
+"title": "First to a hundred #512",
+"tease": 6
+},
+{
+"id": "QQ509",
+"style": "clay",
+"cta": "A",
+"firm": "JANE STREET",
+"title": "Stop on red #509",
+"tease": 4
+},
+{
+"id": "QQ522",
+"style": "clay",
+"cta": "B",
+"firm": "CITADEL",
+"title": "Two cards side by side #522",
+"tease": 5
+},
+{
+"id": "QQ507",
+"style": "comic",
+"cta": "A",
+"firm": "HUDSON RIVER TRADING",
+"title": "Five magic cards #507",
+"tease": 5
+},
+{
+"id": "QQ518",
+"style": "comic",
+"cta": "B",
+"firm": "GOLDMAN SACHS",
+"title": "Two jars of marbles #518",
+"tease": 7
+},
+{
+"id": "QQ505",
+"style": "hacker",
+"cta": "A",
+"firm": "MILLENNIUM",
+"title": "Coins in a row #505",
+"tease": 11
+},
+{
+"id": "QQ517",
+"style": "hacker",
+"cta": "B",
+"firm": "MORGAN STANLEY",
+"title": "Ten stairs #517",
+"tease": 10
+},
+{
+"id": "QQ526",
+"style": "hacker",
+"cta": "A",
+"firm": "D. E. SHAW",
+"title": "Three cards in a hat #526",
+"tease": 8
+},
+{
+"id": "QQ502",
+"style": "noir",
+"cta": "B",
+"firm": "JANE STREET",
+"title": "Higher of two dice #502",
+"tease": 10
+},
+{
+"id": "QQ508",
+"style": "noir",
+"cta": "A",
+"firm": "D. E. SHAW",
+"title": "The blue taxi #508",
+"tease": 9
+},
+{
+"id": "QQ519",
+"style": "noir",
+"cta": "B",
+"firm": "OPTIVER",
+"title": "Paris, 1654 #519",
+"tease": 8
+},
+{
+"id": "QQ501",
+"style": "normal",
+"cta": "A",
+"firm": "OPTIVER",
+"title": "Hat in the river #501",
+"tease": 9
+},
+{
+"id": "QQ511",
+"style": "normal",
+"cta": "B",
+"firm": "TWO SIGMA",
+"title": "Breadstick in three #511",
+"tease": 8
+},
+{
+"id": "QQ523",
+"style": "normal",
+"cta": "A",
+"firm": "JPMORGAN CHASE",
+"title": "Two tickets #523",
+"tease": 9
+},
+{
+"id": "QQ510",
+"style": "paper",
+"cta": "A",
+"firm": "GOLDMAN SACHS",
+"title": "Every face once #510",
+"tease": 10
+},
+{
+"id": "QQ524",
+"style": "paper",
+"cta": "B",
+"firm": "JANE STREET",
+"title": "The first ace #524",
+"tease": 3
+},
+{
+"id": "QQ503",
+"style": "poster",
+"cta": "A",
+"firm": "CITADEL",
+"title": "The \u00a3100 ticket #503",
+"tease": 1
+},
+{
+"id": "QQ513",
+"style": "poster",
+"cta": "B",
+"firm": "JPMORGAN CHASE",
+"title": "Up the escalator #513",
+"tease": 11
+},
+{
+"id": "QQ521",
+"style": "poster",
+"cta": "A",
+"firm": "MILLENNIUM",
+"title": "The squared dice #521",
+"tease": 1
+},
+{
+"id": "QQ504",
+"style": "vase",
+"cta": "B",
+"firm": "TWO SIGMA",
+"title": "Two cards, one colour #504",
+"tease": 8
+},
+{
+"id": "QQ515",
+"style": "vase",
+"cta": "A",
+"firm": "HUDSON RIVER TRADING",
+"title": "Ant on a box #515",
+"tease": 2
+},
+{
+"id": "QQ525",
+"style": "vase",
+"cta": "B",
+"firm": "HUDSON RIVER TRADING",
+"title": "Last coin standing #525",
+"tease": 10
+},
+{
+"id": "QQ506",
+"style": "village",
+"cta": "B",
+"firm": "MORGAN STANLEY",
+"title": "A hundred doors #506",
+"tease": 3
+},
+{
+"id": "QQ516",
+"style": "village",
+"cta": "A",
+"firm": "D. E. SHAW",
+"title": "Meet me at the fountain #516",
+"tease": 9
+}
+]

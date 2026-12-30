@@ -1,0 +1,47 @@
+# QQ503 | the-100-ticket-503 | CITADEL | The £100 ticket #503
+voices n=calm c=scot
+n: Citadel asked this question in a real interview.
+n: A share costs {one hundred pounds|£100}. Tomorrow, it'll be either {one hundred and twenty pounds|£120} or {eighty pounds|£80}. Nobody knows the chances.
+n: A ticket lets you buy it tomorrow for {one hundred pounds|£100}, if you want to. If it's lower, you just don't use it.
+n: Interest is zero. And you can buy part of a share, or borrow money, for free.
+n: What's the ticket worth today?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: You'd think you need the chances. You don't. Just copy what the ticket does.
+n: The ticket pays {twenty pounds|£20} if the share goes up. And nothing if it goes down.
+n: Buy half a share, for {fifty pounds|£50}. And borrow {forty pounds|£40} to help pay for it.
+n: If it goes up, your half is worth {sixty pounds|£60}. Pay back the {forty|40}, and you've got {twenty pounds|£20}. If it goes down, it's worth {forty pounds|£40}. Pay back the {forty|40}, and you've got nothing.
+n: That's exactly what the ticket does. And it cost you {fifty|50}, minus the {forty|40} you borrowed.
+n: So the answer is {ten pounds|£10}. Even if it's {ninety|90} per cent sure to go up.
+c: I'll take {two|2}.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+n: That's the next problem, solved. Follow to see how.
+# QQ513 | up-the-escalator-513 | JPMORGAN CHASE | Up the escalator #513
+voices n=calm f=cock
+n: {J P Morgan|JPMorgan} asked this question in a real interview.
+n: An escalator is going up. You walk up it, {one|1} step every second, and you count {twenty|20} steps.
+n: Your friend walks up it twice as fast, {two|2} steps every second, and counts {thirty|30} steps.
+n: How many steps are showing on the escalator?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Your friend took {thirty|30} steps, at {two|2} a second. So they took {fifteen|15} seconds. You took {twenty|20}.
+n: So the escalator carried you for {five|5} more seconds than your friend. And you took {ten|10} fewer steps.
+n: So in those {five|5} seconds, the escalator did the {ten|10} steps for you. That's {two|2} steps every second.
+n: You were on it for {twenty|20} seconds. So it moved {forty|40} steps under you. Plus your {twenty|20}.
+n: So the answer is {sixty|60} steps. And your friend checks out. {thirty|30}, plus {fifteen|15} seconds of {two|2}.
+f: I just stand on the right.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+n: Next up. Follow now, or you'll never know how.
+# QQ521 | the-squared-dice-521 | MILLENNIUM | The squared dice #521
+voices n=calm b=funny
+n: Millennium asked this question in a real interview.
+n: Game {one|1}. Roll a dice, and I'll pay you the number, squared, in pounds. A {six|6} gets you {thirty six pounds|£36}.
+n: Game {two|2}. I pay you the average roll, {three|3} and a half, squared. That's {twelve pounds twenty five|£12.25}. Every time.
+n: Which game's worth more, and by how much?
+n: Pause the video, try it yourself, and follow for more problems.
+n: Most people say they're the same. Same dice, same average.
+n: But squaring doesn't treat the numbers fairly. {one|1} squared is only {one|1}. But {six|6} squared is {thirty six|36}. The big rolls get pulled up much more than the small ones get pushed down.
+n: So add up all {six|6}. {one|1}, {four|4}, {nine|9}, {sixteen|16}, {twenty five|25} and {thirty six|36}. That's {ninety one|91}. Divide by {six|6}, and you get {fifteen pounds seventeen|£15.17}.
+n: That's nearly {three pounds|£3} more than game {two|2}. A payout that curves up loves things jumping around. That's why options get more valuable when prices swing.
+n: So the answer is game {one|1}, by {two pounds ninety two|£2.92}.
+b: I'll take the dice. And the {thirty six|36}.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+n: That's the next problem, solved. Follow to see how.

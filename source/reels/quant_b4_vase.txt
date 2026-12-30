@@ -1,0 +1,47 @@
+# QQ504 | two-cards-one-colour-504 | TWO SIGMA | Two cards, one colour #504
+voices n=calm w=sam
+n: Two Sigma asked this question in a real interview.
+n: I take {two|2} cards from a shuffled deck. If they're the same colour, you win {one pound|£1}. If they're different, I win {one pound|£1}.
+n: Half the cards are red, and half are black.
+n: Should you play?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Most people say it's fifty-fifty. Red, red. Black, black. Red, black. Black, red.
+n: But those {four|4} aren't equally likely. Look at the first card. Whatever colour it is, it's gone.
+n: Now there are {fifty one|51} cards left. {twenty five|25} match it, and {twenty six|26} don't.
+n: So the chance they match is {twenty five|25} out of {fifty one|51}. That's {forty nine|49} per cent.
+n: So the answer is no. I win, a little bit, every time.
+w: I knew I didn't trust that helmet.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+n: Next problem's already solved. Follow, or you'll miss how.
+# QQ515 | ant-on-a-box-515 | HUDSON RIVER TRADING | Ant on a box #515
+voices n=calm a=kid
+n: Hudson River Trading asked this question in a real interview.
+n: An ant is on one corner of a box. It's a perfect cube, {one|1} metre on every side.
+n: It wants to get to the corner exactly opposite. And it can only walk on the outside.
+n: What's the shortest walk it can do?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Walking along the edges is {three|3} metres. Straight through the middle would be shorter. But it can't go inside.
+n: So unfold the box. Lay the top flat, next to the front.
+n: Now it's a flat rectangle, {two|2} metres long and {one|1} metre wide. And the shortest walk on a flat thing is a straight line.
+n: That's the square root of {two|2} squared plus {one|1} squared. The square root of {five|5}. That's {two point two four|2.24} metres.
+n: And it crosses the edge exactly halfway along.
+n: So the answer is root {five|5}, about {two point two four|2.24} metres.
+a: My legs are very small.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+n: Here's the next problem. Answer first, the working's in the next video.
+# QQ525 | last-coin-standing-525 | HUDSON RIVER TRADING | Last coin standing #525
+voices n=calm g=deep
+n: Hudson River Trading asked this question in a real interview.
+n: You've got {one pound|£1}. You bet {one pound|£1} at a time, on a fair coin. Heads, you win {one pound|£1}. Tails, you lose {one pound|£1}.
+n: You stop as soon as you've got {three pounds|£3}, or nothing.
+n: What's the chance you get to {three pounds|£3}?
+n: Pause the video, try it yourself, and follow for more problems.
+n: You could draw out every possible game. It goes on forever, because you can bounce between {one|1} and {two|2}.
+n: But it's a fair coin. On average, every bet leaves you with exactly what you had.
+n: So however long you play, on average you've still got {one pound|£1}.
+n: And it only ends {two|2} ways. {three pounds|£3}, or nothing.
+n: So the chance of {three pounds|£3}, times {three|3}, has to be {one pound|£1}. That makes the chance {one|1} in {three|3}.
+n: So the answer is {one|1} in {three|3}.
+g: The house always wins. Even when it's fair.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+n: This is the next problem, the how drops next. Follow so you don't miss it.

@@ -1,0 +1,29 @@
+# QQ510 | every-face-once-510 | GOLDMAN SACHS | Every face once #510
+voices n=calm k=kid
+n: Goldman Sachs asked this question in a real interview.
+n: You roll a dice until you've seen every number from {one|1} to {six|6} at least once.
+n: On average, how many rolls does that take?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Split it up. Your first roll is always new. That's {one|1} roll.
+n: Now {five|5} numbers out of {six|6} are new. So on average, that takes {six|6} fifths of a roll. That's {one point two|1.2}.
+n: Then {four|4} out of {six|6} are new. That's {one|1} and a half rolls. Then {three|3} out of {six|6}. That's {two|2}.
+n: Then {two|2} out of {six|6}. That's {three|3} rolls. And for the very last one, only {one|1} out of {six|6} works. That's {six|6} rolls on its own.
+n: Add them up. {one|1}, plus {one point two|1.2}, plus {one point five|1.5}, plus {two|2}, plus {three|3}, plus {six|6}.
+n: So the answer is {fourteen point seven|14.7} rolls.
+k: I've been waiting for a {six|6} since Tuesday.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+n: This is the next problem, the how drops next. Follow so you don't miss it.
+# QQ524 | the-first-ace-524 | JANE STREET | The first ace #524
+voices n=calm o=grandpa
+n: Jane Street asked this question in a real interview.
+n: You shuffle a deck, and turn the cards over one at a time.
+n: On average, which card is the first ace?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: There are {four|4} aces, and {forty eight|48} other cards.
+n: The {four|4} aces cut the other cards into {five|5} groups. Before the first ace, between the aces, and after the last one.
+n: Nothing makes one group bigger than another. So on average, each group has {forty eight|48} divided by {five|5}. That's {nine point six|9.6} cards.
+n: So on average, {nine point six|9.6} cards come out before the first ace. And then the ace itself.
+n: So the answer is card {ten point six|10.6}.
+o: I just want to play snap.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+n: Next problem, already solved. Can you work out how? Follow.

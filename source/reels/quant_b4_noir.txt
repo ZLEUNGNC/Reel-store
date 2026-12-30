@@ -1,0 +1,48 @@
+# QQ502 | higher-of-two-dice-502 | JANE STREET | Higher of two dice #502
+voices n=deep d=mafia
+n: Jane Street asked this question in a real interview.
+n: You roll {two|2} dice. I'll pay you the higher of the {two|2} numbers, in pounds. If they're the same, you get that number.
+n: What's the most you should pay to play?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: Each dice on its own averages {three|3} and a half. But you always get the better one, so it's worth more than that.
+n: There are {thirty six|36} ways the {two|2} dice can land. So count how many give each top number.
+n: For the top to be {one|1}, both have to be {one|1}. That's {one|1} way. For {two|2}, it's {three|3} ways. Then {five|5} ways, {seven|7}, {nine|9}, and {eleven|11} ways for a {six|6}.
+n: Now multiply each number by its ways. {six|6} times {eleven|11} is {sixty six|66}. {five|5} times {nine|9} is {forty five|45}. Then {twenty eight|28}, {fifteen|15}, {six|6} and {one|1}.
+n: That adds up to {one hundred and sixty one|161}. Divide that by {thirty six|36}, and you get {four pounds forty seven|£4.47}.
+n: So the answer is {four pounds forty seven|£4.47}. Pay any more than that, and I'm winning.
+d: I've got a third dice, if you're interested.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+n: This is the next problem, the how drops next. Follow so you don't miss it.
+# QQ508 | the-blue-taxi-508 | D. E. SHAW | The blue taxi #508
+voices n=deep w=liz
+n: {D E Shaw|D. E. Shaw} asked this question in a real interview.
+n: In this town, {eighty five|85} out of every {one hundred|100} taxis are green. The other {fifteen|15} are blue.
+n: One night, a taxi hits a car and drives off. A witness says it was blue.
+n: Tests show she gets the colour right {eighty|80} times out of {one hundred|100}, at night. And {twenty|20} times, she gets it wrong.
+n: What's the chance the taxi really was blue?
+n: Pause the video, put your answer in the comments, and follow for more puzzles.
+n: Most people say {eighty|80} per cent. But think about all {one hundred|100} taxis.
+n: Of the {fifteen|15} blue ones, she calls {twelve|12} of them blue.
+n: But of the {eighty five|85} green ones, she gets {twenty|20} out of {one hundred|100} wrong. So she calls {seventeen|17} of those blue too.
+n: So she'd say blue {twenty nine|29} times. And only {twelve|12} of them really are blue.
+n: {twelve|12} out of {twenty nine|29} is about {forty one|41} per cent.
+n: So the answer is {forty one|41} per cent. It's more likely to be green.
+w: I know what I saw, darling.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+n: You'll want to see how this one's done. Follow so you don't miss it.
+# QQ519 | paris-1654-519 | OPTIVER | Paris, 1654 #519
+voices n=deep g=german
+n: Optiver asked this question in a real interview.
+n: Paris, {sixteen fifty four|1654}. A gambler has {two|2} favourite bets.
+n: Bet {one|1}. Roll {one|1} dice {four|4} times. You win if at least one {six|6} comes up.
+n: Bet {two|2}. Roll {two|2} dice together, {twenty four|24} times. You win if double {six|6} comes up at least once.
+n: Which bet is better?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: He thought they were the same. A double {six|6} is {six|6} times rarer, and he gets {six|6} times as many goes.
+n: But don't count the wins. Count the chance of never winning.
+n: In bet {one|1}, the chance of no {six|6} in one roll is {five|5} in {six|6}. {four|4} times in a row, that's {forty eight|48} per cent. So you win {fifty two|52} per cent of the time.
+n: In bet {two|2}, the chance of no double {six|6} is {thirty five|35} in {thirty six|36}. {twenty four|24} times in a row, that's {fifty one|51} per cent. So you only win {forty nine|49} per cent of the time.
+n: So the answer is bet {one|1}. Bet {two|2} loses money, slowly.
+g: Nobody told me this in {sixteen fifty four|1654}.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+n: Next problem's already solved. Follow, or you'll miss how.

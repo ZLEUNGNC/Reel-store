@@ -1,0 +1,19 @@
+## 514 A BR | One of them's a six | f=sam
+You roll 2 dice, but you can't see them. Your friend looks, and tells you, at least one of them is a 6.
+? What's the chance they add up to 7?
+Most people say 1 in 6. If one is a 6, the other just has to be a 1.
+But list every way that has at least one 6. The first is a 6, and the second is anything. That's 6.
+Or the second is a 6, and the first is anything. That's 6 more. But double 6 got counted twice. So that's 11.
+Which of them add up to 7? 6 and 1. And 1 and 6. That's 2.
+So the answer is 2 in 11.
+f: I can't believe you didn't trust me.
+## 520 B BR | Line across the floor | t=scot
+A floor is 6 tiles long and 4 tiles wide. You draw a straight line from one corner, to the opposite corner.
+A tile counts if the line goes through the middle of it, not just a corner.
+? How many tiles does it go through?
+Every time the line crosses a grid line, it goes into a new tile.
+There are 5 grid lines going across, and 3 going down. So that's 8 crossings. Plus the tile you started in. That's 9.
+But look at the middle. The line goes exactly through a corner, and crosses 2 grid lines at once. That only gets you 1 new tile, not 2.
+So take that one off.
+So the answer is 8 tiles.
+t: I'm not grouting that.

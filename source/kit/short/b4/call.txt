@@ -1,0 +1,11 @@
+## 512 B CI | First to a hundred |
+You start at 0. You and a friend take turns to add any number from 1 to 10 to the total.
+You say the new total each time. You can't go past 100, and whoever says exactly 100 wins.
+? Do you want to go first or second, and how do you win?
+s: I'd just go big every time. 10, 10, 10.
+l: Then I win. Work backwards. If I say 89, you can't reach 100. And whatever you add, I can.
+s: So 89's the one you want.
+l: And to be sure of 89, I want 78. It's always 11 less. 67, 56, all the way down to 1.
+s: So you go first, and say 1.
+l: Then whatever you add, I add enough to make 11. 12, 23, 34. All the way to 100.
+So the answer is, go first, say 1, and always add up to 11 together.

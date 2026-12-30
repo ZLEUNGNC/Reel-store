@@ -1,0 +1,33 @@
+# QQ507 | five-magic-cards-507 | HUDSON RIVER TRADING | Five magic cards #507
+voices n=calm m=uncle
+n: Hudson River Trading asked this question in a real interview.
+n: A magician shows you {five|5} cards. Each one has some of the numbers from {one|1} to {thirty one|31} on it.
+n: The first number on each card is {one|1}, {two|2}, {four|4}, {eight|8} and {sixteen|16}.
+n: You pick a number from {one|1} to {thirty one|31}, in your head. You just tell him which cards it's on. And straight away, he tells you your number.
+n: How does he do it?
+n: Pause the video, try it yourself, and follow for more puzzles.
+n: Every number from {one|1} to {thirty one|31} can be made by adding some of {one|1}, {two|2}, {four|4}, {eight|8} and {sixteen|16}, and only in one way.
+n: {thirteen|13} is {eight|8}, plus {four|4}, plus {one|1}. So {thirteen|13} is written on exactly those {three|3} cards.
+n: So when you say which cards it's on, he just adds up their first numbers.
+n: {eight|8}, plus {four|4}, plus {one|1}. That's {thirteen|13}.
+n: So the answer is, he adds up the first numbers of your cards.
+m: Please don't tell the kids' party.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+n: Coming up next: this problem. Follow so you don't miss how it's done.
+# QQ518 | two-jars-of-marbles-518 | GOLDMAN SACHS | Two jars of marbles #518
+voices n=calm j=cock
+n: Goldman Sachs asked this question in a real interview.
+n: You've got {fifty|50} red marbles, {fifty|50} blue ones, and {two|2} jars. You put the marbles in the jars however you like. Every marble goes in, and neither jar can be empty.
+n: Then someone picks a jar at random, and pulls out one marble from it at random.
+n: How should you split them, to give them the best chance of red?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: If you put {twenty five|25} red and {twenty five|25} blue in each, it's fifty-fifty whichever jar they pick.
+n: But one red marble on its own is a sure thing. So put just {one|1} red in the first jar.
+n: Put everything else in the second. That's {forty nine|49} red and {fifty|50} blue.
+n: Half the time they pick jar {one|1}. That's red for certain.
+n: The other half, they pick jar {two|2}. That's {forty nine|49} out of {ninety nine|99}. Just under half.
+n: So altogether, that's a half, plus a quarter, near enough.
+n: So the answer is {one|1} red on its own. That's about {seventy five|75} per cent.
+j: My jar's very lonely.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+n: The how drops next. Follow so you don't miss it.

@@ -1,0 +1,32 @@
+## 501 A OP | Hat in the river | h=grandpa
+You're rowing up a river, against the current. As you go under a bridge, your hat blows off into the water.
+You don't notice for 10 minutes. Then you turn round, and row after it, at exactly the same speed through the water as before.
+? How long does it take you to catch your hat?
+Most people try to work out how fast the river's going. But nobody told you that. And you don't need it.
+Forget the bank. Watch it from the hat. The hat's just floating. The water carries it along, and it carries you along by exactly the same amount.
+So from the hat's point of view, the river isn't moving at all. You just rowed away from it for 10 minutes.
+Then you row back, just as hard. So it takes you 10 minutes to get back to it.
+So the answer is 10 minutes. However fast the river's going.
+h: I've had that hat since {nineteen seventy four|1974}.
+## 511 B TS | Breadstick in three | w=priya
+You snap a breadstick in 2 places. Each snap is at a random point, anywhere along it.
+That gives you 3 pieces. You want to lay them down as a triangle, end to end.
+? What's the chance that the 3 pieces make a triangle?
+A triangle only works if every piece is shorter than half. If one piece is longer than the other 2 put together, they can't reach.
+Now draw every way of snapping it as a dot in a triangle. From any dot, the 3 distances to the 3 sides are the 3 pieces. And they always add up to the whole breadstick.
+Join up the middles of the sides. That cuts it into 4 triangles, all the same size.
+In the 3 corner ones, one piece is longer than half. Only the middle one works.
+So the answer is 1 in 4.
+w: Or you could just eat it.
+## 523 A JP | Two tickets | t=jack
+Two shares both cost £100 today. Tomorrow, share A will be either £90 or £110. Share B will be either £50 or £150.
+For each one, it's fifty-fifty. And interest is zero.
+A ticket lets you buy the share tomorrow for £100, if you want to. If it's lower, you just don't use it.
+? Which ticket's worth more, and how much more?
+Most people say they're the same. Both shares average £100.
+But look at what each ticket pays. If A goes to £110, you buy at 100 and get £10. If it goes to £90, you just don't use it. So you get nothing.
+That's half the time £10, half the time nothing. So ticket A is worth £5.
+Ticket B pays £50 half the time, and nothing the other half. So it's worth £25.
+The ticket can never lose more than nothing. So the bigger the swings, the more it's worth.
+So the answer is ticket B, at 5 times as much.
+t: So I want the scary one.

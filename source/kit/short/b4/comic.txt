@@ -1,0 +1,23 @@
+## 507 A HR | Five magic cards | m=uncle
+A magician shows you 5 cards. Each one has some of the numbers from 1 to 31 on it.
+The first number on each card is 1, 2, 4, 8 and 16.
+You pick a number from 1 to 31, in your head. You just tell him which cards it's on. And straight away, he tells you your number.
+? How does he do it?
+Every number from 1 to 31 can be made by adding some of 1, 2, 4, 8 and 16, and only in one way.
+13 is 8, plus 4, plus 1. So 13 is written on exactly those 3 cards.
+So when you say which cards it's on, he just adds up their first numbers.
+8, plus 4, plus 1. That's 13.
+So the answer is, he adds up the first numbers of your cards.
+m: Please don't tell the kids' party.
+## 518 B GS | Two jars of marbles | j=cock
+You've got 50 red marbles, 50 blue ones, and 2 jars. You put the marbles in the jars however you like. Every marble goes in, and neither jar can be empty.
+Then someone picks a jar at random, and pulls out one marble from it at random.
+? How should you split them, to give them the best chance of red?
+If you put 25 red and 25 blue in each, it's fifty-fifty whichever jar they pick.
+But one red marble on its own is a sure thing. So put just 1 red in the first jar.
+Put everything else in the second. That's 49 red and 50 blue.
+Half the time they pick jar 1. That's red for certain.
+The other half, they pick jar 2. That's 49 out of 99. Just under half.
+So altogether, that's a half, plus a quarter, near enough.
+So the answer is 1 red on its own. That's about 75 per cent.
+j: My jar's very lonely.

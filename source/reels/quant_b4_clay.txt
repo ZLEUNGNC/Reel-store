@@ -1,0 +1,29 @@
+# QQ509 | stop-on-red-509 | JANE STREET | Stop on red #509
+voices n=liz o=liz
+n: Jane Street asked this question in a real interview.
+n: A shuffled deck has {twenty six|26} red cards and {twenty six|26} black. I turn them over one at a time.
+n: Whenever you like, you say stop. If the next card is red, you win. If you never say stop, you get the last card.
+n: Is there a way to win more than half the time?
+n: Pause the video, try it yourself, and follow for more problems.
+n: It feels like there should be. If lots of black cards come out, wait, then say stop.
+n: But think about the next card, and the very last card in the deck. Right now, they're exactly as likely to be red as each other.
+n: So whenever you say stop, your chance is the same as if you'd bet on the last card instead.
+n: And the last card is red half the time. However clever your plan is.
+n: So the answer is no. Every way of playing wins exactly half.
+o: I've been doing it wrong since {nineteen sixty two|1962}.
+n: And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.
+n: Sneak peek of the next problem. Follow for the full solve.
+# QQ522 | two-cards-side-by-side-522 | CITADEL | Two cards side by side #522
+voices n=liz g=southern
+n: Citadel asked this question in a real interview.
+n: You shuffle a full deck of {fifty two|52} cards.
+n: What's the chance the ace of spades ends up right next to the king of hearts?
+n: Pause the video, put your answer in the comments, and follow for more problems.
+n: There are loads of ways for that to happen. So glue them together, as if they're one card.
+n: Now you've got {fifty one|51} cards to shuffle. And the glued pair can be either way round.
+n: So the shuffles where they touch are {two|2} times the ways to shuffle {fifty one|51} cards.
+n: Divide by all the ways to shuffle {fifty two|52}. Almost everything cancels, and you're left with {two|2} out of {fifty two|52}.
+n: So the answer is {one|1} in {twenty six|26}. About {four|4} per cent.
+g: My two always end up together.
+n: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+n: Coming up next: this problem. Follow so you don't miss how it's done.

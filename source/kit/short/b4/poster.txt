@@ -1,0 +1,32 @@
+## 503 A CI | The £100 ticket | c=scot
+A share costs £100. Tomorrow, it'll be either £120 or £80. Nobody knows the chances.
+A ticket lets you buy it tomorrow for £100, if you want to. If it's lower, you just don't use it.
+Interest is zero. And you can buy part of a share, or borrow money, for free.
+? What's the ticket worth today?
+You'd think you need the chances. You don't. Just copy what the ticket does.
+The ticket pays £20 if the share goes up. And nothing if it goes down.
+Buy half a share, for £50. And borrow £40 to help pay for it.
+If it goes up, your half is worth £60. Pay back the 40, and you've got £20. If it goes down, it's worth £40. Pay back the 40, and you've got nothing.
+That's exactly what the ticket does. And it cost you 50, minus the 40 you borrowed.
+So the answer is £10. Even if it's 90 per cent sure to go up.
+c: I'll take 2.
+## 513 B JP | Up the escalator | f=cock
+An escalator is going up. You walk up it, 1 step every second, and you count 20 steps.
+Your friend walks up it twice as fast, 2 steps every second, and counts 30 steps.
+? How many steps are showing on the escalator?
+Your friend took 30 steps, at 2 a second. So they took 15 seconds. You took 20.
+So the escalator carried you for 5 more seconds than your friend. And you took 10 fewer steps.
+So in those 5 seconds, the escalator did the 10 steps for you. That's 2 steps every second.
+You were on it for 20 seconds. So it moved 40 steps under you. Plus your 20.
+So the answer is 60 steps. And your friend checks out. 30, plus 15 seconds of 2.
+f: I just stand on the right.
+## 521 A MI | The squared dice | b=funny
+Game 1. Roll a dice, and I'll pay you the number, squared, in pounds. A 6 gets you £36.
+Game 2. I pay you the average roll, 3 and a half, squared. That's £12.25. Every time.
+? Which game's worth more, and by how much?
+Most people say they're the same. Same dice, same average.
+But squaring doesn't treat the numbers fairly. 1 squared is only 1. But 6 squared is 36. The big rolls get pulled up much more than the small ones get pushed down.
+So add up all 6. 1, 4, 9, 16, 25 and 36. That's 91. Divide by 6, and you get £15.17.
+That's nearly £3 more than game 2. A payout that curves up loves things jumping around. That's why options get more valuable when prices swing.
+So the answer is game 1, by £2.92.
+b: I'll take the dice. And the 36.

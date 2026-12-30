@@ -1,0 +1,16 @@
+# QQ512 | first-to-a-hundred-512 | CITADEL | First to a hundred #512
+voices m=priya s=sam l=frgirl
+m: Citadel asked this question in a real interview.
+m: You start at {zero|0}. You and a friend take turns to add any number from {one|1} to {ten|10} to the total.
+m: You say the new total each time. You can't go past {one hundred|100}, and whoever says exactly {one hundred|100} wins.
+m: Do you want to go first or second, and how do you win?
+m: Pause the video, put your answer in the comments, and follow for more puzzles.
+s: I'd just go big every time. {ten|10}, {ten|10}, {ten|10}.
+l: Then I win. Work backwards. If I say {eighty nine|89}, you can't reach {one hundred|100}. And whatever you add, I can.
+s: So {eighty nine|89}'s the one you want.
+l: And to be sure of {eighty nine|89}, I want {seventy eight|78}. It's always {eleven|11} less. {sixty seven|67}, {fifty six|56}, all the way down to {one|1}.
+s: So you go first, and say {one|1}.
+l: Then whatever you add, I add enough to make {eleven|11}. {twelve|12}, {twenty three|23}, {thirty four|34}. All the way to {one hundred|100}.
+m: So the answer is, go first, say {one|1}, and always add up to {eleven|11} together.
+m: And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link.
+m: That's the next problem. Follow, and I'll show you how.

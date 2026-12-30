@@ -1,0 +1,273 @@
+# NB01 | larping-jane-street | Jane Street | LARPING: JANE STREET
+voices n=funny j=cool f=priya
+n: Larping: *Jane Street*.
+n: Step one. The hoodie. Wear it to the library. Sit facing the *door*.
+n: Step two. Mention OCaml. Nobody knows what it is. That's the *point*.
+j: Yeah, I mostly write *OCaml*.
+n: Step three. Make a market on everything. The vending machine. The weather. Your mate's *relationship*.
+j: Six months, at nine *months*.
+n: Step four. Someone challenges you to a *1v1*.
+f: Mental maths. One go each. Highest score *wins*.
+n: She's a fresher. She's on a forty day *streak*.
+f: Thirty *one*.
+j: ...*Nineteen*.
+n: Step five. Take off the *hoodie*.
+n: Earn the hoodie first. 1v1 your mates on SimplyTK. Comment *SimplyTK* below for the link.
+
+# NB02 | larping-citadel | Citadel | LARPING: CITADEL
+voices n=roblox c=jack b=mafia
+n: Larping: *Citadel*.
+n: The gilet. Zipped right up to the chin. Even in the *gym*.
+n: Say "the fund" instead of where you work. Never say *which* fund.
+c: Can't talk about it. *The fund*.
+n: Check your phone like it's the market. It's the group chat. Nobody's *replied*.
+n: Then the guy on the next bench leans over.
+b: Citadel? Lovely. What's thirty seven times *forty three*?
+c: ...I'm on *leave*.
+b: Fifteen ninety one. I'm a *plumber*.
+n: The test is the one bit you can't larp. Eighty questions. All *timed*.
+n: Practise the OA your firm actually sends, on SimplyTK. Comment *SimplyTK* below for the link.
+
+# NB03 | larping-goldman | Goldman Sachs | LARPING: GOLDMAN SACHS
+voices n=sam g=rp r=scot
+n: Larping: *Goldman Sachs*.
+n: Rule one. Say "deal flow" at least once a *minute*.
+g: Honestly, the deal flow's *mental* right now.
+n: Rule two. Your LinkedIn says "aspiring". Your Instagram says *managing director*.
+n: Rule three. Carry a pitch book everywhere. It's your old French homework, in a *binder*.
+n: Then it's time to actually apply. So you put your CV through the *rater*.
+r: Forty one out of a hundred. "Passionate about finance" appears *six* times.
+g: Is that... *good*?
+r: It's very *passionate*.
+n: Fix the CV first. Then do the larping. The SimplyTK CV rater tells you what's wrong in seconds. Comment *SimplyTK* below for the link.
+
+# NB04 | why-father-time-skips-jane-street | Jane Street | WHY FATHER TIME SKIPS JANE STREET
+voices n=funny ft=grandpa t=jack crowd=crowd
+n: Father Time turns up at midnight, every New Year's Eve. Except at *Jane Street*.
+n: He tried it once. Eleven fifty nine. Hourglass ready. He's going to start the *countdown*.
+ft: *Ten*...
+crowd: Ten nine eight seven six five four three two one!
+n: The whole floor did it in under a *second*. Then someone turned round and made him a *market*.
+t: When's midnight? I'm eleven fifty nine, at twelve oh *one*.
+ft: It's... *midnight*.
+t: I'll *buy*.
+n: By two a.m., his hourglass was on the trading desk. By three, they'd sold *February*.
+n: He's never been back. He goes to *Optiver* now. They let him say the *ten*.
+n: Want to be that fast? Climb on SimplyTK. Forty five seconds. Three points right, minus one wrong. Comment *Climb* for an invite.
+
+# NB05 | why-the-tooth-fairy-skips-citadel | Citadel | WHY THE TOOTH FAIRY SKIPS CITADEL
+voices n=rp tf=priya pm=mafia
+n: The Tooth Fairy pays a pound a tooth. Everywhere. Except *Citadel*.
+n: She flew into a portfolio manager's flat. Tooth under the pillow. Easy *money*.
+n: He was awake. He's *always* awake.
+pm: A pound? For a *molar*? I'm bidding two *fifty*.
+tf: It's a pound. It's always been a *pound*.
+pm: Then I'll sell it to *Jane Street*.
+n: By morning, there was a market in teeth. Wisdom teeth at a premium. Baby teeth bundled into *funds*.
+n: She hasn't been back since. She's not allowed to say why. *Compliance*.
+n: You can't haggle with the OA. It's the same test for everyone. Practise the one your firm sends, on SimplyTK. Comment *SimplyTK* below for the link.
+
+# NB06 | hrt-cap-at-the-darts | HRT | HRT CAP AT THE DARTS
+voices n=jack b=cock d=sam crowd=crowd
+n: Dan wore his HRT cap to the *darts*. Ally Pally. Thousands of people in fancy *dress*.
+n: A man dressed as a banana sees the cap.
+b: Hudson River Trading? You're *maths*, then.
+d: I mean... a *bit*.
+b: He's on a hundred and twenty *one*. What's he going for?
+n: Dan freezes. The banana *doesn't*.
+b: Treble twenty. Leaves sixty one. Treble fifteen. Leaves sixteen. Double *eight*.
+crowd: *Ooooohhhh!*
+n: Darts fans have been doing interview maths in their heads for fifty years. After six *pints*.
+d: How do I get *that* fast?
+b: Forty five seconds a day, son. *Climb*.
+n: Climb on SimplyTK. Forty five seconds, as many as you can. Comment *Climb* for an invite.
+
+# NB07 | optiver-cap-at-the-january-sales | Optiver | OPTIVER CAP AT THE JANUARY SALES
+voices n=sam p=priya w=liz c=cock m=jack
+n: Priya wore her Optiver cap to the *January sales*. Big mistake.
+n: A woman grabs her arm by the *coats*.
+w: Optiver? Quick. Forty per cent off, then *another* twenty off that. That's sixty, isn't it?
+p: No. You pay sixty per cent, then eighty per cent of *that*. That's forty eight. So it's fifty two off.
+n: The cashier looks *up*.
+c: Is *that* why the till keeps arguing with me?
+n: Ten minutes later, there's a *queue*.
+m: Three for two, or twenty five per cent off?
+p: Three for two. That's a third off. It *wins*.
+n: She never found her *coat*.
+n: Percentages are all over the OA. Practise the one your firm sends, on SimplyTK. Comment *SimplyTK* below for the link.
+
+# NB08 | de-shaw-tote-at-borough-market | D. E. Shaw | D. E. SHAW TOTE AT BOROUGH MARKET
+voices n=rp ch=german t=sam o=scot
+n: Tom took his D. E. Shaw tote bag to Borough Market. Every stall *noticed*.
+ch: D. E. Shaw? Then price this. Two hundred and fifty grams, at thirty two pounds a *kilo*.
+t: Can I use my *phone*?
+ch: Eight pounds. *Next*.
+n: The oyster man next door.
+o: Three oysters, two seventy five each. You've given me a tenner. *Change*?
+t: Um. Two... *twenty five*?
+o: One *seventy five*. Have a lemon. You *need* it.
+n: By the end, the bag was full of cheese he didn't *want*.
+n: Mental maths is a muscle. Climb on SimplyTK, forty five seconds a day. Comment *Climb* for an invite.
+
+# NB09 | firms-as-your-flatmates | firms | FIRMS AS YOUR FLATMATES
+voices n=rp
+n: If finance firms were your *flatmates*.
+n: *Goldman Sachs*. Never home. Still the loudest person in the group *chat*.
+n: *Jane Street*. Turned the chore rota into a game. Somehow you're doing *all* of it.
+n: *Citadel*. Labelled every single thing in the fridge. Including *yours*.
+n: *BlackRock*. Doesn't live here. Owns the *building*.
+n: *Morgan Stanley*. Leaves passive aggressive notes. In a really nice *font*.
+n: *Optiver*. Splits every bill to the penny. In about two *seconds*.
+n: *Hudson River Trading*. Nobody's ever seen them. The Wi-Fi is mysteriously *faster*.
+n: *Two Sigma*. Has a model that predicts when you'll take the bins out. It's *right*.
+n: And you? You're on the sofa. For *now*.
+n: Every one of them has a different test. On SimplyTK, you pick the firm, and practise *its* OA. Comment *SimplyTK* below for the link.
+
+# NB10 | firms-as-your-group-project | firms | FIRMS AS YOUR GROUP PROJECT
+voices n=funny
+n: If finance firms were your *group project*.
+n: *Goldman Sachs*. Made the slides. Hasn't read the brief. The slides are *incredible*.
+n: *J.P. Morgan*. Booked a meeting to plan the meeting. Then *moved* it.
+n: *Millennium*. Split the project into twelve pieces. Fired three of them by *Tuesday*.
+n: *D. E. Shaw*. Did the whole thing at three a.m. Never mentions it. Their name isn't even *on* it.
+n: *Jane Street*. Found a mistake in the marking *scheme*.
+n: *Citadel*. Handed it in a week early. Then asked the lecturer for *feedback*.
+n: *Two Sigma*. Built a model that predicts your mark. It says *sixty two*.
+n: And you? You did the *bibliography*.
+n: When it goes on your CV, make it count. The SimplyTK CV rater tells you what recruiters will skip. Comment *SimplyTK* below for the link.
+
+# NB11 | firms-as-your-new-years-resolutions | firms | FIRMS AS YOUR NEW YEAR'S RESOLUTIONS
+voices n=sam
+n: If finance firms were your *New Year's resolutions*.
+n: *Goldman Sachs*. Get up at five every morning. Lasts until the *second*.
+n: *Citadel*. Gym every day. Hires a coach. Fires the coach. Hires a *better* coach.
+n: *BlackRock*. Save more money. Already owns the *bank*.
+n: *Jane Street*. Learn a new language. It's *OCaml*.
+n: *Optiver*. Read more books. Finishes each one in eight *minutes*.
+n: *Morgan Stanley*. Network more. Has already sent you a LinkedIn *request*.
+n: *Millennium*. Dry January. For the whole team. It's *mandatory*.
+n: And you? Ten minutes of mental maths a day. That one actually *works*.
+n: Start the streak on SimplyTK. Climb. Forty five seconds a day. Comment *Climb* for an invite.
+
+# NB12 | day-1-at-citadel-the-chair | Citadel | DAY 1 AT CITADEL. WRONG CHAIR.
+voices n=roblox h=mafia y=jack crowd=crowd
+n: It's your first day at *Citadel*, and you've sat in the wrong *chair*.
+n: It's the head of trading's chair. And he's standing right *behind* you.
+h: *Comfy*?
+n: You could move. But everyone's *watching*. So you say:
+y: Just keeping it *warm*.
+n: Now it's a *challenge*.
+h: One v one. Mental maths. Winner keeps the *chair*.
+crowd: *Ooooohhhh!*
+n: The floor goes silent. Someone starts a timer. He gets thirty four. You get thirty *five*. You've done a 1v1 every night since *September*.
+h: ...Keep the *chair*.
+n: It's day two. You're still in the chair. Nobody will tell you where your actual desk *is*.
+n: 1v1 your mates on SimplyTK. One go each, highest score wins. Comment *SimplyTK* below for the link.
+
+# NB13 | day-2-at-jane-street-lunch-bet | Jane Street | DAY 2 AT JANE STREET. LUNCH IS A BET.
+voices n=funny t=jack
+n: It's your second day at *Jane Street*, and someone's offered you a bet on *lunch*.
+t: Pick a number. If the queue's longer than that, you pay for *mine*.
+n: You say twelve. There are twenty *three*.
+n: Next day. Same bet. You say thirty. There are *nine*. They moved lunch *earlier*.
+n: By Friday, you owe four people lunch. And you've learned two *things*.
+n: One. Everything here is a *bet*. Two. Nobody bets against someone faster than *them*.
+n: So every night, you practise. Forty five seconds of mental *maths*.
+n: Monday. Someone offers you a bet. You price it in two *seconds*.
+t: Actually... never *mind*.
+n: Climb on SimplyTK. Forty five seconds, as many as you can. Comment *Climb* for an invite.
+
+# NB14 | day-1-at-blackrock-they-own-it | BlackRock | DAY 1 AT BLACKROCK. THEY OWN IT.
+voices n=rp m=mafia y=sam
+n: It's your first day at *BlackRock*. Your manager asks what you think of the *market*.
+y: Honestly? I'd stay away from big tech. And the banks. And the *supermarkets*.
+m: We own *those*.
+y: ...And *energy*?
+m: Own it.
+y: The coffee place *downstairs*?
+m: A bit of that *too*.
+n: BlackRock looks after more than ten trillion dollars. You've insulted most of it before *lunch*.
+n: But you got in. Your CV went from sixty to ninety one, and you fixed everything the rater *flagged*.
+m: What did you say about us in your cover *letter*?
+y: That you're *everywhere*.
+m: *Correct*.
+n: Get your CV in shape. The SimplyTK CV rater tells you what to fix, in seconds. Comment *SimplyTK* below for the link.
+
+# NB15 | my-daughters-at-jane-street | Jane Street | "MY DAUGHTER'S AT JANE STREET"
+voices n=mark d=grandpa p1=cock p2=scot v=rp dd=priya
+d: My daughter's going to *Jane Street*.
+p1: Where's that? *Soho*?
+d: It's a trading firm. She does maths. For *money*.
+n: By last orders, it's reached the *darts team*.
+p2: His daughter does maths for the *King*.
+n: By Sunday, it's reached the *vicar*.
+v: She *counts* the Crown *Jewels*.
+n: Meanwhile, his daughter is on her twelfth 1v1 of the night, against her *flatmate*.
+dd: Dad. It's an internship *interview*. I haven't *got* it yet.
+d: Well, you'd better win, then. I've told the *vicar*.
+n: Practise under pressure. 1v1 your mates on SimplyTK. Comment *SimplyTK* below for the link.
+
+# NB16 | the-night-before-the-optiver-test | Optiver | THE NIGHT BEFORE THE OPTIVER TEST
+voices n=roblox y=sam s=liz
+n: It's the night before the *Optiver test*. Eighty questions. Eight *minutes*.
+n: Eleven p.m. You tell yourself you'll sleep at *midnight*.
+n: Midnight. You're counting sheep. In *sevens*.
+y: Seven. Fourteen. Twenty one. Twenty... *eight*? Was it twenty eight?
+n: One a.m. A sheep asks you for eighteen per cent of two *fifty*.
+y: *Forty five*!
+s: Correct. Now go to *sleep*.
+n: Two a.m. You've worked out how much sleep you'll get if you drop off right *now*.
+n: You *don't*.
+n: Practise all week. Then sleep the night before. OA prep by firm, on SimplyTK. Comment *SimplyTK* below for the link.
+
+# NB17 | when-you-almost-win-the-1v1 | 1v1 | WHEN YOU ALMOST WIN THE 1V1
+voices n=roblox hero=deep o=jack
+hero: Three seconds left. *Thirty four* each.
+n: One more question. Seventeen times *six*.
+hero: One... oh... *two*.
+n: He types it. And his opponent hits enter *first*.
+n: Lost by one. One *question*.
+hero: I will never forget... *seventeen times six*.
+n: Same guy. One week of 1v1s every *night*.
+n: Seventeen times six. He doesn't even *look*.
+hero: One oh *two*.
+n: Thirty five. He wins by *one*.
+o: *Rematch*?
+hero: *Always*.
+n: Don't lose by one. 1v1 your mates on SimplyTK. Comment *SimplyTK* below for the link.
+
+# NB18 | can-you-keep-up-with-jane-streets-pace | Jane Street | CAN YOU KEEP UP WITH JANE STREET'S PACE?
+voices n=roblox
+n: Can you keep up with *Jane Street's pace*? Seven questions. Five seconds each. It gets *harder*.
+n: Thirteen squared.
+n: One six nine.
+n: Twenty five per cent of three hundred and twenty.
+n: Eighty.
+n: Seven eighths, as a decimal.
+n: Point eight seven five.
+n: Fifty four, divided by point six.
+n: Ninety.
+n: Thirty nine times eleven.
+n: Four two nine.
+n: Two to the power of ten.
+n: One oh two four.
+n: Forty eight times twenty five.
+n: Twelve hundred.
+n: Comment your score out of seven. Then beat it on *Climb*.
+n: Climb on SimplyTK. Forty five seconds, as many as you can. Comment *Climb* for an invite.
+
+# NB19 | came-home-from-uni-morgan-stanley | Morgan Stanley | CAME HOME FROM UNI. MUM'S TOLD EVERYONE.
+voices n=sam a=liz y=jack m=priya
+n: You came home from uni. Mum's told everyone you work at *Morgan Stanley*.
+n: You don't. You've got an application. It's half *finished*.
+a: So what do you *do* there?
+y: I'm... in the... *pipeline*.
+a: Ooh. *Oil*?
+n: Grandad wants stock tips. Your cousin wants a job. The dog seems to *know*.
+m: Show them your *CV*!
+n: The CV says "proficient in Excel". You once made a *chart*.
+n: So that night, you put it through the rater. Fifty two out of a *hundred*.
+n: Three fixes later, it's eighty eight. And the application's *in*.
+m: See? *Morgan Stanley*.
+y: Mum. It's an *application*.
+n: Fix your CV before you go back. The SimplyTK CV rater, in seconds. Comment *SimplyTK* below for the link.

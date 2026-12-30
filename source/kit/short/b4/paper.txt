@@ -1,0 +1,19 @@
+## 510 A GS | Every face once | k=kid
+You roll a dice until you've seen every number from 1 to 6 at least once.
+? On average, how many rolls does that take?
+Split it up. Your first roll is always new. That's 1 roll.
+Now 5 numbers out of 6 are new. So on average, that takes 6 fifths of a roll. That's 1.2.
+Then 4 out of 6 are new. That's 1 and a half rolls. Then 3 out of 6. That's 2.
+Then 2 out of 6. That's 3 rolls. And for the very last one, only 1 out of 6 works. That's 6 rolls on its own.
+Add them up. 1, plus 1.2, plus 1.5, plus 2, plus 3, plus 6.
+So the answer is 14.7 rolls.
+k: I've been waiting for a 6 since Tuesday.
+## 524 B JS | The first ace | o=grandpa
+You shuffle a deck, and turn the cards over one at a time.
+? On average, which card is the first ace?
+There are 4 aces, and 48 other cards.
+The 4 aces cut the other cards into 5 groups. Before the first ace, between the aces, and after the last one.
+Nothing makes one group bigger than another. So on average, each group has 48 divided by 5. That's 9.6 cards.
+So on average, 9.6 cards come out before the first ace. And then the ace itself.
+So the answer is card 10.6.
+o: I just want to play snap.

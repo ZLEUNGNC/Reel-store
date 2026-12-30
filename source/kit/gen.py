@@ -8,6 +8,11 @@ F = {'JS': ('JANE STREET', 'Jane Street'), 'OP': ('OPTIVER', 'Optiver'), 'CI': (
 VO = {'normal': 'calm', 'blueprint': 'calm', 'clay': 'liz', 'village': 'priya', 'comic': 'calm', 'hacker': 'calm', 'paper': 'calm', 'noir': 'deep', 'vase': 'calm', 'poster': 'calm', 'call': None}
 P = ['Pause the video, put your answer in the comments, and follow for more puzzles.', 'Pause the video, try it yourself, and follow for more problems.', 'Pause the video, put your answer in the comments, and follow for more problems.', 'Pause the video, try it yourself, and follow for more puzzles.']
 END = {'A': "And that's about it. Now lock in, and practise the next one at simplytk.com. Comment SimplyTK for the link.", 'B': "And that's about it. Over {fifteen thousand|15,000} students use simplytk.com for puzzles like this. Comment SimplyTK for the link."}
+TEASE = {1: "That's the next problem, solved. Follow to see how.", 2: "Here's the next problem. Answer first, the working's in the next video.", 3: "Next problem, already solved. Can you work out how? Follow.", 4: "Sneak peek of the next problem. Follow for the full solve.", 5: "Coming up next: this problem. Follow so you don't miss how it's done.", 6: "That's the next problem. Follow, and I'll show you how.", 7: "The how drops next. Follow so you don't miss it.", 8: "Next problem's already solved. Follow, or you'll miss how.", 9: "You'll want to see how this one's done. Follow so you don't miss it.", 10: "This is the next problem, the how drops next. Follow so you don't miss it.", 11: "Next up. Follow now, or you'll never know how."}
+def tease(bn):   # kit/short/BN/tease.txt: '501 5' = reel QQ501 ends on TEASE[5], over the next reel being solved fast (kit/teaser.py)
+    p = f'{R}/kit/short/{bn}/tease.txt'
+    return {('QQ' + a.split()[0]): int(a.split()[1]) for a in open(p) if a.strip() and not a.startswith('#')} if os.path.exists(p) else {}
+TZ = {}
 ONE = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(); TEN = '_ _ twenty thirty forty fifty sixty seventy eighty ninety'.split()
 def w(n):
     if n < 20: return ONE[n]
@@ -38,7 +43,7 @@ def conv(path):
         if l.startswith('## '):
             if cur: out += close(cur)
             a, title, vs = [x.strip() for x in l[3:].split('|')]; n, v, fm = a.split(); cur = dict(n=n, v=v, st=st, title=title, vs=vs, fm=fm, L=[])
-            info.append(dict(id='QQ' + n, style=st, cta=v, firm=F[fm][0], title=f'{title} #{n}')); continue
+            info.append(dict(id='QQ' + n, style=st, cta=v, firm=F[fm][0], title=f'{title} #{n}', **({'tease': TZ['QQ' + n]} if 'QQ' + n in TZ else {}))); continue
         cur['L'].append(l)
     out += close(cur); open(f'{R}/reels/quant_{BN}_{st}.txt', 'w', encoding='utf-8').write('\n'.join(out) + '\n'); return info
 def close(c):
@@ -49,12 +54,13 @@ def close(c):
         elif m: o_.append(f'{m.group(1)}: ' + num(m.group(2)))
         else: o_.append(f'{nar}: ' + num(l))
     o_.append(f"{nar}: {END[c['v']]}"); last = o_[-2]
+    if 'QQ' + n in TZ: o_.append(f"{nar}: {TEASE[TZ['QQ' + n]]}"); last = o_[-3]
     if q != 1: print('!!', n, 'questions:', q)
     if st != 'call' and last.startswith(nar + ':'): print('!!', n, 'no quip')
-    if any('like this' in x.lower() for x in o_[:-1]): print('!!', n, 'says like this')
+    if any('like this' in x.lower() for x in o_[:-2 if 'QQ' + n in TZ else -1]): print('!!', n, 'says like this')
     return o_
 if __name__ == '__main__':
-    info = []
+    info = []; TZ.update(tease(BN))
     for p in sorted((p for p in glob.glob(f'{R}/kit/short/{BN}/*.txt') if os.path.basename(p)[:-4] in VO)): info += conv(p)
     ids = [i['id'] for i in info]; assert len(ids) == len(set(ids)), 'same number twice'; json.dump(info, open(f'{R}/kit/short/{BN}/info.json', 'w'), indent=0)
     from collections import Counter; print(len(info), Counter((i['style'], i['cta']) for i in info)); print(Counter(i['firm'] for i in info).most_common(60))

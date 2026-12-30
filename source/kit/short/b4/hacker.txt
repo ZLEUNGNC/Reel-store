@@ -1,0 +1,32 @@
+## 505 A MI | Coins in a row | r=jack
+There's a row of 10 coins, all different amounts. You and a friend take turns.
+Each go, you take a coin from either end of the row. You go first.
+? Can you always make sure you get at least half the money?
+Grabbing the biggest coin each time doesn't work. It can open up a huge coin for your friend.
+So number the coins, 1 to 10. Add up the odd ones, and the even ones. Say the odds win.
+Take coin 1. Now both ends are even, 2 and 10. Your friend has to take an even one.
+Whatever they take, it leaves an odd coin on that end. So you take it. And your friend's stuck on evens again.
+Keep doing that, and you get every odd coin. And if the evens were bigger, you start from the other end.
+So the answer is yes. You always get at least half.
+r: My friend doesn't play with me any more.
+## 517 B MS | Ten stairs | k=priya
+There are 10 stairs. Each step, you go up either 1 stair or 2.
+? How many different ways are there to get to the top?
+Writing them all out takes forever. So start at the top, and think about your last step.
+You got to stair 10 either from stair 9, with a 1, or from stair 8, with a 2.
+So the ways to get to 10 are the ways to get to 9, plus the ways to get to 8.
+And that works for every stair. 1 stair has 1 way. 2 stairs has 2.
+So 3 has 3. Then 5, 8, 13, 21, 34, 55.
+And 10 stairs is 34, plus 55. That's 89.
+So the answer is 89 ways.
+k: I took the lift.
+## 526 A DE | Three cards in a hat | p=frman
+There are 3 cards in a hat. One's red on both sides. One's white on both sides. And one's red on one side, and white on the other.
+You pull one out without looking, and put it flat on the table. The side facing up is red.
+? What's the chance the other side's red too?
+Most people say a half. It's either the red one, or the red and white one.
+But don't count cards. Count red sides. There are 3 red sides, and you're equally likely to be looking at any of them.
+2 of them are on the red card. They both have red on the back.
+Only 1 is on the mixed card. And that one has white on the back.
+So the answer is 2 in 3.
+p: I always get the white one.

@@ -44358,5 +44358,4650 @@
 "file": "rp_ff352c5088da",
 "voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
 "text": "Then it was his turn."
+},
+{
+"file": "rp_73c09355ba45",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You roll two dice, but you can't see them. Your friend looks, and tells you, at least one of them is a six."
+},
+{
+"file": "rp_a9108b184c50",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the chance they add up to seven?"
+},
+{
+"file": "rp_ea85013bfd8c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Most people say one in six. If one is a six, the other just has to be a one."
+},
+{
+"file": "rp_bb78f1a81019",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But list every way that has at least one six. The first is a six, and the second is anything. That's six."
+},
+{
+"file": "rp_2b4871ddd888",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Or the second is a six, and the first is anything. That's six more. But double six got counted twice. So that's eleven."
+},
+{
+"file": "rp_8fd21b6fdf9d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Which of them add up to seven? six and one. And one and six. That's two."
+},
+{
+"file": "rp_eb380c3c22e2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is two in eleven."
+},
+{
+"file": "sam_671d2e908815",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "I can't believe you didn't trust me."
+},
+{
+"file": "rp_cd499c1ee9a5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Coming up next: this problem. Follow so you don't miss how it's done."
+},
+{
+"file": "rp_4b412cc32207",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A floor is six tiles long and four tiles wide. You draw a straight line from one corner, to the opposite corner."
+},
+{
+"file": "rp_941f0e421f0e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A tile counts if the line goes through the middle of it, not just a corner."
+},
+{
+"file": "rp_c4bb81a2cfdf",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many tiles does it go through?"
+},
+{
+"file": "rp_a052fe56fc65",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every time the line crosses a grid line, it goes into a new tile."
+},
+{
+"file": "rp_56a59c4d25c6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are five grid lines going across, and three going down. So that's eight crossings. Plus the tile you started in. That's nine."
+},
+{
+"file": "rp_45aa57f97c74",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But look at the middle. The line goes exactly through a corner, and crosses two grid lines at once. That only gets you one new tile, not two."
+},
+{
+"file": "rp_e8c0a131f30b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So take that one off."
+},
+{
+"file": "rp_079ba60fb093",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is eight tiles."
+},
+{
+"file": "scot_31dab6994372",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "I'm not grouting that."
+},
+{
+"file": "rp_33ee30621678",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Next up. Follow now, or you'll never know how."
+},
+{
+"file": "priya_28dc06620d4f",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "You start at zero. You and a friend take turns to add any number from one to ten to the total."
+},
+{
+"file": "priya_c6c324d5d4d7",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Whoever says exactly one hundred wins."
+},
+{
+"file": "priya_b41e7bea850e",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Do you want to go first or second, and how do you win?"
+},
+{
+"file": "sam_fba95eb78f02",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "I'd just go big every time. ten, ten, ten."
+},
+{
+"file": "frgirl_307e19c1e798",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "Then I win. Work backwards. If I say eighty nine, you can't reach one hundred. And whatever you add, I can."
+},
+{
+"file": "sam_1790a7abf04d",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "So eighty nine's the one you want."
+},
+{
+"file": "frgirl_1504eea7af97",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "And to be sure of eighty nine, I want seventy eight. It's always eleven less. sixty seven, fifty six, all the way down to one."
+},
+{
+"file": "sam_58fa383c8152",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "So you go first, and say one."
+},
+{
+"file": "frgirl_6c72d81fdd20",
+"voice": "c2a6e8045a634648addb761baf6b3857",
+"text": "Then whatever you add, I add enough to make eleven. twelve, twenty three, thirty four. All the way to one hundred."
+},
+{
+"file": "priya_8bc41108100e",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So the answer is, go first, say one, and always add up to eleven together."
+},
+{
+"file": "priya_4324cad4adf4",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "That's the next problem. Follow, and I'll show you how."
+},
+{
+"file": "liz_4f9b73707a5b",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "A shuffled deck has twenty six red cards and twenty six black. I turn them over one at a time."
+},
+{
+"file": "liz_e6bea758a2e9",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Whenever you like, you say stop. If the next card is red, you win. If you never say stop, you get the last card."
+},
+{
+"file": "liz_25ffcd4366f5",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Is there a way to win more than half the time?"
+},
+{
+"file": "liz_e634ced3f5a9",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "It feels like there should be. If lots of black cards come out, wait, then say stop."
+},
+{
+"file": "liz_de16f8738986",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "But think about the next card, and the very last card in the deck. Right now, they're exactly as likely to be red as each other."
+},
+{
+"file": "liz_fb51b061a7be",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "So whenever you say stop, your chance is the same as if you'd bet on the last card instead."
+},
+{
+"file": "liz_8f59edc66914",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "And the last card is red half the time. However clever your plan is."
+},
+{
+"file": "liz_3283bba6c0b7",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "So the answer is no. Every way of playing wins exactly half."
+},
+{
+"file": "liz_392b487efda4",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "I've been doing it wrong since nineteen sixty two."
+},
+{
+"file": "liz_fc0c0a2bd6e9",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Sneak peek of the next problem. Follow for the full solve."
+},
+{
+"file": "liz_9e82e1fb766b",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "You shuffle a full deck of fifty two cards."
+},
+{
+"file": "liz_8452e8e1ebb4",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "What's the chance the ace of spades ends up right next to the king of hearts?"
+},
+{
+"file": "liz_da8fa6ca60d3",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "There are loads of ways for that to happen. So glue them together, as if they're one card."
+},
+{
+"file": "liz_db2d1c5ed9f9",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Now you've got fifty one cards to shuffle. And the glued pair can be either way round."
+},
+{
+"file": "liz_c1929a423cf3",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "So the shuffles where they touch are two times the ways to shuffle fifty one cards."
+},
+{
+"file": "liz_f25ed9ce771c",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Divide by all the ways to shuffle fifty two. Almost everything cancels, and you're left with two out of fifty two."
+},
+{
+"file": "liz_040f625c6e66",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "So the answer is one in twenty six. About four per cent."
+},
+{
+"file": "southern_45be602b08fc",
+"voice": "772e1ba7da654abeb1b38634093f27a3",
+"text": "My two always end up together."
+},
+{
+"file": "liz_998510004f71",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Coming up next: this problem. Follow so you don't miss how it's done."
+},
+{
+"file": "rp_d64c2ec0ce2f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A magician shows you five cards. Each one's covered in numbers from one to thirty one."
+},
+{
+"file": "rp_ae3f149f2972",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The first number on each card is one, two, four, eight and sixteen."
+},
+{
+"file": "rp_779c4b5d79f7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You pick a number in your head. You just tell him which cards it's on. And straight away, he tells you your number."
+},
+{
+"file": "rp_b1ed2a0b662c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How does he do it?"
+},
+{
+"file": "rp_7020f5010fa9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every number from one to thirty one can be made by adding some of one, two, four, eight and sixteen, and only in one way."
+},
+{
+"file": "rp_17eef823d6f1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "thirteen is eight, plus four, plus one. So thirteen is written on exactly those three cards."
+},
+{
+"file": "rp_756f95fc0e43",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So when you say which cards it's on, he just adds up their first numbers."
+},
+{
+"file": "rp_8ce643c948a8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "eight, plus four, plus one. That's thirteen."
+},
+{
+"file": "rp_ac25a071b2e6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is, he adds up the first numbers of your cards."
+},
+{
+"file": "uncle_4bdaa4327e58",
+"voice": "8c220d312c914148aa00ce1f9f780c44",
+"text": "Please don't tell the kids' party."
+},
+{
+"file": "rp_7cf9944cbd2b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You've got fifty red marbles, fifty blue ones, and two jars. You put the marbles in the jars however you like. Every marble goes in, and neither jar can be empty."
+},
+{
+"file": "rp_d606193f3f4c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then someone picks a jar at random, and pulls out one marble from it at random."
+},
+{
+"file": "rp_719710a5fce5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How should you split them, to give them the best chance of red?"
+},
+{
+"file": "rp_ef4516e6a697",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If you put twenty five red and twenty five blue in each, it's fifty-fifty whichever jar they pick."
+},
+{
+"file": "rp_45e4046231ec",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But one red marble on its own is a sure thing. So put just one red in the first jar."
+},
+{
+"file": "rp_4937a1d559c7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Put everything else in the second. That's forty nine red and fifty blue."
+},
+{
+"file": "rp_15f095f2bd32",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Half the time they pick jar one. That's red for certain."
+},
+{
+"file": "rp_408c99a133ac",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The other half, they pick jar two. That's forty nine out of ninety nine. Just under half."
+},
+{
+"file": "rp_524dd019c06d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So altogether, that's a half, plus a quarter, near enough."
+},
+{
+"file": "rp_88475f8b12de",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is one red on its own. That's about seventy five per cent."
+},
+{
+"file": "cock_b4fae21303a2",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "My jar's very lonely."
+},
+{
+"file": "rp_92aa26996f3d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The how drops next. Follow so you don't miss it."
+},
+{
+"file": "rp_18f8193aa1f3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There's a row of ten coins, all different amounts. You and a friend take turns."
+},
+{
+"file": "rp_1c8c0d07757a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Each go, you take a coin from either end of the row. You go first."
+},
+{
+"file": "rp_72a623056414",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Can you always make sure you get at least half the money?"
+},
+{
+"file": "rp_1118282d789a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Grabbing the biggest coin each time doesn't work. It can open up a huge coin for your friend."
+},
+{
+"file": "rp_fd443227e968",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So number the coins, one to ten. Add up the odd ones, and the even ones. Say the odds win."
+},
+{
+"file": "rp_341295020c07",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Take coin one. Now both ends are even, two and ten. Your friend has to take an even one."
+},
+{
+"file": "rp_7ba7c70a9eaa",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Whatever they take, it leaves an odd coin on that end. So you take it. And your friend's stuck on evens again."
+},
+{
+"file": "rp_9cc853c9174f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Keep doing that, and you get every odd coin. And if the evens were bigger, you start from the other end."
+},
+{
+"file": "rp_a41607c5a34b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is yes. You always get at least half."
+},
+{
+"file": "jack_d7e11c6607c4",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "My friend doesn't play with me any more."
+},
+{
+"file": "rp_bd47ede04e93",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are ten stairs. Each step, you go up either one stair or two."
+},
+{
+"file": "rp_87d2720ac5aa",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many different ways are there to get to the top?"
+},
+{
+"file": "rp_49dd328adfed",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Writing them all out takes forever. So start at the top, and think about your last step."
+},
+{
+"file": "rp_62ccafa7a091",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You got to stair ten either from stair nine, with a one, or from stair eight, with a two."
+},
+{
+"file": "rp_e8ec5ac88b49",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the ways to get to ten are the ways to get to nine, plus the ways to get to eight."
+},
+{
+"file": "rp_08cd59c15f11",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And that works for every stair. one stair has one way. two stairs has two."
+},
+{
+"file": "rp_4d9b59a51c98",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So three has three. Then five, eight, thirteen, twenty one, thirty four, fifty five."
+},
+{
+"file": "rp_4781ed22ecf4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And ten stairs is thirty four, plus fifty five. That's eighty nine."
+},
+{
+"file": "rp_a959a98fd441",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is eighty nine ways."
+},
+{
+"file": "priya_b2ca56e98a2c",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "I took the lift."
+},
+{
+"file": "rp_0ca4e0be0cf1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "This is the next problem, and the how drops next. Follow so you don't miss it."
+},
+{
+"file": "rp_3a9f5b5371b0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are three cards in a hat. One's red on both sides. One's white on both sides. And one's red on one side, and white on the other."
+},
+{
+"file": "rp_ea29953d7421",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You pull one out without looking, and put it flat on the table. The side facing up is red."
+},
+{
+"file": "rp_10e995d82a36",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the chance the other side's red too?"
+},
+{
+"file": "rp_0f57620b803c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Most people say a half. It's either the red one, or the red and white one."
+},
+{
+"file": "rp_67c106356bcf",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But don't count cards. Count red sides. There are three red sides, and you're equally likely to be looking at any of them."
+},
+{
+"file": "rp_7c98c0ed5351",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "two of them are on the red card. They both have red on the back."
+},
+{
+"file": "rp_1e0d52843cf8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Only one is on the mixed card. And that one has white on the back."
+},
+{
+"file": "rp_944d21954d03",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is two in three."
+},
+{
+"file": "frman_fb876e2a5ca0",
+"voice": "064ff800f88048c29da4ad3d335ecbb7",
+"text": "I always get the white one."
+},
+{
+"file": "rp_6dace7bf93b9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Next problem's already solved. Follow, or you'll miss how."
+},
+{
+"file": "deep_cefc78b4a115",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "You roll two dice. I'll pay you the higher of the two numbers, in pounds. If they're the same, you get that number."
+},
+{
+"file": "deep_f89df26c73e6",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "What's the most you should pay to play?"
+},
+{
+"file": "deep_e50f832a5ac2",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Each dice on its own averages three and a half. But you always get the better one, so it's worth more than that."
+},
+{
+"file": "deep_62baa011e3dc",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "There are thirty six ways the two dice can land. So count how many give each top number."
+},
+{
+"file": "deep_37f7633d9713",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "For the top to be one, both have to be one. That's one way. For two, it's three ways. Then five ways, seven, nine, and eleven ways for a six."
+},
+{
+"file": "deep_46daeacf5e20",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Now multiply each number by its ways. six times eleven is sixty six. five times nine is forty five. Then twenty eight, fifteen, six and one."
+},
+{
+"file": "deep_cdb13f5bfae2",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "That adds up to one hundred and sixty one. Divide that by thirty six, and you get four pounds forty seven."
+},
+{
+"file": "deep_03cf92ad5ca5",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "So the answer is four pounds forty seven. Pay any more than that, and I'm winning."
+},
+{
+"file": "mafia_e5769049ecb4",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "I've got a third dice, if you're interested."
+},
+{
+"file": "deep_352b9dc60946",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "This is the next problem, and the how drops next. Follow so you don't miss it."
+},
+{
+"file": "deep_37eeae788c67",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "D E Shaw asked this question in a real interview."
+},
+{
+"file": "deep_cdcacdbb4844",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "In this town, eighty five out of every one hundred taxis are green. The other fifteen are blue."
+},
+{
+"file": "deep_49cb3ec3a8b4",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "One night, a taxi hits a car and drives off. A witness says it was blue."
+},
+{
+"file": "deep_8c72d6d56030",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Tests show she gets the colour right eighty times out of one hundred, at night. And twenty times, she gets it wrong."
+},
+{
+"file": "deep_45e08bfbd6d5",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "What's the chance the taxi really was blue?"
+},
+{
+"file": "deep_db2bd846c7fb",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Most people say eighty per cent. But think about all one hundred taxis."
+},
+{
+"file": "deep_b6b2ee01b3e1",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Of the fifteen blue ones, she calls twelve of them blue."
+},
+{
+"file": "deep_0996fbea3ebf",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "But of the eighty five green ones, she gets twenty out of one hundred wrong. So she calls seventeen of those blue too."
+},
+{
+"file": "deep_4bf4e4f577ef",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "So she'd say blue twenty nine times. And only twelve of them really are blue."
+},
+{
+"file": "deep_442f66e5d308",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "twelve out of twenty nine is about forty one per cent."
+},
+{
+"file": "deep_cddcde6a0aa2",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "So the answer is forty one per cent. It's more likely to be green."
+},
+{
+"file": "liz_858bea3c3ac8",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "I know what I saw, darling."
+},
+{
+"file": "deep_9965596b5c8b",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "You'll want to see how this one's done. Follow so you don't miss it."
+},
+{
+"file": "deep_43af820e3486",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Optiver asked this question in a real interview."
+},
+{
+"file": "deep_233768410671",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Paris, sixteen fifty four. A gambler has two favourite bets."
+},
+{
+"file": "deep_55417ebd0b7e",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Bet one. Roll one dice four times. You win if at least one six comes up."
+},
+{
+"file": "deep_a3322ae911f9",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Bet two. Roll two dice together, twenty four times. You win if double six comes up at least once."
+},
+{
+"file": "deep_bdeacb51927f",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Which bet is better?"
+},
+{
+"file": "deep_fa6c321689e2",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "He thought they were the same. A double six is six times rarer, and he gets six times as many goes."
+},
+{
+"file": "deep_f7d6f99f7364",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "But don't count the wins. Count the chance of never winning."
+},
+{
+"file": "deep_07691ba072ff",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "In bet one, the chance of no six in one roll is five in six. four times in a row, that's forty eight per cent. So you win fifty two per cent of the time."
+},
+{
+"file": "deep_496700e61456",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "In bet two, the chance of no double six is thirty five in thirty six. twenty four times in a row, that's fifty one per cent. So you only win forty nine per cent of the time."
+},
+{
+"file": "deep_6d98677a27f8",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "So the answer is bet one. Bet two loses money, slowly."
+},
+{
+"file": "german_527c5ca8e83a",
+"voice": "cbd6119e1e274ea1ae02fcdb6540e399",
+"text": "Nobody told me this in sixteen fifty four."
+},
+{
+"file": "deep_bcf52f5c88fd",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Next problem's already solved. Follow, or you'll miss how."
+},
+{
+"file": "rp_b736c27d71d6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You're rowing up a river, against the current. As you go under a bridge, your hat blows off into the water."
+},
+{
+"file": "rp_576f9881ff54",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You don't notice for ten minutes. Then you turn round, and row after it, at exactly the same speed through the water as before."
+},
+{
+"file": "rp_3568097bc6e9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How long does it take you to catch your hat?"
+},
+{
+"file": "rp_76fd2060f07f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Most people try to work out how fast the river's going. But nobody told you that. And you don't need it."
+},
+{
+"file": "rp_2cfb31542380",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Forget the bank. Watch it from the hat. The hat's just floating. The water carries it along, and it carries you along by exactly the same amount."
+},
+{
+"file": "rp_ffc9875c3354",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So from the hat's point of view, the river isn't moving at all. You just rowed away from it for ten minutes."
+},
+{
+"file": "rp_0de5cd756d4c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then you row back, just as hard. So it takes you ten minutes to get back to it."
+},
+{
+"file": "rp_7be4d91e9bdf",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is ten minutes. However fast the river's going."
+},
+{
+"file": "grandpa_8ae8a68d4dc4",
+"voice": "86d2e997840443a1832c999ee71468b2",
+"text": "I've had that hat since nineteen seventy four."
+},
+{
+"file": "rp_0cb5b0cdcd6a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You'll want to see how this one's done. Follow so you don't miss it."
+},
+{
+"file": "rp_5c3fcabd3e26",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You snap a breadstick in two places. Each snap is at a random point, anywhere along it."
+},
+{
+"file": "rp_3e64c40b429d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That gives you three pieces. You want to lay them down as a triangle, end to end."
+},
+{
+"file": "rp_ccd5e99e122e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the chance that the three pieces make a triangle?"
+},
+{
+"file": "rp_96fb18bcced0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A triangle only works if every piece is shorter than half. If one piece is longer than the other two put together, they can't reach."
+},
+{
+"file": "rp_6ca05dbf7260",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now draw every way of snapping it as a dot in a triangle. From any dot, the three distances to the three sides are the three pieces. And they always add up to the whole breadstick."
+},
+{
+"file": "rp_84952d1cbb00",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Join up the middles of the sides. That cuts it into four triangles, all the same size."
+},
+{
+"file": "rp_b57a95fbfeb3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "In the three corner ones, one piece is longer than half. Only the middle one works."
+},
+{
+"file": "rp_993b5f86ae12",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is one in four."
+},
+{
+"file": "priya_ab0766ec6cd1",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Or you could just eat it."
+},
+{
+"file": "rp_c213b5cbed79",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Two shares both cost one hundred pounds today. Tomorrow, share A will be either ninety pounds or one hundred and ten pounds. Share B will be either fifty pounds or one hundred and fifty pounds."
+},
+{
+"file": "rp_aad3b8b24b1e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "For each one, it's fifty-fifty. And interest is zero."
+},
+{
+"file": "rp_b4ff9e1b3276",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A ticket lets you buy the share tomorrow for one hundred pounds, if you want to. If it's lower, you just don't use it."
+},
+{
+"file": "rp_bfb6d93a5d04",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Which ticket's worth more, and how much more?"
+},
+{
+"file": "rp_66ae7d9f688b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Most people say they're the same. Both shares average one hundred pounds."
+},
+{
+"file": "rp_90118e242206",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But look at what each ticket pays. If A goes to one hundred and ten pounds, you buy at one hundred and get ten pounds. If it goes to ninety pounds, you just don't use it. So you get nothing."
+},
+{
+"file": "rp_7cfdcd2615da",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That's half the time ten pounds, half the time nothing. So ticket A is worth five pounds."
+},
+{
+"file": "rp_e55ac607c4a0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Ticket B pays fifty pounds half the time, and nothing the other half. So it's worth twenty five pounds."
+},
+{
+"file": "rp_95b16bdedc8a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The ticket can never lose more than nothing. So the bigger the swings, the more it's worth."
+},
+{
+"file": "rp_cebb1713cee5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is ticket B, at five times as much."
+},
+{
+"file": "jack_cbb04d747712",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "So I want the scary one."
+},
+{
+"file": "rp_887edf9d70b3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You roll a dice until you've seen every number from one to six at least once."
+},
+{
+"file": "rp_cf8237ff306f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "On average, how many rolls does that take?"
+},
+{
+"file": "rp_4d98dcd1a7f5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Split it up. Your first roll is always new. That's one roll."
+},
+{
+"file": "rp_a96c6b0325fe",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now five numbers out of six are new. So on average, that takes six fifths of a roll. That's one point two."
+},
+{
+"file": "rp_f5573dc06d41",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then four out of six are new. That's one and a half rolls. Then three out of six. That's two."
+},
+{
+"file": "rp_a8d6d94d3e25",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Then two out of six. That's three rolls. And for the very last one, only one out of six works. That's six rolls on its own."
+},
+{
+"file": "rp_b91961e913a5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Add them up. one, plus one point two, plus one point five, plus two, plus three, plus six."
+},
+{
+"file": "rp_6dd99c310378",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is fourteen point seven rolls."
+},
+{
+"file": "priya_96696de6f4a3",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "I've been waiting for a six since Tuesday."
+},
+{
+"file": "rp_259f76c93bda",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You shuffle a deck, and turn the cards over one at a time."
+},
+{
+"file": "rp_1c4319167029",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "On average, which card is the first ace?"
+},
+{
+"file": "rp_1dc1ab6cffb0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "There are four aces, and forty eight other cards."
+},
+{
+"file": "rp_f09901d3e627",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The four aces cut the other cards into five groups. Before the first ace, between the aces, and after the last one."
+},
+{
+"file": "rp_aef382280ee7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Nothing makes one group bigger than another. So on average, each group has forty eight divided by five. That's nine point six cards."
+},
+{
+"file": "rp_e8d0907be966",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So on average, nine point six cards come out before the first ace. And then the ace itself."
+},
+{
+"file": "rp_e2394dc337c0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is card ten point six."
+},
+{
+"file": "grandpa_901bec695070",
+"voice": "86d2e997840443a1832c999ee71468b2",
+"text": "I just want to play snap."
+},
+{
+"file": "rp_192b1fb7b627",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Next problem, already solved. Can you work out how? Follow."
+},
+{
+"file": "rp_2d067ddf04a8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A share costs one hundred pounds. Tomorrow, it'll be either one hundred and twenty pounds or eighty pounds. Nobody knows the chances."
+},
+{
+"file": "rp_d18c62c29431",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A ticket lets you buy it tomorrow for one hundred pounds, if you want to. If it's lower, you just don't use it."
+},
+{
+"file": "rp_2151e78c6eda",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Interest is zero. And you can buy part of a share, or borrow money, for free."
+},
+{
+"file": "rp_af00f6acd46e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the ticket worth today?"
+},
+{
+"file": "rp_ca89e4ba7bbd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You'd think you need the chances. You don't. Just copy what the ticket does."
+},
+{
+"file": "rp_01f8e06ebc9d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The ticket pays twenty pounds if the share goes up. And nothing if it goes down."
+},
+{
+"file": "rp_a313f11768b9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Buy half a share, for fifty pounds. And borrow forty pounds to help pay for it."
+},
+{
+"file": "rp_faf34a322601",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If it goes up, your half is worth sixty pounds. Pay back the forty, and you've got twenty pounds. If it goes down, it's worth forty pounds. Pay back the forty, and you've got nothing."
+},
+{
+"file": "rp_227d3938728e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That's exactly what the ticket does. And it cost you fifty, minus the forty you borrowed."
+},
+{
+"file": "rp_5c0bdfa20f01",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is ten pounds. Even if it's ninety per cent sure to go up."
+},
+{
+"file": "scot_ade09176206a",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "I'll take two."
+},
+{
+"file": "rp_9f0810d6d2b2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That's the next problem, solved. Follow to see how."
+},
+{
+"file": "rp_caf79ec80889",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "An escalator is going up. You walk up it, one step every second, and you count twenty steps."
+},
+{
+"file": "rp_7d1177e3e6d7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Your friend walks up it twice as fast, two steps every second, and counts thirty steps."
+},
+{
+"file": "rp_89fd2255e6a8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How many steps are showing on the escalator?"
+},
+{
+"file": "rp_54549cb77831",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Your friend took thirty steps, at two a second. So they took fifteen seconds. You took twenty."
+},
+{
+"file": "rp_34327b0af0f5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the escalator carried you for five more seconds than your friend. And you took ten fewer steps."
+},
+{
+"file": "rp_65c37659f837",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So in those five seconds, the escalator did the ten steps for you. That's two steps every second."
+},
+{
+"file": "rp_fc3a67b144c9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You were on it for twenty seconds. So it moved forty steps under you. Plus your twenty."
+},
+{
+"file": "rp_9092a424d33c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is sixty steps. And your friend checks out. thirty, plus fifteen seconds of two."
+},
+{
+"file": "cock_a3b536465459",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "I just stand on the right."
+},
+{
+"file": "rp_4a5600fbd124",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Game one. Roll a dice, and I'll pay you the number, squared, in pounds. A six gets you thirty six pounds."
+},
+{
+"file": "rp_b993bb60e5dc",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Game two. I pay you the average roll, three and a half, squared. That's twelve pounds twenty five. Every time."
+},
+{
+"file": "rp_6f77fd73faed",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Which game's worth more, and by how much?"
+},
+{
+"file": "rp_4c900a1bd226",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Most people say they're the same. Same dice, same average."
+},
+{
+"file": "rp_c8193e7b4f5a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But squaring doesn't treat the numbers fairly. one squared is only one. But six squared is thirty six. The big rolls get pulled up much more than the small ones get pushed down."
+},
+{
+"file": "rp_e10c79f8a804",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So add up all six. one, four, nine, sixteen, twenty five and thirty six. That's ninety one. Divide by six, and you get fifteen pounds seventeen."
+},
+{
+"file": "rp_ea813398ea9d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That's nearly three pounds more than game two. A payout that curves up loves things jumping around. That's why options get more valuable when prices swing."
+},
+{
+"file": "rp_5a156ce46fe6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is game one, by two pounds ninety two."
+},
+{
+"file": "funny_1cf6b45387ee",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "I'll take the dice. And the thirty six."
+},
+{
+"file": "rp_c59e94047913",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "I take two cards from a shuffled deck. If they're the same colour, you win one pound. If they're different, I win one pound."
+},
+{
+"file": "rp_e5f96d25a685",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Half the cards are red, and half are black."
+},
+{
+"file": "rp_96d45931325c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Should you play?"
+},
+{
+"file": "rp_dfb7d8127b24",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Most people say it's fifty-fifty. Red, red. Black, black. Red, black. Black, red."
+},
+{
+"file": "rp_e0913795437f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But those four aren't equally likely. Look at the first card. Whatever colour it is, it's gone."
+},
+{
+"file": "rp_5ec7e6a7bc00",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now there are fifty one cards left. twenty five match it, and twenty six don't."
+},
+{
+"file": "rp_a502c10e4220",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the chance they match is twenty five out of fifty one. That's forty nine per cent."
+},
+{
+"file": "rp_cd8be80d8f15",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is no. I win, a little bit, every time."
+},
+{
+"file": "sam_53e357f38031",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "I knew I didn't trust that helmet."
+},
+{
+"file": "rp_57c5ed9e29df",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "An ant is on one corner of a box. It's a perfect cube, one metre on every side."
+},
+{
+"file": "rp_506452766fa0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It wants to get to the corner exactly opposite. And it can only walk on the outside."
+},
+{
+"file": "rp_459453bcbeb6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the shortest walk it can do?"
+},
+{
+"file": "rp_81470e2f2663",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Walking along the edges is three metres. Straight through the middle would be shorter. But it can't go inside."
+},
+{
+"file": "rp_4ea348e23df2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So unfold the box. Lay the top flat, next to the front."
+},
+{
+"file": "rp_07229bb1b57f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Now it's a flat rectangle, two metres long and one metre wide. And the shortest walk on a flat thing is a straight line."
+},
+{
+"file": "rp_d932fcb538f6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That's the square root of two squared plus one squared. The square root of five. That's two point two four metres."
+},
+{
+"file": "rp_fb6e161d35e1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And it crosses the edge exactly halfway along."
+},
+{
+"file": "rp_f1c6824b17c0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is root five, about two point two four metres."
+},
+{
+"file": "priya_5d428c4cadfe",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "My legs are very small."
+},
+{
+"file": "rp_89987850b356",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Here's the next problem. Answer first, the working's in the next video."
+},
+{
+"file": "rp_fa04684c02fd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You've got one pound. You bet one pound at a time, on a fair coin. Heads, you win one pound. Tails, you lose one pound."
+},
+{
+"file": "rp_ba79224beec4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You stop as soon as you've got three pounds, or nothing."
+},
+{
+"file": "rp_a31b26ad27db",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What's the chance you get to three pounds?"
+},
+{
+"file": "rp_18dac58450c3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You could draw out every possible game. It goes on forever, because you can bounce between one and two."
+},
+{
+"file": "rp_14ad0fa237e6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But it's a fair coin. On average, every bet leaves you with exactly what you had."
+},
+{
+"file": "rp_d9902efa357f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So however long you play, on average you've still got one pound."
+},
+{
+"file": "rp_879af1b4224c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And it only ends two ways. three pounds, or nothing."
+},
+{
+"file": "rp_76a15c6ddc98",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the chance of three pounds, times three, has to be one pound. That makes the chance one in three."
+},
+{
+"file": "rp_6cb9fb9ee13d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So the answer is one in three."
+},
+{
+"file": "deep_5986f8c97abf",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "The house always wins. Even when it's fair."
+},
+{
+"file": "priya_8278da049c36",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "There are one hundred houses on a street, and every door is shut. one hundred people walk down the street, one after another."
+},
+{
+"file": "priya_4ff2cb7f4654",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Person one opens every door. Person two goes to every second door, and changes it. If it's open, they shut it. If it's shut, they open it."
+},
+{
+"file": "priya_d7f9bb63047f",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Person three changes every third door. And so on, all the way up to person one hundred."
+},
+{
+"file": "priya_c09a5f97bf01",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "How many doors are open at the end?"
+},
+{
+"file": "priya_09fb68655180",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Pick one door, say door twelve. Who touches it? Only the people whose number divides into twelve."
+},
+{
+"file": "priya_f99d7bda4653",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "That's one, two, three, four, six and twelve. Those come in pairs. one and twelve. two and six. three and four. So it gets changed six times, and it ends up shut."
+},
+{
+"file": "priya_908ac3aba25d",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Every door gets changed in pairs like that. Except when the pair is the same number twice."
+},
+{
+"file": "priya_b24cf1a4cff3",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Door sixteen has four times four. So four only counts once. It gets changed an odd number of times. So it ends up open."
+},
+{
+"file": "priya_87c8396844dd",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So the open doors are the square numbers. one, four, nine, all the way up to one hundred."
+},
+{
+"file": "priya_4d6f54b7d8ca",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So the answer is ten doors."
+},
+{
+"file": "southern_c873253fb787",
+"voice": "772e1ba7da654abeb1b38634093f27a3",
+"text": "Y'all are letting the heat out."
+},
+{
+"file": "priya_69aa5cab1138",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Next problem, already solved. Can you work out how? Follow."
+},
+{
+"file": "priya_4de3297945f7",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "You and a friend agree to meet at a fountain. You each turn up at a random time between twelve and one."
+},
+{
+"file": "priya_56146bf43f45",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Whoever gets there first waits fifteen minutes. If the other one hasn't come, they leave."
+},
+{
+"file": "priya_312ca567af31",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "What's the chance you meet?"
+},
+{
+"file": "priya_8adbc9aae28c",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Draw a square. Your time goes along the bottom, and your friend's goes up the side. Every dot is one way the day can go."
+},
+{
+"file": "priya_6dd2116f8828",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "You meet if you arrive within fifteen minutes of each other. That's a strip down the middle."
+},
+{
+"file": "priya_d7f5175feffe",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Look at the two corners outside it. Each one's a triangle, three quarters wide and three quarters tall."
+},
+{
+"file": "priya_1eb18bc0e379",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Put them together, and that's a square, three quarters by three quarters. That's nine sixteenths of the whole thing."
+},
+{
+"file": "priya_7c05e832715e",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So you miss each other nine times in sixteen. You meet the other seven."
+},
+{
+"file": "priya_7ceac0206aae",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So the answer is seven in sixteen. About forty four per cent."
+},
+{
+"file": "liz_58160a79b64b",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "I waited sixteen minutes. Don't tell anyone."
+},
+{
+"file": "priya_00a8c52ed59c",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "You'll want to see how this one's done. Follow so you don't miss it."
+},
+{
+"file": "deep_b6c6e4bd4bf4",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Part one of sixteen of becoming a quant trader."
+},
+{
+"file": "deep_49e0dd5df9b5",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Expected value is what a bet is worth on average, if you could play it forever."
+},
+{
+"file": "deep_e6ba558b6dd5",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Here's a game. Roll a dice. Get a six, and I pay you ten pounds. Anything else, you pay me one."
+},
+{
+"file": "deep_48c826ae8069",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Most people ask, will I win? A trader asks something else. What's it worth, per roll?"
+},
+{
+"file": "deep_24060750f6f2",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "One time in six, you win ten. Five times in six, you lose one."
+},
+{
+"file": "deep_53156f49f4b1",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "So each roll is worth ten sixths, minus five sixths. Five sixths of a pound. About eighty three pence."
+},
+{
+"file": "deep_5a0611902fbb",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "You'll lose most rolls. But play it six hundred times, and you're up about five hundred pounds."
+},
+{
+"file": "deep_c03d8a341c96",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "That's the whole job. Not being right every time. Being right on average, again and again."
+},
+{
+"file": "deep_765be9128adb",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "So whenever someone offers you a bet, work out the expected value before you say yes."
+},
+{
+"file": "deep_7f817a5f62b1",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Comment Simply T K for the practice questions."
+},
+{
+"file": "deep_123cfffa0e96",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Next up: linearity of expectation. Follow for part two."
+},
+{
+"file": "deep_2c6d948e36f2",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Part two of sixteen of becoming a quant trader."
+},
+{
+"file": "deep_13f3908d3bb9",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Linearity of expectation says the average of a total is just the total of the averages. Even when everything's tangled up."
+},
+{
+"file": "deep_77a0aedad0b1",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Ten people leave their coats at a party. At the end, the coats get handed back at random."
+},
+{
+"file": "deep_66c4bb16fa64",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "On average, how many people get their own coat back?"
+},
+{
+"file": "deep_6bb57716e93f",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Trying to list every way the coats can go is a nightmare. There are over three and a half million."
+},
+{
+"file": "deep_4c01bfa7ce29",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "So look at one person at a time. Each person has a one in ten chance of getting their own coat. That's point one."
+},
+{
+"file": "deep_77259a3ffce6",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Now add up all ten people. Point one, ten times. That's one."
+},
+{
+"file": "deep_7841b6c4d68e",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "It doesn't matter that if I get your coat, you can't get mine. Averages just add."
+},
+{
+"file": "deep_9fd46b2d0f49",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "And it works with a hundred people, or a million. The answer's always one."
+},
+{
+"file": "deep_8115ed172188",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Interviewers love this, because it turns a horrible question into one line."
+},
+{
+"file": "deep_ce1e0c1ca2d3",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Next up: variance. Follow for part three."
+},
+{
+"file": "deep_3b41c09bd9c0",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Part three of sixteen of becoming a quant trader."
+},
+{
+"file": "deep_5b6d14554957",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Variance measures how far things swing from the average."
+},
+{
+"file": "deep_417367d9173c",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Bet one. Flip a coin. Heads, you win a pound. Tails, you lose a pound."
+},
+{
+"file": "deep_be58ff41dd6d",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Bet two. Same coin. But it's a hundred pounds either way."
+},
+{
+"file": "deep_e51326b67a79",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Both bets are worth exactly nothing on average. But they don't feel the same, do they?"
+},
+{
+"file": "deep_10a49c75ad67",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "So for each outcome, take how far it is from the average, and square it. Then average those."
+},
+{
+"file": "deep_f6f8c252314a",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "For bet one, that's one. For bet two, it's ten thousand."
+},
+{
+"file": "deep_2f28a364b3fd",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Take the square root, and you get the standard deviation. One pound, and a hundred pounds. That's the typical swing."
+},
+{
+"file": "deep_6f267f450bbb",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Traders don't just ask what a trade's worth. They ask how much it can hurt."
+},
+{
+"file": "deep_863b6a8b50db",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Next up: what is a market maker? Follow for part four."
+},
+{
+"file": "deep_761301b26cec",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Part four of sixteen of becoming a quant trader."
+},
+{
+"file": "deep_90199b41fd64",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "A market maker always gives two prices. One to buy at, and one to sell at."
+},
+{
+"file": "deep_0643901ea745",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Think of a stall outside a gig. The guy shouts:"
+},
+{
+"file": "jack_1d4a2ac1aad3",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "I'll buy tickets at ninety. I'll sell them at a hundred."
+},
+{
+"file": "deep_deb97c532fe4",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Ninety is his bid. A hundred is his ask. The ten pound gap is the spread."
+},
+{
+"file": "deep_24c68e8a1f3a",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "One fan sells him a ticket for ninety. Another buys one for a hundred. He's made ten pounds, and he never had to guess who's playing."
+},
+{
+"file": "deep_31369f133758",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "The danger is when everyone wants to do the same thing. If the band cancels, everyone sells. And he's stuck holding the tickets."
+},
+{
+"file": "deep_636a12efd357",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "So the job is to keep the spread tight enough to get the trades, and wide enough to survive the surprises."
+},
+{
+"file": "deep_06db20a8a749",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Firms like Optiver do this on millions of trades a day, in fractions of a second."
+},
+{
+"file": "deep_d69553ecd1ea",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Next up: how to make a market in an interview. Follow for part five."
+},
+{
+"file": "deep_16d5b086ee2b",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Part five of sixteen of becoming a quant trader."
+},
+{
+"file": "deep_5717270073c4",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "In trading interviews, you'll hear one question more than any other."
+},
+{
+"file": "mafia_189536ba3f25",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "Make me a market on how many windows this building has."
+},
+{
+"file": "deep_90584a5d7e1a",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "They don't want the right answer. They want two prices, and a reason."
+},
+{
+"file": "sam_7f80b57b77c6",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "There are about twenty floors, and about thirty windows a floor. So about six hundred. I'm four hundred at eight hundred."
+},
+{
+"file": "deep_1ed57be14ec3",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Wide, because you're not sure. That's fine."
+},
+{
+"file": "mafia_26a045062f40",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "I'll buy at eight hundred."
+},
+{
+"file": "deep_f57a01185b5c",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Now they've told you something. They think it's more. So you move up."
+},
+{
+"file": "sam_1fc3cd6ff6e1",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Then I'm seven fifty, at nine fifty."
+},
+{
+"file": "deep_60d10288a868",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Every trade they make is a clue. Good traders listen, move their prices, and narrow the gap as they learn."
+},
+{
+"file": "deep_c8f184a65687",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "The worst answer is a single number. The second worst is a gap so wide nobody would ever trade."
+},
+{
+"file": "deep_2fff9da724bb",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Next up: conditional probability. Follow for part six."
+},
+{
+"file": "deep_c02d0993240d",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Part six of sixteen of becoming a quant trader."
+},
+{
+"file": "deep_8db947478090",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Conditional probability is the chance of something, once you already know something else."
+},
+{
+"file": "deep_9fc18d174872",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Roll two dice. What's the chance of a double? Six ways out of thirty six. One in six."
+},
+{
+"file": "deep_4802eb31bd9d",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Now someone peeks and tells you, they add up to at least ten."
+},
+{
+"file": "deep_746958718104",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "That changes everything. Forget the thirty six. Only six ways are left."
+},
+{
+"file": "deep_eccfd591e6e0",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Four and six. Five and five. Six and four. Five and six. Six and five. And six and six."
+},
+{
+"file": "deep_db162a11857f",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Two of those are doubles. So now it's two in six. One in three."
+},
+{
+"file": "deep_bb633dc6580d",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "The rule is: shrink the world down to what you know, then count again inside it."
+},
+{
+"file": "deep_2c5d983e8ea3",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Markets are full of this. What's the chance a share goes up, given the news that just came out?"
+},
+{
+"file": "deep_09c86460a53b",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Next up: Bayes' theorem. Follow for part seven."
+},
+{
+"file": "deep_ba9ff73d3eb7",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Part seven of sixteen of becoming a quant trader."
+},
+{
+"file": "deep_df0f0f6a0209",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Bayes' theorem is how you update what you believe, when new evidence comes in."
+},
+{
+"file": "deep_9e2247702a91",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "One in a hundred people has a rare illness. The test catches nine out of ten people who have it."
+},
+{
+"file": "deep_2805b1ba47e7",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "But it also wrongly says yes to nine in a hundred people who don't."
+},
+{
+"file": "deep_2608dbfc92c0",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "You test positive. Most people think, ninety per cent chance I've got it. Let's count."
+},
+{
+"file": "deep_dbc420f06a41",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Take a thousand people. Ten have it, and nine of them test positive."
+},
+{
+"file": "deep_9498d84ceffe",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Nine hundred and ninety don't have it. But nine in a hundred of them test positive too. That's about eighty nine."
+},
+{
+"file": "deep_4892d8fe8ffd",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "So ninety eight positive tests. And only nine of them are real. That's about nine per cent."
+},
+{
+"file": "deep_7d34b509f61b",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Start with how common it is, then let the evidence move you. Don't let it replace everything."
+},
+{
+"file": "deep_90278f333427",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Next up: how much should you bet? Follow for part eight."
+},
+{
+"file": "deep_0b8d6897d701",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Part eight of sixteen of becoming a quant trader."
+},
+{
+"file": "deep_902a884bb1ae",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Finding a good bet is only half the job. The other half is how much to bet."
+},
+{
+"file": "deep_ffe0434e3107",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Here's a coin that lands heads sixty per cent of the time. Heads, you double your stake. Tails, you lose it."
+},
+{
+"file": "deep_29e1c6cfc62d",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "That's a great bet. So bet everything? One tails, and you've got nothing. Forever."
+},
+{
+"file": "deep_9edfc856afc1",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Bet one per cent? You'll never go bust. But you'll get rich very, very slowly."
+},
+{
+"file": "deep_830cabf1ce9f",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "The Kelly rule says: bet your edge. Sixty per cent minus forty per cent. That's twenty per cent of what you've got, every time."
+},
+{
+"file": "deep_84a2cd12ba0c",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Over a long time, that grows your money faster than any other fixed fraction."
+},
+{
+"file": "deep_bba0f216e2f8",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Real traders often bet half of Kelly. Because if you've got your edge slightly wrong, betting too much hurts much more than betting too little."
+},
+{
+"file": "deep_d61379479db3",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Next up: what is an option? Follow for part nine."
+},
+{
+"file": "deep_c408fe6494e2",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Part nine of sixteen of becoming a quant trader."
+},
+{
+"file": "deep_ea3538468159",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "An option is the right to buy or sell something at a fixed price. But never the duty."
+},
+{
+"file": "deep_332ec651a9bf",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "A share costs a hundred pounds. You pay two pounds for an option to buy it at a hundred and ten, any time in the next month."
+},
+{
+"file": "deep_b86348354328",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "If it shoots up to a hundred and thirty, you buy at a hundred and ten, and it's worth twenty. Minus your two. You're up eighteen."
+},
+{
+"file": "deep_3c4bfc94e164",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "If it falls to ninety, you just don't use it. You lose your two pounds. And that's all."
+},
+{
+"file": "deep_c3fc886f0efc",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "That's why people love them. The most you can lose is what you paid."
+},
+{
+"file": "deep_40f9c2d1e923",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "This one's called a call. It's the right to buy."
+},
+{
+"file": "deep_da0513cf4829",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Pricing options is one of the biggest parts of a trader's day. And it starts with the expected value from part one."
+},
+{
+"file": "deep_c6843a5246e9",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Next up: what is a put? Follow for part ten."
+},
+{
+"file": "priya_9aa7cde8759a",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Part one of sixteen of becoming a quant researcher."
+},
+{
+"file": "priya_5034f42be48e",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "A quant researcher hunts for patterns in data that can predict prices."
+},
+{
+"file": "priya_de6096c84f5c",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Here's an idea. When a share drops a lot in one week, maybe it bounces back the next."
+},
+{
+"file": "priya_78b0437546cd",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "You can't just believe it. So you test it. On twenty years of data. Thousands of companies."
+},
+{
+"file": "priya_212eb95e411d",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Every Monday, you pretend to buy the biggest losers from last week. And you see what would have happened."
+},
+{
+"file": "priya_7026e49a7b16",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Most ideas look amazing on day one, and die in testing. That's normal."
+},
+{
+"file": "priya_41f15d5ddd1c",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "The few that survive become signals. Then they get combined, sized and handed to the trading systems."
+},
+{
+"file": "priya_42ce3bfe8490",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So the job is ninety per cent proving yourself wrong. And ten per cent being right in a way nobody else has noticed."
+},
+{
+"file": "priya_47bf00bf00dc",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Comment Simply T K for the practice questions."
+},
+{
+"file": "priya_1efe9fa21855",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Next up: mean, median, and why one billionaire breaks everything. Follow for part two."
+},
+{
+"file": "priya_9dbad125c8d4",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Part two of sixteen of becoming a quant researcher."
+},
+{
+"file": "priya_2d9b1e9f9482",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "The mean and the median are both averages. But they can tell you completely different stories."
+},
+{
+"file": "priya_ffa4a34b4967",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Ten people in a pub each earn thirty thousand pounds a year. The mean is thirty thousand. And the median, the middle person, is thirty thousand too."
+},
+{
+"file": "priya_ef02cfe1bb4d",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Then a billionaire walks in."
+},
+{
+"file": "priya_fbc207f47f2b",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Now the mean income in the pub is over ninety million pounds. Nobody in there feels any richer."
+},
+{
+"file": "priya_104be6f600f0",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "But the median? Still thirty thousand. The middle person hasn't changed."
+},
+{
+"file": "priya_6184cce9c0bf",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "The mean listens to everyone, including the one huge outlier. The median just finds the middle."
+},
+{
+"file": "priya_aae96664c716",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Market data is full of billionaires walking into pubs. One crash day can drag the mean miles away. So researchers always check both."
+},
+{
+"file": "priya_3649ac3f404a",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Next up: correlation. Follow for part three."
+},
+{
+"file": "priya_e40815e29cbf",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Part three of sixteen of becoming a quant researcher."
+},
+{
+"file": "priya_0375a5e84067",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Correlation measures how much two things move together. It goes from minus one, to one."
+},
+{
+"file": "priya_094a74024b36",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Plus one means they always move the same way. Minus one, always opposite. And zero means there's no straight line at all."
+},
+{
+"file": "priya_af9a0ca5c3b6",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Ice cream sales and sunburn are strongly correlated. When one goes up, so does the other."
+},
+{
+"file": "priya_2e6fcf14842f",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "But ice cream doesn't burn you. The sun drives both of them."
+},
+{
+"file": "priya_e49b3ca73af7",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "That's the trap. Correlation tells you things move together. It never tells you why."
+},
+{
+"file": "priya_358454f7ad86",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "In markets, two airline shares can move together perfectly. Not because of each other. Because of the price of oil."
+},
+{
+"file": "priya_475b2ea6e4ec",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Researchers spend a lot of their time hunting for the hidden sun."
+},
+{
+"file": "priya_e603b4bbae5a",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Next up: linear regression. Follow for part four."
+},
+{
+"file": "priya_6be91407edda",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Part four of sixteen of becoming a quant researcher."
+},
+{
+"file": "priya_0db8d7a99819",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Linear regression draws the best straight line through a cloud of points."
+},
+{
+"file": "priya_07eda3437057",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Plot hours of revision along the bottom, and test scores up the side. Every dot is one student."
+},
+{
+"file": "priya_e274fa03f56f",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "You could draw lots of lines through them. So which one is best?"
+},
+{
+"file": "priya_62a8d7f1111d",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "For each dot, measure how far it is from the line, straight up or down. Square those gaps, and add them up."
+},
+{
+"file": "priya_9ee7041aa53f",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "The best line is the one that makes that total as small as possible."
+},
+{
+"file": "priya_20b97047521c",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Now the slope means something. Say it's two. That means every extra hour of revision goes with about two more marks."
+},
+{
+"file": "priya_d0c98bb515f6",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "And you can predict. Someone revises ten hours? Read it off the line."
+},
+{
+"file": "priya_aafb48095a31",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Researchers do this with prices, using hundreds of things at once instead of one. But it's the same idea."
+},
+{
+"file": "priya_20329eadd509",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Next up: overfitting. Follow for part five."
+},
+{
+"file": "priya_df1962fd303f",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Part five of sixteen of becoming a quant researcher."
+},
+{
+"file": "priya_f1c8be6b3d64",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Overfitting is when a model memorises the past, instead of learning from it."
+},
+{
+"file": "priya_b30105498b22",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Here are ten points. A straight line goes near most of them. But not exactly."
+},
+{
+"file": "priya_cd7f06d13cc8",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Now draw a wiggly curve that goes through every single one. It's perfect. On these ten points."
+},
+{
+"file": "priya_70d9d6d407c4",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Then the eleventh point arrives. The straight line is close. The wiggly curve is miles off."
+},
+{
+"file": "priya_72382ce0d0f5",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "The wiggles weren't patterns. They were noise. And the curve learned the noise by heart."
+},
+{
+"file": "priya_5634eab013d0",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "So researchers hide some data away. Build the model on one part, and only test it on the part it's never seen."
+},
+{
+"file": "priya_58c46d8ff845",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "If it's brilliant on the first part, and rubbish on the hidden part, it's overfit. Throw it away."
+},
+{
+"file": "priya_7297ada221fd",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Next up: the Sharpe ratio. Follow for part six."
+},
+{
+"file": "priya_c54b7a77fb1f",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Part six of sixteen of becoming a quant researcher."
+},
+{
+"file": "priya_a9945c7f6a8b",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "The Sharpe ratio tells you how much return you get for each unit of risk."
+},
+{
+"file": "priya_8063db8c0f3e",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Fund A made twenty per cent last year. Fund B only made ten."
+},
+{
+"file": "priya_d20cd948b99a",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Easy, A is better? Not yet. A swings around twenty per cent a year. B only swings five."
+},
+{
+"file": "priya_52685fdb872a",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "To keep it simple, say cash pays nothing. The Sharpe ratio is the return, divided by the swing."
+},
+{
+"file": "priya_af11428fe9b9",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Fund A: twenty divided by twenty. That's one. Fund B: ten divided by five. That's two."
+},
+{
+"file": "priya_39cc1b743244",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "B is the better fund. You could borrow and put twice as much in it. Then you'd make twenty per cent, with only a ten per cent swing."
+},
+{
+"file": "priya_f6af3026bf31",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Firms like Millennium judge strategies on this. Return alone means nothing without the risk."
+},
+{
+"file": "priya_c469560f9a18",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Next up: the normal distribution. Follow for part seven."
+},
+{
+"file": "priya_54b15c9316ce",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Part seven of sixteen of becoming a quant researcher."
+},
+{
+"file": "priya_4817c4f6b09c",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Roll one dice a thousand times. Every number comes up about the same. The chart is flat."
+},
+{
+"file": "priya_a883db3ffdb2",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Now roll two, and add them. Sevens come up most. The chart's a triangle."
+},
+{
+"file": "priya_2c078158c817",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Add up ten dice at a time. Now it's a smooth hill. A bell curve."
+},
+{
+"file": "priya_72aff42a1b7b",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "That's the central limit theorem. Add up lots of random things, and the total looks like a bell, whatever they were to start with."
+},
+{
+"file": "priya_4f22d6b53877",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "And bells follow a rule. About sixty eight per cent of results land within one standard deviation of the middle. About ninety five per cent within two."
+},
+{
+"file": "priya_12aad628c5d4",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "But here's the catch. Markets crash much more often than a bell curve says they should."
+},
+{
+"file": "priya_2b02de66ff86",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Researchers call those fat tails. Trusting the bell too much is how funds blow up."
+},
+{
+"file": "priya_a42eeb13c116",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Next up: the traps in backtesting. Follow for part eight."
+},
+{
+"file": "priya_aa7fa2b0d9de",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Part eight of sixteen of becoming a quant researcher."
+},
+{
+"file": "priya_d4839c467c0a",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "A backtest checks how a strategy would have done in the past. And they lie all the time."
+},
+{
+"file": "priya_d3c481093788",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Trap one. Using information you didn't have yet. Like trading at nine in the morning on profits that weren't announced until lunch."
+},
+{
+"file": "priya_1e39ccffd9fe",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "The backtest looks incredible. Because it's cheating."
+},
+{
+"file": "priya_bcf4df92887c",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Trap two. Only testing the companies that are still around today."
+},
+{
+"file": "priya_68d8df7c0cde",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Pick today's biggest companies, and pretend you bought them twenty years ago. Amazing returns."
+},
+{
+"file": "priya_f934e749a10b",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "But you skipped every company that went bust along the way. Back then, you couldn't have known which ones survived."
+},
+{
+"file": "priya_c251bc61c9be",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Good researchers rebuild the world exactly as it looked on each day. No peeking at the future."
+},
+{
+"file": "priya_3dcecb09fc9c",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Next up: what is a p value? Follow for part nine."
+},
+{
+"file": "rp_e485fab7899d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Part one of sixteen of becoming an investment banker."
+},
+{
+"file": "rp_369a9cef7e0e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Investment bankers help companies with their biggest money moments."
+},
+{
+"file": "rp_7c5dbe3c94c0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "One. Buying or selling a whole company. That's mergers and acquisitions. M and A."
+},
+{
+"file": "rp_c2bca18e73ed",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Two. Raising money. Selling shares to the public for the first time, in an IPO. Or borrowing from big investors, with bonds."
+},
+{
+"file": "rp_a96d0dc4ded5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The bank gets paid a fee, usually a small slice of the deal. On a billion pound deal, a small slice is still a lot."
+},
+{
+"file": "rp_4e13b3e0766a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "As a junior, you build the spreadsheets that say what a company is worth. And the slides that convince people to buy."
+},
+{
+"file": "rp_b1b5311da7ac",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The hours are long, because deals have deadlines. And nobody cancels a deal because it's late."
+},
+{
+"file": "rp_70030594db37",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Everything else in this series is the toolkit for that job."
+},
+{
+"file": "rp_90a0070deade",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Comment Simply T K for the practice questions."
+},
+{
+"file": "rp_b4f2e6727968",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Next up: the three financial statements. Follow for part two."
+},
+{
+"file": "rp_55cb8213b7b3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Part two of sixteen of becoming an investment banker."
+},
+{
+"file": "rp_c9d160721b73",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every company tells its story in three statements. Picture a lemonade stand."
+},
+{
+"file": "rp_74046138f650",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "One. The income statement. Over the summer, you sold a thousand pounds of lemonade. Lemons and cups cost six hundred. Profit: four hundred."
+},
+{
+"file": "rp_559e282e2711",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Two. The balance sheet. A snapshot of one moment. You own a stand worth two hundred, and you've got cash in the tin. You owe your mum a hundred."
+},
+{
+"file": "rp_ea482d15e4e8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What you own, minus what you owe, is what's left for you."
+},
+{
+"file": "rp_38d104307727",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Three. The cash flow statement. Where the cash actually went. Profit isn't cash. If a café owes you money for lemonade, that's profit you haven't got yet."
+},
+{
+"file": "rp_d05a69b98abc",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The three are linked. Profit flows into the balance sheet. The cash statement explains why the tin changed."
+},
+{
+"file": "rp_9974aa0f0b38",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "In interviews, they'll ask you to walk through how one change moves all three."
+},
+{
+"file": "rp_58d613e24ff9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Next up: revenue, profit and EBITDA. Follow for part three."
+},
+{
+"file": "rp_e6230174f42f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Part three of sixteen of becoming an investment banker."
+},
+{
+"file": "rp_e41133525c2b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Revenue, profit and EBITDA. Three numbers people mix up all the time."
+},
+{
+"file": "rp_b0ba6c18cff7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A coffee shop sells five hundred thousand pounds of coffee in a year. That's revenue. Everything that came in."
+},
+{
+"file": "rp_1b273f0293fb",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Staff, beans and rent cost three hundred and fifty thousand. What's left is a hundred and fifty thousand. That's EBITDA."
+},
+{
+"file": "rp_5ea40d121bc5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It stands for earnings before interest, tax, depreciation and amortisation. It's roughly what the business itself earns, before the accountants and the lenders get involved."
+},
+{
+"file": "rp_5e7837ddced8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The coffee machines wear out. Spread that over the year, and it's twenty thousand. Now we're at a hundred and thirty."
+},
+{
+"file": "rp_59f5fdcdb3fd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Interest on the loan is ten. Tax is thirty. What's left at the very bottom is ninety thousand. That's net profit."
+},
+{
+"file": "rp_041b89410da7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Bankers love EBITDA, because it lets you compare two coffee shops, even when one has a big loan and the other doesn't."
+},
+{
+"file": "rp_dbfbaefe5aea",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Next up: enterprise value. Follow for part four."
+},
+{
+"file": "rp_57c263b277bd",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Part four of sixteen of becoming an investment banker."
+},
+{
+"file": "rp_f3fa09c7838d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Enterprise value is what it really costs to buy a whole company."
+},
+{
+"file": "rp_c81ad0fa5870",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Start with a house. It's worth five hundred thousand. But it has a three hundred thousand pound mortgage."
+},
+{
+"file": "rp_6be16edc3f46",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The owner's share is only two hundred thousand. That's like equity value. But to take over the whole house, you'd have to pay off the mortgage too."
+},
+{
+"file": "rp_958baa7a2aa2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Companies work the same way. Say all the shares are worth eight hundred million. That's the equity value."
+},
+{
+"file": "rp_b6db4e69fd8e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It also has three hundred million of debt. Whoever buys it takes that on."
+},
+{
+"file": "rp_d71c6ee76316",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But it has a hundred million of cash sitting in the bank. Which the buyer gets."
+},
+{
+"file": "rp_22cd619a679b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So enterprise value is eight hundred, plus three hundred, minus a hundred. That's one billion."
+},
+{
+"file": "rp_c40ec24d31e9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Equity value is what the shareholders get. Enterprise value is the price of the whole business."
+},
+{
+"file": "rp_fb6a0ebe1f88",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Next up: the time value of money. Follow for part five."
+},
+{
+"file": "rp_a03b4be7a803",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Part five of sixteen of becoming an investment banker."
+},
+{
+"file": "rp_626da4cd6d4c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A hundred pounds today is worth more than a hundred pounds in a year."
+},
+{
+"file": "rp_09eaa48373f4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Not just because of prices going up. If you had it today, you could put it somewhere that pays interest."
+},
+{
+"file": "rp_3541f7b43301",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Say interest is five per cent. A hundred pounds today becomes a hundred and five in a year."
+},
+{
+"file": "rp_159d31412fd2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "So flip it round. What's a hundred pounds in a year worth today? You divide by one point oh five. About ninety five pounds twenty four."
+},
+{
+"file": "rp_2000fe697550",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That's called discounting. Money in the future gets shrunk, to compare it with money now."
+},
+{
+"file": "rp_e1f7bed208ef",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And the further away it is, the more it shrinks. A hundred pounds in ten years is only worth about sixty one today."
+},
+{
+"file": "rp_909087e22191",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every company valuation is built on this one idea."
+},
+{
+"file": "rp_694b83047bc5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Next up: the D C F. Follow for part six."
+},
+{
+"file": "rp_0f5e69469323",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Part six of sixteen of becoming an investment banker."
+},
+{
+"file": "rp_dafba08f795f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A D C F values something by adding up all the cash it'll make, shrunk back to today."
+},
+{
+"file": "rp_7db128ebecae",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A machine makes a hundred pounds of cash a year, for three years. Then it dies."
+},
+{
+"file": "rp_425382161194",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Is it worth three hundred? No. Because later money is worth less. Last time, we discounted."
+},
+{
+"file": "rp_8a7459f63138",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Say the discount rate is ten per cent. Year one's hundred is worth about ninety one today."
+},
+{
+"file": "rp_51b4d71992e5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Year two's is worth about eighty three. Year three's is about seventy five."
+},
+{
+"file": "rp_25c911789f05",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Add them up. The machine is worth about two hundred and forty nine pounds today."
+},
+{
+"file": "rp_a9e9ccf98ffe",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A company is just a much bigger machine. Bankers forecast its cash for years ahead, discount every year, and add a value for everything after."
+},
+{
+"file": "rp_c4f9c2e23a87",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Change the discount rate a little, and the answer moves a lot. That's what the arguments are about."
+},
+{
+"file": "rp_b5dacd843391",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Next up: comparable companies. Follow for part seven."
+},
+{
+"file": "rp_5c729fbb9b94",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Part seven of sixteen of becoming an investment banker."
+},
+{
+"file": "rp_16c4f411b107",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Comps value a company by looking at similar ones that already have a price."
+},
+{
+"file": "rp_2da665781818",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It's how estate agents price a house. The three on your street sold for about the same. So yours is probably close."
+},
+{
+"file": "rp_47752a83f793",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "For companies, you compare a multiple. A common one is enterprise value, divided by EBITDA."
+},
+{
+"file": "rp_f52e27dc611a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Say three coffee chains are each worth about ten times their EBITDA."
+},
+{
+"file": "rp_baca588ead1b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Our coffee shop makes a hundred and fifty thousand pounds of EBITDA. Ten times that is about one and a half million."
+},
+{
+"file": "rp_c7bad320f335",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It's fast, and it shows what the market is paying right now."
+},
+{
+"file": "rp_a335249ed0df",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The skill is picking the right comparisons. A coffee chain isn't a tech company, even if it has an app."
+},
+{
+"file": "rp_5bca9acfd400",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Bankers usually show comps and a D C F side by side, and see where they agree."
+},
+{
+"file": "rp_3d2a24f216e5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Next up: the LBO. Follow for part eight."
+},
+{
+"file": "rp_6dbc3e383853",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Part eight of sixteen of becoming an investment banker."
+},
+{
+"file": "rp_06ecd3e7bc46",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "An LBO is buying a company using mostly borrowed money."
+},
+{
+"file": "rp_cfe95e66fb58",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A buyer pays a hundred million pounds for a company. Thirty million is their own. Seventy million is debt."
+},
+{
+"file": "rp_1b2d186e90d9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And here's the trick. The company's own cash pays the debt back, year after year."
+},
+{
+"file": "rp_0fe724c7d3d2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Five years later, the debt is down to thirty million. And they sell the company for a hundred and twenty."
+},
+{
+"file": "rp_5e3acad657f6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Pay off the thirty, and they keep ninety million."
+},
+{
+"file": "rp_9de15bbcf5e5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "They put in thirty. They got ninety back. That's three times their money, from a company that only grew by a fifth."
+},
+{
+"file": "rp_0b9780651f4b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "That's the power of debt. It works the other way too. If things go badly, the debt doesn't shrink."
+},
+{
+"file": "rp_bd2fe8b841d3",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Private equity firms live on this. And bankers advise them on every step."
+},
+{
+"file": "rp_7853ae2f0cca",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Next up: what is WACC? Follow for part nine."
+},
+{
+"file": "funny_6fdd57822123",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Larping: Jane Street."
+},
+{
+"file": "funny_ab7032c593d4",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Step one. The hoodie. Wear it to the library. Sit facing the door."
+},
+{
+"file": "funny_912f558b38a0",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Step two. Mention Oh Camel. Nobody knows what it is. That's the point."
+},
+{
+"file": "deep_fc8e6bef7955",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Yeah, I mostly write Oh Camel."
+},
+{
+"file": "funny_0914d3f7428d",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Step three. Make a market on everything. The vending machine. The weather. Your mate's relationship."
+},
+{
+"file": "deep_90001680aea4",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Six months, at nine months."
+},
+{
+"file": "funny_dc0335569160",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Step four. Someone challenges you to a one V one."
+},
+{
+"file": "priya_f19c96e54e2a",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Mental maths. One go each. Highest score wins."
+},
+{
+"file": "funny_5e2b7145eb17",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "She's a fresher. She's on a forty day streak."
+},
+{
+"file": "priya_53a316a6d760",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Thirty one."
+},
+{
+"file": "deep_239618cf9c16",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "...Nineteen."
+},
+{
+"file": "funny_9588fd6dc359",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Step five. Take off the hoodie."
+},
+{
+"file": "funny_1bda58dea1fe",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Earn the hoodie first. one V one your mates on Simply T K. Comment Simply T K below for the link."
+},
+{
+"file": "roblox_f1d2d71b0780",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Larping: Citadel."
+},
+{
+"file": "roblox_86c6bd23f30c",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "The gilet. Zipped right up to the chin. Even in the gym."
+},
+{
+"file": "roblox_c653916fae96",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Say \"the fund\" instead of where you work. Never say which fund."
+},
+{
+"file": "jack_0abfbfb6a346",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Can't talk about it. The fund."
+},
+{
+"file": "roblox_5c702a624f43",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Check your phone like it's the market. It's the group chat. Nobody's replied."
+},
+{
+"file": "roblox_4ffc974a7f6b",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Then the guy on the next bench leans over."
+},
+{
+"file": "mafia_0abe3a03a406",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "Citadel? Lovely. What's thirty seven times forty three?"
+},
+{
+"file": "jack_ea11cc13ae24",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "...I'm on leave."
+},
+{
+"file": "mafia_5102569a41fc",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "Fifteen ninety one. I'm a plumber."
+},
+{
+"file": "roblox_95dd17bb2058",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "The test is the one bit you can't larp. Eighty questions. All timed."
+},
+{
+"file": "roblox_f1d42e2fc58b",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Practise the O A your firm actually sends, on Simply T K. Comment Simply T K below for the link."
+},
+{
+"file": "sam_02530bfd08ba",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Larping: Goldman Sachs."
+},
+{
+"file": "sam_652f98769150",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Rule one. Say \"deal flow\" at least once a minute."
+},
+{
+"file": "rp_32b6bcecf87e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Honestly, the deal flow's mental right now."
+},
+{
+"file": "sam_6c0a54624545",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Rule two. Your LinkedIn says \"aspiring\". Your Instagram says managing director."
+},
+{
+"file": "sam_99685871124e",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Rule three. Carry a pitch book everywhere. It's your old French homework, in a binder."
+},
+{
+"file": "sam_3e683d11cd35",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Then it's time to actually apply. So you put your C V through the rater."
+},
+{
+"file": "scot_93cc0be53dc7",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "Forty one out of a hundred. \"Passionate about finance\" appears six times."
+},
+{
+"file": "rp_4c75f9588d2d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Is that... good?"
+},
+{
+"file": "scot_d593cab64e35",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "It's very passionate."
+},
+{
+"file": "sam_a1c6fa1402a1",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Fix the C V first. Then do the larping. The Simply T K C V rater tells you what's wrong in seconds. Comment Simply T K below for the link."
+},
+{
+"file": "funny_6b378ab0b1a7",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Father Time turns up at midnight, every New Year's Eve. Except at Jane Street."
+},
+{
+"file": "funny_8fa35f94f36d",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "He tried it once. Eleven fifty nine. Hourglass ready. He's going to start the countdown."
+},
+{
+"file": "grandpa_9c6478ae7f05",
+"voice": "86d2e997840443a1832c999ee71468b2",
+"text": "Ten..."
+},
+{
+"file": "cock_be2a6184559e",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "Ten nine eight seven six five four three two one!"
+},
+{
+"file": "funny_0f1b2742613a",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Ten nine eight seven six five four three two one!"
+},
+{
+"file": "jack_2617ef6cefab",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Ten nine eight seven six five four three two one!"
+},
+{
+"file": "sam_059144dcd0b9",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Ten nine eight seven six five four three two one!"
+},
+{
+"file": "liz_fd0576332632",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Ten nine eight seven six five four three two one!"
+},
+{
+"file": "funny_85141a548266",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "The whole floor did it in under a second. Then someone turned round and made him a market."
+},
+{
+"file": "jack_73f7b99fa5eb",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "When's midnight? I'm eleven fifty nine, at twelve oh one."
+},
+{
+"file": "grandpa_05c949bc2a09",
+"voice": "86d2e997840443a1832c999ee71468b2",
+"text": "It's... midnight."
+},
+{
+"file": "jack_b2f204ea66b5",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "I'll buy."
+},
+{
+"file": "funny_0a0047f23864",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "By two a.m., his hourglass was on the trading desk. By three, they'd sold February."
+},
+{
+"file": "funny_3c3faabda14a",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "He's never been back. He goes to Optiver now. They let him say the ten."
+},
+{
+"file": "funny_47a6ab188d48",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Want to be that fast? Climb on Simply T K. Forty five seconds. Three points right, minus one wrong. Comment Climb for an invite."
+},
+{
+"file": "rp_9590fe6e1496",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The Tooth Fairy pays a pound a tooth. Everywhere. Except Citadel."
+},
+{
+"file": "rp_9b63c4ff2edf",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "She flew into a portfolio manager's flat. Tooth under the pillow. Easy money."
+},
+{
+"file": "rp_d2dd678240b9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "He was awake. He's always awake."
+},
+{
+"file": "mafia_54bdf8ed06f4",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "A pound? For a molar? I'm bidding two fifty."
+},
+{
+"file": "priya_fd0c03be92d0",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "It's a pound. It's always been a pound."
+},
+{
+"file": "mafia_e357fdbc470e",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "Then I'll sell it to Jane Street."
+},
+{
+"file": "rp_9b1897105d8c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "By morning, there was a market in teeth. Wisdom teeth at a premium. Baby teeth bundled into funds."
+},
+{
+"file": "rp_c88aa7603640",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "She hasn't been back since. She's not allowed to say why. Compliance."
+},
+{
+"file": "rp_5ae2a0cccd3e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You can't haggle with the O A. It's the same test for everyone. Practise the one your firm sends, on Simply T K. Comment Simply T K below for the link."
+},
+{
+"file": "jack_daaed425f07a",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Dan wore his HRT cap to the darts. Ally Pally. Thousands of people in fancy dress."
+},
+{
+"file": "jack_3b9f6bbc04b0",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "A man dressed as a banana sees the cap."
+},
+{
+"file": "cock_f8223d143ceb",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "Hudson River Trading? You're maths, then."
+},
+{
+"file": "sam_1c28704f36cf",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "I mean... a bit."
+},
+{
+"file": "cock_eea4dd89a82b",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "He's on a hundred and twenty one. What's he going for?"
+},
+{
+"file": "jack_f8efd192e033",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Dan freezes. The banana doesn't."
+},
+{
+"file": "cock_09c98a470baa",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "Treble twenty. Leaves sixty one. Treble fifteen. Leaves sixteen. Double eight."
+},
+{
+"file": "jack_3e759e3b6930",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Darts fans have been doing interview maths in their heads for fifty years. After six pints."
+},
+{
+"file": "sam_50802fe25345",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "How do I get that fast?"
+},
+{
+"file": "cock_52fe0a17019a",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "Forty five seconds a day, son. Climb."
+},
+{
+"file": "jack_a1d5d1ec17da",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Climb on Simply T K. Forty five seconds, as many as you can. Comment Climb for an invite."
+},
+{
+"file": "sam_f0020dc8b64b",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Priya wore her Optiver cap to the January sales. Big mistake."
+},
+{
+"file": "sam_5499e9aab590",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "A woman grabs her arm by the coats."
+},
+{
+"file": "liz_2b8f4f2127a3",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Optiver? Quick. Forty per cent off, then another twenty off that. That's sixty, isn't it?"
+},
+{
+"file": "priya_5f7263f4071b",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "No. You pay sixty per cent, then eighty per cent of that. That's forty eight. So it's fifty two off."
+},
+{
+"file": "sam_2ae7c6fcc4bf",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "The cashier looks up."
+},
+{
+"file": "cock_23f42247ff1e",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "Is that why the till keeps arguing with me?"
+},
+{
+"file": "sam_546b4f4e5eda",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Ten minutes later, there's a queue."
+},
+{
+"file": "jack_d65630b11a56",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Three for two, or twenty five per cent off?"
+},
+{
+"file": "priya_66613e3e3d2f",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Three for two. That's a third off. It wins."
+},
+{
+"file": "sam_ee198f11a2cf",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "She never found her coat."
+},
+{
+"file": "sam_71bad50244ed",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Percentages are all over the O A. Practise the one your firm sends, on Simply T K. Comment Simply T K below for the link."
+},
+{
+"file": "rp_e47d6232ed3d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Tom took his D E Shaw tote bag to Borough Market. Every stall noticed."
+},
+{
+"file": "german_5b944e837ac2",
+"voice": "cbd6119e1e274ea1ae02fcdb6540e399",
+"text": "D E Shaw? Then price this. Two hundred and fifty grams, at thirty two pounds a kilo."
+},
+{
+"file": "sam_177e82b14bc6",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Can I use my phone?"
+},
+{
+"file": "german_b9b681ca6ff8",
+"voice": "cbd6119e1e274ea1ae02fcdb6540e399",
+"text": "Eight pounds. Next."
+},
+{
+"file": "rp_0975748a31b4",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "The oyster man next door."
+},
+{
+"file": "scot_bd49a1807d15",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "Three oysters, two seventy five each. You've given me a tenner. Change?"
+},
+{
+"file": "sam_fb5593c61528",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Um. Two... twenty five?"
+},
+{
+"file": "scot_5a298a13a913",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "One seventy five. Have a lemon. You need it."
+},
+{
+"file": "rp_d6df05794b5e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "By the end, the bag was full of cheese he didn't want."
+},
+{
+"file": "rp_adeb9c4cbdf0",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Mental maths is a muscle. Climb on Simply T K, forty five seconds a day. Comment Climb for an invite."
+},
+{
+"file": "rp_c0f215a6e5b6",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "If finance firms were your flatmates."
+},
+{
+"file": "rp_8b54b01de612",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Goldman Sachs. Never home. Still the loudest person in the group chat."
+},
+{
+"file": "rp_403d8741b2f5",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Jane Street. Turned the chore rota into a game. Somehow you're doing all of it."
+},
+{
+"file": "rp_a0f604f7751b",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Citadel. Labelled every single thing in the fridge. Including yours."
+},
+{
+"file": "rp_104369c5033d",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "BlackRock. Doesn't live here. Owns the building."
+},
+{
+"file": "rp_fa5320b9a080",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Morgan Stanley. Leaves passive aggressive notes. In a really nice font."
+},
+{
+"file": "rp_a9f56db0dcd7",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Optiver. Splits every bill to the penny. In about two seconds."
+},
+{
+"file": "rp_431fbc03261e",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Hudson River Trading. Nobody's ever seen them. The Wi-Fi is mysteriously faster."
+},
+{
+"file": "rp_e8f23a1fe748",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Two Sigma. Has a model that predicts when you'll take the bins out. It's right."
+},
+{
+"file": "rp_ea84891bfe0a",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "And you? You're on the sofa. For now."
+},
+{
+"file": "rp_dcab4edbb467",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Every one of them has a different test. On Simply T K, you pick the firm, and practise its O A. Comment Simply T K below for the link."
+},
+{
+"file": "funny_d3208e4e24f6",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "If finance firms were your group project."
+},
+{
+"file": "funny_73136258afb8",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Goldman Sachs. Made the slides. Hasn't read the brief. The slides are incredible."
+},
+{
+"file": "funny_be4885fe6feb",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "J.P. Morgan. Booked a meeting to plan the meeting. Then moved it."
+},
+{
+"file": "funny_a31420a1d236",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Millennium. Split the project into twelve pieces. Fired three of them by Tuesday."
+},
+{
+"file": "funny_732c5d15f834",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "D E Shaw. Did the whole thing at three a.m. Never mentions it. Their name isn't even on it."
+},
+{
+"file": "funny_3765b49923b0",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Jane Street. Found a mistake in the marking scheme."
+},
+{
+"file": "funny_39a1160ea847",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Citadel. Handed it in a week early. Then asked the lecturer for feedback."
+},
+{
+"file": "funny_b3c8d05b788f",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Two Sigma. Built a model that predicts your mark. It says sixty two."
+},
+{
+"file": "funny_f9a6c7dfa9e6",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "And you? You did the bibliography."
+},
+{
+"file": "funny_073041d9272a",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "When it goes on your C V, make it count. The Simply T K C V rater tells you what recruiters will skip. Comment Simply T K below for the link."
+},
+{
+"file": "sam_b7c3deaf51ea",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "If finance firms were your New Year's resolutions."
+},
+{
+"file": "sam_3b77274e4820",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Goldman Sachs. Get up at five every morning. Lasts until the second."
+},
+{
+"file": "sam_6ef1ff888ac7",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Citadel. Gym every day. Hires a coach. Fires the coach. Hires a better coach."
+},
+{
+"file": "sam_e04c0185374d",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "BlackRock. Save more money. Already owns the bank."
+},
+{
+"file": "sam_ee2c4c66ab67",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Jane Street. Learn a new language. It's Oh Camel."
+},
+{
+"file": "sam_9b0f88a3b8c8",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Optiver. Read more books. Finishes each one in eight minutes."
+},
+{
+"file": "sam_0105f67a4ad1",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Morgan Stanley. Network more. Has already sent you a LinkedIn request."
+},
+{
+"file": "sam_50a5c36a7921",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Millennium. Dry January. For the whole team. It's mandatory."
+},
+{
+"file": "sam_840570d15c3f",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "And you? Ten minutes of mental maths a day. That one actually works."
+},
+{
+"file": "sam_7d07a472ef27",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Start the streak on Simply T K. Climb. Forty five seconds a day. Comment Climb for an invite."
+},
+{
+"file": "roblox_d07d7f3fbd55",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "It's your first day at Citadel, and you've sat in the wrong chair."
+},
+{
+"file": "roblox_d10288c407c7",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "It's the head of trading's chair. And he's standing right behind you."
+},
+{
+"file": "mafia_f5535ae98b42",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "Comfy?"
+},
+{
+"file": "roblox_286e7fb87b15",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "You could move. But everyone's watching. So you say:"
+},
+{
+"file": "jack_17c7a89d8e7f",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Just keeping it warm."
+},
+{
+"file": "roblox_2e7ce1fad0ab",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Now it's a challenge."
+},
+{
+"file": "mafia_de4e4ff31d58",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "One v one. Mental maths. Winner keeps the chair."
+},
+{
+"file": "roblox_557e11a4c6db",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "The floor goes silent. Someone starts a timer. He gets thirty four. You get thirty five. You've done a one V one every night since September."
+},
+{
+"file": "mafia_6e1cd32c7a4a",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "...Keep the chair."
+},
+{
+"file": "roblox_38832ad9aa76",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "It's day two. You're still in the chair. Nobody will tell you where your actual desk is."
+},
+{
+"file": "roblox_7558d517adf8",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "one V one your mates on Simply T K. One go each, highest score wins. Comment Simply T K below for the link."
+},
+{
+"file": "funny_1875307d97ee",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "It's your second day at Jane Street, and someone's offered you a bet on lunch."
+},
+{
+"file": "jack_420df105c961",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Pick a number. If the queue's longer than that, you pay for mine."
+},
+{
+"file": "funny_bd4d97107aa0",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "You say twelve. There are twenty three."
+},
+{
+"file": "funny_6d4bac572954",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Next day. Same bet. You say thirty. There are nine. They moved lunch earlier."
+},
+{
+"file": "funny_a6434aeb63c0",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "By Friday, you owe four people lunch. And you've learned two things."
+},
+{
+"file": "funny_fca86766016a",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "One. Everything here is a bet. Two. Nobody bets against someone faster than them."
+},
+{
+"file": "funny_6fc9424ac9dc",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "So every night, you practise. Forty five seconds of mental maths."
+},
+{
+"file": "funny_071a15e312bc",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Monday. Someone offers you a bet. You price it in two seconds."
+},
+{
+"file": "jack_0c025be5c5e7",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Actually... never mind."
+},
+{
+"file": "funny_034bfa224104",
+"voice": "ebcba4f5ad5c41008c214302a512f005",
+"text": "Climb on Simply T K. Forty five seconds, as many as you can. Comment Climb for an invite."
+},
+{
+"file": "rp_4aaedf500d00",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "It's your first day at BlackRock. Your manager asks what you think of the market."
+},
+{
+"file": "sam_5001c63d1490",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Honestly? I'd stay away from big tech. And the banks. And the supermarkets."
+},
+{
+"file": "mafia_4c3c87d940ef",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "We own those."
+},
+{
+"file": "sam_e737845b6ba1",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "...And energy?"
+},
+{
+"file": "mafia_0dc0b618ab09",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "Own it."
+},
+{
+"file": "sam_2fc0c7f2292e",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "The coffee place downstairs?"
+},
+{
+"file": "mafia_d0da857157eb",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "A bit of that too."
+},
+{
+"file": "rp_df32349053b8",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "BlackRock looks after more than ten trillion dollars. You've insulted most of it before lunch."
+},
+{
+"file": "rp_9e10fad9938c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "But you got in. Your C V went from sixty to ninety one, and you fixed everything the rater flagged."
+},
+{
+"file": "mafia_e12037034d5b",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "What did you say about us in your cover letter?"
+},
+{
+"file": "sam_392399a04e86",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "That you're everywhere."
+},
+{
+"file": "mafia_8aa3e0f13caa",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "Correct."
+},
+{
+"file": "rp_ea3a891ed416",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Get your C V in shape. The Simply T K C V rater tells you what to fix, in seconds. Comment Simply T K below for the link."
+},
+{
+"file": "grandpa_c0866d8bd59d",
+"voice": "86d2e997840443a1832c999ee71468b2",
+"text": "My daughter's going to Jane Street."
+},
+{
+"file": "cock_265ab7c43095",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "Where's that? Soho?"
+},
+{
+"file": "grandpa_ef99b4a06d42",
+"voice": "86d2e997840443a1832c999ee71468b2",
+"text": "It's a trading firm. She does maths. For money."
+},
+{
+"file": "mark_6020321b4808",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "By last orders, it's reached the darts team."
+},
+{
+"file": "scot_5a7a39f78d86",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "His daughter does maths for the King."
+},
+{
+"file": "mark_eba09c62a824",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "By Sunday, it's reached the vicar."
+},
+{
+"file": "rp_8b035428a565",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "She counts the Crown Jewels."
+},
+{
+"file": "mark_4185953bf4f4",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "Meanwhile, his daughter is on her twelfth one V one of the night, against her flatmate."
+},
+{
+"file": "priya_b2aec272cec8",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Dad. It's an internship interview. I haven't got it yet."
+},
+{
+"file": "grandpa_d1970f9b9193",
+"voice": "86d2e997840443a1832c999ee71468b2",
+"text": "Well, you'd better win, then. I've told the vicar."
+},
+{
+"file": "mark_a5cc453972cb",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "Practise under pressure. one V one your mates on Simply T K. Comment Simply T K below for the link."
+},
+{
+"file": "roblox_9cffab51246d",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "It's the night before the Optiver test. Eighty questions. Eight minutes."
+},
+{
+"file": "roblox_f62bb60dcbf8",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Eleven p.m. You tell yourself you'll sleep at midnight."
+},
+{
+"file": "roblox_c8dfd6fc4e90",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Midnight. You're counting sheep. In sevens."
+},
+{
+"file": "sam_6b3b677c7c42",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Seven. Fourteen. Twenty one. Twenty... eight? Was it twenty eight?"
+},
+{
+"file": "roblox_a3caf156736b",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "One a.m. A sheep asks you for eighteen per cent of two fifty."
+},
+{
+"file": "sam_543227f508b2",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Forty five!"
+},
+{
+"file": "liz_3ab4643cc11f",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Correct. Now go to sleep."
+},
+{
+"file": "roblox_8765564f2264",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Two a.m. You've worked out how much sleep you'll get if you drop off right now."
+},
+{
+"file": "roblox_0922a96f662e",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "You don't."
+},
+{
+"file": "roblox_3a9b479f53b3",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Practise all week. Then sleep the night before. O A prep by firm, on Simply T K. Comment Simply T K below for the link."
+},
+{
+"file": "deep_5e79dc5ef3cf",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Three seconds left. Thirty four each."
+},
+{
+"file": "roblox_33b50b8007d7",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "One more question. Seventeen times six."
+},
+{
+"file": "deep_e42572b39de7",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "One... oh... two."
+},
+{
+"file": "roblox_ad5b67d14d14",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "He types it. And his opponent hits enter first."
+},
+{
+"file": "roblox_343d63ca481f",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Lost by one. One question."
+},
+{
+"file": "deep_030589542e16",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "I will never forget... seventeen times six."
+},
+{
+"file": "roblox_436ea888916d",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Same guy. One week of one V ones every night."
+},
+{
+"file": "roblox_6f9e4b0332cc",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Seventeen times six. He doesn't even look."
+},
+{
+"file": "deep_acc00abb9408",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "One oh two."
+},
+{
+"file": "roblox_27a89715eee2",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Thirty five. He wins by one."
+},
+{
+"file": "jack_7187934a2596",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Rematch?"
+},
+{
+"file": "roblox_726f97a1f51d",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Don't lose by one. one V one your mates on Simply T K. Comment Simply T K below for the link."
+},
+{
+"file": "roblox_23ac9f694b62",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Can you keep up with Jane Street's pace? Seven questions. Five seconds each. It gets harder."
+},
+{
+"file": "roblox_e408349f62ca",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Thirteen squared."
+},
+{
+"file": "roblox_3ecad98a354f",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "One six nine."
+},
+{
+"file": "roblox_244969475222",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Twenty five per cent of three hundred and twenty."
+},
+{
+"file": "roblox_e0f9c4dcee5c",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Eighty."
+},
+{
+"file": "roblox_d62156233b64",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Seven eighths, as a decimal."
+},
+{
+"file": "roblox_8e3992ceb320",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Point eight seven five."
+},
+{
+"file": "roblox_8cb163033051",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Fifty four, divided by point six."
+},
+{
+"file": "roblox_7d8601875a47",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Ninety."
+},
+{
+"file": "roblox_52cebf540479",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Thirty nine times eleven."
+},
+{
+"file": "roblox_7615df9c38b7",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Four two nine."
+},
+{
+"file": "roblox_f7f8f09e5fa4",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Two to the power of ten."
+},
+{
+"file": "roblox_2623bdc6fac8",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "One oh two four."
+},
+{
+"file": "roblox_9e59b828b235",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Forty eight times twenty five."
+},
+{
+"file": "roblox_a5414f533352",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Twelve hundred."
+},
+{
+"file": "roblox_6ab7ded69fa9",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Comment your score out of seven. Then beat it on Climb."
+},
+{
+"file": "roblox_5cbdc08454c5",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Climb on Simply T K. Forty five seconds, as many as you can. Comment Climb for an invite."
+},
+{
+"file": "sam_3a5623c4eb10",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "You came home from uni. Mum's told everyone you work at Morgan Stanley."
+},
+{
+"file": "sam_e429243817d6",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "You don't. You've got an application. It's half finished."
+},
+{
+"file": "liz_6cf8e0cb8ad2",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "So what do you do there?"
+},
+{
+"file": "jack_db6e39981bf4",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "I'm... in the... pipeline."
+},
+{
+"file": "liz_e160d18f4c09",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Ooh. Oil?"
+},
+{
+"file": "sam_b19845bcca49",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Grandad wants stock tips. Your cousin wants a job. The dog seems to know."
+},
+{
+"file": "priya_6748db249642",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Show them your C V!"
+},
+{
+"file": "sam_0fc854d85190",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "The C V says \"proficient in Excel\". You once made a chart."
+},
+{
+"file": "sam_a632be39ea20",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "So that night, you put it through the rater. Fifty two out of a hundred."
+},
+{
+"file": "sam_e10641974169",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Three fixes later, it's eighty eight. And the application's in."
+},
+{
+"file": "priya_44779e7468fa",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "See? Morgan Stanley."
+},
+{
+"file": "jack_5ef897b3ae3c",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Mum. It's an application."
+},
+{
+"file": "sam_587c6d88afdc",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Fix your C V before you go back. The Simply T K C V rater, in seconds. Comment Simply T K below for the link."
+},
+{
+"file": "jack_3cfb7bd70c2b",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "This is the London mog battle, twenty twenty six. Oxford have sent a rowing Blue to Imperial."
+},
+{
+"file": "rp_2e5811e2f2dc",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Positive five. We measured it in Latin."
+},
+{
+"file": "jack_5c93760406a2",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Rupert. Six foot four. Rows in the Boat Race. Shoulders like a wardrobe."
+},
+{
+"file": "jack_8048b677d4cc",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "And Imperial send Dev. Engineering. He was in the lab until four this morning. He thought this was a fire drill."
+},
+{
+"file": "jack_77f487422d46",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Rupert does the slow turn. The light hits the cheekbone."
+},
+{
+"file": "jack_faf8d63e2474",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "But rowers sit facing backwards. Four years, and he's never once seen where he's going."
+},
+{
+"file": "jack_10192238563c",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "He steps back for the big pose. And keeps going. All the way up Exhibition Road. Into the Round Pond."
+},
+{
+"file": "jack_b6b876f6cd83",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Dev didn't even look up. Forty five seconds of Climb. He's at the summit. Top of the Imperial leaderboard."
+},
+{
+"file": "mark_d8163e3e0cdf",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "So this guy just, like, walks in, and we felt the mog, like, all the way across Exhibition Road, to the point where I just... I just left."
+},
+{
+"file": "jack_66ba39936f20",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Rupert's still in the pond. A swan's sitting on his blazer."
+},
+{
+"file": "jack_3739fd3f3f3b",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Look where you're going. Not where you've been."
+},
+{
+"file": "jack_7b1257c06e73",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "On Simply T K, Climb is forty five seconds of mental maths, and every uni has its own leaderboard."
+},
+{
+"file": "jack_a09fb711fe9e",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Climb. O A leaderboards. one V ones. Climb the board on Simply T K dot com. Comment Simply T K below for the link."
+},
+{
+"file": "sam_1539c8158950",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Cambridge told LSE to come and get mogged. On the Mathematical Bridge."
+},
+{
+"file": "sam_16760d44da3a",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Cambridge send Hugo. Rowing. Rugby. A jaw like a drawbridge."
+},
+{
+"file": "rp_952cc495b623",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Newton built this bridge, you know. No nails. Pure maths."
+},
+{
+"file": "jack_288179dcef30",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "L S E."
+},
+{
+"file": "scot_2579ec21dbd5",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "Is that a sixth form?"
+},
+{
+"file": "sam_ef90df8c21e4",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "LSE send Theo. Three spring weeks. Two internships. A C V in Garamond Bold."
+},
+{
+"file": "scot_988c15d86042",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "Mid tier normie. Trying very hard."
+},
+{
+"file": "sam_95e172a62c9d",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Hugo does the slow turn. The light hits the cheekbone."
+},
+{
+"file": "jack_9c4c9eb8ef37",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Actually, it was built in seventeen forty nine. Newton died in seventeen twenty seven."
+},
+{
+"file": "sam_fa6a72973c34",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "It's true. Newton was dead for twenty two years. And the bridge has bolts."
+},
+{
+"file": "rp_a6a376d1c978",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "...What?"
+},
+{
+"file": "sam_6546dd6da7bb",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Hugo's whole personality was that bridge. He's shrinking. He was six foot two at lunch."
+},
+{
+"file": "mark_e54e304de376",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "So this guy just, like, walks in, and we felt the mog, like, all the way across the Backs, to the point where I just... I just left."
+},
+{
+"file": "scot_c8764dae5c01",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "High tier normie. Chadlite. That's... that's a Chad!"
+},
+{
+"file": "sam_b502bad5686f",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Check your facts before you flex."
+},
+{
+"file": "sam_895bac7c305d",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "On Simply T K, the C V rater checks yours in seconds. Theo's is a ninety four. Hugo's says \"rowing\" eleven times."
+},
+{
+"file": "sam_9d12752d1a47",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "C V rater. O A prep by firm. Interview questions. Fact check your C V on Simply T K dot com. Comment Simply T K below for the link."
+},
+{
+"file": "roblox_a92d480088f8",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Warwick versus Cambridge. On the River Cam. In punts."
+},
+{
+"file": "jack_0ef2ef1a4d79",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "It's Woxbridge, actually."
+},
+{
+"file": "cock_28692026e3f5",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "It's what?"
+},
+{
+"file": "jack_c811b1949763",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Warwick, Oxford, Cambridge. Woxbridge. Some people say Woxbrigerial."
+},
+{
+"file": "roblox_37efea86a112",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Cambridge send Freddie. Born on the water. Hunter eyes. A scarf in his college colours."
+},
+{
+"file": "rp_ca1409e257b2",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Do you mean which one?"
+},
+{
+"file": "roblox_9f45164d40c1",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "And Warwick send Josh. Maths. He's never stood in a punt in his life."
+},
+{
+"file": "jack_bc0902c3e397",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Target school. We don't fall in."
+},
+{
+"file": "cock_e90b643e872f",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "Mid tier normie."
+},
+{
+"file": "roblox_97e0c45a3188",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Freddie does the slow turn. And plants the pole in the mud."
+},
+{
+"file": "roblox_df53406adf23",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "The punt keeps going. Freddie doesn't."
+},
+{
+"file": "roblox_70e72583056f",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "He's hanging off the pole in the middle of the Cam, like a very posh flag."
+},
+{
+"file": "roblox_7d635dd39f67",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Josh just sits down in the punt. He's on his phone. Doing the O A his firm sends."
+},
+{
+"file": "mark_072cfda5ae82",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "So this guy just, like, walks in, and we felt the mog, like, all the way across the Cam, to the point where I just... I just left."
+},
+{
+"file": "cock_ae0fcf8e6c56",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "High tier normie. Chadlite. That's... that's a Chad!"
+},
+{
+"file": "roblox_e735e9de8fe7",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Josh drifts under the bridge. The Warwick goose is sitting next to him. Nobody knows how it got here."
+},
+{
+"file": "roblox_1d96d563d43a",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Don't get stuck on the one thing you're good at."
+},
+{
+"file": "roblox_b3efec24009e",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "On Simply T K, you pick the firm and practise the O A it actually sends. Josh did Goldman's on the punt."
+},
+{
+"file": "roblox_368184a74e37",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "O A prep by firm. Hire View prep. one V ones. Stay dry on Simply T K dot com. Comment Simply T K below for the link."
+},
+{
+"file": "sam_532d98200f9e",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Oxford versus Warwick. At the Radcliffe Camera. Warwick wanted a photo."
+},
+{
+"file": "mafia_ae3ee1c992f3",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "Where do you go?"
+},
+{
+"file": "mark_81f05866b71e",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "Warwick. Basically Wimperial."
+},
+{
+"file": "mafia_46d1abb66d96",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "Nobody says that."
+},
+{
+"file": "mark_4c7492b74d86",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "I say that."
+},
+{
+"file": "sam_ceb91e67a0a0",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Oxford send Peregrine. Classics. His jaw has a Latin name. He's been mewing since prep school."
+},
+{
+"file": "rp_8b7541939e37",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Veni. Vidi. Mogi."
+},
+{
+"file": "sam_1ec65f45650a",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Warwick send Callum. And Callum's brought his nan."
+},
+{
+"file": "mafia_04f85378bee4",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "Is she fighting?"
+},
+{
+"file": "liz_543ebdf34a94",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "I'm his second, love."
+},
+{
+"file": "sam_1f664ae68518",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Peregrine does the slow turn. The light hits the cheekbone."
+},
+{
+"file": "liz_b8b6899efda7",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Lovely. Now do a one V one. Mental maths. One go each."
+},
+{
+"file": "sam_ebd41021d8ed",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Peregrine gets twelve. Nan gets thirty eight. She didn't even put her glasses on."
+},
+{
+"file": "liz_4fe4f19756ee",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Warwick. Maths. Class of nineteen seventy one."
+},
+{
+"file": "sam_f043414b16cd",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Peregrine's shrinking. He's about four foot six. His gown is dragging on the cobbles."
+},
+{
+"file": "mark_c410dd25393f",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "So this guy just, like, walks in, and we felt the mog, like, all the way across Radcliffe Square, to the point where I just... I just left."
+},
+{
+"file": "sam_760eca35c908",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Never underestimate somebody's nan."
+},
+{
+"file": "sam_77e859998e7d",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "On Simply T K, a one V one is one go each, and the highest score wins. It doesn't ask which college you're in."
+},
+{
+"file": "sam_47026aa37cde",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "one V ones. O A leaderboards. Climb. Challenge your nan on Simply T K dot com. Comment Simply T K below for the link."
+},
+{
+"file": "jack_7684f0b0a5ef",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "This is the London mog battle, twenty twenty six. Tonight it's on ice. The Somerset House rink. Right next door to King's."
+},
+{
+"file": "scot_741ed56023b4",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "Canthal tilt?"
+},
+{
+"file": "sam_6c1db0f75b9c",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Positive six. I skate here every week."
+},
+{
+"file": "jack_dcfc41aab3c1",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "King's send Marcus. Ice baths every morning. Skates like a swan. A jaw you could cut the ice with."
+},
+{
+"file": "jack_10a7e22229b0",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Imperial send Leo. Physics. He's never skated in his life. He's brought a notebook."
+},
+{
+"file": "scot_36636ce25897",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "Mid tier normie."
+},
+{
+"file": "jack_023ef61788a0",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Marcus does a spin. The light hits the cheekbone."
+},
+{
+"file": "deep_6988ba83892b",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Lean forward five degrees. Push out at forty five."
+},
+{
+"file": "jack_976a7fe4fa1e",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Marcus goes for the big finish. A jump he's never landed. He still hasn't."
+},
+{
+"file": "jack_d247b80b1c38",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "He's flat on the ice, looking up at the Christmas tree."
+},
+{
+"file": "jack_12c9796d0a99",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Leo glides past. Perfect angle. First time ever."
+},
+{
+"file": "mark_9f96a9b232d7",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "So this guy just, like, walks in, and we felt the mog, like, all the way across the Strand, to the point where I just... I just left."
+},
+{
+"file": "jack_03791e4d9e2b",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Marcus has frozen to the rink. They're waiting for spring."
+},
+{
+"file": "jack_ac91192dc0ae",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Don't rely on the moves. Work it out."
+},
+{
+"file": "jack_8c80b1f98233",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "On Simply T K, Leo does forty five seconds of Climb every morning. Fast maths, on the spot. Instead of an ice bath."
+},
+{
+"file": "jack_a49708eb6dc5",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Climb. O A leaderboards. Daily challenges. Warm up on Simply T K dot com. Comment Simply T K below for the link."
+},
+{
+"file": "roblox_6af35c28cef9",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "This is the London mog battle, twenty twenty six. Tonight it's in the LSE library. One of the biggest social science libraries in the world."
+},
+{
+"file": "liz_de06d9a98b5d",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Shhhh."
+},
+{
+"file": "roblox_0c639f2f41cb",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "UCL send Seb. Architecture. Hunter eyes. Cheekbones he designed himself."
+},
+{
+"file": "deep_e8b0226155cf",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Positive seven. I did the drawings."
+},
+{
+"file": "liz_156523ee6212",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Shhhh!"
+},
+{
+"file": "roblox_94e9be2b677b",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "LSE send Arjun. He's been at this desk since eight. He hasn't noticed there's a mog battle."
+},
+{
+"file": "roblox_7c34ad18f5c7",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Seb walks up the spiral ramp for the slow turn. The light from the glass roof hits the cheekbone."
+},
+{
+"file": "roblox_892f7877a990",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "He turns. And turns. It's a spiral. He's been turning for four minutes."
+},
+{
+"file": "roblox_f96b60be868b",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "He comes off at the bottom, too dizzy to stand. He's mogging a bookshelf."
+},
+{
+"file": "liz_ae04942b471d",
+"voice": "2da039d5b3dd4a0bb9ebfd49180facae",
+"text": "Shhhh! Settle it quietly."
+},
+{
+"file": "roblox_75fdf027cd99",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Arjun looks up for the first time. He's just finished Optiver's test. Eighty questions. Eight minutes. Seventy nine right."
+},
+{
+"file": "mark_2c8b1b6cdf3d",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "So this guy just, like, walks in, and we felt the mog, like, all the way across Houghton Street, to the point where I just... I just left."
+},
+{
+"file": "roblox_98cea13212a5",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Seb's still by the shelf. Someone's filed him under A. For architecture."
+},
+{
+"file": "roblox_39dca78aaac4",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Do the work quietly. Let the score do the talking."
+},
+{
+"file": "roblox_6b0078d3a733",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "On Simply T K, you pick the firm and practise its real test. Arjun's done Optiver's every day this week."
+},
+{
+"file": "roblox_26e4ec140125",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "O A prep by firm. O A leaderboards. one V ones. Practise quietly on Simply T K dot com. Comment Simply T K below for the link."
+},
+{
+"file": "jack_a260bf7caaa7",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "This is the London mog battle, twenty twenty six. We're in the Natural History Museum. It's next door to Imperial."
+},
+{
+"file": "rp_83679a39da8c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "MIT."
+},
+{
+"file": "scot_7ebc7f796c92",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "Is that near Leeds?"
+},
+{
+"file": "jack_fc30518d2494",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Colton. Chadlite. He's been mewing so hard, he can't say the letter B."
+},
+{
+"file": "jack_b7d3f780e177",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "And Imperial's Sam. He works here at weekends. He's trying to close up."
+},
+{
+"file": "jack_6b70292d589c",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Colton does the slow turn. The light hits the cheekbone. A stuffed lion looks away."
+},
+{
+"file": "rp_878ab947297f",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "...Iggest jaw in London."
+},
+{
+"file": "deep_4baaf0b3a833",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Second biggest."
+},
+{
+"file": "rp_37096fcb0819",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Who's first?"
+},
+{
+"file": "deep_8ac2cd6edf62",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "She's behind you."
+},
+{
+"file": "jack_3b0ecf6d39b9",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "That's Hope. She's a blue whale. Twenty-five metres. She's been holding that jaw open since 2017. She's been dead since 1891, and she still hasn't blinked."
+},
+{
+"file": "mark_8772de4903a0",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "So this whale just, like, hangs there, and we felt the mog, like, all the way across Cromwell Road, to the point where I just... I just left."
+},
+{
+"file": "rp_d57bc3524303",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "What did she cost?"
+},
+{
+"file": "deep_2f77c7f4ab83",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "Two hundred and fifty quid."
+},
+{
+"file": "jack_4c62ec8f3945",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "His haircut was three hundred. He was six foot four this morning. He's eye level with a badger."
+},
+{
+"file": "jack_613dc4a9b75d",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "And Sam? He does ten minutes on Simply T K under that whale, every shift. He's fourth in the country."
+},
+{
+"file": "jack_af8bf50c22eb",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "There's always a bigger jaw. So bring something else."
+},
+{
+"file": "jack_e53f8f516213",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Simply T K has a leaderboard for every uni. No jaws. Just scores."
+},
+{
+"file": "jack_1bfc94443aee",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "O A leaderboards. Mental maths. Weekly leagues. Be the big fish on Simply T K dot com. Comment Simply T K below for the link."
+},
+{
+"file": "deep_d15ea9b11b9f",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "She's a mammal."
+},
+{
+"file": "sam_730e32af5250",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "MIT told Imperial to come and get mogged. In a corridor. And they've booked the sun."
+},
+{
+"file": "sam_30b54544b104",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "This is real. It's called the Infinite Corridor. Two hundred and fifty-one metres. A couple of times a year, the sunset shines straight down the whole thing."
+},
+{
+"file": "rp_e32a5f26dae1",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Wait for the light."
+},
+{
+"file": "sam_2fab93fc7807",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Logan. Chadlite. He's been stood on that spot since breakfast. He's moisturised one side."
+},
+{
+"file": "sam_63171682da3f",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "And that's Nadia. Imperial. She's got a suitcase, and a bag of crisps."
+},
+{
+"file": "sam_8a3b22fed315",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Three minutes to sunset. Logan does the slow turn. He tilts. He stops breathing."
+},
+{
+"file": "sam_374f8ed1ff84",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "He's so still, he isn't even blinking. Two minutes. One minute. This is going to be the greatest mog in history."
+},
+{
+"file": "rp_38a85afa85ea",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Where's the sun?"
+},
+{
+"file": "priya_beb0d9f6bcc9",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "That's tomorrow."
+},
+{
+"file": "priya_d509a6a17003",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "I looked it up."
+},
+{
+"file": "sam_f9fe77b797ef",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Same corridor. Next day. Nadia walks past to get a coffee. And the whole building goes gold."
+},
+{
+"file": "mark_aab2f666d097",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "So this girl just, like, walks in, and we felt the mog, like, all the way across the Infinite Corridor, to the point where I just... I just left."
+},
+{
+"file": "sam_7e65edebb8b6",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Logan missed it. He's in bed. He's about four foot six."
+},
+{
+"file": "sam_860bd9d5f667",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Anyone looks good in the right light. You've got to know when it's coming."
+},
+{
+"file": "sam_6603882930c5",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "On Simply T K, you pick the firm, and it shows you what the test is like. So nothing goes dark on the day."
+},
+{
+"file": "sam_3df396274f47",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "O A prep by firm. Hire View prep. Interview questions. Know what's coming, on Simply T K dot com. Comment Simply T K below for the link."
+},
+{
+"file": "roblox_7fbf26baa637",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "This is the London mog battle, twenty twenty six. It's Leicester Square, it's midnight, and MIT's sent a card counter."
+},
+{
+"file": "mark_548ef873f868",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "Nowhere. I'm a tourist."
+},
+{
+"file": "mafia_50abf0bcb1c8",
+"voice": "bec5f475806b4c0d81ac2eea0ac8dd96",
+"text": "Your hoodie says MIT."
+},
+{
+"file": "roblox_9074218817c6",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "MIT students really did have a blackjack team. They counted cards, and took on the casinos."
+},
+{
+"file": "roblox_04a846fe5e40",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "This is Trent. Chadlite. Sunglasses, indoors, at midnight. He's been practising that poker face since he was eight. His mum's never seen him smile."
+},
+{
+"file": "roblox_439ccac56949",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "And that's Zara. She's at Imperial. She deals at weekends. She's got a lecture at nine."
+},
+{
+"file": "roblox_f1bff6b9e91b",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Trent wins the first hand. The light hits the cheekbone. He wins the second."
+},
+{
+"file": "mark_88f28c82aa62",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "You can't read me."
+},
+{
+"file": "priya_fcc73da7e02c",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "You've got a ten."
+},
+{
+"file": "mark_fb1ca184f660",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "...Lucky."
+},
+{
+"file": "priya_5f3536a78205",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "And a six. And you want to go to the toilet."
+},
+{
+"file": "mark_9d016e650583",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "How?"
+},
+{
+"file": "priya_a71132ef39c0",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "It's your eyebrow."
+},
+{
+"file": "mark_98307455bd03",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "So this girl just, like, deals a card, and we felt the mog, like, all the way across Leicester Square, to the point where I just... I just left."
+},
+{
+"file": "roblox_743d63f25818",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Trent can't see over the table any more. There's just an eyebrow."
+},
+{
+"file": "mark_6df13c3dd2a5",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "Something without faces! Now!"
+},
+{
+"file": "roblox_2583c409f8dd",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "So they do a one V one on Simply T K. She wins that as well. She's just good at numbers."
+},
+{
+"file": "roblox_071f8bd8db1c",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "Your face can let you down. Your practice can't."
+},
+{
+"file": "roblox_44be8c19d97c",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "A Simply T K one V one is one go each. Highest score wins. No eyebrows."
+},
+{
+"file": "roblox_13792b6f2631",
+"voice": "eb4bcc6dbb634e9eaee239c94266935e",
+"text": "one V ones. Probability. Make a market. Show your hand on Simply T K dot com. Comment Simply T K below for the link."
+},
+{
+"file": "jack_761fdf8dbfca",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "MIT told Imperial to come and get mogged. Under a piano."
+},
+{
+"file": "jack_a02cd98c4810",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "This is real. Since 1972, MIT students have been pushing a piano off a six-storey roof. They clear everyone out of the way first. So please don't do this."
+},
+{
+"file": "cock_987e99e804b1",
+"voice": "12b9cf3b5adf4071a123c19cba476437",
+"text": "First one to flinch loses. Canthal tilt?"
+},
+{
+"file": "rp_8075391f6356",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Positive eight. I don't flinch."
+},
+{
+"file": "jack_0446f4bb6e57",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Ryder. Chadlite. He's been hit by two buses. Both buses said sorry."
+},
+{
+"file": "jack_19c9eb10539f",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "And that's Harvey, from Imperial. He's brought a coffee, a pencil and an envelope."
+},
+{
+"file": "jack_f6ee2e0d0763",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Harvey looks up. He writes something down. He takes one step to the left."
+},
+{
+"file": "rp_322e8d5225db",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Scared?"
+},
+{
+"file": "deep_e8c7b2c00ed7",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "No. You might want to come over here, though."
+},
+{
+"file": "rp_f2fd85288d65",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "I don't move."
+},
+{
+"file": "deep_7329efff0602",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "It's about eighteen metres. You've got one point nine seconds."
+},
+{
+"file": "mark_fec7207787d3",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "So this guy just, like, takes one step, and we felt the mog, like, all the way across the Charles River, to the point where I just... I just left."
+},
+{
+"file": "jack_edcd1b5afb9f",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "And Ryder's jaw dropped. At MIT they measure the dent. It's called a Bruno. That was two Brunos."
+},
+{
+"file": "rp_be1a8b4d271c",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "How are you so calm?"
+},
+{
+"file": "deep_046bb68dc569",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "I worked it out."
+},
+{
+"file": "jack_df68670c1af3",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "It's not brave if you've done the maths."
+},
+{
+"file": "jack_bc468fb106ab",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Simply T K has mental maths against the clock. It feels like a piano. It isn't one."
+},
+{
+"file": "jack_b7d0fb1fc065",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "Mental maths. O A prep by firm. one V ones. Get faster than the piano on Simply T K dot com. Comment Simply T K below for the link."
+},
+{
+"file": "sam_d7aa0b7863b9",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "This is the London mog battle, twenty twenty six. We're at Imperial. They've got a wind tunnel. Formula One teams have used it."
+},
+{
+"file": "rp_0a99173a4f05",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Positive nine. It's swept back."
+},
+{
+"file": "sam_35e7e8edf382",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Dash. MIT. Chadlite. He designed that jaw himself. He sleeps in a neck brace, facing north."
+},
+{
+"file": "sam_a1e35e004c30",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "And that's Ife. She's from Imperial. She's holding on to a rail."
+},
+{
+"file": "rp_8296a04d4f29",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Why are you holding the rail?"
+},
+{
+"file": "priya_b2c26083fe90",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "It's on the sign."
+},
+{
+"file": "rp_2eaa73c41cf9",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "I don't do signs."
+},
+{
+"file": "sam_70a0d2691675",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "The fan starts. His hair goes back. It looks incredible. The light hits the cheekbone. So does the wind."
+},
+{
+"file": "rp_6931f72c1d33",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Faster!"
+},
+{
+"file": "priya_ed91a7c660c1",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "I wouldn't."
+},
+{
+"file": "sam_38ffe03e9594",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Now. A wing's curved on top, and flat underneath. And so is that jaw."
+},
+{
+"file": "mark_25cbbf368184",
+"voice": "edb4d200ed2f4eb8b9b58dd042e21c6a",
+"text": "So this guy just, like, takes off, and we felt the mog, like, all the way across Hyde Park, to the point where I just... I just left."
+},
+{
+"file": "sam_9dceae17db2a",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "He was six foot one this morning. He's a dot."
+},
+{
+"file": "scot_c6e66a71278c",
+"voice": "ac9ca52238b042d9a2d4f17026b1c3a6",
+"text": "So she's the last one standing. High tier normie. Chadlite. That's... that's a Chad!"
+},
+{
+"file": "rp_786bdd8e9818",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "Hi. I'm in Slough."
+},
+{
+"file": "priya_d927ab3c1e47",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "Did you read the sign?"
+},
+{
+"file": "sam_786f7a33650e",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "Most people don't fail because it's hard. They fail because they didn't check what it was."
+},
+{
+"file": "sam_a2155d883d86",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "On Simply T K, you pick the firm, and it shows you what the test is like."
+},
+{
+"file": "sam_ab8a8564bf92",
+"voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+"text": "O A prep by firm. Mental maths. Hire View prep. Read the sign on Simply T K dot com. Comment Simply T K below for the link."
+},
+{
+"file": "priya_802ed46676e8",
+"voice": "46e236a33f0e49ec977b6d5f3c639a41",
+"text": "You say the new total each time. You can't go past one hundred, and whoever says exactly one hundred wins."
+},
+{
+"file": "rp_99942aff95aa",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "A magician shows you five cards. Each one has some of the numbers from one to thirty one on it."
+},
+{
+"file": "rp_a02af24cd392",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "You pick a number from one to thirty one, in your head. You just tell him which cards it's on. And straight away, he tells you your number."
+},
+{
+"file": "rp_8e537879edeb",
+"voice": "beb44e5fac1e4b33a15dfcdcc2a9421d",
+"text": "This is the next problem, the how drops next. Follow so you don't miss it."
+},
+{
+"file": "deep_4d86ee7bc474",
+"voice": "860323c9e1354f6ea14079788b0bca0d",
+"text": "This is the next problem, the how drops next. Follow so you don't miss it."
+},
+{
+"file": "jack_add2a1ff8c9d",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "That's Hope. She's a blue whale. Twenty-five metres. She's been holding that jaw open since twenty seventeen. She's been dead since eighteen ninety one, and she still hasn't blinked."
+},
+{
+"file": "jack_63bb95e4113b",
+"voice": "4c26db2c00a346f687aa8ed984c418b5",
+"text": "This is real. Since nineteen seventy two, MIT students have been pushing a piano off a six-storey roof. They clear everyone out of the way first. So please don't do this."
 }
 ]

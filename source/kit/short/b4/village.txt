@@ -1,0 +1,23 @@
+## 506 B MS | A hundred doors | p=southern
+There are 100 houses on a street, and every door is shut. 100 people walk down the street, one after another.
+Person 1 opens every door. Person 2 goes to every 2nd door, and changes it. If it's open, they shut it. If it's shut, they open it.
+Person 3 changes every 3rd door. And so on, all the way up to person 100.
+? How many doors are open at the end?
+Pick one door, say door 12. Who touches it? Only the people whose number divides into 12.
+That's 1, 2, 3, 4, 6 and 12. Those come in pairs. 1 and 12. 2 and 6. 3 and 4. So it gets changed 6 times, and it ends up shut.
+Every door gets changed in pairs like that. Except when the pair is the same number twice.
+Door 16 has 4 times 4. So 4 only counts once. It gets changed an odd number of times. So it ends up open.
+So the open doors are the square numbers. 1, 4, 9, all the way up to 100.
+So the answer is 10 doors.
+p: Y'all are letting the heat out.
+## 516 A DE | Meet me at the fountain | f=liz
+You and a friend agree to meet at a fountain. You each turn up at a random time between 12 and 1.
+Whoever gets there first waits 15 minutes. If the other one hasn't come, they leave.
+? What's the chance you meet?
+Draw a square. Your time goes along the bottom, and your friend's goes up the side. Every dot is one way the day can go.
+You meet if you arrive within 15 minutes of each other. That's a strip down the middle.
+Look at the 2 corners outside it. Each one's a triangle, 3 quarters wide and 3 quarters tall.
+Put them together, and that's a square, 3 quarters by 3 quarters. That's 9 sixteenths of the whole thing.
+So you miss each other 9 times in 16. You meet the other 7.
+So the answer is 7 in 16. About 44 per cent.
+f: I waited 16 minutes. Don't tell anyone.
