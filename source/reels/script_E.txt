@@ -21,7 +21,7 @@ n: On average, how many people get their *own* coat back?
 n: Trying to list every way the coats can go is a *nightmare*. There are over three and a half *million*.
 n: So look at one person at a time. Each person has a one in ten chance of getting their own coat. That's *point one*.
 n: Now add up all ten people. Point one, ten times. That's *one*.
-n: It doesn't matter that if I get your coat, you can't get *mine*. Averages just *add*.
+n: It doesn't matter that if I get your coat, you can't get *yours*. Averages just *add*.
 n: And it works with a hundred people, or a million. The answer's always *one*.
 n: Interviewers love this, because it turns a horrible question into *one line*.
 n: Comment *SimplyTK* for the practice questions.
