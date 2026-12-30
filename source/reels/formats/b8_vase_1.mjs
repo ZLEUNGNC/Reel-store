@@ -21,10 +21,13 @@ const archer = (g, x, y, dir, c, draw, nocked, sway) => {
   line(g, [[-32, -100], [30, -100]], inc, 5); line(g, [[-26, -132], [22, -132]], inc, 7); for (let i = -2; i <= 2; i++) line(g, [[i * 12, -98], [i * 14, -88]], inc, 3);
   // quiver
   line(g, [[-34, -190], [-52, -124]], edge, 24); line(g, [[-34, -190], [-52, -124]], c, 17); for (const q of [-9, 2, 13]) line(g, [[-34 + q * .5, -190], [-26 + q, -218]], BK, 5);
-  // head in profile, with a crest
-  g.beginPath(); g.arc(-4, -234, 46, PI * .98, PI * 1.98); g.quadraticCurveTo(10, -262, -34, -250); g.quadraticCurveTo(-58, -232, -70, -190); g.closePath(); g.strokeStyle = edge; g.lineWidth = 6; g.stroke(); g.fillStyle = c === BK ? RED : BK; g.fill();
-  shape(g, [[-30, -238], [-20, -262], [8, -264], [24, -240], [38, -222], [24, -218], [24, -206], [8, -198], [6, -188], [-14, -188], [-14, -202], [-28, -214]], c, edge, 6);
-  disc(g, 10, -234, 7, inc); disc(g, 12, -234, 3, c); line(g, [[0, -248], [20, -244]], inc, 4);
+  // a Greek helmet in profile: brush crest close over the dome, cheek guard, eye slot
+  const hc = c === BK ? '#3a2118' : '#7c1408';
+  g.beginPath(); g.arc(-2, -232, 58, PI * .86, PI * 1.82); g.arc(-2, -232, 40, PI * 1.82, PI * .86, true); g.closePath(); g.strokeStyle = edge; g.lineWidth = 6; g.stroke(); g.fillStyle = CR; g.fill();
+  for (let i = 0; i <= 8; i++) { const a = PI * (.93 + i * .103); line(g, [[-2 + 42 * cos(a), -232 + 42 * sin(a)], [-2 + 55 * cos(a), -232 + 55 * sin(a)]], BK, 3.5); }
+  line(g, [[-4, -200], [-4, -184]], edge, 26); line(g, [[-4, -200], [-4, -184]], c, 18);
+  g.beginPath(); g.moveTo(-40, -194); g.quadraticCurveTo(-48, -270, -2, -272); g.quadraticCurveTo(36, -270, 36, -232); g.lineTo(33, -196); g.lineTo(14, -186); g.lineTo(10, -206); g.lineTo(-16, -200); g.closePath(); g.strokeStyle = edge; g.lineWidth = 6; g.stroke(); g.fillStyle = hc; g.fill();
+  shape(g, [[8, -238], [34, -238], [34, -226], [14, -226]], CR); disc(g, 24, -232, 4, BK);
   // bow arm, bow and string
   const pull = lerp(BOW[0] - 30, 8, draw);
   line(g, [[0, -180], [BOW[0], BOW[1]]], edge, 23); line(g, [[0, -180], [BOW[0], BOW[1]]], c, 16);
@@ -43,7 +46,7 @@ const holder = (g, y, open, fear, t) => {
   const hx = fear * 2 * sin(t * 23);
   g.save(); g.translate(hx, 0);
   disc(g, 0, -232, 54, CR, BK, 8);
-  g.beginPath(); g.arc(0, -240, 58, PI, TAU); g.closePath(); g.fillStyle = BK; g.fill(); line(g, [[-58, -240], [58, -240]], BK, 12); for (let i = -4; i <= 4; i++) line(g, [[i * 12, -292 + i * i], [i * 15, -318 + i * i * 2]], i % 2 ? RED : BK, 10);
+  g.beginPath(); g.arc(0, -240, 58, PI, TAU); g.closePath(); g.fillStyle = BK; g.fill(); line(g, [[-58, -240], [58, -240]], BK, 12); g.beginPath(); g.moveTo(-13, -292); g.quadraticCurveTo(-20, -330, 0, -336); g.quadraticCurveTo(20, -330, 13, -292); g.closePath(); g.fillStyle = CR; g.fill(); g.strokeStyle = BK; g.lineWidth = 6; g.stroke(); shape(g, [[-7, -240], [7, -240], [7, -204], [-7, -204]], BK);
   for (const q of [-1, 1]) { disc(g, q * 20, -221, 9 + 5 * fear, '#fff8e8', BK, 4); disc(g, q * 20 - q * fear * 2, -221, 4.5, BK); line(g, [[q * 34, -238 + 2 * fear], [q * 10, -238 - 9 * fear]], BK, 6); }
   g.beginPath(); g.ellipse(0, -194, 14, 4 + 13 * open + 3 * fear, 0, 0, TAU); g.fillStyle = BK; g.fill();
   if (fear > .3) { g.beginPath(); g.moveTo(55, -235); g.quadraticCurveTo(70, -212, 58, -208); g.quadraticCurveTo(46, -212, 55, -235); g.fillStyle = '#fff8e8'; g.fill(); g.strokeStyle = BK; g.lineWidth = 3; g.stroke(); }
@@ -55,7 +58,7 @@ const holder = (g, y, open, fear, t) => {
 };
 
 F.QQ536 = lesson({
-  skin, n: 13, ask: 4, feats: ['Quant puzzles', 'Probability', 'Interview questions'], mood: 'day', look: LOOK, post: vase(clay), music: 'epic*.4', cy: [800, 935, 645], y0: 990, rowZ: 44, rowH: 60,
+  skin, n: 13, ask: 4, feats: ['Quant puzzles', 'Probability', 'Interview questions'], mood: 'day', look: LOOK, post: vase(clay), music: 'epic*.4', cy: [800, 935, 645], y0: 990, rowZ: 43, rowH: 53,
   facts: [['2@1', 'red hits', '1 in 3', 'r'], ['2@1#2', 'black hits', '1 in 2'], ['3@first', '', 'red shoots first'], ['3@wins', '', 'first hit wins']],
   work: [['7@1', 'one round, red wins: {r|1/3}'], ['8@black#3', 'black wins: ', '8@1', '{r|1/3} as well'], ['9@both', 'both miss: 1/3, ', '9@again', 'start again'], ['10@equally', 'red and black: {r|equally likely}']], answer: ['11@half', 'red wins: 1/2'],
   set(s) {
@@ -113,7 +116,7 @@ F.QQ536 = lesson({
     // ---- one round, as a bar
     if (t > X.one && t < X.zoom + .2) o.paint(() => {
       g.globalAlpha = 1 - q(X.zoom, .2);
-      const W = 780, x0 = -390, y0 = 108, H = 84, g2 = eio((t - X.eq) / .8), dead = q(X.dead, .4), out = q(X.help, .6);
+      const W = 780, x0 = -390, y0 = 104, H = 74, g2 = eio((t - X.eq) / .8), dead = q(X.dead, .4), out = q(X.help, .6);
       const third = lerp(W / 3, W / 2, g2), grow = q(X.one, .5);
       shape(g, [[x0 - 8, y0 - 8], [x0 + W * grow + 8, y0 - 8], [x0 + W * grow + 8, y0 + H + 8], [x0 - 8, y0 + H + 8]], BK);
       shape(g, [[x0, y0], [x0 + W * grow, y0], [x0 + W * grow, y0 + H], [x0, y0 + H]], CR);
@@ -125,7 +128,7 @@ F.QQ536 = lesson({
       if (t < X.hit) words(g, 'one round', 0, y0 + H / 2 + 2, 56, BK, q(X.one + .3));
       // after red's third: the two thirds that are left, and black takes half of them
       if (t > X.other && t < X.bw) { const a = x0 + W / 3, b = x0 + W; line(g, [[a + 6, y0 - 16], [a + 6, y0 - 30], [b - 6, y0 - 30], [b - 6, y0 - 16]], BK, 6); words(g, t < X.shot8 ? 'red misses: 2/3' : t < X.half ? 'black’s turn' : 'black hits half', (a + b) / 2, y0 - 58, 40, BK, q(X.other)); if (t > X.half) line(g, [[(a + b) / 2, y0 - 6], [(a + b) / 2, y0 + H + 6]], BK, 7); }
-      const lab = (cx, top, sub, c, a, al = 1) => { if (t < a) return; g.save(); g.globalAlpha *= al; words(g, top, cx, y0 + H + 38, 54, c, q(a)); words(g, sub, cx, y0 + H + 86, 38, c, q(a)); g.restore(); };
+      const lab = (cx, top, sub, c, a, al = 1) => { if (t < a) return; g.save(); g.globalAlpha *= al; words(g, top, cx, y0 + H + 34, 50, c, q(a)); words(g, sub, cx, y0 + H + 76, 36, c, q(a)); g.restore(); };
       lab(x0 + third / 2, g2 > .6 ? '1/2' : '1/3', 'red wins', RED, X.hit + .5);
       lab(x0 + third * 1.5, g2 > .6 ? '1/2' : '1/3', 'black wins', BK, X.bw);
       lab(x0 + 2 * W / 3 + W / 6, '1/3', t > X.dead ? 'helps nobody' : 'both miss', BK, X.last + .2, 1 - out);

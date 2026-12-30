@@ -79,7 +79,7 @@ F.QQ532 = teased({
     const own = guest(s, 'd', { from: 'left', x: 360, y: 640, h: 225, yaw: .18 });
     const held = G(card(CW, CH, ['K', 's'])); held.children[0].rotation.x = PI / 2; s.add(held);
     const AT = [0, 0, -.3];
-    orbit(s, [[{ t: 0 }, { at: [0, 2.6, 3.4], el: 22, h: 8, fov: 30 }, 0], [{ t: 1.05 }, { at: AT, el: 62, h: 15.6, fov: 24 }, 1.4], [{ t: s.u[3].s - .82 }, { at: AT, el: 62, h: 15.8, fov: 24 }, .9], [{ t: T6 }, { at: AT, az: -13, el: 62, h: 15.8, fov: 24 }, 1.4], [{ t: OUT1 }, { at: AT, az: 13, el: 62, h: 15.8, fov: 24 }, 1.6], [{ t: HOME2 }, { at: AT, el: 62, h: 15.6, fov: 24 }, 1.2]], .05);
+    orbit(s, [[{ t: 0 }, { at: [0, 2.6, 3.4], el: 22, h: 8, fov: 30 }, 0], [{ t: 1.05 }, { at: AT, el: 62, h: 15.6, fov: 24 }, 1.4], [{ t: s.u[3].s - .82 }, { at: AT, el: 62, h: 15.8, fov: 24 }, .9], [{ t: T6 }, { at: AT, az: -13, el: 62, h: 17.4, fov: 24 }, 1.4], [{ t: OUT1 }, { at: AT, az: 13, el: 62, h: 17.4, fov: 24 }, 1.6], [{ t: HOME2 }, { at: AT, el: 62, h: 16.8, fov: 24 }, 1.2]], .05);
     return t => {
       own(t); const O = state(t);
       held.visible = t >= s.gst + .25; if (held.visible) place(s, t, held, { x: 660, y: 700, h: 250, unit: CH, up: 0, near: .5, roll: -.08 });
