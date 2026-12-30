@@ -1,7 +1,8 @@
 """The teaser inside a quant reel's end card (ZL, 30 Dec; moved at 15:45 to sit after "And that's about it." and before
 "Over 15,000 students..."): over its fast teaser line ("Next problem's already solved. Follow, or
 you'll miss how."), the picture cuts to the NEXT reel's final working steps, sped up, no build-up, then a success hit: confetti,
-the picture flashes brighter, a shake, and a SOLVED stamp. Sound stays the reel's own (teaser voice and music).
+the picture flashes brighter, a shake, and a SOLVED stamp. The sound is the reel's own, mixed again in the new order with one unbroken
+music bed (ZL 30 Dec 19:13: the music jumped at the joins), plus a whoosh into the preview and a ding on SOLVED.
 
 Which reels: kit/short/bN/info.json entries with "tease"; the next reel is the next number in the batch (the last one teases the
 first of the next batch, and waits until that is drawn). core/make.py calls pending() after drawing, on the laptop.
@@ -122,6 +123,18 @@ def split_at(i, t, mp4):
     return c1, quiet(mp4, max(c1 + .02, w[n][0] - .3), w[n][0] + .02)   # ...and back in just before "Over", so the old caption barely shows
 
 FADE, HOLD = .03, .6      # tiny sound fades at each join; the end card holds this long after the last word
+def remix(i, segs, dur, extra):
+    """the reel's sound mixed again from its voice track and effects, cut into segs, with one unbroken music bed under it (core/sound.py).
+    None if the voice track or the cues are missing or don't match the video, so make() falls back to cutting the finished sound"""
+    try:
+        sys.path.insert(0, os.path.join(R, 'core')); import sound
+        voice, tj, cues = (os.path.join(R, 'build', *p) for p in (('voice', f'{i}.wav'), ('timing', f'{i}.json'), ('tmp', f'{i}.json')))
+        if not os.path.exists(voice): subprocess.run([sys.executable, 'core/voice.py', 'build', i], cwd=R, check=True, capture_output=True)
+        if not os.path.exists(cues) or os.path.getmtime(cues) < os.path.getmtime(tj):
+            c = subprocess.run(['node', 'core/render.mjs', 'cues', i], cwd=R, check=True, capture_output=True, text=True, encoding='utf-8').stdout; open(cues, 'w', encoding='utf-8').write(c)
+        if abs(json.load(open(cues, encoding='utf-8'))['dur'] - dur) > .15: return None
+        out = os.path.join(R, 'build', 'tmp', f'{i}.teaser.wav'); sound.mix(i, cues, out, arrange=(segs, HOLD, extra)); return out
+    except Exception as e: print('teaser: could not mix the sound again for', i, '-', str(e)[-200:], flush=True); return None
 def make(mp4, tjson, nxt_mp4, nxt_window, out, rid=None):
     """write out: the reel with the teaser inside its end card (ZL, 30 Dec 15:45): "And that's about it." -> the next reel
     sped up, over the teaser line -> "Over 15,000 students use simplytk.com... Comment SimplyTK for the link." on the end card.
@@ -139,10 +152,14 @@ def make(mp4, tjson, nxt_mp4, nxt_window, out, rid=None):
         af = lambda a, b, fin, fout: f'atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS' + (f',afade=t=in:d={FADE}' if fin else '') + (f',afade=t=out:st={max(0, b - a - FADE):.3f}:d={FADE}' if fout else '')
         tot = dur - (c3 - c1) + HOLD
         fc = (f'[0:v]split=2[va][vb];[va]trim=0:{c1:.3f},setpts=PTS-STARTPTS,format=yuv420p[v1];[1:v]format=yuv420p[v2];'
-              f'[vb]trim={c3:.3f}:{cut:.3f},setpts=PTS-STARTPTS,format=yuv420p,tpad=stop_mode=clone:stop_duration={HOLD}[v3];[v1][v2][v3]concat=n=3:v=1:a=0[v];'
-              f'[0:a]asplit=3[aa][ab][ac];[aa]{af(0, c1, 0, 1)}[a1];[ab]{af(cut, dur, 1, 1)}[a2];[ac]{af(c3, cut, 1, 0)}[a3];'
-              f'[a1][a2][a3]concat=n=3:v=0:a=1,apad=whole_dur={tot:.3f},afade=t=out:st={tot - HOLD - .2:.3f}:d={HOLD + .2:.3f}[a]')
-        cmd = ['ffmpeg', '-v', 'error', '-y', '-i', mp4, *raw, '-filter_complex', fc, '-map', '[v]', '-map', '[a]', *enc, '-c:a', 'aac', '-b:a', '192k', '-t', f'{tot:.3f}', out]
+              f'[vb]trim={c3:.3f}:{cut:.3f},setpts=PTS-STARTPTS,format=yuv420p,tpad=stop_mode=clone:stop_duration={HOLD}[v3];[v1][v2][v3]concat=n=3:v=1:a=0[v]')
+        wav = remix(rid, [(0, c1), (cut, dur), (c3, cut)], dur, [{'n': 'whoosh', 't': c1 - .06, 'g': .9}, {'n': 'ding', 't': c1 + T - HIT, 'g': .9}]) if rid else None
+        if wav:   # the reel's own sound, mixed again in the new order: music runs on under the preview and the CTA (ZL 30 Dec 19:13)
+            cmd = ['ffmpeg', '-v', 'error', '-y', '-i', mp4, *raw, '-i', wav, '-filter_complex', fc, '-map', '[v]', '-map', '2:a', *enc, '-c:a', 'aac', '-b:a', '256k', '-t', f'{tot:.3f}', out]
+        else:     # no voice track to mix from: cut the finished sound instead (the music jumps at the joins)
+            fc += (f';[0:a]asplit=3[aa][ab][ac];[aa]{af(0, c1, 0, 1)}[a1];[ab]{af(cut, dur, 1, 1)}[a2];[ac]{af(c3, cut, 1, 0)}[a3];'
+                   f'[a1][a2][a3]concat=n=3:v=0:a=1,apad=whole_dur={tot:.3f},afade=t=out:st={tot - HOLD - .2:.3f}:d={HOLD + .2:.3f}[a]')
+            cmd = ['ffmpeg', '-v', 'error', '-y', '-i', mp4, *raw, '-filter_complex', fc, '-map', '[v]', '-map', '[a]', *enc, '-c:a', 'aac', '-b:a', '192k', '-t', f'{tot:.3f}', out]
     subprocess.run(cmd, input=clip.tobytes(), check=True); return T
 
 def pending(d, only=None):
@@ -156,7 +173,7 @@ def pending(d, only=None):
         keep = os.path.join(src, os.path.basename(a)); rec = keep + '.json'
         if probe(a)[1].get('comment') != 'teased': shutil.copy2(a, keep)                        # a fresh draw: keep it as the source
         elif not os.path.exists(keep): continue
-        stamp = {'v': 2, 'src': os.path.getmtime(keep), 'next': os.path.getmtime(b if probe(b)[1].get('comment') != 'teased' else os.path.join(src, os.path.basename(b)))}
+        stamp = {'v': 3, 'src': os.path.getmtime(keep), 'next': os.path.getmtime(b if probe(b)[1].get('comment') != 'teased' else os.path.join(src, os.path.basename(b)))}
         if os.path.exists(a) and os.path.exists(rec) and json.load(open(rec)) == stamp: continue
         nb = b if probe(b)[1].get('comment') != 'teased' else os.path.join(src, os.path.basename(b))   # the next reel's own picture, not its teaser
         T = probe(keep)[0] - json.load(open(os.path.join(R, 'build', 'timing', f'{n}.json')))['u'][-1]['s'] + .12

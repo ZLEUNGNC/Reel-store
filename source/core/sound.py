@@ -330,19 +330,35 @@ def loudest(x):
     w = int(.4 * SR); x = np.asarray(x, float)
     if len(x) <= w: return 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9)
     c = np.cumsum(np.concatenate([[0], x ** 2])); return 20 * np.log10(np.sqrt((c[w:] - c[:-w]).max() / w) + 1e-9)
-def mix(i, cues, out):
+def arranged(x, segs, hold, fade=.03):
+    "x (last axis = time) cut into the pieces segs [(a, b) seconds], joined with tiny fades, then hold seconds of silence"
+    out = []
+    for a, b in segs:
+        p = x[..., int(round(a * SR)):int(round(b * SR))].copy(); f = min(int(fade * SR), p.shape[-1] // 2)
+        if f: r = np.linspace(0, 1, f); p[..., :f] *= r; p[..., -f:] *= r[::-1]
+        out.append(p)
+    return np.concatenate(out + [np.zeros(x.shape[:-1] + (int(hold * SR),))], -1)
+def mix(i, cues, out, arrange=None):
+    """arrange = (segs, hold, extra): the voice and effects are cut into those pieces (kit/teaser.py: the teaser sits inside the end card),
+    and the music is laid fresh under the new order, so it runs on without a jump (ZL 30 Dec 19:13: the music cut at the preview and the CTA). extra: effects at new times"""
     c = json.load(open(cues)); v, _ = sf.read(os.path.join(R, 'build', 'voice', i + '.wav')); n = int(c['dur'] * SR); v = np.pad(v, (0, max(0, n - len(v))))[:n] * (0 if os.environ.get('NOVOICE') else 1); m = c.get('music') or 'quirky'; st, gain = (m.split('*') + ['1'])[:2]; bed = np.zeros((2, n))
     if np.abs(v).max() > 0: v = v * 10 ** ((-17.8 - lufs(np.stack([v, v]))) / 20)   # same voice level in every reel, so music and effects always sit the same way under it
-    if st != 'none':
-        bed = drops(music(st, i, c['dur']) * float(gain), c, i); e = np.sqrt(sosfiltfilt(butter(2, 5 / (SR / 2), output='sos'), v ** 2).clip(0)); duck = 1 - .42 * np.clip(e / .06, 0, 1); bed = bed * duck * .42; a = int(.05 * SR); bed[:, :a] *= np.linspace(0, 1, a); z = int(.5 * SR); bed[:, -z:] *= np.linspace(1, 0, z)
-    TJ = os.path.join(R, 'build', 'timing', i + '.json'); SL = next((x['lines'] for x in json.load(open(os.path.join(R, 'reels', 'scripts.json'), encoding='utf-8')) if x['id'] == i), [])
-    for u, l in zip(json.load(open(TJ))['u'] if os.path.exists(TJ) else [], SL):   # the bed makes way for sung lines
-        if l['files'][0].startswith('sung'): a0, a1 = int(max(0, u['s'] - .15) * SR), int((u['e'] + .1) * SR); bed[:, a0:a1] *= .0
-    for q in c['sfx']:   # the beat cuts out while somebody's getting mogged, then drops back in
-        if q['n'] == 'mogged': a0, a1 = int(max(0, q['t'] - .02) * SR), int((q['t'] + 1.5) * SR); bed[:, a0:a1] *= .04
     s = np.zeros((2, n + SR * 4))
     vp = loudest(v) if np.abs(v).max() > 0 else -14
-    for q in c['sfx']: x = fx(q['n']); x = x * 10 ** ((vp + LV.get(q['n'], -11) - loudest(x)) / 20) * min(1.4, q.get('g', 1)); k = int(max(0, q['t']) * SR); p = ((zlib.crc32(q['n'].encode()) % 7) - 3) * .08; s[0, k:k + len(x)] += x * (1 - p) if k + len(x) <= s.shape[1] else 0; s[1, k:k + len(x)] += x * (1 + p) if k + len(x) <= s.shape[1] else 0
+    def put(q):   # one effect into s, at the level LV gives it against the voice
+        x = fx(q['n']); x = x * 10 ** ((vp + LV.get(q['n'], -11) - loudest(x)) / 20) * min(1.4, q.get('g', 1)); k = int(max(0, q['t']) * SR); p = ((zlib.crc32(q['n'].encode()) % 7) - 3) * .08; s[0, k:k + len(x)] += x * (1 - p) if k + len(x) <= s.shape[1] else 0; s[1, k:k + len(x)] += x * (1 + p) if k + len(x) <= s.shape[1] else 0
+    for q in c['sfx']: put(q)
+    if arrange:
+        segs, hold, extra = arrange; v = arranged(v, segs, hold); s = arranged(s, segs, hold); n = len(v); c = {**c, 'dur': n / SR}; s = np.pad(s, ((0, 0), (0, SR * 4)))
+        for q in extra: put(q)
+    bed = np.zeros((2, n))
+    if st != 'none':
+        bed = (music(st, i, c['dur']) * float(gain) if arrange else drops(music(st, i, c['dur']) * float(gain), c, i)); e = np.sqrt(sosfiltfilt(butter(2, 5 / (SR / 2), output='sos'), v ** 2).clip(0)); duck = 1 - .42 * np.clip(e / .06, 0, 1); bed = bed * duck * .42; a = int(.05 * SR); bed[:, :a] *= np.linspace(0, 1, a); z = int(.5 * SR); bed[:, -z:] *= np.linspace(1, 0, z)
+    TJ = os.path.join(R, 'build', 'timing', i + '.json'); SL = next((x['lines'] for x in json.load(open(os.path.join(R, 'reels', 'scripts.json'), encoding='utf-8')) if x['id'] == i), [])
+    for u, l in zip(json.load(open(TJ))['u'] if os.path.exists(TJ) and not arrange else [], SL):   # the bed makes way for sung lines
+        if l['files'][0].startswith('sung'): a0, a1 = int(max(0, u['s'] - .15) * SR), int((u['e'] + .1) * SR); bed[:, a0:a1] *= .0
+    for q in ([] if arrange else c['sfx']):   # the beat cuts out while somebody's getting mogged, then drops back in
+        if q['n'] == 'mogged': a0, a1 = int(max(0, q['t'] - .02) * SR), int((q['t'] + 1.5) * SR); bed[:, a0:a1] *= .04
     rest = bed + s[:, :n]
     if np.abs(v).max() > 0:   # words stay clear: wherever somebody talks, music and effects are held 10 dB under the voice in the speech band (300 Hz to 5 kHz); deep booms keep their weight
         from scipy.ndimage import maximum_filter1d
