@@ -13,7 +13,7 @@ S = {s['id']: s for s in json.load(open('reels/scripts.json', encoding='utf-8'))
 try:   # variants cut from finished reels (kit/cut.py, reels/cuts.txt) aren't drawn: the step after drawing makes them
     sys.path.insert(0, 'kit'); import cut as _cut; CUT = _cut.IDS(); ids = [i for i in ids if i not in CUT]
 except Exception: CUT = set()
-VARY = [i for i in ids if re.fullmatch(r'[A-Z]*\d+[AB]?V[1-7]*', i)]; TOOLS = {'BENCH': 'bench', 'POWER': 'power', 'GITCLEAN': 'gitclean', 'CLEAN': 'clean', 'ACCESS': 'access', 'LIFEBOAT': 'lifeboat'}; BENCH = [k for k in TOOLS if k in ids]; ids = [i for i in ids if i not in VARY and i != 'VARY' and i not in TOOLS]   # QQ501V: seven variants of the finished QQ501 (kit/vary.py)
+VARY = [i for i in ids if re.fullmatch(r'[A-Z]*\d+[AB]?V[1-7]*', i)]; TOOLS = {'BENCH': 'bench', 'POWER': 'power', 'GITCLEAN': 'gitclean', 'CLEAN': 'clean', 'ACCESS': 'access', 'LIFEBOAT': 'lifeboat', 'RELEASE': 'release'}; BENCH = [k for k in TOOLS if k in ids]; ids = [i for i in ids if i not in VARY and i != 'VARY' and i not in TOOLS]   # QQ501V: seven variants of the finished QQ501 (kit/vary.py)
 def renderer():   # the native renderer must run and draw the same picture as the portable one, else use the portable one
     import numpy as np
     got = {}
