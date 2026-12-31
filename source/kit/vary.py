@@ -210,7 +210,7 @@ def backlog(D, ROOM=15e9, QUEUE=20e9, AT=int(os.environ.get('VARYS') or 5)):
             time.sleep(5)
         if state[0]: state[0] = False; say('carrying on')
     n0 = len(left(D)); eta = lambda: (lambda n: f', about {(time.time() - t0) / 60 / (n0 - n) * n:.0f} minutes to go' if 0 < n < n0 - 2 else '')(len(left(D)))
-    t0 = time.time(); made = 0; open_ = []; ver = os.path.getmtime(__file__); new = lambda: os.path.getmtime(__file__) != ver   # this file changed: finish what is open and start again with the new one
+    t0 = time.time(); made = 0; open_ = []; mine = [os.path.join(R, *f.split('/')) for f in ('kit/vary.py', 'kit/ship.py', 'kit/release.py', 'gpu/variants.txt')]; age = lambda: [os.path.getmtime(f) if os.path.exists(f) else 0 for f in mine]; ver = age(); new = lambda: age() != ver   # these files changed: finish what is open and start again with the new one
     import ship; post, look = ThreadPoolExecutor(1), ThreadPoolExecutor(1); sent = []; full = [0]   # uploads, one at a time, and checks, both next to the making
     def send(ids=None):
         try: ship.send(D, ids, say)
@@ -247,6 +247,9 @@ def backlog(D, ROOM=15e9, QUEUE=20e9, AT=int(os.environ.get('VARYS') or 5)):
                         sent.append(look.submit(finish, q[0])); say(f'{q[0]} done, {len(left(D))} reels left, {made} videos in {(time.time() - t0) / 60:.0f} minutes' + eta())
                 time.sleep(2)
         look.shutdown(wait=True); post.shutdown(wait=True)
+        if not new():
+            try: ship.indexes(D, every=0)
+            except Exception as e: say('the lists in the releases are not up to date: ' + str(e)[-200:])
         say('starting again with the new version of vary.py' if new() else f'finished: {made} videos made, {len(left(D))} reels still have something missing')
     finally:
         quit_.set(); time.sleep(.5)

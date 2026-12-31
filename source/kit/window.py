@@ -6,7 +6,7 @@ With the primes window closed it carries on with the reels that are finished, an
 import json, os, shutil, subprocess, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import fast, vary, ship
 R = vary.R; os.chdir(R); os.makedirs('build/tmp', exist_ok=True); D = os.path.abspath(sys.argv[1]); LOG = os.path.join(os.path.dirname(D), '_variations_log.txt'); ONCE = '--once' in sys.argv
-CODE = [os.path.join(R, 'kit', f) for f in ('window.py', 'vary.py', 'ship.py')]; stamp = lambda fs: [os.path.getmtime(f) if os.path.exists(f) else 0 for f in fs]; ver = stamp(CODE)
+CODE = [os.path.join(R, 'kit', f) for f in ('window.py', 'vary.py', 'ship.py', 'release.py')] + [os.path.join(R, 'gpu', 'variants.txt')]; stamp = lambda fs: [os.path.getmtime(f) if os.path.exists(f) else 0 for f in fs]; ver = stamp(CODE)
 def title(t):
     if os.name == 'nt': import ctypes; ctypes.windll.kernel32.SetConsoleTitleW('VARIATIONS' + (': ' + t if t else ''))
 def show(l):

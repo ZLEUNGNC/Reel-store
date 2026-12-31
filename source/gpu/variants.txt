@@ -1,3 +1,5 @@
-# Where each kind of variation is uploaded before it is deleted from the laptop (kit/ship.py). One line for each number of kit/vary.py:
-#   1|github:ZLEUNGNC/repository
-# {week} in a name becomes 2027-01-04. No lines: nothing is uploaded or deleted. Off until ZL has chosen where they go (31 Dec).
+# Where each kind of variation is uploaded before it is deleted from the laptop (kit/ship.py, kit/release.py). One line for each number of kit/vary.py:
+#   1|release:ZLEUNGNC/reels-mirrored            a release a week in that repository. With |QQ510 QQ511 behind it: only these reels
+# A number without a line stays on the laptop. ZL picked 7 permanent repositories on 31 Dec: mirrored speed zoom hook music font brighter, for 1 to 7.
+# One video first, to see whether Coconut takes such a link. The rest once that is known:
+2|release:ZLEUNGNC/reels-speed|QQ510
