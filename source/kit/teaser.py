@@ -5,8 +5,8 @@ the picture flashes brighter, a shake, and a SOLVED stamp. The sound is the reel
 music bed (ZL 30 Dec 19:13: the music jumped at the joins), plus a whoosh into the preview and a ding on SOLVED. The teaser line
 is subtitled on a blurred box of the preview's own picture, laid over the next reel's sped-up captions (ZL 30 Dec 21:11, 21:19).
 
-Which reels: kit/short/bN/info.json entries with "tease"; the next reel is the next number in the batch (the last one teases the
-first of the next batch, and waits until that is drawn). core/make.py calls pending() after drawing, on the laptop.
+Which reels: kit/short/bN/info.json entries with "tease"; the next reel is the one after it in kit/weeks/chain.txt (posting
+order), else the next number, and it waits until that one is drawn. core/make.py calls pending() after drawing, on the laptop.
   python3 kit/teaser.py DIR                 do every teased reel in DIR whose next reel is there too
   python3 kit/teaser.py DIR QQ501           just that one
   python3 kit/teaser.py test A.mp4 A.json B.mp4 B.json OUT.mp4   try it on any two finished reels and their timings
@@ -29,8 +29,14 @@ def chain():
     for f in sorted(glob.glob(os.path.join(R, 'kit', 'short', 'b*', 'info.json')), key=lambda p: int(re.sub(r'\D', '', os.path.basename(os.path.dirname(p))) or 0)):
         batches.append(sorted(json.load(open(f, encoding='utf-8')), key=lambda x: int(re.sub(r'\D', '', x['id']))))
     flat = [x for b in batches for x in b]
+    f = os.path.join(R, 'kit', 'weeks', 'chain.txt')   # the posting order wins over the numbers (the quant_uk reels QQ527-537 are slotted in between)
+    order = [t for l in open(f, encoding='utf-8') if not l.startswith('#') for t in l.split()] if os.path.exists(f) else []
+    after = dict(zip(order, order[1:])); placed = set(order); known = {x['id'] for x in flat}
     for k, x in enumerate(flat):
-        if x.get('tease') and k + 1 < len(flat): out[x['id']] = flat[k + 1]['id']
+        if not x.get('tease'): continue
+        if x['id'] in placed: n = after.get(x['id'])
+        else: n = flat[k + 1]['id'] if k + 1 < len(flat) else None
+        if n in known: out[x['id']] = n   # not written yet: no preview until it is
     return out
 
 def lines(i):

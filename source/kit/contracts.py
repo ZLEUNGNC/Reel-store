@@ -45,11 +45,11 @@ for i, s in S.items():
         else:
             if not L[0].startswith('Part two.'): no(i, 'part two must open "Part two."')
             if not L[-1].endswith('Comment *SimplyTK* for the link.'): no(i, 'part two must end with the SimplyTK comment line')
-TZ = {}
+ST = {}
 for b in sorted(os.listdir('kit/short')):
     f = f'kit/short/{b}/info.json'
-    if re.fullmatch(r'b\d+', b) and os.path.exists(f):
-        I = sorted(json.load(open(f)), key=lambda x: int(re.sub(r'\D', '', x['id'])));
-        for n, x in enumerate(I):
-            if x.get('tease') and n + 1 < len(I) and I[n + 1]['style'] == x['style']: no(x['id'], 'teases a reel in the same style')
+    if re.fullmatch(r'b\d+', b) and os.path.exists(f): ST.update({x['id']: x['style'] for x in json.load(open(f))})
+sys.path.insert(0, 'kit'); import teaser
+for a, b in teaser.chain().items():
+    if ST[a] == ST[b]: no(a, f'teases {b}, a reel in the same style')
 print('\n'.join(bad) or 'all contracts kept'); sys.exit(bool(bad))
