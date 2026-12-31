@@ -21,13 +21,28 @@ def lines(*p):
 def get(u):
     with urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'reel-factory'}), timeout=60) as r: return r.read().decode('utf-8-sig')
 def places(): return [('ZLEUNGNC/Reel-store', b) for b in ('quant-reels', 'main', 'older-reels', 'christmas-reels')] + [(n if '/' in n else 'ZLEUNGNC/' + n, 'main') for n in (l.split('|')[-1].strip() for l in lines('gpu', 'host.txt'))]
+RELEASES = ['ZLEUNGNC/reels-prime']   # from the week of 11 January 2027 the reels are release files there, one release a week (Archival)
+def pages(u):
+    for k in range(1, 50):
+        L = json.loads(get(f'{u}?per_page=100&page={k}')); yield from L
+        if len(L) < 100: return
+def released(repo):
+    "(file name, (size, 'sha256:...')) of every finished upload in a repository's published releases"
+    api = f'https://api.github.com/repos/{repo}/releases'
+    try: R_ = [x['id'] for x in pages(api) if not x.get('draft')]
+    except urllib.error.HTTPError as e:
+        if e.code == 404: return
+        raise
+    for i in R_:
+        for a in pages(f'{api}/{i}/assets'):
+            if a['name'].endswith('.mp4') and a.get('state') == 'uploaded' and (a.get('digest') or '').startswith('sha256:'): yield a['name'], (a['size'], a['digest'])
 def github():
     "file name -> {(size, checksum)} on GitHub now, and the file names a tracker says are published"
     have, pub = {}, set()
     for repo, branch in dict.fromkeys(places()):
         try: t = json.loads(get(f'https://api.github.com/repos/{repo}/git/trees/{branch}?recursive=1'))
         except urllib.error.HTTPError as e:
-            if e.code == 404: continue   # that repository or branch has been deleted (ZL 31 Dec: one week at a time)
+            if e.code in (404, 409): continue   # that repository or branch has been deleted (ZL 31 Dec: one week at a time), or is still empty
             raise
         if t.get('truncated'): raise RuntimeError(f'GitHub only listed part of {repo} {branch}')
         paths = {x['path'] for x in t['tree']}
@@ -36,13 +51,19 @@ def github():
         if 'tracker.csv' in paths:
             for r in csv.DictReader(io.StringIO(get(f'https://raw.githubusercontent.com/{repo}/{urllib.parse.quote(branch)}/tracker.csv'), newline='')):
                 if r.get('status') == 'published' and r.get('link'): pub.add(r['file'])
+    for repo in RELEASES:
+        for n, b in released(repo): have.setdefault(n, set()).add(b)
     return have, pub
 def posted(): return {x if x.endswith('.mp4') else x + '.mp4' for x in lines('gpu', 'posted.txt')}
-def sha(p):
-    h = hashlib.sha1(b'blob %d\0' % os.path.getsize(p))
+def sha(p, release=False):
+    h = hashlib.sha256() if release else hashlib.sha1(b'blob %d\0' % os.path.getsize(p))
     with open(p, 'rb') as f:
         for b in iter(lambda: f.read(1 << 20), b''): h.update(b)
-    return h.hexdigest()
+    return ('sha256:' if release else '') + h.hexdigest()
+def same(p, size, blobs):
+    "is one of GitHub's copies exactly this file? (git's checksum for files in a branch, sha256 for release files)"
+    B = {b[1] for b in blobs if b[0] == size}; rel = {b for b in B if b.startswith('sha256:')}
+    return bool(rel) and sha(p, True) in rel or bool(B - rel) and sha(p) in B
 def needed(D):
     "reel id -> why it has to stay for now"
     import teaser, vary, cut
@@ -88,7 +109,7 @@ def plan(D):
         if i in why: stay.append((name, why[i])); continue
         if now - s.st_mtime < DAY: stay.append((name, 'made less than a day ago')); continue
         if s.st_nlink > len(paths): stay.append((name, 'it has a link in another folder, so deleting it would free nothing')); continue
-        if not safe and (s.st_size, sha(paths[-1])) not in blobs: stay.append((name, 'another version than the one on GitHub')); continue
+        if not safe and not same(paths[-1], s.st_size, blobs): stay.append((name, 'another version than the one on GitHub')); continue
         go.append((i, s.st_size, paths))
     # the reel as it was before its preview was put in: goes with the reel, unless the reel before it still needs its picture for variations
     import teaser
