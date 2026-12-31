@@ -1,7 +1,8 @@
 """Clears posted reels off the laptop (ZL 30 Dec 23:38: "delete videos from my laptop once they are on github AND posted").
 A finished video goes only when ALL of this holds:
   1 posted      its name is in gpu/posted.txt (copied from Coconut's published posts), or a tracker.csv says published with a link
-  2 on GitHub   a file with that name is there now with exactly the same contents (git's own checksum, worked out from the laptop's file)
+  2 kept        its id is in gpu/rebuildable.txt (Archival checked that the liferaft has everything to draw it again), or a file with that name is on
+                GitHub now with exactly the same contents (git's own checksum, worked out from the laptop's file)
   3 not needed  its variations are made (reels/vary_todo.txt), its preview of the next reel is made and so is the preview that shows it,
                 cut variants of it are made, it isn't waiting in gpu/queue.txt, and it is more than a day old
 The sorted folders hold hard links to the same file, so every link goes, the top one last: if one is open in a player the reel stays whole.
@@ -9,7 +10,7 @@ Never looks in _teaser_src, _stage or _check, and never outside the finished fol
 CLEAN in gpu/queue.txt runs it (CLEAN#2 again). gpu/clean_on.txt holds the file names ZL said yes to, one a line: only those are deleted, and only if all
 of the above still holds. Everything else is just listed in finished/_clean.txt. Without that file nothing is deleted.
   python3 kit/clean.py DIR      DIR is finished/gpu; the folder above it is looked through as well"""
-import csv, glob, hashlib, io, json, os, re, sys, time, urllib.parse, urllib.request
+import csv, glob, hashlib, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(R, 'kit'))
 SKIP = {'_teaser_src', '_stage', '_check', '_look'}; DAY = 86400
 rid = lambda name: re.split(r'[-.]', name)[0]
@@ -22,7 +23,10 @@ def github():
     "file name -> {(size, checksum)} on GitHub now, and the file names a tracker says are published"
     have, pub = {}, set()
     for repo, branch in dict.fromkeys(places()):
-        t = json.loads(get(f'https://api.github.com/repos/{repo}/git/trees/{branch}?recursive=1'))
+        try: t = json.loads(get(f'https://api.github.com/repos/{repo}/git/trees/{branch}?recursive=1'))
+        except urllib.error.HTTPError as e:
+            if e.code == 404: continue   # that repository or branch has been deleted (ZL 31 Dec: one week at a time)
+            raise
         if t.get('truncated'): raise RuntimeError(f'GitHub only listed part of {repo} {branch}')
         paths = {x['path'] for x in t['tree']}
         for x in t['tree']:
@@ -65,7 +69,7 @@ def plan(D):
     "(what can go: [(id, size, [paths, the top one last])], what stays though it is posted: [(name, why)])"
     top = os.path.dirname(D); have, pub = github(); P = pub | posted(); want = {}; now = time.time()
     for n in P: want.setdefault(rid(n), []).append(n)
-    why = needed(D); groups = {}
+    why = needed(D); groups = {}; again = {w for l in lines('gpu', 'rebuildable.txt') for w in l.split()}
     for at, dirs, files in os.walk(top):
         dirs[:] = [d for d in dirs if d not in SKIP]
         for f in files:
@@ -76,12 +80,13 @@ def plan(D):
         paths.sort(key=lambda p: (-p.count(os.sep), p)); i = rid(os.path.basename(paths[-1])); name = os.path.relpath(paths[-1], top)
         if not any(os.path.basename(p) in P or re.search(r'-0-prime\.mp4$', p) for p in paths): continue   # a variation, or another reel with the same number
         blobs = {b for n in want[i] for b in have.get(n, ())}
-        if not blobs: stay.append((name, 'not on GitHub')); continue
-        if s.st_size not in {b[0] for b in blobs}: stay.append((name, 'another version than the one on GitHub')); continue
+        safe = i in again
+        if not blobs and not safe: stay.append((name, 'not on GitHub, and not on the list of reels that can be drawn again')); continue
+        if not safe and s.st_size not in {b[0] for b in blobs}: stay.append((name, 'another version than the one on GitHub')); continue
         if i in why: stay.append((name, why[i])); continue
         if now - s.st_mtime < DAY: stay.append((name, 'made less than a day ago')); continue
         if s.st_nlink > len(paths): stay.append((name, 'it has a link in another folder, so deleting it would free nothing')); continue
-        if (s.st_size, sha(paths[-1])) not in blobs: stay.append((name, 'another version than the one on GitHub')); continue
+        if not safe and (s.st_size, sha(paths[-1])) not in blobs: stay.append((name, 'another version than the one on GitHub')); continue
         go.append((i, s.st_size, paths))
     return sorted(go), sorted(stay)
 def clear(go, top):
