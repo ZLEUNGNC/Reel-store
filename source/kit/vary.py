@@ -188,7 +188,7 @@ def start(D):   # from core/make.py: carry on with the list in the background, u
     log = open(os.path.join(os.path.dirname(os.path.abspath(D)), '_variations_log.txt'), 'a', encoding='utf-8')
     subprocess.Popen([PY, 'kit/vary.py', '--backlog', os.path.abspath(D)], cwd=R, stdin=subprocess.DEVNULL, stdout=log, stderr=log, **({'creationflags': subprocess.BELOW_NORMAL_PRIORITY_CLASS} if os.name == 'nt' else {}))
     return 'carrying on with the variations list in the background (finished/_variations_log.txt)'
-def backlog(D, ROOM=15e9, AT=int(os.environ.get('VARYS') or 5)):
+def backlog(D, ROOM=15e9, QUEUE=20e9, AT=int(os.environ.get('VARYS') or 5)):
     global hold
     say = lambda m: print(time.strftime('%H:%M:%S'), m, flush=True); quit_ = threading.Event(); tried = {}
     def beat():
@@ -200,14 +200,14 @@ def backlog(D, ROOM=15e9, AT=int(os.environ.get('VARYS') or 5)):
             time.sleep(5)
         if state[0]: state[0] = False; say('carrying on')
     t0 = time.time(); made = 0; open_ = []; ver = os.path.getmtime(__file__); new = lambda: os.path.getmtime(__file__) != ver   # this file changed: finish what is open and start again with the new one
-    import ship; post = ThreadPoolExecutor(1); sent = []   # uploads, one at a time, next to the making
+    import ship; post, look = ThreadPoolExecutor(1), ThreadPoolExecutor(1); sent = []; full = [0]   # uploads, one at a time, and checks, both next to the making
     def send(ids=None):
         try: ship.send(D, ids, say)
         except Exception as e: say('ship failed: ' + str(e)[-300:])
     def finish(i):   # the same report and picture sheet as the window's own jobs (kit/check.py), in variations/_check, before anything leaves
         try: import check; V = os.path.join(D, 'variations'); rep = check.check(V, {os.path.basename(p)[:-4]: p for p in sorted(glob.glob(os.path.join(V, i, '*.mp4'))) if '.part.' not in p}, i); say(f'{i} check: ' + ('; '.join(l for l in rep if not l.endswith(' ok')) or f'all {len(rep)} ok'))
         except Exception as e: say(f'{i} check failed: ' + str(e)[-200:]); return   # stays here until somebody has looked
-        send([i])
+        sent.append(post.submit(send, [i]))
     try:
         sent.append(post.submit(send))
         with ThreadPoolExecutor(AT) as ex:
@@ -216,9 +216,13 @@ def backlog(D, ROOM=15e9, AT=int(os.environ.get('VARYS') or 5)):
                 if shutil.disk_usage(D).free < ROOM:
                     if any(not f.done() for f in sent): time.sleep(10); continue   # uploads are making room
                     say('STOPPED: less than 15 GB free on this disk'); break
-                if L and len(open_) < 3:   # three reels at a time, so there is always something to hand out
+                if L and len(open_) < 3 and any(not f.done() for f in sent) and sum(os.path.getsize(w[2]) for w in ship.waiting(D) if os.path.exists(w[2])) > QUEUE:   # drawing is faster than the internet line (29 Mbps up, ZL 31 Dec)
+                    if not full[0]: full[0] = 1; say(f'waiting for uploads: {QUEUE / 1e9:.0f} GB of variations are still to go up')
+                    if not open_: time.sleep(10); continue
+                elif L and len(open_) < 3:   # three reels at a time, so there is always something to hand out
                     i, ks = L[0]
                     for k in ks: tried[i, k] = 1
+                    full[0] = 0
                     try: r = run(i, D, ks, ex)
                     except Exception as e: say(f'{i}: FAILED {str(e)[-300:]}'); continue
                     if r and isinstance(r[0], str): say(r[0])
@@ -229,9 +233,9 @@ def backlog(D, ROOM=15e9, AT=int(os.environ.get('VARYS') or 5)):
                     if all(f.done() for f in q[1]):
                         for m in (m for f in q[1] for m in f.result()): made += ' made in ' in m; say(m)
                         shutil.rmtree(os.path.join(R, 'build', 'tmp', f'vary_{q[0]}'), ignore_errors=True); open_.remove(q)
-                        sent.append(post.submit(finish, q[0])); say(f'{q[0]} done, {len(left(D))} reels left, {made} videos in {(time.time() - t0) / 60:.0f} minutes')
+                        sent.append(look.submit(finish, q[0])); say(f'{q[0]} done, {len(left(D))} reels left, {made} videos in {(time.time() - t0) / 60:.0f} minutes')
                 time.sleep(2)
-        post.shutdown(wait=True)
+        look.shutdown(wait=True); post.shutdown(wait=True)
         say('starting again with the new version of vary.py' if new() else f'finished: {made} videos made, {len(left(D))} reels still have something missing')
     finally:
         quit_.set(); time.sleep(.5)
