@@ -47,7 +47,7 @@ def lengths(p):
 SLOW = threading.Lock()   # reels the card can't draw (the mog battle freeze) go through the processor, one at a time
 def draw(j, k, v, env):
     try:
-        with CARD: return sh(['node', 'gpu/draw.mjs', 'video', j, v], **env)
+        with CARD: return sh(['node', 'gpu/draw.mjs', 'video', j, v], **{'PRESET': 'p4', **env})
     except RuntimeError as e:
         if 'black and white moment' not in str(e): raise
     with SLOW:
@@ -64,7 +64,7 @@ def own_mirror(i):
     return False
 def own_font(i):
     "does the reel write its words on sheets it keeps (the exam papers)? Those keep the font they were first written in, so the font version needs its own drawing"
-    p = os.path.join(R, 'reels', 'olymp', f'{i}.mjs'); return os.path.exists(p) and bool(re.search(r"measureText|_ol05|_paper|createCanvas|\bonce\(", open(p, encoding='utf-8').read()))
+    p = os.path.join(R, 'reels', 'olymp', f'{i}.mjs'); return os.path.exists(p) and bool(re.search(r"_ol05", open(p, encoding='utf-8').read()))
 def own(i, k): return own_mirror(i) if k == 1 else own_font(i)
 def encoder(dur, bitrate=60000):
     "how numbers 3 and 7 are saved: by the graphics card on the laptop"
@@ -107,7 +107,7 @@ def group(ks, i, prime, src, D, tmp, outs):
         if any(not os.path.exists(os.path.join(R, 'voices', 'fish', f + '.mp3')) for l in s['lines'] for f in l['files']): return 'skipped: its new lines are not recorded yet'
         sh([PY, 'core/voice.py', 'build', j]); sh([PY, 'core/sound.py', 'mix', j, cues(j), wav]); draw(j, 4, v, {})
         if not teased(i): return mux(v, wav, outs[4])
-        mux(v, wav, base); return tease(4, j, base)
+        mux(v, wav, base); return tease(4, j, base, PRESET='p4')
     # 1 and 6: the scene is worked out once and drawn twice (gpu/draw.mjs multi). core/make.py may have drawn them together with the reel itself
     v = {k: os.path.join(tmp, f'{k}.v.mp4') for k in ks}; ready = {k: os.path.join(R, 'build', 'tmp', 'multi', f'{i}.{MODE[k]}.mp4') for k in ks}
     got = [k for k in ks if os.path.exists(ready[k]) and os.path.getmtime(ready[k]) > os.path.getmtime(src) - 3600 and abs(teaser.probe(ready[k])[0] - teaser.probe(src)[0]) < .15]
@@ -123,7 +123,7 @@ def group(ks, i, prime, src, D, tmp, outs):
         if k not in share: draw(i, k, v[k], {'VARY': MODE[k]})
     for k in ks:
         if not teased(i): mux(v[k], prime, outs[k]); continue
-        base = os.path.join(tmp, f'{k}.mp4'); mux(v[k], src, base); tease(k, i, base, *([prime] if k == 1 and t0 else []), VARY=MODE[k])
+        base = os.path.join(tmp, f'{k}.mp4'); mux(v[k], src, base); tease(k, i, base, *([prime] if k == 1 and t0 else []), VARY=MODE[k], PRESET='p4')   # p4: as gpu/draw.mjs saves the variations, so the new end fits on
     for k in got: os.remove(ready[k])
 MODE = {1: 'mirror', 6: 'font'}; CARD = threading.Semaphore(int(os.environ.get('VARY_GPUS') or 3))
 def ending(k, j, base, out, tmp, *done, **env):

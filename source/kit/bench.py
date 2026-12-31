@@ -24,7 +24,7 @@ def ff(name, n, args, pre=()):
     say(f'{name:34} x{n}: {N * n / s:6.0f} pictures a second in all{mb} {bad}')
 out = os.path.join(TMP, 'x@.mp4'); Q = lambda p, *m: ['-c:v', 'h264_nvenc', '-preset', p, '-tune', 'hq', '-rc', 'vbr', '-cq', '23', '-b:v', '0', '-maxrate', '60000k', '-bufsize', '120000k', '-spatial-aq', '1', '-profile:v', 'high', *m]
 FULL = ['-temporal-aq', '1', '-rc-lookahead', '20', '-bf', '3', '-pix_fmt', 'yuv420p']; CU = ['-hwaccel', 'cuda', '-hwaccel_output_format', 'cuda']
-DO = os.environ.get('BENCH_DO') or 'multi'   # video, draw, preview, multi
+DO = os.environ.get('BENCH_DO') or 'how'   # video, draw, preview, multi, how
 if 'video' in DO:
     say('--- reading and saving video'); ff('read on the processor', 1, ['-f', 'null', '-']); ff('read on the card', 1, ['-f', 'null', '-'], CU)
     for n in (1, 3): ff('x264 medium crf18 (filters now)', n, ['-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', out])
@@ -61,4 +61,23 @@ if 'multi' in DO:   # the reel, its mirrored and its other-font version from one
     for n in (2, 3, 4, 6):
         stop, U = threading.Event(), []; th = threading.Thread(target=smi, args=(stop, U)); th.start(); s, r = par(n, lambda k: many(MIX[k], k)); stop.set(); th.join()
         say(f'three versions x{n} side by side: {3 * N * n / s:4.0f} pictures a second with starting, {sum(q["fps"] for q in r)} without, ms {r[0]["ms"]}, card (draw% save% read% MHz W MB): {U[len(U) // 2] if U else ""}')
+if 'how' in DO:   # what makes three drawing programs with ffmpeg next to them slower than three without: Windows saving power, the pipe, or the saving itself?
+    N = 400; say('--- does p4 look worse than p6? (against the finished reel, 1 = the same)')
+    for i in ('QQ504', 'QQ502', 'QQ520'):
+        f = glob.glob(os.path.join(OUT, '_teaser_src', f'{i}-*.mp4'))[0]
+        for p in ('p6', 'p4'):
+            o = os.path.join(TMP, f'q{p}.mp4'); sh(['ffmpeg', '-v', 'error', '-y', '-ss', '8', '-i', f, '-frames:v', '300', '-an', *Q(p), *FULL, o])
+            e = sh(['ffmpeg', '-y', '-i', o, '-ss', '8', '-i', f, '-frames:v', '300', '-lavfi', 'ssim', '-f', 'null', '-'])[2]; say(f'{i} {p}: SSIM {e.split("All:")[-1].split()[0]}, {os.path.getsize(o) / 1e6:.1f} MB for 10 seconds')
+    say('--- three versions in one pass, mirrored and font saved with p4')
+    def many(i, k, **env):
+        c, o, e = sh(['node', 'gpu/draw.mjs', 'multi', i, json.dumps({m: os.path.join(TMP, f'm{k}{m}.mp4') for m in ('prime', 'mirror', 'font')})], FRAMES=str(N), TIMES='1', **env)
+        try: return json.loads(o.strip().splitlines()[-1])
+        except Exception: return {'fps': 0, 'ms': (e or o)[-300:], 'start': 0}
+    for n, env in ((2, {}), (2, {'FULL': '1'}), (3, {'FULL': '1'}), (4, {'FULL': '1'})):
+        stop, U = threading.Event(), []; th = threading.Thread(target=smi, args=(stop, U)); th.start(); s, r = par(n, lambda k: many(['QQ504', 'NB05', 'QQ520', 'QQ509'][k], k, **env)); stop.set(); th.join()
+        say(f'x{n} {env}: {sum(q["fps"] for q in r)} a second, ms {r[0]["ms"]}, card (draw% save% read% MHz W MB): {U[len(U) // 2] if U else ""}')
+    say('--- power saving and the pipe')
+    for save in ('none', 'null', 'gpu'):
+        for name, env in (('as now', {}), ('full speed', {'FULL': '1'}), ('full speed + tcp', {'FULL': '1', 'WIRE': 'tcp'})) if save != 'none' else (('as now', {}), ('full speed', {'FULL': '1'})):
+            s, r = par(3, lambda k: draw(['QQ504', 'NB05', 'QQ520'][k], save, k, **env)); say(f'x3 {save:5} {name:17}: {sum(q["fps"] for q in r):4} a second, ms {r[0]["ms"]} {r[0]["start"] if not r[0]["fps"] else ""}')
 say('done')
