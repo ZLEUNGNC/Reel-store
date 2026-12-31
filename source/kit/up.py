@@ -123,20 +123,25 @@ def auto(made, rep, qr=None, home=None):
       cd quant-reels; git sparse-checkout set --no-cone /README.md /tracker.csv /captions.txt; git checkout quant-reels; git push --dry-run origin quant-reels
     (the last command opens the GitHub sign-in once; Git keeps it in Windows' credential store)"""
     qr = qr or os.environ.get('QR') or os.path.join(os.path.expanduser('~'), 'quant-reels')
-    if not os.path.isdir(os.path.join(qr, '.git')): return ['not set up (no quant-reels clone in ' + qr + ')']
+    have = os.path.isdir(os.path.join(qr, '.git'))
+    if not have and not hosts(): return ['not set up (no quant-reels clone in ' + qr + ')']
     def ready(d, branch):   # newest state of a clone -> the names of the videos in it
         g = lambda *a: subprocess.run(['git', '-C', d, *a], capture_output=True, text=True, encoding='utf-8')
         g('config', 'user.name', 'reel factory'); g('config', 'user.email', '329737009+ZLEUNGNC@users.noreply.github.com')
         g('config', 'credential.interactive', 'false')   # never wait for a sign-in window in the middle of a job
         g('pull', '-q', '--rebase', 'origin', branch); return {x.rsplit('/', 1)[-1]: x.rsplit('/', 1)[0] for x in g('ls-tree', '-r', '-z', '--name-only', 'HEAD').stdout.split('\0') if '/' in x}   # video -> its folder
     ok = {l.split()[0] for l in rep if l.endswith(' ok')}; L = listed(); out = []; H = hosts(); good = {i: p for i, p in made.items() if i in ok}
-    old = ready(qr, 'quant-reels'); A = {i: p for i, p in good.items() if os.path.basename(p) in old}   # a reel stays where it already is, so its link never changes
+    old = ready(qr, 'quant-reels') if have else {}; moved = {}   # a reel stays where it already is, so its link never changes. In a week's repository too: there, because Reel-store is going (31 Dec)
+    for name in H:
+        d, _ = week(H[name], home); there = ready(d, 'main') if d else {}; moved.update({i: (H[name], there[os.path.basename(p)]) for i, p in good.items() if os.path.basename(p) in there})
+    A = {i: p for i, p in good.items() if os.path.basename(p) in old and i not in moved}
     rest = {i: p for i, p in good.items() if i not in A}; jobs = [[A, qr, 'quant-reels', None, 'Reel-store']]
     if not H: A.update({i: p for i, p in rest.items() if i in L})
     elif rest:
         P = places(); to = {}
         for i, p in rest.items():
             w, folder = P.get(i, (None, None)); name = H.get(w) if w else list(H.values())[-1]   # its own week's repository. A reel in the bank goes to the newest one
+            if i in moved: name, folder = moved[i]
             if folder and name: to.setdefault(name, {})[i] = folder
             elif i in L: out.append(f"{i} waits on the laptop: {'gpu/host.txt has no repository for the ' + w if w else 'it is in no week and not in the bank (kit/weeks)'}")
         for name, F in to.items():
