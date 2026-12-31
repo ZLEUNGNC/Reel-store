@@ -13,7 +13,7 @@ S = {s['id']: s for s in json.load(open('reels/scripts.json', encoding='utf-8'))
 try:   # variants cut from finished reels (kit/cut.py, reels/cuts.txt) aren't drawn: the step after drawing makes them
     sys.path.insert(0, 'kit'); import cut as _cut; CUT = _cut.IDS(); ids = [i for i in ids if i not in CUT]
 except Exception: CUT = set()
-VARY = [i for i in ids if re.fullmatch(r'[A-Z]*\d+[AB]?V[1-7]*', i)]; TOOLS = {'BENCH': 'bench', 'POWER': 'power', 'GITCLEAN': 'gitclean', 'CLEAN': 'clean'}; BENCH = [k for k in TOOLS if k in ids]; ids = [i for i in ids if i not in VARY and i != 'VARY' and i not in TOOLS]   # QQ501V: seven variants of the finished QQ501 (kit/vary.py)
+VARY = [i for i in ids if re.fullmatch(r'[A-Z]*\d+[AB]?V[1-7]*', i)]; TOOLS = {'BENCH': 'bench', 'POWER': 'power', 'GITCLEAN': 'gitclean', 'CLEAN': 'clean', 'ACCESS': 'access'}; BENCH = [k for k in TOOLS if k in ids]; ids = [i for i in ids if i not in VARY and i != 'VARY' and i not in TOOLS]   # QQ501V: seven variants of the finished QQ501 (kit/vary.py)
 def renderer():   # the native renderer must run and draw the same picture as the portable one, else use the portable one
     import numpy as np
     got = {}
@@ -75,7 +75,7 @@ def one(i):
     except subprocess.CalledProcessError as e: return i, 'FAILED ' + ((e.stderr or b'') if isinstance(e.stderr, (bytes, type(None))) else e.stderr.encode()).decode(errors='replace')[-600:]
 if __name__ == '__main__':
     if 'RAST' not in os.environ: os.environ['RAST'] = renderer()
-    T0 = time.time()   # videos written from now on are this job's: copied and checked at the end (kit/stage.py, kit/check.py)
+    import made; COMMIT = made.commit(); T0 = time.time()   # videos written from now on are this job's: copied and checked at the end (kit/stage.py, kit/check.py)
     print(f'{len(ids)} reel{"s" if len(ids) != 1 else ""}, {os.environ["RAST"]} renderer', flush=True); bad = []; n = 0; todo = [i for i in ids if '--force' in sys.argv or i not in S or not os.path.exists(f"{OUT}/{i}-{S[i]['slug']}.mp4")]
     if todo and not os.environ.get('PREVIEW'):
         t = time.time(); P = precheck.check(todo, S, M, W); bad = [i for i in todo if P[i]]
@@ -109,6 +109,8 @@ if __name__ == '__main__':
         except Exception as e: print('variation step failed:', str(e)[-300:], flush=True)
     try:   # plain copies of the videos listed in gpu/stage.txt, for checking from the cloud (kit/stage.py)
         import stage, check; MADE = check.made_since(OUT, T0)
+        try: made.note(os.path.join(OUT, '_made.json'), {i: {'finished': COMMIT, **({'drawn': COMMIT} if i in todo and i not in bad else {})} for i in MADE} if COMMIT else {})   # which version of the code made it (kit/made.py)
+        except Exception as e: print('could not note the code version:', str(e)[-200:], flush=True)
         for x in stage.stage(OUT, MADE): print('stage:', x, flush=True)
     except Exception as e: print('stage step failed:', str(e)[-300:], flush=True); MADE = {}
     try:   # the laptop checks its own work: a short report and picture sheets in finished/_check (kit/check.py)

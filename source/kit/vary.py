@@ -18,7 +18,7 @@ Only number 4 needs somebody to write something. Everything else is code on this
 import glob, json, os, re, shutil, subprocess, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(R, 'kit')); PY = sys.executable
-import fast, teaser
+import fast, made as code, teaser
 SPEED, ZOOM, GAMMA = 1.1, 1.05, 1.18
 MUSIC = [('lofi', 'lofi*.6'), ('house', 'house*.5'), ('heist', 'heist*.6')]   # quant reels: the first one that isn't what the prime reel has
 ZOOMS = {'QQ505': 1.02, 'QQ513': 1.02, 'QQ519': 1.02, 'QQ524': 1.02}   # these have words close to the side
@@ -143,7 +143,7 @@ def run(i, D, ks=None, ex=None):   # ex: a shared pool (backlog), which gets the
     except OSError: shutil.copyfile(prime, p0)
     sh([PY, 'core/voice.py', 'build', i]); cues(i)
     def go(g):   # g: numbers that are made together
-        hold(); t = time.time(); out = {k: os.path.join(to, f'{i}-{k}-{NAMES[k]}.mp4') for k in g}; part = {k: p[:-4] + '.part.mp4' for k, p in out.items()}; name = f"{i}-{'+'.join(map(str, g))}"
+        hold(); t = time.time(); at = code.commit(); out = {k: os.path.join(to, f'{i}-{k}-{NAMES[k]}.mp4') for k in g}; part = {k: p[:-4] + '.part.mp4' for k, p in out.items()}; name = f"{i}-{'+'.join(map(str, g))}"
         if set(g) & {1, 5, 6} and not src: return [f'{name}: skipped, the reel without its preview is not in _teaser_src']
         for n in range(2):
             try:
@@ -153,6 +153,7 @@ def run(i, D, ks=None, ex=None):   # ex: a shared pool (backlog), which gets the
                     a, b = lengths(p)
                     if abs(a - b) >= .15: raise RuntimeError(f'picture {a:.2f}s and sound {b:.2f}s do not match')
                 for k in g: os.replace(part[k], out[k])
+                if at: code.note(os.path.join(to, '_made.json'), {os.path.basename(out[k]): at for k in g})   # which version of the code made it
                 return [f'{os.path.basename(out[k])} ({teaser.probe(out[k])[0]:.1f}s) made in {time.time() - t:.0f}s' + (f' with number {g[0]}' if k != g[0] else '') for k in g]
             except Exception as e: err = f'{name}: FAILED {str(e)[-300:]}'
             if len(g) > 1: return [err + ' (trying them one by one)'] + [m for k in g for m in go([k])]

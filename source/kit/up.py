@@ -34,24 +34,29 @@ def upload(files, qr, log=print, pull=False, branch='quant-reels', where=None):
     push(); return done
 
 def seconds(p): return float(json.loads(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'json', p], capture_output=True, text=True).stdout)['format']['duration'])
-def lengths(text, dur):
+def lengths(text, dur, com=None):
     """tracker.csv's text (UTF-8 with a mark at the start, Windows line ends) with the length column filled in for {id: seconds}.
+    com {id: commit}: the version of the code that made it, in a "commit" column that is added if it isn't there (kit/made.py).
     Returns (new text, [ids changed], [ids without a row]). Nothing else in the file changes"""
     import csv, io
     rows = list(csv.reader(io.StringIO(text.lstrip('\ufeff'), newline=''))); n = rows[0].index('length'); seen = set(); ch = []
+    if com and 'commit' not in rows[0]: rows = [r + [''] * (len(rows[0]) - len(r)) + ['' if k else 'commit'] if r else r for k, r in enumerate(rows)]
+    m = rows[0].index('commit') if com else None
     for r in rows[1:]:
         if r and r[0] in dur:
             seen.add(r[0]); v = f'{round(dur[r[0]])}s'
-            if r[n] != v: r[n] = v; ch.append(r[0])
+            if r[n] != v or com and com.get(r[0], r[m]) != r[m]:
+                r[n] = v; ch.append(r[0])
+                if com: r[m] = com.get(r[0], r[m])
     o = io.StringIO(newline=''); csv.writer(o, lineterminator='\r\n').writerows(rows); return ('\ufeff' if text.startswith('\ufeff') else '') + o.getvalue(), ch, sorted(set(dur) - seen)
-def tracker(files, qr, branch='quant-reels'):
+def tracker(files, qr, branch='quant-reels', com=None):
     "the lengths of the videos just uploaded, straight into tracker.csv, in a commit of its own (ZL 30 Dec 23:07). Works from the newest tracker each time, so it never undoes somebody else's edit"
     g = lambda *a: subprocess.run(['git', '-C', qr, *a], capture_output=True, text=True); dur = {i: seconds(p) for i, p in files.items()}; f = os.path.join(qr, 'tracker.csv'); err = ''
     for k in range(4):
         r = g('pull', '-q', '--rebase', 'origin', branch)
         if r.returncode: g('rebase', '--abort'); return ['tracker: not updated, could not get the newest one: ' + r.stderr[-160:]]
         if not os.path.exists(f): return ['tracker: there is no tracker.csv in ' + os.path.basename(qr)]
-        with open(f, encoding='utf-8', newline='') as h: new, ch, no = lengths(h.read(), dur)
+        with open(f, encoding='utf-8', newline='') as h: new, ch, no = lengths(h.read(), dur, com)
         note = [f"tracker: no row yet for {' '.join(no)}"] if no else []
         if not ch: return ['tracker: lengths were right already'] * (len(no) < len(dur)) + note
         with open(f, 'w', encoding='utf-8', newline='') as h: h.write(new)
@@ -110,6 +115,8 @@ def weekly(name, d, files, at, out):
         try: ship.github(name, {f'{at[i]}/{os.path.basename(files[i])}': files[i] for i in part}, url, 'Reels'); done += part; out.append(f"{time.strftime('%H:%M:%S')} pushed {len(part)} {size // 10**6} MB {' '.join(part)}")
         except Exception as e: out.append(f"{name}: not uploaded: {' '.join(part + L)}: {str(e)[-200:]}"); break
     return done
+def commits(files):
+    import made; return made.of(os.path.dirname(next(iter(files.values()))), files)
 def auto(made, rep, qr=None, home=None):
     """made: {id: path} from this job; rep: kit/check.py's report lines. One-time setup on the laptop (PowerShell):
       cd ~; git clone --filter=blob:none --no-checkout --single-branch -b quant-reels https://github.com/ZLEUNGNC/Reel-store quant-reels
@@ -147,7 +154,7 @@ def auto(made, rep, qr=None, home=None):
             done = upload(files, d, log=lambda m: out.append(m), pull=True, branch=branch)
             subprocess.run(['git', '-C', d, 'sparse-checkout', 'reapply'], capture_output=True)   # the copies leave the clone again once they're on GitHub
         out.append(f"{len(done)} of {len(files)} uploaded to GitHub ({name})")
-        try: out += tracker({i: files[i] for i in done}, d, branch)
+        try: out += tracker({i: files[i] for i in done}, d, branch, commits(files) if at else None)
         except Exception as e: out.append('tracker: not updated: ' + str(e)[-200:])
     return out
 

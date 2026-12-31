@@ -27,7 +27,7 @@ def line(i, p, LO):
     if v['r_frame_rate'] not in (['15/1'] if i in LO else ['30/1', '33/1'] if i.endswith('-2-speed') else ['30/1']): b.append(v['r_frame_rate'])
     if v.get('pix_fmt') != 'yuv420p': b.append(str(v.get('pix_fmt')))
     if abs(dv - da) > .15: b.append(f'picture {dv:.2f}s sound {da:.2f}s')
-    if not 30 < dv < 120: b.append(f'{dv:.0f}s long')
+    if not (27 if i.endswith('-2-speed') else 30) < dv < 120: b.append(f'{dv:.0f}s long')
     if os.path.getsize(p) > 99e6: b.append('over 99 MB')
     teased = j.get('format', {}).get('tags', {}).get('comment') == 'teased'
     return f"{i} {dv:.1f}s {os.path.getsize(p) / 1e6:.0f}MB{' teased' if teased else ''} " + (' | '.join(b) or 'ok'), dv, teased

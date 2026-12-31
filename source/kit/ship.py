@@ -56,7 +56,7 @@ def github(repo, files, url=None, what='Variations'):
     finally: wipe(tmp)
 def send(D, reels=None, say=print, urls=None):
     "uploads what is waiting (of these reels) and deletes it here"
-    import check, up, sort
+    import check, made, up, sort
     with LOCK:
         to = places_(); W = [w for w in waiting(D) if reels is None or w[0] in reels]
         if not W: return
@@ -78,7 +78,7 @@ def send(D, reels=None, say=print, urls=None):
                 t = time.time()
                 try: ok = github(name, part, (urls or {}).get(name))
                 except Exception as e: say(f'ship: {name}: not uploaded, {len(part) + len(L)} stay here: {str(e)[-250:]}'); break
-                note(D, {os.path.basename(p): {'to': dest, 'sha': s, 'size': os.path.getsize(p), 'at': time.strftime('%Y-%m-%d %H:%M')} for p, s in ok.items()}); gone = 0
+                note(D, {os.path.basename(p): {'commit': made.read(os.path.join(os.path.dirname(p), '_made.json')).get(os.path.basename(p), ''), 'to': dest, 'sha': s, 'size': os.path.getsize(p), 'at': time.strftime('%Y-%m-%d %H:%M')} for p, s in ok.items()}); gone = 0
                 for p in ok:
                     try: os.remove(p); gone += 1
                     except OSError as e: say(f'ship: {os.path.basename(p)} is online but could not be deleted here ({e.strerror})')
