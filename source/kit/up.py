@@ -97,6 +97,19 @@ def try_host(home=None, url=None):
         if r.returncode: out.append(f'{name}: this computer may not push to it: {r.stderr[-200:]}'); continue
         open(ok, 'a').write(name + '\n'); out.append(f'{name}: ready, this computer can upload to it')
     return out
+def weekly(name, d, files, at, out):
+    "to a week's repository, without leaving a second copy of the videos in a clone here (kit/ship.py). Returns the ids that are there"
+    import ship
+    url = subprocess.run(['git', '-C', d, 'remote', 'get-url', 'origin'], capture_output=True, text=True).stdout.strip(); done = []; L = []
+    for i, p in files.items():
+        if os.path.getsize(p) >= LIMIT: out.append(f'{i} not uploaded: {os.path.getsize(p) / 1e6:.0f} MB is over the 99 MB GitHub takes')
+        else: L.append(i)
+    while L:
+        part, size = [], 0
+        while L and (not part or size + os.path.getsize(files[L[0]]) < ship.BATCH): i = L.pop(0); part.append(i); size += os.path.getsize(files[i])
+        try: ship.github(name, {f'{at[i]}/{os.path.basename(files[i])}': files[i] for i in part}, url, 'Reels'); done += part; out.append(f"{time.strftime('%H:%M:%S')} pushed {len(part)} {size // 10**6} MB {' '.join(part)}")
+        except Exception as e: out.append(f"{name}: not uploaded: {' '.join(part + L)}: {str(e)[-200:]}"); break
+    return done
 def auto(made, rep, qr=None, home=None):
     """made: {id: path} from this job; rep: kit/check.py's report lines. One-time setup on the laptop (PowerShell):
       cd ~; git clone --filter=blob:none --no-checkout --single-branch -b quant-reels https://github.com/ZLEUNGNC/Reel-store quant-reels
@@ -129,8 +142,10 @@ def auto(made, rep, qr=None, home=None):
     for i in sorted(set(made) - {i for J in jobs for i in J[0]}): out.append(f'{i}: kept on the laptop' + ('' if i in ok else ' (its check failed)'))
     for files, d, branch, at, name in jobs:
         if not files: continue
-        done = upload(files, d, log=lambda m: out.append(m), pull=True, branch=branch, where=at)
-        subprocess.run(['git', '-C', d, 'sparse-checkout', 'reapply'], capture_output=True)   # the copies leave the clone again once they're on GitHub
+        if at: done = weekly(name, d, files, at, out)
+        else:
+            done = upload(files, d, log=lambda m: out.append(m), pull=True, branch=branch)
+            subprocess.run(['git', '-C', d, 'sparse-checkout', 'reapply'], capture_output=True)   # the copies leave the clone again once they're on GitHub
         out.append(f"{len(done)} of {len(files)} uploaded to GitHub ({name})")
         try: out += tracker({i: files[i] for i in done}, d, branch)
         except Exception as e: out.append('tracker: not updated: ' + str(e)[-200:])

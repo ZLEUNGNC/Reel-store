@@ -29,7 +29,7 @@ def waiting(D):
 def wipe(d):   # git's files are read-only on Windows
     def again(f, p, _): os.chmod(p, stat.S_IWRITE); f(p)
     if os.path.exists(d): shutil.rmtree(d, onerror=again)
-def github(repo, files, url=None):
+def github(repo, files, url=None, what='Variations'):
     "files: {path there: path here}. Uploads them in one commit. Returns {path here: checksum} once GitHub has that commit. A name that is already there is replaced where it is"
     tmp = os.path.join(R, 'build', 'tmp', 'ship_' + re.sub(r'\W', '_', repo)); wipe(tmp); env = {**os.environ, 'GIT_TERMINAL_PROMPT': '0', 'GIT_INDEX_FILE': os.path.join(tmp, 'ship.index')}
     def g(*a, inp=None):
@@ -46,7 +46,7 @@ def github(repo, files, url=None):
             if head: G('fetch', '-q', '--depth', '1', '--filter=blob:none', 'origin', 'main'); G('read-tree', head)
             at = {x.rsplit('/', 1)[-1]: x for x in (G('ls-tree', '-r', '-z', '--name-only', head).split('\0') if head else []) if x}
             G('update-index', '-z', '--add', '--index-info', inp=''.join(f'100644 {sha[p]}\t{at.get(os.path.basename(p), there)}\0' for there, p in files.items()))
-            c = G('commit-tree', G('write-tree', '--missing-ok'), *(['-p', head] if head else []), '-m', 'Variations: ' + ' '.join(os.path.basename(p)[:-4] for p in files.values()))
+            c = G('commit-tree', G('write-tree', '--missing-ok'), *(['-p', head] if head else []), '-m', what + ': ' + ' '.join(os.path.basename(p)[:-4] for p in files.values()))
             try: G('push', '-q', 'origin', f'{c}:refs/heads/main'); break
             except RuntimeError:   # somebody else pushed in between, or the line dropped
                 if n == 3: raise
