@@ -187,7 +187,7 @@ def start(D):   # from core/make.py: carry on with the list in the background, u
     log = open(os.path.join(os.path.dirname(os.path.abspath(D)), '_variations_log.txt'), 'a', encoding='utf-8')
     subprocess.Popen([PY, 'kit/vary.py', '--backlog', os.path.abspath(D)], cwd=R, stdin=subprocess.DEVNULL, stdout=log, stderr=log, **({'creationflags': subprocess.BELOW_NORMAL_PRIORITY_CLASS} if os.name == 'nt' else {}))
     return 'carrying on with the variations list in the background (finished/_variations_log.txt)'
-def backlog(D, ROOM=15e9, AT=int(os.environ.get('VARYS') or 4)):
+def backlog(D, ROOM=15e9, AT=int(os.environ.get('VARYS') or 5)):
     global hold
     say = lambda m: print(time.strftime('%H:%M:%S'), m, flush=True); quit_ = threading.Event(); tried = {}
     def beat():
@@ -203,6 +203,10 @@ def backlog(D, ROOM=15e9, AT=int(os.environ.get('VARYS') or 4)):
     def send(ids=None):
         try: ship.send(D, ids, say)
         except Exception as e: say('ship failed: ' + str(e)[-300:])
+    def finish(i):   # the same report and picture sheet as the window's own jobs (kit/check.py), in variations/_check, before anything leaves
+        try: import check; V = os.path.join(D, 'variations'); rep = check.check(V, {os.path.basename(p)[:-4]: p for p in sorted(glob.glob(os.path.join(V, i, '*.mp4'))) if '.part.' not in p}, i); say(f'{i} check: ' + ('; '.join(l for l in rep if not l.endswith(' ok')) or f'all {len(rep)} ok'))
+        except Exception as e: say(f'{i} check failed: ' + str(e)[-200:]); return   # stays here until somebody has looked
+        send([i])
     try:
         sent.append(post.submit(send))
         with ThreadPoolExecutor(AT) as ex:
@@ -211,7 +215,7 @@ def backlog(D, ROOM=15e9, AT=int(os.environ.get('VARYS') or 4)):
                 if shutil.disk_usage(D).free < ROOM:
                     if any(not f.done() for f in sent): time.sleep(10); continue   # uploads are making room
                     say('STOPPED: less than 15 GB free on this disk'); break
-                if L and len(open_) < 2:   # two reels at a time, so there is always something to hand out
+                if L and len(open_) < 3:   # three reels at a time, so there is always something to hand out
                     i, ks = L[0]
                     for k in ks: tried[i, k] = 1
                     try: r = run(i, D, ks, ex)
@@ -224,10 +228,7 @@ def backlog(D, ROOM=15e9, AT=int(os.environ.get('VARYS') or 4)):
                     if all(f.done() for f in q[1]):
                         for m in (m for f in q[1] for m in f.result()): made += ' made in ' in m; say(m)
                         shutil.rmtree(os.path.join(R, 'build', 'tmp', f'vary_{q[0]}'), ignore_errors=True); open_.remove(q)
-                        try:   # the same report and picture sheet as the window's own jobs (kit/check.py), in variations/_check
-                            import check; V = os.path.join(D, 'variations'); rep = check.check(V, {os.path.basename(p)[:-4]: p for p in sorted(glob.glob(os.path.join(V, q[0], '*.mp4'))) if '.part.' not in p}, q[0]); say('check: ' + '; '.join(l for l in rep if not l.endswith(' ok')) if any(not l.endswith(' ok') for l in rep) else f'check: all {len(rep)} ok')
-                        except Exception as e: say('check failed: ' + str(e)[-200:])
-                        sent.append(post.submit(send, [q[0]])); say(f'{q[0]} done, {len(left(D))} reels left, {made} videos in {(time.time() - t0) / 60:.0f} minutes')
+                        sent.append(post.submit(finish, q[0])); say(f'{q[0]} done, {len(left(D))} reels left, {made} videos in {(time.time() - t0) / 60:.0f} minutes')
                 time.sleep(2)
         post.shutdown(wait=True)
         say('starting again with the new version of vary.py' if new() else f'finished: {made} videos made, {len(left(D))} reels still have something missing')
