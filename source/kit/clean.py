@@ -107,3 +107,5 @@ def run(D):
     return out
 if __name__ == '__main__':
     for x in run(sys.argv[1])[:1]: print('clean:', x, flush=True)
+    try: import inventory; inventory.run(sys.argv[1]); print('clean: old reel-making files listed in finished/_inventory.txt (nothing deleted)', flush=True)
+    except Exception as e: print('clean: inventory failed:', str(e)[-300:], flush=True)
