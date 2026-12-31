@@ -83,11 +83,12 @@ def together(i):
     for m in MODE.values():
         p = os.path.join(d, f'{i}.{m}.mp4')
         if os.path.exists(p): os.remove(p)   # from an earlier drawing
+    from flip import lines; wait = i in {x.split()[0] for x in lines('flip_wait.txt')}   # a mirrored version that needs a look first (kit/flip.py)
     for l in open(os.path.join(R, 'reels', 'vary_todo.txt'), encoding='utf-8'):
         w = l.split('#')[0].split()
         if w and w[0] == i:
             for k, m in MODE.items():
-                if (len(w) < 2 or str(k) in w[1]) and not own(i, k): out[m] = os.path.join(d, f'{i}.{m}.mp4')
+                if not (k == 1 and wait) and (len(w) < 2 or str(k) in w[1]) and not own(i, k): out[m] = os.path.join(d, f'{i}.{m}.mp4')
     return out
 def group(ks, i, prime, src, D, tmp, outs):
     "makes the variants ks, which share their work, into outs {number: path}. Gives a reason when one can't be made yet"

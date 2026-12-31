@@ -2,7 +2,9 @@
   python3 kit/flip.py                 every reel in reels/vary_todo.txt
   python3 kit/flip.py QQ527,LT10      these reels
   python3 kit/flip.py ok QQ527,LT10   their mirrored version has been seen and is right (after a fix, or because nothing was wrong)
-Run it before new reels go into reels/vary_todo.txt. Takes about 5 seconds a reel, no graphics card.
+Run it when a reel's scene and word timings are finished and before the laptop draws it: it doesn't need the video. Then put the reel in reels/vary_todo.txt, then draw.
+If something is noticed on the finished prime instead: write it in reels/flip_prime.txt, run this again, fix, `ok`, and queue IDV1 (IDV#2 remakes all seven after a prime is redrawn).
+Takes about 2 seconds a reel, no graphics card.
 
   script finds it   the prime check wrote it down   known   what happens
   no                no                              -       mirrored without a check

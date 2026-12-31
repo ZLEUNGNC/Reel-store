@@ -61,7 +61,7 @@ for (const id of ids.split(',')) {
     }
     if (!s.def.flat) { const plain = new Set(check(s, t => { clean(); s.frame(t, null, g); return take(); }).map(r => r.replace(/^[\d.\-]+s\s+/, ''))); for (const r of check(s, t => { clean(); s.frame(t, null, g); return flipWords(t); })) { const k = r.replace(/^[\d.\-]+s\s+/, '').replace(/off the left side/, 'off the side').replace(/off the right side/, 'off the side'); if (![...plain].some(p => p.replace(/off the (left|right) side/, 'off the side') === k)) note('labels ' + k, parseFloat(r) + .4, k); } }
     // number 6: do the captions and labels really get other lettering? (needs MULTI=1, as kit/flip.py runs it)
-    const all = Object.values(LET).reduce((a, b) => a + b, 0), sw = Object.entries(LET).filter(([n]) => GlobalFonts.has('v_' + (n === 'serif' ? 'Serif' : n))).reduce((a, [, b]) => a + b, 0); if (all && sw < all * .05) note('font', 1, `the new-font version changes only ${Math.round(100 * sw / all)}% of the letters: ${Object.keys(LET).join(', ')}`);
+    const all = Object.values(LET).reduce((a, b) => a + b, 0), sw = Object.entries(LET).filter(([n]) => GlobalFonts.has('v_' + (n === 'serif' ? 'Serif' : n))).reduce((a, [, b]) => a + b, 0); if (all && sw < all * (s.def.skin || id[0] === 'Q' ? .4 : .05)) note('font', 1, `the new-font version changes only ${Math.round(100 * sw / all)}% of the letters: ${Object.keys(LET).join(', ')}`);
   } catch (e) { note('error', 0, 'could not check: ' + String(e.message).slice(0, 200)); }
   out[id] = [...F.values()].sort((a, b) => a.t - b.t); if (!file) console.log(id, out[id].length ? ' LOOK  ' + out[id].map(r => `${r.t}s ${r.why}`).join(' | ') : ' fine');
 }
