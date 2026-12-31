@@ -6,7 +6,8 @@ A finished video goes only when ALL of this holds:
   3 not needed  its variations are made (reels/vary_todo.txt), its preview of the next reel is made and so is the preview that shows it,
                 cut variants of it are made, it isn't waiting in gpu/queue.txt, and it is more than a day old
 The sorted folders hold hard links to the same file, so every link goes, the top one last: if one is open in a player the reel stays whole.
-Never looks in _teaser_src, _stage or _check, and never outside the finished folder. If GitHub doesn't answer, nothing happens.
+The copy of a posted reel without its preview (_teaser_src) goes too, only if the reel is in rebuildable.txt.
+Never looks in _stage or _check, and never outside the finished folder. If GitHub doesn't answer, nothing happens.
 CLEAN in gpu/queue.txt runs it (CLEAN#2 again). gpu/clean_on.txt holds the file names ZL said yes to, one a line: only those are deleted, and only if all
 of the above still holds. Everything else is just listed in finished/_clean.txt. Without that file nothing is deleted.
 The word ALL on a line of its own means everything that passes (ZL 31 Dec 01:04: a clean-up every week, Mondays 08:10, from 4 January).
@@ -89,6 +90,12 @@ def plan(D):
         if s.st_nlink > len(paths): stay.append((name, 'it has a link in another folder, so deleting it would free nothing')); continue
         if not safe and (s.st_size, sha(paths[-1])) not in blobs: stay.append((name, 'another version than the one on GitHub')); continue
         go.append((i, s.st_size, paths))
+    # the reel as it was before its preview was put in: goes with the reel, unless the reel before it still needs its picture for variations
+    import teaser
+    before = {m: n for n, m in teaser.chain().items()}; stuck = {rid(os.path.basename(n)) for n, _ in stay}
+    for p in glob.glob(os.path.join(D, '_teaser_src', '*.mp4')):
+        i = rid(os.path.basename(p)); s = os.stat(p)
+        if i in want and i in again and i not in why and i not in stuck and before.get(i) not in why and now - s.st_mtime >= DAY and s.st_nlink < 2: go.append((i, s.st_size, [p]))
     return sorted(go), sorted(stay)
 def clear(go, top):
     done, bad = [], []
