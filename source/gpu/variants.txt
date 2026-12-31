@@ -1,0 +1,3 @@
+# Where each kind of variation is uploaded before it is deleted from the laptop (kit/ship.py). One line for each number of kit/vary.py:
+#   1|github:ZLEUNGNC/repository
+# {week} in a name becomes 2027-01-04. No lines: nothing is uploaded or deleted. Off until ZL has chosen where they go (31 Dec).

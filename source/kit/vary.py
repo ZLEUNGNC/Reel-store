@@ -165,18 +165,21 @@ def words(p): return [t for l in open(os.path.join(R, p), encoding='utf-8') for 
 def busy():   # something else is waiting or being made in the window
     import re
     q = [t for l in open(os.path.join(R, 'gpu', 'queue.txt'), encoding='utf-8') if not l.lstrip().startswith('#') for t in re.split(r'[\s,]+', l.split(' #')[0]) if re.fullmatch(r'[A-Za-z0-9]+(#\w+)?', t) and not t.startswith('VARY')]; return bool(set(q) - set(words('build/tmp/gpu_done.txt')))
+def made(D, i, k, online=None):   # finished: here, or already online and deleted here (kit/ship.py)
+    import ship; n = f'{i}-{k}-{NAMES[k]}.mp4'; return os.path.exists(os.path.join(D, 'variations', i, n)) or n in (ship.ledger(D) if online is None else online)
 def left(D):   # [(reel, [numbers still to make])]. reels/vary_todo.txt: one reel a line, with the numbers if not all seven
-    out = []; S = {s['id']: s for s in json.load(open(os.path.join(R, 'reels', 'scripts.json'), encoding='utf-8'))}
+    import ship; online = ship.ledger(D); out = []; S = {s['id']: s for s in json.load(open(os.path.join(R, 'reels', 'scripts.json'), encoding='utf-8'))}
     for l in open(os.path.join(R, 'reels', 'vary_todo.txt'), encoding='utf-8') if os.path.exists(os.path.join(R, 'reels', 'vary_todo.txt')) else []:
         w = l.split('#')[0].split()
         if not w: continue
         h = S.get(w[0] + 'H'); ready = h and os.path.exists(timing(w[0] + 'H')) and all(os.path.exists(os.path.join(R, 'voices', 'fish', f + '.mp3')) for u in h['lines'] for f in u['files'])
-        ks = [k for k in (map(int, w[1]) if len(w) > 1 else range(1, 8)) if not os.path.exists(os.path.join(D, 'variations', w[0], f'{w[0]}-{k}-{NAMES[k]}.mp4')) and (k != 4 or ready)]
+        ks = [k for k in (map(int, w[1]) if len(w) > 1 else range(1, 8)) if not made(D, w[0], k, online) and (k != 4 or ready)]
         if ks and first(os.path.join(D, f'{w[0]}-*.mp4')): out.append((w[0], ks))
     return out
 LOCKF = os.path.join(R, 'build', 'tmp', 'vary_backlog.lock')
 def start(D):   # from core/make.py: carry on with the list in the background, unless that is already happening
-    if not left(os.path.abspath(D)): return None
+    import ship
+    if not left(os.path.abspath(D)) and not ship.waiting(os.path.abspath(D)): return None
     try:
         os.remove(LOCKF) if os.path.exists(LOCKF) and time.time() - os.path.getmtime(LOCKF) > 90 else None
         if os.path.exists(LOCKF): return None
@@ -196,11 +199,18 @@ def backlog(D, ROOM=15e9, AT=int(os.environ.get('VARYS') or 4)):
             time.sleep(5)
         if state[0]: state[0] = False; say('carrying on')
     t0 = time.time(); made = 0; open_ = []; ver = os.path.getmtime(__file__); new = lambda: os.path.getmtime(__file__) != ver   # this file changed: finish what is open and start again with the new one
+    import ship; post = ThreadPoolExecutor(1); sent = []   # uploads, one at a time, next to the making
+    def send(ids=None):
+        try: ship.send(D, ids, say)
+        except Exception as e: say('ship failed: ' + str(e)[-300:])
     try:
+        sent.append(post.submit(send))
         with ThreadPoolExecutor(AT) as ex:
             while True:
                 hold(); L = [] if new() else [(i, [k for k in ks if tried.get((i, k), 0) < 1]) for i, ks in left(D)]; L = [(i, ks) for i, ks in L if ks]
-                if shutil.disk_usage(D).free < ROOM: say('STOPPED: less than 15 GB free on this disk'); break
+                if shutil.disk_usage(D).free < ROOM:
+                    if any(not f.done() for f in sent): time.sleep(10); continue   # uploads are making room
+                    say('STOPPED: less than 15 GB free on this disk'); break
                 if L and len(open_) < 2:   # two reels at a time, so there is always something to hand out
                     i, ks = L[0]
                     for k in ks: tried[i, k] = 1
@@ -217,8 +227,9 @@ def backlog(D, ROOM=15e9, AT=int(os.environ.get('VARYS') or 4)):
                         try:   # the same report and picture sheet as the window's own jobs (kit/check.py), in variations/_check
                             import check; V = os.path.join(D, 'variations'); rep = check.check(V, {os.path.basename(p)[:-4]: p for p in sorted(glob.glob(os.path.join(V, q[0], '*.mp4'))) if '.part.' not in p}, q[0]); say('check: ' + '; '.join(l for l in rep if not l.endswith(' ok')) if any(not l.endswith(' ok') for l in rep) else f'check: all {len(rep)} ok')
                         except Exception as e: say('check failed: ' + str(e)[-200:])
-                        say(f'{q[0]} done, {len(left(D))} reels left, {made} videos in {(time.time() - t0) / 60:.0f} minutes')
+                        sent.append(post.submit(send, [q[0]])); say(f'{q[0]} done, {len(left(D))} reels left, {made} videos in {(time.time() - t0) / 60:.0f} minutes')
                 time.sleep(2)
+        post.shutdown(wait=True)
         say('starting again with the new version of vary.py' if new() else f'finished: {made} videos made, {len(left(D))} reels still have something missing')
     finally:
         quit_.set(); time.sleep(.5)
