@@ -112,3 +112,7 @@ if __name__ == '__main__':
     try:
         if not os.path.exists(os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), '_inventory.txt')): import inventory; inventory.run(sys.argv[1]); print('clean: old reel-making files listed in finished/_inventory.txt (nothing deleted)', flush=True)
     except Exception as e: print('clean: inventory failed:', str(e)[-300:], flush=True)
+    try:   # the old factory copy, once (kit/oldfiles.py)
+        import oldfiles; top = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(sys.argv[1]))))
+        if os.path.exists(os.path.join(R, 'gpu', 'old_yes.txt')) and os.path.isdir(os.path.join(top, '.git')): print('old files:', oldfiles.run(sys.argv[1]), flush=True)
+    except Exception as e: print('old files failed:', str(e)[-300:], flush=True)
