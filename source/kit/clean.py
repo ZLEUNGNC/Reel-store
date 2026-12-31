@@ -6,7 +6,8 @@ A finished video goes only when ALL of this holds:
                 cut variants of it are made, it isn't waiting in gpu/queue.txt, and it is more than a day old
 The sorted folders hold hard links to the same file, so every link goes, the top one last: if one is open in a player the reel stays whole.
 Never looks in _teaser_src, _stage or _check, and never outside the finished folder. If GitHub doesn't answer, nothing happens.
-CLEAN in gpu/queue.txt runs it (CLEAN#2 again). Without gpu/clean_on.txt it only writes the list, finished/_clean.txt, and deletes nothing.
+CLEAN in gpu/queue.txt runs it (CLEAN#2 again). gpu/clean_on.txt holds the file names ZL said yes to, one a line: only those are deleted, and only if all
+of the above still holds. Everything else is just listed in finished/_clean.txt. Without that file nothing is deleted.
   python3 kit/clean.py DIR      DIR is finished/gpu; the folder above it is looked through as well"""
 import csv, glob, hashlib, io, json, os, re, sys, time, urllib.parse, urllib.request
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(R, 'kit'))
@@ -93,12 +94,13 @@ def clear(go, top):
         except OSError as e: bad.append((name, f'could not be deleted ({e.strerror}; is it open in a player?)'))
     return done, bad
 def run(D):
-    D = os.path.abspath(D); top = os.path.dirname(D); on = os.path.exists(os.path.join(R, 'gpu', 'clean_on.txt')); gb = lambda L: f'{sum(x[1] for x in L) / 1e9:.1f} GB'
+    D = os.path.abspath(D); top = os.path.dirname(D); yes = set(lines('gpu', 'clean_on.txt')); gb = lambda L: f'{sum(x[1] for x in L) / 1e9:.1f} GB'
     try: go, stay = plan(D)
     except Exception as e: out = [f'STOPPED, nothing deleted: {str(e)[-300:]}']; go = stay = None
     if go is not None:
-        if on:
-            done, bad = clear(go, top); stay += bad; out = [f'deleted {len(done)} posted videos, {gb(done)}']; L = [f'{s / 1e6:7.1f} MB  {n}' for n, s in done]
+        now = [g for g in go if os.path.basename(g[2][-1]) in yes]; later = [g for g in go if g not in now]
+        if now:
+            done, bad = clear(now, top); stay += bad; out = [f'deleted {len(done)} posted videos, {gb(done)}; {len(later)} more could go, not approved yet, {gb(later)}']; L = [f'{s / 1e6:7.1f} MB  {n}' for n, s in done]
             if done:
                 with open(os.path.join(top, '_clean_log.txt'), 'a', encoding='utf-8') as f: f.writelines(f"{time.strftime('%Y-%m-%d %H:%M')}  {l.strip()}\n" for l in L)
         else: out = [f'LIST ONLY, nothing deleted: {len(go)} posted videos could go, {gb(go)}']; L = [f'{s / 1e6:7.1f} MB  {os.path.relpath(p[-1], top)}' for _, s, p in go]
@@ -107,5 +109,6 @@ def run(D):
     return out
 if __name__ == '__main__':
     for x in run(sys.argv[1])[:1]: print('clean:', x, flush=True)
-    try: import inventory; inventory.run(sys.argv[1]); print('clean: old reel-making files listed in finished/_inventory.txt (nothing deleted)', flush=True)
+    try:
+        if not os.path.exists(os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), '_inventory.txt')): import inventory; inventory.run(sys.argv[1]); print('clean: old reel-making files listed in finished/_inventory.txt (nothing deleted)', flush=True)
     except Exception as e: print('clean: inventory failed:', str(e)[-300:], flush=True)
