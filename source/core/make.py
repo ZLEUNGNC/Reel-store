@@ -5,7 +5,7 @@ Every reel is drawn in pieces, side by side, so the whole machine is busy even w
 Only Fish voice clips are used. A reel with a finished song in voices/song uses that as its sound."""
 import json, os, re, shutil, subprocess, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
-import precheck
+import precheck; sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'kit')); import fast   # full speed on Windows
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R); PY = sys.executable; no = precheck.tools()
 if no: sys.exit('\n'.join(no))
 CPU = os.cpu_count() or 2
@@ -27,6 +27,7 @@ BUSY = threading.BoundedSemaphore(W); PIECE = [60.0]; LIMIT = 95e6
 def run(cmd, **k):   # never more than W programs at once, however many reels are open
     with BUSY: return subprocess.run(cmd, check=True, capture_output=True, **k)
 GPU = threading.BoundedSemaphore(int(os.environ.get('GPUS') or 5)) if os.environ.get('GPU') else None   # GPU=1: the pictures are drawn and saved by the graphics card (gpu/draw.mjs), GPUS reels at a time
+MULTI = threading.BoundedSemaphore(3)   # three versions are three videos being saved, and the card saves 12 at most (30 Dec: 18 failed)
 def together(i):
     try: import vary; return vary.together(i)
     except Exception as e: print('   ', i, 'its variations will be drawn later:', str(e)[-200:], flush=True); return {}
@@ -35,7 +36,7 @@ def draw(i, out):    # the picture: drawn in pieces side by side, then joined
         for n in range(2):   # if the card can't do it, try once more, then draw it the old way
             try:
                 also = {} if n or i in LOFI else together(i)   # its mirrored and other-font versions in the same pass, when its variations are wanted too
-                with GPU: r = json.loads(run(['node', 'gpu/draw.mjs', *(['multi', i, json.dumps({'prime': out, **also})] if also else ['video', i, out])]).stdout.decode().strip().splitlines()[-1])
+                with MULTI if also else GPU: r = json.loads(run(['node', 'gpu/draw.mjs', *(['multi', i, json.dumps({'prime': out, **also})] if also else ['video', i, out])]).stdout.decode().strip().splitlines()[-1])
                 return f"drew {r['frames']} pictures on the card in {r['s']:.0f}s ({r['fps']} a second{', with ' + ' and '.join(also) + ' versions' if also else ''}), "
             except (subprocess.CalledProcessError, ValueError, IndexError) as e:
                 err = (getattr(e, 'stderr', b'') or b'').decode(errors='replace').strip() or str(e)

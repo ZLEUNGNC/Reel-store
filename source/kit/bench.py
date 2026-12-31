@@ -24,7 +24,7 @@ def ff(name, n, args, pre=()):
     say(f'{name:34} x{n}: {N * n / s:6.0f} pictures a second in all{mb} {bad}')
 out = os.path.join(TMP, 'x@.mp4'); Q = lambda p, *m: ['-c:v', 'h264_nvenc', '-preset', p, '-tune', 'hq', '-rc', 'vbr', '-cq', '23', '-b:v', '0', '-maxrate', '60000k', '-bufsize', '120000k', '-spatial-aq', '1', '-profile:v', 'high', *m]
 FULL = ['-temporal-aq', '1', '-rc-lookahead', '20', '-bf', '3', '-pix_fmt', 'yuv420p']; CU = ['-hwaccel', 'cuda', '-hwaccel_output_format', 'cuda']
-DO = os.environ.get('BENCH_DO') or 'how'   # video, draw, preview, multi, how
+DO = os.environ.get('BENCH_DO') or 'full'   # video, draw, preview, multi, how, full
 if 'video' in DO:
     say('--- reading and saving video'); ff('read on the processor', 1, ['-f', 'null', '-']); ff('read on the card', 1, ['-f', 'null', '-'], CU)
     for n in (1, 3): ff('x264 medium crf18 (filters now)', n, ['-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', out])
@@ -80,4 +80,15 @@ if 'how' in DO:   # what makes three drawing programs with ffmpeg next to them s
     for save in ('none', 'null', 'gpu'):
         for name, env in (('as now', {}), ('full speed', {'FULL': '1'}), ('full speed + tcp', {'FULL': '1', 'WIRE': 'tcp'})) if save != 'none' else (('as now', {}), ('full speed', {'FULL': '1'})):
             s, r = par(3, lambda k: draw(['QQ504', 'NB05', 'QQ520'][k], save, k, **env)); say(f'x3 {save:5} {name:17}: {sum(q["fps"] for q in r):4} a second, ms {r[0]["ms"]} {r[0]["start"] if not r[0]["fps"] else ""}')
+if 'full' in DO:   # three versions in one pass, three reels side by side: which part of full speed helps, and does it hold at the low priority of the variations list?
+    say('--- full speed'); LOW = {'creationflags': subprocess.BELOW_NORMAL_PRIORITY_CLASS} if os.name == 'nt' else {}
+    def many(i, k, low, env):
+        r = subprocess.run(['node', 'gpu/draw.mjs', 'multi', i, json.dumps({m: os.path.join(TMP, f'm{k}{m}.mp4') for m in ('prime', 'mirror', 'font')})], capture_output=True, text=True, encoding='utf-8', errors='replace', env={**os.environ, 'FRAMES': str(N), 'TIMES': '1', **env}, **(LOW if low else {}))
+        try: return json.loads(r.stdout.strip().splitlines()[-1])
+        except Exception: return {'fps': 0, 'ms': (r.stderr or r.stdout)[-300:]}
+    for name, n, low, env in (('as before', 3, 0, {'FULL': '0'}), ('full speed', 3, 0, {}), ('full speed, low priority', 3, 1, {}), ('full speed, higher priority', 3, 0, {'FULL': 'prio'}), ('full speed + tcp', 3, 0, {'WIRE': 'tcp'}), ('full speed', 4, 0, {})):
+        s, r = par(n, lambda k: many(['QQ504', 'NB05', 'QQ520', 'QQ509'][k], k, low, env)); say(f'x{n} {name}: {sum(q["fps"] for q in r)} a second, {3 * N * n / s:.0f} with starting, ms {r[0]["ms"]}')
+    import sys as _s; _s.path.insert(0, 'kit')
+    for f in ('0', '1'):
+        r = subprocess.run([sys.executable, '-c', "import sys, glob, time; sys.path.insert(0, 'kit'); import fast, teaser; t = time.time(); n = sum(1 for _ in teaser.tease_clip(sys.argv[1], *teaser.window('QQ505', 5.5), 5.5, None)); print(n, 'preview pictures in', round(time.time() - t, 1), 's')", glob.glob(os.path.join(OUT, '_teaser_src', 'QQ505-*.mp4'))[0]], capture_output=True, text=True, env={**os.environ, 'FULL': f}); say(f'full speed {f}:', r.stdout.strip() or r.stderr[-200:])
 say('done')

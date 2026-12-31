@@ -18,7 +18,7 @@ Only number 4 needs somebody to write something. Everything else is code on this
 import glob, json, os, re, shutil, subprocess, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(R, 'kit')); PY = sys.executable
-import teaser
+import fast, teaser
 SPEED, ZOOM, GAMMA = 1.1, 1.05, 1.18
 MUSIC = [('lofi', 'lofi*.6'), ('house', 'house*.5'), ('heist', 'heist*.6')]   # quant reels: the first one that isn't what the prime reel has
 ZOOMS = {'QQ505': 1.02, 'QQ513': 1.02, 'QQ519': 1.02, 'QQ524': 1.02}   # these have words close to the side

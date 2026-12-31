@@ -14,7 +14,7 @@ The untouched video is kept in DIR/_teaser_src/, so a redraw of either reel is p
 import glob, json, os, re, shutil, subprocess, sys, threading
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(R, 'kit')); import fast   # full speed on Windows
 W, H, FPS = 1080, 1920, 30
 _tl = threading.local()   # make() notes per thread whether the sound was mixed again
 JOBS = int(os.environ.get('TEASE_JOBS') or 3)   # previews made side by side on the laptop (ZL 30 Dec 22:51: faster)
