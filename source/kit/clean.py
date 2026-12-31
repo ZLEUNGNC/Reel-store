@@ -9,6 +9,7 @@ The sorted folders hold hard links to the same file, so every link goes, the top
 Never looks in _teaser_src, _stage or _check, and never outside the finished folder. If GitHub doesn't answer, nothing happens.
 CLEAN in gpu/queue.txt runs it (CLEAN#2 again). gpu/clean_on.txt holds the file names ZL said yes to, one a line: only those are deleted, and only if all
 of the above still holds. Everything else is just listed in finished/_clean.txt. Without that file nothing is deleted.
+The word ALL on a line of its own means everything that passes (ZL 31 Dec 01:04: a clean-up every week, Mondays 08:10, from 4 January).
   python3 kit/clean.py DIR      DIR is finished/gpu; the folder above it is looked through as well"""
 import csv, glob, hashlib, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(R, 'kit'))
@@ -103,7 +104,7 @@ def run(D):
     try: go, stay = plan(D)
     except Exception as e: out = [f'STOPPED, nothing deleted: {str(e)[-300:]}']; go = stay = None
     if go is not None:
-        now = [g for g in go if os.path.basename(g[2][-1]) in yes]; later = [g for g in go if g not in now]
+        now = [g for g in go if 'ALL' in yes or os.path.basename(g[2][-1]) in yes]; later = [g for g in go if g not in now]
         if now:
             done, bad = clear(now, top); stay += bad; out = [f'deleted {len(done)} posted videos, {gb(done)}; {len(later)} more could go, not approved yet, {gb(later)}']; L = [f'{s / 1e6:7.1f} MB  {n}' for n, s in done]
             if done:
