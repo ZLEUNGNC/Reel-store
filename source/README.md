@@ -11,10 +11,10 @@ No text-to-speech is needed: the voice clips and their word timings are already 
 
 ## Get it
 
-This branch only has the source in it, so it downloads quickly (about 200 MB). The videos are on `main`.
+This branch only has the source in it, so the videos aren't (since 31 Dec 2026 it lives in the private ZLEUNGNC/liferaft; it needs a GitHub sign-in with access to it).
 
 ```
-git clone --depth 1 --single-branch --branch reel-source https://github.com/ZLEUNGNC/Reel-store
+git clone --depth 1 --single-branch --branch reel-source https://github.com/ZLEUNGNC/liferaft
 ```
 
 ## Set up (once)
@@ -22,7 +22,7 @@ git clone --depth 1 --single-branch --branch reel-source https://github.com/ZLEU
 Made with Node 22.24.0, npm 10.9.9, Python 3.13.18, ffmpeg 6.1.1 (with libx264 and rubberband) and g++ 13.3.0, on Ubuntu 24.04.
 
 ```
-cd Reel-store/source
+cd liferaft/source
 npm ci
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 (cd core && bash build.sh)     # builds the fast renderer, rast.so (needs g++)

@@ -1,5 +1,5 @@
 # The GPU factory: draws check sheets and finished reels on the graphics card. Paste this one line into PowerShell to start it:
-#   cd C:\Users\sleun; if (!(Test-Path gpu-factory)) { git clone -q reel-factory gpu-factory; git -C gpu-factory remote set-url origin https://github.com/ZLEUNGNC/Reel-store }; cd gpu-factory; git pull -q; powershell -ExecutionPolicy Bypass -File source\gpu\factory.ps1
+#   cd C:\Users\sleun; if (!(Test-Path gpu-factory)) { git clone -q --single-branch -b reel-source https://github.com/ZLEUNGNC/liferaft gpu-factory }; cd gpu-factory; git pull -q; powershell -ExecutionPolicy Bypass -File source\gpu\factory.ps1
 # It has its own folder (gpu-factory), so the other render loop can run at the same time. Finished videos go in reel-factory\source\finished, like the others.
 param([string]$Python = 'C:\Users\sleun\reel-factory\source\.venv\Scripts\python.exe', [string]$Out = 'C:\Users\sleun\reel-factory\source\finished')
 Set-Location (Split-Path $PSScriptRoot)

@@ -4,7 +4,7 @@ ZL, 28 Dec: **a new chat for each batch**, and **every script checked for missin
 
 **When a batch is finished**, the old chat updates the top of `BATCH.md` and gives ZL this to paste into a new chat:
 
-> New batch of SimplyTK reels. Repo ZLEUNGNC/Reel-store, branch reel-source, folder source. Read NEXT_BATCH.md, then the top of BATCH.md, and follow them. I want: [how many, what kind, which days].
+> New batch of SimplyTK reels. Repo ZLEUNGNC/liferaft (private: attach it with add_repo, push access), branch reel-source, folder source. Read NEXT_BATCH.md, then the top of BATCH.md, and follow them. I want: [how many, what kind, which days].
 
 **Order of work**
 1. Clone `reel-source`, `kit/setup.sh`, `kit/doctor.py`. Clone `quant-reels` without its videos to `/home/claude/qr`.
