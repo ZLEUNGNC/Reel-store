@@ -102,7 +102,7 @@ F.QQ503 = teased({
     if (t > X.borrow && t < X.ask) o.txt('or borrow, free', 165, -254, 44, I.a, q(X.borrow), I.p);
     if (t > X.ask && t < s.u[6].s) { o.txt('?', -170, -262, 120, I.a, q(X.ask), I.p); }
     if (t > X.think && t < X.copy) { o.txt('?%', 0, -268, 66, I.a, q(X.think), I.p); o.txt('?%', 330, -130, 66, I.a, q(X.think), I.p); if (t > X.dont) [[0, -268], [330, -130]].forEach(([u, v]) => { o.line(u - 60, v - 40, u + 60, v + 40, I.k, 13, q(X.dont)); o.line(u + 60, v - 40, u - 60, v + 40, I.k, 13, q(X.dont + .1)); }); }
-    if (t > X.copy && t < X.p20) o.txt('\u2190 copy this', -40, -262, 46, I.a, q(X.copy), I.p, 'center');
+    if (t > X.copy && t < X.p20) o.txt(process.env.VARY === 'mirror' ? 'copy this \u2192' : '\u2190 copy this', -40, -262, 46, I.a, q(X.copy), I.p, 'center');
     // what the ticket pays, written over each tomorrow
     const pays = (u, v, str, a) => { if (t < a) return; o.txt('ticket pays', u, v - 30, 34, I.k, q(a), I.p); o.txt(str, u, v + 18, 56, I.a, q(a), I.p); };
     pays(0, -282, '£20', X.p20); pays(330, -190, '£0', X.p0);

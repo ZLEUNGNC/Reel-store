@@ -174,12 +174,13 @@ def busy(): return primes() and bool(queued())   # primes go first. With their w
 def made(D, i, k, online=None):   # finished: here, or already online and deleted here (kit/ship.py)
     import ship; n = f'{i}-{k}-{NAMES[k]}.mp4'; return os.path.exists(os.path.join(D, 'variations', i, n)) or n in (ship.ledger(D) if online is None else online)
 def left(D):   # [(reel, [numbers still to make])]. reels/vary_todo.txt: one reel a line, with the numbers if not all seven
-    import ship; online = ship.ledger(D); out = []; open_ = {t.split('#')[0] for t in queued()}; S = {s['id']: s for s in json.load(open(os.path.join(R, 'reels', 'scripts.json'), encoding='utf-8'))}
+    import ship; from flip import lines; wait = {x.split()[0] for x in lines('flip_wait.txt')}   # mirrored versions that need a look first (kit/flip.py)
+    online = ship.ledger(D); out = []; open_ = {t.split('#')[0] for t in queued()}; S = {s['id']: s for s in json.load(open(os.path.join(R, 'reels', 'scripts.json'), encoding='utf-8'))}
     for l in open(os.path.join(R, 'reels', 'vary_todo.txt'), encoding='utf-8') if os.path.exists(os.path.join(R, 'reels', 'vary_todo.txt')) else []:
         w = l.split('#')[0].split()
         if not w: continue
         h = S.get(w[0] + 'H'); ready = h and os.path.exists(timing(w[0] + 'H')) and all(os.path.exists(os.path.join(R, 'voices', 'fish', f + '.mp3')) for u in h['lines'] for f in u['files'])
-        ks = [k for k in (map(int, w[1]) if len(w) > 1 else range(1, 8)) if not made(D, w[0], k, online) and (k != 4 or ready)]
+        ks = [k for k in (map(int, w[1]) if len(w) > 1 else range(1, 8)) if not made(D, w[0], k, online) and (k != 4 or ready) and (k != 1 or w[0] not in wait)]
         if ks and w[0] not in open_ and first(os.path.join(D, f'{w[0]}-*.mp4')): out.append((w[0], ks))
     return out
 LOCKF = os.path.join(R, 'build', 'tmp', 'vary_backlog.lock')

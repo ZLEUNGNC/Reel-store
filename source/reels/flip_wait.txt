@@ -1,0 +1,1 @@
+# Mirrored versions that wait for a look (kit/flip.py writes this). kit/vary.py leaves out number 1 of these

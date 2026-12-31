@@ -1,0 +1,49 @@
+# The known list for mirrored versions (kit/flip.py). `kind fine`: never needs a look. `ID kind kind...`: seen on this reel, and right as it is now
+# How each kind has been fixed. Every fix swaps things only when process.env.VARY === 'mirror':
+#   scale, line   give the scene's own left-to-right function a sign, M = -1, about the middle of the picture: X = x => c + M * (x - c)  (LR04, LR05, LR06, LR08, LT03, NB06)
+#   arrow, words  turn the arrow round, or keep that part unmirrored (QQ503, QQ516, OL02A, OL04A). A script that says left and right all the way through gets no mirrored version (OL02B)
+#   stuck         labels drawn at screen places: swap the places (QQ512, QQ507)
+#   breaks, labels  a width worked out as right minus left is negative when mirrored: use Math.abs, and swap al: 'left' and 'right' (QQ503, QQ505, QQ517, QQ518, QQ524)
+#   odd           usually harmless (a label with a small offset). Check that it still sits beside its thing
+order fine   # numbers that count the other way together with the things they belong to
+QQ520 odd
+QQ512 stuck
+QQ517 labels odd
+QQ503 odd
+QQ513 words
+QQ515 odd
+QQ516 odd
+LT01 beside
+LT03 scale
+LT05 scale
+LT06 beside
+LT09 scale
+LR02 beside
+LR03 scale
+LR04 arrow scale
+LR05 line
+LR06 line
+LR07 line scale
+LR08 beside line
+LB02 beside
+LB03 beside
+LB08 line
+NB01 beside
+NB06 scale
+NB10 beside
+806 line
+808 line
+809 scale
+OL01A beside
+OL01B beside
+OL02A words
+OL02B words
+OL03A scale
+OL04A words
+OL04B stuck
+OL07A beside
+OL10B line
+OL12A odd
+OL12B odd
+OL13A line odd
+OL13B line odd
