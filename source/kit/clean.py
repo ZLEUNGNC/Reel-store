@@ -121,3 +121,6 @@ if __name__ == '__main__':
         import oldfiles; top = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(sys.argv[1]))))
         if os.path.exists(os.path.join(R, 'gpu', 'old_yes.txt')) and os.path.isdir(os.path.join(top, '.git')): print('old files:', oldfiles.run(sys.argv[1]), flush=True)
     except Exception as e: print('old files failed:', str(e)[-300:], flush=True)
+    try:   # Videos/Reels lifeboat, once (kit/lifeboat.py)
+        if os.path.exists(os.path.join(R, 'gpu', 'lifeboat_yes.txt')): import lifeboat; print('lifeboat:', lifeboat.run(sys.argv[1]), flush=True)
+    except Exception as e: print('lifeboat failed:', str(e)[-300:], flush=True)
