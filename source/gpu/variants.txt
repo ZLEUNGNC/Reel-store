@@ -1,5 +1,11 @@
 # Where each kind of variation is uploaded before it is deleted from the laptop (kit/ship.py, kit/release.py). One line for each number of kit/vary.py:
 #   1|release:ZLEUNGNC/reels-mirrored            a release a week in that repository. With |QQ510 QQ511 behind it: only these reels
 # A number without a line stays on the laptop. ZL picked 7 permanent repositories on 31 Dec: mirrored speed zoom hook music font brighter, for 1 to 7.
-# One video first, to see whether Coconut takes such a link. The rest once that is known:
-2|release:ZLEUNGNC/reels-speed|QQ510
+# On since 31 Dec 01:04: Coconut takes such a link (tried with QQ510-2-speed). Reels in no week (Reel bank) wait on the laptop.
+1|release:ZLEUNGNC/reels-mirrored
+2|release:ZLEUNGNC/reels-speed
+3|release:ZLEUNGNC/reels-zoom
+4|release:ZLEUNGNC/reels-hook
+5|release:ZLEUNGNC/reels-music
+6|release:ZLEUNGNC/reels-font
+7|release:ZLEUNGNC/reels-brighter
