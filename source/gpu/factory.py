@@ -44,7 +44,14 @@ def draw(ts):   # one group of reels, through core/make.py: sound, pictures on t
     p.wait()
     for t in ts: reels.add(t)
     say(f'{len(ids)} finished in {(time.time() - q) / 60:.1f} minutes' + ('' if p.returncode == 0 else ', but something above was not made'))
-say('The GPU factory is running. Leave this window open.'); pool = ThreadPoolExecutor(3); worker = None; quiet = 0; fails = 0
+def beat():   # tells the variations window (kit/window.py) that this one is open
+    while True:
+        try: open('build/tmp/primes.beat', 'w').write(str(os.getpid()))
+        except OSError: pass
+        time.sleep(10)
+threading.Thread(target=beat, daemon=True).start()
+if os.name == 'nt': import ctypes; ctypes.windll.kernel32.SetConsoleTitleW('PRIMES')
+say('PRIMES window. The GPU factory is running. Leave this window open.'); pool = ThreadPoolExecutor(3); worker = None; quiet = 0; fails = 0
 while True:
     ok = pull(); fails = 0 if ok else fails + 1
     if fails == 5: say("Can't reach GitHub at the moment. Still trying.")

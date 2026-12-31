@@ -2,7 +2,8 @@
   python3 kit/vary.py DIR QQ501          all seven        python3 kit/vary.py DIR QQ501 2,3,7     only these
 DIR is the finished folder (finished/gpu). Or put QQ501V in gpu/queue.txt (QQ501V#2 does it again, QQ501V5 makes only number 5): core/make.py calls run() after drawing.
 Many reels (ZL 30 Dec 22:36, "the rest of the 100"): list them in reels/vary_todo.txt and put VARY in gpu/queue.txt (VARY#2 to start it again).
-That starts backlog() next to the window's normal jobs, at low priority. It waits whenever anything else is in gpu/queue.txt, skips what is
+The variations window (gpu/variations.ps1, kit/window.py) works through it with backlog(), at low priority, next to the primes window. Until that window has been
+opened once, core/make.py starts it in the background instead. It waits whenever anything else is in gpu/queue.txt, skips what is
 already made, stops when the disk is nearly full, and ends with the window. Every job starts it again if there is something left.
 What it does is written to finished/_variations_log.txt.
 Out: DIR/variations/QQ501/QQ501-0-prime.mp4 (a copy) and QQ501-1-mirrored.mp4 ... QQ501-7-brighter.mp4
@@ -163,23 +164,28 @@ def run(i, D, ks=None, ex=None):   # ex: a shared pool (backlog), which gets the
     with ThreadPoolExecutor(3) as ex: done = [m for r in ex.map(go, G) for m in r]
     shutil.rmtree(tmp, ignore_errors=True); return done
 def words(p): return [t for l in open(os.path.join(R, p), encoding='utf-8') for t in l.split()] if os.path.exists(os.path.join(R, p)) else []
-def busy():   # something else is waiting or being made in the window
-    import re
-    q = [t for l in open(os.path.join(R, 'gpu', 'queue.txt'), encoding='utf-8') if not l.lstrip().startswith('#') for t in re.split(r'[\s,]+', l.split(' #')[0]) if re.fullmatch(r'[A-Za-z0-9]+(#\w+)?', t) and not t.startswith('VARY')]; return bool(set(q) - set(words('build/tmp/gpu_done.txt')))
+BEAT, WINDOW = os.path.join(R, 'build', 'tmp', 'primes.beat'), os.path.join(R, 'build', 'tmp', 'variations.window')   # the primes window (gpu/factory.py) touches the first every few seconds; the second is there once the variations window has been used
+def primes():   # is the primes window open? No file: a window from before 31 Dec, which doesn't say, so yes
+    try: return time.time() - os.path.getmtime(BEAT) < 60
+    except OSError: return True
+def queued():   # jobs in gpu/queue.txt that aren't finished
+    q = [t for l in open(os.path.join(R, 'gpu', 'queue.txt'), encoding='utf-8') if not l.lstrip().startswith('#') for t in re.split(r'[\s,]+', l.split(' #')[0]) if re.fullmatch(r'[A-Za-z0-9]+(#\w+)?', t) and not t.startswith('VARY')]; return set(q) - set(words('build/tmp/gpu_done.txt'))
+def busy(): return primes() and bool(queued())   # primes go first. With their window closed nothing would ever finish them, so there is nothing to wait for
 def made(D, i, k, online=None):   # finished: here, or already online and deleted here (kit/ship.py)
     import ship; n = f'{i}-{k}-{NAMES[k]}.mp4'; return os.path.exists(os.path.join(D, 'variations', i, n)) or n in (ship.ledger(D) if online is None else online)
 def left(D):   # [(reel, [numbers still to make])]. reels/vary_todo.txt: one reel a line, with the numbers if not all seven
-    import ship; online = ship.ledger(D); out = []; S = {s['id']: s for s in json.load(open(os.path.join(R, 'reels', 'scripts.json'), encoding='utf-8'))}
+    import ship; online = ship.ledger(D); out = []; open_ = {t.split('#')[0] for t in queued()}; S = {s['id']: s for s in json.load(open(os.path.join(R, 'reels', 'scripts.json'), encoding='utf-8'))}
     for l in open(os.path.join(R, 'reels', 'vary_todo.txt'), encoding='utf-8') if os.path.exists(os.path.join(R, 'reels', 'vary_todo.txt')) else []:
         w = l.split('#')[0].split()
         if not w: continue
         h = S.get(w[0] + 'H'); ready = h and os.path.exists(timing(w[0] + 'H')) and all(os.path.exists(os.path.join(R, 'voices', 'fish', f + '.mp3')) for u in h['lines'] for f in u['files'])
         ks = [k for k in (map(int, w[1]) if len(w) > 1 else range(1, 8)) if not made(D, w[0], k, online) and (k != 4 or ready)]
-        if ks and first(os.path.join(D, f'{w[0]}-*.mp4')): out.append((w[0], ks))
+        if ks and w[0] not in open_ and first(os.path.join(D, f'{w[0]}-*.mp4')): out.append((w[0], ks))
     return out
 LOCKF = os.path.join(R, 'build', 'tmp', 'vary_backlog.lock')
 def start(D):   # from core/make.py: carry on with the list in the background, unless that is already happening
     import ship
+    if os.path.exists(WINDOW): return None   # they have their own window now
     if not left(os.path.abspath(D)) and not ship.waiting(os.path.abspath(D)): return None
     try:
         os.remove(LOCKF) if os.path.exists(LOCKF) and time.time() - os.path.getmtime(LOCKF) > 90 else None
@@ -190,6 +196,8 @@ def start(D):   # from core/make.py: carry on with the list in the background, u
     return 'carrying on with the variations list in the background (finished/_variations_log.txt)'
 def backlog(D, ROOM=15e9, QUEUE=20e9, AT=int(os.environ.get('VARYS') or 5)):
     global hold
+    try: os.close(os.open(LOCKF, os.O_CREAT | os.O_EXCL | os.O_WRONLY))   # one at a time
+    except FileExistsError: print('another run of the variations is still going', flush=True); return
     say = lambda m: print(time.strftime('%H:%M:%S'), m, flush=True); quit_ = threading.Event(); tried = {}
     def beat():
         while not quit_.is_set(): open(LOCKF, 'w').write(str(os.getpid())); quit_.wait(20)
@@ -199,6 +207,7 @@ def backlog(D, ROOM=15e9, QUEUE=20e9, AT=int(os.environ.get('VARYS') or 5)):
             if not state[0]: state[0] = True; say('waiting: another job is in the queue')
             time.sleep(5)
         if state[0]: state[0] = False; say('carrying on')
+    n0 = len(left(D)); eta = lambda: (lambda n: f', about {(time.time() - t0) / 60 / (n0 - n) * n:.0f} minutes to go' if 0 < n < n0 - 2 else '')(len(left(D)))
     t0 = time.time(); made = 0; open_ = []; ver = os.path.getmtime(__file__); new = lambda: os.path.getmtime(__file__) != ver   # this file changed: finish what is open and start again with the new one
     import ship; post, look = ThreadPoolExecutor(1), ThreadPoolExecutor(1); sent = []; full = [0]   # uploads, one at a time, and checks, both next to the making
     def send(ids=None):
@@ -233,7 +242,7 @@ def backlog(D, ROOM=15e9, QUEUE=20e9, AT=int(os.environ.get('VARYS') or 5)):
                     if all(f.done() for f in q[1]):
                         for m in (m for f in q[1] for m in f.result()): made += ' made in ' in m; say(m)
                         shutil.rmtree(os.path.join(R, 'build', 'tmp', f'vary_{q[0]}'), ignore_errors=True); open_.remove(q)
-                        sent.append(look.submit(finish, q[0])); say(f'{q[0]} done, {len(left(D))} reels left, {made} videos in {(time.time() - t0) / 60:.0f} minutes')
+                        sent.append(look.submit(finish, q[0])); say(f'{q[0]} done, {len(left(D))} reels left, {made} videos in {(time.time() - t0) / 60:.0f} minutes' + eta())
                 time.sleep(2)
         look.shutdown(wait=True); post.shutdown(wait=True)
         say('starting again with the new version of vary.py' if new() else f'finished: {made} videos made, {len(left(D))} reels still have something missing')
